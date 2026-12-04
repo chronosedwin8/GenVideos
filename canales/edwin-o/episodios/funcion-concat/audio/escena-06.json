@@ -1,0 +1,320 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: nombre completo",
+  "texto": "Primer ejemplo. Tengo el nombre en la columna A y el apellido en la B. Si escribo concat de A tres y B tres, me da Ana Torres, todo pegado. Le falta el espacio. Corrijo: concat, A tres, punto y coma, comillas espacio comillas, punto y coma, B tres. Ahora sí: Ana Torres. Arrastro hacia abajo, y tengo todos los nombres completos.",
+  "texto_tts": "Primer ejemplo. Tengo el nombre en la columna A y el apellido en la B. Si escribo concat de A tres y B tres, me da Ana Torres, todo pegado. Le falta el espacio. Corrijo: concat, A tres, punto y coma, comillas espacio comillas, punto y coma, B tres. Ahora sí: Ana Torres. Arrastro hacia abajo, y tengo todos los nombres completos.",
+  "modelo": "eleven_v3",
+  "duracion": 27.12,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.2,
+      "fin": 1.92
+    },
+    {
+      "texto": "el",
+      "inicio": 2.027,
+      "fin": 2.24
+    },
+    {
+      "texto": "nombre",
+      "inicio": 2.297,
+      "fin": 2.64
+    },
+    {
+      "texto": "en",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "la",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "columna",
+      "inicio": 2.85,
+      "fin": 3.2
+    },
+    {
+      "texto": "A",
+      "inicio": 3.44,
+      "fin": 3.68
+    },
+    {
+      "texto": "y",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "texto": "el",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "apellido",
+      "inicio": 3.964,
+      "fin": 4.32
+    },
+    {
+      "texto": "en",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "B.",
+      "inicio": 4.6,
+      "fin": 4.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 5.067,
+      "fin": 5.6
+    },
+    {
+      "texto": "escribo",
+      "inicio": 5.64,
+      "fin": 6.08
+    },
+    {
+      "texto": "concat",
+      "inicio": 6.206,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 7.12,
+      "fin": 7.44
+    },
+    {
+      "texto": "A",
+      "inicio": 7.64,
+      "fin": 7.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 7.904,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "B",
+      "inicio": 8.56,
+      "fin": 8.72
+    },
+    {
+      "texto": "tres,",
+      "inicio": 8.752,
+      "fin": 9.36
+    },
+    {
+      "texto": "me",
+      "inicio": 9.413,
+      "fin": 9.52
+    },
+    {
+      "texto": "da",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "Ana",
+      "inicio": 9.8,
+      "fin": 10.16
+    },
+    {
+      "texto": "Torres,",
+      "inicio": 10.229,
+      "fin": 10.96
+    },
+    {
+      "texto": "todo",
+      "inicio": 10.992,
+      "fin": 11.12
+    },
+    {
+      "texto": "pegado.",
+      "inicio": 11.18,
+      "fin": 12.0
+    },
+    {
+      "texto": "Le",
+      "inicio": 12.133,
+      "fin": 12.4
+    },
+    {
+      "texto": "falta",
+      "inicio": 12.453,
+      "fin": 12.72
+    },
+    {
+      "texto": "el",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 12.86,
+      "fin": 13.36
+    },
+    {
+      "texto": "Corrijo:",
+      "inicio": 13.58,
+      "fin": 14.8
+    },
+    {
+      "texto": "concat,",
+      "inicio": 14.88,
+      "fin": 15.44
+    },
+    {
+      "texto": "A",
+      "inicio": 15.6,
+      "fin": 15.76
+    },
+    {
+      "texto": "tres,",
+      "inicio": 15.84,
+      "fin": 16.32
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.4,
+      "fin": 16.8
+    },
+    {
+      "texto": "y",
+      "inicio": 16.84,
+      "fin": 16.88
+    },
+    {
+      "texto": "coma,",
+      "inicio": 16.928,
+      "fin": 17.28
+    },
+    {
+      "texto": "comillas",
+      "inicio": 17.34,
+      "fin": 17.76
+    },
+    {
+      "texto": "espacio",
+      "inicio": 17.82,
+      "fin": 18.24
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 18.28,
+      "fin": 18.8
+    },
+    {
+      "texto": "punto",
+      "inicio": 18.853,
+      "fin": 19.12
+    },
+    {
+      "texto": "y",
+      "inicio": 19.16,
+      "fin": 19.2
+    },
+    {
+      "texto": "coma,",
+      "inicio": 19.264,
+      "fin": 19.6
+    },
+    {
+      "texto": "B",
+      "inicio": 19.76,
+      "fin": 19.92
+    },
+    {
+      "texto": "tres.",
+      "inicio": 20.0,
+      "fin": 20.48
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 20.693,
+      "fin": 21.2
+    },
+    {
+      "texto": "sí:",
+      "inicio": 21.307,
+      "fin": 21.88
+    },
+    {
+      "texto": "Ana",
+      "inicio": 21.97,
+      "fin": 22.24
+    },
+    {
+      "texto": "Torres.",
+      "inicio": 22.32,
+      "fin": 22.88
+    },
+    {
+      "texto": "Arrastro",
+      "inicio": 23.1,
+      "fin": 24.0
+    },
+    {
+      "texto": "hacia",
+      "inicio": 24.027,
+      "fin": 24.16
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 24.213,
+      "fin": 24.64
+    },
+    {
+      "texto": "y",
+      "inicio": 24.84,
+      "fin": 25.04
+    },
+    {
+      "texto": "tengo",
+      "inicio": 25.107,
+      "fin": 25.44
+    },
+    {
+      "texto": "todos",
+      "inicio": 25.507,
+      "fin": 25.84
+    },
+    {
+      "texto": "los",
+      "inicio": 25.88,
+      "fin": 26.0
+    },
+    {
+      "texto": "nombres",
+      "inicio": 26.04,
+      "fin": 26.32
+    },
+    {
+      "texto": "completos.",
+      "inicio": 26.38,
+      "fin": 27.12
+    }
+  ]
+}

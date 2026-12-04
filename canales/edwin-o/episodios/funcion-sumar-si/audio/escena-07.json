@@ -1,0 +1,305 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: solo las ventas grandes",
+  "texto": "Segundo ejemplo. ¿Cuánto suman las ventas mayores a quinientos? Aquí la condición y la suma están en la misma columna, así que uso solo dos argumentos: la columna de montos, y entre comillas, mayor que quinientos. Resultado: mil ochocientos treinta. Son tres ventas: seiscientos veinte, quinientos diez y setecientos. Y las ventas pequeñas, menores a trescientos, suman setecientos treinta.",
+  "texto_tts": "Segundo ejemplo. ¿Cuánto suman las ventas mayores a quinientos? Aquí la condición y la suma están en la misma columna, así que uso solo dos argumentos: la columna de montos, y entre comillas, mayor que quinientos. Resultado: mil ochocientos treinta. Son tres ventas: seiscientos veinte, quinientos diez y setecientos. Y las ventas pequeñas, menores a trescientos, suman setecientos treinta.",
+  "modelo": "eleven_v3",
+  "duracion": 29.76,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.4,
+      "fin": 1.52
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 1.8,
+      "fin": 2.32
+    },
+    {
+      "texto": "suman",
+      "inicio": 2.38,
+      "fin": 2.64
+    },
+    {
+      "texto": "las",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "ventas",
+      "inicio": 2.869,
+      "fin": 3.28
+    },
+    {
+      "texto": "mayores",
+      "inicio": 3.35,
+      "fin": 3.84
+    },
+    {
+      "texto": "a",
+      "inicio": 3.88,
+      "fin": 3.92
+    },
+    {
+      "texto": "quinientos?",
+      "inicio": 3.973,
+      "fin": 4.96
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 5.0,
+      "fin": 5.2
+    },
+    {
+      "texto": "la",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "condición",
+      "inicio": 5.328,
+      "fin": 5.76
+    },
+    {
+      "texto": "y",
+      "inicio": 5.8,
+      "fin": 5.84
+    },
+    {
+      "texto": "la",
+      "inicio": 5.893,
+      "fin": 6.0
+    },
+    {
+      "texto": "suma",
+      "inicio": 6.064,
+      "fin": 6.32
+    },
+    {
+      "texto": "están",
+      "inicio": 6.387,
+      "fin": 6.72
+    },
+    {
+      "texto": "en",
+      "inicio": 6.773,
+      "fin": 6.88
+    },
+    {
+      "texto": "la",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "misma",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "columna,",
+      "inicio": 7.27,
+      "fin": 8.24
+    },
+    {
+      "texto": "así",
+      "inicio": 8.3,
+      "fin": 8.48
+    },
+    {
+      "texto": "que",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "uso",
+      "inicio": 8.72,
+      "fin": 8.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.04,
+      "fin": 9.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.4,
+      "fin": 9.52
+    },
+    {
+      "texto": "argumentos:",
+      "inicio": 9.582,
+      "fin": 10.88
+    },
+    {
+      "texto": "la",
+      "inicio": 10.907,
+      "fin": 10.96
+    },
+    {
+      "texto": "columna",
+      "inicio": 11.02,
+      "fin": 11.44
+    },
+    {
+      "texto": "de",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "montos,",
+      "inicio": 11.6,
+      "fin": 12.4
+    },
+    {
+      "texto": "y",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.707,
+      "fin": 13.04
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 13.1,
+      "fin": 13.68
+    },
+    {
+      "texto": "mayor",
+      "inicio": 13.76,
+      "fin": 14.16
+    },
+    {
+      "texto": "que",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "quinientos.",
+      "inicio": 14.347,
+      "fin": 15.6
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 15.691,
+      "fin": 16.64
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.74,
+      "fin": 17.04
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 17.08,
+      "fin": 17.76
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 17.78,
+      "fin": 18.32
+    },
+    {
+      "texto": "Son",
+      "inicio": 18.5,
+      "fin": 19.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.088,
+      "fin": 19.28
+    },
+    {
+      "texto": "ventas:",
+      "inicio": 19.36,
+      "fin": 20.16
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 20.187,
+      "fin": 20.8
+    },
+    {
+      "texto": "veinte,",
+      "inicio": 20.827,
+      "fin": 21.68
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 21.707,
+      "fin": 22.16
+    },
+    {
+      "texto": "diez",
+      "inicio": 22.24,
+      "fin": 22.56
+    },
+    {
+      "texto": "y",
+      "inicio": 22.76,
+      "fin": 22.96
+    },
+    {
+      "texto": "setecientos.",
+      "inicio": 23.0,
+      "fin": 23.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.24,
+      "fin": 24.64
+    },
+    {
+      "texto": "las",
+      "inicio": 24.68,
+      "fin": 24.8
+    },
+    {
+      "texto": "ventas",
+      "inicio": 24.846,
+      "fin": 25.12
+    },
+    {
+      "texto": "pequeñas,",
+      "inicio": 25.173,
+      "fin": 26.04
+    },
+    {
+      "texto": "menores",
+      "inicio": 26.09,
+      "fin": 26.48
+    },
+    {
+      "texto": "a",
+      "inicio": 26.56,
+      "fin": 26.64
+    },
+    {
+      "texto": "trescientos,",
+      "inicio": 26.672,
+      "fin": 27.6
+    },
+    {
+      "texto": "suman",
+      "inicio": 27.72,
+      "fin": 28.24
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 28.34,
+      "fin": 29.12
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 29.18,
+      "fin": 29.76
+    }
+  ]
+}

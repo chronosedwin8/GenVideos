@@ -1,0 +1,445 @@
+{
+  "num": "03",
+  "titulo": "El caso: el Mundial de Excel",
+  "texto": "Un dato que parece broma, pero es real: existe un campeonato mundial de Excel. En diciembre de dos mil veinticinco, en una arena de videojuegos de Las Vegas, el irlandés Diarmuid Early ganó el Microsoft Excel World Championship. Venció en la final a Andrew Ngai, que llevaba tres títulos seguidos. Los competidores resuelven casos llenos de datos contra el reloj. Y, como en cualquier análisis, una de las primeras preguntas siempre es la misma: ¿cuántos datos válidos tengo? Esa pregunta se responde con la función de hoy.",
+  "texto_tts": "Un dato que parece broma, pero es real: existe un campeonato mundial de Excel. En diciembre de dos mil veinticinco, en una arena de videojuegos de Las Vegas, el irlandés Diarmuid Early ganó el Microsoft Excel World Championship. Venció en la final a Andrew Ngai, que llevaba tres títulos seguidos. Los competidores resuelven casos llenos de datos contra el reloj. Y, como en cualquier análisis, una de las primeras preguntas siempre es la misma: ¿cuántos datos válidos tengo? Esa pregunta se responde con la función de hoy.",
+  "modelo": "eleven_v3",
+  "duracion": 34.4,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "dato",
+      "inicio": 0.144,
+      "fin": 0.4
+    },
+    {
+      "texto": "que",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "parece",
+      "inicio": 0.606,
+      "fin": 0.88
+    },
+    {
+      "texto": "broma,",
+      "inicio": 0.96,
+      "fin": 1.36
+    },
+    {
+      "texto": "pero",
+      "inicio": 1.408,
+      "fin": 1.6
+    },
+    {
+      "texto": "es",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "real:",
+      "inicio": 1.76,
+      "fin": 2.48
+    },
+    {
+      "texto": "existe",
+      "inicio": 2.549,
+      "fin": 2.96
+    },
+    {
+      "texto": "un",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "campeonato",
+      "inicio": 3.1,
+      "fin": 3.68
+    },
+    {
+      "texto": "mundial",
+      "inicio": 3.73,
+      "fin": 4.08
+    },
+    {
+      "texto": "de",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 4.307,
+      "fin": 4.72
+    },
+    {
+      "texto": "En",
+      "inicio": 5.013,
+      "fin": 5.6
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 5.648,
+      "fin": 6.08
+    },
+    {
+      "texto": "de",
+      "inicio": 6.107,
+      "fin": 6.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.34,
+      "fin": 6.4
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 6.453,
+      "fin": 7.52
+    },
+    {
+      "texto": "en",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.7,
+      "fin": 7.76
+    },
+    {
+      "texto": "arena",
+      "inicio": 7.813,
+      "fin": 8.08
+    },
+    {
+      "texto": "de",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "videojuegos",
+      "inicio": 8.307,
+      "fin": 8.88
+    },
+    {
+      "texto": "de",
+      "inicio": 8.933,
+      "fin": 9.04
+    },
+    {
+      "texto": "Las",
+      "inicio": 9.06,
+      "fin": 9.12
+    },
+    {
+      "texto": "Vegas,",
+      "inicio": 9.213,
+      "fin": 10.16
+    },
+    {
+      "texto": "el",
+      "inicio": 10.213,
+      "fin": 10.32
+    },
+    {
+      "texto": "irlandés",
+      "inicio": 10.373,
+      "fin": 11.04
+    },
+    {
+      "texto": "Diarmuid",
+      "inicio": 11.12,
+      "fin": 11.68
+    },
+    {
+      "texto": "Early",
+      "inicio": 11.773,
+      "fin": 12.24
+    },
+    {
+      "texto": "ganó",
+      "inicio": 12.28,
+      "fin": 12.48
+    },
+    {
+      "texto": "el",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 12.64,
+      "fin": 13.36
+    },
+    {
+      "texto": "Excel",
+      "inicio": 13.453,
+      "fin": 13.92
+    },
+    {
+      "texto": "World",
+      "inicio": 13.973,
+      "fin": 14.24
+    },
+    {
+      "texto": "Championship.",
+      "inicio": 14.302,
+      "fin": 15.48
+    },
+    {
+      "texto": "Venció",
+      "inicio": 15.7,
+      "fin": 16.16
+    },
+    {
+      "texto": "en",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "la",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "final",
+      "inicio": 16.4,
+      "fin": 16.8
+    },
+    {
+      "texto": "a",
+      "inicio": 16.88,
+      "fin": 16.96
+    },
+    {
+      "texto": "Andrew",
+      "inicio": 17.029,
+      "fin": 17.44
+    },
+    {
+      "texto": "Ngai,",
+      "inicio": 17.547,
+      "fin": 18.24
+    },
+    {
+      "texto": "que",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "llevaba",
+      "inicio": 18.448,
+      "fin": 18.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 18.864,
+      "fin": 19.12
+    },
+    {
+      "texto": "títulos",
+      "inicio": 19.2,
+      "fin": 19.52
+    },
+    {
+      "texto": "seguidos.",
+      "inicio": 19.58,
+      "fin": 20.24
+    },
+    {
+      "texto": "Los",
+      "inicio": 20.42,
+      "fin": 20.96
+    },
+    {
+      "texto": "competidores",
+      "inicio": 21.017,
+      "fin": 21.68
+    },
+    {
+      "texto": "resuelven",
+      "inicio": 21.72,
+      "fin": 22.16
+    },
+    {
+      "texto": "casos",
+      "inicio": 22.227,
+      "fin": 22.56
+    },
+    {
+      "texto": "llenos",
+      "inicio": 22.608,
+      "fin": 22.88
+    },
+    {
+      "texto": "de",
+      "inicio": 22.933,
+      "fin": 23.04
+    },
+    {
+      "texto": "datos",
+      "inicio": 23.093,
+      "fin": 23.36
+    },
+    {
+      "texto": "contra",
+      "inicio": 23.406,
+      "fin": 23.68
+    },
+    {
+      "texto": "el",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "reloj.",
+      "inicio": 23.813,
+      "fin": 24.32
+    },
+    {
+      "texto": "Y,",
+      "inicio": 24.56,
+      "fin": 24.8
+    },
+    {
+      "texto": "como",
+      "inicio": 24.832,
+      "fin": 24.96
+    },
+    {
+      "texto": "en",
+      "inicio": 24.987,
+      "fin": 25.04
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 25.08,
+      "fin": 25.44
+    },
+    {
+      "texto": "análisis,",
+      "inicio": 25.488,
+      "fin": 26.16
+    },
+    {
+      "texto": "una",
+      "inicio": 26.2,
+      "fin": 26.32
+    },
+    {
+      "texto": "de",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "las",
+      "inicio": 26.44,
+      "fin": 26.56
+    },
+    {
+      "texto": "primeras",
+      "inicio": 26.606,
+      "fin": 26.96
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 27.024,
+      "fin": 27.6
+    },
+    {
+      "texto": "siempre",
+      "inicio": 27.64,
+      "fin": 27.92
+    },
+    {
+      "texto": "es",
+      "inicio": 27.973,
+      "fin": 28.08
+    },
+    {
+      "texto": "la",
+      "inicio": 28.107,
+      "fin": 28.16
+    },
+    {
+      "texto": "misma:",
+      "inicio": 28.227,
+      "fin": 28.64
+    },
+    {
+      "texto": "¿cuántos",
+      "inicio": 28.92,
+      "fin": 29.6
+    },
+    {
+      "texto": "datos",
+      "inicio": 29.667,
+      "fin": 30.0
+    },
+    {
+      "texto": "válidos",
+      "inicio": 30.06,
+      "fin": 30.48
+    },
+    {
+      "texto": "tengo?",
+      "inicio": 30.56,
+      "fin": 31.04
+    },
+    {
+      "texto": "Esa",
+      "inicio": 31.48,
+      "fin": 32.0
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 32.062,
+      "fin": 32.56
+    },
+    {
+      "texto": "se",
+      "inicio": 32.613,
+      "fin": 32.72
+    },
+    {
+      "texto": "responde",
+      "inicio": 32.78,
+      "fin": 33.2
+    },
+    {
+      "texto": "con",
+      "inicio": 33.24,
+      "fin": 33.36
+    },
+    {
+      "texto": "la",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "función",
+      "inicio": 33.5,
+      "fin": 33.92
+    },
+    {
+      "texto": "de",
+      "inicio": 33.947,
+      "fin": 34.0
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 34.06,
+      "fin": 34.4
+    }
+  ]
+}

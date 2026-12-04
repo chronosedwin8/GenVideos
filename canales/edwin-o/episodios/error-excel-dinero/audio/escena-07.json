@@ -1,0 +1,301 @@
+{
+  "num": "07",
+  "titulo": "Caso 2: la división equivocada",
+  "texto": "Segundo caso, el más famoso. Dos mil doce. JPMorgan Chase reporta pérdidas de unos seis mil doscientos millones de dólares por las operaciones de un operador apodado la ballena de Londres. Las causas fueron muchas. Pero el informe interno del banco encontró un error en la hoja de cálculo que medía el riesgo.",
+  "texto_tts": "Segundo caso, el más famoso. {noticiero}Dos mil doce. JPMorgan Chase reporta pérdidas de unos seis mil doscientos millones de dólares por las operaciones de un operador apodado la ballena de Londres.{/noticiero} Las causas fueron muchas. Pero el informe interno del banco encontró un error en la hoja de cálculo que medía el riesgo.",
+  "modelo": "eleven_v3",
+  "duracion": 22.1,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "caso,",
+      "inicio": 0.48,
+      "fin": 1.44
+    },
+    {
+      "texto": "el",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "más",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "famoso.",
+      "inicio": 1.74,
+      "fin": 2.48
+    },
+    {
+      "texto": "Dos",
+      "inicio": 2.73,
+      "fin": 2.89,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.95,
+      "fin": 3.13,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "doce.",
+      "inicio": 3.21,
+      "fin": 4.25,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "JPMorgan",
+      "inicio": 4.45,
+      "fin": 5.13,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Chase",
+      "inicio": 5.21,
+      "fin": 5.61,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "reporta",
+      "inicio": 5.69,
+      "fin": 6.171,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "pérdidas",
+      "inicio": 6.25,
+      "fin": 6.73,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 6.757,
+      "fin": 6.81,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "unos",
+      "inicio": 6.874,
+      "fin": 7.13,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "seis",
+      "inicio": 7.162,
+      "fin": 7.29,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.33,
+      "fin": 7.45,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 7.51,
+      "fin": 8.01,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "millones",
+      "inicio": 8.054,
+      "fin": 8.41,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 8.437,
+      "fin": 8.49,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "dólares",
+      "inicio": 8.543,
+      "fin": 9.05,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "por",
+      "inicio": 9.15,
+      "fin": 9.45,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "las",
+      "inicio": 9.49,
+      "fin": 9.61,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "operaciones",
+      "inicio": 9.658,
+      "fin": 10.25,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.277,
+      "fin": 10.33,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "un",
+      "inicio": 10.383,
+      "fin": 10.49,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "operador",
+      "inicio": 10.538,
+      "fin": 10.97,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "apodado",
+      "inicio": 11.023,
+      "fin": 11.53,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "la",
+      "inicio": 11.663,
+      "fin": 11.93,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "ballena",
+      "inicio": 11.978,
+      "fin": 12.33,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 12.383,
+      "fin": 12.49,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Londres.",
+      "inicio": 12.538,
+      "fin": 13.05,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Las",
+      "inicio": 13.3,
+      "fin": 13.46
+    },
+    {
+      "texto": "causas",
+      "inicio": 13.524,
+      "fin": 13.94
+    },
+    {
+      "texto": "fueron",
+      "inicio": 13.986,
+      "fin": 14.26
+    },
+    {
+      "texto": "muchas.",
+      "inicio": 14.374,
+      "fin": 15.14
+    },
+    {
+      "texto": "Pero",
+      "inicio": 15.332,
+      "fin": 16.1
+    },
+    {
+      "texto": "el",
+      "inicio": 16.127,
+      "fin": 16.18
+    },
+    {
+      "texto": "informe",
+      "inicio": 16.237,
+      "fin": 16.78
+    },
+    {
+      "texto": "interno",
+      "inicio": 16.813,
+      "fin": 17.06
+    },
+    {
+      "texto": "del",
+      "inicio": 17.1,
+      "fin": 17.22
+    },
+    {
+      "texto": "banco",
+      "inicio": 17.313,
+      "fin": 17.78
+    },
+    {
+      "texto": "encontró",
+      "inicio": 17.87,
+      "fin": 18.58
+    },
+    {
+      "texto": "un",
+      "inicio": 18.633,
+      "fin": 18.74
+    },
+    {
+      "texto": "error",
+      "inicio": 18.807,
+      "fin": 19.14
+    },
+    {
+      "texto": "en",
+      "inicio": 19.22,
+      "fin": 19.38
+    },
+    {
+      "texto": "la",
+      "inicio": 19.407,
+      "fin": 19.46
+    },
+    {
+      "texto": "hoja",
+      "inicio": 19.513,
+      "fin": 19.78
+    },
+    {
+      "texto": "de",
+      "inicio": 19.807,
+      "fin": 19.86
+    },
+    {
+      "texto": "cálculo",
+      "inicio": 19.94,
+      "fin": 20.66
+    },
+    {
+      "texto": "que",
+      "inicio": 20.74,
+      "fin": 20.98
+    },
+    {
+      "texto": "medía",
+      "inicio": 21.06,
+      "fin": 21.38
+    },
+    {
+      "texto": "el",
+      "inicio": 21.407,
+      "fin": 21.46
+    },
+    {
+      "texto": "riesgo.",
+      "inicio": 21.524,
+      "fin": 22.1
+    }
+  ]
+}

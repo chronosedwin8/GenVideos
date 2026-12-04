@@ -1,0 +1,450 @@
+{
+  "num": "12",
+  "titulo": "Tres errores que dañan tu total",
+  "texto": "Ahora, los tres errores que hacen que tu total salga mal. Uno: números guardados como texto. Si un número quedó como texto, por ejemplo porque lo pegaste de otro sistema, suma lo ignora sin avisar. Mira: el total da sesenta y cinco en vez de ochenta. La pista es un triangulito verde en la esquina de la celda. Dos: si una sola celda del rango tiene un error, el total también se vuelve error. Y tres: agregas filas nuevas debajo, pero la fórmula sigue sumando el rango viejo.",
+  "texto_tts": "Ahora, los tres errores que hacen que tu total salga mal. Uno: números guardados como texto. Si un número quedó como texto, por ejemplo porque lo pegaste de otro sistema, suma lo ignora sin avisar. Mira: el total da sesenta y cinco en vez de ochenta. La pista es un triangulito verde en la esquina de la celda. Dos: si una sola celda del rango tiene un error, el total también se vuelve error. Y tres: agregas filas nuevas debajo, pero la fórmula sigue sumando el rango viejo.",
+  "modelo": "eleven_v3",
+  "duracion": 39.84,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.8
+    },
+    {
+      "texto": "los",
+      "inicio": 0.84,
+      "fin": 0.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.024,
+      "fin": 1.28
+    },
+    {
+      "texto": "errores",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "que",
+      "inicio": 2.12,
+      "fin": 2.72
+    },
+    {
+      "texto": "hacen",
+      "inicio": 2.76,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 2.98,
+      "fin": 3.04
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "total",
+      "inicio": 3.373,
+      "fin": 3.84
+    },
+    {
+      "texto": "salga",
+      "inicio": 3.96,
+      "fin": 4.4
+    },
+    {
+      "texto": "mal.",
+      "inicio": 4.5,
+      "fin": 4.96
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 5.28,
+      "fin": 7.44
+    },
+    {
+      "texto": "números",
+      "inicio": 7.49,
+      "fin": 7.84
+    },
+    {
+      "texto": "guardados",
+      "inicio": 7.893,
+      "fin": 8.32
+    },
+    {
+      "texto": "como",
+      "inicio": 8.368,
+      "fin": 8.56
+    },
+    {
+      "texto": "texto.",
+      "inicio": 8.653,
+      "fin": 9.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 9.68,
+      "fin": 10.48
+    },
+    {
+      "texto": "un",
+      "inicio": 10.533,
+      "fin": 10.64
+    },
+    {
+      "texto": "número",
+      "inicio": 10.697,
+      "fin": 11.04
+    },
+    {
+      "texto": "quedó",
+      "inicio": 11.088,
+      "fin": 11.36
+    },
+    {
+      "texto": "como",
+      "inicio": 11.408,
+      "fin": 11.6
+    },
+    {
+      "texto": "texto,",
+      "inicio": 11.667,
+      "fin": 12.08
+    },
+    {
+      "texto": "por",
+      "inicio": 12.1,
+      "fin": 12.16
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 12.2,
+      "fin": 12.48
+    },
+    {
+      "texto": "porque",
+      "inicio": 12.526,
+      "fin": 12.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "pegaste",
+      "inicio": 12.94,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "otro",
+      "inicio": 13.488,
+      "fin": 13.68
+    },
+    {
+      "texto": "sistema,",
+      "inicio": 13.74,
+      "fin": 14.72
+    },
+    {
+      "texto": "suma",
+      "inicio": 14.784,
+      "fin": 15.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.093,
+      "fin": 15.2
+    },
+    {
+      "texto": "ignora",
+      "inicio": 15.26,
+      "fin": 15.6
+    },
+    {
+      "texto": "sin",
+      "inicio": 15.66,
+      "fin": 15.84
+    },
+    {
+      "texto": "avisar.",
+      "inicio": 15.904,
+      "fin": 16.4
+    },
+    {
+      "texto": "Mira:",
+      "inicio": 16.76,
+      "fin": 17.84
+    },
+    {
+      "texto": "el",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "total",
+      "inicio": 17.987,
+      "fin": 18.32
+    },
+    {
+      "texto": "da",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 18.54,
+      "fin": 18.96
+    },
+    {
+      "texto": "y",
+      "inicio": 19.0,
+      "fin": 19.04
+    },
+    {
+      "texto": "cinco",
+      "inicio": 19.107,
+      "fin": 19.44
+    },
+    {
+      "texto": "en",
+      "inicio": 19.547,
+      "fin": 19.76
+    },
+    {
+      "texto": "vez",
+      "inicio": 19.82,
+      "fin": 20.0
+    },
+    {
+      "texto": "de",
+      "inicio": 20.027,
+      "fin": 20.08
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 20.12,
+      "fin": 21.08
+    },
+    {
+      "texto": "La",
+      "inicio": 21.227,
+      "fin": 21.52
+    },
+    {
+      "texto": "pista",
+      "inicio": 21.6,
+      "fin": 22.0
+    },
+    {
+      "texto": "es",
+      "inicio": 22.08,
+      "fin": 22.24
+    },
+    {
+      "texto": "un",
+      "inicio": 22.293,
+      "fin": 22.4
+    },
+    {
+      "texto": "triangulito",
+      "inicio": 22.446,
+      "fin": 23.04
+    },
+    {
+      "texto": "verde",
+      "inicio": 23.107,
+      "fin": 23.44
+    },
+    {
+      "texto": "en",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "texto": "la",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "esquina",
+      "inicio": 23.84,
+      "fin": 24.24
+    },
+    {
+      "texto": "de",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "la",
+      "inicio": 24.373,
+      "fin": 24.48
+    },
+    {
+      "texto": "celda.",
+      "inicio": 24.52,
+      "fin": 24.96
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 25.34,
+      "fin": 26.64
+    },
+    {
+      "texto": "si",
+      "inicio": 26.96,
+      "fin": 27.6
+    },
+    {
+      "texto": "una",
+      "inicio": 27.64,
+      "fin": 27.76
+    },
+    {
+      "texto": "sola",
+      "inicio": 27.84,
+      "fin": 28.16
+    },
+    {
+      "texto": "celda",
+      "inicio": 28.2,
+      "fin": 28.48
+    },
+    {
+      "texto": "del",
+      "inicio": 28.52,
+      "fin": 28.64
+    },
+    {
+      "texto": "rango",
+      "inicio": 28.72,
+      "fin": 29.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 29.08,
+      "fin": 29.28
+    },
+    {
+      "texto": "un",
+      "inicio": 29.333,
+      "fin": 29.44
+    },
+    {
+      "texto": "error,",
+      "inicio": 29.493,
+      "fin": 30.32
+    },
+    {
+      "texto": "el",
+      "inicio": 30.373,
+      "fin": 30.48
+    },
+    {
+      "texto": "total",
+      "inicio": 30.56,
+      "fin": 30.96
+    },
+    {
+      "texto": "también",
+      "inicio": 31.03,
+      "fin": 31.52
+    },
+    {
+      "texto": "se",
+      "inicio": 31.573,
+      "fin": 31.68
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 31.76,
+      "fin": 32.0
+    },
+    {
+      "texto": "error.",
+      "inicio": 32.08,
+      "fin": 32.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.16,
+      "fin": 33.76
+    },
+    {
+      "texto": "tres:",
+      "inicio": 33.856,
+      "fin": 34.32
+    },
+    {
+      "texto": "agregas",
+      "inicio": 34.493,
+      "fin": 35.44
+    },
+    {
+      "texto": "filas",
+      "inicio": 35.5,
+      "fin": 35.76
+    },
+    {
+      "texto": "nuevas",
+      "inicio": 35.806,
+      "fin": 36.08
+    },
+    {
+      "texto": "debajo,",
+      "inicio": 36.14,
+      "fin": 37.04
+    },
+    {
+      "texto": "pero",
+      "inicio": 37.072,
+      "fin": 37.2
+    },
+    {
+      "texto": "la",
+      "inicio": 37.253,
+      "fin": 37.36
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 37.4,
+      "fin": 37.84
+    },
+    {
+      "texto": "sigue",
+      "inicio": 37.893,
+      "fin": 38.16
+    },
+    {
+      "texto": "sumando",
+      "inicio": 38.24,
+      "fin": 38.8
+    },
+    {
+      "texto": "el",
+      "inicio": 38.88,
+      "fin": 39.04
+    },
+    {
+      "texto": "rango",
+      "inicio": 39.12,
+      "fin": 39.44
+    },
+    {
+      "texto": "viejo.",
+      "inicio": 39.5,
+      "fin": 39.84
+    }
+  ]
+}

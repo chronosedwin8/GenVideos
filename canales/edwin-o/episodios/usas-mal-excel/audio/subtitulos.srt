@@ -1,0 +1,907 @@
+1
+00:00:00,056 --> 00:00:02,640
+Puedes llevar años usando Excel, saber buscar
+
+2
+00:00:02,700 --> 00:00:05,440
+equis, tablas dinámicas y atajos, y aun
+
+3
+00:00:05,520 --> 00:00:07,040
+así estar usándolo mal.
+
+4
+00:00:07,227 --> 00:00:09,680
+No por las fórmulas, sino por cómo
+
+5
+00:00:09,730 --> 00:00:10,880
+organizas los datos.
+
+6
+00:00:11,080 --> 00:00:14,000
+Hoy te muestro cinco errores que casi
+
+7
+00:00:14,080 --> 00:00:16,800
+todos cometemos, y cuánto trabajo
+
+8
+00:00:16,960 --> 00:00:18,000
+cuestan de verdad.
+
+9
+00:00:18,580 --> 00:00:20,160
+¡Bienvenidos, amigos del canal!
+
+10
+00:00:20,360 --> 00:00:23,200
+Vamos en busca del poder tecnológico.
+
+11
+00:00:23,360 --> 00:00:26,000
+Esto es Excel sin filtros.
+
+12
+00:00:26,080 --> 00:00:28,000
+Y quédate hasta el final, porque el
+
+13
+00:00:28,053 --> 00:00:30,560
+quinto error no tiene nada que ver
+
+14
+00:00:30,600 --> 00:00:33,520
+con fórmulas, y seguramente lo estás
+
+15
+00:00:33,573 --> 00:00:35,680
+cometiendo hoy mismo.
+
+16
+00:00:36,080 --> 00:00:38,160
+Excel cumplió cuarenta años en dos mil
+
+17
+00:00:38,213 --> 00:00:39,040
+veinticinco.
+
+18
+00:00:39,200 --> 00:00:41,840
+Nació en mil novecientos ochenta y cinco,
+
+19
+00:00:41,920 --> 00:00:43,480
+para el Macintosh.
+
+20
+00:00:43,660 --> 00:00:45,920
+Y en cuarenta años cambió casi
+
+21
+00:00:46,000 --> 00:00:47,040
+todo:
+
+22
+00:00:47,088 --> 00:00:48,960
+llegaron las tablas, las fórmulas
+
+23
+00:00:49,000 --> 00:00:51,920
+dinámicas, Power Query, Python
+
+24
+00:00:52,040 --> 00:00:53,840
+y la inteligencia artificial.
+
+25
+00:00:54,016 --> 00:00:56,480
+Pero hay algo que no cambió:
+
+26
+00:00:56,507 --> 00:00:58,400
+la mayoría de los archivos se siguen
+
+27
+00:00:58,460 --> 00:01:00,640
+organizando como si fueran una hoja de
+
+28
+00:01:00,707 --> 00:01:01,280
+papel.
+
+29
+00:01:01,680 --> 00:01:03,840
+Y en dos mil veintisiete eso importa
+
+30
+00:01:03,920 --> 00:01:06,480
+más que nunca, porque las herramientas
+
+31
+00:01:06,549 --> 00:01:09,520
+modernas, incluida la inteligencia artificial,
+
+32
+00:01:09,577 --> 00:01:12,320
+trabajan mucho mejor con datos ordenados.
+
+33
+00:01:12,560 --> 00:01:15,200
+Un archivo desordenado no solo te hace
+
+34
+00:01:15,257 --> 00:01:16,320
+perder tiempo a ti.
+
+35
+00:01:16,440 --> 00:01:18,560
+También confunde a la IA que le
+
+36
+00:01:18,600 --> 00:01:19,440
+pidas ayuda.
+
+37
+00:01:19,840 --> 00:01:20,880
+El experimento:
+
+38
+00:01:21,060 --> 00:01:23,680
+armé dos libros con exactamente las
+
+39
+00:01:23,744 --> 00:01:25,440
+mismas ventas de un trimestre.
+
+40
+00:01:25,787 --> 00:01:28,640
+El libro A, organizado como lo hace
+
+41
+00:01:28,688 --> 00:01:29,520
+mucha gente.
+
+42
+00:01:29,707 --> 00:01:32,240
+El libro B, organizado bien.
+
+43
+00:01:32,600 --> 00:01:33,920
+Y a los dos les hice la
+
+44
+00:01:33,973 --> 00:01:35,440
+misma pregunta del jefe:
+
+45
+00:01:35,690 --> 00:01:37,770
+¿Cuánto vendió Ana en el trimestre, y
+
+46
+00:01:37,850 --> 00:01:39,050
+cuánto en cada mes?
+
+47
+00:01:39,183 --> 00:01:40,730
+Lo necesito ya.
+
+48
+00:01:41,130 --> 00:01:41,930
+Error uno:
+
+49
+00:01:42,130 --> 00:01:43,610
+una hoja por mes.
+
+50
+00:01:43,850 --> 00:01:45,850
+Parece ordenado, ¿verdad?
+
+51
+00:01:45,978 --> 00:01:47,450
+Pero mira lo que pasa.
+
+52
+00:01:47,642 --> 00:01:50,170
+Para sumar todo el trimestre, la
+
+53
+00:01:50,230 --> 00:01:52,970
+función suma acepta varias hojas a la
+
+54
+00:01:53,050 --> 00:01:53,370
+vez.
+
+55
+00:01:53,578 --> 00:01:56,090
+Pero si intento sumar solo lo de
+
+56
+00:01:56,190 --> 00:01:58,490
+Ana con sumar punto si a través
+
+57
+00:01:58,517 --> 00:02:01,050
+de las tres hojas, Excel responde con
+
+58
+00:02:01,103 --> 00:02:02,010
+un error de valor.
+
+59
+00:02:02,370 --> 00:02:05,050
+Esa función no trabaja con varias
+
+60
+00:02:05,103 --> 00:02:05,610
+hojas.
+
+61
+00:02:06,010 --> 00:02:08,730
+La salida es escribir tres sumar punto
+
+62
+00:02:08,837 --> 00:02:11,610
+si, uno por hoja, y sumarlos.
+
+63
+00:02:11,834 --> 00:02:13,850
+Funciona:
+
+64
+00:02:13,910 --> 00:02:15,530
+mil seiscientos cincuenta.
+
+65
+00:02:15,738 --> 00:02:18,570
+Pero imagina hacer eso con doce
+
+66
+00:02:18,623 --> 00:02:19,050
+meses.
+
+67
+00:02:19,450 --> 00:02:20,970
+O con tres años.
+
+68
+00:02:21,570 --> 00:02:24,250
+Cada pregunta nueva del jefe es una
+
+69
+00:02:24,290 --> 00:02:25,850
+fórmula larguísima.
+
+70
+00:02:26,250 --> 00:02:28,570
+En el libro B, todos los meses
+
+71
+00:02:28,677 --> 00:02:31,210
+están en una sola tabla, con una
+
+72
+00:02:31,270 --> 00:02:32,810
+columna que dice el mes.
+
+73
+00:02:32,990 --> 00:02:34,490
+Una sola fórmula:
+
+74
+00:02:34,550 --> 00:02:36,730
+mil seiscientos cincuenta.
+
+75
+00:02:37,050 --> 00:02:39,290
+Y para la segunda pregunta, la función
+
+76
+00:02:39,357 --> 00:02:41,770
+pivotar por arma en un segundo la
+
+77
+00:02:41,837 --> 00:02:44,330
+tabla de cada vendedor por mes:
+
+78
+00:02:44,410 --> 00:02:47,130
+Ana, setecientos en enero, trescientos cincuenta en
+
+79
+00:02:47,183 --> 00:02:49,850
+febrero y seiscientos en marzo.
+
+80
+00:02:49,930 --> 00:02:52,570
+Dos fórmulas, y el jefe tiene su
+
+81
+00:02:52,634 --> 00:02:53,210
+respuesta.
+
+82
+00:02:53,610 --> 00:02:54,490
+Error dos:
+
+83
+00:02:54,588 --> 00:02:57,370
+trabajar con rangos sueltos en lugar de
+
+84
+00:02:57,450 --> 00:02:58,090
+tablas.
+
+85
+00:02:58,290 --> 00:03:01,130
+Con un rango, cada fila nueva queda
+
+86
+00:03:01,170 --> 00:03:02,890
+por fuera de tus fórmulas, de tus
+
+87
+00:03:02,943 --> 00:03:05,850
+gráficos y de tus tablas dinámicas, hasta
+
+88
+00:03:05,890 --> 00:03:07,850
+que alguien se acuerde de ampliarlos.
+
+89
+00:03:08,070 --> 00:03:10,970
+Con control T conviertes los datos en
+
+90
+00:03:11,030 --> 00:03:13,290
+una tabla, y todo crece solo.
+
+91
+00:03:13,461 --> 00:03:15,690
+Además, las fórmulas se leen
+
+92
+00:03:15,757 --> 00:03:16,810
+mejor:
+
+93
+00:03:16,890 --> 00:03:19,370
+ventas, columna monto, en lugar
+
+94
+00:03:19,557 --> 00:03:22,090
+de B dos dos puntos B
+
+95
+00:03:22,190 --> 00:03:22,970
+mil.
+
+96
+00:03:23,210 --> 00:03:25,530
+Y la tabla trae regalos:
+
+97
+00:03:25,570 --> 00:03:28,250
+los filtros ya vienen puestos, el formato
+
+98
+00:03:28,303 --> 00:03:30,970
+se aplica solo a cada fila nueva,
+
+99
+00:03:31,010 --> 00:03:32,410
+y en la pestaña de diseño de
+
+100
+00:03:32,490 --> 00:03:35,370
+tabla activas una fila de totales con
+
+101
+00:03:35,430 --> 00:03:36,570
+una sola casilla.
+
+102
+00:03:36,970 --> 00:03:37,930
+Error tres:
+
+103
+00:03:38,090 --> 00:03:40,410
+meter subtotales y filas
+
+104
+00:03:40,490 --> 00:03:42,730
+vacías en medio de los datos.
+
+105
+00:03:42,997 --> 00:03:44,810
+Se ve bonito para imprimir.
+
+106
+00:03:44,954 --> 00:03:47,210
+Pero si después alguien suma la columna
+
+107
+00:03:47,272 --> 00:03:49,930
+completa, suma también los subtotales,
+
+108
+00:03:50,130 --> 00:03:52,010
+y el total queda duplicado.
+
+109
+00:03:52,370 --> 00:03:54,810
+Y las filas vacías hacen que los
+
+110
+00:03:54,874 --> 00:03:57,690
+filtros, el orden y las tablas dinámicas
+
+111
+00:03:57,850 --> 00:03:59,450
+se detengan a mitad de camino.
+
+112
+00:03:59,850 --> 00:04:01,290
+La regla es simple:
+
+113
+00:04:01,350 --> 00:04:03,130
+una fila, un registro.
+
+114
+00:04:03,410 --> 00:04:06,170
+Nada de subtotales, títulos ni filas
+
+115
+00:04:06,250 --> 00:04:07,930
+vacías dentro de los datos.
+
+116
+00:04:08,050 --> 00:04:10,810
+Los resúmenes van aparte, en otra
+
+117
+00:04:10,890 --> 00:04:13,290
+hoja, con una tabla dinámica o con
+
+118
+00:04:13,370 --> 00:04:14,170
+fórmulas.
+
+119
+00:04:14,310 --> 00:04:16,410
+Los datos son una cosa, y el
+
+120
+00:04:16,479 --> 00:04:17,930
+informe es otra.
+
+121
+00:04:18,330 --> 00:04:20,730
+Error cuatro, de los más comunes:
+
+122
+00:04:20,922 --> 00:04:23,290
+usar colores como datos.
+
+123
+00:04:23,350 --> 00:04:25,770
+Las facturas pagadas, en amarillo.
+
+124
+00:04:25,910 --> 00:04:28,090
+Las vencidas, en rojo.
+
+125
+00:04:28,277 --> 00:04:29,850
+Se ve clarísimo.
+
+126
+00:04:29,914 --> 00:04:32,170
+Pero ahora pregúntale a Excel cuánto está
+
+127
+00:04:32,230 --> 00:04:32,730
+pagado.
+
+128
+00:04:32,997 --> 00:04:35,050
+No existe una función de Excel que
+
+129
+00:04:35,110 --> 00:04:36,010
+sume por color.
+
+130
+00:04:36,370 --> 00:04:39,050
+Puedes filtrar por color, pero no puedes
+
+131
+00:04:39,112 --> 00:04:41,530
+calcular con él, y la IA tampoco
+
+132
+00:04:41,583 --> 00:04:42,730
+lo ve fácilmente.
+
+133
+00:04:43,130 --> 00:04:43,930
+La solución:
+
+134
+00:04:44,037 --> 00:04:45,530
+el dato va en una columna.
+
+135
+00:04:45,810 --> 00:04:48,730
+Una columna estado que diga pagada
+
+136
+00:04:48,850 --> 00:04:49,610
+o vencida.
+
+137
+00:04:49,750 --> 00:04:52,410
+Con eso, sumar punto si te da
+
+138
+00:04:52,437 --> 00:04:54,170
+el total en segundos.
+
+139
+00:04:54,570 --> 00:04:56,050
+¿Y los colores?
+
+140
+00:04:56,140 --> 00:04:58,410
+Que los ponga el formato condicional según
+
+141
+00:04:58,470 --> 00:04:59,570
+esa columna.
+
+142
+00:04:59,690 --> 00:05:02,330
+Así tienes el color y el dato.
+
+143
+00:05:02,730 --> 00:05:04,330
+Y el error cinco, el que te
+
+144
+00:05:04,378 --> 00:05:05,770
+prometí:
+
+145
+00:05:05,830 --> 00:05:08,250
+guardar copias con nombres como informe
+
+146
+00:05:08,330 --> 00:05:10,890
+final, informe final dos, e
+
+147
+00:05:10,947 --> 00:05:12,410
+informe final ahora sí.
+
+148
+00:05:12,757 --> 00:05:15,290
+Al mes nadie sabe cuál es el
+
+149
+00:05:15,343 --> 00:05:18,010
+bueno, y alguien termina corrigiendo la versión
+
+150
+00:05:18,050 --> 00:05:18,730
+equivocada.
+
+151
+00:05:19,077 --> 00:05:21,130
+Si guardas en OneDrive o
+
+152
+00:05:21,195 --> 00:05:23,770
+SharePoint, Excel guarda el historial de versiones
+
+153
+00:05:23,850 --> 00:05:24,610
+solo.
+
+154
+00:05:24,757 --> 00:05:27,290
+En archivo, información, historial de
+
+155
+00:05:27,350 --> 00:05:29,930
+versiones, puedes ver y recuperar
+
+156
+00:05:29,978 --> 00:05:31,450
+cualquier versión anterior.
+
+157
+00:05:31,850 --> 00:05:33,850
+Un bonus, por si ya tienes un
+
+158
+00:05:33,917 --> 00:05:36,410
+libro con una hoja por mes y
+
+159
+00:05:36,463 --> 00:05:37,850
+no quieres rehacerlo a mano.
+
+160
+00:05:38,037 --> 00:05:40,890
+La función apilar v junta
+
+161
+00:05:40,930 --> 00:05:43,770
+los datos de varias hojas, uno debajo
+
+162
+00:05:43,810 --> 00:05:45,690
+del otro, en una sola lista.
+
+163
+00:05:45,890 --> 00:05:48,810
+Con eso, filtrar y sumar te da
+
+164
+00:05:48,858 --> 00:05:51,450
+otra vez los mil seiscientos cincuenta de
+
+165
+00:05:51,510 --> 00:05:51,770
+Ana.
+
+166
+00:05:51,957 --> 00:05:53,770
+Es un puente útil.
+
+167
+00:05:53,850 --> 00:05:56,650
+Pero la solución de fondo sigue siendo
+
+168
+00:05:56,770 --> 00:05:59,370
+una sola tabla, porque cada mes
+
+169
+00:05:59,450 --> 00:06:01,690
+nuevo te obliga a tocar la fórmula.
+
+170
+00:06:02,090 --> 00:06:03,690
+El resultado del experimento.
+
+171
+00:06:03,903 --> 00:06:06,570
+En el libro A, la fórmula natural
+
+172
+00:06:06,650 --> 00:06:09,610
+dio error, la alternativa necesitó
+
+173
+00:06:09,650 --> 00:06:12,410
+una fórmula por mes, los subtotales
+
+174
+00:06:12,479 --> 00:06:14,970
+duplicaron el total y los colores no
+
+175
+00:06:15,023 --> 00:06:16,090
+se podían sumar.
+
+176
+00:06:16,463 --> 00:06:19,130
+En el libro B, dos fórmulas
+
+177
+00:06:19,180 --> 00:06:21,690
+respondieron las dos preguntas del jefe, y
+
+178
+00:06:21,743 --> 00:06:24,330
+la próxima fila que llegue entra sola.
+
+179
+00:06:24,630 --> 00:06:26,330
+Misma información.
+
+180
+00:06:26,554 --> 00:06:28,490
+Muchísimo menos trabajo.
+
+181
+00:06:28,890 --> 00:06:30,730
+Cuando una empresa me pide ayuda con
+
+182
+00:06:30,783 --> 00:06:32,650
+un archivo lento o lleno de
+
+183
+00:06:32,720 --> 00:06:35,370
+errores, casi nunca el problema son las
+
+184
+00:06:35,410 --> 00:06:36,250
+fórmulas.
+
+185
+00:06:36,543 --> 00:06:38,250
+Es la estructura.
+
+186
+00:06:38,399 --> 00:06:41,210
+Cuando ordenamos los datos, la
+
+187
+00:06:41,270 --> 00:06:43,210
+mitad de las fórmulas sobran.
+
+188
+00:06:43,610 --> 00:06:44,490
+El veredicto:
+
+189
+00:06:44,623 --> 00:06:47,050
+lo que sigue valiendo, y vale más
+
+190
+00:06:47,110 --> 00:06:50,010
+que cualquier fórmula, es organizar bien los
+
+191
+00:06:50,090 --> 00:06:50,570
+datos.
+
+192
+00:06:50,830 --> 00:06:53,690
+Una sola tabla, creada con control
+
+193
+00:06:53,850 --> 00:06:56,730
+T, una fila por registro, los
+
+194
+00:06:56,783 --> 00:06:59,050
+datos en columnas y no en colores,
+
+195
+00:06:59,330 --> 00:07:01,290
+y un solo archivo con historial.
+
+196
+00:07:01,850 --> 00:07:04,090
+Y lo que deberías dejar de hacer:
+
+197
+00:07:04,250 --> 00:07:06,330
+diseñar tus datos para que se vean
+
+198
+00:07:06,390 --> 00:07:07,610
+bonitos impresos.
+
+199
+00:07:07,754 --> 00:07:10,090
+Para eso están los informes.
+
+200
+00:07:10,490 --> 00:07:11,610
+Y te dejo un reto.
+
+201
+00:07:12,063 --> 00:07:14,650
+Abre el archivo de Excel que más
+
+202
+00:07:14,757 --> 00:07:16,890
+usas en tu trabajo o en tus
+
+203
+00:07:16,957 --> 00:07:19,770
+estudios, y cuenta cuántos de
+
+204
+00:07:19,837 --> 00:07:21,370
+estos cinco errores tiene.
+
+205
+00:07:21,770 --> 00:07:23,770
+Si tiene cero,
+
+206
+00:07:23,810 --> 00:07:24,890
+felicitaciones.
+
+207
+00:07:25,157 --> 00:07:27,930
+Si tiene tres o más, ya sabes
+
+208
+00:07:27,970 --> 00:07:29,450
+por dónde empezar esta semana.
+
+209
+00:07:29,850 --> 00:07:31,370
+Confiesa en los comentarios:
+
+210
+00:07:31,690 --> 00:07:34,490
+¿cuántos archivos que dicen final
+
+211
+00:07:34,604 --> 00:07:37,210
+tienes en tu computador ahora mismo?
+
+212
+00:07:37,730 --> 00:07:40,010
+Y ¿cuál de los cinco errores te
+
+213
+00:07:40,090 --> 00:07:41,610
+cuesta más dejar?
+
+214
+00:07:42,010 --> 00:07:43,930
+En el canal tienes videos que explican
+
+215
+00:07:43,970 --> 00:07:46,490
+las tablas, pivotar por y el formato
+
+216
+00:07:46,538 --> 00:07:49,370
+condicional con mayor profundidad, con pantallas
+
+217
+00:07:49,423 --> 00:07:50,410
+reales de Excel.
+
+218
+00:07:50,810 --> 00:07:53,370
+Y pásate por la tienda, en edwin
+
+219
+00:07:53,430 --> 00:07:56,250
+ortiz punto net, donde encontrarás muchas
+
+220
+00:07:56,290 --> 00:07:58,490
+soluciones hechas con Excel, ya
+
+221
+00:07:58,550 --> 00:08:00,330
+organizadas como debe ser.
+
+222
+00:08:00,730 --> 00:08:02,810
+En el próximo video resolvemos el mismo
+
+223
+00:08:02,863 --> 00:08:05,050
+reto en Excel y en Python, y
+
+224
+00:08:05,103 --> 00:08:07,770
+te digo cuál conviene aprender primero.
+
+225
+00:08:07,830 --> 00:08:09,850
+Suscríbete para no perdértelo.
+
+226
+00:08:09,890 --> 00:08:10,890
+Y recuerda:
+
+227
+00:08:10,943 --> 00:08:13,290
+vamos en busca del poder tecnológico.

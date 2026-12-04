@@ -1,0 +1,33 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (pulsaciones reales).
+Idioma de la interfaz de Excel: 3082 · distribución de teclado (HKL): 0x240a / 0x80a240a
+En este teclado, «;» se escribe con: Mayús+0xbc
+En este teclado, «=» se escribe con: Mayús+0x30
+Alt+; (fila 3 oculta, A1:B6 seleccionado) → selección: $A$1:$B$6 · áreas: 1
+Ctrl+T + Enter → tablas en la hoja: 1
+Ctrl+Mayús+L → filtro activo: True
+Alt+= en B7 + Enter → B7: =SUM(B2:B6) = 640
+Ctrl+N sobre A1:B1 → negrita: True · libros abiertos: 1
+Ctrl+↓ desde B1 → $B$6
+Ctrl+Mayús+↓ desde B1 → selección $B$6
+Ctrl+D (C2:C4) → C3:C4 = 80 200
+Ctrl+J (C2:C4) → C3:C4 = 120 120
+Ctrl+; en D2 + Enter → D2 = 
+Ctrl+Espacio → selección $B:$B
+Mayús+Espacio → selección $3:$3
+Ctrl+E en C2 → selección $A$1:$C$6 · C3 = ''
+Ctrl+Mayús+E en C2 → C2:C6 = ['', '', '', '', '']
+— Variantes (teclado latinoamericano 0x240a) —
+Alt+Mayús+, (= Alt+; en este teclado) → selección $A$1:$A$6 · áreas 1
+Alt+,  → selección $A$1:$A$2,$A$4:$A$6 · áreas 2
+Alt+tecla OEM_1 (posición del ; en EE. UU.) → selección $A$1:$A$6 · áreas 1
+Alt+Mayús+tecla OEM_1 → selección $A$1:$A$6 · áreas 1
+Ctrl+Mayús+, (= Ctrl+; en este teclado) + Enter → C2 = ''
+Ctrl+, + Enter → C2 = '28/11/2026'
+Ctrl+tecla OEM_1 + Enter → C2 = ''
+Ctrl+Mayús+tecla OEM_1 + Enter → C2 = ''
+Ctrl+Mayús+↓ (tecla extendida) desde A1 → selección $A$1:$A$6
+— Pruebas complementarias (mismo equipo, misma fecha) —
+Ctrl+Mayús+E en B2 (ejemplo «Ana María» en B1, nombres en A1:A4) → B2:B4 = Luis · Pedro · Marta (relleno rápido) · Ctrl+E en la misma prueba → no rellena (selecciona la región)   [probar_atajo.py]
+Ctrl+1 → se abre el cuadro «Formato de celdas»
+Resumen: 13 tareas. Igual que en las listas de internet (en inglés): Ctrl+T, Ctrl+Mayús+L, Alt+= (Alt+Mayús+0 en este teclado), Ctrl+1, Ctrl+↓, Ctrl+Mayús+↓, Ctrl+Espacio, Mayús+Espacio (8).
+Distintas en Excel en español / teclado latinoamericano: relleno rápido Ctrl+Mayús+E (no Ctrl+E) · solo visibles Alt+, (no Alt+;) · fecha Ctrl+, (no Ctrl+;) · rellenar abajo Ctrl+J (Ctrl+D rellena a la derecha) · negrita Ctrl+N (no Ctrl+B) (5).

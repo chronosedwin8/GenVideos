@@ -1,0 +1,315 @@
+{
+  "num": "07",
+  "titulo": "Prueba 1: escribir",
+  "texto": "Prueba uno: escribir. Si alguien escribe Nortee, con doble e, Excel lo detiene con un mensaje: el valor no coincide con las restricciones de validación. Lo mismo con una cantidad de cinco mil. Aquí la validación funciona bien, siempre que el estilo del error sea detener. Si eliges advertencia o información, la persona puede aceptar el dato malo con un clic.",
+  "texto_tts": "Prueba uno: escribir. Si alguien escribe Nortee, con doble e, Excel lo detiene con un mensaje: el valor no coincide con las restricciones de validación. Lo mismo con una cantidad de cinco mil. Aquí la validación funciona bien, siempre que el estilo del error sea detener. Si eliges advertencia o información, la persona puede aceptar el dato malo con un clic.",
+  "modelo": "eleven_v3",
+  "duracion": 24.56,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "uno:",
+      "inicio": 0.38,
+      "fin": 0.64
+    },
+    {
+      "texto": "escribir.",
+      "inicio": 0.72,
+      "fin": 1.84
+    },
+    {
+      "texto": "Si",
+      "inicio": 1.973,
+      "fin": 2.24
+    },
+    {
+      "texto": "alguien",
+      "inicio": 2.28,
+      "fin": 2.56
+    },
+    {
+      "texto": "escribe",
+      "inicio": 2.613,
+      "fin": 2.96
+    },
+    {
+      "texto": "Nortee,",
+      "inicio": 3.12,
+      "fin": 4.0
+    },
+    {
+      "texto": "con",
+      "inicio": 4.12,
+      "fin": 4.48
+    },
+    {
+      "texto": "doble",
+      "inicio": 4.533,
+      "fin": 4.8
+    },
+    {
+      "texto": "e,",
+      "inicio": 4.96,
+      "fin": 5.12
+    },
+    {
+      "texto": "Excel",
+      "inicio": 5.267,
+      "fin": 6.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.053,
+      "fin": 6.16
+    },
+    {
+      "texto": "detiene",
+      "inicio": 6.22,
+      "fin": 6.56
+    },
+    {
+      "texto": "con",
+      "inicio": 6.6,
+      "fin": 6.72
+    },
+    {
+      "texto": "un",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "mensaje:",
+      "inicio": 6.87,
+      "fin": 7.44
+    },
+    {
+      "texto": "el",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "texto": "valor",
+      "inicio": 7.747,
+      "fin": 8.08
+    },
+    {
+      "texto": "no",
+      "inicio": 8.16,
+      "fin": 8.32
+    },
+    {
+      "texto": "coincide",
+      "inicio": 8.391,
+      "fin": 8.96
+    },
+    {
+      "texto": "con",
+      "inicio": 9.0,
+      "fin": 9.12
+    },
+    {
+      "texto": "las",
+      "inicio": 9.14,
+      "fin": 9.2
+    },
+    {
+      "texto": "restricciones",
+      "inicio": 9.253,
+      "fin": 9.84
+    },
+    {
+      "texto": "de",
+      "inicio": 9.867,
+      "fin": 9.92
+    },
+    {
+      "texto": "validación.",
+      "inicio": 9.973,
+      "fin": 11.12
+    },
+    {
+      "texto": "Lo",
+      "inicio": 11.307,
+      "fin": 11.68
+    },
+    {
+      "texto": "mismo",
+      "inicio": 11.72,
+      "fin": 11.92
+    },
+    {
+      "texto": "con",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "una",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 12.284,
+      "fin": 12.64
+    },
+    {
+      "texto": "de",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "cinco",
+      "inicio": 12.773,
+      "fin": 13.04
+    },
+    {
+      "texto": "mil.",
+      "inicio": 13.12,
+      "fin": 13.361
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 13.56,
+      "fin": 14.24
+    },
+    {
+      "texto": "la",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "validación",
+      "inicio": 14.373,
+      "fin": 14.96
+    },
+    {
+      "texto": "funciona",
+      "inicio": 15.004,
+      "fin": 15.36
+    },
+    {
+      "texto": "bien,",
+      "inicio": 15.424,
+      "fin": 15.84
+    },
+    {
+      "texto": "siempre",
+      "inicio": 15.91,
+      "fin": 16.4
+    },
+    {
+      "texto": "que",
+      "inicio": 16.42,
+      "fin": 16.48
+    },
+    {
+      "texto": "el",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "estilo",
+      "inicio": 16.617,
+      "fin": 16.96
+    },
+    {
+      "texto": "del",
+      "inicio": 17.0,
+      "fin": 17.12
+    },
+    {
+      "texto": "error",
+      "inicio": 17.173,
+      "fin": 17.44
+    },
+    {
+      "texto": "sea",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "texto": "detener.",
+      "inicio": 17.82,
+      "fin": 18.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.853,
+      "fin": 19.12
+    },
+    {
+      "texto": "eliges",
+      "inicio": 19.168,
+      "fin": 19.6
+    },
+    {
+      "texto": "advertencia",
+      "inicio": 19.657,
+      "fin": 20.4
+    },
+    {
+      "texto": "o",
+      "inicio": 20.48,
+      "fin": 20.56
+    },
+    {
+      "texto": "información,",
+      "inicio": 20.633,
+      "fin": 21.52
+    },
+    {
+      "texto": "la",
+      "inicio": 21.653,
+      "fin": 21.92
+    },
+    {
+      "texto": "persona",
+      "inicio": 21.97,
+      "fin": 22.32
+    },
+    {
+      "texto": "puede",
+      "inicio": 22.347,
+      "fin": 22.48
+    },
+    {
+      "texto": "aceptar",
+      "inicio": 22.533,
+      "fin": 22.96
+    },
+    {
+      "texto": "el",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "dato",
+      "inicio": 23.088,
+      "fin": 23.28
+    },
+    {
+      "texto": "malo",
+      "inicio": 23.36,
+      "fin": 23.8
+    },
+    {
+      "texto": "con",
+      "inicio": 23.85,
+      "fin": 24.0
+    },
+    {
+      "texto": "un",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "clic.",
+      "inicio": 24.176,
+      "fin": 24.56
+    }
+  ]
+}

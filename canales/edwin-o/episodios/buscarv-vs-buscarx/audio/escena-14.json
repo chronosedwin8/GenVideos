@@ -1,0 +1,305 @@
+{
+  "num": "14",
+  "titulo": "Bonus 3: el último precio",
+  "texto": "Y una más, muy útil en inventarios. Si un producto aparece varias veces, por ejemplo el precio del motor en enero, febrero y marzo, buscar uve siempre devuelve el primero: cuatrocientos treinta. Buscar equis, con el último argumento en menos uno, busca de abajo hacia arriba y devuelve el más reciente: cuatrocientos cincuenta. El precio actual, sin ordenar nada.",
+  "texto_tts": "Y una más, muy útil en inventarios. Si un producto aparece varias veces, por ejemplo el precio del motor en enero, febrero y marzo, buscar uve siempre devuelve el primero: cuatrocientos treinta. Buscar equis, con el último argumento en menos uno, busca de abajo hacia arriba y devuelve el más reciente: cuatrocientos cincuenta. El precio actual, sin ordenar nada.",
+  "modelo": "eleven_v3",
+  "duracion": 28.32,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "una",
+      "inicio": 0.12,
+      "fin": 0.24
+    },
+    {
+      "texto": "más,",
+      "inicio": 0.34,
+      "fin": 0.72
+    },
+    {
+      "texto": "muy",
+      "inicio": 0.88,
+      "fin": 1.36
+    },
+    {
+      "texto": "útil",
+      "inicio": 1.44,
+      "fin": 1.68
+    },
+    {
+      "texto": "en",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "inventarios.",
+      "inicio": 1.897,
+      "fin": 2.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.067,
+      "fin": 3.6
+    },
+    {
+      "texto": "un",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "producto",
+      "inicio": 3.813,
+      "fin": 4.24
+    },
+    {
+      "texto": "aparece",
+      "inicio": 4.293,
+      "fin": 4.64
+    },
+    {
+      "texto": "varias",
+      "inicio": 4.697,
+      "fin": 5.04
+    },
+    {
+      "texto": "veces,",
+      "inicio": 5.12,
+      "fin": 6.08
+    },
+    {
+      "texto": "por",
+      "inicio": 6.1,
+      "fin": 6.16
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 6.21,
+      "fin": 6.56
+    },
+    {
+      "texto": "el",
+      "inicio": 6.613,
+      "fin": 6.72
+    },
+    {
+      "texto": "precio",
+      "inicio": 6.766,
+      "fin": 7.04
+    },
+    {
+      "texto": "del",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "motor",
+      "inicio": 7.267,
+      "fin": 7.6
+    },
+    {
+      "texto": "en",
+      "inicio": 7.707,
+      "fin": 7.92
+    },
+    {
+      "texto": "enero,",
+      "inicio": 7.973,
+      "fin": 8.4
+    },
+    {
+      "texto": "febrero",
+      "inicio": 8.453,
+      "fin": 8.88
+    },
+    {
+      "texto": "y",
+      "inicio": 8.92,
+      "fin": 8.96
+    },
+    {
+      "texto": "marzo,",
+      "inicio": 9.04,
+      "fin": 10.16
+    },
+    {
+      "texto": "buscar",
+      "inicio": 10.229,
+      "fin": 10.64
+    },
+    {
+      "texto": "uve",
+      "inicio": 10.68,
+      "fin": 10.96
+    },
+    {
+      "texto": "siempre",
+      "inicio": 11.05,
+      "fin": 11.68
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 11.733,
+      "fin": 12.16
+    },
+    {
+      "texto": "el",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "primero:",
+      "inicio": 12.38,
+      "fin": 13.28
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 13.326,
+      "fin": 13.92
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 13.98,
+      "fin": 14.64
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 14.92,
+      "fin": 15.92
+    },
+    {
+      "texto": "equis,",
+      "inicio": 15.98,
+      "fin": 16.48
+    },
+    {
+      "texto": "con",
+      "inicio": 16.58,
+      "fin": 16.88
+    },
+    {
+      "texto": "el",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "último",
+      "inicio": 17.017,
+      "fin": 17.36
+    },
+    {
+      "texto": "argumento",
+      "inicio": 17.413,
+      "fin": 17.92
+    },
+    {
+      "texto": "en",
+      "inicio": 17.947,
+      "fin": 18.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.053,
+      "fin": 18.32
+    },
+    {
+      "texto": "uno,",
+      "inicio": 18.38,
+      "fin": 18.8
+    },
+    {
+      "texto": "busca",
+      "inicio": 18.933,
+      "fin": 19.6
+    },
+    {
+      "texto": "de",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "abajo",
+      "inicio": 19.733,
+      "fin": 20.08
+    },
+    {
+      "texto": "hacia",
+      "inicio": 20.12,
+      "fin": 20.32
+    },
+    {
+      "texto": "arriba",
+      "inicio": 20.347,
+      "fin": 20.72
+    },
+    {
+      "texto": "y",
+      "inicio": 21.0,
+      "fin": 21.28
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 21.351,
+      "fin": 21.92
+    },
+    {
+      "texto": "el",
+      "inicio": 22.0,
+      "fin": 22.16
+    },
+    {
+      "texto": "más",
+      "inicio": 22.2,
+      "fin": 22.32
+    },
+    {
+      "texto": "reciente:",
+      "inicio": 22.4,
+      "fin": 23.44
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 23.497,
+      "fin": 24.16
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 24.2,
+      "fin": 24.88
+    },
+    {
+      "texto": "El",
+      "inicio": 25.2,
+      "fin": 25.84
+    },
+    {
+      "texto": "precio",
+      "inicio": 25.897,
+      "fin": 26.24
+    },
+    {
+      "texto": "actual,",
+      "inicio": 26.309,
+      "fin": 27.2
+    },
+    {
+      "texto": "sin",
+      "inicio": 27.26,
+      "fin": 27.44
+    },
+    {
+      "texto": "ordenar",
+      "inicio": 27.493,
+      "fin": 27.84
+    },
+    {
+      "texto": "nada.",
+      "inicio": 27.936,
+      "fin": 28.32
+    }
+  ]
+}

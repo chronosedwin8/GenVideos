@@ -1,0 +1,102 @@
+{
+ "titulo": "¿Por qué Excel cambia tus fechas y números? Cómo evitarlo para siempre",
+ "titulos_alternativos": [
+  "Excel convierte mis datos en fechas: solución",
+  "Excel quita los ceros y cambia números largos: por qué y cómo evitarlo"
+ ],
+ "intro": "Escribí doce datos típicos de oficina en Excel en español y Excel cambió diez sin avisar: códigos convertidos en fechas (como el gen SEPT1), ceros a la izquierda eliminados, el dígito 16 de un número largo perdido para siempre y códigos con E convertidos en números. Además, un CSV con fechas mes/día quedó con fechas equivocadas y textos. Te muestro tres soluciones probadas y cómo reparar lo que ya se dañó.",
+ "aprenderas": [
+  "Qué convierte Excel sin avisar",
+  "Formato Texto y apóstrofo",
+  "La opción «Conversión automática de datos» (2023)",
+  "Importar CSV con la configuración regional correcta",
+  "TEXTO, FECHA, DERECHA, IZQUIERDA y EXTRAE para reparar"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: la ciencia contra Excel",
+  "04": "Renombraron genes humanos",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Resultado 1: todo es una fecha",
+  "08": "Resultado 2: los códigos con mes",
+  "09": "Resultado 3: los ceros que desaparecen",
+  "10": "Resultado 4: el dígito que se vuelve cero",
+  "11": "Resultado 5: la letra E",
+  "12": "El caso del archivo CSV",
+  "13": "Lo que pasó",
+  "14": "Solución 1: antes de escribir",
+  "15": "Solución 2: la opción de 2023",
+  "16": "Solución 3: importar bien",
+  "17": "¿Y lo que ya se dañó?",
+  "18": "Resultado",
+  "19": "El aporte de Edwin",
+  "20": "Veredicto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Ziemann, Eren y El-Osta (2016), Genome Biology: errores de nombres de genes por Excel",
+  "Abeysooriya et al. (2021), PLOS Computational Biology",
+  "HGNC renombra genes como SEPT1→SEPTIN1 y MARCH1→MARCHF1 (ago 2020; The Verge)",
+  "Microsoft: control de la conversión automática de datos en Excel (oct 2023)"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#TrucosDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "excel cambia fechas",
+  "excel convierte en fecha",
+  "excel quita ceros a la izquierda",
+  "excel numeros largos",
+  "csv fechas excel",
+  "conversion automatica de datos excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-11 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Excel convirtió mi código en una fecha #shorts",
+   "descripcion": "SEPT1, MAR1, 1-2 y 2E3: lo que Excel cambia sin avisar. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel cambia fechas",
+    "excel convierte en fecha",
+    "excel quita ceros a la izquierda",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-12 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Excel borra el último dígito de tu número #shorts",
+   "descripcion": "15 dígitos de precisión: si no se suma, es texto. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel cambia fechas",
+    "excel convierte en fecha",
+    "excel quita ceros a la izquierda",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-15 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

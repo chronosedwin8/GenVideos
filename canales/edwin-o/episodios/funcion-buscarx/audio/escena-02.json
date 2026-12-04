@@ -1,0 +1,400 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Bienvenidos, amigos del canal! Vamos en busca del poder tecnológico. Este es el octavo video de la serie de funciones esenciales de Excel, y hoy llega la reina de las búsquedas. Si alguna vez sufriste con buscar uve, con el número de columna o con que no podía buscar hacia la izquierda, este video es para ti. Quédate hasta el final, porque te voy a mostrar cómo armar una tabla de descuentos por cantidad con una sola fórmula.",
+  "texto_tts": "[excited] ¡Bienvenidos, amigos del canal! Vamos en busca del poder tecnológico. Este es el octavo video de la serie de funciones esenciales de Excel, y hoy llega la reina de las búsquedas. Si alguna vez sufriste con buscar uve, con el número de columna o con que no podía buscar hacia la izquierda, este video es para ti. Quédate hasta el final, porque te voy a mostrar cómo armar una tabla de descuentos por cantidad con una sola fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 27.84,
+  "palabras": [
+    {
+      "texto": "¡Bienvenidos,",
+      "inicio": 0.24,
+      "fin": 0.88
+    },
+    {
+      "texto": "amigos",
+      "inicio": 0.926,
+      "fin": 1.2
+    },
+    {
+      "texto": "del",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "canal!",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 2.02,
+      "fin": 2.32
+    },
+    {
+      "texto": "en",
+      "inicio": 2.427,
+      "fin": 2.64
+    },
+    {
+      "texto": "busca",
+      "inicio": 2.707,
+      "fin": 3.04
+    },
+    {
+      "texto": "del",
+      "inicio": 3.1,
+      "fin": 3.28
+    },
+    {
+      "texto": "poder",
+      "inicio": 3.347,
+      "fin": 3.68
+    },
+    {
+      "texto": "tecnológico.",
+      "inicio": 3.712,
+      "fin": 4.56
+    },
+    {
+      "texto": "Este",
+      "inicio": 4.672,
+      "fin": 5.12
+    },
+    {
+      "texto": "es",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "el",
+      "inicio": 5.253,
+      "fin": 5.36
+    },
+    {
+      "texto": "octavo",
+      "inicio": 5.42,
+      "fin": 5.76
+    },
+    {
+      "texto": "video",
+      "inicio": 5.84,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.32,
+      "fin": 6.48
+    },
+    {
+      "texto": "la",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "serie",
+      "inicio": 6.693,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "funciones",
+      "inicio": 7.192,
+      "fin": 7.84
+    },
+    {
+      "texto": "esenciales",
+      "inicio": 7.893,
+      "fin": 8.4
+    },
+    {
+      "texto": "de",
+      "inicio": 8.453,
+      "fin": 8.56
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 8.627,
+      "fin": 9.36
+    },
+    {
+      "texto": "y",
+      "inicio": 9.44,
+      "fin": 9.52
+    },
+    {
+      "texto": "hoy",
+      "inicio": 9.58,
+      "fin": 9.76
+    },
+    {
+      "texto": "llega",
+      "inicio": 9.872,
+      "fin": 10.4
+    },
+    {
+      "texto": "la",
+      "inicio": 10.507,
+      "fin": 10.72
+    },
+    {
+      "texto": "reina",
+      "inicio": 10.827,
+      "fin": 11.28
+    },
+    {
+      "texto": "de",
+      "inicio": 11.307,
+      "fin": 11.36
+    },
+    {
+      "texto": "las",
+      "inicio": 11.38,
+      "fin": 11.44
+    },
+    {
+      "texto": "búsquedas.",
+      "inicio": 11.52,
+      "fin": 12.48
+    },
+    {
+      "texto": "Si",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "alguna",
+      "inicio": 12.686,
+      "fin": 12.96
+    },
+    {
+      "texto": "vez",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "sufriste",
+      "inicio": 13.253,
+      "fin": 13.68
+    },
+    {
+      "texto": "con",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "buscar",
+      "inicio": 13.897,
+      "fin": 14.24
+    },
+    {
+      "texto": "uve,",
+      "inicio": 14.32,
+      "fin": 14.8
+    },
+    {
+      "texto": "con",
+      "inicio": 14.84,
+      "fin": 14.96
+    },
+    {
+      "texto": "el",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "número",
+      "inicio": 15.166,
+      "fin": 15.44
+    },
+    {
+      "texto": "de",
+      "inicio": 15.467,
+      "fin": 15.52
+    },
+    {
+      "texto": "columna",
+      "inicio": 15.62,
+      "fin": 16.32
+    },
+    {
+      "texto": "o",
+      "inicio": 16.4,
+      "fin": 16.48
+    },
+    {
+      "texto": "con",
+      "inicio": 16.52,
+      "fin": 16.64
+    },
+    {
+      "texto": "que",
+      "inicio": 16.68,
+      "fin": 16.8
+    },
+    {
+      "texto": "no",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "podía",
+      "inicio": 17.04,
+      "fin": 17.44
+    },
+    {
+      "texto": "buscar",
+      "inicio": 17.497,
+      "fin": 17.84
+    },
+    {
+      "texto": "hacia",
+      "inicio": 17.867,
+      "fin": 18.0
+    },
+    {
+      "texto": "la",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "izquierda,",
+      "inicio": 18.133,
+      "fin": 18.96
+    },
+    {
+      "texto": "este",
+      "inicio": 19.008,
+      "fin": 19.2
+    },
+    {
+      "texto": "video",
+      "inicio": 19.253,
+      "fin": 19.52
+    },
+    {
+      "texto": "es",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "para",
+      "inicio": 19.632,
+      "fin": 19.76
+    },
+    {
+      "texto": "ti.",
+      "inicio": 19.84,
+      "fin": 20.32
+    },
+    {
+      "texto": "Quédate",
+      "inicio": 20.42,
+      "fin": 20.88
+    },
+    {
+      "texto": "hasta",
+      "inicio": 20.907,
+      "fin": 21.04
+    },
+    {
+      "texto": "el",
+      "inicio": 21.067,
+      "fin": 21.12
+    },
+    {
+      "texto": "final,",
+      "inicio": 21.187,
+      "fin": 21.68
+    },
+    {
+      "texto": "porque",
+      "inicio": 21.714,
+      "fin": 21.92
+    },
+    {
+      "texto": "te",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "voy",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "a",
+      "inicio": 22.2,
+      "fin": 22.24
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 22.29,
+      "fin": 22.64
+    },
+    {
+      "texto": "cómo",
+      "inicio": 22.72,
+      "fin": 23.04
+    },
+    {
+      "texto": "armar",
+      "inicio": 23.093,
+      "fin": 23.44
+    },
+    {
+      "texto": "una",
+      "inicio": 23.52,
+      "fin": 23.76
+    },
+    {
+      "texto": "tabla",
+      "inicio": 23.827,
+      "fin": 24.16
+    },
+    {
+      "texto": "de",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "descuentos",
+      "inicio": 24.368,
+      "fin": 24.88
+    },
+    {
+      "texto": "por",
+      "inicio": 24.92,
+      "fin": 25.04
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 25.102,
+      "fin": 25.6
+    },
+    {
+      "texto": "con",
+      "inicio": 25.78,
+      "fin": 26.32
+    },
+    {
+      "texto": "una",
+      "inicio": 26.4,
+      "fin": 26.64
+    },
+    {
+      "texto": "sola",
+      "inicio": 26.72,
+      "fin": 27.04
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 27.12,
+      "fin": 27.84
+    }
+  ]
+}

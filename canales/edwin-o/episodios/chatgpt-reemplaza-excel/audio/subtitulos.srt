@@ -1,0 +1,911 @@
+1
+00:00:00,130 --> 00:00:02,080
+Cada semana alguien dice que Excel está
+
+2
+00:00:02,128 --> 00:00:04,640
+acabado, que ya no hace falta, porque
+
+3
+00:00:04,704 --> 00:00:06,480
+ChatGPT lo hace todo.
+
+4
+00:00:06,920 --> 00:00:08,960
+Pues hoy no vamos a opinar.
+
+5
+00:00:09,253 --> 00:00:11,600
+Le di el mismo trabajo a ChatGPT
+
+6
+00:00:11,760 --> 00:00:13,600
+y a Excel, con trampas
+
+7
+00:00:13,653 --> 00:00:16,160
+escondidas, y vamos a ver quién
+
+8
+00:00:16,240 --> 00:00:16,880
+gana.
+
+9
+00:00:17,520 --> 00:00:19,440
+¡Bienvenidos, amigos del canal!
+
+10
+00:00:19,540 --> 00:00:22,160
+Vamos en busca del poder tecnológico.
+
+11
+00:00:22,240 --> 00:00:24,080
+Empieza una serie nueva:
+
+12
+00:00:24,173 --> 00:00:26,960
+Excel sin filtros, donde ponemos a
+
+13
+00:00:27,017 --> 00:00:29,440
+prueba los mitos y las verdades que
+
+14
+00:00:29,520 --> 00:00:30,560
+nadie te cuenta.
+
+15
+00:00:30,880 --> 00:00:33,120
+Y quédate hasta el final, porque
+
+16
+00:00:33,216 --> 00:00:36,000
+ChatGPT cometió un error que no
+
+17
+00:00:36,070 --> 00:00:38,240
+muestra ningún mensaje.
+
+18
+00:00:38,640 --> 00:00:40,480
+¿Por qué esta discusión importa tanto?
+
+19
+00:00:40,520 --> 00:00:42,800
+Porque en dos mil veintiséis la inteligencia
+
+20
+00:00:42,858 --> 00:00:45,280
+artificial se metió de lleno
+
+21
+00:00:45,520 --> 00:00:47,360
+en las hojas de cálculo.
+
+22
+00:00:47,653 --> 00:00:50,000
+En enero, Microsoft dejó
+
+23
+00:00:50,065 --> 00:00:52,960
+disponible el modo agente de Copilot en
+
+24
+00:00:53,040 --> 00:00:53,520
+Excel.
+
+25
+00:00:53,960 --> 00:00:56,720
+Y en marzo, OpenAI lanzó
+
+26
+00:00:56,816 --> 00:00:59,680
+ChatGPT para Excel, un complemento que
+
+27
+00:00:59,728 --> 00:01:01,760
+trabaja dentro de tus libros.
+
+28
+00:01:02,107 --> 00:01:04,640
+En mayo lo abrió para todos sus
+
+29
+00:01:04,697 --> 00:01:06,400
+planes, incluido el gratuito.
+
+30
+00:01:06,800 --> 00:01:08,080
+Fíjate en el detalle:
+
+31
+00:01:08,400 --> 00:01:11,120
+la empresa de ChatGPT
+
+32
+00:01:11,547 --> 00:01:13,920
+no construyó algo para
+
+33
+00:01:13,973 --> 00:01:15,600
+reemplazar a Excel.
+
+34
+00:01:15,794 --> 00:01:18,640
+Construyó algo para trabajar
+
+35
+00:01:18,731 --> 00:01:20,080
+dentro de Excel.
+
+36
+00:01:20,800 --> 00:01:22,720
+Eso ya es una pista.
+
+37
+00:01:22,960 --> 00:01:25,360
+Pero no nos quedemos con la pista:
+
+38
+00:01:25,413 --> 00:01:26,560
+vamos a comprobarlo.
+
+39
+00:01:26,960 --> 00:01:27,840
+El escenario:
+
+40
+00:01:27,920 --> 00:01:30,720
+una distribuidora pequeña con setenta y
+
+41
+00:01:30,760 --> 00:01:32,320
+nueve ventas de enero a marzo.
+
+42
+00:01:32,587 --> 00:01:35,440
+Cuatro vendedores, tres regiones y cinco
+
+43
+00:01:35,504 --> 00:01:36,160
+productos.
+
+44
+00:01:36,533 --> 00:01:38,800
+Lo típico que llega a tu correo
+
+45
+00:01:38,827 --> 00:01:40,320
+un lunes por la mañana.
+
+46
+00:01:40,560 --> 00:01:43,040
+Y escondí cuatro trampas que pasan en
+
+47
+00:01:43,067 --> 00:01:43,760
+la vida real.
+
+48
+00:01:44,160 --> 00:01:45,200
+Primera trampa:
+
+49
+00:01:45,260 --> 00:01:47,680
+una factura repetida dos veces.
+
+50
+00:01:47,920 --> 00:01:49,120
+Segunda:
+
+51
+00:01:49,300 --> 00:01:52,160
+una devolución registrada con cantidad
+
+52
+00:01:52,260 --> 00:01:53,120
+negativa.
+
+53
+00:01:53,600 --> 00:01:54,640
+Tercera:
+
+54
+00:01:54,840 --> 00:01:57,360
+una venta sin vendedor.
+
+55
+00:01:57,720 --> 00:01:59,920
+Y cuarta, la más traicionera:
+
+56
+00:02:00,107 --> 00:02:02,640
+la región Norte escrita con un
+
+57
+00:02:02,700 --> 00:02:05,600
+espacio al final, que para Excel es
+
+58
+00:02:05,696 --> 00:02:06,720
+otra región.
+
+59
+00:02:07,080 --> 00:02:08,880
+Las reglas:
+
+60
+00:02:09,120 --> 00:02:12,000
+el mismo mensaje para todos, el
+
+61
+00:02:12,064 --> 00:02:15,040
+plan gratuito de ChatGPT, y cada
+
+62
+00:02:15,109 --> 00:02:17,360
+número lo compruebo en Excel.
+
+63
+00:02:17,760 --> 00:02:18,560
+Ronda uno.
+
+64
+00:02:18,747 --> 00:02:21,520
+Le pego los datos a ChatGPT y
+
+65
+00:02:21,573 --> 00:02:23,520
+le pido cuatro cosas:
+
+66
+00:02:23,573 --> 00:02:26,160
+el total por región, el vendedor que
+
+67
+00:02:26,200 --> 00:02:28,880
+más vendió, el total por mes
+
+68
+00:02:28,980 --> 00:02:31,280
+con un gráfico, y que me diga
+
+69
+00:02:31,360 --> 00:02:32,840
+si ve algo raro.
+
+70
+00:02:32,915 --> 00:02:34,960
+Respondió en cuarenta y dos segundos.
+
+71
+00:02:35,360 --> 00:02:37,600
+Norte, cinco millones quinientos siete mil
+
+72
+00:02:37,680 --> 00:02:38,640
+quinientos.
+
+73
+00:02:38,840 --> 00:02:41,680
+Sur, tres millones ochocientos treinta y nueve
+
+74
+00:02:41,760 --> 00:02:43,200
+mil ochocientos.
+
+75
+00:02:43,383 --> 00:02:46,080
+Centro, dos millones cuatrocientos
+
+76
+00:02:46,160 --> 00:02:48,320
+ochenta y seis mil cuatrocientos.
+
+77
+00:02:48,560 --> 00:02:51,040
+Lo comprobé en Excel, y todo está
+
+78
+00:02:51,110 --> 00:02:51,760
+correcto.
+
+79
+00:02:52,120 --> 00:02:54,640
+Y encontró las cuatro trampas.
+
+80
+00:02:54,920 --> 00:02:56,960
+Mira cómo explicó la del espacio:
+
+81
+00:02:57,210 --> 00:02:59,610
+Encontré registros con el valor Norte con
+
+82
+00:02:59,637 --> 00:03:00,730
+un espacio al final.
+
+83
+00:03:00,930 --> 00:03:03,450
+Los normalicé como Norte para evitar que
+
+84
+00:03:03,503 --> 00:03:05,770
+se contabilicen como una región diferente.
+
+85
+00:03:06,241 --> 00:03:08,330
+Cuatro de cuatro, y cero errores de
+
+86
+00:03:08,370 --> 00:03:08,890
+cálculo.
+
+87
+00:03:09,066 --> 00:03:12,010
+Solo hizo una cosa por su cuenta:
+
+88
+00:03:12,090 --> 00:03:14,010
+supuso una moneda que yo nunca le
+
+89
+00:03:14,063 --> 00:03:14,490
+dije.
+
+90
+00:03:14,730 --> 00:03:17,210
+Un detalle pequeño, pero te dice algo
+
+91
+00:03:17,275 --> 00:03:18,730
+importante:
+
+92
+00:03:18,764 --> 00:03:20,810
+cuando le falta un dato, lo inventa
+
+93
+00:03:20,870 --> 00:03:22,090
+con mucha seguridad.
+
+94
+00:03:22,490 --> 00:03:25,290
+Ronda dos, la vida real:
+
+95
+00:03:25,322 --> 00:03:27,130
+llegan diez ventas nuevas de abril.
+
+96
+00:03:27,310 --> 00:03:30,090
+Con ChatGPT tengo que volver a pegarlas
+
+97
+00:03:30,170 --> 00:03:31,690
+y pedirle que actualice todo.
+
+98
+00:03:31,930 --> 00:03:34,170
+Lo hizo en trece segundos:
+
+99
+00:03:34,383 --> 00:03:36,970
+Norte subió a seis millones
+
+100
+00:03:37,027 --> 00:03:39,530
+cuatrocientos noventa mil seiscientos, y
+
+101
+00:03:39,610 --> 00:03:41,290
+Carlos sigue de primero.
+
+102
+00:03:41,410 --> 00:03:43,370
+Correcto otra vez.
+
+103
+00:03:43,770 --> 00:03:45,610
+Y aquí pasó algo que no planeé.
+
+104
+00:03:45,890 --> 00:03:48,090
+Por un error mío, le envié las
+
+105
+00:03:48,138 --> 00:03:50,010
+mismas diez filas dos veces.
+
+106
+00:03:50,290 --> 00:03:53,050
+Una herramienta descuidada las
+
+107
+00:03:53,090 --> 00:03:54,570
+habría sumado otra vez.
+
+108
+00:03:54,810 --> 00:03:57,610
+ChatGPT respondió esto:
+
+109
+00:03:57,860 --> 00:04:00,340
+Detecté que las diez facturas coinciden con
+
+110
+00:04:00,380 --> 00:04:02,580
+los registros ya procesados.
+
+111
+00:04:02,596 --> 00:04:04,660
+Para evitar duplicar las ventas, no las
+
+112
+00:04:04,687 --> 00:04:05,940
+he sumado nuevamente.
+
+113
+00:04:06,340 --> 00:04:08,110
+Punto para ChatGPT.
+
+114
+00:04:08,510 --> 00:04:10,270
+Pero aquí viene la pregunta clave.
+
+115
+00:04:10,494 --> 00:04:13,070
+ChatGPT analiza muy
+
+116
+00:04:13,150 --> 00:04:15,870
+bien, pero cada mes tengo que
+
+117
+00:04:15,916 --> 00:04:17,630
+volver a pegarle los datos.
+
+118
+00:04:18,030 --> 00:04:19,710
+Así que le pregunté:
+
+119
+00:04:19,870 --> 00:04:21,630
+¿cómo hago para que este informe se
+
+120
+00:04:21,687 --> 00:04:23,550
+actualice solo en Excel?
+
+121
+00:04:23,950 --> 00:04:25,470
+Y fíjate en la ironía:
+
+122
+00:04:25,630 --> 00:04:27,950
+para dejar de depender de él, me
+
+123
+00:04:28,010 --> 00:04:30,670
+respondió… con fórmulas de Excel.
+
+124
+00:04:31,070 --> 00:04:32,590
+Su propuesta fue muy buena:
+
+125
+00:04:32,640 --> 00:04:35,150
+convertir los datos en una tabla con
+
+126
+00:04:35,210 --> 00:04:38,030
+control T, agregar una columna de
+
+127
+00:04:38,123 --> 00:04:41,070
+total, usar suma producto con
+
+128
+00:04:41,150 --> 00:04:43,950
+espacios para limpiar la región, y
+
+129
+00:04:44,010 --> 00:04:46,270
+sumar si conjunto para cada mes.
+
+130
+00:04:46,563 --> 00:04:49,310
+Incluso agregó una columna que avisa si
+
+131
+00:04:49,350 --> 00:04:50,670
+una factura se repite.
+
+132
+00:04:50,942 --> 00:04:53,790
+Probé cada fórmula en Excel.
+
+133
+00:04:54,190 --> 00:04:55,230
+Primer tropiezo.
+
+134
+00:04:55,518 --> 00:04:58,270
+Para sumar por vendedor
+
+135
+00:04:58,390 --> 00:05:01,070
+escribió sumar punto si,
+
+136
+00:05:01,358 --> 00:05:04,350
+pero en el último argumento puso
+
+137
+00:05:04,390 --> 00:05:05,630
+una multiplicación:
+
+138
+00:05:05,763 --> 00:05:07,710
+cantidad por precio.
+
+139
+00:05:08,270 --> 00:05:10,670
+Y sumar punto si exige un
+
+140
+00:05:10,710 --> 00:05:12,350
+rango, no un cálculo.
+
+141
+00:05:12,550 --> 00:05:15,150
+Excel no deja ni escribirla.
+
+142
+00:05:15,710 --> 00:05:18,030
+Esa es fácil de ver, porque Excel
+
+143
+00:05:18,083 --> 00:05:18,750
+te avisa.
+
+144
+00:05:19,150 --> 00:05:20,190
+El segundo es peor.
+
+145
+00:05:20,286 --> 00:05:22,350
+Como la pregunta se envió tres veces
+
+146
+00:05:22,390 --> 00:05:25,071
+por error, me dio tres versiones distintas.
+
+147
+00:05:25,258 --> 00:05:27,231
+En una generó los doce meses del
+
+148
+00:05:27,311 --> 00:05:29,391
+año y los sumó con una sola
+
+149
+00:05:29,431 --> 00:05:29,951
+fórmula.
+
+150
+00:05:30,098 --> 00:05:32,351
+Excel no mostró ningún error.
+
+151
+00:05:32,495 --> 00:05:33,791
+Solo ceros.
+
+152
+00:05:34,084 --> 00:05:35,791
+Doce ceros.
+
+153
+00:05:36,058 --> 00:05:37,631
+La razón:
+
+154
+00:05:37,658 --> 00:05:40,511
+la función fecha punto mes no
+
+155
+00:05:40,578 --> 00:05:42,191
+acepta ese rango derramado.
+
+156
+00:05:42,378 --> 00:05:44,991
+Si sumas cero al rango, funciona.
+
+157
+00:05:45,151 --> 00:05:47,551
+Si no sabes Excel, entregas un informe
+
+158
+00:05:47,591 --> 00:05:49,471
+con ceros sin darte cuenta.
+
+159
+00:05:49,871 --> 00:05:51,711
+Comparemos en cuatro criterios.
+
+160
+00:05:51,871 --> 00:05:53,311
+Tiempo:
+
+161
+00:05:53,359 --> 00:05:55,391
+ChatGPT respondió en menos de un
+
+162
+00:05:55,451 --> 00:05:58,431
+minuto; en Excel, armar el informe la
+
+163
+00:05:58,471 --> 00:06:00,751
+primera vez toma más, pero después se
+
+164
+00:06:00,797 --> 00:06:02,911
+actualiza solo en cero segundos.
+
+165
+00:06:03,119 --> 00:06:04,511
+Precisión:
+
+166
+00:06:04,691 --> 00:06:07,151
+los dos dieron los mismos números.
+
+167
+00:06:07,444 --> 00:06:09,231
+Errores:
+
+168
+00:06:09,284 --> 00:06:11,471
+en el análisis, ChatGPT no tuvo
+
+169
+00:06:11,535 --> 00:06:14,351
+ninguno; en las fórmulas que me dio,
+
+170
+00:06:14,404 --> 00:06:15,151
+tuvo dos.
+
+171
+00:06:15,631 --> 00:06:17,791
+Y calidad:
+
+172
+00:06:17,839 --> 00:06:20,031
+ChatGPT explica muy bien y da
+
+173
+00:06:20,075 --> 00:06:22,831
+recomendaciones; Excel no te explica
+
+174
+00:06:22,911 --> 00:06:25,311
+nada, pero te deja ver cada cálculo.
+
+175
+00:06:25,711 --> 00:06:26,511
+Resultado.
+
+176
+00:06:26,655 --> 00:06:29,151
+Para analizar un lote de datos y
+
+177
+00:06:29,208 --> 00:06:31,791
+detectar cosas raras, ChatGPT fue
+
+178
+00:06:31,860 --> 00:06:33,151
+rápido y preciso.
+
+179
+00:06:33,327 --> 00:06:35,391
+Pero para tener un sistema que se
+
+180
+00:06:35,437 --> 00:06:38,431
+actualiza solo, que puedes revisar celda
+
+181
+00:06:38,471 --> 00:06:40,431
+por celda y que mañana da el
+
+182
+00:06:40,471 --> 00:06:43,471
+mismo resultado, Excel sigue siendo la
+
+183
+00:06:43,551 --> 00:06:43,951
+base.
+
+184
+00:06:44,351 --> 00:06:45,151
+Y ojo:
+
+185
+00:06:45,327 --> 00:06:47,951
+ChatGPT escribió la solución en
+
+186
+00:06:48,031 --> 00:06:50,911
+Excel… con dos errores que solo
+
+187
+00:06:50,968 --> 00:06:52,911
+detecta alguien que sabe Excel.
+
+188
+00:06:53,311 --> 00:06:54,671
+Te cuento algo de mis años como
+
+189
+00:06:54,751 --> 00:06:55,951
+profe y consultor.
+
+190
+00:06:56,231 --> 00:06:59,151
+Las personas que más aprovechan la IA
+
+191
+00:06:59,338 --> 00:07:00,831
+no son las que menos saben de
+
+192
+00:07:00,898 --> 00:07:02,911
+Excel, sino las que más saben.
+
+193
+00:07:03,191 --> 00:07:05,951
+Porque saben qué preguntar y se dan
+
+194
+00:07:06,031 --> 00:07:08,511
+cuenta cuando la respuesta no cuadra.
+
+195
+00:07:08,911 --> 00:07:09,711
+El veredicto:
+
+196
+00:07:09,855 --> 00:07:12,271
+ChatGPT no reemplaza a Excel.
+
+197
+00:07:12,431 --> 00:07:14,431
+Reemplaza a la persona que solo sabe
+
+198
+00:07:14,471 --> 00:07:15,311
+copiar y pegar.
+
+199
+00:07:15,444 --> 00:07:16,671
+Lo que sigue valiendo:
+
+200
+00:07:16,751 --> 00:07:19,311
+estructurar los datos en tablas, leer una
+
+201
+00:07:19,391 --> 00:07:21,391
+fórmula y comprobar un resultado.
+
+202
+00:07:21,551 --> 00:07:22,990
+Lo que puedes dejar de hacer a
+
+203
+00:07:22,991 --> 00:07:23,952
+la antigua:
+
+204
+00:07:23,992 --> 00:07:26,112
+memorizar la sintaxis exacta de cada
+
+205
+00:07:26,172 --> 00:07:27,072
+función.
+
+206
+00:07:27,104 --> 00:07:28,992
+Para eso, la IA es una gran
+
+207
+00:07:29,059 --> 00:07:29,552
+ayuda.
+
+208
+00:07:29,952 --> 00:07:31,232
+Ahora te pregunto a ti:
+
+209
+00:07:31,712 --> 00:07:34,432
+¿le entregarías a tu jefe un
+
+210
+00:07:34,501 --> 00:07:37,472
+informe hecho por ChatGPT sin
+
+211
+00:07:37,539 --> 00:07:39,552
+revisar una sola fórmula?
+
+212
+00:07:39,979 --> 00:07:42,672
+Déjame tu respuesta en los comentarios.
+
+213
+00:07:43,072 --> 00:07:44,992
+En el canal tienes videos
+
+214
+00:07:45,272 --> 00:07:48,192
+que explican las tablas,
+
+215
+00:07:48,252 --> 00:07:51,152
+sumar si conjunto y las fórmulas
+
+216
+00:07:51,209 --> 00:07:54,032
+modernas con mayor profundidad, con pantallas
+
+217
+00:07:54,085 --> 00:07:55,952
+reales de Excel.
+
+218
+00:07:55,992 --> 00:07:58,912
+Y si necesitas soluciones listas,
+
+219
+00:07:58,952 --> 00:08:01,712
+pásate por la tienda, en edwin ortiz
+
+220
+00:08:01,779 --> 00:08:04,512
+punto net, donde encontrarás muchas
+
+221
+00:08:04,572 --> 00:08:06,512
+soluciones hechas con Excel.
+
+222
+00:08:06,912 --> 00:08:09,392
+En el próximo video te muestro cómo
+
+223
+00:08:09,419 --> 00:08:11,792
+un archivo de Excel puede estar mal
+
+224
+00:08:11,872 --> 00:08:13,872
+aunque todos los resultados se vean
+
+225
+00:08:13,932 --> 00:08:15,232
+perfectos.
+
+226
+00:08:15,292 --> 00:08:17,232
+Suscríbete para no perdértelo.
+
+227
+00:08:17,272 --> 00:08:18,112
+Y recuerda:
+
+228
+00:08:18,192 --> 00:08:20,832
+vamos en busca del poder tecnológico.

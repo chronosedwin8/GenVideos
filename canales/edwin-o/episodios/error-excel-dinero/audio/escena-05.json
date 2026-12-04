@@ -1,0 +1,310 @@
+{
+  "num": "05",
+  "titulo": "Qué pasó",
+  "texto": "Un contador registró una pérdida de mil trescientos millones de dólares, pero sin el signo menos. Así, la pérdida se convirtió en una ganancia de mil trescientos millones. La diferencia entre lo que debía ser y lo que quedó: dos mil seiscientos millones de dólares. El fondo tuvo que comunicar a sus inversionistas que el dividendo anunciado no se pagaría.",
+  "texto_tts": "Un contador registró una pérdida de mil trescientos millones de dólares, pero sin el signo menos. Así, la pérdida se convirtió en una ganancia de mil trescientos millones. La diferencia entre lo que debía ser y lo que quedó: dos mil seiscientos millones de dólares. El fondo tuvo que comunicar a sus inversionistas que el dividendo anunciado no se pagaría.",
+  "modelo": "eleven_v3",
+  "duracion": 24.0,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "contador",
+      "inicio": 0.222,
+      "fin": 0.72
+    },
+    {
+      "texto": "registró",
+      "inicio": 0.77,
+      "fin": 1.2
+    },
+    {
+      "texto": "una",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "pérdida",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "de",
+      "inicio": 2.0,
+      "fin": 2.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.24,
+      "fin": 2.48
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 2.576,
+      "fin": 3.36
+    },
+    {
+      "texto": "millones",
+      "inicio": 3.413,
+      "fin": 3.84
+    },
+    {
+      "texto": "de",
+      "inicio": 3.893,
+      "fin": 4.0
+    },
+    {
+      "texto": "dólares,",
+      "inicio": 4.053,
+      "fin": 5.12
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.152,
+      "fin": 5.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "signo",
+      "inicio": 5.744,
+      "fin": 6.08
+    },
+    {
+      "texto": "menos.",
+      "inicio": 6.16,
+      "fin": 6.72
+    },
+    {
+      "texto": "Así,",
+      "inicio": 6.933,
+      "fin": 7.52
+    },
+    {
+      "texto": "la",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "pérdida",
+      "inicio": 7.68,
+      "fin": 8.16
+    },
+    {
+      "texto": "se",
+      "inicio": 8.213,
+      "fin": 8.32
+    },
+    {
+      "texto": "convirtió",
+      "inicio": 8.368,
+      "fin": 8.8
+    },
+    {
+      "texto": "en",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "una",
+      "inicio": 8.92,
+      "fin": 9.04
+    },
+    {
+      "texto": "ganancia",
+      "inicio": 9.1,
+      "fin": 9.68
+    },
+    {
+      "texto": "de",
+      "inicio": 9.787,
+      "fin": 10.0
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 10.4,
+      "fin": 11.04
+    },
+    {
+      "texto": "millones.",
+      "inicio": 11.111,
+      "fin": 11.76
+    },
+    {
+      "texto": "La",
+      "inicio": 12.027,
+      "fin": 12.56
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 12.611,
+      "fin": 13.12
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.16,
+      "fin": 13.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "que",
+      "inicio": 13.48,
+      "fin": 13.6
+    },
+    {
+      "texto": "debía",
+      "inicio": 13.66,
+      "fin": 14.0
+    },
+    {
+      "texto": "ser",
+      "inicio": 14.08,
+      "fin": 14.32
+    },
+    {
+      "texto": "y",
+      "inicio": 14.44,
+      "fin": 14.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "que",
+      "inicio": 14.68,
+      "fin": 14.8
+    },
+    {
+      "texto": "quedó:",
+      "inicio": 14.848,
+      "fin": 15.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.54,
+      "fin": 16.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.14,
+      "fin": 16.32
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 16.4,
+      "fin": 17.12
+    },
+    {
+      "texto": "millones",
+      "inicio": 17.173,
+      "fin": 17.6
+    },
+    {
+      "texto": "de",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "dólares.",
+      "inicio": 17.733,
+      "fin": 18.4
+    },
+    {
+      "texto": "El",
+      "inicio": 18.667,
+      "fin": 19.2
+    },
+    {
+      "texto": "fondo",
+      "inicio": 19.253,
+      "fin": 19.52
+    },
+    {
+      "texto": "tuvo",
+      "inicio": 19.573,
+      "fin": 19.76
+    },
+    {
+      "texto": "que",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "comunicar",
+      "inicio": 19.97,
+      "fin": 20.4
+    },
+    {
+      "texto": "a",
+      "inicio": 20.44,
+      "fin": 20.48
+    },
+    {
+      "texto": "sus",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "inversionistas",
+      "inicio": 20.688,
+      "fin": 21.44
+    },
+    {
+      "texto": "que",
+      "inicio": 21.46,
+      "fin": 21.52
+    },
+    {
+      "texto": "el",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "dividendo",
+      "inicio": 21.667,
+      "fin": 22.24
+    },
+    {
+      "texto": "anunciado",
+      "inicio": 22.297,
+      "fin": 22.88
+    },
+    {
+      "texto": "no",
+      "inicio": 23.013,
+      "fin": 23.28
+    },
+    {
+      "texto": "se",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "pagaría.",
+      "inicio": 23.48,
+      "fin": 24.0
+    }
+  ]
+}

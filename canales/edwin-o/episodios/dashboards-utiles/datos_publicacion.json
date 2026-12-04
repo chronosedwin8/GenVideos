@@ -1,0 +1,98 @@
+{
+ "titulo": "Dashboards en Excel: ¿información útil o solo gráficos bonitos? (3 trampas reales)",
+ "titulos_alternativos": [
+  "Este gráfico de Excel miente (y no tiene ningún error)",
+  "Tu gráfico no muestra julio y nadie lo nota"
+ ],
+ "intro": "Hice en Excel los gráficos de un tablero típico y los exporté tal cual. Con el eje desde 970, una diferencia del 2 % se ve como si una sede vendiera 3,5 veces más. En una torta 3D, un 25 parece más grande que un 30. Y un gráfico con rango fijo no mostró el mes nuevo. Te doy las 5 preguntas que debe responder cualquier tablero antes de mostrarlo.",
+ "aprenderas": [
+  "El eje recortado y cómo revisarlo",
+  "Por qué evitar las tortas 3D",
+  "Gráficos que se actualizan con Tablas",
+  "Qué gráfico usar en cada caso",
+  "Las 5 preguntas de un buen tablero"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Trampa 1: el eje recortado",
+  "08": "Por qué pasa en Excel",
+  "09": "Trampa 2: la torta 3D",
+  "10": "Trampa 3: el gráfico que no se actualiza",
+  "11": "El gerente no lo nota",
+  "12": "Resultado",
+  "13": "Qué hace útil a un tablero",
+  "14": "Gráficos que sí ayudan",
+  "15": "El tablero que se actualiza solo",
+  "16": "Bonito también importa",
+  "17": "Las cinco preguntas",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Correll, Bertini y Franconeri, «Truncating the Y-Axis: Threat or Menace?» (CHI)",
+  "Pruebas propias en Excel para Microsoft 365 en español (30 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#Dashboards",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "dashboard excel",
+  "graficos excel",
+  "eje recortado",
+  "tablero en excel",
+  "visualizacion de datos",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-06-03 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Este gráfico miente (y no tiene ningún error) #shorts",
+   "descripcion": "El eje empieza en 970. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "dashboard excel",
+    "graficos excel",
+    "eje recortado",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-04 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tu gráfico no muestra julio (y nadie lo nota) #shorts",
+   "descripcion": "Rango fijo vs. Tabla. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "dashboard excel",
+    "graficos excel",
+    "eje recortado",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-07 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

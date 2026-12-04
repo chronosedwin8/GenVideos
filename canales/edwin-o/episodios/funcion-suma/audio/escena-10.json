@@ -1,0 +1,445 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: el porcentaje de cada gasto",
+  "texto": "Quinto ejemplo: suma también vive dentro de otras fórmulas. Quiero saber qué porcentaje del total representa cada día. Escribo: B dos, dividido entre suma de B dos a B ocho. Pero antes de arrastrar, fijo el rango con la tecla F cuatro, que le pone los signos de dólar. Así el total no se mueve cuando copio la fórmula hacia abajo. Le doy formato de porcentaje, y listo: el lunes fue el quince por ciento, y el sábado, el veinticinco por ciento de todo lo que gasté.",
+  "texto_tts": "Quinto ejemplo: suma también vive dentro de otras fórmulas. Quiero saber qué porcentaje del total representa cada día. Escribo: B dos, dividido entre suma de B dos a B ocho. Pero antes de arrastrar, fijo el rango con la tecla F cuatro, que le pone los signos de dólar. Así el total no se mueve cuando copio la fórmula hacia abajo. Le doy formato de porcentaje, y listo: el lunes fue el quince por ciento, y el sábado, el veinticinco por ciento de todo lo que gasté.",
+  "modelo": "eleven_v3",
+  "duracion": 35.92,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 0.38,
+      "fin": 1.04
+    },
+    {
+      "texto": "suma",
+      "inicio": 1.264,
+      "fin": 2.16
+    },
+    {
+      "texto": "también",
+      "inicio": 2.22,
+      "fin": 2.64
+    },
+    {
+      "texto": "vive",
+      "inicio": 2.72,
+      "fin": 3.04
+    },
+    {
+      "texto": "dentro",
+      "inicio": 3.097,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.493,
+      "fin": 3.6
+    },
+    {
+      "texto": "otras",
+      "inicio": 3.667,
+      "fin": 4.0
+    },
+    {
+      "texto": "fórmulas.",
+      "inicio": 4.04,
+      "fin": 4.8
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 5.04,
+      "fin": 5.68
+    },
+    {
+      "texto": "saber",
+      "inicio": 5.733,
+      "fin": 6.0
+    },
+    {
+      "texto": "qué",
+      "inicio": 6.06,
+      "fin": 6.24
+    },
+    {
+      "texto": "porcentaje",
+      "inicio": 6.3,
+      "fin": 6.88
+    },
+    {
+      "texto": "del",
+      "inicio": 6.92,
+      "fin": 7.04
+    },
+    {
+      "texto": "total",
+      "inicio": 7.147,
+      "fin": 7.68
+    },
+    {
+      "texto": "representa",
+      "inicio": 7.753,
+      "fin": 8.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 8.528,
+      "fin": 8.72
+    },
+    {
+      "texto": "día.",
+      "inicio": 8.82,
+      "fin": 9.2
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 9.467,
+      "fin": 10.48
+    },
+    {
+      "texto": "B",
+      "inicio": 10.84,
+      "fin": 11.2
+    },
+    {
+      "texto": "dos,",
+      "inicio": 11.28,
+      "fin": 11.68
+    },
+    {
+      "texto": "dividido",
+      "inicio": 11.8,
+      "fin": 12.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.733,
+      "fin": 13.2
+    },
+    {
+      "texto": "suma",
+      "inicio": 13.264,
+      "fin": 13.52
+    },
+    {
+      "texto": "de",
+      "inicio": 13.573,
+      "fin": 13.68
+    },
+    {
+      "texto": "B",
+      "inicio": 13.76,
+      "fin": 13.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.9,
+      "fin": 14.08
+    },
+    {
+      "texto": "a",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "B",
+      "inicio": 14.44,
+      "fin": 14.56
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 14.6,
+      "fin": 14.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 15.152,
+      "fin": 15.92
+    },
+    {
+      "texto": "antes",
+      "inicio": 15.96,
+      "fin": 16.16
+    },
+    {
+      "texto": "de",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "arrastrar,",
+      "inicio": 16.28,
+      "fin": 17.2
+    },
+    {
+      "texto": "fijo",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "texto": "el",
+      "inicio": 17.573,
+      "fin": 17.68
+    },
+    {
+      "texto": "rango",
+      "inicio": 17.72,
+      "fin": 18.0
+    },
+    {
+      "texto": "con",
+      "inicio": 18.04,
+      "fin": 18.16
+    },
+    {
+      "texto": "la",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "tecla",
+      "inicio": 18.373,
+      "fin": 18.72
+    },
+    {
+      "texto": "F",
+      "inicio": 18.92,
+      "fin": 19.12
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 19.189,
+      "fin": 20.0
+    },
+    {
+      "texto": "que",
+      "inicio": 20.02,
+      "fin": 20.08
+    },
+    {
+      "texto": "le",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "pone",
+      "inicio": 20.2,
+      "fin": 20.4
+    },
+    {
+      "texto": "los",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "signos",
+      "inicio": 20.624,
+      "fin": 20.96
+    },
+    {
+      "texto": "de",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "dólar.",
+      "inicio": 21.12,
+      "fin": 21.52
+    },
+    {
+      "texto": "Así",
+      "inicio": 21.84,
+      "fin": 22.56
+    },
+    {
+      "texto": "el",
+      "inicio": 22.587,
+      "fin": 22.64
+    },
+    {
+      "texto": "total",
+      "inicio": 22.693,
+      "fin": 22.96
+    },
+    {
+      "texto": "no",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "se",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "mueve",
+      "inicio": 23.34,
+      "fin": 23.68
+    },
+    {
+      "texto": "cuando",
+      "inicio": 23.749,
+      "fin": 24.16
+    },
+    {
+      "texto": "copio",
+      "inicio": 24.22,
+      "fin": 24.48
+    },
+    {
+      "texto": "la",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 24.6,
+      "fin": 24.96
+    },
+    {
+      "texto": "hacia",
+      "inicio": 24.987,
+      "fin": 25.12
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 25.173,
+      "fin": 25.6
+    },
+    {
+      "texto": "Le",
+      "inicio": 25.947,
+      "fin": 26.64
+    },
+    {
+      "texto": "doy",
+      "inicio": 26.693,
+      "fin": 27.08
+    },
+    {
+      "texto": "formato",
+      "inicio": 27.115,
+      "fin": 27.36
+    },
+    {
+      "texto": "de",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "porcentaje,",
+      "inicio": 27.5,
+      "fin": 28.32
+    },
+    {
+      "texto": "y",
+      "inicio": 28.6,
+      "fin": 28.88
+    },
+    {
+      "texto": "listo:",
+      "inicio": 28.96,
+      "fin": 29.92
+    },
+    {
+      "texto": "el",
+      "inicio": 29.947,
+      "fin": 30.0
+    },
+    {
+      "texto": "lunes",
+      "inicio": 30.08,
+      "fin": 30.4
+    },
+    {
+      "texto": "fue",
+      "inicio": 30.44,
+      "fin": 30.56
+    },
+    {
+      "texto": "el",
+      "inicio": 30.587,
+      "fin": 30.64
+    },
+    {
+      "texto": "quince",
+      "inicio": 30.693,
+      "fin": 30.96
+    },
+    {
+      "texto": "por",
+      "inicio": 31.02,
+      "fin": 31.2
+    },
+    {
+      "texto": "ciento,",
+      "inicio": 31.24,
+      "fin": 31.84
+    },
+    {
+      "texto": "y",
+      "inicio": 32.08,
+      "fin": 32.32
+    },
+    {
+      "texto": "el",
+      "inicio": 32.373,
+      "fin": 32.48
+    },
+    {
+      "texto": "sábado,",
+      "inicio": 32.549,
+      "fin": 33.12
+    },
+    {
+      "texto": "el",
+      "inicio": 33.173,
+      "fin": 33.28
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 33.307,
+      "fin": 33.92
+    },
+    {
+      "texto": "por",
+      "inicio": 33.96,
+      "fin": 34.08
+    },
+    {
+      "texto": "ciento",
+      "inicio": 34.16,
+      "fin": 34.56
+    },
+    {
+      "texto": "de",
+      "inicio": 34.667,
+      "fin": 34.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 34.944,
+      "fin": 35.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.227,
+      "fin": 35.28
+    },
+    {
+      "texto": "que",
+      "inicio": 35.32,
+      "fin": 35.44
+    },
+    {
+      "texto": "gasté.",
+      "inicio": 35.504,
+      "fin": 35.92
+    }
+  ]
+}

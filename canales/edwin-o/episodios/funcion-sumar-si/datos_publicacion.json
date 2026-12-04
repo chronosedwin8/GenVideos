@@ -1,0 +1,91 @@
+{
+ "titulo": "SUMAR.SI en Excel: total por vendedor sin tabla dinámica",
+ "titulos_alternativos": [
+  "Cómo usar SUMAR.SI en Excel (con ejemplos)",
+  "SUMAR.SI y el error de los signos de dólar"
+ ],
+ "intro": "Diez ventas mezcladas y tres vendedores: ¿cuánto vendió cada uno? Con SUMAR.SI lo sabes en una fórmula. Te enseño la sintaxis, sumas con condiciones de texto y números, el criterio en una celda, la tabla de totales con $, comodines, «todo menos», porcentajes y SUMAR.SI.CONJUNTO, además del error de F4 que desordena tu tabla.",
+ "aprenderas": [
+  "Sintaxis: rango, criterio y rango_suma",
+  "Sumar las ventas de un vendedor",
+  "Condiciones con números",
+  "Criterio en una celda",
+  "Tabla de totales con $ (F4)",
+  "Comodines y <>",
+  "SUMAR.SI.CONJUNTO"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "¿Cuánto vendió cada uno?",
+  "02": "Bienvenida",
+  "03": "La IA que arma tus hojas… y su calificación",
+  "04": "Qué es SUMAR.SI",
+  "05": "La sintaxis",
+  "06": "Ejemplo 1: las ventas de Juan",
+  "07": "Ejemplo 2: solo las ventas grandes",
+  "08": "Ejemplo 3: elige la región en una celda",
+  "09": "Ejemplo 4: la tabla de totales por vendedor",
+  "10": "Ejemplo 5: comodines",
+  "11": "Ejemplo 6: todo menos Juan",
+  "12": "Ejemplo 7: el porcentaje de cada vendedor",
+  "13": "El aporte de Edwin",
+  "14": "El error de los signos de dólar",
+  "15": "Otros errores comunes",
+  "16": "El truco: SUMAR.SI.CONJUNTO",
+  "17": "Resumen",
+  "18": "Más en el canal y en la tienda",
+  "19": "Despedida y próximo video"
+ },
+ "fuentes": [
+  "Microsoft, sep 2025: modo agente de Copilot en Excel; resultado en SpreadsheetBench: 57,2 % (agente) vs. 71,3 % (personas), según Microsoft / Computerworld",
+  "Microsoft Support: función SUMAR.SI"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FuncionesDeExcel",
+  "#SUMARSI"
+ ],
+ "tags": [
+  "sumar.si excel",
+  "sumar si excel",
+  "total por vendedor excel",
+  "sumar con condición excel",
+  "sumar.si.conjunto",
+  "f4 excel",
+  "funciones de excel",
+  "fórmulas de excel",
+  "excel desde cero",
+  "excel para principiantes",
+  "trucos de excel",
+  "excel en español",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Funciones esenciales de Excel",
+ "programar": "2027-02-16 07:00",
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Total por vendedor SIN tabla dinámica #shorts",
+   "descripcion": "SUMAR.SI con rangos fijos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "sumar.si excel"
+   ],
+   "programar": "2027-02-17 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tu fórmula está mal en la 3.ª fila 😬 #shorts",
+   "descripcion": "El error de no fijar los rangos con F4. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "sumar.si excel"
+   ],
+   "programar": "2027-02-20 12:00"
+  }
+ ],
+ "enlaces": [
+  "📺 Con pantallas reales de Excel: Nivel básico - Video 14-Función SUMA.SI en Excel 2016 → https://youtu.be/VQB1KCI3Fq8",
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

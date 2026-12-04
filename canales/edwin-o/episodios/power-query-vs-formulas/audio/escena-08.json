@@ -1,0 +1,425 @@
+{
+  "num": "08",
+  "titulo": "El error escondido",
+  "texto": "Pero miremos las filas de marzo. En la columna de fecha dice té, café y pan. Y en la columna de producto aparecen números raros: son las fechas, vistas como números. Apilar v unió las tablas por posición, no por nombre de columna. Por eso, sumar si del café da quinientos, cuando el total real es setecientos setenta. Las ventas de café de marzo desaparecieron del cálculo. Y el total general seguía cuadrando, porque la columna de monto sí estaba en su lugar.",
+  "texto_tts": "Pero miremos las filas de marzo. En la columna de fecha dice té, café y pan. Y en la columna de producto aparecen números raros: son las fechas, vistas como números. Apilar v unió las tablas por posición, no por nombre de columna. Por eso, sumar si del café da quinientos, cuando el total real es setecientos setenta. Las ventas de café de marzo desaparecieron del cálculo. Y el total general seguía cuadrando, porque la columna de monto sí estaba en su lugar.",
+  "modelo": "eleven_v3",
+  "duracion": 37.04,
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "miremos",
+      "inicio": 0.2,
+      "fin": 0.56
+    },
+    {
+      "texto": "las",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "filas",
+      "inicio": 0.78,
+      "fin": 1.04
+    },
+    {
+      "texto": "de",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "marzo.",
+      "inicio": 1.2,
+      "fin": 1.76
+    },
+    {
+      "texto": "En",
+      "inicio": 2.107,
+      "fin": 2.8
+    },
+    {
+      "texto": "la",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "columna",
+      "inicio": 2.94,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "fecha",
+      "inicio": 3.507,
+      "fin": 3.84
+    },
+    {
+      "texto": "dice",
+      "inicio": 3.904,
+      "fin": 4.16
+    },
+    {
+      "texto": "té,",
+      "inicio": 4.293,
+      "fin": 4.8
+    },
+    {
+      "texto": "café",
+      "inicio": 4.896,
+      "fin": 5.28
+    },
+    {
+      "texto": "y",
+      "inicio": 5.44,
+      "fin": 5.6
+    },
+    {
+      "texto": "pan.",
+      "inicio": 5.7,
+      "fin": 6.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.96,
+      "fin": 7.28
+    },
+    {
+      "texto": "en",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "la",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "columna",
+      "inicio": 7.49,
+      "fin": 7.84
+    },
+    {
+      "texto": "de",
+      "inicio": 7.96,
+      "fin": 8.2
+    },
+    {
+      "texto": "producto",
+      "inicio": 8.24,
+      "fin": 8.56
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 8.627,
+      "fin": 9.2
+    },
+    {
+      "texto": "números",
+      "inicio": 9.25,
+      "fin": 9.6
+    },
+    {
+      "texto": "raros:",
+      "inicio": 9.66,
+      "fin": 10.72
+    },
+    {
+      "texto": "son",
+      "inicio": 10.78,
+      "fin": 10.96
+    },
+    {
+      "texto": "las",
+      "inicio": 11.0,
+      "fin": 11.12
+    },
+    {
+      "texto": "fechas,",
+      "inicio": 11.2,
+      "fin": 11.92
+    },
+    {
+      "texto": "vistas",
+      "inicio": 12.034,
+      "fin": 12.72
+    },
+    {
+      "texto": "como",
+      "inicio": 12.8,
+      "fin": 13.12
+    },
+    {
+      "texto": "números.",
+      "inicio": 13.19,
+      "fin": 13.76
+    },
+    {
+      "texto": "Apilar",
+      "inicio": 14.187,
+      "fin": 15.36
+    },
+    {
+      "texto": "v",
+      "inicio": 15.64,
+      "fin": 15.92
+    },
+    {
+      "texto": "unió",
+      "inicio": 16.027,
+      "fin": 16.32
+    },
+    {
+      "texto": "las",
+      "inicio": 16.38,
+      "fin": 16.56
+    },
+    {
+      "texto": "tablas",
+      "inicio": 16.62,
+      "fin": 17.04
+    },
+    {
+      "texto": "por",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "posición,",
+      "inicio": 17.289,
+      "fin": 18.32
+    },
+    {
+      "texto": "no",
+      "inicio": 18.4,
+      "fin": 18.56
+    },
+    {
+      "texto": "por",
+      "inicio": 18.6,
+      "fin": 18.72
+    },
+    {
+      "texto": "nombre",
+      "inicio": 18.777,
+      "fin": 19.12
+    },
+    {
+      "texto": "de",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "columna.",
+      "inicio": 19.27,
+      "fin": 20.28
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.41,
+      "fin": 20.8
+    },
+    {
+      "texto": "eso,",
+      "inicio": 20.88,
+      "fin": 21.2
+    },
+    {
+      "texto": "sumar",
+      "inicio": 21.32,
+      "fin": 21.84
+    },
+    {
+      "texto": "si",
+      "inicio": 21.92,
+      "fin": 22.08
+    },
+    {
+      "texto": "del",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "café",
+      "inicio": 22.336,
+      "fin": 22.72
+    },
+    {
+      "texto": "da",
+      "inicio": 22.773,
+      "fin": 22.88
+    },
+    {
+      "texto": "quinientos,",
+      "inicio": 22.933,
+      "fin": 23.76
+    },
+    {
+      "texto": "cuando",
+      "inicio": 23.794,
+      "fin": 24.0
+    },
+    {
+      "texto": "el",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "total",
+      "inicio": 24.16,
+      "fin": 24.56
+    },
+    {
+      "texto": "real",
+      "inicio": 24.64,
+      "fin": 24.96
+    },
+    {
+      "texto": "es",
+      "inicio": 25.013,
+      "fin": 25.12
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 25.18,
+      "fin": 25.76
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 25.84,
+      "fin": 26.56
+    },
+    {
+      "texto": "Las",
+      "inicio": 26.78,
+      "fin": 27.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 27.497,
+      "fin": 27.84
+    },
+    {
+      "texto": "de",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "café",
+      "inicio": 27.984,
+      "fin": 28.24
+    },
+    {
+      "texto": "de",
+      "inicio": 28.267,
+      "fin": 28.32
+    },
+    {
+      "texto": "marzo",
+      "inicio": 28.4,
+      "fin": 28.8
+    },
+    {
+      "texto": "desaparecieron",
+      "inicio": 28.88,
+      "fin": 29.76
+    },
+    {
+      "texto": "del",
+      "inicio": 29.8,
+      "fin": 29.92
+    },
+    {
+      "texto": "cálculo.",
+      "inicio": 29.96,
+      "fin": 31.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.26,
+      "fin": 31.52
+    },
+    {
+      "texto": "el",
+      "inicio": 31.547,
+      "fin": 31.6
+    },
+    {
+      "texto": "total",
+      "inicio": 31.653,
+      "fin": 31.92
+    },
+    {
+      "texto": "general",
+      "inicio": 31.98,
+      "fin": 32.4
+    },
+    {
+      "texto": "seguía",
+      "inicio": 32.48,
+      "fin": 32.96
+    },
+    {
+      "texto": "cuadrando,",
+      "inicio": 32.987,
+      "fin": 34.08
+    },
+    {
+      "texto": "porque",
+      "inicio": 34.126,
+      "fin": 34.4
+    },
+    {
+      "texto": "la",
+      "inicio": 34.427,
+      "fin": 34.48
+    },
+    {
+      "texto": "columna",
+      "inicio": 34.54,
+      "fin": 34.96
+    },
+    {
+      "texto": "de",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "monto",
+      "inicio": 35.16,
+      "fin": 35.6
+    },
+    {
+      "texto": "sí",
+      "inicio": 35.733,
+      "fin": 36.0
+    },
+    {
+      "texto": "estaba",
+      "inicio": 36.057,
+      "fin": 36.4
+    },
+    {
+      "texto": "en",
+      "inicio": 36.427,
+      "fin": 36.48
+    },
+    {
+      "texto": "su",
+      "inicio": 36.533,
+      "fin": 36.64
+    },
+    {
+      "texto": "lugar.",
+      "inicio": 36.707,
+      "fin": 37.04
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "num": "08",
+  "titulo": "Prueba 2: contar clientes con UNICOS",
+  "texto": "Prueba dos: contar clientes distintos con la función únicos. Resultado: cuatro. Excel trató como iguales a ana ruiz en minúsculas y en mayúsculas, porque únicos no distingue mayúsculas. Pero la Ana Ruiz con el espacio al final la contó como otra persona. Para Excel, ese espacio invisible la convierte en un cliente nuevo.",
+  "texto_tts": "Prueba dos: contar clientes distintos con la función únicos. Resultado: cuatro. Excel trató como iguales a ana ruiz en minúsculas y en mayúsculas, porque únicos no distingue mayúsculas. Pero la Ana Ruiz con el espacio al final la contó como otra persona. Para Excel, ese espacio invisible la convierte en un cliente nuevo.",
+  "modelo": "eleven_v3",
+  "duracion": 23.84,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.32,
+      "fin": 0.64
+    },
+    {
+      "texto": "contar",
+      "inicio": 0.754,
+      "fin": 1.44
+    },
+    {
+      "texto": "clientes",
+      "inicio": 1.493,
+      "fin": 1.92
+    },
+    {
+      "texto": "distintos",
+      "inicio": 1.98,
+      "fin": 2.48
+    },
+    {
+      "texto": "con",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "la",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "función",
+      "inicio": 2.77,
+      "fin": 3.12
+    },
+    {
+      "texto": "únicos.",
+      "inicio": 3.24,
+      "fin": 3.84
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 3.931,
+      "fin": 4.8
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 4.914,
+      "fin": 5.76
+    },
+    {
+      "texto": "Excel",
+      "inicio": 5.933,
+      "fin": 6.8
+    },
+    {
+      "texto": "trató",
+      "inicio": 6.848,
+      "fin": 7.12
+    },
+    {
+      "texto": "como",
+      "inicio": 7.168,
+      "fin": 7.36
+    },
+    {
+      "texto": "iguales",
+      "inicio": 7.413,
+      "fin": 7.92
+    },
+    {
+      "texto": "a",
+      "inicio": 8.04,
+      "fin": 8.16
+    },
+    {
+      "texto": "ana",
+      "inicio": 8.26,
+      "fin": 8.56
+    },
+    {
+      "texto": "ruiz",
+      "inicio": 8.613,
+      "fin": 9.04
+    },
+    {
+      "texto": "en",
+      "inicio": 9.12,
+      "fin": 9.28
+    },
+    {
+      "texto": "minúsculas",
+      "inicio": 9.34,
+      "fin": 10.0
+    },
+    {
+      "texto": "y",
+      "inicio": 10.16,
+      "fin": 10.32
+    },
+    {
+      "texto": "en",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "mayúsculas,",
+      "inicio": 10.46,
+      "fin": 11.6
+    },
+    {
+      "texto": "porque",
+      "inicio": 11.646,
+      "fin": 11.92
+    },
+    {
+      "texto": "únicos",
+      "inicio": 12.04,
+      "fin": 12.56
+    },
+    {
+      "texto": "no",
+      "inicio": 12.64,
+      "fin": 12.8
+    },
+    {
+      "texto": "distingue",
+      "inicio": 12.864,
+      "fin": 13.36
+    },
+    {
+      "texto": "mayúsculas.",
+      "inicio": 13.4,
+      "fin": 14.16
+    },
+    {
+      "texto": "Pero",
+      "inicio": 14.304,
+      "fin": 14.88
+    },
+    {
+      "texto": "la",
+      "inicio": 14.907,
+      "fin": 14.96
+    },
+    {
+      "texto": "Ana",
+      "inicio": 15.04,
+      "fin": 15.28
+    },
+    {
+      "texto": "Ruiz",
+      "inicio": 15.344,
+      "fin": 15.6
+    },
+    {
+      "texto": "con",
+      "inicio": 15.66,
+      "fin": 15.84
+    },
+    {
+      "texto": "el",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "espacio",
+      "inicio": 15.97,
+      "fin": 16.32
+    },
+    {
+      "texto": "al",
+      "inicio": 16.347,
+      "fin": 16.4
+    },
+    {
+      "texto": "final",
+      "inicio": 16.493,
+      "fin": 16.96
+    },
+    {
+      "texto": "la",
+      "inicio": 17.093,
+      "fin": 17.36
+    },
+    {
+      "texto": "contó",
+      "inicio": 17.424,
+      "fin": 17.76
+    },
+    {
+      "texto": "como",
+      "inicio": 17.808,
+      "fin": 18.0
+    },
+    {
+      "texto": "otra",
+      "inicio": 18.08,
+      "fin": 18.4
+    },
+    {
+      "texto": "persona.",
+      "inicio": 18.46,
+      "fin": 18.96
+    },
+    {
+      "texto": "Para",
+      "inicio": 19.104,
+      "fin": 19.68
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 19.76,
+      "fin": 20.4
+    },
+    {
+      "texto": "ese",
+      "inicio": 20.46,
+      "fin": 20.64
+    },
+    {
+      "texto": "espacio",
+      "inicio": 20.69,
+      "fin": 21.04
+    },
+    {
+      "texto": "invisible",
+      "inicio": 21.112,
+      "fin": 21.76
+    },
+    {
+      "texto": "la",
+      "inicio": 21.92,
+      "fin": 22.24
+    },
+    {
+      "texto": "convierte",
+      "inicio": 22.288,
+      "fin": 22.72
+    },
+    {
+      "texto": "en",
+      "inicio": 22.773,
+      "fin": 22.88
+    },
+    {
+      "texto": "un",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "cliente",
+      "inicio": 23.01,
+      "fin": 23.36
+    },
+    {
+      "texto": "nuevo.",
+      "inicio": 23.427,
+      "fin": 23.84
+    }
+  ]
+}

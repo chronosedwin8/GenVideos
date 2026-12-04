@@ -1,0 +1,385 @@
+{
+  "num": "03",
+  "titulo": "El caso: BUSCARX aprendió a buscar patrones",
+  "texto": "Un caso reciente. Microsoft le agregó a buscar equis un nuevo modo de búsqueda, el modo tres, que entiende expresiones regulares. En palabras simples: ya no solo buscas un código exacto, sino un patrón. Por ejemplo, el primer código que termine en cuatro o en cinco. Está disponible en Excel trescientos sesenta y cinco, y lo vamos a probar al final. Pero primero, lo básico, que es lo que vas a usar todos los días.",
+  "texto_tts": "Un caso reciente. Microsoft le agregó a buscar equis un nuevo modo de búsqueda, el modo tres, que entiende expresiones regulares. En palabras simples: ya no solo buscas un código exacto, sino un patrón. Por ejemplo, el primer código que termine en cuatro o en cinco. Está disponible en Excel trescientos sesenta y cinco, y lo vamos a probar al final. Pero primero, lo básico, que es lo que vas a usar todos los días.",
+  "modelo": "eleven_v3",
+  "duracion": 30.48,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "caso",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "reciente.",
+      "inicio": 0.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 1.576,
+      "fin": 2.08
+    },
+    {
+      "texto": "le",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "agregó",
+      "inicio": 2.213,
+      "fin": 2.72
+    },
+    {
+      "texto": "a",
+      "inicio": 2.76,
+      "fin": 2.8
+    },
+    {
+      "texto": "buscar",
+      "inicio": 2.869,
+      "fin": 3.28
+    },
+    {
+      "texto": "equis",
+      "inicio": 3.38,
+      "fin": 4.0
+    },
+    {
+      "texto": "un",
+      "inicio": 4.107,
+      "fin": 4.32
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 4.387,
+      "fin": 4.72
+    },
+    {
+      "texto": "modo",
+      "inicio": 4.784,
+      "fin": 5.04
+    },
+    {
+      "texto": "de",
+      "inicio": 5.093,
+      "fin": 5.2
+    },
+    {
+      "texto": "búsqueda,",
+      "inicio": 5.253,
+      "fin": 5.76
+    },
+    {
+      "texto": "el",
+      "inicio": 5.813,
+      "fin": 5.92
+    },
+    {
+      "texto": "modo",
+      "inicio": 5.984,
+      "fin": 6.24
+    },
+    {
+      "texto": "tres,",
+      "inicio": 6.32,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.96,
+      "fin": 7.44
+    },
+    {
+      "texto": "entiende",
+      "inicio": 7.5,
+      "fin": 8.0
+    },
+    {
+      "texto": "expresiones",
+      "inicio": 8.069,
+      "fin": 8.72
+    },
+    {
+      "texto": "regulares.",
+      "inicio": 8.773,
+      "fin": 9.52
+    },
+    {
+      "texto": "En",
+      "inicio": 9.787,
+      "fin": 10.32
+    },
+    {
+      "texto": "palabras",
+      "inicio": 10.364,
+      "fin": 10.72
+    },
+    {
+      "texto": "simples:",
+      "inicio": 10.79,
+      "fin": 11.36
+    },
+    {
+      "texto": "ya",
+      "inicio": 11.547,
+      "fin": 11.92
+    },
+    {
+      "texto": "no",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.128,
+      "fin": 12.32
+    },
+    {
+      "texto": "buscas",
+      "inicio": 12.38,
+      "fin": 12.8
+    },
+    {
+      "texto": "un",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "código",
+      "inicio": 12.937,
+      "fin": 13.28
+    },
+    {
+      "texto": "exacto,",
+      "inicio": 13.373,
+      "fin": 14.08
+    },
+    {
+      "texto": "sino",
+      "inicio": 14.144,
+      "fin": 14.4
+    },
+    {
+      "texto": "un",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "patrón.",
+      "inicio": 14.54,
+      "fin": 15.12
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.3,
+      "fin": 15.84
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 15.91,
+      "fin": 16.88
+    },
+    {
+      "texto": "el",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "primer",
+      "inicio": 17.017,
+      "fin": 17.36
+    },
+    {
+      "texto": "código",
+      "inicio": 17.417,
+      "fin": 17.76
+    },
+    {
+      "texto": "que",
+      "inicio": 17.78,
+      "fin": 17.84
+    },
+    {
+      "texto": "termine",
+      "inicio": 17.888,
+      "fin": 18.32
+    },
+    {
+      "texto": "en",
+      "inicio": 18.4,
+      "fin": 18.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 18.651,
+      "fin": 19.2
+    },
+    {
+      "texto": "o",
+      "inicio": 19.36,
+      "fin": 19.52
+    },
+    {
+      "texto": "en",
+      "inicio": 19.6,
+      "fin": 19.76
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 19.827,
+      "fin": 20.24
+    },
+    {
+      "texto": "Está",
+      "inicio": 20.48,
+      "fin": 21.48
+    },
+    {
+      "texto": "disponible",
+      "inicio": 21.505,
+      "fin": 21.76
+    },
+    {
+      "texto": "en",
+      "inicio": 21.787,
+      "fin": 21.84
+    },
+    {
+      "texto": "Excel",
+      "inicio": 21.907,
+      "fin": 22.24
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 22.288,
+      "fin": 22.72
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 22.76,
+      "fin": 23.12
+    },
+    {
+      "texto": "y",
+      "inicio": 23.2,
+      "fin": 23.28
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 23.333,
+      "fin": 23.6
+    },
+    {
+      "texto": "y",
+      "inicio": 23.96,
+      "fin": 24.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.347,
+      "fin": 24.4
+    },
+    {
+      "texto": "vamos",
+      "inicio": 24.453,
+      "fin": 24.72
+    },
+    {
+      "texto": "a",
+      "inicio": 24.76,
+      "fin": 24.8
+    },
+    {
+      "texto": "probar",
+      "inicio": 24.84,
+      "fin": 25.12
+    },
+    {
+      "texto": "al",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "final.",
+      "inicio": 25.267,
+      "fin": 25.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 25.856,
+      "fin": 26.56
+    },
+    {
+      "texto": "primero,",
+      "inicio": 26.61,
+      "fin": 27.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.253,
+      "fin": 27.36
+    },
+    {
+      "texto": "básico,",
+      "inicio": 27.42,
+      "fin": 28.32
+    },
+    {
+      "texto": "que",
+      "inicio": 28.34,
+      "fin": 28.4
+    },
+    {
+      "texto": "es",
+      "inicio": 28.427,
+      "fin": 28.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.507,
+      "fin": 28.56
+    },
+    {
+      "texto": "que",
+      "inicio": 28.6,
+      "fin": 28.72
+    },
+    {
+      "texto": "vas",
+      "inicio": 28.78,
+      "fin": 28.96
+    },
+    {
+      "texto": "a",
+      "inicio": 29.06,
+      "fin": 29.16
+    },
+    {
+      "texto": "usar",
+      "inicio": 29.2,
+      "fin": 29.36
+    },
+    {
+      "texto": "todos",
+      "inicio": 29.44,
+      "fin": 29.84
+    },
+    {
+      "texto": "los",
+      "inicio": 29.88,
+      "fin": 30.0
+    },
+    {
+      "texto": "días.",
+      "inicio": 30.08,
+      "fin": 30.48
+    }
+  ]
+}

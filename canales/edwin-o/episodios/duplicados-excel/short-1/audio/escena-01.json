@@ -1,0 +1,50 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Usé quitar duplicados… y quedó un duplicado escondido.",
+  "texto_tts": "[surprised] Usé quitar duplicados… y quedó un duplicado escondido.",
+  "modelo": "eleven_v3",
+  "duracion": 4.08,
+  "palabras": [
+    {
+      "texto": "Usé",
+      "inicio": 0.219,
+      "fin": 0.32
+    },
+    {
+      "texto": "quitar",
+      "inicio": 0.373,
+      "fin": 0.72
+    },
+    {
+      "texto": "duplicados…",
+      "inicio": 0.777,
+      "fin": 1.8
+    },
+    {
+      "texto": "y",
+      "inicio": 1.9,
+      "fin": 2.0
+    },
+    {
+      "texto": "quedó",
+      "inicio": 2.032,
+      "fin": 2.24
+    },
+    {
+      "texto": "un",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "duplicado",
+      "inicio": 2.389,
+      "fin": 3.04
+    },
+    {
+      "texto": "escondido.",
+      "inicio": 3.147,
+      "fin": 4.08
+    }
+  ]
+}

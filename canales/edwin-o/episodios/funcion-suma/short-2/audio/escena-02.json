@@ -1,0 +1,365 @@
+{
+  "num": "02",
+  "titulo": "La suma 3D",
+  "texto": "Si en todas las hojas el total está en la misma celda, escribe: igual, suma, el nombre de la primera hoja, dos puntos, el nombre de la última, signo de admiración, y la celda. Por ejemplo: Enero dos puntos Marzo, admiración, B dos. Excel suma esa celda en todas las hojas que están en el medio: tres mil seiscientos cincuenta. Con doce meses, es la misma fórmula, de enero a diciembre.",
+  "texto_tts": "Si en todas las hojas el total está en la misma celda, escribe: igual, suma, el nombre de la primera hoja, dos puntos, el nombre de la última, signo de admiración, y la celda. Por ejemplo: Enero dos puntos Marzo, admiración, B dos. Excel suma esa celda en todas las hojas que están en el medio: tres mil seiscientos cincuenta. Con doce meses, es la misma fórmula, de enero a diciembre.",
+  "modelo": "eleven_v3",
+  "duracion": 30.56,
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "en",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "todas",
+      "inicio": 0.28,
+      "fin": 0.48
+    },
+    {
+      "texto": "las",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "hojas",
+      "inicio": 0.693,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.12,
+      "fin": 1.28
+    },
+    {
+      "texto": "total",
+      "inicio": 1.333,
+      "fin": 1.6
+    },
+    {
+      "texto": "está",
+      "inicio": 1.648,
+      "fin": 1.84
+    },
+    {
+      "texto": "en",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "misma",
+      "inicio": 2.053,
+      "fin": 2.32
+    },
+    {
+      "texto": "celda,",
+      "inicio": 2.36,
+      "fin": 2.88
+    },
+    {
+      "texto": "escribe:",
+      "inicio": 2.933,
+      "fin": 3.52
+    },
+    {
+      "texto": "igual,",
+      "inicio": 3.613,
+      "fin": 4.32
+    },
+    {
+      "texto": "suma,",
+      "inicio": 4.48,
+      "fin": 5.2
+    },
+    {
+      "texto": "el",
+      "inicio": 5.413,
+      "fin": 5.84
+    },
+    {
+      "texto": "nombre",
+      "inicio": 5.897,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "la",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "primera",
+      "inicio": 6.45,
+      "fin": 6.8
+    },
+    {
+      "texto": "hoja,",
+      "inicio": 6.853,
+      "fin": 7.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.34,
+      "fin": 7.52
+    },
+    {
+      "texto": "puntos,",
+      "inicio": 7.611,
+      "fin": 8.32
+    },
+    {
+      "texto": "el",
+      "inicio": 8.373,
+      "fin": 8.48
+    },
+    {
+      "texto": "nombre",
+      "inicio": 8.526,
+      "fin": 8.8
+    },
+    {
+      "texto": "de",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "la",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "última,",
+      "inicio": 9.04,
+      "fin": 9.76
+    },
+    {
+      "texto": "signo",
+      "inicio": 9.824,
+      "fin": 10.12
+    },
+    {
+      "texto": "de",
+      "inicio": 10.133,
+      "fin": 10.16
+    },
+    {
+      "texto": "admiración,",
+      "inicio": 10.2,
+      "fin": 11.2
+    },
+    {
+      "texto": "y",
+      "inicio": 11.24,
+      "fin": 11.28
+    },
+    {
+      "texto": "la",
+      "inicio": 11.333,
+      "fin": 11.44
+    },
+    {
+      "texto": "celda.",
+      "inicio": 11.52,
+      "fin": 12.32
+    },
+    {
+      "texto": "Por",
+      "inicio": 12.42,
+      "fin": 12.72
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 12.78,
+      "fin": 13.28
+    },
+    {
+      "texto": "Enero",
+      "inicio": 13.6,
+      "fin": 14.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.34,
+      "fin": 14.64
+    },
+    {
+      "texto": "puntos",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "Marzo,",
+      "inicio": 15.34,
+      "fin": 16.08
+    },
+    {
+      "texto": "admiración,",
+      "inicio": 16.16,
+      "fin": 17.04
+    },
+    {
+      "texto": "B",
+      "inicio": 17.4,
+      "fin": 17.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.94,
+      "fin": 18.56
+    },
+    {
+      "texto": "Excel",
+      "inicio": 18.76,
+      "fin": 19.76
+    },
+    {
+      "texto": "suma",
+      "inicio": 19.824,
+      "fin": 20.08
+    },
+    {
+      "texto": "esa",
+      "inicio": 20.16,
+      "fin": 20.4
+    },
+    {
+      "texto": "celda",
+      "inicio": 20.44,
+      "fin": 20.72
+    },
+    {
+      "texto": "en",
+      "inicio": 20.8,
+      "fin": 20.96
+    },
+    {
+      "texto": "todas",
+      "inicio": 21.04,
+      "fin": 21.44
+    },
+    {
+      "texto": "las",
+      "inicio": 21.48,
+      "fin": 21.6
+    },
+    {
+      "texto": "hojas",
+      "inicio": 21.653,
+      "fin": 21.92
+    },
+    {
+      "texto": "que",
+      "inicio": 21.94,
+      "fin": 22.0
+    },
+    {
+      "texto": "están",
+      "inicio": 22.04,
+      "fin": 22.24
+    },
+    {
+      "texto": "en",
+      "inicio": 22.293,
+      "fin": 22.4
+    },
+    {
+      "texto": "el",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "medio:",
+      "inicio": 22.547,
+      "fin": 23.44
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.472,
+      "fin": 23.6
+    },
+    {
+      "texto": "mil",
+      "inicio": 23.68,
+      "fin": 23.92
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 24.027,
+      "fin": 24.72
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 24.76,
+      "fin": 25.44
+    },
+    {
+      "texto": "Con",
+      "inicio": 25.72,
+      "fin": 26.56
+    },
+    {
+      "texto": "doce",
+      "inicio": 26.613,
+      "fin": 26.8
+    },
+    {
+      "texto": "meses,",
+      "inicio": 26.893,
+      "fin": 27.6
+    },
+    {
+      "texto": "es",
+      "inicio": 27.653,
+      "fin": 27.76
+    },
+    {
+      "texto": "la",
+      "inicio": 27.813,
+      "fin": 27.92
+    },
+    {
+      "texto": "misma",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 28.28,
+      "fin": 29.04
+    },
+    {
+      "texto": "de",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "enero",
+      "inicio": 29.173,
+      "fin": 29.52
+    },
+    {
+      "texto": "a",
+      "inicio": 29.64,
+      "fin": 29.76
+    },
+    {
+      "texto": "diciembre.",
+      "inicio": 29.824,
+      "fin": 30.56
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Un cliente compra treinta y siete unidades. ¿Qué descuento le toca?",
+  "texto_tts": "[curious] Un cliente compra treinta y siete unidades. ¿Qué descuento le toca?",
+  "modelo": "eleven_v3",
+  "duracion": 4.56,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.142,
+      "fin": 0.16
+    },
+    {
+      "texto": "cliente",
+      "inicio": 0.23,
+      "fin": 0.72
+    },
+    {
+      "texto": "compra",
+      "inicio": 0.789,
+      "fin": 1.2
+    },
+    {
+      "texto": "treinta",
+      "inicio": 1.28,
+      "fin": 1.76
+    },
+    {
+      "texto": "y",
+      "inicio": 1.84,
+      "fin": 1.92
+    },
+    {
+      "texto": "siete",
+      "inicio": 2.0,
+      "fin": 2.24
+    },
+    {
+      "texto": "unidades.",
+      "inicio": 2.32,
+      "fin": 3.04
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "descuento",
+      "inicio": 3.36,
+      "fin": 3.92
+    },
+    {
+      "texto": "le",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "toca?",
+      "inicio": 4.16,
+      "fin": 4.56
+    }
+  ]
+}

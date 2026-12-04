@@ -1,0 +1,355 @@
+{
+  "num": "07",
+  "titulo": "Versión 1: la tradicional",
+  "texto": "Versión uno, la tradicional. Un si que pregunta si el precio por la cantidad por uno coma diecinueve pasa de cinco mil. Para eso busca el precio con buscar equis. Y si es verdadero, lo vuelve a buscar para aplicar el descuento. Y si es falso, lo busca una tercera vez. Ciento ochenta y un caracteres, la misma búsqueda tres veces, y el uno coma diecinueve escrito tres veces.",
+  "texto_tts": "Versión uno, la tradicional. Un si que pregunta si el precio por la cantidad por uno coma diecinueve pasa de cinco mil. Para eso busca el precio con buscar equis. Y si es verdadero, lo vuelve a buscar para aplicar el descuento. Y si es falso, lo busca una tercera vez. Ciento ochenta y un caracteres, la misma búsqueda tres veces, y el uno coma diecinueve escrito tres veces.",
+  "modelo": "eleven_v3",
+  "duracion": 26.16,
+  "palabras": [
+    {
+      "texto": "Versión",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "uno,",
+      "inicio": 0.48,
+      "fin": 0.8
+    },
+    {
+      "texto": "la",
+      "inicio": 0.88,
+      "fin": 1.04
+    },
+    {
+      "texto": "tradicional.",
+      "inicio": 1.088,
+      "fin": 1.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.16,
+      "fin": 2.64
+    },
+    {
+      "texto": "si",
+      "inicio": 2.827,
+      "fin": 3.2
+    },
+    {
+      "texto": "que",
+      "inicio": 3.28,
+      "fin": 3.52
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 3.573,
+      "fin": 4.0
+    },
+    {
+      "texto": "si",
+      "inicio": 4.053,
+      "fin": 4.16
+    },
+    {
+      "texto": "el",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "precio",
+      "inicio": 4.297,
+      "fin": 4.64
+    },
+    {
+      "texto": "por",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "la",
+      "inicio": 4.827,
+      "fin": 4.88
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 4.942,
+      "fin": 5.44
+    },
+    {
+      "texto": "por",
+      "inicio": 5.54,
+      "fin": 5.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 5.9,
+      "fin": 6.08
+    },
+    {
+      "texto": "coma",
+      "inicio": 6.144,
+      "fin": 6.4
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 6.46,
+      "fin": 6.96
+    },
+    {
+      "texto": "pasa",
+      "inicio": 7.072,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 7.72,
+      "fin": 7.92
+    },
+    {
+      "texto": "mil.",
+      "inicio": 8.02,
+      "fin": 8.4
+    },
+    {
+      "texto": "Para",
+      "inicio": 8.608,
+      "fin": 9.44
+    },
+    {
+      "texto": "eso",
+      "inicio": 9.54,
+      "fin": 9.84
+    },
+    {
+      "texto": "busca",
+      "inicio": 9.907,
+      "fin": 10.24
+    },
+    {
+      "texto": "el",
+      "inicio": 10.267,
+      "fin": 10.32
+    },
+    {
+      "texto": "precio",
+      "inicio": 10.366,
+      "fin": 10.64
+    },
+    {
+      "texto": "con",
+      "inicio": 10.68,
+      "fin": 10.8
+    },
+    {
+      "texto": "buscar",
+      "inicio": 10.857,
+      "fin": 11.2
+    },
+    {
+      "texto": "equis.",
+      "inicio": 11.28,
+      "fin": 11.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.04,
+      "fin": 12.24
+    },
+    {
+      "texto": "si",
+      "inicio": 12.293,
+      "fin": 12.4
+    },
+    {
+      "texto": "es",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "verdadero,",
+      "inicio": 12.528,
+      "fin": 13.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 13.44,
+      "fin": 13.679
+    },
+    {
+      "texto": "a",
+      "inicio": 13.68,
+      "fin": 13.681
+    },
+    {
+      "texto": "buscar",
+      "inicio": 13.737,
+      "fin": 14.08
+    },
+    {
+      "texto": "para",
+      "inicio": 14.144,
+      "fin": 14.4
+    },
+    {
+      "texto": "aplicar",
+      "inicio": 14.44,
+      "fin": 14.72
+    },
+    {
+      "texto": "el",
+      "inicio": 14.773,
+      "fin": 14.88
+    },
+    {
+      "texto": "descuento.",
+      "inicio": 14.928,
+      "fin": 15.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.84,
+      "fin": 16.16
+    },
+    {
+      "texto": "si",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "es",
+      "inicio": 16.373,
+      "fin": 16.48
+    },
+    {
+      "texto": "falso,",
+      "inicio": 16.52,
+      "fin": 17.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "busca",
+      "inicio": 17.253,
+      "fin": 17.52
+    },
+    {
+      "texto": "una",
+      "inicio": 17.58,
+      "fin": 17.76
+    },
+    {
+      "texto": "tercera",
+      "inicio": 17.82,
+      "fin": 18.16
+    },
+    {
+      "texto": "vez.",
+      "inicio": 18.24,
+      "fin": 18.64
+    },
+    {
+      "texto": "Ciento",
+      "inicio": 19.08,
+      "fin": 19.68
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 19.72,
+      "fin": 20.0
+    },
+    {
+      "texto": "y",
+      "inicio": 20.08,
+      "fin": 20.16
+    },
+    {
+      "texto": "un",
+      "inicio": 20.293,
+      "fin": 20.56
+    },
+    {
+      "texto": "caracteres,",
+      "inicio": 20.596,
+      "fin": 20.961
+    },
+    {
+      "texto": "la",
+      "inicio": 21.067,
+      "fin": 21.28
+    },
+    {
+      "texto": "misma",
+      "inicio": 21.333,
+      "fin": 21.6
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 21.653,
+      "fin": 22.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 22.128,
+      "fin": 22.32
+    },
+    {
+      "texto": "veces,",
+      "inicio": 22.4,
+      "fin": 23.2
+    },
+    {
+      "texto": "y",
+      "inicio": 23.24,
+      "fin": 23.28
+    },
+    {
+      "texto": "el",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 23.5,
+      "fin": 23.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 23.728,
+      "fin": 23.92
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 23.98,
+      "fin": 24.56
+    },
+    {
+      "texto": "escrito",
+      "inicio": 24.66,
+      "fin": 25.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 25.264,
+      "fin": 25.52
+    },
+    {
+      "texto": "veces.",
+      "inicio": 25.6,
+      "fin": 26.16
+    }
+  ]
+}

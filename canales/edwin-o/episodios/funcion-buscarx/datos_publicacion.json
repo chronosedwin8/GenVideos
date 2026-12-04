@@ -1,0 +1,90 @@
+{
+ "titulo": "BUSCARX en Excel: la función que reemplaza a BUSCARV (fácil)",
+ "titulos_alternativos": [
+  "Cómo usar BUSCARX en Excel paso a paso",
+  "BUSCARX: busca a la izquierda y varias columnas"
+ ],
+ "intro": "Escribes un código y Excel te trae el producto, el precio y el stock. Aprende BUSCARX con 6 ejemplos: precio de un producto, mensaje si no existe, buscar a la izquierda, devolver varias columnas, tabla de descuentos con coincidencia aproximada y el último precio registrado. Al final, el modo 3 con patrones (expresiones regulares).",
+ "aprenderas": [
+  "Sintaxis de BUSCARX",
+  "Mensaje si no se encuentra",
+  "Buscar a la izquierda",
+  "Varias columnas a la vez",
+  "Tabla de rangos con -1",
+  "Último registro (búsqueda de abajo arriba)",
+  "Modo 3: patrones"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Escribe un código y listo",
+  "02": "Bienvenida",
+  "03": "BUSCARX aprendió a buscar patrones",
+  "04": "Qué es BUSCARX",
+  "05": "La sintaxis",
+  "06": "Ejemplo 1: el precio de un producto",
+  "07": "Ejemplo 2: cuando el código no existe",
+  "08": "Ejemplo 3: buscar hacia la izquierda",
+  "09": "Ejemplo 4: varias columnas de una vez",
+  "10": "Ejemplo 5: tabla de descuentos por cantidad",
+  "11": "Ejemplo 6: el último precio registrado",
+  "12": "Pregunta frecuente: ¿mayúsculas o minúsculas?",
+  "13": "El aporte de Edwin",
+  "14": "Errores comunes",
+  "15": "El truco: el modo tres con patrones",
+  "16": "Resumen",
+  "17": "Más en el canal y en la tienda",
+  "18": "Despedida y próximo video"
+ },
+ "fuentes": [
+  "Microsoft 365 Insider Blog: nuevos modos regex para BUSCARX y COINCIDIRX (modo de coincidencia 3)",
+  "Microsoft Support: función BUSCARX"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FuncionesDeExcel",
+  "#BUSCARX"
+ ],
+ "tags": [
+  "buscarx excel",
+  "buscarx",
+  "xlookup excel",
+  "buscarv vs buscarx",
+  "buscar a la izquierda excel",
+  "tabla de descuentos excel",
+  "funciones de excel",
+  "fórmulas de excel",
+  "excel desde cero",
+  "excel para principiantes",
+  "trucos de excel",
+  "excel en español",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Funciones esenciales de Excel",
+ "programar": "2027-02-18 07:00",
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "BUSCARV nunca pudo hacer esto #shorts",
+   "descripcion": "BUSCARX busca a la izquierda. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "buscarx excel"
+   ],
+   "programar": "2027-02-19 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tabla de descuentos con BUSCARX #shorts",
+   "descripcion": "Coincidencia aproximada con -1. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "buscarx excel"
+   ],
+   "programar": "2027-02-22 12:00"
+  }
+ ],
+ "enlaces": [
+  "📺 Con pantallas reales de Excel: Nivel Intermedio - Video 06- Función BuscarV (la función anterior a BUSCARX) → https://youtu.be/f3aNB3vZl2o",
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

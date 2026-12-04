@@ -1,0 +1,99 @@
+{
+ "titulo": "ChatGPT vs Excel: ¿quién comete menos errores con 100.000 filas?",
+ "titulos_alternativos": [
+  "Le di 100.000 filas a ChatGPT y escondí un error",
+  "Un dato entre 100.000 cambió el ranking: ChatGPT vs Excel"
+ ],
+ "intro": "Le di a ChatGPT (plan gratuito) y a Excel el mismo archivo de 100.500 ventas con cinco trampas escondidas; una de ellas, un precio cien veces más alto. ChatGPT respondió rápido y seguro… y con ese dato dentro, la tienda T10 quedó segunda en lugar de octava. Cuando le pregunté por valores atípicos, lo encontró. Excel tuvo su propio problema: el CSV trajo los precios como texto. Te muestro qué falla en cada uno y cómo revisar en segundos.",
+ "aprenderas": [
+  "Errores ruidosos vs. errores silenciosos",
+  "Por qué un CSV puede traer números como texto (y VALOR.NUMERO)",
+  "MAX y ordenar para encontrar valores atípicos",
+  "La pregunta que hizo que ChatGPT encontrara el error",
+  "Tiempo, precisión, errores y calidad: el veredicto"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "El escenario",
+  "05": "Las cinco trampas",
+  "06": "Las reglas",
+  "07": "ChatGPT: la respuesta",
+  "08": "Lo que no vio",
+  "09": "El efecto del dato",
+  "10": "La pregunta correcta",
+  "11": "Excel: el primer tropiezo",
+  "12": "Cómo se arregla",
+  "13": "Excel encuentra el error en un segundo",
+  "14": "El resultado limpio en Excel",
+  "15": "Resultado",
+  "16": "La lección",
+  "17": "Cómo pedir un análisis de verdad",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Debate",
+  "22": "Cierre"
+ },
+ "fuentes": [
+  "OpenAI: ChatGPT para Excel (beta 5 mar 2026; disponible en todos los planes desde el 5 may 2026)",
+  "Prueba propia del 28 nov 2026 en chatgpt.com (plan gratuito, archivo adjunto)",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#ChatGPT",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "chatgpt vs excel",
+  "chatgpt analizar datos",
+  "valores atipicos excel",
+  "csv numeros como texto",
+  "chatgpt errores",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-30 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Un dato entre 100.000 cambió el ranking #shorts",
+   "descripcion": "Un precio cien veces más alto y ChatGPT no lo notó. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "chatgpt vs excel",
+    "chatgpt analizar datos",
+    "valores atipicos excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-31 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "La pregunta que hizo que ChatGPT encontrara el error #shorts",
+   "descripcion": "Pídele siempre los valores atípicos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "chatgpt vs excel",
+    "chatgpt analizar datos",
+    "valores atipicos excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-03 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

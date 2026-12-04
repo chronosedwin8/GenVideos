@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Excel dice no encontrado. Pero el código sí existe.",
+  "texto_tts": "[curious] Excel dice no encontrado. Pero el código sí existe.",
+  "modelo": "eleven_v3",
+  "duracion": 3.2,
+  "palabras": [
+    {
+      "texto": "Excel",
+      "inicio": 0.369,
+      "fin": 0.48
+    },
+    {
+      "texto": "dice",
+      "inicio": 0.544,
+      "fin": 0.8
+    },
+    {
+      "texto": "no",
+      "inicio": 0.88,
+      "fin": 1.04
+    },
+    {
+      "texto": "encontrado.",
+      "inicio": 1.091,
+      "fin": 1.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 1.712,
+      "fin": 1.84
+    },
+    {
+      "texto": "el",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "código",
+      "inicio": 1.966,
+      "fin": 2.24
+    },
+    {
+      "texto": "sí",
+      "inicio": 2.293,
+      "fin": 2.4
+    },
+    {
+      "texto": "existe.",
+      "inicio": 2.491,
+      "fin": 3.2
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "num": "12",
+  "titulo": "El bonus: buscar con patrones",
+  "texto": "Y el truco que te prometí. Con el modo de búsqueda tres, buscar equis acepta expresiones regulares. Por ejemplo, P guion tres, barra invertida de, barra invertida de, significa: un código que empiece por P tres, seguido de dos dígitos cualesquiera. Lo probé y encontró P trescientos diez, con precio ochenta. Es ideal para códigos con formatos variables.",
+  "texto_tts": "Y el truco que te prometí. Con el modo de búsqueda tres, buscar equis acepta expresiones regulares. Por ejemplo, P guion tres, barra invertida de, barra invertida de, significa: un código que empiece por P tres, seguido de dos dígitos cualesquiera. Lo probé y encontró P trescientos diez, con precio ochenta. Es ideal para códigos con formatos variables.",
+  "modelo": "eleven_v3",
+  "duracion": 32.001,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "el",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "truco",
+      "inicio": 0.293,
+      "fin": 0.56
+    },
+    {
+      "texto": "que",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "te",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 0.848,
+      "fin": 1.52
+    },
+    {
+      "texto": "Con",
+      "inicio": 1.86,
+      "fin": 2.88
+    },
+    {
+      "texto": "el",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "modo",
+      "inicio": 3.024,
+      "fin": 3.28
+    },
+    {
+      "texto": "de",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 3.404,
+      "fin": 3.76
+    },
+    {
+      "texto": "tres,",
+      "inicio": 3.84,
+      "fin": 4.32
+    },
+    {
+      "texto": "buscar",
+      "inicio": 4.411,
+      "fin": 4.96
+    },
+    {
+      "texto": "equis",
+      "inicio": 5.02,
+      "fin": 5.36
+    },
+    {
+      "texto": "acepta",
+      "inicio": 5.467,
+      "fin": 6.08
+    },
+    {
+      "texto": "expresiones",
+      "inicio": 6.16,
+      "fin": 6.88
+    },
+    {
+      "texto": "regulares.",
+      "inicio": 6.933,
+      "fin": 7.92
+    },
+    {
+      "texto": "Por",
+      "inicio": 8.04,
+      "fin": 8.4
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 8.48,
+      "fin": 9.12
+    },
+    {
+      "texto": "P",
+      "inicio": 9.52,
+      "fin": 9.92
+    },
+    {
+      "texto": "guion",
+      "inicio": 10.0,
+      "fin": 10.4
+    },
+    {
+      "texto": "tres,",
+      "inicio": 10.496,
+      "fin": 11.28
+    },
+    {
+      "texto": "barra",
+      "inicio": 11.4,
+      "fin": 12.0
+    },
+    {
+      "texto": "invertida",
+      "inicio": 12.034,
+      "fin": 12.48
+    },
+    {
+      "texto": "de,",
+      "inicio": 12.64,
+      "fin": 13.2
+    },
+    {
+      "texto": "barra",
+      "inicio": 13.26,
+      "fin": 13.52
+    },
+    {
+      "texto": "invertida",
+      "inicio": 13.577,
+      "fin": 14.08
+    },
+    {
+      "texto": "de,",
+      "inicio": 14.213,
+      "fin": 14.88
+    },
+    {
+      "texto": "significa:",
+      "inicio": 14.96,
+      "fin": 15.84
+    },
+    {
+      "texto": "un",
+      "inicio": 16.053,
+      "fin": 16.48
+    },
+    {
+      "texto": "código",
+      "inicio": 16.549,
+      "fin": 16.96
+    },
+    {
+      "texto": "que",
+      "inicio": 17.0,
+      "fin": 17.12
+    },
+    {
+      "texto": "empiece",
+      "inicio": 17.16,
+      "fin": 17.52
+    },
+    {
+      "texto": "por",
+      "inicio": 17.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "P",
+      "inicio": 18.0,
+      "fin": 18.32
+    },
+    {
+      "texto": "tres,",
+      "inicio": 18.432,
+      "fin": 19.36
+    },
+    {
+      "texto": "seguido",
+      "inicio": 19.42,
+      "fin": 19.92
+    },
+    {
+      "texto": "de",
+      "inicio": 20.0,
+      "fin": 20.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.26,
+      "fin": 20.56
+    },
+    {
+      "texto": "dígitos",
+      "inicio": 20.64,
+      "fin": 21.04
+    },
+    {
+      "texto": "cualesquiera.",
+      "inicio": 21.109,
+      "fin": 22.081
+    },
+    {
+      "texto": "Lo",
+      "inicio": 22.401,
+      "fin": 23.041
+    },
+    {
+      "texto": "probé",
+      "inicio": 23.105,
+      "fin": 23.521
+    },
+    {
+      "texto": "y",
+      "inicio": 23.721,
+      "fin": 23.921
+    },
+    {
+      "texto": "encontró",
+      "inicio": 23.981,
+      "fin": 24.481
+    },
+    {
+      "texto": "P",
+      "inicio": 24.801,
+      "fin": 25.121
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 25.201,
+      "fin": 25.761
+    },
+    {
+      "texto": "diez,",
+      "inicio": 25.841,
+      "fin": 26.561
+    },
+    {
+      "texto": "con",
+      "inicio": 26.661,
+      "fin": 26.961
+    },
+    {
+      "texto": "precio",
+      "inicio": 27.03,
+      "fin": 27.441
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 27.521,
+      "fin": 28.801
+    },
+    {
+      "texto": "Es",
+      "inicio": 28.988,
+      "fin": 29.361
+    },
+    {
+      "texto": "ideal",
+      "inicio": 29.428,
+      "fin": 29.761
+    },
+    {
+      "texto": "para",
+      "inicio": 29.793,
+      "fin": 29.921
+    },
+    {
+      "texto": "códigos",
+      "inicio": 30.041,
+      "fin": 30.481
+    },
+    {
+      "texto": "con",
+      "inicio": 30.521,
+      "fin": 30.641
+    },
+    {
+      "texto": "formatos",
+      "inicio": 30.698,
+      "fin": 31.121
+    },
+    {
+      "texto": "variables.",
+      "inicio": 31.193,
+      "fin": 32.001
+    }
+  ]
+}

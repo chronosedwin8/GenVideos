@@ -1,0 +1,340 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: pedidos con datos incompletos",
+  "texto": "Primer ejemplo. Tengo diez pedidos, y en la columna B, su valor. Pero la columna está desordenada: hay celdas vacías, un pedido dice pendiente y otro dice ene a. Escribo: igual, contar, B tres dos puntos B doce, y Enter. Resultado: seis. Seis pedidos tienen un valor en número. Los vacíos y los textos quedaron por fuera. En un segundo sé cuántos pedidos ya tienen precio.",
+  "texto_tts": "Primer ejemplo. Tengo diez pedidos, y en la columna B, su valor. Pero la columna está desordenada: hay celdas vacías, un pedido dice pendiente y otro dice ene a. Escribo: igual, contar, B tres dos puntos B doce, y Enter. Resultado: seis. Seis pedidos tienen un valor en número. Los vacíos y los textos quedaron por fuera. En un segundo sé cuántos pedidos ya tienen precio.",
+  "modelo": "eleven_v3",
+  "duracion": 38.72,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.38,
+      "fin": 0.88
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.16,
+      "fin": 1.68
+    },
+    {
+      "texto": "diez",
+      "inicio": 1.74,
+      "fin": 2.0
+    },
+    {
+      "texto": "pedidos,",
+      "inicio": 2.08,
+      "fin": 2.88
+    },
+    {
+      "texto": "y",
+      "inicio": 3.28,
+      "fin": 3.68
+    },
+    {
+      "texto": "en",
+      "inicio": 3.733,
+      "fin": 3.84
+    },
+    {
+      "texto": "la",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "columna",
+      "inicio": 3.99,
+      "fin": 4.48
+    },
+    {
+      "texto": "B,",
+      "inicio": 4.64,
+      "fin": 4.88
+    },
+    {
+      "texto": "su",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "valor.",
+      "inicio": 5.44,
+      "fin": 5.92
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.176,
+      "fin": 7.2
+    },
+    {
+      "texto": "la",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 7.4,
+      "fin": 7.68
+    },
+    {
+      "texto": "está",
+      "inicio": 7.728,
+      "fin": 7.92
+    },
+    {
+      "texto": "desordenada:",
+      "inicio": 7.98,
+      "fin": 9.2
+    },
+    {
+      "texto": "hay",
+      "inicio": 9.24,
+      "fin": 9.36
+    },
+    {
+      "texto": "celdas",
+      "inicio": 9.4,
+      "fin": 9.76
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 9.82,
+      "fin": 10.96
+    },
+    {
+      "texto": "un",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "pedido",
+      "inicio": 11.109,
+      "fin": 11.52
+    },
+    {
+      "texto": "dice",
+      "inicio": 11.584,
+      "fin": 11.84
+    },
+    {
+      "texto": "pendiente",
+      "inicio": 11.92,
+      "fin": 12.8
+    },
+    {
+      "texto": "y",
+      "inicio": 13.04,
+      "fin": 13.28
+    },
+    {
+      "texto": "otro",
+      "inicio": 13.328,
+      "fin": 13.52
+    },
+    {
+      "texto": "dice",
+      "inicio": 13.6,
+      "fin": 13.92
+    },
+    {
+      "texto": "ene",
+      "inicio": 14.053,
+      "fin": 14.4
+    },
+    {
+      "texto": "a.",
+      "inicio": 14.52,
+      "fin": 14.8
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 15.227,
+      "fin": 16.56
+    },
+    {
+      "texto": "igual,",
+      "inicio": 16.707,
+      "fin": 17.52
+    },
+    {
+      "texto": "contar,",
+      "inicio": 17.68,
+      "fin": 18.8
+    },
+    {
+      "texto": "B",
+      "inicio": 19.28,
+      "fin": 19.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.84,
+      "fin": 20.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.3,
+      "fin": 20.72
+    },
+    {
+      "texto": "puntos",
+      "inicio": 20.8,
+      "fin": 21.28
+    },
+    {
+      "texto": "B",
+      "inicio": 21.6,
+      "fin": 21.92
+    },
+    {
+      "texto": "doce,",
+      "inicio": 21.973,
+      "fin": 22.48
+    },
+    {
+      "texto": "y",
+      "inicio": 22.76,
+      "fin": 23.04
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 23.133,
+      "fin": 23.6
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 23.771,
+      "fin": 25.2
+    },
+    {
+      "texto": "seis.",
+      "inicio": 25.376,
+      "fin": 26.24
+    },
+    {
+      "texto": "Seis",
+      "inicio": 26.533,
+      "fin": 27.2
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 27.3,
+      "fin": 28.0
+    },
+    {
+      "texto": "tienen",
+      "inicio": 28.08,
+      "fin": 28.56
+    },
+    {
+      "texto": "un",
+      "inicio": 28.587,
+      "fin": 28.64
+    },
+    {
+      "texto": "valor",
+      "inicio": 28.707,
+      "fin": 29.04
+    },
+    {
+      "texto": "en",
+      "inicio": 29.173,
+      "fin": 29.44
+    },
+    {
+      "texto": "número.",
+      "inicio": 29.52,
+      "fin": 30.08
+    },
+    {
+      "texto": "Los",
+      "inicio": 30.3,
+      "fin": 30.96
+    },
+    {
+      "texto": "vacíos",
+      "inicio": 31.02,
+      "fin": 31.6
+    },
+    {
+      "texto": "y",
+      "inicio": 31.72,
+      "fin": 31.84
+    },
+    {
+      "texto": "los",
+      "inicio": 31.88,
+      "fin": 32.0
+    },
+    {
+      "texto": "textos",
+      "inicio": 32.096,
+      "fin": 32.72
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 32.784,
+      "fin": 33.28
+    },
+    {
+      "texto": "por",
+      "inicio": 33.32,
+      "fin": 33.44
+    },
+    {
+      "texto": "fuera.",
+      "inicio": 33.507,
+      "fin": 33.92
+    },
+    {
+      "texto": "En",
+      "inicio": 34.293,
+      "fin": 35.04
+    },
+    {
+      "texto": "un",
+      "inicio": 35.093,
+      "fin": 35.2
+    },
+    {
+      "texto": "segundo",
+      "inicio": 35.28,
+      "fin": 35.84
+    },
+    {
+      "texto": "sé",
+      "inicio": 35.973,
+      "fin": 36.24
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 36.293,
+      "fin": 36.8
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 36.86,
+      "fin": 37.44
+    },
+    {
+      "texto": "ya",
+      "inicio": 37.573,
+      "fin": 37.84
+    },
+    {
+      "texto": "tienen",
+      "inicio": 37.886,
+      "fin": 38.16
+    },
+    {
+      "texto": "precio.",
+      "inicio": 38.229,
+      "fin": 38.72
+    }
+  ]
+}

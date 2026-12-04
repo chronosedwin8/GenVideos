@@ -1,0 +1,260 @@
+{
+  "num": "06",
+  "titulo": "Prueba 1: la búsqueda básica",
+  "texto": "Prueba uno. Busco el código P doscientos cinco. Buscar uve: el código, la tabla de A a C, la columna tres y falso. Resultado: cuatrocientos cincuenta. Buscar equis: el código, dónde buscarlo y qué devolver. Cuatrocientos cincuenta. Empate. Pero fíjate que buscar equis no necesita contar columnas ni escribir falso.",
+  "texto_tts": "Prueba uno. Busco el código P doscientos cinco. Buscar uve: el código, la tabla de A a C, la columna tres y falso. Resultado: cuatrocientos cincuenta. Buscar equis: el código, dónde buscarlo y qué devolver. Cuatrocientos cincuenta. Empate. Pero fíjate que buscar equis no necesita contar columnas ni escribir falso.",
+  "modelo": "eleven_v3",
+  "duracion": 33.68,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.5,
+      "fin": 0.96
+    },
+    {
+      "texto": "Busco",
+      "inicio": 1.1,
+      "fin": 1.68
+    },
+    {
+      "texto": "el",
+      "inicio": 1.76,
+      "fin": 1.92
+    },
+    {
+      "texto": "código",
+      "inicio": 2.034,
+      "fin": 2.72
+    },
+    {
+      "texto": "P",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 3.16,
+      "fin": 3.92
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 3.987,
+      "fin": 4.48
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 4.72,
+      "fin": 5.68
+    },
+    {
+      "texto": "uve:",
+      "inicio": 5.84,
+      "fin": 6.32
+    },
+    {
+      "texto": "el",
+      "inicio": 6.587,
+      "fin": 7.12
+    },
+    {
+      "texto": "código,",
+      "inicio": 7.2,
+      "fin": 7.76
+    },
+    {
+      "texto": "la",
+      "inicio": 7.893,
+      "fin": 8.16
+    },
+    {
+      "texto": "tabla",
+      "inicio": 8.253,
+      "fin": 8.72
+    },
+    {
+      "texto": "de",
+      "inicio": 8.827,
+      "fin": 9.04
+    },
+    {
+      "texto": "A",
+      "inicio": 9.2,
+      "fin": 9.36
+    },
+    {
+      "texto": "a",
+      "inicio": 9.52,
+      "fin": 9.68
+    },
+    {
+      "texto": "C,",
+      "inicio": 9.84,
+      "fin": 10.16
+    },
+    {
+      "texto": "la",
+      "inicio": 10.4,
+      "fin": 10.88
+    },
+    {
+      "texto": "columna",
+      "inicio": 10.96,
+      "fin": 11.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.68,
+      "fin": 12.32
+    },
+    {
+      "texto": "y",
+      "inicio": 12.64,
+      "fin": 12.96
+    },
+    {
+      "texto": "falso.",
+      "inicio": 13.24,
+      "fin": 14.16
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 14.309,
+      "fin": 15.68
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 15.76,
+      "fin": 16.56
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 16.6,
+      "fin": 17.36
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 17.6,
+      "fin": 18.72
+    },
+    {
+      "texto": "equis:",
+      "inicio": 18.82,
+      "fin": 19.6
+    },
+    {
+      "texto": "el",
+      "inicio": 19.813,
+      "fin": 20.24
+    },
+    {
+      "texto": "código,",
+      "inicio": 20.32,
+      "fin": 20.96
+    },
+    {
+      "texto": "dónde",
+      "inicio": 21.12,
+      "fin": 21.6
+    },
+    {
+      "texto": "buscarlo",
+      "inicio": 21.669,
+      "fin": 22.24
+    },
+    {
+      "texto": "y",
+      "inicio": 22.4,
+      "fin": 22.56
+    },
+    {
+      "texto": "qué",
+      "inicio": 22.64,
+      "fin": 22.88
+    },
+    {
+      "texto": "devolver.",
+      "inicio": 22.92,
+      "fin": 23.52
+    },
+    {
+      "texto": "Cuatrocientos",
+      "inicio": 23.733,
+      "fin": 24.8
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 24.88,
+      "fin": 25.6
+    },
+    {
+      "texto": "Empate.",
+      "inicio": 25.8,
+      "fin": 26.8
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.976,
+      "fin": 27.68
+    },
+    {
+      "texto": "fíjate",
+      "inicio": 27.72,
+      "fin": 28.08
+    },
+    {
+      "texto": "que",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "buscar",
+      "inicio": 28.411,
+      "fin": 28.96
+    },
+    {
+      "texto": "equis",
+      "inicio": 29.04,
+      "fin": 29.44
+    },
+    {
+      "texto": "no",
+      "inicio": 29.68,
+      "fin": 30.16
+    },
+    {
+      "texto": "necesita",
+      "inicio": 30.231,
+      "fin": 30.8
+    },
+    {
+      "texto": "contar",
+      "inicio": 30.869,
+      "fin": 31.28
+    },
+    {
+      "texto": "columnas",
+      "inicio": 31.349,
+      "fin": 32.0
+    },
+    {
+      "texto": "ni",
+      "inicio": 32.107,
+      "fin": 32.32
+    },
+    {
+      "texto": "escribir",
+      "inicio": 32.387,
+      "fin": 32.88
+    },
+    {
+      "texto": "falso.",
+      "inicio": 33.04,
+      "fin": 33.68
+    }
+  ]
+}

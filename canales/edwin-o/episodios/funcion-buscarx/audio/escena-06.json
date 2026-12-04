@@ -1,0 +1,375 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: el precio de un producto",
+  "texto": "Primer ejemplo. Tengo un catálogo con código, producto, precio y stock. En F dos escribo el código P ciento tres. Al lado escribo: igual, buscar equis, F dos, punto y coma, la columna de códigos, punto y coma, la columna de precios. Enter: trescientos diez, el precio del monitor. Y si cambio el código a P ciento uno, el precio cambia a mil doscientos. Sin contar columnas, y sin escribir falso al final.",
+  "texto_tts": "Primer ejemplo. Tengo un catálogo con código, producto, precio y stock. En F dos escribo el código P ciento tres. Al lado escribo: igual, buscar equis, F dos, punto y coma, la columna de códigos, punto y coma, la columna de precios. Enter: trescientos diez, el precio del monitor. Y si cambio el código a P ciento uno, el precio cambia a mil doscientos. Sin contar columnas, y sin escribir falso al final.",
+  "modelo": "eleven_v3",
+  "duracion": 37.68,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.12,
+      "fin": 1.6
+    },
+    {
+      "texto": "un",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "catálogo",
+      "inicio": 1.74,
+      "fin": 2.24
+    },
+    {
+      "texto": "con",
+      "inicio": 2.3,
+      "fin": 2.48
+    },
+    {
+      "texto": "código,",
+      "inicio": 2.56,
+      "fin": 3.2
+    },
+    {
+      "texto": "producto,",
+      "inicio": 3.271,
+      "fin": 4.08
+    },
+    {
+      "texto": "precio",
+      "inicio": 4.149,
+      "fin": 4.56
+    },
+    {
+      "texto": "y",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "stock.",
+      "inicio": 4.88,
+      "fin": 5.36
+    },
+    {
+      "texto": "En",
+      "inicio": 5.733,
+      "fin": 6.48
+    },
+    {
+      "texto": "F",
+      "inicio": 6.64,
+      "fin": 6.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.9,
+      "fin": 7.2
+    },
+    {
+      "texto": "escribo",
+      "inicio": 7.293,
+      "fin": 7.84
+    },
+    {
+      "texto": "el",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "código",
+      "inicio": 8.0,
+      "fin": 8.48
+    },
+    {
+      "texto": "P",
+      "inicio": 8.72,
+      "fin": 8.96
+    },
+    {
+      "texto": "ciento",
+      "inicio": 9.12,
+      "fin": 9.44
+    },
+    {
+      "texto": "tres.",
+      "inicio": 9.52,
+      "fin": 10.08
+    },
+    {
+      "texto": "Al",
+      "inicio": 10.373,
+      "fin": 10.96
+    },
+    {
+      "texto": "lado",
+      "inicio": 11.024,
+      "fin": 11.28
+    },
+    {
+      "texto": "escribo:",
+      "inicio": 11.333,
+      "fin": 11.84
+    },
+    {
+      "texto": "igual,",
+      "inicio": 11.96,
+      "fin": 12.64
+    },
+    {
+      "texto": "buscar",
+      "inicio": 12.766,
+      "fin": 13.52
+    },
+    {
+      "texto": "equis,",
+      "inicio": 13.64,
+      "fin": 14.48
+    },
+    {
+      "texto": "F",
+      "inicio": 14.88,
+      "fin": 15.28
+    },
+    {
+      "texto": "dos,",
+      "inicio": 15.36,
+      "fin": 15.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "texto": "y",
+      "inicio": 16.32,
+      "fin": 16.4
+    },
+    {
+      "texto": "coma,",
+      "inicio": 16.464,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 17.04,
+      "fin": 17.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 17.42,
+      "fin": 17.84
+    },
+    {
+      "texto": "de",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "códigos,",
+      "inicio": 18.08,
+      "fin": 19.12
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.16,
+      "fin": 19.36
+    },
+    {
+      "texto": "y",
+      "inicio": 19.44,
+      "fin": 19.52
+    },
+    {
+      "texto": "coma,",
+      "inicio": 19.584,
+      "fin": 20.08
+    },
+    {
+      "texto": "la",
+      "inicio": 20.16,
+      "fin": 20.32
+    },
+    {
+      "texto": "columna",
+      "inicio": 20.38,
+      "fin": 20.8
+    },
+    {
+      "texto": "de",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "precios.",
+      "inicio": 21.04,
+      "fin": 21.68
+    },
+    {
+      "texto": "Enter:",
+      "inicio": 21.893,
+      "fin": 23.4
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 23.488,
+      "fin": 24.24
+    },
+    {
+      "texto": "diez,",
+      "inicio": 24.28,
+      "fin": 24.88
+    },
+    {
+      "texto": "el",
+      "inicio": 25.013,
+      "fin": 25.28
+    },
+    {
+      "texto": "precio",
+      "inicio": 25.349,
+      "fin": 25.76
+    },
+    {
+      "texto": "del",
+      "inicio": 25.8,
+      "fin": 25.92
+    },
+    {
+      "texto": "monitor.",
+      "inicio": 25.98,
+      "fin": 26.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.04,
+      "fin": 27.52
+    },
+    {
+      "texto": "si",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "cambio",
+      "inicio": 27.726,
+      "fin": 28.0
+    },
+    {
+      "texto": "el",
+      "inicio": 28.093,
+      "fin": 28.28
+    },
+    {
+      "texto": "código",
+      "inicio": 28.32,
+      "fin": 28.56
+    },
+    {
+      "texto": "a",
+      "inicio": 28.72,
+      "fin": 28.88
+    },
+    {
+      "texto": "P",
+      "inicio": 29.04,
+      "fin": 29.2
+    },
+    {
+      "texto": "ciento",
+      "inicio": 29.44,
+      "fin": 29.92
+    },
+    {
+      "texto": "uno,",
+      "inicio": 30.0,
+      "fin": 30.48
+    },
+    {
+      "texto": "el",
+      "inicio": 30.64,
+      "fin": 30.96
+    },
+    {
+      "texto": "precio",
+      "inicio": 31.017,
+      "fin": 31.36
+    },
+    {
+      "texto": "cambia",
+      "inicio": 31.424,
+      "fin": 31.84
+    },
+    {
+      "texto": "a",
+      "inicio": 32.0,
+      "fin": 32.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 32.22,
+      "fin": 32.4
+    },
+    {
+      "texto": "doscientos.",
+      "inicio": 32.48,
+      "fin": 33.36
+    },
+    {
+      "texto": "Sin",
+      "inicio": 33.62,
+      "fin": 34.4
+    },
+    {
+      "texto": "contar",
+      "inicio": 34.469,
+      "fin": 34.88
+    },
+    {
+      "texto": "columnas,",
+      "inicio": 34.949,
+      "fin": 35.76
+    },
+    {
+      "texto": "y",
+      "inicio": 35.8,
+      "fin": 35.84
+    },
+    {
+      "texto": "sin",
+      "inicio": 35.94,
+      "fin": 36.24
+    },
+    {
+      "texto": "escribir",
+      "inicio": 36.293,
+      "fin": 36.72
+    },
+    {
+      "texto": "falso",
+      "inicio": 36.8,
+      "fin": 37.12
+    },
+    {
+      "texto": "al",
+      "inicio": 37.147,
+      "fin": 37.2
+    },
+    {
+      "texto": "final.",
+      "inicio": 37.267,
+      "fin": 37.68
+    }
+  ]
+}

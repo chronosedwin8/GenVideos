@@ -1,0 +1,350 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una lista de compras de clientes que se armó copiando datos de tres personas distintas. Cada una escribió los nombres a su manera. Ana Ruiz aparece normal, en minúsculas, en mayúsculas, y una vez con un espacio al final que no se ve. Luis Peña aparece dos veces igual. Y la gerente quiere esto: ¿Cuánto nos compraron en total y cuántos clientes distintos tenemos?",
+  "texto_tts": "El escenario: una lista de compras de clientes que se armó copiando datos de tres personas distintas. Cada una escribió los nombres a su manera. Ana Ruiz aparece normal, en minúsculas, en mayúsculas, y una vez con un espacio al final que no se ve. Luis Peña aparece dos veces igual. Y la gerente quiere esto: {jefe}¿Cuánto nos compraron en total y cuántos clientes distintos tenemos?{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 28.33,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.2,
+      "fin": 0.88
+    },
+    {
+      "texto": "una",
+      "inicio": 1.0,
+      "fin": 1.36
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.427,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "compras",
+      "inicio": 1.893,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "clientes",
+      "inicio": 2.471,
+      "fin": 3.04
+    },
+    {
+      "texto": "que",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "se",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "armó",
+      "inicio": 3.4,
+      "fin": 3.6
+    },
+    {
+      "texto": "copiando",
+      "inicio": 3.66,
+      "fin": 4.24
+    },
+    {
+      "texto": "datos",
+      "inicio": 4.333,
+      "fin": 4.8
+    },
+    {
+      "texto": "de",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.088,
+      "fin": 5.28
+    },
+    {
+      "texto": "personas",
+      "inicio": 5.342,
+      "fin": 5.84
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 5.91,
+      "fin": 6.72
+    },
+    {
+      "texto": "Cada",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.74,
+      "fin": 7.92
+    },
+    {
+      "texto": "escribió",
+      "inicio": 7.973,
+      "fin": 8.4
+    },
+    {
+      "texto": "los",
+      "inicio": 8.42,
+      "fin": 8.48
+    },
+    {
+      "texto": "nombres",
+      "inicio": 8.55,
+      "fin": 9.04
+    },
+    {
+      "texto": "a",
+      "inicio": 9.12,
+      "fin": 9.2
+    },
+    {
+      "texto": "su",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "manera.",
+      "inicio": 9.429,
+      "fin": 9.92
+    },
+    {
+      "texto": "Ana",
+      "inicio": 10.22,
+      "fin": 11.12
+    },
+    {
+      "texto": "Ruiz",
+      "inicio": 11.216,
+      "fin": 11.6
+    },
+    {
+      "texto": "aparece",
+      "inicio": 11.667,
+      "fin": 12.24
+    },
+    {
+      "texto": "normal,",
+      "inicio": 12.32,
+      "fin": 12.96
+    },
+    {
+      "texto": "en",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "minúsculas,",
+      "inicio": 13.18,
+      "fin": 14.4
+    },
+    {
+      "texto": "en",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "mayúsculas,",
+      "inicio": 14.56,
+      "fin": 15.44
+    },
+    {
+      "texto": "y",
+      "inicio": 15.64,
+      "fin": 15.84
+    },
+    {
+      "texto": "una",
+      "inicio": 15.9,
+      "fin": 16.08
+    },
+    {
+      "texto": "vez",
+      "inicio": 16.14,
+      "fin": 16.32
+    },
+    {
+      "texto": "con",
+      "inicio": 16.38,
+      "fin": 16.56
+    },
+    {
+      "texto": "un",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "espacio",
+      "inicio": 16.69,
+      "fin": 17.04
+    },
+    {
+      "texto": "al",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "final",
+      "inicio": 17.187,
+      "fin": 17.52
+    },
+    {
+      "texto": "que",
+      "inicio": 17.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "no",
+      "inicio": 17.707,
+      "fin": 17.76
+    },
+    {
+      "texto": "se",
+      "inicio": 17.813,
+      "fin": 17.92
+    },
+    {
+      "texto": "ve.",
+      "inicio": 18.0,
+      "fin": 18.24
+    },
+    {
+      "texto": "Luis",
+      "inicio": 18.496,
+      "fin": 19.52
+    },
+    {
+      "texto": "Peña",
+      "inicio": 19.6,
+      "fin": 20.0
+    },
+    {
+      "texto": "aparece",
+      "inicio": 20.067,
+      "fin": 20.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.64,
+      "fin": 20.88
+    },
+    {
+      "texto": "veces",
+      "inicio": 20.947,
+      "fin": 21.28
+    },
+    {
+      "texto": "igual.",
+      "inicio": 21.373,
+      "fin": 21.841
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.36,
+      "fin": 22.88
+    },
+    {
+      "texto": "la",
+      "inicio": 22.933,
+      "fin": 23.04
+    },
+    {
+      "texto": "gerente",
+      "inicio": 23.08,
+      "fin": 23.52
+    },
+    {
+      "texto": "quiere",
+      "inicio": 23.554,
+      "fin": 23.76
+    },
+    {
+      "texto": "esto:",
+      "inicio": 23.84,
+      "fin": 24.24
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 24.49,
+      "fin": 24.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "nos",
+      "inicio": 24.83,
+      "fin": 24.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "compraron",
+      "inicio": 24.93,
+      "fin": 25.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "en",
+      "inicio": 25.317,
+      "fin": 25.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "total",
+      "inicio": 25.437,
+      "fin": 25.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 25.97,
+      "fin": 26.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 26.223,
+      "fin": 26.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "clientes",
+      "inicio": 26.534,
+      "fin": 26.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "distintos",
+      "inicio": 26.95,
+      "fin": 27.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "tenemos?",
+      "inicio": 27.52,
+      "fin": 28.33,
+      "voz": "jefe"
+    }
+  ]
+}

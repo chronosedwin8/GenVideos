@@ -1,0 +1,394 @@
+{
+  "num": "10",
+  "titulo": "La pregunta correcta",
+  "texto": "Entonces le hice una pregunta concreta: ¿revisaste si hay precios fuera de lo normal para su categoría? Y fue honesto: No. En el análisis anterior revisé precios vacíos, precios negativos, cantidades negativas y duplicados, pero no hice una prueba estadística para detectar precios atípicos. En quince segundos encontró la venta, calculó que era unas noventa y tres veces el precio normal, y advirtió que la tienda y el mes quedaban artificialmente favorecidos.",
+  "texto_tts": "Entonces le hice una pregunta concreta: ¿revisaste si hay precios fuera de lo normal para su categoría? Y fue honesto: {ia}No. En el análisis anterior revisé precios vacíos, precios negativos, cantidades negativas y duplicados, pero no hice una prueba estadística para detectar precios atípicos.{/ia} En quince segundos encontró la venta, calculó que era unas noventa y tres veces el precio normal, y advirtió que la tienda y el mes quedaban artificialmente favorecidos.",
+  "modelo": "eleven_v3",
+  "duracion": 29.38,
+  "palabras": [
+    {
+      "texto": "Entonces",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "le",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "hice",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "una",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.844,
+      "fin": 1.2
+    },
+    {
+      "texto": "concreta:",
+      "inicio": 1.26,
+      "fin": 1.92
+    },
+    {
+      "texto": "¿revisaste",
+      "inicio": 2.04,
+      "fin": 2.88
+    },
+    {
+      "texto": "si",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "hay",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "precios",
+      "inicio": 3.25,
+      "fin": 3.6
+    },
+    {
+      "texto": "fuera",
+      "inicio": 3.653,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "normal",
+      "inicio": 4.137,
+      "fin": 4.48
+    },
+    {
+      "texto": "para",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "su",
+      "inicio": 4.773,
+      "fin": 4.88
+    },
+    {
+      "texto": "categoría?",
+      "inicio": 4.94,
+      "fin": 5.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.12,
+      "fin": 6.56
+    },
+    {
+      "texto": "fue",
+      "inicio": 6.62,
+      "fin": 6.8
+    },
+    {
+      "texto": "honesto:",
+      "inicio": 6.857,
+      "fin": 7.76
+    },
+    {
+      "texto": "No.",
+      "inicio": 8.01,
+      "fin": 8.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "En",
+      "inicio": 8.41,
+      "fin": 8.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 8.757,
+      "fin": 8.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "análisis",
+      "inicio": 8.858,
+      "fin": 9.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "anterior",
+      "inicio": 9.423,
+      "fin": 9.85,
+      "voz": "ia"
+    },
+    {
+      "texto": "revisé",
+      "inicio": 9.93,
+      "fin": 10.41,
+      "voz": "ia"
+    },
+    {
+      "texto": "precios",
+      "inicio": 10.47,
+      "fin": 10.89,
+      "voz": "ia"
+    },
+    {
+      "texto": "vacíos,",
+      "inicio": 10.95,
+      "fin": 11.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "precios",
+      "inicio": 11.65,
+      "fin": 11.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "negativos,",
+      "inicio": 11.99,
+      "fin": 12.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "cantidades",
+      "inicio": 12.842,
+      "fin": 13.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "negativas",
+      "inicio": 13.41,
+      "fin": 13.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "y",
+      "inicio": 13.97,
+      "fin": 14.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "duplicados,",
+      "inicio": 14.067,
+      "fin": 14.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "pero",
+      "inicio": 15.018,
+      "fin": 15.21,
+      "voz": "ia"
+    },
+    {
+      "texto": "no",
+      "inicio": 15.263,
+      "fin": 15.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "hice",
+      "inicio": 15.41,
+      "fin": 15.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "una",
+      "inicio": 15.65,
+      "fin": 15.77,
+      "voz": "ia"
+    },
+    {
+      "texto": "prueba",
+      "inicio": 15.816,
+      "fin": 16.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "estadística",
+      "inicio": 16.13,
+      "fin": 16.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "para",
+      "inicio": 16.778,
+      "fin": 16.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "detectar",
+      "inicio": 17.027,
+      "fin": 17.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "precios",
+      "inicio": 17.5,
+      "fin": 17.85,
+      "voz": "ia"
+    },
+    {
+      "texto": "atípicos.",
+      "inicio": 17.903,
+      "fin": 18.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "En",
+      "inicio": 18.98,
+      "fin": 19.14
+    },
+    {
+      "texto": "quince",
+      "inicio": 19.167,
+      "fin": 19.46
+    },
+    {
+      "texto": "segundos",
+      "inicio": 19.522,
+      "fin": 20.02
+    },
+    {
+      "texto": "encontró",
+      "inicio": 20.07,
+      "fin": 20.5
+    },
+    {
+      "texto": "la",
+      "inicio": 20.553,
+      "fin": 20.66
+    },
+    {
+      "texto": "venta,",
+      "inicio": 20.727,
+      "fin": 21.22
+    },
+    {
+      "texto": "calculó",
+      "inicio": 21.277,
+      "fin": 21.7
+    },
+    {
+      "texto": "que",
+      "inicio": 21.72,
+      "fin": 21.78
+    },
+    {
+      "texto": "era",
+      "inicio": 21.84,
+      "fin": 22.02
+    },
+    {
+      "texto": "unas",
+      "inicio": 22.1,
+      "fin": 22.42
+    },
+    {
+      "texto": "noventa",
+      "inicio": 22.473,
+      "fin": 22.9
+    },
+    {
+      "texto": "y",
+      "inicio": 22.94,
+      "fin": 22.98
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.028,
+      "fin": 23.22
+    },
+    {
+      "texto": "veces",
+      "inicio": 23.287,
+      "fin": 23.62
+    },
+    {
+      "texto": "el",
+      "inicio": 23.647,
+      "fin": 23.7
+    },
+    {
+      "texto": "precio",
+      "inicio": 23.746,
+      "fin": 24.02
+    },
+    {
+      "texto": "normal,",
+      "inicio": 24.089,
+      "fin": 25.22
+    },
+    {
+      "texto": "y",
+      "inicio": 25.26,
+      "fin": 25.3
+    },
+    {
+      "texto": "advirtió",
+      "inicio": 25.34,
+      "fin": 25.78
+    },
+    {
+      "texto": "que",
+      "inicio": 25.82,
+      "fin": 25.94
+    },
+    {
+      "texto": "la",
+      "inicio": 25.967,
+      "fin": 26.02
+    },
+    {
+      "texto": "tienda",
+      "inicio": 26.1,
+      "fin": 26.5
+    },
+    {
+      "texto": "y",
+      "inicio": 26.54,
+      "fin": 26.58
+    },
+    {
+      "texto": "el",
+      "inicio": 26.607,
+      "fin": 26.66
+    },
+    {
+      "texto": "mes",
+      "inicio": 26.76,
+      "fin": 27.06
+    },
+    {
+      "texto": "quedaban",
+      "inicio": 27.124,
+      "fin": 27.54
+    },
+    {
+      "texto": "artificialmente",
+      "inicio": 27.605,
+      "fin": 28.42
+    },
+    {
+      "texto": "favorecidos.",
+      "inicio": 28.48,
+      "fin": 29.38
+    }
+  ]
+}

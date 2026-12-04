@@ -1,0 +1,295 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: la lista de asistencia",
+  "texto": "Primer ejemplo. Tengo una lista de asistencia con quince renglones, pero algunos están vacíos. Escribo: igual, contara, K tres dos puntos K diecisiete, y Enter. Resultado: doce personas. Si hubiera usado contar, me habría dado cero, porque los nombres son texto. Y si mañana agrego a alguien en un renglón vacío, el conteo sube a trece solito.",
+  "texto_tts": "Primer ejemplo. Tengo una lista de asistencia con quince renglones, pero algunos están vacíos. Escribo: igual, contara, K tres dos puntos K diecisiete, y Enter. Resultado: doce personas. Si hubiera usado contar, me habría dado cero, porque los nombres son texto. Y si mañana agrego a alguien en un renglón vacío, el conteo sube a trece solito.",
+  "modelo": "eleven_v3",
+  "duracion": 27.52,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.08,
+      "fin": 1.6
+    },
+    {
+      "texto": "una",
+      "inicio": 1.64,
+      "fin": 1.76
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.813,
+      "fin": 2.08
+    },
+    {
+      "texto": "de",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "asistencia",
+      "inicio": 2.213,
+      "fin": 2.96
+    },
+    {
+      "texto": "con",
+      "inicio": 3.06,
+      "fin": 3.36
+    },
+    {
+      "texto": "quince",
+      "inicio": 3.44,
+      "fin": 3.84
+    },
+    {
+      "texto": "renglones,",
+      "inicio": 3.92,
+      "fin": 5.12
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.152,
+      "fin": 5.28
+    },
+    {
+      "texto": "algunos",
+      "inicio": 5.32,
+      "fin": 5.6
+    },
+    {
+      "texto": "están",
+      "inicio": 5.653,
+      "fin": 5.92
+    },
+    {
+      "texto": "vacíos.",
+      "inicio": 5.98,
+      "fin": 6.72
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 6.88,
+      "fin": 7.96
+    },
+    {
+      "texto": "igual,",
+      "inicio": 8.02,
+      "fin": 8.4
+    },
+    {
+      "texto": "contara,",
+      "inicio": 8.528,
+      "fin": 9.84
+    },
+    {
+      "texto": "K",
+      "inicio": 9.96,
+      "fin": 10.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.54,
+      "fin": 10.72
+    },
+    {
+      "texto": "puntos",
+      "inicio": 10.811,
+      "fin": 11.36
+    },
+    {
+      "texto": "K",
+      "inicio": 11.56,
+      "fin": 11.76
+    },
+    {
+      "texto": "diecisiete,",
+      "inicio": 11.84,
+      "fin": 12.481
+    },
+    {
+      "texto": "y",
+      "inicio": 12.72,
+      "fin": 12.96
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 13.04,
+      "fin": 13.52
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 13.634,
+      "fin": 14.64
+    },
+    {
+      "texto": "doce",
+      "inicio": 14.853,
+      "fin": 15.36
+    },
+    {
+      "texto": "personas.",
+      "inicio": 15.44,
+      "fin": 16.24
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.373,
+      "fin": 16.64
+    },
+    {
+      "texto": "hubiera",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "usado",
+      "inicio": 17.027,
+      "fin": 17.36
+    },
+    {
+      "texto": "contar,",
+      "inicio": 17.451,
+      "fin": 18.16
+    },
+    {
+      "texto": "me",
+      "inicio": 18.267,
+      "fin": 18.48
+    },
+    {
+      "texto": "habría",
+      "inicio": 18.52,
+      "fin": 18.8
+    },
+    {
+      "texto": "dado",
+      "inicio": 18.864,
+      "fin": 19.12
+    },
+    {
+      "texto": "cero,",
+      "inicio": 19.2,
+      "fin": 19.68
+    },
+    {
+      "texto": "porque",
+      "inicio": 19.714,
+      "fin": 19.92
+    },
+    {
+      "texto": "los",
+      "inicio": 19.96,
+      "fin": 20.08
+    },
+    {
+      "texto": "nombres",
+      "inicio": 20.13,
+      "fin": 20.48
+    },
+    {
+      "texto": "son",
+      "inicio": 20.54,
+      "fin": 20.72
+    },
+    {
+      "texto": "texto.",
+      "inicio": 20.827,
+      "fin": 21.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.68,
+      "fin": 21.92
+    },
+    {
+      "texto": "si",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "mañana",
+      "inicio": 22.137,
+      "fin": 22.48
+    },
+    {
+      "texto": "agrego",
+      "inicio": 22.533,
+      "fin": 22.88
+    },
+    {
+      "texto": "a",
+      "inicio": 22.98,
+      "fin": 23.08
+    },
+    {
+      "texto": "alguien",
+      "inicio": 23.105,
+      "fin": 23.28
+    },
+    {
+      "texto": "en",
+      "inicio": 23.36,
+      "fin": 23.52
+    },
+    {
+      "texto": "un",
+      "inicio": 23.573,
+      "fin": 23.68
+    },
+    {
+      "texto": "renglón",
+      "inicio": 23.733,
+      "fin": 24.08
+    },
+    {
+      "texto": "vacío,",
+      "inicio": 24.16,
+      "fin": 24.96
+    },
+    {
+      "texto": "el",
+      "inicio": 25.013,
+      "fin": 25.12
+    },
+    {
+      "texto": "conteo",
+      "inicio": 25.187,
+      "fin": 25.6
+    },
+    {
+      "texto": "sube",
+      "inicio": 25.68,
+      "fin": 26.0
+    },
+    {
+      "texto": "a",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "trece",
+      "inicio": 26.3,
+      "fin": 26.72
+    },
+    {
+      "texto": "solito.",
+      "inicio": 26.84,
+      "fin": 27.52
+    }
+  ]
+}

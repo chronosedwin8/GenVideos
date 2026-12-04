@@ -1,0 +1,325 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: dos condiciones con Y",
+  "texto": "Quinto ejemplo. Quiero marcar a quienes aprobaron, pero por poco: nota de sesenta o más, y menor de setenta. Son dos condiciones al mismo tiempo, así que uso la función Y dentro del si. Si se cumplen las dos, escribe por poco. Marta, con sesenta, queda marcada. Si te basta con que se cumpla una sola condición, cambias la Y por la O.",
+  "texto_tts": "Quinto ejemplo. Quiero marcar a quienes aprobaron, pero por poco: nota de sesenta o más, y menor de setenta. Son dos condiciones al mismo tiempo, así que uso la función Y dentro del si. Si se cumplen las dos, escribe por poco. Marta, con sesenta, queda marcada. Si te basta con que se cumpla una sola condición, cambias la Y por la O.",
+  "modelo": "eleven_v3",
+  "duracion": 29.04,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.3,
+      "fin": 0.88
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 1.173,
+      "fin": 1.92
+    },
+    {
+      "texto": "marcar",
+      "inicio": 1.98,
+      "fin": 2.4
+    },
+    {
+      "texto": "a",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "quienes",
+      "inicio": 2.69,
+      "fin": 3.04
+    },
+    {
+      "texto": "aprobaron,",
+      "inicio": 3.12,
+      "fin": 3.92
+    },
+    {
+      "texto": "pero",
+      "inicio": 3.952,
+      "fin": 4.08
+    },
+    {
+      "texto": "por",
+      "inicio": 4.14,
+      "fin": 4.32
+    },
+    {
+      "texto": "poco:",
+      "inicio": 4.4,
+      "fin": 4.88
+    },
+    {
+      "texto": "nota",
+      "inicio": 5.072,
+      "fin": 5.84
+    },
+    {
+      "texto": "de",
+      "inicio": 5.867,
+      "fin": 5.92
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 6.0,
+      "fin": 6.48
+    },
+    {
+      "texto": "o",
+      "inicio": 6.52,
+      "fin": 6.56
+    },
+    {
+      "texto": "más,",
+      "inicio": 6.64,
+      "fin": 6.96
+    },
+    {
+      "texto": "y",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "menor",
+      "inicio": 7.253,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 7.72,
+      "fin": 8.32
+    },
+    {
+      "texto": "Son",
+      "inicio": 8.6,
+      "fin": 9.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.52,
+      "fin": 9.76
+    },
+    {
+      "texto": "condiciones",
+      "inicio": 9.827,
+      "fin": 10.56
+    },
+    {
+      "texto": "al",
+      "inicio": 10.64,
+      "fin": 10.8
+    },
+    {
+      "texto": "mismo",
+      "inicio": 10.853,
+      "fin": 11.12
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 11.2,
+      "fin": 12.16
+    },
+    {
+      "texto": "así",
+      "inicio": 12.22,
+      "fin": 12.4
+    },
+    {
+      "texto": "que",
+      "inicio": 12.44,
+      "fin": 12.56
+    },
+    {
+      "texto": "uso",
+      "inicio": 12.64,
+      "fin": 12.88
+    },
+    {
+      "texto": "la",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "función",
+      "inicio": 13.02,
+      "fin": 13.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.76,
+      "fin": 14.08
+    },
+    {
+      "texto": "dentro",
+      "inicio": 14.171,
+      "fin": 14.72
+    },
+    {
+      "texto": "del",
+      "inicio": 14.76,
+      "fin": 14.88
+    },
+    {
+      "texto": "si.",
+      "inicio": 15.013,
+      "fin": 15.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.653,
+      "fin": 16.24
+    },
+    {
+      "texto": "se",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "cumplen",
+      "inicio": 16.453,
+      "fin": 16.8
+    },
+    {
+      "texto": "las",
+      "inicio": 16.84,
+      "fin": 16.96
+    },
+    {
+      "texto": "dos,",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "texto": "escribe",
+      "inicio": 17.6,
+      "fin": 18.08
+    },
+    {
+      "texto": "por",
+      "inicio": 18.18,
+      "fin": 18.48
+    },
+    {
+      "texto": "poco.",
+      "inicio": 18.56,
+      "fin": 18.96
+    },
+    {
+      "texto": "Marta,",
+      "inicio": 19.264,
+      "fin": 20.64
+    },
+    {
+      "texto": "con",
+      "inicio": 20.72,
+      "fin": 20.96
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 21.02,
+      "fin": 21.68
+    },
+    {
+      "texto": "queda",
+      "inicio": 21.747,
+      "fin": 22.08
+    },
+    {
+      "texto": "marcada.",
+      "inicio": 22.144,
+      "fin": 23.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.333,
+      "fin": 23.68
+    },
+    {
+      "texto": "te",
+      "inicio": 23.733,
+      "fin": 23.84
+    },
+    {
+      "texto": "basta",
+      "inicio": 23.88,
+      "fin": 24.16
+    },
+    {
+      "texto": "con",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "que",
+      "inicio": 24.36,
+      "fin": 24.48
+    },
+    {
+      "texto": "se",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "cumpla",
+      "inicio": 24.7,
+      "fin": 25.12
+    },
+    {
+      "texto": "una",
+      "inicio": 25.24,
+      "fin": 25.6
+    },
+    {
+      "texto": "sola",
+      "inicio": 25.648,
+      "fin": 25.84
+    },
+    {
+      "texto": "condición,",
+      "inicio": 25.888,
+      "fin": 26.96
+    },
+    {
+      "texto": "cambias",
+      "inicio": 27.024,
+      "fin": 27.44
+    },
+    {
+      "texto": "la",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.92,
+      "fin": 28.24
+    },
+    {
+      "texto": "por",
+      "inicio": 28.32,
+      "fin": 28.56
+    },
+    {
+      "texto": "la",
+      "inicio": 28.613,
+      "fin": 28.72
+    },
+    {
+      "texto": "O.",
+      "inicio": 28.84,
+      "fin": 29.04
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "num": "16",
+  "titulo": "Solución 3: otra forma de capturar",
+  "texto": "Solución tres: que la gente no escriba directo en tu base de datos. Si muchas personas registran información, un formulario, por ejemplo de Microsoft Forms, obliga a elegir de una lista, y nadie toca directamente tu tabla. Las respuestas se pueden abrir en Excel, y tú las revisas antes de usarlas. Con macros también se puede bloquear el pegado, pero eso es tema para otro video.",
+  "texto_tts": "Solución tres: que la gente no escriba directo en tu base de datos. Si muchas personas registran información, un formulario, por ejemplo de Microsoft Forms, obliga a elegir de una lista, y nadie toca directamente tu tabla. Las respuestas se pueden abrir en Excel, y tú las revisas antes de usarlas. Con macros también se puede bloquear el pegado, pero eso es tema para otro video.",
+  "modelo": "eleven_v3",
+  "duracion": 25.52,
+  "palabras": [
+    {
+      "texto": "Solución",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.48,
+      "fin": 0.96
+    },
+    {
+      "texto": "que",
+      "inicio": 1.14,
+      "fin": 1.68
+    },
+    {
+      "texto": "la",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "gente",
+      "inicio": 1.893,
+      "fin": 2.16
+    },
+    {
+      "texto": "no",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "escriba",
+      "inicio": 2.293,
+      "fin": 2.64
+    },
+    {
+      "texto": "directo",
+      "inicio": 2.697,
+      "fin": 3.08
+    },
+    {
+      "texto": "en",
+      "inicio": 3.093,
+      "fin": 3.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "base",
+      "inicio": 3.328,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "datos.",
+      "inicio": 3.667,
+      "fin": 4.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 4.48,
+      "fin": 5.28
+    },
+    {
+      "texto": "muchas",
+      "inicio": 5.314,
+      "fin": 5.52
+    },
+    {
+      "texto": "personas",
+      "inicio": 5.573,
+      "fin": 6.0
+    },
+    {
+      "texto": "registran",
+      "inicio": 6.05,
+      "fin": 6.48
+    },
+    {
+      "texto": "información,",
+      "inicio": 6.54,
+      "fin": 7.6
+    },
+    {
+      "texto": "un",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "formulario,",
+      "inicio": 7.745,
+      "fin": 8.56
+    },
+    {
+      "texto": "por",
+      "inicio": 8.58,
+      "fin": 8.64
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 8.69,
+      "fin": 9.04
+    },
+    {
+      "texto": "de",
+      "inicio": 9.093,
+      "fin": 9.2
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 9.248,
+      "fin": 9.68
+    },
+    {
+      "texto": "Forms,",
+      "inicio": 9.747,
+      "fin": 10.16
+    },
+    {
+      "texto": "obliga",
+      "inicio": 10.32,
+      "fin": 11.12
+    },
+    {
+      "texto": "a",
+      "inicio": 11.16,
+      "fin": 11.2
+    },
+    {
+      "texto": "elegir",
+      "inicio": 11.248,
+      "fin": 11.52
+    },
+    {
+      "texto": "de",
+      "inicio": 11.547,
+      "fin": 11.6
+    },
+    {
+      "texto": "una",
+      "inicio": 11.64,
+      "fin": 11.76
+    },
+    {
+      "texto": "lista,",
+      "inicio": 11.827,
+      "fin": 12.24
+    },
+    {
+      "texto": "y",
+      "inicio": 12.6,
+      "fin": 12.96
+    },
+    {
+      "texto": "nadie",
+      "inicio": 13.02,
+      "fin": 13.28
+    },
+    {
+      "texto": "toca",
+      "inicio": 13.333,
+      "fin": 13.6
+    },
+    {
+      "texto": "directamente",
+      "inicio": 13.646,
+      "fin": 14.16
+    },
+    {
+      "texto": "tu",
+      "inicio": 14.213,
+      "fin": 14.32
+    },
+    {
+      "texto": "tabla.",
+      "inicio": 14.4,
+      "fin": 14.88
+    },
+    {
+      "texto": "Las",
+      "inicio": 15.08,
+      "fin": 15.68
+    },
+    {
+      "texto": "respuestas",
+      "inicio": 15.744,
+      "fin": 16.4
+    },
+    {
+      "texto": "se",
+      "inicio": 16.48,
+      "fin": 16.64
+    },
+    {
+      "texto": "pueden",
+      "inicio": 16.674,
+      "fin": 16.88
+    },
+    {
+      "texto": "abrir",
+      "inicio": 16.92,
+      "fin": 17.12
+    },
+    {
+      "texto": "en",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 17.347,
+      "fin": 17.84
+    },
+    {
+      "texto": "y",
+      "inicio": 18.12,
+      "fin": 18.4
+    },
+    {
+      "texto": "tú",
+      "inicio": 18.453,
+      "fin": 18.56
+    },
+    {
+      "texto": "las",
+      "inicio": 18.58,
+      "fin": 18.64
+    },
+    {
+      "texto": "revisas",
+      "inicio": 18.707,
+      "fin": 19.2
+    },
+    {
+      "texto": "antes",
+      "inicio": 19.267,
+      "fin": 19.6
+    },
+    {
+      "texto": "de",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "usarlas.",
+      "inicio": 19.744,
+      "fin": 20.4
+    },
+    {
+      "texto": "Con",
+      "inicio": 20.62,
+      "fin": 21.28
+    },
+    {
+      "texto": "macros",
+      "inicio": 21.337,
+      "fin": 21.68
+    },
+    {
+      "texto": "también",
+      "inicio": 21.72,
+      "fin": 22.0
+    },
+    {
+      "texto": "se",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "puede",
+      "inicio": 22.2,
+      "fin": 22.4
+    },
+    {
+      "texto": "bloquear",
+      "inicio": 22.446,
+      "fin": 22.8
+    },
+    {
+      "texto": "el",
+      "inicio": 22.827,
+      "fin": 22.88
+    },
+    {
+      "texto": "pegado,",
+      "inicio": 22.92,
+      "fin": 23.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 23.888,
+      "fin": 24.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "es",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "tema",
+      "inicio": 24.368,
+      "fin": 24.56
+    },
+    {
+      "texto": "para",
+      "inicio": 24.608,
+      "fin": 24.8
+    },
+    {
+      "texto": "otro",
+      "inicio": 24.848,
+      "fin": 25.04
+    },
+    {
+      "texto": "video.",
+      "inicio": 25.107,
+      "fin": 25.52
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "num": "08",
+  "titulo": "Lo que falló",
+  "texto": "Y lo que falló. Para la fecha de hoy respondió: Control punto y coma. En teclado latino: control shift coma. Lo probé en Excel: no hace nada. El que funciona es control coma. Y en las celdas visibles, su primera respuesta tampoco funcionó, pero agregó: «algunas guías indican alt coma, prueba esa si la primera no funciona». Y esa sí funciona. Resultado: cinco de siete, y una a medias. Mejor que ChatGPT, pero no perfecto.",
+  "texto_tts": "Y lo que falló. Para la fecha de hoy respondió: {ia}Control punto y coma. En teclado latino: control shift coma.{/ia} Lo probé en Excel: no hace nada. El que funciona es control coma. Y en las celdas visibles, su primera respuesta tampoco funcionó, pero agregó: «algunas guías indican alt coma, prueba esa si la primera no funciona». Y esa sí funciona. Resultado: cinco de siete, y una a medias. Mejor que ChatGPT, pero no perfecto.",
+  "modelo": "eleven_v3",
+  "duracion": 32.82,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.107,
+      "fin": 0.16
+    },
+    {
+      "texto": "que",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "falló.",
+      "inicio": 0.384,
+      "fin": 0.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 1.072,
+      "fin": 1.84
+    },
+    {
+      "texto": "la",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "fecha",
+      "inicio": 1.987,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "hoy",
+      "inicio": 2.48,
+      "fin": 2.72
+    },
+    {
+      "texto": "respondió:",
+      "inicio": 2.8,
+      "fin": 3.92
+    },
+    {
+      "texto": "Control",
+      "inicio": 4.17,
+      "fin": 4.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "punto",
+      "inicio": 4.717,
+      "fin": 5.05,
+      "voz": "ia"
+    },
+    {
+      "texto": "y",
+      "inicio": 5.09,
+      "fin": 5.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "coma.",
+      "inicio": 5.21,
+      "fin": 5.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "En",
+      "inicio": 5.797,
+      "fin": 5.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "teclado",
+      "inicio": 5.983,
+      "fin": 6.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "latino:",
+      "inicio": 6.41,
+      "fin": 7.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "control",
+      "inicio": 7.18,
+      "fin": 7.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "shift",
+      "inicio": 7.623,
+      "fin": 8.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "coma.",
+      "inicio": 8.186,
+      "fin": 8.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "Lo",
+      "inicio": 8.9,
+      "fin": 8.98
+    },
+    {
+      "texto": "probé",
+      "inicio": 9.044,
+      "fin": 9.38
+    },
+    {
+      "texto": "en",
+      "inicio": 9.407,
+      "fin": 9.46
+    },
+    {
+      "texto": "Excel:",
+      "inicio": 9.527,
+      "fin": 10.02
+    },
+    {
+      "texto": "no",
+      "inicio": 10.073,
+      "fin": 10.18
+    },
+    {
+      "texto": "hace",
+      "inicio": 10.228,
+      "fin": 10.42
+    },
+    {
+      "texto": "nada.",
+      "inicio": 10.484,
+      "fin": 10.9
+    },
+    {
+      "texto": "El",
+      "inicio": 10.927,
+      "fin": 10.98
+    },
+    {
+      "texto": "que",
+      "inicio": 11.02,
+      "fin": 11.14
+    },
+    {
+      "texto": "funciona",
+      "inicio": 11.202,
+      "fin": 11.7
+    },
+    {
+      "texto": "es",
+      "inicio": 11.78,
+      "fin": 11.94
+    },
+    {
+      "texto": "control",
+      "inicio": 12.0,
+      "fin": 12.42
+    },
+    {
+      "texto": "coma.",
+      "inicio": 12.516,
+      "fin": 13.38
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.62,
+      "fin": 13.86
+    },
+    {
+      "texto": "en",
+      "inicio": 13.887,
+      "fin": 13.94
+    },
+    {
+      "texto": "las",
+      "inicio": 14.0,
+      "fin": 14.18
+    },
+    {
+      "texto": "celdas",
+      "inicio": 14.22,
+      "fin": 14.5
+    },
+    {
+      "texto": "visibles,",
+      "inicio": 14.56,
+      "fin": 15.3
+    },
+    {
+      "texto": "su",
+      "inicio": 15.327,
+      "fin": 15.38
+    },
+    {
+      "texto": "primera",
+      "inicio": 15.43,
+      "fin": 15.78
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 15.86,
+      "fin": 16.58
+    },
+    {
+      "texto": "tampoco",
+      "inicio": 16.692,
+      "fin": 17.3
+    },
+    {
+      "texto": "funcionó,",
+      "inicio": 17.36,
+      "fin": 18.1
+    },
+    {
+      "texto": "pero",
+      "inicio": 18.148,
+      "fin": 18.34
+    },
+    {
+      "texto": "agregó:",
+      "inicio": 18.407,
+      "fin": 18.98
+    },
+    {
+      "texto": "«algunas",
+      "inicio": 19.26,
+      "fin": 20.02
+    },
+    {
+      "texto": "guías",
+      "inicio": 20.047,
+      "fin": 20.34
+    },
+    {
+      "texto": "indican",
+      "inicio": 20.407,
+      "fin": 20.9
+    },
+    {
+      "texto": "alt",
+      "inicio": 21.06,
+      "fin": 21.54
+    },
+    {
+      "texto": "coma,",
+      "inicio": 21.636,
+      "fin": 22.34
+    },
+    {
+      "texto": "prueba",
+      "inicio": 22.397,
+      "fin": 22.74
+    },
+    {
+      "texto": "esa",
+      "inicio": 22.82,
+      "fin": 23.06
+    },
+    {
+      "texto": "si",
+      "inicio": 23.167,
+      "fin": 23.38
+    },
+    {
+      "texto": "la",
+      "inicio": 23.407,
+      "fin": 23.46
+    },
+    {
+      "texto": "primera",
+      "inicio": 23.51,
+      "fin": 23.86
+    },
+    {
+      "texto": "no",
+      "inicio": 23.913,
+      "fin": 24.02
+    },
+    {
+      "texto": "funciona».",
+      "inicio": 24.082,
+      "fin": 24.66
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.02,
+      "fin": 25.38
+    },
+    {
+      "texto": "esa",
+      "inicio": 25.44,
+      "fin": 25.62
+    },
+    {
+      "texto": "sí",
+      "inicio": 25.673,
+      "fin": 25.78
+    },
+    {
+      "texto": "funciona.",
+      "inicio": 25.842,
+      "fin": 26.42
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 26.569,
+      "fin": 27.86
+    },
+    {
+      "texto": "cinco",
+      "inicio": 27.967,
+      "fin": 28.5
+    },
+    {
+      "texto": "de",
+      "inicio": 28.58,
+      "fin": 28.74
+    },
+    {
+      "texto": "siete,",
+      "inicio": 28.78,
+      "fin": 29.14
+    },
+    {
+      "texto": "y",
+      "inicio": 29.26,
+      "fin": 29.38
+    },
+    {
+      "texto": "una",
+      "inicio": 29.44,
+      "fin": 29.62
+    },
+    {
+      "texto": "a",
+      "inicio": 29.66,
+      "fin": 29.7
+    },
+    {
+      "texto": "medias.",
+      "inicio": 29.74,
+      "fin": 30.18
+    },
+    {
+      "texto": "Mejor",
+      "inicio": 30.28,
+      "fin": 30.66
+    },
+    {
+      "texto": "que",
+      "inicio": 30.7,
+      "fin": 30.82
+    },
+    {
+      "texto": "ChatGPT,",
+      "inicio": 30.884,
+      "fin": 31.86
+    },
+    {
+      "texto": "pero",
+      "inicio": 31.892,
+      "fin": 32.02
+    },
+    {
+      "texto": "no",
+      "inicio": 32.073,
+      "fin": 32.18
+    },
+    {
+      "texto": "perfecto.",
+      "inicio": 32.24,
+      "fin": 32.82
+    }
+  ]
+}

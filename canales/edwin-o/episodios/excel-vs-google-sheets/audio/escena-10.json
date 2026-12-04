@@ -1,0 +1,330 @@
+{
+  "num": "10",
+  "titulo": "Lo que solo tiene Excel",
+  "texto": "Lo que solo tiene Excel. Tomar, agrupar por, pivotar por y texto antes funcionaron en Excel. En Google Sheets, las cuatro dieron el error de nombre: no existen. Si tu informe en Excel usa agrupar por, y alguien lo abre en Sheets, esa parte del informe se rompe. Y a eso súmale Power Query y Power Pivot, que en Sheets no tienen equivalente directo.",
+  "texto_tts": "Lo que solo tiene Excel. Tomar, agrupar por, pivotar por y texto antes funcionaron en Excel. En Google Sheets, las cuatro dieron el error de nombre: no existen. Si tu informe en Excel usa agrupar por, y alguien lo abre en Sheets, esa parte del informe se rompe. Y a eso súmale Power Query y Power Pivot, que en Sheets no tienen equivalente directo.",
+  "modelo": "eleven_v3",
+  "duracion": 29.68,
+  "palabras": [
+    {
+      "texto": "Lo",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "que",
+      "inicio": 0.12,
+      "fin": 0.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 0.304,
+      "fin": 0.56
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.6,
+      "fin": 0.8
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 0.867,
+      "fin": 1.28
+    },
+    {
+      "texto": "Tomar,",
+      "inicio": 1.48,
+      "fin": 2.48
+    },
+    {
+      "texto": "agrupar",
+      "inicio": 2.68,
+      "fin": 3.52
+    },
+    {
+      "texto": "por,",
+      "inicio": 3.62,
+      "fin": 4.0
+    },
+    {
+      "texto": "pivotar",
+      "inicio": 4.133,
+      "fin": 4.88
+    },
+    {
+      "texto": "por",
+      "inicio": 5.02,
+      "fin": 5.44
+    },
+    {
+      "texto": "y",
+      "inicio": 5.64,
+      "fin": 5.84
+    },
+    {
+      "texto": "texto",
+      "inicio": 5.933,
+      "fin": 6.4
+    },
+    {
+      "texto": "antes",
+      "inicio": 6.493,
+      "fin": 6.96
+    },
+    {
+      "texto": "funcionaron",
+      "inicio": 7.02,
+      "fin": 7.68
+    },
+    {
+      "texto": "en",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 7.827,
+      "fin": 8.24
+    },
+    {
+      "texto": "En",
+      "inicio": 8.533,
+      "fin": 9.12
+    },
+    {
+      "texto": "Google",
+      "inicio": 9.166,
+      "fin": 9.44
+    },
+    {
+      "texto": "Sheets,",
+      "inicio": 9.497,
+      "fin": 10.32
+    },
+    {
+      "texto": "las",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.629,
+      "fin": 11.04
+    },
+    {
+      "texto": "dieron",
+      "inicio": 11.2,
+      "fin": 11.6
+    },
+    {
+      "texto": "el",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "error",
+      "inicio": 11.8,
+      "fin": 12.0
+    },
+    {
+      "texto": "de",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "nombre:",
+      "inicio": 12.149,
+      "fin": 12.64
+    },
+    {
+      "texto": "no",
+      "inicio": 12.8,
+      "fin": 13.12
+    },
+    {
+      "texto": "existen.",
+      "inicio": 13.213,
+      "fin": 13.92
+    },
+    {
+      "texto": "Si",
+      "inicio": 14.267,
+      "fin": 14.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "informe",
+      "inicio": 15.177,
+      "fin": 15.56
+    },
+    {
+      "texto": "en",
+      "inicio": 15.573,
+      "fin": 15.6
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.72,
+      "fin": 16.32
+    },
+    {
+      "texto": "usa",
+      "inicio": 16.48,
+      "fin": 16.96
+    },
+    {
+      "texto": "agrupar",
+      "inicio": 17.08,
+      "fin": 17.68
+    },
+    {
+      "texto": "por,",
+      "inicio": 17.8,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.56,
+      "fin": 18.88
+    },
+    {
+      "texto": "alguien",
+      "inicio": 18.92,
+      "fin": 19.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "abre",
+      "inicio": 19.408,
+      "fin": 19.6
+    },
+    {
+      "texto": "en",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "Sheets,",
+      "inicio": 19.737,
+      "fin": 20.64
+    },
+    {
+      "texto": "esa",
+      "inicio": 20.7,
+      "fin": 20.88
+    },
+    {
+      "texto": "parte",
+      "inicio": 20.933,
+      "fin": 21.2
+    },
+    {
+      "texto": "del",
+      "inicio": 21.22,
+      "fin": 21.28
+    },
+    {
+      "texto": "informe",
+      "inicio": 21.349,
+      "fin": 21.92
+    },
+    {
+      "texto": "se",
+      "inicio": 22.027,
+      "fin": 22.24
+    },
+    {
+      "texto": "rompe.",
+      "inicio": 22.3,
+      "fin": 22.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.4,
+      "fin": 23.92
+    },
+    {
+      "texto": "a",
+      "inicio": 23.96,
+      "fin": 24.0
+    },
+    {
+      "texto": "eso",
+      "inicio": 24.06,
+      "fin": 24.24
+    },
+    {
+      "texto": "súmale",
+      "inicio": 24.28,
+      "fin": 24.88
+    },
+    {
+      "texto": "Power",
+      "inicio": 25.027,
+      "fin": 25.76
+    },
+    {
+      "texto": "Query",
+      "inicio": 25.813,
+      "fin": 26.08
+    },
+    {
+      "texto": "y",
+      "inicio": 26.16,
+      "fin": 26.24
+    },
+    {
+      "texto": "Power",
+      "inicio": 26.267,
+      "fin": 26.4
+    },
+    {
+      "texto": "Pivot,",
+      "inicio": 26.467,
+      "fin": 27.2
+    },
+    {
+      "texto": "que",
+      "inicio": 27.24,
+      "fin": 27.36
+    },
+    {
+      "texto": "en",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "Sheets",
+      "inicio": 27.509,
+      "fin": 27.92
+    },
+    {
+      "texto": "no",
+      "inicio": 28.0,
+      "fin": 28.16
+    },
+    {
+      "texto": "tienen",
+      "inicio": 28.206,
+      "fin": 28.48
+    },
+    {
+      "texto": "equivalente",
+      "inicio": 28.53,
+      "fin": 29.12
+    },
+    {
+      "texto": "directo.",
+      "inicio": 29.177,
+      "fin": 29.68
+    }
+  ]
+}

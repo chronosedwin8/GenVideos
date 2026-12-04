@@ -1,0 +1,290 @@
+{
+  "num": "07",
+  "titulo": "Prueba 1: resumir",
+  "texto": "Prueba uno: total por zona. Con la tabla dinámica: insertar, tabla dinámica, arrastro zona a las filas y monto a los valores. Con la fórmula: igual, agrupar por, la columna zona, la columna monto y la palabra suma. Los dos dan exactamente lo mismo: Centro, setenta. Norte, doscientos setenta. Sur, doscientos ochenta. Total, seiscientos veinte. Empate.",
+  "texto_tts": "Prueba uno: total por zona. Con la tabla dinámica: insertar, tabla dinámica, arrastro zona a las filas y monto a los valores. Con la fórmula: igual, agrupar por, la columna zona, la columna monto y la palabra suma. Los dos dan exactamente lo mismo: Centro, setenta. Norte, doscientos setenta. Sur, doscientos ochenta. Total, seiscientos veinte. Empate.",
+  "modelo": "eleven_v3",
+  "duracion": 33.04,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno:",
+      "inicio": 0.32,
+      "fin": 0.64
+    },
+    {
+      "texto": "total",
+      "inicio": 0.733,
+      "fin": 1.2
+    },
+    {
+      "texto": "por",
+      "inicio": 1.24,
+      "fin": 1.36
+    },
+    {
+      "texto": "zona.",
+      "inicio": 1.456,
+      "fin": 1.92
+    },
+    {
+      "texto": "Con",
+      "inicio": 2.1,
+      "fin": 2.64
+    },
+    {
+      "texto": "la",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "tabla",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "dinámica:",
+      "inicio": 3.08,
+      "fin": 3.92
+    },
+    {
+      "texto": "insertar,",
+      "inicio": 4.0,
+      "fin": 4.72
+    },
+    {
+      "texto": "tabla",
+      "inicio": 4.853,
+      "fin": 5.52
+    },
+    {
+      "texto": "dinámica,",
+      "inicio": 5.56,
+      "fin": 6.24
+    },
+    {
+      "texto": "arrastro",
+      "inicio": 6.44,
+      "fin": 7.36
+    },
+    {
+      "texto": "zona",
+      "inicio": 7.44,
+      "fin": 7.76
+    },
+    {
+      "texto": "a",
+      "inicio": 7.84,
+      "fin": 7.92
+    },
+    {
+      "texto": "las",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "filas",
+      "inicio": 8.16,
+      "fin": 8.64
+    },
+    {
+      "texto": "y",
+      "inicio": 8.76,
+      "fin": 8.88
+    },
+    {
+      "texto": "monto",
+      "inicio": 8.92,
+      "fin": 9.36
+    },
+    {
+      "texto": "a",
+      "inicio": 9.48,
+      "fin": 9.6
+    },
+    {
+      "texto": "los",
+      "inicio": 9.64,
+      "fin": 9.76
+    },
+    {
+      "texto": "valores.",
+      "inicio": 9.83,
+      "fin": 10.64
+    },
+    {
+      "texto": "Con",
+      "inicio": 10.92,
+      "fin": 11.76
+    },
+    {
+      "texto": "la",
+      "inicio": 11.787,
+      "fin": 11.84
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 11.92,
+      "fin": 12.481
+    },
+    {
+      "texto": "igual,",
+      "inicio": 12.613,
+      "fin": 13.36
+    },
+    {
+      "texto": "agrupar",
+      "inicio": 13.48,
+      "fin": 14.08
+    },
+    {
+      "texto": "por,",
+      "inicio": 14.2,
+      "fin": 14.88
+    },
+    {
+      "texto": "la",
+      "inicio": 15.04,
+      "fin": 15.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 15.41,
+      "fin": 15.76
+    },
+    {
+      "texto": "zona,",
+      "inicio": 15.856,
+      "fin": 16.4
+    },
+    {
+      "texto": "la",
+      "inicio": 16.533,
+      "fin": 16.8
+    },
+    {
+      "texto": "columna",
+      "inicio": 16.86,
+      "fin": 17.28
+    },
+    {
+      "texto": "monto",
+      "inicio": 17.32,
+      "fin": 17.84
+    },
+    {
+      "texto": "y",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "la",
+      "inicio": 18.133,
+      "fin": 18.24
+    },
+    {
+      "texto": "palabra",
+      "inicio": 18.3,
+      "fin": 18.72
+    },
+    {
+      "texto": "suma.",
+      "inicio": 18.848,
+      "fin": 19.6
+    },
+    {
+      "texto": "Los",
+      "inicio": 19.82,
+      "fin": 20.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "texto": "dan",
+      "inicio": 20.88,
+      "fin": 21.12
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 21.227,
+      "fin": 22.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 22.307,
+      "fin": 23.28
+    },
+    {
+      "texto": "Centro,",
+      "inicio": 23.371,
+      "fin": 24.12
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 24.17,
+      "fin": 24.88
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 25.013,
+      "fin": 25.76
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 25.86,
+      "fin": 26.4
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 26.46,
+      "fin": 27.2
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 27.36,
+      "fin": 28.08
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 28.14,
+      "fin": 28.64
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 28.68,
+      "fin": 29.6
+    },
+    {
+      "texto": "Total,",
+      "inicio": 29.68,
+      "fin": 30.16
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 30.32,
+      "fin": 31.12
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 31.2,
+      "fin": 32.08
+    },
+    {
+      "texto": "Empate.",
+      "inicio": 32.2,
+      "fin": 33.04
+    }
+  ]
+}

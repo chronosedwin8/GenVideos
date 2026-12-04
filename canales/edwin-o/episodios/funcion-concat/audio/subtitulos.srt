@@ -1,0 +1,959 @@
+1
+00:00:00,160 --> 00:00:02,720
+¿Tienes que escribir cien correos corporativos a
+
+2
+00:00:02,800 --> 00:00:05,440
+mano, nombre punto apellido arroba
+
+3
+00:00:05,510 --> 00:00:06,160
+empresa?
+
+4
+00:00:06,906 --> 00:00:09,286
+Con una fórmula, Excel los arma todos
+
+5
+00:00:09,339 --> 00:00:10,166
+en un segundo.
+
+6
+00:00:10,366 --> 00:00:13,046
+Hoy cerramos la serie con concat, la
+
+7
+00:00:13,106 --> 00:00:15,126
+función que une textos.
+
+8
+00:00:15,598 --> 00:00:17,766
+¡Bienvenidos, amigos del canal!
+
+9
+00:00:18,006 --> 00:00:20,326
+Vamos en busca del poder
+
+10
+00:00:20,406 --> 00:00:21,686
+tecnológico.
+
+11
+00:00:21,886 --> 00:00:24,726
+Llegamos al décimo y último video
+
+12
+00:00:24,806 --> 00:00:27,286
+de la serie de funciones esenciales de
+
+13
+00:00:27,379 --> 00:00:28,086
+Excel.
+
+14
+00:00:28,306 --> 00:00:30,486
+Hoy vemos concat,
+
+15
+00:00:30,662 --> 00:00:33,286
+para unir nombres, armar frases
+
+16
+00:00:33,356 --> 00:00:35,926
+automáticas, crear códigos y
+
+17
+00:00:36,006 --> 00:00:36,886
+correos.
+
+18
+00:00:37,066 --> 00:00:39,446
+Quédate hasta el final, porque te voy
+
+19
+00:00:39,486 --> 00:00:42,006
+a mostrar por qué tus números salen
+
+20
+00:00:42,139 --> 00:00:45,126
+feos cuando los unes con texto, y
+
+21
+00:00:45,190 --> 00:00:46,406
+cómo arreglarlo.
+
+22
+00:00:46,806 --> 00:00:48,006
+Un caso para arrancar.
+
+23
+00:00:48,246 --> 00:00:50,726
+En el Mundial de dos mil veintiséis,
+
+24
+00:00:50,779 --> 00:00:53,126
+Kylian Mbappé fue el goleador del torneo
+
+25
+00:00:53,226 --> 00:00:55,566
+con diez goles, y con eso llegó
+
+26
+00:00:55,586 --> 00:00:57,686
+a veintidós en toda la historia de
+
+27
+00:00:57,706 --> 00:01:00,486
+los mundiales, uno más que Lionel Messi.
+
+28
+00:01:00,766 --> 00:01:03,526
+Detrás, en esa edición, quedaron
+
+29
+00:01:03,593 --> 00:01:06,486
+Messi con ocho, y Jude Bellingham y
+
+30
+00:01:06,546 --> 00:01:08,166
+Erling Haaland con siete.
+
+31
+00:01:08,619 --> 00:01:11,206
+Ahora imagina que tienes esa
+
+32
+00:01:11,313 --> 00:01:14,166
+tabla y quieres que Excel escriba solo
+
+33
+00:01:14,226 --> 00:01:16,486
+las frases para un informe o una
+
+34
+00:01:16,555 --> 00:01:18,046
+publicación.
+
+35
+00:01:18,273 --> 00:01:20,566
+Kylian Mbappé anotó diez goles.
+
+36
+00:01:20,966 --> 00:01:23,606
+Eso se hace uniendo textos y
+
+37
+00:01:23,676 --> 00:01:25,846
+números, y es justo lo que hace
+
+38
+00:01:25,937 --> 00:01:26,566
+concat.
+
+39
+00:01:26,966 --> 00:01:29,286
+La función concat une el contenido de
+
+40
+00:01:29,343 --> 00:01:31,926
+varias celdas o textos en uno solo.
+
+41
+00:01:32,139 --> 00:01:34,166
+Le das las piezas, en el orden
+
+42
+00:01:34,206 --> 00:01:36,886
+que quieras, y Excel las pega una
+
+43
+00:01:36,966 --> 00:01:37,926
+detrás de otra.
+
+44
+00:01:38,366 --> 00:01:41,366
+Puedes unir celdas, textos escritos entre
+
+45
+00:01:41,426 --> 00:01:44,326
+comillas, números y resultados de
+
+46
+00:01:44,379 --> 00:01:45,446
+otras fórmulas.
+
+47
+00:01:45,726 --> 00:01:48,166
+Llegó en Excel dos mil diecinueve para
+
+48
+00:01:48,219 --> 00:01:50,886
+reemplazar a la vieja concatenar, que todavía
+
+49
+00:01:50,948 --> 00:01:53,126
+funciona, pero ya no se recomienda.
+
+50
+00:01:53,526 --> 00:01:54,566
+La sintaxis:
+
+51
+00:01:54,686 --> 00:01:56,966
+igual, concat, abres
+
+52
+00:01:57,006 --> 00:02:00,006
+paréntesis, y escribes las piezas separadas
+
+53
+00:02:00,066 --> 00:02:01,046
+con punto y coma.
+
+54
+00:02:01,526 --> 00:02:04,406
+Y aquí va lo más importante:
+
+55
+00:02:04,499 --> 00:02:07,486
+Excel no agrega espacios por su cuenta.
+
+56
+00:02:07,633 --> 00:02:10,406
+Si quieres un espacio entre dos palabras,
+
+57
+00:02:10,619 --> 00:02:13,526
+el espacio es una pieza más, y
+
+58
+00:02:13,579 --> 00:02:14,966
+se escribe así:
+
+59
+00:02:15,026 --> 00:02:17,846
+comillas, espacio, comillas.
+
+60
+00:02:18,246 --> 00:02:19,046
+Primer ejemplo.
+
+61
+00:02:19,446 --> 00:02:21,926
+Tengo el nombre en la columna A
+
+62
+00:02:22,006 --> 00:02:23,046
+y el apellido en la B.
+
+63
+00:02:23,313 --> 00:02:26,086
+Si escribo concat de A
+
+64
+00:02:26,150 --> 00:02:28,406
+tres y B tres, me da Ana
+
+65
+00:02:28,475 --> 00:02:30,246
+Torres, todo pegado.
+
+66
+00:02:30,379 --> 00:02:31,606
+Le falta el espacio.
+
+67
+00:02:31,826 --> 00:02:33,046
+Corrijo:
+
+68
+00:02:33,126 --> 00:02:36,006
+concat, A tres, punto y coma, comillas
+
+69
+00:02:36,066 --> 00:02:38,726
+espacio comillas, punto y coma, B tres.
+
+70
+00:02:38,939 --> 00:02:40,126
+Ahora sí:
+
+71
+00:02:40,216 --> 00:02:41,126
+Ana Torres.
+
+72
+00:02:41,346 --> 00:02:44,246
+Arrastro hacia abajo, y tengo todos los
+
+73
+00:02:44,286 --> 00:02:45,366
+nombres completos.
+
+74
+00:02:45,766 --> 00:02:48,326
+Segundo ejemplo, un atajo que usan muchos
+
+75
+00:02:48,383 --> 00:02:49,366
+profesionales.
+
+76
+00:02:49,553 --> 00:02:52,086
+En lugar de la función, puedes usar
+
+77
+00:02:52,166 --> 00:02:54,646
+el signo ampersand, que está en la
+
+78
+00:02:54,699 --> 00:02:56,646
+tecla del seis con Mayúscula.
+
+79
+00:02:56,726 --> 00:02:58,486
+A cuatro, ampersand,
+
+80
+00:02:58,686 --> 00:03:01,206
+comillas espacio comillas,
+
+81
+00:03:01,286 --> 00:03:03,286
+ampersand, B cuatro.
+
+82
+00:03:03,566 --> 00:03:04,966
+Mismo resultado:
+
+83
+00:03:05,046 --> 00:03:06,806
+Luis Rojas.
+
+84
+00:03:06,934 --> 00:03:09,606
+Para unir dos o tres piezas, el
+
+85
+00:03:09,666 --> 00:03:11,207
+ampersand es más rápido.
+
+86
+00:03:11,398 --> 00:03:14,246
+Para muchas piezas, concat se
+
+87
+00:03:14,306 --> 00:03:15,046
+lee mejor.
+
+88
+00:03:15,446 --> 00:03:17,686
+Tercer ejemplo, con los goleadores.
+
+89
+00:03:17,873 --> 00:03:19,006
+Escribo:
+
+90
+00:03:19,069 --> 00:03:21,926
+concat, la celda del jugador, punto
+
+91
+00:03:22,026 --> 00:03:24,886
+y coma, entre comillas espacio
+
+92
+00:03:25,019 --> 00:03:27,686
+anotó espacio, punto y coma,
+
+93
+00:03:27,953 --> 00:03:30,366
+la celda de los goles, punto y
+
+94
+00:03:30,406 --> 00:03:32,886
+coma, entre comillas espacio
+
+95
+00:03:33,073 --> 00:03:34,006
+goles.
+
+96
+00:03:34,200 --> 00:03:35,766
+Resultado:
+
+97
+00:03:36,139 --> 00:03:38,646
+Kylian Mbappé anotó
+
+98
+00:03:38,766 --> 00:03:39,926
+diez goles.
+
+99
+00:03:40,206 --> 00:03:42,886
+Arrastro, y Excel escribe
+
+100
+00:03:42,953 --> 00:03:44,246
+todas las frases.
+
+101
+00:03:44,966 --> 00:03:47,606
+Fíjate en los espacios dentro de las
+
+102
+00:03:47,666 --> 00:03:48,406
+comillas:
+
+103
+00:03:48,646 --> 00:03:51,286
+sin ellos, las palabras quedan
+
+104
+00:03:51,366 --> 00:03:53,046
+pegadas a los números.
+
+105
+00:03:53,446 --> 00:03:55,126
+Cuarto ejemplo, el del principio.
+
+106
+00:03:55,286 --> 00:03:57,846
+Para el correo, uno el nombre, un
+
+107
+00:03:57,926 --> 00:04:00,486
+punto, el apellido, y el texto arroba
+
+108
+00:04:00,536 --> 00:04:01,526
+empresa punto com.
+
+109
+00:04:01,966 --> 00:04:04,086
+Y como los correos van en minúscula,
+
+110
+00:04:04,166 --> 00:04:06,726
+envuelvo todo en la función minúsc.
+
+111
+00:04:06,886 --> 00:04:08,166
+Resultado:
+
+112
+00:04:08,386 --> 00:04:11,046
+ana punto torres arroba empresa punto
+
+113
+00:04:11,146 --> 00:04:11,447
+com.
+
+114
+00:04:11,766 --> 00:04:13,046
+Un consejo:
+
+115
+00:04:13,313 --> 00:04:16,006
+si los nombres tienen tildes o eñes,
+
+116
+00:04:16,139 --> 00:04:18,966
+revisa el resultado, porque muchos sistemas de
+
+117
+00:04:19,035 --> 00:04:20,646
+correo no las aceptan.
+
+118
+00:04:21,046 --> 00:04:22,806
+Quinto ejemplo, el que te prometí.
+
+119
+00:04:22,913 --> 00:04:24,166
+Quiero la frase:
+
+120
+00:04:24,313 --> 00:04:27,206
+total, mil doscientos cincuenta con
+
+121
+00:04:27,246 --> 00:04:28,006
+cincuenta.
+
+122
+00:04:28,230 --> 00:04:30,566
+Pero al unirlo, Excel me
+
+123
+00:04:30,666 --> 00:04:33,206
+muestra mil doscientos cincuenta
+
+124
+00:04:33,334 --> 00:04:35,926
+coma cinco, sin
+
+125
+00:04:35,993 --> 00:04:38,326
+separador de miles y con un solo
+
+126
+00:04:38,396 --> 00:04:39,046
+decimal.
+
+127
+00:04:39,446 --> 00:04:40,566
+¿Por qué?
+
+128
+00:04:40,646 --> 00:04:43,526
+Porque concat usa el valor, no el
+
+129
+00:04:43,596 --> 00:04:45,366
+formato de la celda.
+
+130
+00:04:45,553 --> 00:04:48,486
+La solución es la función texto,
+
+131
+00:04:48,506 --> 00:04:50,486
+que le da formato al número antes
+
+132
+00:04:50,513 --> 00:04:51,566
+de unirlo.
+
+133
+00:04:51,826 --> 00:04:52,326
+Ojo:
+
+134
+00:04:52,566 --> 00:04:55,206
+el código de formato depende de tu
+
+135
+00:04:55,268 --> 00:04:56,886
+configuración regional.
+
+136
+00:04:57,179 --> 00:04:59,766
+En mi Excel, los miles van con
+
+137
+00:04:59,886 --> 00:05:02,246
+punto y los decimales con coma.
+
+138
+00:05:02,513 --> 00:05:04,806
+En otros, es al revés.
+
+139
+00:05:05,206 --> 00:05:07,286
+Sexto ejemplo, con fechas.
+
+140
+00:05:07,579 --> 00:05:10,006
+Si uno el texto entrega con una
+
+141
+00:05:10,086 --> 00:05:12,966
+celda que tiene una fecha, Excel me
+
+142
+00:05:13,006 --> 00:05:14,966
+muestra un número de cinco cifras.
+
+143
+00:05:15,233 --> 00:05:16,806
+Es el número de serie de la
+
+144
+00:05:16,873 --> 00:05:17,286
+fecha.
+
+145
+00:05:17,686 --> 00:05:20,166
+La solución, otra vez, es
+
+146
+00:05:20,286 --> 00:05:21,046
+texto:
+
+147
+00:05:21,193 --> 00:05:24,086
+texto de la celda, y entre comillas
+
+148
+00:05:24,139 --> 00:05:25,286
+el formato:
+
+149
+00:05:25,486 --> 00:05:28,006
+d d, barra, m m,
+
+150
+00:05:28,146 --> 00:05:30,486
+barra, y cuatro letras para el
+
+151
+00:05:30,566 --> 00:05:31,526
+año.
+
+152
+00:05:31,766 --> 00:05:33,366
+Ahora la frase dice:
+
+153
+00:05:33,506 --> 00:05:36,486
+entrega, uno de febrero de
+
+154
+00:05:36,526 --> 00:05:37,766
+dos mil veintisiete.
+
+155
+00:05:38,526 --> 00:05:40,566
+Ojo con la letra del año:
+
+156
+00:05:40,726 --> 00:05:42,726
+depende de la configuración
+
+157
+00:05:42,797 --> 00:05:43,886
+regional.
+
+158
+00:05:44,059 --> 00:05:46,246
+En mi Excel es la y griega.
+
+159
+00:05:46,593 --> 00:05:49,046
+En otros es la a, de
+
+160
+00:05:49,146 --> 00:05:50,006
+año.
+
+161
+00:05:50,193 --> 00:05:51,526
+Si te sale el día de la
+
+162
+00:05:51,606 --> 00:05:54,246
+semana en lugar del año, cambia esa
+
+163
+00:05:54,313 --> 00:05:54,646
+letra.
+
+164
+00:05:55,046 --> 00:05:57,046
+Cuando desarrollé un sistema de hojas de
+
+165
+00:05:57,126 --> 00:06:00,086
+vida, una de las tareas era armar
+
+166
+00:06:00,156 --> 00:06:02,726
+automáticamente los encabezados de cada
+
+167
+00:06:02,790 --> 00:06:04,086
+documento:
+
+168
+00:06:04,139 --> 00:06:06,966
+el apellido en mayúsculas, una coma, el
+
+169
+00:06:07,035 --> 00:06:08,566
+nombre, y el cargo.
+
+170
+00:06:08,822 --> 00:06:11,286
+Todo eso es unir
+
+171
+00:06:11,414 --> 00:06:12,326
+textos.
+
+172
+00:06:12,646 --> 00:06:14,646
+La misma idea que hoy ves en
+
+173
+00:06:14,713 --> 00:06:17,606
+Excel con concat y mayúsc, la usé
+
+174
+00:06:17,633 --> 00:06:18,326
+en el software.
+
+175
+00:06:18,546 --> 00:06:21,126
+Por eso digo que estas funciones son
+
+176
+00:06:21,206 --> 00:06:23,846
+la base de muchas automatizaciones.
+
+177
+00:06:24,246 --> 00:06:25,606
+Tres errores comunes.
+
+178
+00:06:25,826 --> 00:06:27,286
+Uno:
+
+179
+00:06:27,339 --> 00:06:29,686
+olvidar los espacios, y que todo quede
+
+180
+00:06:29,746 --> 00:06:30,246
+pegado.
+
+181
+00:06:30,606 --> 00:06:32,406
+Dos:
+
+182
+00:06:32,459 --> 00:06:34,966
+unir números o fechas sin la función
+
+183
+00:06:35,059 --> 00:06:35,606
+texto.
+
+184
+00:06:35,826 --> 00:06:38,646
+Una fecha unida a un texto aparece
+
+185
+00:06:38,678 --> 00:06:40,406
+como un número de cinco cifras.
+
+186
+00:06:40,846 --> 00:06:41,766
+Y tres:
+
+187
+00:06:41,966 --> 00:06:44,646
+darle a concat un rango completo,
+
+188
+00:06:44,699 --> 00:06:46,486
+esperando que separe con comas.
+
+189
+00:06:46,646 --> 00:06:49,286
+concat une todo seguido:
+
+190
+00:06:49,386 --> 00:06:52,326
+Ana, Luis y Marta quedan pegados en
+
+191
+00:06:52,386 --> 00:06:53,366
+una sola palabra.
+
+192
+00:06:53,766 --> 00:06:56,646
+Para ese tercer caso existe unir cadenas.
+
+193
+00:06:56,726 --> 00:06:59,046
+Primero le das el separador, por ejemplo
+
+194
+00:06:59,158 --> 00:07:00,646
+coma y espacio.
+
+195
+00:07:00,846 --> 00:07:03,526
+Luego, verdadero, para que ignore las celdas
+
+196
+00:07:03,586 --> 00:07:04,246
+vacías.
+
+197
+00:07:04,446 --> 00:07:06,246
+Y al final, el rango.
+
+198
+00:07:06,372 --> 00:07:07,446
+Resultado:
+
+199
+00:07:07,566 --> 00:07:10,406
+Ana, Luis, Marta, separados como debe ser.
+
+200
+00:07:10,673 --> 00:07:13,206
+Es perfecta para armar listas de correos
+
+201
+00:07:13,366 --> 00:07:15,366
+o de nombres en una sola celda.
+
+202
+00:07:15,766 --> 00:07:17,526
+Tu reto final de la serie.
+
+203
+00:07:18,086 --> 00:07:21,046
+Tienes un código, un producto
+
+204
+00:07:21,206 --> 00:07:22,086
+y un precio.
+
+205
+00:07:22,433 --> 00:07:25,046
+Arma con una fórmula esta etiqueta:
+
+206
+00:07:25,073 --> 00:07:27,606
+el código, una barra vertical, el
+
+207
+00:07:27,677 --> 00:07:30,246
+producto, otra barra vertical, y el
+
+208
+00:07:30,326 --> 00:07:32,726
+precio con signo de dólar y separador
+
+209
+00:07:32,779 --> 00:07:33,526
+de miles.
+
+210
+00:07:33,793 --> 00:07:36,486
+Déjame tu fórmula en los comentarios.
+
+211
+00:07:36,886 --> 00:07:38,326
+Repasemos.
+
+212
+00:07:38,429 --> 00:07:41,366
+concat une piezas, y
+
+213
+00:07:41,406 --> 00:07:43,446
+los espacios son piezas.
+
+214
+00:07:43,819 --> 00:07:45,606
+El ampersand es su
+
+215
+00:07:45,659 --> 00:07:48,646
+atajo, texto le da formato a
+
+216
+00:07:48,666 --> 00:07:51,286
+los números, y unir cadenas
+
+217
+00:07:51,393 --> 00:07:52,886
+separa con comas.
+
+218
+00:07:53,486 --> 00:07:56,166
+Y con esto completas las diez funciones
+
+219
+00:07:56,219 --> 00:07:58,086
+esenciales de Excel:
+
+220
+00:07:58,166 --> 00:08:00,886
+suma, promedio, contar, contara,
+
+221
+00:08:01,019 --> 00:08:04,006
+si, contar si, sumar si, buscar
+
+222
+00:08:04,066 --> 00:08:06,486
+equis, si error y concat.
+
+223
+00:08:06,706 --> 00:08:09,526
+Con ellas ya resuelves la mayor parte
+
+224
+00:08:09,546 --> 00:08:11,846
+del trabajo diario en cualquier oficina.
+
+225
+00:08:12,246 --> 00:08:14,486
+En el canal encontrarás videos que explican
+
+226
+00:08:14,539 --> 00:08:17,526
+estos temas con mayor profundidad, con pantallas
+
+227
+00:08:17,606 --> 00:08:18,566
+reales de Excel.
+
+228
+00:08:18,886 --> 00:08:21,286
+Y pásate por la tienda, en edwinortiz
+
+229
+00:08:21,326 --> 00:08:24,326
+punto net barra tienda, donde encontrarás muchas
+
+230
+00:08:24,366 --> 00:08:26,086
+soluciones hechas en Excel.
+
+231
+00:08:26,486 --> 00:08:28,726
+Si te perdiste alguna, la serie completa
+
+232
+00:08:28,822 --> 00:08:31,126
+está en la lista de reproducción Funciones
+
+233
+00:08:31,179 --> 00:08:32,166
+esenciales de Excel.
+
+234
+00:08:32,666 --> 00:08:35,526
+Suscríbete y activa la
+
+235
+00:08:35,566 --> 00:08:37,926
+campanita, que vienen muchos más trucos.
+
+236
+00:08:38,206 --> 00:08:39,126
+Y recuerda:
+
+237
+00:08:39,313 --> 00:08:41,206
+si no lo aprendes ahora, te
+
+238
+00:08:41,266 --> 00:08:42,486
+extingues.
+
+239
+00:08:42,673 --> 00:08:44,886
+El poder de la tecnología te va
+
+240
+00:08:44,926 --> 00:08:46,166
+a cambiar el mundo.

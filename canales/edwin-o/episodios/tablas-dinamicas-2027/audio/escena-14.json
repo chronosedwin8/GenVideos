@@ -1,0 +1,385 @@
+{
+  "num": "14",
+  "titulo": "Bonus: ordenar y quitar totales",
+  "texto": "Un bonus que casi nadie conoce. Agrupar por tiene más argumentos opcionales. El cuarto dice si quieres encabezados. El quinto, si quieres la fila de total. Y el sexto ordena el resultado: menos dos significa ordenar por la segunda columna, de mayor a menor. Con cero, cero y menos dos, obtienes un ranking de zonas limpio, sin total, del que más vende al que menos. Y se reordena solo cada vez que cambian los datos.",
+  "texto_tts": "Un bonus que casi nadie conoce. Agrupar por tiene más argumentos opcionales. El cuarto dice si quieres encabezados. El quinto, si quieres la fila de total. Y el sexto ordena el resultado: menos dos significa ordenar por la segunda columna, de mayor a menor. Con cero, cero y menos dos, obtienes un ranking de zonas limpio, sin total, del que más vende al que menos. Y se reordena solo cada vez que cambian los datos.",
+  "modelo": "eleven_v3",
+  "duracion": 31.68,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "bonus",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "que",
+      "inicio": 0.42,
+      "fin": 0.48
+    },
+    {
+      "texto": "casi",
+      "inicio": 0.528,
+      "fin": 0.72
+    },
+    {
+      "texto": "nadie",
+      "inicio": 0.78,
+      "fin": 1.04
+    },
+    {
+      "texto": "conoce.",
+      "inicio": 1.08,
+      "fin": 1.68
+    },
+    {
+      "texto": "Agrupar",
+      "inicio": 1.86,
+      "fin": 2.64
+    },
+    {
+      "texto": "por",
+      "inicio": 2.78,
+      "fin": 3.2
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.293,
+      "fin": 3.76
+    },
+    {
+      "texto": "más",
+      "inicio": 3.84,
+      "fin": 4.08
+    },
+    {
+      "texto": "argumentos",
+      "inicio": 4.133,
+      "fin": 4.64
+    },
+    {
+      "texto": "opcionales.",
+      "inicio": 4.686,
+      "fin": 5.44
+    },
+    {
+      "texto": "El",
+      "inicio": 5.92,
+      "fin": 6.88
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 6.933,
+      "fin": 7.28
+    },
+    {
+      "texto": "dice",
+      "inicio": 7.344,
+      "fin": 7.6
+    },
+    {
+      "texto": "si",
+      "inicio": 7.68,
+      "fin": 7.84
+    },
+    {
+      "texto": "quieres",
+      "inicio": 7.89,
+      "fin": 8.24
+    },
+    {
+      "texto": "encabezados.",
+      "inicio": 8.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "El",
+      "inicio": 9.627,
+      "fin": 10.0
+    },
+    {
+      "texto": "quinto,",
+      "inicio": 10.08,
+      "fin": 10.56
+    },
+    {
+      "texto": "si",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "quieres",
+      "inicio": 10.68,
+      "fin": 10.96
+    },
+    {
+      "texto": "la",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "fila",
+      "inicio": 11.12,
+      "fin": 11.44
+    },
+    {
+      "texto": "de",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "total.",
+      "inicio": 11.6,
+      "fin": 12.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.44,
+      "fin": 12.8
+    },
+    {
+      "texto": "el",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "sexto",
+      "inicio": 12.976,
+      "fin": 13.44
+    },
+    {
+      "texto": "ordena",
+      "inicio": 13.52,
+      "fin": 14.0
+    },
+    {
+      "texto": "el",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "resultado:",
+      "inicio": 14.136,
+      "fin": 15.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.24,
+      "fin": 15.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.54,
+      "fin": 15.84
+    },
+    {
+      "texto": "significa",
+      "inicio": 15.904,
+      "fin": 16.48
+    },
+    {
+      "texto": "ordenar",
+      "inicio": 16.533,
+      "fin": 16.88
+    },
+    {
+      "texto": "por",
+      "inicio": 16.92,
+      "fin": 17.04
+    },
+    {
+      "texto": "la",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "segunda",
+      "inicio": 17.17,
+      "fin": 17.52
+    },
+    {
+      "texto": "columna,",
+      "inicio": 17.58,
+      "fin": 18.08
+    },
+    {
+      "texto": "de",
+      "inicio": 18.213,
+      "fin": 18.48
+    },
+    {
+      "texto": "mayor",
+      "inicio": 18.547,
+      "fin": 18.88
+    },
+    {
+      "texto": "a",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "menor.",
+      "inicio": 19.187,
+      "fin": 19.6
+    },
+    {
+      "texto": "Con",
+      "inicio": 19.78,
+      "fin": 20.32
+    },
+    {
+      "texto": "cero,",
+      "inicio": 20.4,
+      "fin": 21.04
+    },
+    {
+      "texto": "cero",
+      "inicio": 21.08,
+      "fin": 21.28
+    },
+    {
+      "texto": "y",
+      "inicio": 21.4,
+      "fin": 21.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 21.56,
+      "fin": 21.76
+    },
+    {
+      "texto": "dos,",
+      "inicio": 21.82,
+      "fin": 22.48
+    },
+    {
+      "texto": "obtienes",
+      "inicio": 22.52,
+      "fin": 22.88
+    },
+    {
+      "texto": "un",
+      "inicio": 22.933,
+      "fin": 23.04
+    },
+    {
+      "texto": "ranking",
+      "inicio": 23.09,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.493,
+      "fin": 23.6
+    },
+    {
+      "texto": "zonas",
+      "inicio": 23.64,
+      "fin": 24.16
+    },
+    {
+      "texto": "limpio,",
+      "inicio": 24.26,
+      "fin": 24.88
+    },
+    {
+      "texto": "sin",
+      "inicio": 24.98,
+      "fin": 25.28
+    },
+    {
+      "texto": "total,",
+      "inicio": 25.347,
+      "fin": 25.76
+    },
+    {
+      "texto": "del",
+      "inicio": 25.9,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.36,
+      "fin": 26.48
+    },
+    {
+      "texto": "más",
+      "inicio": 26.54,
+      "fin": 26.72
+    },
+    {
+      "texto": "vende",
+      "inicio": 26.76,
+      "fin": 27.12
+    },
+    {
+      "texto": "al",
+      "inicio": 27.227,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.48,
+      "fin": 27.6
+    },
+    {
+      "texto": "menos.",
+      "inicio": 27.667,
+      "fin": 28.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.4,
+      "fin": 28.72
+    },
+    {
+      "texto": "se",
+      "inicio": 28.773,
+      "fin": 28.88
+    },
+    {
+      "texto": "reordena",
+      "inicio": 28.96,
+      "fin": 29.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 29.536,
+      "fin": 29.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 30.0,
+      "fin": 30.32
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "texto": "que",
+      "inicio": 30.52,
+      "fin": 30.64
+    },
+    {
+      "texto": "cambian",
+      "inicio": 30.688,
+      "fin": 30.96
+    },
+    {
+      "texto": "los",
+      "inicio": 31.0,
+      "fin": 31.12
+    },
+    {
+      "texto": "datos.",
+      "inicio": 31.187,
+      "fin": 31.68
+    }
+  ]
+}

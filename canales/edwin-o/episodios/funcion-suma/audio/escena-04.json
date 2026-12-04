@@ -1,0 +1,355 @@
+{
+  "num": "04",
+  "titulo": "Qué es SUMA",
+  "texto": "La función suma hace exactamente lo que dice su nombre: suma números. Le das un rango de celdas, y te devuelve el total. La gran ventaja frente a la calculadora es que el resultado queda conectado a los datos. Si mañana corriges un valor, el total se actualiza solo. Por eso, en una hoja bien hecha, los totales nunca se escriben a mano: siempre se calculan con una fórmula.",
+  "texto_tts": "La función suma hace exactamente lo que dice su nombre: suma números. Le das un rango de celdas, y te devuelve el total. La gran ventaja frente a la calculadora es que el resultado queda conectado a los datos. Si mañana corriges un valor, el total se actualiza solo. Por eso, en una hoja bien hecha, los totales nunca se escriben a mano: siempre se calculan con una fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 27.92,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "función",
+      "inicio": 0.21,
+      "fin": 0.56
+    },
+    {
+      "texto": "suma",
+      "inicio": 0.656,
+      "fin": 1.04
+    },
+    {
+      "texto": "hace",
+      "inicio": 1.136,
+      "fin": 1.52
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 1.573,
+      "fin": 2.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.293,
+      "fin": 2.4
+    },
+    {
+      "texto": "que",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "dice",
+      "inicio": 2.608,
+      "fin": 2.8
+    },
+    {
+      "texto": "su",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "texto": "nombre:",
+      "inicio": 3.097,
+      "fin": 3.76
+    },
+    {
+      "texto": "suma",
+      "inicio": 3.84,
+      "fin": 4.16
+    },
+    {
+      "texto": "números.",
+      "inicio": 4.26,
+      "fin": 5.04
+    },
+    {
+      "texto": "Le",
+      "inicio": 5.28,
+      "fin": 5.76
+    },
+    {
+      "texto": "das",
+      "inicio": 5.82,
+      "fin": 6.0
+    },
+    {
+      "texto": "un",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "rango",
+      "inicio": 6.16,
+      "fin": 6.48
+    },
+    {
+      "texto": "de",
+      "inicio": 6.507,
+      "fin": 6.56
+    },
+    {
+      "texto": "celdas,",
+      "inicio": 6.64,
+      "fin": 7.32
+    },
+    {
+      "texto": "y",
+      "inicio": 7.38,
+      "fin": 7.44
+    },
+    {
+      "texto": "te",
+      "inicio": 7.493,
+      "fin": 7.6
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 7.644,
+      "fin": 8.0
+    },
+    {
+      "texto": "el",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "total.",
+      "inicio": 8.24,
+      "fin": 8.8
+    },
+    {
+      "texto": "La",
+      "inicio": 9.04,
+      "fin": 9.52
+    },
+    {
+      "texto": "gran",
+      "inicio": 9.584,
+      "fin": 9.84
+    },
+    {
+      "texto": "ventaja",
+      "inicio": 9.904,
+      "fin": 10.4
+    },
+    {
+      "texto": "frente",
+      "inicio": 10.446,
+      "fin": 10.72
+    },
+    {
+      "texto": "a",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "texto": "la",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "calculadora",
+      "inicio": 10.937,
+      "fin": 11.76
+    },
+    {
+      "texto": "es",
+      "inicio": 11.867,
+      "fin": 12.08
+    },
+    {
+      "texto": "que",
+      "inicio": 12.1,
+      "fin": 12.16
+    },
+    {
+      "texto": "el",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "resultado",
+      "inicio": 12.32,
+      "fin": 13.04
+    },
+    {
+      "texto": "queda",
+      "inicio": 13.12,
+      "fin": 13.52
+    },
+    {
+      "texto": "conectado",
+      "inicio": 13.577,
+      "fin": 14.08
+    },
+    {
+      "texto": "a",
+      "inicio": 14.12,
+      "fin": 14.16
+    },
+    {
+      "texto": "los",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "datos.",
+      "inicio": 14.413,
+      "fin": 15.12
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.28,
+      "fin": 15.6
+    },
+    {
+      "texto": "mañana",
+      "inicio": 15.669,
+      "fin": 16.08
+    },
+    {
+      "texto": "corriges",
+      "inicio": 16.14,
+      "fin": 16.64
+    },
+    {
+      "texto": "un",
+      "inicio": 16.667,
+      "fin": 16.72
+    },
+    {
+      "texto": "valor,",
+      "inicio": 16.8,
+      "fin": 17.44
+    },
+    {
+      "texto": "el",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "total",
+      "inicio": 17.68,
+      "fin": 18.08
+    },
+    {
+      "texto": "se",
+      "inicio": 18.16,
+      "fin": 18.32
+    },
+    {
+      "texto": "actualiza",
+      "inicio": 18.366,
+      "fin": 18.8
+    },
+    {
+      "texto": "solo.",
+      "inicio": 18.896,
+      "fin": 19.44
+    },
+    {
+      "texto": "Por",
+      "inicio": 19.62,
+      "fin": 20.16
+    },
+    {
+      "texto": "eso,",
+      "inicio": 20.24,
+      "fin": 20.64
+    },
+    {
+      "texto": "en",
+      "inicio": 20.693,
+      "fin": 20.8
+    },
+    {
+      "texto": "una",
+      "inicio": 20.86,
+      "fin": 21.04
+    },
+    {
+      "texto": "hoja",
+      "inicio": 21.093,
+      "fin": 21.28
+    },
+    {
+      "texto": "bien",
+      "inicio": 21.344,
+      "fin": 21.6
+    },
+    {
+      "texto": "hecha,",
+      "inicio": 21.653,
+      "fin": 22.16
+    },
+    {
+      "texto": "los",
+      "inicio": 22.22,
+      "fin": 22.4
+    },
+    {
+      "texto": "totales",
+      "inicio": 22.46,
+      "fin": 23.04
+    },
+    {
+      "texto": "nunca",
+      "inicio": 23.16,
+      "fin": 23.76
+    },
+    {
+      "texto": "se",
+      "inicio": 23.813,
+      "fin": 23.92
+    },
+    {
+      "texto": "escriben",
+      "inicio": 23.973,
+      "fin": 24.4
+    },
+    {
+      "texto": "a",
+      "inicio": 24.44,
+      "fin": 24.48
+    },
+    {
+      "texto": "mano:",
+      "inicio": 24.544,
+      "fin": 25.44
+    },
+    {
+      "texto": "siempre",
+      "inicio": 25.5,
+      "fin": 25.92
+    },
+    {
+      "texto": "se",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "calculan",
+      "inicio": 26.08,
+      "fin": 26.64
+    },
+    {
+      "texto": "con",
+      "inicio": 26.74,
+      "fin": 27.04
+    },
+    {
+      "texto": "una",
+      "inicio": 27.08,
+      "fin": 27.2
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 27.28,
+      "fin": 27.92
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "num": "03",
+  "titulo": "Contexto: el caso",
+  "texto": "Octubre de dos mil veinte. Salud Pública de Inglaterra informa que quince mil ochocientos cuarenta y un casos positivos de covid, registrados entre el veinticinco de septiembre y el dos de octubre, no se incluyeron en los reportes diarios. La causa: los datos se pasaban por archivos de Excel en un formato antiguo, con un límite de unas sesenta y cinco mil filas. Y lo que más me llama la atención: el problema no fue un error de fórmula. Fue usar Excel para algo que le quedaba grande.",
+  "texto_tts": "{noticiero}Octubre de dos mil veinte. Salud Pública de Inglaterra informa que quince mil ochocientos cuarenta y un casos positivos de covid, registrados entre el veinticinco de septiembre y el dos de octubre, no se incluyeron en los reportes diarios. La causa: los datos se pasaban por archivos de Excel en un formato antiguo, con un límite de unas sesenta y cinco mil filas.{/noticiero} Y lo que más me llama la atención: el problema no fue un error de fórmula. Fue usar Excel para algo que le quedaba grande.",
+  "modelo": "eleven_v3",
+  "duracion": 32.41,
+  "palabras": [
+    {
+      "texto": "Octubre",
+      "inicio": 0.0,
+      "fin": 0.56,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.587,
+      "fin": 0.64,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.68,
+      "fin": 0.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.84,
+      "fin": 0.96,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 1.04,
+      "fin": 1.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Salud",
+      "inicio": 1.91,
+      "fin": 2.32,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Pública",
+      "inicio": 2.4,
+      "fin": 2.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 2.827,
+      "fin": 2.88,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Inglaterra",
+      "inicio": 2.92,
+      "fin": 3.6,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "informa",
+      "inicio": 3.714,
+      "fin": 4.52,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "que",
+      "inicio": 4.55,
+      "fin": 4.64,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "quince",
+      "inicio": 4.667,
+      "fin": 4.96,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.0,
+      "fin": 5.12,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 5.18,
+      "fin": 5.76,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 5.813,
+      "fin": 6.16,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "y",
+      "inicio": 6.2,
+      "fin": 6.24,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "un",
+      "inicio": 6.267,
+      "fin": 6.32,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "casos",
+      "inicio": 6.387,
+      "fin": 6.72,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "positivos",
+      "inicio": 6.773,
+      "fin": 7.28,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 7.307,
+      "fin": 7.36,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "covid,",
+      "inicio": 7.427,
+      "fin": 8.16,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "registrados",
+      "inicio": 8.22,
+      "fin": 8.88,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.907,
+      "fin": 9.04,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "el",
+      "inicio": 9.093,
+      "fin": 9.2,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 9.227,
+      "fin": 9.68,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 9.733,
+      "fin": 9.84,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "septiembre",
+      "inicio": 9.904,
+      "fin": 10.48,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "y",
+      "inicio": 10.52,
+      "fin": 10.56,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "el",
+      "inicio": 10.587,
+      "fin": 10.64,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.68,
+      "fin": 10.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.827,
+      "fin": 10.88,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "octubre,",
+      "inicio": 10.94,
+      "fin": 11.92,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "no",
+      "inicio": 11.973,
+      "fin": 12.08,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "se",
+      "inicio": 12.133,
+      "fin": 12.24,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "incluyeron",
+      "inicio": 12.272,
+      "fin": 12.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "en",
+      "inicio": 12.827,
+      "fin": 12.88,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "los",
+      "inicio": 12.9,
+      "fin": 12.96,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "reportes",
+      "inicio": 13.029,
+      "fin": 13.52,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "diarios.",
+      "inicio": 13.573,
+      "fin": 14.16,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "La",
+      "inicio": 14.373,
+      "fin": 14.8,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "causa:",
+      "inicio": 14.867,
+      "fin": 15.28,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "los",
+      "inicio": 15.46,
+      "fin": 16.0,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "datos",
+      "inicio": 16.053,
+      "fin": 16.32,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "se",
+      "inicio": 16.373,
+      "fin": 16.48,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "pasaban",
+      "inicio": 16.52,
+      "fin": 16.88,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "por",
+      "inicio": 16.92,
+      "fin": 17.04,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "archivos",
+      "inicio": 17.084,
+      "fin": 17.44,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 17.467,
+      "fin": 17.52,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Excel",
+      "inicio": 17.587,
+      "fin": 17.92,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "en",
+      "inicio": 17.973,
+      "fin": 18.08,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "un",
+      "inicio": 18.107,
+      "fin": 18.16,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "formato",
+      "inicio": 18.22,
+      "fin": 18.64,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "antiguo,",
+      "inicio": 18.693,
+      "fin": 19.68,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "con",
+      "inicio": 19.72,
+      "fin": 19.84,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "un",
+      "inicio": 19.867,
+      "fin": 19.92,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "límite",
+      "inicio": 19.973,
+      "fin": 20.32,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 20.347,
+      "fin": 20.4,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "unas",
+      "inicio": 20.448,
+      "fin": 20.64,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 20.68,
+      "fin": 21.04,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "y",
+      "inicio": 21.08,
+      "fin": 21.12,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "cinco",
+      "inicio": 21.16,
+      "fin": 21.36,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 21.4,
+      "fin": 21.52,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "filas.",
+      "inicio": 21.6,
+      "fin": 22.08,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.33,
+      "fin": 22.49
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.57,
+      "fin": 22.73
+    },
+    {
+      "texto": "que",
+      "inicio": 22.77,
+      "fin": 22.89
+    },
+    {
+      "texto": "más",
+      "inicio": 22.95,
+      "fin": 23.13
+    },
+    {
+      "texto": "me",
+      "inicio": 23.157,
+      "fin": 23.21
+    },
+    {
+      "texto": "llama",
+      "inicio": 23.25,
+      "fin": 23.45
+    },
+    {
+      "texto": "la",
+      "inicio": 23.503,
+      "fin": 23.61
+    },
+    {
+      "texto": "atención:",
+      "inicio": 23.663,
+      "fin": 24.17
+    },
+    {
+      "texto": "el",
+      "inicio": 24.25,
+      "fin": 24.41
+    },
+    {
+      "texto": "problema",
+      "inicio": 24.472,
+      "fin": 24.97
+    },
+    {
+      "texto": "no",
+      "inicio": 25.13,
+      "fin": 25.45
+    },
+    {
+      "texto": "fue",
+      "inicio": 25.51,
+      "fin": 25.69
+    },
+    {
+      "texto": "un",
+      "inicio": 25.797,
+      "fin": 26.01
+    },
+    {
+      "texto": "error",
+      "inicio": 26.063,
+      "fin": 26.33
+    },
+    {
+      "texto": "de",
+      "inicio": 26.41,
+      "fin": 26.57
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 26.61,
+      "fin": 27.21
+    },
+    {
+      "texto": "Fue",
+      "inicio": 27.77,
+      "fin": 28.49
+    },
+    {
+      "texto": "usar",
+      "inicio": 28.634,
+      "fin": 29.21
+    },
+    {
+      "texto": "Excel",
+      "inicio": 29.33,
+      "fin": 29.93
+    },
+    {
+      "texto": "para",
+      "inicio": 30.01,
+      "fin": 30.33
+    },
+    {
+      "texto": "algo",
+      "inicio": 30.41,
+      "fin": 30.73
+    },
+    {
+      "texto": "que",
+      "inicio": 30.79,
+      "fin": 30.97
+    },
+    {
+      "texto": "le",
+      "inicio": 31.023,
+      "fin": 31.13
+    },
+    {
+      "texto": "quedaba",
+      "inicio": 31.178,
+      "fin": 31.61
+    },
+    {
+      "texto": "grande.",
+      "inicio": 31.713,
+      "fin": 32.41
+    }
+  ]
+}

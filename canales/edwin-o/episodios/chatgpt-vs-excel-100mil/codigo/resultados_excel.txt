@@ -1,0 +1,11 @@
+Filas cargadas: 100500 (4.5 s) · F2 = '9.12' (('ID', 'Fecha', 'Tienda', 'Categoria', 'Cantidad', 'Precio'),)
+Precio leído como: str · Fecha: datetime · Cantidad: float
+Total tal cual: 3052024,63
+Precio máximo: 341 · mediana: 3,84
+ID del máximo: 61130
+Categorías distintas: 16 → normalizadas: 8
+Tras quitar duplicados: 100000 filas · total: 3037087,14
+Top tiendas (sin el ×100): [('T18', '159554,07'), ('T16', '155079,81'), ('T13', '154094,4'), ('T20', '153423,93'), ('T19', '153404,76')]
+Top meses (sin el ×100): [('1', '262547,45'), ('7', '262119,19'), ('8', '261445,16')]
+Fórmulas: =LET(ok;Ventas[Precio]<50;AGRUPARPOR(FILTRAR(Ventas[Tienda];ok);FILTRAR(Ventas[Cantidad]*Ventas[Precio];ok);SUMA;0;0;-2)) | =LET(ok;Ventas[Precio]<50;AGRUPARPOR(MES(FILTRAR(Ventas[Fecha];ok));FILTRAR(Ventas[Cantidad]*Ventas[Precio];ok);SUMA;0;0;-2))
+Tiempo total: 8.0 s

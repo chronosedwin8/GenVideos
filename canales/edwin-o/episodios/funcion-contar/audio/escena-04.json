@@ -1,0 +1,285 @@
+{
+  "num": "04",
+  "titulo": "Qué es CONTAR",
+  "texto": "La función contar cuenta cuántas celdas de un rango tienen números. Ojo con la palabra: números. Las celdas vacías no las cuenta. Los textos tampoco. Pero las fechas y las horas sí, porque para Excel, una fecha también es un número, solo que con otro formato. Esa regla es la clave de todo el video.",
+  "texto_tts": "La función contar cuenta cuántas celdas de un rango tienen números. Ojo con la palabra: números. Las celdas vacías no las cuenta. Los textos tampoco. Pero las fechas y las horas sí, porque para Excel, una fecha también es un número, solo que con otro formato. Esa regla es la clave de todo el video.",
+  "modelo": "eleven_v3",
+  "duracion": 23.6,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "contar",
+      "inicio": 0.549,
+      "fin": 0.96
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 1.04,
+      "fin": 1.52
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 1.6,
+      "fin": 2.08
+    },
+    {
+      "texto": "celdas",
+      "inicio": 2.12,
+      "fin": 2.48
+    },
+    {
+      "texto": "de",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "un",
+      "inicio": 2.587,
+      "fin": 2.64
+    },
+    {
+      "texto": "rango",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "tienen",
+      "inicio": 3.189,
+      "fin": 3.6
+    },
+    {
+      "texto": "números.",
+      "inicio": 3.71,
+      "fin": 4.64
+    },
+    {
+      "texto": "Ojo",
+      "inicio": 4.84,
+      "fin": 5.12
+    },
+    {
+      "texto": "con",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "la",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "palabra:",
+      "inicio": 5.42,
+      "fin": 5.92
+    },
+    {
+      "texto": "números.",
+      "inicio": 6.02,
+      "fin": 6.88
+    },
+    {
+      "texto": "Las",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "texto": "celdas",
+      "inicio": 7.72,
+      "fin": 8.0
+    },
+    {
+      "texto": "vacías",
+      "inicio": 8.06,
+      "fin": 8.72
+    },
+    {
+      "texto": "no",
+      "inicio": 8.773,
+      "fin": 8.88
+    },
+    {
+      "texto": "las",
+      "inicio": 8.94,
+      "fin": 9.12
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 9.189,
+      "fin": 10.04
+    },
+    {
+      "texto": "Los",
+      "inicio": 10.15,
+      "fin": 10.48
+    },
+    {
+      "texto": "textos",
+      "inicio": 10.576,
+      "fin": 11.2
+    },
+    {
+      "texto": "tampoco.",
+      "inicio": 11.28,
+      "fin": 12.0
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.208,
+      "fin": 13.04
+    },
+    {
+      "texto": "las",
+      "inicio": 13.08,
+      "fin": 13.2
+    },
+    {
+      "texto": "fechas",
+      "inicio": 13.28,
+      "fin": 13.68
+    },
+    {
+      "texto": "y",
+      "inicio": 13.76,
+      "fin": 13.84
+    },
+    {
+      "texto": "las",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "horas",
+      "inicio": 14.067,
+      "fin": 14.4
+    },
+    {
+      "texto": "sí,",
+      "inicio": 14.507,
+      "fin": 15.36
+    },
+    {
+      "texto": "porque",
+      "inicio": 15.406,
+      "fin": 15.68
+    },
+    {
+      "texto": "para",
+      "inicio": 15.712,
+      "fin": 15.84
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 15.907,
+      "fin": 16.4
+    },
+    {
+      "texto": "una",
+      "inicio": 16.46,
+      "fin": 16.64
+    },
+    {
+      "texto": "fecha",
+      "inicio": 16.707,
+      "fin": 17.04
+    },
+    {
+      "texto": "también",
+      "inicio": 17.09,
+      "fin": 17.44
+    },
+    {
+      "texto": "es",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "un",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "número,",
+      "inicio": 17.737,
+      "fin": 18.56
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.624,
+      "fin": 18.88
+    },
+    {
+      "texto": "que",
+      "inicio": 18.92,
+      "fin": 19.04
+    },
+    {
+      "texto": "con",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "otro",
+      "inicio": 19.248,
+      "fin": 19.44
+    },
+    {
+      "texto": "formato.",
+      "inicio": 19.51,
+      "fin": 20.56
+    },
+    {
+      "texto": "Esa",
+      "inicio": 20.84,
+      "fin": 21.2
+    },
+    {
+      "texto": "regla",
+      "inicio": 21.28,
+      "fin": 21.68
+    },
+    {
+      "texto": "es",
+      "inicio": 21.76,
+      "fin": 21.92
+    },
+    {
+      "texto": "la",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "clave",
+      "inicio": 22.08,
+      "fin": 22.48
+    },
+    {
+      "texto": "de",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "todo",
+      "inicio": 22.704,
+      "fin": 22.96
+    },
+    {
+      "texto": "el",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "video.",
+      "inicio": 23.187,
+      "fin": 23.6
+    }
+  ]
+}

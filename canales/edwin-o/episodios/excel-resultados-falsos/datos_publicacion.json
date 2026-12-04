@@ -1,0 +1,99 @@
+{
+ "titulo": "Tu archivo de Excel puede estar MAL aunque todo parezca correcto (5 trampas)",
+ "titulos_alternativos": [
+  "5 errores de Excel que no muestran ningún error",
+  "Resultados falsos en Excel: cómo descubrirlos en segundos"
+ ],
+ "intro": "Un archivo sin errores visibles no es un archivo correcto. Armé un informe trampa con cinco errores que no muestran ningún mensaje: el rango que no creció (el mismo error del famoso estudio de Reinhart y Rogoff), el número escrito encima de la fórmula, 1+1+1=4, la suma que no respeta el filtro y el cálculo manual. Todo probado en Excel real, con la forma de descubrir cada uno.",
+ "aprenderas": [
+  "El rango que no creció (y cómo lo evita Ctrl+T)",
+  "Mostrar fórmulas y ESFORMULA",
+  "Por qué 1+1+1 puede dar 4",
+  "SUBTOTALES(109) con filtros",
+  "Cálculo manual vs automático",
+  "Rastrear precedentes"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: el caso real",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Trampa 1: el rango que no creció",
+  "08": "Cómo descubrirla",
+  "09": "Trampa 2: el número que reemplazó a la fórmula",
+  "10": "Cómo descubrirla",
+  "11": "Trampa 3: uno más uno más uno igual a cuatro",
+  "12": "Cómo resolverla",
+  "13": "Trampa 4: el filtro que no filtra la suma",
+  "14": "Trampa 5: el cálculo manual",
+  "15": "Cómo descubrirla",
+  "16": "Bonus: la herramienta que casi nadie usa",
+  "17": "Resultado",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Debate",
+  "22": "Cierre"
+ },
+ "fuentes": [
+  "Herndon, Ash y Pollin (2013), «Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff», PERI, UMass Amherst",
+  "Microsoft Support: SUBTOTALES, ESFORMULA, opciones de cálculo"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#ErroresDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "errores en excel",
+  "formula no se actualiza excel",
+  "subtotales excel",
+  "calculo manual excel",
+  "reinhart rogoff excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-04 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "1 + 1 + 1 = 4 en Excel (y no es un error) #shorts",
+   "descripcion": "El formato esconde los decimales. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "errores en excel",
+    "formula no se actualiza excel",
+    "subtotales excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-05 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Filtras, sumas… y el total te miente #shorts",
+   "descripcion": "Usa SUBTOTALES(109) para sumar solo lo visible. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "errores en excel",
+    "formula no se actualiza excel",
+    "subtotales excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-08 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

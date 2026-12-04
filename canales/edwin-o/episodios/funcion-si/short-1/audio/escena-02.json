@@ -1,0 +1,325 @@
+{
+  "num": "02",
+  "titulo": "La fórmula",
+  "texto": "Escribe: igual, si, la nota mayor o igual a sesenta, punto y coma, entre comillas aprobado, punto y coma, entre comillas reprobado. La función si hace una pregunta: si es verdad, muestra lo primero; si es falsa, lo segundo. Arrastra, y cada estudiante tiene su resultado. Ochenta y cinco: aprobado. Cuarenta y cinco: reprobado. Y si cambias una nota, el resultado cambia solo.",
+  "texto_tts": "Escribe: igual, si, la nota mayor o igual a sesenta, punto y coma, entre comillas aprobado, punto y coma, entre comillas reprobado. La función si hace una pregunta: si es verdad, muestra lo primero; si es falsa, lo segundo. Arrastra, y cada estudiante tiene su resultado. Ochenta y cinco: aprobado. Cuarenta y cinco: reprobado. Y si cambias una nota, el resultado cambia solo.",
+  "modelo": "eleven_v3",
+  "duracion": 34.8,
+  "palabras": [
+    {
+      "texto": "Escribe:",
+      "inicio": 0.0,
+      "fin": 0.64
+    },
+    {
+      "texto": "igual,",
+      "inicio": 0.773,
+      "fin": 1.52
+    },
+    {
+      "texto": "si,",
+      "inicio": 1.653,
+      "fin": 2.0
+    },
+    {
+      "texto": "la",
+      "inicio": 2.24,
+      "fin": 2.72
+    },
+    {
+      "texto": "nota",
+      "inicio": 2.784,
+      "fin": 3.04
+    },
+    {
+      "texto": "mayor",
+      "inicio": 3.12,
+      "fin": 3.52
+    },
+    {
+      "texto": "o",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "igual",
+      "inicio": 3.827,
+      "fin": 4.16
+    },
+    {
+      "texto": "a",
+      "inicio": 4.36,
+      "fin": 4.56
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 4.76,
+      "fin": 5.84
+    },
+    {
+      "texto": "punto",
+      "inicio": 5.933,
+      "fin": 6.4
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "coma,",
+      "inicio": 6.56,
+      "fin": 6.96
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.093,
+      "fin": 7.76
+    },
+    {
+      "texto": "comillas",
+      "inicio": 7.8,
+      "fin": 8.32
+    },
+    {
+      "texto": "aprobado,",
+      "inicio": 8.52,
+      "fin": 9.36
+    },
+    {
+      "texto": "punto",
+      "inicio": 9.453,
+      "fin": 9.92
+    },
+    {
+      "texto": "y",
+      "inicio": 9.96,
+      "fin": 10.0
+    },
+    {
+      "texto": "coma,",
+      "inicio": 10.064,
+      "fin": 10.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.613,
+      "fin": 10.88
+    },
+    {
+      "texto": "comillas",
+      "inicio": 10.94,
+      "fin": 11.52
+    },
+    {
+      "texto": "reprobado.",
+      "inicio": 11.68,
+      "fin": 12.72
+    },
+    {
+      "texto": "La",
+      "inicio": 12.907,
+      "fin": 13.28
+    },
+    {
+      "texto": "función",
+      "inicio": 13.34,
+      "fin": 13.76
+    },
+    {
+      "texto": "si",
+      "inicio": 13.893,
+      "fin": 14.16
+    },
+    {
+      "texto": "hace",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "una",
+      "inicio": 14.6,
+      "fin": 14.72
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 14.791,
+      "fin": 15.6
+    },
+    {
+      "texto": "si",
+      "inicio": 15.733,
+      "fin": 16.0
+    },
+    {
+      "texto": "es",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "verdad,",
+      "inicio": 16.229,
+      "fin": 16.72
+    },
+    {
+      "texto": "muestra",
+      "inicio": 16.79,
+      "fin": 17.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "primero;",
+      "inicio": 17.42,
+      "fin": 17.92
+    },
+    {
+      "texto": "si",
+      "inicio": 18.08,
+      "fin": 18.4
+    },
+    {
+      "texto": "es",
+      "inicio": 18.453,
+      "fin": 18.56
+    },
+    {
+      "texto": "falsa,",
+      "inicio": 18.64,
+      "fin": 19.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.253,
+      "fin": 19.52
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 19.59,
+      "fin": 20.24
+    },
+    {
+      "texto": "Arrastra,",
+      "inicio": 20.44,
+      "fin": 21.52
+    },
+    {
+      "texto": "y",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 21.824,
+      "fin": 22.08
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 22.12,
+      "fin": 22.72
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "texto": "su",
+      "inicio": 23.227,
+      "fin": 23.28
+    },
+    {
+      "texto": "resultado.",
+      "inicio": 23.344,
+      "fin": 24.24
+    },
+    {
+      "texto": "Ochenta",
+      "inicio": 24.44,
+      "fin": 24.96
+    },
+    {
+      "texto": "y",
+      "inicio": 25.0,
+      "fin": 25.04
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 25.12,
+      "fin": 25.6
+    },
+    {
+      "texto": "aprobado.",
+      "inicio": 25.84,
+      "fin": 26.88
+    },
+    {
+      "texto": "Cuarenta",
+      "inicio": 27.04,
+      "fin": 27.76
+    },
+    {
+      "texto": "y",
+      "inicio": 27.8,
+      "fin": 27.84
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 27.907,
+      "fin": 28.4
+    },
+    {
+      "texto": "reprobado.",
+      "inicio": 28.56,
+      "fin": 29.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.8,
+      "fin": 29.92
+    },
+    {
+      "texto": "si",
+      "inicio": 29.973,
+      "fin": 30.08
+    },
+    {
+      "texto": "cambias",
+      "inicio": 30.128,
+      "fin": 30.48
+    },
+    {
+      "texto": "una",
+      "inicio": 30.52,
+      "fin": 30.64
+    },
+    {
+      "texto": "nota,",
+      "inicio": 30.72,
+      "fin": 31.28
+    },
+    {
+      "texto": "el",
+      "inicio": 31.333,
+      "fin": 31.44
+    },
+    {
+      "texto": "resultado",
+      "inicio": 31.496,
+      "fin": 32.0
+    },
+    {
+      "texto": "cambia",
+      "inicio": 32.064,
+      "fin": 32.48
+    },
+    {
+      "texto": "solo.",
+      "inicio": 32.624,
+      "fin": 34.8
+    }
+  ]
+}

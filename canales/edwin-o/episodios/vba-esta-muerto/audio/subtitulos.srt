@@ -1,0 +1,959 @@
+1
+00:00:00,180 --> 00:00:02,560
+Cada año alguien anuncia que VBA está
+
+2
+00:00:02,613 --> 00:00:03,200
+muerto.
+
+3
+00:00:03,400 --> 00:00:05,600
+Que las macros ya no sirven y
+
+4
+00:00:05,640 --> 00:00:08,081
+que todo se hace con inteligencia artificial.
+
+5
+00:00:08,400 --> 00:00:10,480
+Hoy, en noviembre de dos mil
+
+6
+00:00:10,533 --> 00:00:12,560
+veintiséis, ejecuté macros en
+
+7
+00:00:12,627 --> 00:00:15,440
+Excel, le pedí una a ChatGPT
+
+8
+00:00:15,560 --> 00:00:17,280
+y medí los resultados.
+
+9
+00:00:17,413 --> 00:00:19,600
+Te cuento qué está vivo, qué está
+
+10
+00:00:19,627 --> 00:00:21,760
+en riesgo, y qué conviene aprender.
+
+11
+00:00:22,232 --> 00:00:24,480
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:24,720 --> 00:00:27,440
+Vamos en busca del poder tecnológico.
+
+13
+00:00:27,520 --> 00:00:29,840
+Esto es Excel sin filtros.
+
+14
+00:00:29,960 --> 00:00:31,680
+Y quédate hasta el final, porque te
+
+15
+00:00:31,720 --> 00:00:33,520
+voy a mostrar el cambio de una
+
+16
+00:00:33,573 --> 00:00:36,480
+línea que hizo una macro cuarenta veces
+
+17
+00:00:36,520 --> 00:00:37,280
+más rápida.
+
+18
+00:00:37,680 --> 00:00:38,400
+El contexto.
+
+19
+00:00:38,560 --> 00:00:40,480
+VBA llegó a Excel en los años
+
+20
+00:00:40,533 --> 00:00:43,520
+noventa, y durante décadas
+
+21
+00:00:43,580 --> 00:00:46,000
+fue la forma de automatizar casi todo.
+
+22
+00:00:46,373 --> 00:00:49,040
+En dos mil veintidós, Microsoft
+
+23
+00:00:49,120 --> 00:00:51,920
+empezó a bloquear por defecto las
+
+24
+00:00:51,977 --> 00:00:53,360
+macros de los archivos que vienen de
+
+25
+00:00:53,422 --> 00:00:56,400
+internet, por seguridad, porque muchos
+
+26
+00:00:56,460 --> 00:00:58,240
+ataques usaban macros.
+
+27
+00:00:58,720 --> 00:01:00,880
+Y hoy hay alternativas:
+
+28
+00:01:00,926 --> 00:01:03,040
+Office Scripts, Power Query,
+
+29
+00:01:03,177 --> 00:01:05,680
+Python en Excel y la inteligencia
+
+30
+00:01:05,738 --> 00:01:06,400
+artificial.
+
+31
+00:01:06,800 --> 00:01:07,840
+¿Por qué importa?
+
+32
+00:01:07,980 --> 00:01:10,480
+Porque en muchas empresas hay
+
+33
+00:01:10,542 --> 00:01:12,800
+archivos con macros que hacen tareas
+
+34
+00:01:12,907 --> 00:01:14,480
+críticas:
+
+35
+00:01:14,560 --> 00:01:17,520
+informes, facturas, cierres de mes.
+
+36
+00:01:17,813 --> 00:01:20,720
+Si VBA de verdad estuviera muerto,
+
+37
+00:01:20,740 --> 00:01:22,000
+habría que rehacerlos.
+
+38
+00:01:22,280 --> 00:01:25,040
+Y si no lo está, aprenderlo todavía
+
+39
+00:01:25,104 --> 00:01:25,760
+vale la pena.
+
+40
+00:01:26,160 --> 00:01:26,960
+El escenario:
+
+41
+00:01:27,140 --> 00:01:29,920
+una hoja con veinte mil ventas,
+
+42
+00:01:30,080 --> 00:01:32,160
+con zona, producto y
+
+43
+00:01:32,240 --> 00:01:33,240
+monto.
+
+44
+00:01:33,460 --> 00:01:36,000
+Y el jefe pide lo de siempre:
+
+45
+00:01:36,250 --> 00:01:37,850
+Necesito un botón que me arme el
+
+46
+00:01:37,910 --> 00:01:40,330
+resumen por zona y producto, para no
+
+47
+00:01:40,383 --> 00:01:42,570
+tener que hacerlo a mano cada semana.
+
+48
+00:01:42,970 --> 00:01:43,690
+Las reglas:
+
+49
+00:01:43,770 --> 00:01:44,730
+tres pruebas.
+
+50
+00:01:44,930 --> 00:01:46,410
+Uno:
+
+51
+00:01:46,450 --> 00:01:49,290
+comprobar si VBA sigue funcionando en Excel
+
+52
+00:01:49,338 --> 00:01:51,930
+trescientos sesenta y cinco.
+
+53
+00:01:52,010 --> 00:01:52,490
+Dos:
+
+54
+00:01:52,650 --> 00:01:55,450
+comparar una macro mal escrita
+
+55
+00:01:55,530 --> 00:01:56,970
+con una bien escrita.
+
+56
+00:01:57,450 --> 00:01:58,490
+Y tres:
+
+57
+00:01:58,730 --> 00:02:01,610
+pedirle la macro a ChatGPT,
+
+58
+00:02:01,818 --> 00:02:04,810
+ejecutarla tal cual, y
+
+59
+00:02:04,890 --> 00:02:07,770
+revisarla con datos limpios y con datos
+
+60
+00:02:07,850 --> 00:02:08,890
+con trampas.
+
+61
+00:02:09,290 --> 00:02:10,090
+Prueba uno.
+
+62
+00:02:10,370 --> 00:02:13,130
+Abrí Excel para Microsoft trescientos
+
+63
+00:02:13,170 --> 00:02:16,010
+sesenta y cinco, actualizado,
+
+64
+00:02:16,070 --> 00:02:18,410
+creé un módulo y ejecuté una macro.
+
+65
+00:02:18,650 --> 00:02:21,290
+Funcionó, como siempre.
+
+66
+00:02:21,850 --> 00:02:24,650
+VBA sigue incluido en Excel de escritorio
+
+67
+00:02:24,698 --> 00:02:27,290
+para Windows, y los archivos con macros
+
+68
+00:02:27,317 --> 00:02:29,690
+de hace veinte años todavía abren.
+
+69
+00:02:30,037 --> 00:02:32,090
+Así que no, no está
+
+70
+00:02:32,117 --> 00:02:33,170
+muerto.
+
+71
+00:02:33,290 --> 00:02:35,370
+Pero eso no significa que esté sano.
+
+72
+00:02:35,770 --> 00:02:36,570
+Prueba dos.
+
+73
+00:02:37,050 --> 00:02:39,530
+Escribí una macro como la que se
+
+74
+00:02:39,557 --> 00:02:41,530
+ve en muchos tutoriales:
+
+75
+00:02:41,610 --> 00:02:44,090
+recorre las veinte mil filas, una por
+
+76
+00:02:44,150 --> 00:02:46,810
+una, y escribe en cada celda si
+
+77
+00:02:46,837 --> 00:02:49,370
+la venta es alta o normal.
+
+78
+00:02:49,970 --> 00:02:52,970
+Tardó dos coma cinco segundos.
+
+79
+00:02:53,114 --> 00:02:56,090
+Parece poco, pero con más datos o
+
+80
+00:02:56,130 --> 00:02:58,810
+más columnas, esas macros se vuelven
+
+81
+00:02:58,906 --> 00:03:00,010
+lentísimas.
+
+82
+00:03:00,410 --> 00:03:02,970
+Ahora la misma lógica, bien escrita:
+
+83
+00:03:03,050 --> 00:03:04,570
+leo toda la columna de una vez
+
+84
+00:03:04,650 --> 00:03:07,450
+y la guardo en memoria, decido alta
+
+85
+00:03:07,490 --> 00:03:09,930
+o normal ahí, y escribo todos los
+
+86
+00:03:10,003 --> 00:03:11,690
+resultados de un solo golpe.
+
+87
+00:03:11,870 --> 00:03:13,690
+Sesenta y una milésimas.
+
+88
+00:03:13,983 --> 00:03:16,490
+Cuarenta y una veces más rápida,
+
+89
+00:03:16,630 --> 00:03:19,290
+con exactamente los mismos resultados.
+
+90
+00:03:19,637 --> 00:03:22,170
+El problema nunca fue VBA.
+
+91
+00:03:22,490 --> 00:03:24,170
+Fue cómo se escribe.
+
+92
+00:03:24,570 --> 00:03:25,450
+Prueba tres.
+
+93
+00:03:25,743 --> 00:03:28,250
+Le pedí a ChatGPT, en su plan
+
+94
+00:03:28,330 --> 00:03:31,210
+gratuito, la macro del jefe:
+
+95
+00:03:31,250 --> 00:03:33,290
+una hoja de resumen con zonas en
+
+96
+00:03:33,330 --> 00:03:35,690
+las filas, productos en las columnas,
+
+97
+00:03:35,790 --> 00:03:38,250
+totales y formato de miles.
+
+98
+00:03:38,437 --> 00:03:41,210
+En segundos me entregó ciento cincuenta y
+
+99
+00:03:41,263 --> 00:03:42,490
+cinco líneas.
+
+100
+00:03:42,650 --> 00:03:45,450
+Y la revisé antes de ejecutarla:
+
+101
+00:03:45,510 --> 00:03:48,250
+usa matrices en memoria y diccionarios, que
+
+102
+00:03:48,277 --> 00:03:49,610
+es la forma rápida.
+
+103
+00:03:49,750 --> 00:03:52,170
+Mejor escrita que muchas macros que he
+
+104
+00:03:52,210 --> 00:03:53,450
+visto en empresas.
+
+105
+00:03:53,850 --> 00:03:56,010
+La ejecuté con los datos limpios.
+
+106
+00:03:56,210 --> 00:03:58,570
+Doscientas treinta milésimas de
+
+107
+00:03:58,640 --> 00:04:01,450
+segundo, y una tabla de tres
+
+108
+00:04:01,570 --> 00:04:04,330
+zonas por tres productos, con
+
+109
+00:04:04,390 --> 00:04:05,130
+totales.
+
+110
+00:04:05,279 --> 00:04:07,850
+Comparé cada celda con una suma
+
+111
+00:04:07,907 --> 00:04:10,410
+calculada por fuera, y todas
+
+112
+00:04:10,477 --> 00:04:11,370
+coincidieron.
+
+113
+00:04:11,930 --> 00:04:14,730
+Nueve millones sesenta y tres mil
+
+114
+00:04:14,810 --> 00:04:15,930
+nueve en total.
+
+115
+00:04:16,122 --> 00:04:18,570
+Para datos limpios,
+
+116
+00:04:18,650 --> 00:04:19,370
+perfecta.
+
+117
+00:04:19,770 --> 00:04:22,250
+Luego agregué tres filas trampa, de las
+
+118
+00:04:22,270 --> 00:04:24,170
+que aparecen en cualquier archivo real.
+
+119
+00:04:24,410 --> 00:04:26,970
+Una zona escrita norte, en
+
+120
+00:04:27,010 --> 00:04:27,690
+minúscula.
+
+121
+00:04:27,957 --> 00:04:30,330
+Un monto que dice N A.
+
+122
+00:04:30,810 --> 00:04:33,770
+Y otro que dice mil doscientos, pero
+
+123
+00:04:33,818 --> 00:04:34,650
+como texto.
+
+124
+00:04:34,844 --> 00:04:36,410
+Resultado:
+
+125
+00:04:36,650 --> 00:04:38,570
+el texto lo interpretó bien.
+
+126
+00:04:38,746 --> 00:04:41,130
+Pero la macro creó una zona nueva
+
+127
+00:04:41,178 --> 00:04:43,690
+llamada norte, en minúscula,
+
+128
+00:04:43,743 --> 00:04:44,890
+separada de Norte.
+
+129
+00:04:45,170 --> 00:04:47,050
+Y el N A lo contó como
+
+130
+00:04:47,130 --> 00:04:48,490
+cero, sin avisar.
+
+131
+00:04:48,890 --> 00:04:49,930
+¿Qué significa esto?
+
+132
+00:04:49,990 --> 00:04:52,810
+Que la IA escribe VBA, y
+
+133
+00:04:52,863 --> 00:04:53,690
+bastante bien.
+
+134
+00:04:53,866 --> 00:04:55,770
+Pero no conoce tus datos.
+
+135
+00:04:56,058 --> 00:04:58,890
+Para arreglar esos dos detalles hay que
+
+136
+00:04:58,943 --> 00:05:00,650
+entender el código:
+
+137
+00:05:00,703 --> 00:05:03,050
+hacer que el diccionario no distinga mayúsculas,
+
+138
+00:05:03,250 --> 00:05:04,890
+y que la macro avise cuando un
+
+139
+00:05:04,930 --> 00:05:05,930
+monto no es número.
+
+140
+00:05:06,370 --> 00:05:08,250
+Y eso solo lo puede hacer alguien
+
+141
+00:05:08,310 --> 00:05:09,930
+que sepa leer VBA.
+
+142
+00:05:10,330 --> 00:05:11,370
+El resultado.
+
+143
+00:05:12,210 --> 00:05:13,930
+¿Está vivo?
+
+144
+00:05:13,970 --> 00:05:15,370
+Sí, en Excel de escritorio.
+
+145
+00:05:15,690 --> 00:05:16,810
+Tiempo:
+
+146
+00:05:16,870 --> 00:05:18,970
+una macro bien escrita es cuarenta y
+
+147
+00:05:19,030 --> 00:05:20,970
+una veces más rápida que una mal
+
+148
+00:05:21,027 --> 00:05:21,610
+escrita.
+
+149
+00:05:21,850 --> 00:05:23,450
+Precisión:
+
+150
+00:05:23,477 --> 00:05:25,370
+la macro de la IA fue perfecta
+
+151
+00:05:25,450 --> 00:05:26,730
+con datos limpios.
+
+152
+00:05:27,023 --> 00:05:28,250
+Errores:
+
+153
+00:05:28,290 --> 00:05:30,810
+con datos reales, dos de tres trampas
+
+154
+00:05:30,870 --> 00:05:31,930
+pasaron sin aviso.
+
+155
+00:05:32,230 --> 00:05:33,530
+Calidad:
+
+156
+00:05:33,610 --> 00:05:36,090
+el código era bueno, pero necesitaba a
+
+157
+00:05:36,130 --> 00:05:37,290
+alguien que lo entendiera.
+
+158
+00:05:37,690 --> 00:05:39,530
+Ahora, ¿dónde sí está en riesgo?
+
+159
+00:05:39,750 --> 00:05:42,410
+Las macros de VBA no funcionan en
+
+160
+00:05:42,463 --> 00:05:43,770
+Excel para la web ni en el
+
+161
+00:05:43,840 --> 00:05:44,410
+celular.
+
+162
+00:05:44,650 --> 00:05:47,050
+Los archivos con macros que llegan de
+
+163
+00:05:47,112 --> 00:05:50,090
+internet vienen bloqueados por defecto, y muchas
+
+164
+00:05:50,143 --> 00:05:52,490
+empresas desactivan las macros por seguridad.
+
+165
+00:05:52,757 --> 00:05:54,730
+Si tu trabajo es cada vez más
+
+166
+00:05:54,783 --> 00:05:57,130
+en la nube, VBA te sirve cada
+
+167
+00:05:57,170 --> 00:05:57,850
+vez menos.
+
+168
+00:05:58,250 --> 00:05:59,370
+Las alternativas.
+
+169
+00:05:59,498 --> 00:06:02,250
+Para traer y limpiar datos, Power Query
+
+170
+00:06:02,298 --> 00:06:04,490
+hace sin código mucho de lo que
+
+171
+00:06:04,530 --> 00:06:06,250
+antes hacían las macros.
+
+172
+00:06:06,362 --> 00:06:09,290
+Para resúmenes, las fórmulas nuevas como agrupar
+
+173
+00:06:09,410 --> 00:06:09,850
+por.
+
+174
+00:06:10,042 --> 00:06:12,970
+Para automatizar en la nube, Microsoft
+
+175
+00:06:13,023 --> 00:06:15,850
+tiene Office Scripts, que funciona con cuentas
+
+176
+00:06:15,877 --> 00:06:17,370
+de trabajo o de estudio.
+
+177
+00:06:17,730 --> 00:06:20,410
+Y para análisis, Python en Excel.
+
+178
+00:06:20,610 --> 00:06:23,130
+Cada una cubre una parte, ninguna lo
+
+179
+00:06:23,190 --> 00:06:23,930
+cubre todo.
+
+180
+00:06:24,330 --> 00:06:26,890
+Entonces, ¿qué aprender en dos mil veintisiete?
+
+181
+00:06:26,997 --> 00:06:28,250
+Mi recomendación:
+
+182
+00:06:28,390 --> 00:06:31,050
+primero Power Query y las
+
+183
+00:06:31,090 --> 00:06:34,090
+fórmulas modernas, porque resuelven sin código
+
+184
+00:06:34,197 --> 00:06:35,610
+la mayoría de tareas.
+
+185
+00:06:35,850 --> 00:06:38,250
+Después, aprende a leer
+
+186
+00:06:38,370 --> 00:06:40,970
+VBA, aunque la IA lo escriba por
+
+187
+00:06:41,050 --> 00:06:44,010
+ti, para poder revisarlo y corregirlo.
+
+188
+00:06:44,410 --> 00:06:46,170
+Y si tu empresa trabaja en la
+
+189
+00:06:46,210 --> 00:06:48,650
+nube, mira Office Scripts.
+
+190
+00:06:48,890 --> 00:06:51,450
+Saber leer VBA tiene una ventaja
+
+191
+00:06:51,517 --> 00:06:52,490
+extra:
+
+192
+00:06:52,547 --> 00:06:55,370
+puedes pedirle a la IA cambios concretos,
+
+193
+00:06:55,418 --> 00:06:58,330
+como que el diccionario no distinga mayúsculas,
+
+194
+00:06:58,383 --> 00:07:00,410
+en lugar de pedirle todo de nuevo
+
+195
+00:07:00,530 --> 00:07:02,330
+y esperar que esta vez salga bien.
+
+196
+00:07:02,730 --> 00:07:04,570
+Varios de los archivos más útiles que
+
+197
+00:07:04,597 --> 00:07:06,730
+he hecho para empresas siguen funcionando con
+
+198
+00:07:06,799 --> 00:07:07,370
+macros.
+
+199
+00:07:07,637 --> 00:07:09,850
+Lo que cambió es que hoy, antes
+
+200
+00:07:09,877 --> 00:07:12,570
+de escribir una macro, me pregunto si
+
+201
+00:07:12,650 --> 00:07:15,530
+Power Query o una fórmula lo resuelven
+
+202
+00:07:15,590 --> 00:07:16,330
+sin código.
+
+203
+00:07:16,730 --> 00:07:17,610
+El veredicto:
+
+204
+00:07:18,010 --> 00:07:20,970
+VBA no está muerto, pero
+
+205
+00:07:21,023 --> 00:07:22,570
+ya no es la primera opción para
+
+206
+00:07:22,634 --> 00:07:23,050
+todo.
+
+207
+00:07:23,343 --> 00:07:25,050
+Lo que sigue valiendo:
+
+208
+00:07:25,450 --> 00:07:28,410
+VBA para automatizar en Excel de escritorio,
+
+209
+00:07:28,583 --> 00:07:30,490
+saber leer y revisar
+
+210
+00:07:30,570 --> 00:07:33,530
+código, y escribir macros que trabajen
+
+211
+00:07:33,557 --> 00:07:34,330
+en memoria.
+
+212
+00:07:34,570 --> 00:07:36,490
+Lo que deberías dejar de hacer:
+
+213
+00:07:36,661 --> 00:07:38,890
+macros que recorren celda por
+
+214
+00:07:38,970 --> 00:07:41,850
+celda, y usar código de IA sin
+
+215
+00:07:41,890 --> 00:07:43,610
+probarlo con datos reales.
+
+216
+00:07:44,010 --> 00:07:44,890
+Te dejo un reto.
+
+217
+00:07:45,450 --> 00:07:48,170
+Pídele a la IA una macro para
+
+218
+00:07:48,223 --> 00:07:49,930
+un informe que hagas cada semana.
+
+219
+00:07:50,210 --> 00:07:52,890
+Antes de usarla, agrégale a tus
+
+220
+00:07:52,957 --> 00:07:55,290
+datos tres filas trampa:
+
+221
+00:07:55,330 --> 00:07:58,170
+una palabra en minúscula, un texto donde
+
+222
+00:07:58,197 --> 00:08:00,410
+va un número y una celda vacía.
+
+223
+00:08:00,770 --> 00:08:02,010
+Y mira qué hace.
+
+224
+00:08:02,410 --> 00:08:04,250
+Cuéntame en los comentarios:
+
+225
+00:08:04,270 --> 00:08:06,730
+¿en tu trabajo todavía se usan macros?
+
+226
+00:08:07,010 --> 00:08:09,370
+¿Y tú crees que VBA está muerto?
+
+227
+00:08:09,770 --> 00:08:11,530
+En el canal tienes cursos de macros
+
+228
+00:08:11,650 --> 00:08:14,170
+y VBA, con pantallas reales de Excel,
+
+229
+00:08:14,190 --> 00:08:16,330
+que explican estos temas con mayor profundidad.
+
+230
+00:08:16,690 --> 00:08:18,890
+Y pásate por la tienda, en edwin
+
+231
+00:08:18,950 --> 00:08:21,450
+ortiz punto net, donde encontrarás muchas
+
+232
+00:08:21,490 --> 00:08:23,050
+soluciones hechas con Excel.
+
+233
+00:08:23,450 --> 00:08:25,450
+En el próximo video te muestro el
+
+234
+00:08:25,477 --> 00:08:27,930
+truco que hace tus fórmulas más fáciles
+
+235
+00:08:27,957 --> 00:08:29,210
+de entender:
+
+236
+00:08:29,290 --> 00:08:31,450
+nombres y la función let.
+
+237
+00:08:31,670 --> 00:08:33,850
+Suscríbete para no perdértelo.
+
+238
+00:08:34,090 --> 00:08:35,290
+Y recuerda:
+
+239
+00:08:35,397 --> 00:08:37,450
+vamos en busca del poder
+
+240
+00:08:37,514 --> 00:08:38,570
+tecnológico.

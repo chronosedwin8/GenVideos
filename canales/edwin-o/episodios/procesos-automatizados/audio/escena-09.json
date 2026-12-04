@@ -1,0 +1,450 @@
+{
+  "num": "09",
+  "titulo": "El camino automático",
+  "texto": "El camino automático. En Power Query, en lugar de abrir cada archivo, le digo: lee esta carpeta. Filtro solo los archivos de Excel, saco la hoja de ventas de cada uno, los combino y le pongo el tipo de dato a cada columna. Esta consulta la armas una sola vez, en pocos minutos, con los botones del editor. Y si un archivo llega con las columnas en otro orden, Power Query combina por el nombre de la columna, como vimos en el video de Power Query contra fórmulas.",
+  "texto_tts": "El camino automático. En Power Query, en lugar de abrir cada archivo, le digo: lee esta carpeta. Filtro solo los archivos de Excel, saco la hoja de ventas de cada uno, los combino y le pongo el tipo de dato a cada columna. Esta consulta la armas una sola vez, en pocos minutos, con los botones del editor. Y si un archivo llega con las columnas en otro orden, Power Query combina por el nombre de la columna, como vimos en el video de Power Query contra fórmulas.",
+  "modelo": "eleven_v3",
+  "duracion": 33.04,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "camino",
+      "inicio": 0.137,
+      "fin": 0.48
+    },
+    {
+      "texto": "automático.",
+      "inicio": 0.547,
+      "fin": 1.36
+    },
+    {
+      "texto": "En",
+      "inicio": 1.733,
+      "fin": 2.48
+    },
+    {
+      "texto": "Power",
+      "inicio": 2.533,
+      "fin": 2.8
+    },
+    {
+      "texto": "Query,",
+      "inicio": 2.867,
+      "fin": 3.6
+    },
+    {
+      "texto": "en",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "lugar",
+      "inicio": 3.72,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "abrir",
+      "inicio": 4.12,
+      "fin": 4.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 4.384,
+      "fin": 4.64
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 4.7,
+      "fin": 5.44
+    },
+    {
+      "texto": "le",
+      "inicio": 5.493,
+      "fin": 5.6
+    },
+    {
+      "texto": "digo:",
+      "inicio": 5.68,
+      "fin": 6.16
+    },
+    {
+      "texto": "lee",
+      "inicio": 6.26,
+      "fin": 6.56
+    },
+    {
+      "texto": "esta",
+      "inicio": 6.608,
+      "fin": 6.8
+    },
+    {
+      "texto": "carpeta.",
+      "inicio": 6.848,
+      "fin": 7.44
+    },
+    {
+      "texto": "Filtro",
+      "inicio": 7.88,
+      "fin": 8.72
+    },
+    {
+      "texto": "solo",
+      "inicio": 8.832,
+      "fin": 9.28
+    },
+    {
+      "texto": "los",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "archivos",
+      "inicio": 9.484,
+      "fin": 9.84
+    },
+    {
+      "texto": "de",
+      "inicio": 9.867,
+      "fin": 9.92
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 9.987,
+      "fin": 10.48
+    },
+    {
+      "texto": "saco",
+      "inicio": 10.7,
+      "fin": 11.44
+    },
+    {
+      "texto": "la",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "hoja",
+      "inicio": 11.573,
+      "fin": 11.84
+    },
+    {
+      "texto": "de",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "ventas",
+      "inicio": 11.977,
+      "fin": 12.32
+    },
+    {
+      "texto": "de",
+      "inicio": 12.373,
+      "fin": 12.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 12.528,
+      "fin": 12.72
+    },
+    {
+      "texto": "uno,",
+      "inicio": 12.8,
+      "fin": 13.52
+    },
+    {
+      "texto": "los",
+      "inicio": 13.56,
+      "fin": 13.68
+    },
+    {
+      "texto": "combino",
+      "inicio": 13.744,
+      "fin": 14.4
+    },
+    {
+      "texto": "y",
+      "inicio": 14.56,
+      "fin": 14.72
+    },
+    {
+      "texto": "le",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "pongo",
+      "inicio": 14.88,
+      "fin": 15.12
+    },
+    {
+      "texto": "el",
+      "inicio": 15.147,
+      "fin": 15.2
+    },
+    {
+      "texto": "tipo",
+      "inicio": 15.28,
+      "fin": 15.6
+    },
+    {
+      "texto": "de",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "dato",
+      "inicio": 15.744,
+      "fin": 16.0
+    },
+    {
+      "texto": "a",
+      "inicio": 16.12,
+      "fin": 16.24
+    },
+    {
+      "texto": "cada",
+      "inicio": 16.288,
+      "fin": 16.48
+    },
+    {
+      "texto": "columna.",
+      "inicio": 16.54,
+      "fin": 17.04
+    },
+    {
+      "texto": "Esta",
+      "inicio": 17.264,
+      "fin": 18.16
+    },
+    {
+      "texto": "consulta",
+      "inicio": 18.213,
+      "fin": 18.64
+    },
+    {
+      "texto": "la",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "armas",
+      "inicio": 18.76,
+      "fin": 19.04
+    },
+    {
+      "texto": "una",
+      "inicio": 19.12,
+      "fin": 19.36
+    },
+    {
+      "texto": "sola",
+      "inicio": 19.408,
+      "fin": 19.6
+    },
+    {
+      "texto": "vez,",
+      "inicio": 19.7,
+      "fin": 20.4
+    },
+    {
+      "texto": "en",
+      "inicio": 20.453,
+      "fin": 20.56
+    },
+    {
+      "texto": "pocos",
+      "inicio": 20.6,
+      "fin": 20.88
+    },
+    {
+      "texto": "minutos,",
+      "inicio": 20.95,
+      "fin": 21.76
+    },
+    {
+      "texto": "con",
+      "inicio": 21.8,
+      "fin": 21.92
+    },
+    {
+      "texto": "los",
+      "inicio": 21.94,
+      "fin": 22.0
+    },
+    {
+      "texto": "botones",
+      "inicio": 22.04,
+      "fin": 22.4
+    },
+    {
+      "texto": "del",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "editor.",
+      "inicio": 22.617,
+      "fin": 23.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.56,
+      "fin": 24.08
+    },
+    {
+      "texto": "si",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "un",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "archivo",
+      "inicio": 24.37,
+      "fin": 24.72
+    },
+    {
+      "texto": "llega",
+      "inicio": 24.768,
+      "fin": 25.04
+    },
+    {
+      "texto": "con",
+      "inicio": 25.06,
+      "fin": 25.12
+    },
+    {
+      "texto": "las",
+      "inicio": 25.16,
+      "fin": 25.28
+    },
+    {
+      "texto": "columnas",
+      "inicio": 25.326,
+      "fin": 25.84
+    },
+    {
+      "texto": "en",
+      "inicio": 25.893,
+      "fin": 26.0
+    },
+    {
+      "texto": "otro",
+      "inicio": 26.048,
+      "fin": 26.24
+    },
+    {
+      "texto": "orden,",
+      "inicio": 26.307,
+      "fin": 27.12
+    },
+    {
+      "texto": "Power",
+      "inicio": 27.173,
+      "fin": 27.44
+    },
+    {
+      "texto": "Query",
+      "inicio": 27.493,
+      "fin": 27.76
+    },
+    {
+      "texto": "combina",
+      "inicio": 27.808,
+      "fin": 28.16
+    },
+    {
+      "texto": "por",
+      "inicio": 28.2,
+      "fin": 28.32
+    },
+    {
+      "texto": "el",
+      "inicio": 28.373,
+      "fin": 28.48
+    },
+    {
+      "texto": "nombre",
+      "inicio": 28.537,
+      "fin": 28.88
+    },
+    {
+      "texto": "de",
+      "inicio": 28.907,
+      "fin": 28.96
+    },
+    {
+      "texto": "la",
+      "inicio": 29.013,
+      "fin": 29.12
+    },
+    {
+      "texto": "columna,",
+      "inicio": 29.18,
+      "fin": 30.0
+    },
+    {
+      "texto": "como",
+      "inicio": 30.048,
+      "fin": 30.24
+    },
+    {
+      "texto": "vimos",
+      "inicio": 30.28,
+      "fin": 30.56
+    },
+    {
+      "texto": "en",
+      "inicio": 30.613,
+      "fin": 30.72
+    },
+    {
+      "texto": "el",
+      "inicio": 30.747,
+      "fin": 30.8
+    },
+    {
+      "texto": "video",
+      "inicio": 30.853,
+      "fin": 31.12
+    },
+    {
+      "texto": "de",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "Power",
+      "inicio": 31.267,
+      "fin": 31.6
+    },
+    {
+      "texto": "Query",
+      "inicio": 31.667,
+      "fin": 32.0
+    },
+    {
+      "texto": "contra",
+      "inicio": 32.046,
+      "fin": 32.32
+    },
+    {
+      "texto": "fórmulas.",
+      "inicio": 32.36,
+      "fin": 33.04
+    }
+  ]
+}

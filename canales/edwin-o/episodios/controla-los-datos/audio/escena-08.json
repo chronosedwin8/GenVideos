@@ -1,0 +1,365 @@
+{
+  "num": "08",
+  "titulo": "Prueba 2: copiar y pegar",
+  "texto": "Prueba dos: copiar y pegar. Escribí Nortee en otra celda, la copié, y la pegué en la columna de zona con control V. Entró sin ningún aviso. Y lo peor: cuando revisé la validación de esa celda, ya no tenía ninguna regla. Al pegar, Excel pegó también el formato de la celda de origen, y eso incluye su validación, que estaba vacía. Lo mismo pasó con la cantidad de cinco mil.",
+  "texto_tts": "Prueba dos: copiar y pegar. Escribí Nortee en otra celda, la copié, y la pegué en la columna de zona con control V. Entró sin ningún aviso. Y lo peor: cuando revisé la validación de esa celda, ya no tenía ninguna regla. Al pegar, Excel pegó también el formato de la celda de origen, y eso incluye su validación, que estaba vacía. Lo mismo pasó con la cantidad de cinco mil.",
+  "modelo": "eleven_v3",
+  "duracion": 31.04,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.32,
+      "fin": 0.72
+    },
+    {
+      "texto": "copiar",
+      "inicio": 0.86,
+      "fin": 1.44
+    },
+    {
+      "texto": "y",
+      "inicio": 1.48,
+      "fin": 1.52
+    },
+    {
+      "texto": "pegar.",
+      "inicio": 1.56,
+      "fin": 2.08
+    },
+    {
+      "texto": "Escribí",
+      "inicio": 2.373,
+      "fin": 3.2
+    },
+    {
+      "texto": "Nortee",
+      "inicio": 3.24,
+      "fin": 3.68
+    },
+    {
+      "texto": "en",
+      "inicio": 3.733,
+      "fin": 3.84
+    },
+    {
+      "texto": "otra",
+      "inicio": 3.888,
+      "fin": 4.08
+    },
+    {
+      "texto": "celda,",
+      "inicio": 4.12,
+      "fin": 5.04
+    },
+    {
+      "texto": "la",
+      "inicio": 5.093,
+      "fin": 5.2
+    },
+    {
+      "texto": "copié,",
+      "inicio": 5.28,
+      "fin": 6.08
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.8
+    },
+    {
+      "texto": "la",
+      "inicio": 6.827,
+      "fin": 6.88
+    },
+    {
+      "texto": "pegué",
+      "inicio": 6.94,
+      "fin": 7.28
+    },
+    {
+      "texto": "en",
+      "inicio": 7.387,
+      "fin": 7.6
+    },
+    {
+      "texto": "la",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "columna",
+      "inicio": 7.74,
+      "fin": 8.16
+    },
+    {
+      "texto": "de",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "zona",
+      "inicio": 8.32,
+      "fin": 8.64
+    },
+    {
+      "texto": "con",
+      "inicio": 8.68,
+      "fin": 8.8
+    },
+    {
+      "texto": "control",
+      "inicio": 8.87,
+      "fin": 9.36
+    },
+    {
+      "texto": "V.",
+      "inicio": 9.52,
+      "fin": 10.0
+    },
+    {
+      "texto": "Entró",
+      "inicio": 10.272,
+      "fin": 11.52
+    },
+    {
+      "texto": "sin",
+      "inicio": 11.6,
+      "fin": 11.84
+    },
+    {
+      "texto": "ningún",
+      "inicio": 11.897,
+      "fin": 12.24
+    },
+    {
+      "texto": "aviso.",
+      "inicio": 12.293,
+      "fin": 12.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.28,
+      "fin": 13.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "peor:",
+      "inicio": 13.893,
+      "fin": 14.56
+    },
+    {
+      "texto": "cuando",
+      "inicio": 14.663,
+      "fin": 15.28
+    },
+    {
+      "texto": "revisé",
+      "inicio": 15.347,
+      "fin": 15.76
+    },
+    {
+      "texto": "la",
+      "inicio": 15.787,
+      "fin": 15.84
+    },
+    {
+      "texto": "validación",
+      "inicio": 15.88,
+      "fin": 16.4
+    },
+    {
+      "texto": "de",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.52,
+      "fin": 16.64
+    },
+    {
+      "texto": "celda,",
+      "inicio": 16.72,
+      "fin": 17.44
+    },
+    {
+      "texto": "ya",
+      "inicio": 17.573,
+      "fin": 17.84
+    },
+    {
+      "texto": "no",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "tenía",
+      "inicio": 18.053,
+      "fin": 18.32
+    },
+    {
+      "texto": "ninguna",
+      "inicio": 18.37,
+      "fin": 18.72
+    },
+    {
+      "texto": "regla.",
+      "inicio": 18.8,
+      "fin": 19.36
+    },
+    {
+      "texto": "Al",
+      "inicio": 19.707,
+      "fin": 20.4
+    },
+    {
+      "texto": "pegar,",
+      "inicio": 20.46,
+      "fin": 21.44
+    },
+    {
+      "texto": "Excel",
+      "inicio": 21.507,
+      "fin": 21.84
+    },
+    {
+      "texto": "pegó",
+      "inicio": 21.88,
+      "fin": 22.08
+    },
+    {
+      "texto": "también",
+      "inicio": 22.12,
+      "fin": 22.4
+    },
+    {
+      "texto": "el",
+      "inicio": 22.453,
+      "fin": 22.56
+    },
+    {
+      "texto": "formato",
+      "inicio": 22.62,
+      "fin": 23.04
+    },
+    {
+      "texto": "de",
+      "inicio": 23.067,
+      "fin": 23.12
+    },
+    {
+      "texto": "la",
+      "inicio": 23.147,
+      "fin": 23.2
+    },
+    {
+      "texto": "celda",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "texto": "de",
+      "inicio": 23.547,
+      "fin": 23.6
+    },
+    {
+      "texto": "origen,",
+      "inicio": 23.669,
+      "fin": 24.64
+    },
+    {
+      "texto": "y",
+      "inicio": 24.68,
+      "fin": 24.72
+    },
+    {
+      "texto": "eso",
+      "inicio": 24.76,
+      "fin": 24.88
+    },
+    {
+      "texto": "incluye",
+      "inicio": 24.928,
+      "fin": 25.36
+    },
+    {
+      "texto": "su",
+      "inicio": 25.413,
+      "fin": 25.52
+    },
+    {
+      "texto": "validación,",
+      "inicio": 25.56,
+      "fin": 26.56
+    },
+    {
+      "texto": "que",
+      "inicio": 26.58,
+      "fin": 26.64
+    },
+    {
+      "texto": "estaba",
+      "inicio": 26.686,
+      "fin": 26.96
+    },
+    {
+      "texto": "vacía.",
+      "inicio": 27.04,
+      "fin": 27.76
+    },
+    {
+      "texto": "Lo",
+      "inicio": 28.133,
+      "fin": 28.88
+    },
+    {
+      "texto": "mismo",
+      "inicio": 28.933,
+      "fin": 29.2
+    },
+    {
+      "texto": "pasó",
+      "inicio": 29.26,
+      "fin": 29.52
+    },
+    {
+      "texto": "con",
+      "inicio": 29.54,
+      "fin": 29.6
+    },
+    {
+      "texto": "la",
+      "inicio": 29.627,
+      "fin": 29.68
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 29.724,
+      "fin": 30.08
+    },
+    {
+      "texto": "de",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "cinco",
+      "inicio": 30.213,
+      "fin": 30.48
+    },
+    {
+      "texto": "mil.",
+      "inicio": 30.58,
+      "fin": 31.04
+    }
+  ]
+}

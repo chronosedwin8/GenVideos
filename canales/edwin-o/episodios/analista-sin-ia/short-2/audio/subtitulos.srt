@@ -1,0 +1,67 @@
+1
+00:00:00,197 --> 00:00:02,960
+Esta fecha rompe Power Query en español:
+
+2
+00:00:03,024 --> 00:00:05,200
+seis abr dos mil veintiséis.
+
+3
+00:00:05,520 --> 00:00:08,160
+Y la inteligencia artificial no
+
+4
+00:00:08,260 --> 00:00:09,440
+supo por qué.
+
+5
+00:00:09,840 --> 00:00:12,160
+Lo probé con la configuración de España,
+
+6
+00:00:12,187 --> 00:00:14,080
+de Colombia y de México, y las
+
+7
+00:00:14,128 --> 00:00:14,960
+tres fallaron.
+
+8
+00:00:15,253 --> 00:00:17,600
+La causa es un detalle:
+
+9
+00:00:17,653 --> 00:00:20,400
+Power Query espera la abreviatura del mes
+
+10
+00:00:20,520 --> 00:00:21,600
+con punto.
+
+11
+00:00:21,813 --> 00:00:24,240
+Seis, abr punto, dos mil
+
+12
+00:00:24,293 --> 00:00:26,240
+veintiséis, sí funciona.
+
+13
+00:00:26,453 --> 00:00:28,400
+Así que, si tus fechas vienen con
+
+14
+00:00:28,453 --> 00:00:31,120
+el mes en letras, agrega el punto
+
+15
+00:00:31,200 --> 00:00:32,800
+antes de convertirlas.
+
+16
+00:00:33,200 --> 00:00:35,440
+El video completo está en el canal.
+
+17
+00:00:35,640 --> 00:00:38,160
+¡Sígueme para más de Excel sin filtros!

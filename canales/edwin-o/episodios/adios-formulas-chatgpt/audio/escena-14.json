@@ -1,0 +1,330 @@
+{
+  "num": "14",
+  "titulo": "Prueba 6: el promedio raro",
+  "texto": "Y prueba seis. Su fórmula da el resultado correcto, seis coma cero seis. Pero si la desarmas, es lo mismo que sumar y dividir entre el número de filas, que es mucho más simple. Y con la columna vacía, la suya da error y la simple da cero. Ojo con el atajo que muchos usan: promedio a también ignora las celdas vacías. Daría doscientos.",
+  "texto_tts": "Y prueba seis. Su fórmula da el resultado correcto, seis coma cero seis. Pero si la desarmas, es lo mismo que sumar y dividir entre el número de filas, que es mucho más simple. Y con la columna vacía, la suya da error y la simple da cero. Ojo con el atajo que muchos usan: promedio a también ignora las celdas vacías. Daría doscientos.",
+  "modelo": "eleven_v3",
+  "duracion": 24.0,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "prueba",
+      "inicio": 0.206,
+      "fin": 0.48
+    },
+    {
+      "texto": "seis.",
+      "inicio": 0.56,
+      "fin": 0.96
+    },
+    {
+      "texto": "Su",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 1.44,
+      "fin": 1.92
+    },
+    {
+      "texto": "da",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "resultado",
+      "inicio": 2.216,
+      "fin": 2.72
+    },
+    {
+      "texto": "correcto,",
+      "inicio": 2.79,
+      "fin": 3.52
+    },
+    {
+      "texto": "seis",
+      "inicio": 3.584,
+      "fin": 3.84
+    },
+    {
+      "texto": "coma",
+      "inicio": 3.904,
+      "fin": 4.16
+    },
+    {
+      "texto": "cero",
+      "inicio": 4.2,
+      "fin": 4.4
+    },
+    {
+      "texto": "seis.",
+      "inicio": 4.464,
+      "fin": 5.12
+    },
+    {
+      "texto": "Pero",
+      "inicio": 5.216,
+      "fin": 5.6
+    },
+    {
+      "texto": "si",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 5.733,
+      "fin": 5.84
+    },
+    {
+      "texto": "desarmas,",
+      "inicio": 5.9,
+      "fin": 6.88
+    },
+    {
+      "texto": "es",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "mismo",
+      "inicio": 7.173,
+      "fin": 7.44
+    },
+    {
+      "texto": "que",
+      "inicio": 7.46,
+      "fin": 7.52
+    },
+    {
+      "texto": "sumar",
+      "inicio": 7.6,
+      "fin": 8.0
+    },
+    {
+      "texto": "y",
+      "inicio": 8.08,
+      "fin": 8.16
+    },
+    {
+      "texto": "dividir",
+      "inicio": 8.213,
+      "fin": 8.72
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.773,
+      "fin": 9.04
+    },
+    {
+      "texto": "el",
+      "inicio": 9.067,
+      "fin": 9.12
+    },
+    {
+      "texto": "número",
+      "inicio": 9.166,
+      "fin": 9.44
+    },
+    {
+      "texto": "de",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "filas,",
+      "inicio": 9.6,
+      "fin": 10.32
+    },
+    {
+      "texto": "que",
+      "inicio": 10.34,
+      "fin": 10.4
+    },
+    {
+      "texto": "es",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "mucho",
+      "inicio": 10.533,
+      "fin": 10.8
+    },
+    {
+      "texto": "más",
+      "inicio": 10.84,
+      "fin": 10.96
+    },
+    {
+      "texto": "simple.",
+      "inicio": 11.017,
+      "fin": 11.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.92,
+      "fin": 12.08
+    },
+    {
+      "texto": "con",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "la",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "columna",
+      "inicio": 12.37,
+      "fin": 12.72
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 12.78,
+      "fin": 13.52
+    },
+    {
+      "texto": "la",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "suya",
+      "inicio": 13.68,
+      "fin": 13.92
+    },
+    {
+      "texto": "da",
+      "inicio": 13.973,
+      "fin": 14.08
+    },
+    {
+      "texto": "error",
+      "inicio": 14.133,
+      "fin": 14.4
+    },
+    {
+      "texto": "y",
+      "inicio": 14.52,
+      "fin": 14.64
+    },
+    {
+      "texto": "la",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "simple",
+      "inicio": 14.869,
+      "fin": 15.28
+    },
+    {
+      "texto": "da",
+      "inicio": 15.36,
+      "fin": 15.52
+    },
+    {
+      "texto": "cero.",
+      "inicio": 15.72,
+      "fin": 16.24
+    },
+    {
+      "texto": "Ojo",
+      "inicio": 16.72,
+      "fin": 17.28
+    },
+    {
+      "texto": "con",
+      "inicio": 17.32,
+      "fin": 17.44
+    },
+    {
+      "texto": "el",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "atajo",
+      "inicio": 17.653,
+      "fin": 17.92
+    },
+    {
+      "texto": "que",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "muchos",
+      "inicio": 18.126,
+      "fin": 18.4
+    },
+    {
+      "texto": "usan:",
+      "inicio": 18.48,
+      "fin": 19.04
+    },
+    {
+      "texto": "promedio",
+      "inicio": 19.088,
+      "fin": 19.52
+    },
+    {
+      "texto": "a",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "también",
+      "inicio": 19.93,
+      "fin": 20.56
+    },
+    {
+      "texto": "ignora",
+      "inicio": 20.6,
+      "fin": 20.96
+    },
+    {
+      "texto": "las",
+      "inicio": 20.98,
+      "fin": 21.04
+    },
+    {
+      "texto": "celdas",
+      "inicio": 21.08,
+      "fin": 21.36
+    },
+    {
+      "texto": "vacías.",
+      "inicio": 21.42,
+      "fin": 22.0
+    },
+    {
+      "texto": "Daría",
+      "inicio": 22.14,
+      "fin": 22.72
+    },
+    {
+      "texto": "doscientos.",
+      "inicio": 22.84,
+      "fin": 24.0
+    }
+  ]
+}

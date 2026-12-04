@@ -1,0 +1,310 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "La fórmula ordena con menos uno al final. En Excel, menos uno significa de mayor a menor. En Google Sheets, ese argumento es una pregunta: ¿ascendente, sí o no? Y cualquier número distinto de cero es un sí. Por eso Sheets ordenó al revés, sin avisar. Si tus archivos pasan de un programa a otro, revisa las fórmulas que ordenan.",
+  "texto_tts": "La fórmula ordena con menos uno al final. En Excel, menos uno significa de mayor a menor. En Google Sheets, ese argumento es una pregunta: ¿ascendente, sí o no? Y cualquier número distinto de cero es un sí. Por eso Sheets ordenó al revés, sin avisar. Si tus archivos pasan de un programa a otro, revisa las fórmulas que ordenan.",
+  "modelo": "eleven_v3",
+  "duracion": 29.76,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 0.16,
+      "fin": 0.56
+    },
+    {
+      "texto": "ordena",
+      "inicio": 0.627,
+      "fin": 1.04
+    },
+    {
+      "texto": "con",
+      "inicio": 1.16,
+      "fin": 1.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 1.587,
+      "fin": 1.92
+    },
+    {
+      "texto": "uno",
+      "inicio": 2.02,
+      "fin": 2.32
+    },
+    {
+      "texto": "al",
+      "inicio": 2.453,
+      "fin": 2.72
+    },
+    {
+      "texto": "final.",
+      "inicio": 2.8,
+      "fin": 3.28
+    },
+    {
+      "texto": "En",
+      "inicio": 3.573,
+      "fin": 4.16
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 4.253,
+      "fin": 4.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.027,
+      "fin": 5.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 5.44,
+      "fin": 5.68
+    },
+    {
+      "texto": "significa",
+      "inicio": 5.776,
+      "fin": 6.64
+    },
+    {
+      "texto": "de",
+      "inicio": 6.773,
+      "fin": 7.04
+    },
+    {
+      "texto": "mayor",
+      "inicio": 7.12,
+      "fin": 7.52
+    },
+    {
+      "texto": "a",
+      "inicio": 7.64,
+      "fin": 7.76
+    },
+    {
+      "texto": "menor.",
+      "inicio": 7.84,
+      "fin": 8.32
+    },
+    {
+      "texto": "En",
+      "inicio": 8.667,
+      "fin": 9.36
+    },
+    {
+      "texto": "Google",
+      "inicio": 9.406,
+      "fin": 9.68
+    },
+    {
+      "texto": "Sheets,",
+      "inicio": 9.749,
+      "fin": 10.32
+    },
+    {
+      "texto": "ese",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "argumento",
+      "inicio": 10.622,
+      "fin": 11.2
+    },
+    {
+      "texto": "es",
+      "inicio": 11.307,
+      "fin": 11.52
+    },
+    {
+      "texto": "una",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 11.76,
+      "fin": 12.56
+    },
+    {
+      "texto": "¿ascendente,",
+      "inicio": 12.84,
+      "fin": 14.08
+    },
+    {
+      "texto": "sí",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "o",
+      "inicio": 14.84,
+      "fin": 15.12
+    },
+    {
+      "texto": "no?",
+      "inicio": 15.173,
+      "fin": 15.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.92,
+      "fin": 16.32
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 16.376,
+      "fin": 16.88
+    },
+    {
+      "texto": "número",
+      "inicio": 16.949,
+      "fin": 17.36
+    },
+    {
+      "texto": "distinto",
+      "inicio": 17.44,
+      "fin": 18.08
+    },
+    {
+      "texto": "de",
+      "inicio": 18.133,
+      "fin": 18.24
+    },
+    {
+      "texto": "cero",
+      "inicio": 18.32,
+      "fin": 18.64
+    },
+    {
+      "texto": "es",
+      "inicio": 18.747,
+      "fin": 18.96
+    },
+    {
+      "texto": "un",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "sí.",
+      "inicio": 19.253,
+      "fin": 19.6
+    },
+    {
+      "texto": "Por",
+      "inicio": 19.82,
+      "fin": 20.48
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "texto": "Sheets",
+      "inicio": 20.869,
+      "fin": 21.28
+    },
+    {
+      "texto": "ordenó",
+      "inicio": 21.36,
+      "fin": 21.84
+    },
+    {
+      "texto": "al",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "revés,",
+      "inicio": 21.98,
+      "fin": 22.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 22.78,
+      "fin": 22.96
+    },
+    {
+      "texto": "avisar.",
+      "inicio": 23.024,
+      "fin": 23.6
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.973,
+      "fin": 24.72
+    },
+    {
+      "texto": "tus",
+      "inicio": 24.78,
+      "fin": 24.96
+    },
+    {
+      "texto": "archivos",
+      "inicio": 25.031,
+      "fin": 25.6
+    },
+    {
+      "texto": "pasan",
+      "inicio": 25.7,
+      "fin": 26.08
+    },
+    {
+      "texto": "de",
+      "inicio": 26.133,
+      "fin": 26.24
+    },
+    {
+      "texto": "un",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "programa",
+      "inicio": 26.373,
+      "fin": 26.8
+    },
+    {
+      "texto": "a",
+      "inicio": 26.84,
+      "fin": 26.88
+    },
+    {
+      "texto": "otro,",
+      "inicio": 26.96,
+      "fin": 27.84
+    },
+    {
+      "texto": "revisa",
+      "inicio": 27.92,
+      "fin": 28.4
+    },
+    {
+      "texto": "las",
+      "inicio": 28.44,
+      "fin": 28.56
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 28.6,
+      "fin": 29.12
+    },
+    {
+      "texto": "que",
+      "inicio": 29.14,
+      "fin": 29.2
+    },
+    {
+      "texto": "ordenan.",
+      "inicio": 29.267,
+      "fin": 29.76
+    }
+  ]
+}

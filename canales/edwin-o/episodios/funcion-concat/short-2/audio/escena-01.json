@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Escribí mil doscientos cincuenta con cincuenta, y Excel puso esto.",
+  "texto_tts": "[curious] Escribí mil doscientos cincuenta con cincuenta, y Excel puso esto.",
+  "modelo": "eleven_v3",
+  "duracion": 5.76,
+  "palabras": [
+    {
+      "texto": "Escribí",
+      "inicio": 0.204,
+      "fin": 0.64
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.74,
+      "fin": 1.04
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 1.1,
+      "fin": 1.68
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 1.72,
+      "fin": 2.32
+    },
+    {
+      "texto": "con",
+      "inicio": 2.48,
+      "fin": 2.96
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 3.0,
+      "fin": 3.6
+    },
+    {
+      "texto": "y",
+      "inicio": 4.0,
+      "fin": 4.4
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.48,
+      "fin": 4.88
+    },
+    {
+      "texto": "puso",
+      "inicio": 4.96,
+      "fin": 5.28
+    },
+    {
+      "texto": "esto.",
+      "inicio": 5.36,
+      "fin": 5.76
+    }
+  ]
+}

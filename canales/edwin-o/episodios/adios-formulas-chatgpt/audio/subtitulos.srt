@@ -1,0 +1,891 @@
+1
+00:00:00,112 --> 00:00:02,400
+¿Para qué memorizar fórmulas de Excel si
+
+2
+00:00:02,464 --> 00:00:04,400
+ChatGPT te las escribe en dos
+
+3
+00:00:04,480 --> 00:00:05,480
+segundos?
+
+4
+00:00:05,600 --> 00:00:08,000
+Es una pregunta que me hacen muchísimo.
+
+5
+00:00:08,240 --> 00:00:10,480
+Así que le di seis problemas
+
+6
+00:00:10,560 --> 00:00:12,960
+reales, probé cada respuesta en
+
+7
+00:00:13,040 --> 00:00:15,760
+Excel, y lo que encontré no es
+
+8
+00:00:15,840 --> 00:00:16,960
+lo que esperaba.
+
+9
+00:00:17,600 --> 00:00:19,440
+¡Bienvenidos, amigos del canal!
+
+10
+00:00:19,720 --> 00:00:22,560
+Vamos en busca del poder tecnológico.
+
+11
+00:00:22,688 --> 00:00:25,600
+Esto es Excel sin filtros.
+
+12
+00:00:25,760 --> 00:00:28,080
+Y quédate hasta el final, porque la
+
+13
+00:00:28,160 --> 00:00:31,040
+misma pregunta, hecha dos veces, me
+
+14
+00:00:31,120 --> 00:00:33,520
+dio dos fórmulas distintas.
+
+15
+00:00:33,680 --> 00:00:36,320
+Y solo una funcionaba en
+
+16
+00:00:36,400 --> 00:00:37,760
+todos los casos.
+
+17
+00:00:38,160 --> 00:00:40,160
+¿Por qué esta pregunta importa en dos
+
+18
+00:00:40,200 --> 00:00:41,280
+mil veintisiete?
+
+19
+00:00:41,660 --> 00:00:44,560
+Porque la inteligencia artificial ya
+
+20
+00:00:44,640 --> 00:00:46,080
+vive dentro de Excel.
+
+21
+00:00:46,587 --> 00:00:49,520
+En abril de dos mil veintiséis,
+
+22
+00:00:49,648 --> 00:00:52,400
+Microsoft volvió las funciones de
+
+23
+00:00:52,480 --> 00:00:55,200
+agente de Copilot la experiencia
+
+24
+00:00:55,280 --> 00:00:57,920
+por defecto para sus suscriptores.
+
+25
+00:00:58,480 --> 00:01:01,040
+Y ChatGPT tiene su propio
+
+26
+00:01:01,091 --> 00:01:02,400
+complemento para Excel.
+
+27
+00:01:02,827 --> 00:01:05,680
+Escribir una fórmula ya no
+
+28
+00:01:05,744 --> 00:01:07,440
+requiere saber escribirla.
+
+29
+00:01:07,840 --> 00:01:09,920
+Entonces, la duda es legítima.
+
+30
+00:01:10,107 --> 00:01:12,320
+Si antes tenías que memorizar en qué
+
+31
+00:01:12,373 --> 00:01:14,800
+orden van los argumentos de cada función,
+
+32
+00:01:14,880 --> 00:01:17,040
+y ahora basta con pedirlo en español,
+
+33
+00:01:17,080 --> 00:01:18,960
+¿qué sentido tiene estudiar fórmulas?
+
+34
+00:01:19,400 --> 00:01:21,920
+Vamos a comprobarlo con un experimento.
+
+35
+00:01:22,320 --> 00:01:23,840
+El escenario:
+
+36
+00:01:23,888 --> 00:01:26,080
+seis problemas que aparecen en cualquier
+
+37
+00:01:26,133 --> 00:01:27,400
+oficina.
+
+38
+00:01:27,627 --> 00:01:29,440
+El total que vendió Ana en la
+
+39
+00:01:29,490 --> 00:01:31,120
+primera quincena de marzo.
+
+40
+00:01:31,440 --> 00:01:34,320
+Los días hábiles de un proyecto sin
+
+41
+00:01:34,389 --> 00:01:35,760
+contar festivos.
+
+42
+00:01:36,160 --> 00:01:38,320
+El dominio de un correo.
+
+43
+00:01:38,773 --> 00:01:41,760
+La edad exacta de una persona.
+
+44
+00:01:42,213 --> 00:01:44,400
+Un precio que, si no
+
+45
+00:01:44,491 --> 00:01:46,880
+existe, diga no existe.
+
+46
+00:01:47,400 --> 00:01:50,240
+Y un promedio donde las celdas vacías
+
+47
+00:01:50,333 --> 00:01:51,600
+cuenten como cero.
+
+48
+00:01:52,000 --> 00:01:52,800
+Las reglas:
+
+49
+00:01:52,928 --> 00:01:55,840
+ChatGPT en su plan gratuito,
+
+50
+00:01:55,893 --> 00:01:58,800
+un solo mensaje con los seis casos,
+
+51
+00:01:58,840 --> 00:02:00,960
+y la instrucción de darme solo la
+
+52
+00:02:01,040 --> 00:02:01,600
+fórmula.
+
+53
+00:02:01,860 --> 00:02:04,560
+Después pruebo cada una en
+
+54
+00:02:04,653 --> 00:02:07,520
+Excel con datos normales, y también
+
+55
+00:02:07,580 --> 00:02:08,800
+con casos difíciles.
+
+56
+00:02:09,000 --> 00:02:11,680
+Porque una fórmula no se prueba con
+
+57
+00:02:11,733 --> 00:02:12,640
+el caso fácil.
+
+58
+00:02:13,040 --> 00:02:15,840
+Respondió en segundos, con seis fórmulas
+
+59
+00:02:15,900 --> 00:02:18,800
+limpias, en español, con punto y coma.
+
+60
+00:02:19,100 --> 00:02:21,280
+Sumar punto si punto
+
+61
+00:02:21,369 --> 00:02:24,320
+conjunto, días punto lab,
+
+62
+00:02:24,368 --> 00:02:26,960
+derecha con encontrar, si fecha,
+
+63
+00:02:27,040 --> 00:02:29,040
+buscar equis con si punto
+
+64
+00:02:29,120 --> 00:02:32,080
+error, y un promedio un poco raro.
+
+65
+00:02:32,640 --> 00:02:35,280
+A primera vista, todo perfecto.
+
+66
+00:02:35,680 --> 00:02:36,320
+Prueba uno.
+
+67
+00:02:36,460 --> 00:02:39,040
+Con fechas normales funciona
+
+68
+00:02:39,120 --> 00:02:39,840
+perfecto.
+
+69
+00:02:40,048 --> 00:02:42,880
+Pero en muchos sistemas la fecha trae
+
+70
+00:02:42,933 --> 00:02:43,440
+la hora.
+
+71
+00:02:43,787 --> 00:02:46,400
+Agregué una venta de Ana del quince
+
+72
+00:02:46,453 --> 00:02:48,000
+de marzo a las tres de la
+
+73
+00:02:48,080 --> 00:02:49,360
+tarde, por mil.
+
+74
+00:02:49,800 --> 00:02:52,480
+Y la fórmula dio mil cincuenta,
+
+75
+00:02:52,583 --> 00:02:54,880
+cuando el total real es dos mil
+
+76
+00:02:54,960 --> 00:02:55,600
+cincuenta.
+
+77
+00:02:55,920 --> 00:02:58,560
+La venta quedó por fuera, sin ningún
+
+78
+00:02:58,613 --> 00:02:59,120
+aviso.
+
+79
+00:02:59,520 --> 00:03:00,120
+¿Por qué?
+
+80
+00:03:00,170 --> 00:03:02,640
+Porque para Excel, el quince de marzo
+
+81
+00:03:02,760 --> 00:03:05,040
+a secas es el quince a la
+
+82
+00:03:05,080 --> 00:03:05,840
+medianoche.
+
+83
+00:03:06,080 --> 00:03:08,960
+Todo lo que pasó después de
+
+84
+00:03:09,020 --> 00:03:11,200
+las doce de la noche ya es
+
+85
+00:03:11,360 --> 00:03:12,240
+mayor.
+
+86
+00:03:12,480 --> 00:03:14,160
+La versión segura dice:
+
+87
+00:03:14,267 --> 00:03:16,160
+menor que el dieciséis.
+
+88
+00:03:16,280 --> 00:03:17,760
+Y aquí viene lo curioso.
+
+89
+00:03:18,160 --> 00:03:20,160
+En otro chat le pregunté lo mismo,
+
+90
+00:03:20,208 --> 00:03:23,040
+como lo haría un principiante, sin rangos
+
+91
+00:03:23,120 --> 00:03:24,080
+ni detalles.
+
+92
+00:03:24,256 --> 00:03:26,480
+ChatGPT recordó la conversación
+
+93
+00:03:26,533 --> 00:03:29,040
+anterior, porque la memoria de chats estaba
+
+94
+00:03:29,093 --> 00:03:31,600
+activada, y esta vez escribió la versión
+
+95
+00:03:31,660 --> 00:03:32,160
+segura.
+
+96
+00:03:32,360 --> 00:03:33,520
+Y lo explicó así:
+
+97
+00:03:33,770 --> 00:03:36,570
+Fecha dos mil veintiséis, tres, dieciséis:
+
+98
+00:03:36,623 --> 00:03:38,730
+límite exclusivo para incluir hasta el quince
+
+99
+00:03:38,783 --> 00:03:39,450
+de marzo.
+
+100
+00:03:39,700 --> 00:03:41,620
+Misma pregunta, dos fórmulas.
+
+101
+00:03:41,800 --> 00:03:43,860
+Una falla con la hora y la
+
+102
+00:03:43,908 --> 00:03:44,500
+otra no.
+
+103
+00:03:44,780 --> 00:03:46,500
+¿Cómo sabes cuál te tocó?
+
+104
+00:03:46,740 --> 00:03:49,060
+Solo si entiendes la fórmula.
+
+105
+00:03:49,460 --> 00:03:51,100
+Pruebas dos y tres.
+
+106
+00:03:51,320 --> 00:03:54,260
+Días punto lab, del dos al
+
+107
+00:03:54,287 --> 00:03:55,940
+veintisiete de marzo con un
+
+108
+00:03:56,004 --> 00:03:57,300
+festivo:
+
+109
+00:03:57,360 --> 00:03:59,380
+diecinueve días hábiles.
+
+110
+00:03:59,470 --> 00:04:00,700
+Correcto.
+
+111
+00:04:00,873 --> 00:04:03,620
+El dominio del correo funciona, incluso con
+
+112
+00:04:03,687 --> 00:04:04,820
+correos largos.
+
+113
+00:04:04,996 --> 00:04:07,380
+Solo falla si el correo no tiene
+
+114
+00:04:07,433 --> 00:04:07,860
+arroba.
+
+115
+00:04:08,036 --> 00:04:10,100
+Pero eso, más que un error de
+
+116
+00:04:10,127 --> 00:04:12,420
+la fórmula, es un dato que habría
+
+117
+00:04:12,440 --> 00:04:13,140
+que limpiar.
+
+118
+00:04:13,540 --> 00:04:14,980
+Prueba cuatro, la edad.
+
+119
+00:04:15,353 --> 00:04:18,020
+Usó si fecha, una función que
+
+120
+00:04:18,073 --> 00:04:20,340
+funciona perfecto pero que Excel ni siquiera
+
+121
+00:04:20,390 --> 00:04:21,941
+muestra en su lista de funciones.
+
+122
+00:04:22,128 --> 00:04:24,981
+Es una función heredada que pocos conocen.
+
+123
+00:04:25,173 --> 00:04:28,021
+Probé con alguien que cumple años hoy,
+
+124
+00:04:28,261 --> 00:04:29,861
+y dio la edad exacta.
+
+125
+00:04:30,101 --> 00:04:32,741
+Aquí ChatGPT sabe más que mucha
+
+126
+00:04:32,808 --> 00:04:33,301
+gente.
+
+127
+00:04:33,701 --> 00:04:34,581
+Prueba cinco.
+
+128
+00:04:34,693 --> 00:04:35,621
+Funciona:
+
+129
+00:04:35,674 --> 00:04:37,781
+si el código no existe, dice no
+
+130
+00:04:37,872 --> 00:04:38,661
+existe.
+
+131
+00:04:38,805 --> 00:04:40,821
+Pero hay un detalle de oficio.
+
+132
+00:04:40,961 --> 00:04:43,461
+Buscar equis ya tiene su propio
+
+133
+00:04:43,523 --> 00:04:46,101
+argumento para cuando no encuentra nada.
+
+134
+00:04:46,261 --> 00:04:48,661
+Envolverla en si punto error
+
+135
+00:04:48,759 --> 00:04:51,381
+funciona, pero esconde cualquier otro
+
+136
+00:04:51,448 --> 00:04:54,181
+error, incluso uno que deberías ver.
+
+137
+00:04:54,581 --> 00:04:55,541
+Y prueba seis.
+
+138
+00:04:55,674 --> 00:04:58,421
+Su fórmula da el resultado correcto, seis
+
+139
+00:04:58,485 --> 00:04:59,701
+coma cero seis.
+
+140
+00:04:59,797 --> 00:05:02,021
+Pero si la desarmas, es lo mismo
+
+141
+00:05:02,041 --> 00:05:04,021
+que sumar y dividir entre el número
+
+142
+00:05:04,048 --> 00:05:06,341
+de filas, que es mucho más simple.
+
+143
+00:05:06,501 --> 00:05:08,501
+Y con la columna vacía, la suya
+
+144
+00:05:08,554 --> 00:05:10,821
+da error y la simple da cero.
+
+145
+00:05:11,301 --> 00:05:13,621
+Ojo con el atajo que muchos usan:
+
+146
+00:05:13,669 --> 00:05:16,581
+promedio a también ignora las celdas vacías.
+
+147
+00:05:16,721 --> 00:05:18,581
+Daría doscientos.
+
+148
+00:05:18,981 --> 00:05:19,701
+El resultado.
+
+149
+00:05:19,888 --> 00:05:22,181
+En tiempo, imposible competir:
+
+150
+00:05:22,213 --> 00:05:24,101
+seis fórmulas en segundos.
+
+151
+00:05:24,314 --> 00:05:26,981
+En precisión, las seis funcionan en el
+
+152
+00:05:27,045 --> 00:05:27,861
+caso normal.
+
+153
+00:05:28,181 --> 00:05:30,741
+En errores, dos fallan en
+
+154
+00:05:30,821 --> 00:05:33,621
+casos límite que ChatGPT no previó:
+
+155
+00:05:33,941 --> 00:05:36,421
+la hora dentro de la fecha y
+
+156
+00:05:36,448 --> 00:05:37,461
+la columna vacía.
+
+157
+00:05:37,981 --> 00:05:40,981
+Y en calidad, una fórmula es más
+
+158
+00:05:41,041 --> 00:05:43,941
+complicada de lo necesario y otra esconde
+
+159
+00:05:44,001 --> 00:05:44,581
+errores.
+
+160
+00:05:44,981 --> 00:05:46,341
+En mis clases lo veo todo el
+
+161
+00:05:46,398 --> 00:05:47,301
+tiempo:
+
+162
+00:05:47,328 --> 00:05:49,701
+el estudiante que entiende la fórmula la
+
+163
+00:05:49,765 --> 00:05:51,461
+adapta en un minuto cuando cambian los
+
+164
+00:05:51,528 --> 00:05:52,021
+datos.
+
+165
+00:05:52,288 --> 00:05:54,581
+El que solo la copió, vuelve a
+
+166
+00:05:54,608 --> 00:05:55,541
+empezar desde cero.
+
+167
+00:05:55,941 --> 00:05:56,821
+El veredicto:
+
+168
+00:05:57,114 --> 00:05:59,381
+no necesitas memorizar la
+
+169
+00:05:59,461 --> 00:06:01,221
+sintaxis de cada función.
+
+170
+00:06:01,381 --> 00:06:04,021
+Para eso, la IA es una ayuda
+
+171
+00:06:04,090 --> 00:06:04,661
+enorme.
+
+172
+00:06:04,853 --> 00:06:07,141
+Pero sí necesitas tres
+
+173
+00:06:07,194 --> 00:06:09,701
+habilidades que la IA no te quita.
+
+174
+00:06:09,981 --> 00:06:12,901
+Pedir con precisión, porque la
+
+175
+00:06:12,981 --> 00:06:15,381
+pregunta define la respuesta.
+
+176
+00:06:15,669 --> 00:06:18,661
+Leer la fórmula, para saber
+
+177
+00:06:18,741 --> 00:06:20,421
+qué hace cada parte.
+
+178
+00:06:20,981 --> 00:06:22,901
+Y probarla con casos
+
+179
+00:06:22,968 --> 00:06:25,941
+difíciles, porque ahí es donde fallan.
+
+180
+00:06:26,341 --> 00:06:27,941
+Te dejo una regla práctica.
+
+181
+00:06:28,461 --> 00:06:30,181
+Cada vez que la IA te dé
+
+182
+00:06:30,241 --> 00:06:32,341
+una fórmula, hazle cuatro
+
+183
+00:06:32,389 --> 00:06:33,301
+preguntas.
+
+184
+00:06:33,781 --> 00:06:36,181
+¿Qué pasa si la fecha trae hora?
+
+185
+00:06:36,741 --> 00:06:39,141
+¿Qué pasa si la celda está vacía?
+
+186
+00:06:39,701 --> 00:06:42,101
+¿Qué pasa si el dato no existe?
+
+187
+00:06:42,541 --> 00:06:44,821
+¿Y existe una forma más simple?
+
+188
+00:06:45,121 --> 00:06:47,541
+Con esas cuatro preguntas
+
+189
+00:06:47,621 --> 00:06:50,341
+habrías atrapado todos los problemas de hoy.
+
+190
+00:06:50,741 --> 00:06:53,301
+Y para pedirla bien, usa una plantilla
+
+191
+00:06:53,354 --> 00:06:54,661
+de cuatro partes.
+
+192
+00:06:54,885 --> 00:06:57,861
+Primero, tu Excel:
+
+193
+00:06:57,941 --> 00:07:00,421
+versión e idioma, porque cambia el
+
+194
+00:07:00,474 --> 00:07:02,901
+separador y el nombre de las funciones.
+
+195
+00:07:03,141 --> 00:07:06,021
+Segundo, dónde están los datos,
+
+196
+00:07:06,061 --> 00:07:07,861
+con columnas y filas.
+
+197
+00:07:08,381 --> 00:07:11,381
+Tercero, la regla exacta, por
+
+198
+00:07:11,451 --> 00:07:12,341
+ejemplo:
+
+199
+00:07:12,453 --> 00:07:15,141
+incluidos ambos días, aunque la fecha
+
+200
+00:07:15,181 --> 00:07:16,181
+traiga hora.
+
+201
+00:07:16,661 --> 00:07:19,221
+Y cuarto, un ejemplo con el
+
+202
+00:07:19,285 --> 00:07:20,821
+resultado que esperas.
+
+203
+00:07:21,081 --> 00:07:23,701
+Con ese ejemplo puedes comprobar la
+
+204
+00:07:23,741 --> 00:07:25,381
+fórmula en un segundo.
+
+205
+00:07:25,781 --> 00:07:26,821
+Y ahora te toca a ti:
+
+206
+00:07:27,221 --> 00:07:29,541
+¿crees que en las escuelas y cursos
+
+207
+00:07:29,594 --> 00:07:32,101
+deberían dejar de enseñar fórmulas de memoria
+
+208
+00:07:32,301 --> 00:07:33,861
+y enseñar a revisarlas?
+
+209
+00:07:34,234 --> 00:07:36,261
+Te leo en los comentarios.
+
+210
+00:07:36,661 --> 00:07:38,741
+En el canal tienes videos que explican
+
+211
+00:07:38,841 --> 00:07:41,621
+sumar punto si punto conjunto,
+
+212
+00:07:41,690 --> 00:07:44,261
+buscar equis y las funciones de fecha
+
+213
+00:07:44,321 --> 00:07:47,061
+con mayor profundidad, con pantallas reales de
+
+214
+00:07:47,128 --> 00:07:47,541
+Excel.
+
+215
+00:07:47,901 --> 00:07:50,421
+Y pásate por la tienda, en edwin
+
+216
+00:07:50,481 --> 00:07:53,141
+ortiz punto net, donde encontrarás
+
+217
+00:07:53,210 --> 00:07:55,301
+muchas soluciones hechas con Excel.
+
+218
+00:07:55,701 --> 00:07:57,861
+En el próximo video descubrimos por qué
+
+219
+00:07:57,928 --> 00:08:00,341
+Excel convierte tus códigos en fechas y
+
+220
+00:08:00,421 --> 00:08:01,781
+se come los ceros.
+
+221
+00:08:01,881 --> 00:08:03,941
+Suscríbete para no perdértelo.
+
+222
+00:08:04,141 --> 00:08:04,901
+Y recuerda:
+
+223
+00:08:05,021 --> 00:08:07,861
+vamos en busca del poder tecnológico.

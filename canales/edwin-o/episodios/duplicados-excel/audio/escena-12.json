@@ -1,0 +1,300 @@
+{
+  "num": "12",
+  "titulo": "La solución: primero limpiar",
+  "texto": "La solución está en el orden. Primero se limpia, después se quitan duplicados. En una columna auxiliar uso espacios, que borra los espacios sobrantes, y nombre propio, que deja la primera letra en mayúscula. Ahora las cuatro versiones de Ana dicen exactamente lo mismo. Y únicos, aplicado sobre los nombres limpios, da tres. Tres clientes, como debía ser.",
+  "texto_tts": "La solución está en el orden. Primero se limpia, después se quitan duplicados. En una columna auxiliar uso espacios, que borra los espacios sobrantes, y nombre propio, que deja la primera letra en mayúscula. Ahora las cuatro versiones de Ana dicen exactamente lo mismo. Y únicos, aplicado sobre los nombres limpios, da tres. Tres clientes, como debía ser.",
+  "modelo": "eleven_v3",
+  "duracion": 26.0,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "solución",
+      "inicio": 0.14,
+      "fin": 0.64
+    },
+    {
+      "texto": "está",
+      "inicio": 0.72,
+      "fin": 1.04
+    },
+    {
+      "texto": "en",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "texto": "el",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "orden.",
+      "inicio": 1.747,
+      "fin": 2.16
+    },
+    {
+      "texto": "Primero",
+      "inicio": 2.224,
+      "fin": 2.64
+    },
+    {
+      "texto": "se",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "limpia,",
+      "inicio": 2.864,
+      "fin": 3.84
+    },
+    {
+      "texto": "después",
+      "inicio": 3.88,
+      "fin": 4.16
+    },
+    {
+      "texto": "se",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "quitan",
+      "inicio": 4.293,
+      "fin": 4.56
+    },
+    {
+      "texto": "duplicados.",
+      "inicio": 4.629,
+      "fin": 5.44
+    },
+    {
+      "texto": "En",
+      "inicio": 5.6,
+      "fin": 5.92
+    },
+    {
+      "texto": "una",
+      "inicio": 5.98,
+      "fin": 6.16
+    },
+    {
+      "texto": "columna",
+      "inicio": 6.21,
+      "fin": 6.56
+    },
+    {
+      "texto": "auxiliar",
+      "inicio": 6.62,
+      "fin": 7.2
+    },
+    {
+      "texto": "uso",
+      "inicio": 7.3,
+      "fin": 7.6
+    },
+    {
+      "texto": "espacios,",
+      "inicio": 7.66,
+      "fin": 8.8
+    },
+    {
+      "texto": "que",
+      "inicio": 8.84,
+      "fin": 8.96
+    },
+    {
+      "texto": "borra",
+      "inicio": 9.02,
+      "fin": 9.28
+    },
+    {
+      "texto": "los",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "espacios",
+      "inicio": 9.5,
+      "fin": 9.92
+    },
+    {
+      "texto": "sobrantes,",
+      "inicio": 9.98,
+      "fin": 10.8
+    },
+    {
+      "texto": "y",
+      "inicio": 10.84,
+      "fin": 10.88
+    },
+    {
+      "texto": "nombre",
+      "inicio": 10.949,
+      "fin": 11.36
+    },
+    {
+      "texto": "propio,",
+      "inicio": 11.417,
+      "fin": 12.24
+    },
+    {
+      "texto": "que",
+      "inicio": 12.26,
+      "fin": 12.32
+    },
+    {
+      "texto": "deja",
+      "inicio": 12.384,
+      "fin": 12.64
+    },
+    {
+      "texto": "la",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "primera",
+      "inicio": 12.77,
+      "fin": 13.12
+    },
+    {
+      "texto": "letra",
+      "inicio": 13.173,
+      "fin": 13.44
+    },
+    {
+      "texto": "en",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "mayúscula.",
+      "inicio": 13.58,
+      "fin": 14.24
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 14.453,
+      "fin": 15.04
+    },
+    {
+      "texto": "las",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 15.257,
+      "fin": 15.6
+    },
+    {
+      "texto": "versiones",
+      "inicio": 15.66,
+      "fin": 16.16
+    },
+    {
+      "texto": "de",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "Ana",
+      "inicio": 16.4,
+      "fin": 16.64
+    },
+    {
+      "texto": "dicen",
+      "inicio": 16.7,
+      "fin": 16.96
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 17.053,
+      "fin": 17.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.973,
+      "fin": 18.08
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 18.147,
+      "fin": 18.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.96,
+      "fin": 19.36
+    },
+    {
+      "texto": "únicos,",
+      "inicio": 19.48,
+      "fin": 20.16
+    },
+    {
+      "texto": "aplicado",
+      "inicio": 20.213,
+      "fin": 20.64
+    },
+    {
+      "texto": "sobre",
+      "inicio": 20.693,
+      "fin": 20.96
+    },
+    {
+      "texto": "los",
+      "inicio": 21.0,
+      "fin": 21.12
+    },
+    {
+      "texto": "nombres",
+      "inicio": 21.18,
+      "fin": 21.6
+    },
+    {
+      "texto": "limpios,",
+      "inicio": 21.66,
+      "fin": 22.24
+    },
+    {
+      "texto": "da",
+      "inicio": 22.373,
+      "fin": 22.64
+    },
+    {
+      "texto": "tres.",
+      "inicio": 22.752,
+      "fin": 23.36
+    },
+    {
+      "texto": "Tres",
+      "inicio": 23.64,
+      "fin": 24.08
+    },
+    {
+      "texto": "clientes,",
+      "inicio": 24.151,
+      "fin": 24.88
+    },
+    {
+      "texto": "como",
+      "inicio": 24.928,
+      "fin": 25.12
+    },
+    {
+      "texto": "debía",
+      "inicio": 25.16,
+      "fin": 25.52
+    },
+    {
+      "texto": "ser.",
+      "inicio": 25.6,
+      "fin": 26.0
+    }
+  ]
+}

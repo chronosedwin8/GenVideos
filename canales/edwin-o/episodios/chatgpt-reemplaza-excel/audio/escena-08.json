@@ -1,0 +1,374 @@
+{
+  "num": "08",
+  "titulo": "Ronda 1: la respuesta",
+  "texto": "Norte, cinco millones quinientos siete mil quinientos. Sur, tres millones ochocientos treinta y nueve mil ochocientos. Centro, dos millones cuatrocientos ochenta y seis mil cuatrocientos. Lo comprobé en Excel, y todo está correcto. Y encontró las cuatro trampas. Mira cómo explicó la del espacio: Encontré registros con el valor Norte con un espacio al final. Los normalicé como Norte para evitar que se contabilicen como una región diferente.",
+  "texto_tts": "Norte, cinco millones quinientos siete mil quinientos. Sur, tres millones ochocientos treinta y nueve mil ochocientos. Centro, dos millones cuatrocientos ochenta y seis mil cuatrocientos. Lo comprobé en Excel, y todo está correcto. Y encontró las cuatro trampas. Mira cómo explicó la del espacio: {ia}Encontré registros con el valor Norte con un espacio al final. Los normalicé como Norte para evitar que se contabilicen como una región diferente.{/ia}",
+  "modelo": "eleven_v3",
+  "duracion": 30.41,
+  "palabras": [
+    {
+      "texto": "Norte,",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "cinco",
+      "inicio": 0.533,
+      "fin": 0.8
+    },
+    {
+      "texto": "millones",
+      "inicio": 0.853,
+      "fin": 1.28
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 1.307,
+      "fin": 1.84
+    },
+    {
+      "texto": "siete",
+      "inicio": 1.9,
+      "fin": 2.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.12,
+      "fin": 2.24
+    },
+    {
+      "texto": "quinientos.",
+      "inicio": 2.32,
+      "fin": 3.28
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 3.48,
+      "fin": 4.16
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.208,
+      "fin": 4.4
+    },
+    {
+      "texto": "millones",
+      "inicio": 4.453,
+      "fin": 4.88
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 4.94,
+      "fin": 5.68
+    },
+    {
+      "texto": "treinta",
+      "inicio": 5.7,
+      "fin": 6.0
+    },
+    {
+      "texto": "y",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "nueve",
+      "inicio": 6.12,
+      "fin": 6.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.4,
+      "fin": 6.64
+    },
+    {
+      "texto": "ochocientos.",
+      "inicio": 6.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "Centro,",
+      "inicio": 8.023,
+      "fin": 9.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "millones",
+      "inicio": 9.511,
+      "fin": 10.08
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 10.137,
+      "fin": 10.72
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 10.8,
+      "fin": 11.2
+    },
+    {
+      "texto": "y",
+      "inicio": 11.28,
+      "fin": 11.36
+    },
+    {
+      "texto": "seis",
+      "inicio": 11.392,
+      "fin": 11.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.6,
+      "fin": 11.84
+    },
+    {
+      "texto": "cuatrocientos.",
+      "inicio": 11.909,
+      "fin": 12.96
+    },
+    {
+      "texto": "Lo",
+      "inicio": 13.2,
+      "fin": 13.68
+    },
+    {
+      "texto": "comprobé",
+      "inicio": 13.72,
+      "fin": 14.16
+    },
+    {
+      "texto": "en",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 14.307,
+      "fin": 15.12
+    },
+    {
+      "texto": "y",
+      "inicio": 15.16,
+      "fin": 15.2
+    },
+    {
+      "texto": "todo",
+      "inicio": 15.264,
+      "fin": 15.52
+    },
+    {
+      "texto": "está",
+      "inicio": 15.552,
+      "fin": 15.68
+    },
+    {
+      "texto": "correcto.",
+      "inicio": 15.75,
+      "fin": 16.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.76,
+      "fin": 17.12
+    },
+    {
+      "texto": "encontró",
+      "inicio": 17.18,
+      "fin": 17.76
+    },
+    {
+      "texto": "las",
+      "inicio": 17.82,
+      "fin": 18.0
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 18.069,
+      "fin": 18.48
+    },
+    {
+      "texto": "trampas.",
+      "inicio": 18.533,
+      "fin": 19.28
+    },
+    {
+      "texto": "Mira",
+      "inicio": 19.56,
+      "fin": 20.0
+    },
+    {
+      "texto": "cómo",
+      "inicio": 20.048,
+      "fin": 20.24
+    },
+    {
+      "texto": "explicó",
+      "inicio": 20.286,
+      "fin": 20.64
+    },
+    {
+      "texto": "la",
+      "inicio": 20.693,
+      "fin": 20.8
+    },
+    {
+      "texto": "del",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "espacio:",
+      "inicio": 21.03,
+      "fin": 21.6
+    },
+    {
+      "texto": "Encontré",
+      "inicio": 21.85,
+      "fin": 22.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "registros",
+      "inicio": 22.522,
+      "fin": 22.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "con",
+      "inicio": 22.85,
+      "fin": 22.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 23.023,
+      "fin": 23.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "valor",
+      "inicio": 23.183,
+      "fin": 23.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "Norte",
+      "inicio": 23.543,
+      "fin": 24.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "con",
+      "inicio": 24.07,
+      "fin": 24.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "un",
+      "inicio": 24.277,
+      "fin": 24.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "espacio",
+      "inicio": 24.39,
+      "fin": 24.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "al",
+      "inicio": 24.837,
+      "fin": 24.89,
+      "voz": "ia"
+    },
+    {
+      "texto": "final.",
+      "inicio": 24.957,
+      "fin": 25.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "Los",
+      "inicio": 25.57,
+      "fin": 26.17,
+      "voz": "ia"
+    },
+    {
+      "texto": "normalicé",
+      "inicio": 26.216,
+      "fin": 26.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "como",
+      "inicio": 26.778,
+      "fin": 26.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "Norte",
+      "inicio": 27.05,
+      "fin": 27.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "para",
+      "inicio": 27.482,
+      "fin": 27.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "evitar",
+      "inicio": 27.667,
+      "fin": 28.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "que",
+      "inicio": 28.03,
+      "fin": 28.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "se",
+      "inicio": 28.143,
+      "fin": 28.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "contabilicen",
+      "inicio": 28.282,
+      "fin": 28.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "como",
+      "inicio": 29.018,
+      "fin": 29.21,
+      "voz": "ia"
+    },
+    {
+      "texto": "una",
+      "inicio": 29.25,
+      "fin": 29.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "región",
+      "inicio": 29.43,
+      "fin": 29.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "diferente.",
+      "inicio": 29.754,
+      "fin": 30.41,
+      "voz": "ia"
+    }
+  ]
+}

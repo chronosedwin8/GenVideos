@@ -1,0 +1,11 @@
+3D SUMA(Enero:Marzo!B2:B10) = 2750
+3D SUMAR.SI(Enero:Marzo!A2:A10;"Ana";Enero:Marzo!B2:B10) = #¡VALOR!
+Ana a mano sumando 3 SUMAR.SI = 1650
+APILARV + FILTRAR = 1650
+Tabla única SUMAR.SI = 1650
+Por vendedor y mes con PIVOTARPOR: 
+    ['', 'Enero', 'Febrero', 'Marzo', 'Total']
+    ['Ana', '700', '350', '600', '1650']
+    ['Luis', '300', '450', '100', '850']
+    ['Marta', '', '', '250', '250']
+    ['Total', '1000', '800', '950', '2750']

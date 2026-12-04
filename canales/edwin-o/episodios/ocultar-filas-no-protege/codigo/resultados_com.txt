@@ -1,0 +1,8 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+Filas 4 y 5 ocultas · SUMA(B2:B6) = 30300 · SUBTOTALES(109) = 8800
+Copiar A1:B6 y pegar en otra hoja → [('Empleado', 'Salario'), ('Ana', '2800'), ('Luis', '3100'), ('Gerente', '9500'), ('Directora', '12000'), ('Pedro', '2900')]
+Columna B oculta · BUSCARX('Directora') desde otra celda = 12000
+Hoja Nomina oculta: Visible = 0 · la fórmula sigue leyéndola: 30300
+Hoja protegida con contraseña: ProtectContents = True · fórmulas externas siguen leyendo: 12000
+Con FILTRO, copiar/pegar → ['Empleado', 'Ana', 'Luis', 'Pedro', '', '']
+Ocultas + 'Solo celdas visibles' → ['Empleado', 'Ana', 'Luis', 'Pedro', '', '']

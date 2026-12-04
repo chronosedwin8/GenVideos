@@ -1,0 +1,99 @@
+{
+ "titulo": "El problema de los datos duplicados que arruina tus informes",
+ "titulos_alternativos": [
+  "Quitar duplicados en Excel dejó un duplicado",
+  "Duplicados en Excel: la prueba de los dos números"
+ ],
+ "intro": "Un informe con duplicados sumó 1.100 cuando el total real era 600. Usé Quitar duplicados y quedó un duplicado: «Ana Ruiz» con un espacio al final. UNICOS contó 4 clientes cuando eran 3. Te muestro cómo limpiar primero (ESPACIOS, NOMPROPIO), comprobar con dos números y encontrar los clientes que aparecen una sola vez.",
+ "aprenderas": [
+  "Por qué Quitar duplicados no ve los espacios ni las mayúsculas",
+  "Limpiar con ESPACIOS y NOMPROPIO",
+  "UNICOS y CONTAR.SI para revisar",
+  "La prueba de los dos números",
+  "UNICOS con VERDADERO: los que aparecen una vez"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Prueba 1: sumar sin limpiar",
+  "08": "Prueba 2: contar clientes con UNICOS",
+  "09": "Prueba 3: CONTAR.SI",
+  "10": "Prueba 4: Quitar duplicados",
+  "11": "Resultado",
+  "12": "La solución: primero limpiar",
+  "13": "Y después, quitar duplicados",
+  "14": "Cuidado: no todo lo repetido es error",
+  "15": "El truco para verlos antes de borrar",
+  "16": "Elegir la columna clave",
+  "17": "Bonus: los que aparecen una sola vez",
+  "18": "Ojo con Power Query",
+  "19": "El aporte de Edwin",
+  "21": "Tu reto",
+  "22": "Debate",
+  "24": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft Support: quitar valores duplicados, UNICOS, ESPACIOS",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#LimpiezaDeDatos",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "duplicados excel",
+  "quitar duplicados excel",
+  "unicos excel",
+  "limpiar datos excel",
+  "funcion espacios excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-15 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Quitar duplicados dejó un duplicado #shorts",
+   "descripcion": "Un espacio al final y Excel no lo ve. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "duplicados excel",
+    "quitar duplicados excel",
+    "unicos excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-16 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "La prueba de los dos números #shorts",
+   "descripcion": "Cuenta antes y después de limpiar. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "duplicados excel",
+    "quitar duplicados excel",
+    "unicos excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-19 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

@@ -1,0 +1,305 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: el promedio de un estudiante",
+  "texto": "Primer ejemplo. Tengo las cinco notas de un estudiante en la columna B. Me ubico debajo y escribo: igual, promedio, B tres dos puntos B siete, cierro paréntesis y Enter. Resultado: ochenta, igual que la cuenta que hicimos a mano. Y si el profesor corrige el segundo examen y sube la nota, el promedio cambia en ese mismo instante.",
+  "texto_tts": "Primer ejemplo. Tengo las cinco notas de un estudiante en la columna B. Me ubico debajo y escribo: igual, promedio, B tres dos puntos B siete, cierro paréntesis y Enter. Resultado: ochenta, igual que la cuenta que hicimos a mano. Y si el profesor corrige el segundo examen y sube la nota, el promedio cambia en ese mismo instante.",
+  "modelo": "eleven_v3",
+  "duracion": 32.48,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.31,
+      "fin": 0.88
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.32,
+      "fin": 2.0
+    },
+    {
+      "texto": "las",
+      "inicio": 2.1,
+      "fin": 2.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 2.48,
+      "fin": 2.88
+    },
+    {
+      "texto": "notas",
+      "inicio": 2.973,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.573,
+      "fin": 3.84
+    },
+    {
+      "texto": "un",
+      "inicio": 3.893,
+      "fin": 4.0
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 4.06,
+      "fin": 4.8
+    },
+    {
+      "texto": "en",
+      "inicio": 4.933,
+      "fin": 5.2
+    },
+    {
+      "texto": "la",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "columna",
+      "inicio": 5.35,
+      "fin": 5.84
+    },
+    {
+      "texto": "B.",
+      "inicio": 6.16,
+      "fin": 6.56
+    },
+    {
+      "texto": "Me",
+      "inicio": 6.987,
+      "fin": 7.84
+    },
+    {
+      "texto": "ubico",
+      "inicio": 7.893,
+      "fin": 8.24
+    },
+    {
+      "texto": "debajo",
+      "inicio": 8.3,
+      "fin": 8.8
+    },
+    {
+      "texto": "y",
+      "inicio": 8.96,
+      "fin": 9.12
+    },
+    {
+      "texto": "escribo:",
+      "inicio": 9.187,
+      "fin": 9.92
+    },
+    {
+      "texto": "igual,",
+      "inicio": 10.067,
+      "fin": 11.36
+    },
+    {
+      "texto": "promedio,",
+      "inicio": 11.472,
+      "fin": 12.64
+    },
+    {
+      "texto": "B",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.504,
+      "fin": 13.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.88,
+      "fin": 14.24
+    },
+    {
+      "texto": "puntos",
+      "inicio": 14.354,
+      "fin": 15.04
+    },
+    {
+      "texto": "B",
+      "inicio": 15.32,
+      "fin": 15.6
+    },
+    {
+      "texto": "siete,",
+      "inicio": 15.68,
+      "fin": 16.48
+    },
+    {
+      "texto": "cierro",
+      "inicio": 16.68,
+      "fin": 17.12
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 17.18,
+      "fin": 18.0
+    },
+    {
+      "texto": "y",
+      "inicio": 18.16,
+      "fin": 18.32
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 18.413,
+      "fin": 18.96
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 19.131,
+      "fin": 20.56
+    },
+    {
+      "texto": "ochenta,",
+      "inicio": 20.7,
+      "fin": 21.6
+    },
+    {
+      "texto": "igual",
+      "inicio": 21.733,
+      "fin": 22.4
+    },
+    {
+      "texto": "que",
+      "inicio": 22.48,
+      "fin": 22.72
+    },
+    {
+      "texto": "la",
+      "inicio": 22.747,
+      "fin": 22.8
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 22.857,
+      "fin": 23.2
+    },
+    {
+      "texto": "que",
+      "inicio": 23.22,
+      "fin": 23.28
+    },
+    {
+      "texto": "hicimos",
+      "inicio": 23.32,
+      "fin": 23.6
+    },
+    {
+      "texto": "a",
+      "inicio": 23.64,
+      "fin": 23.68
+    },
+    {
+      "texto": "mano.",
+      "inicio": 23.76,
+      "fin": 24.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.68,
+      "fin": 25.12
+    },
+    {
+      "texto": "si",
+      "inicio": 25.173,
+      "fin": 25.28
+    },
+    {
+      "texto": "el",
+      "inicio": 25.307,
+      "fin": 25.36
+    },
+    {
+      "texto": "profesor",
+      "inicio": 25.406,
+      "fin": 25.76
+    },
+    {
+      "texto": "corrige",
+      "inicio": 25.824,
+      "fin": 26.32
+    },
+    {
+      "texto": "el",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "segundo",
+      "inicio": 26.45,
+      "fin": 26.8
+    },
+    {
+      "texto": "examen",
+      "inicio": 26.88,
+      "fin": 27.36
+    },
+    {
+      "texto": "y",
+      "inicio": 27.52,
+      "fin": 27.68
+    },
+    {
+      "texto": "sube",
+      "inicio": 27.76,
+      "fin": 28.08
+    },
+    {
+      "texto": "la",
+      "inicio": 28.107,
+      "fin": 28.16
+    },
+    {
+      "texto": "nota,",
+      "inicio": 28.256,
+      "fin": 29.2
+    },
+    {
+      "texto": "el",
+      "inicio": 29.227,
+      "fin": 29.28
+    },
+    {
+      "texto": "promedio",
+      "inicio": 29.344,
+      "fin": 30.0
+    },
+    {
+      "texto": "cambia",
+      "inicio": 30.112,
+      "fin": 30.72
+    },
+    {
+      "texto": "en",
+      "inicio": 30.827,
+      "fin": 31.04
+    },
+    {
+      "texto": "ese",
+      "inicio": 31.1,
+      "fin": 31.28
+    },
+    {
+      "texto": "mismo",
+      "inicio": 31.333,
+      "fin": 31.6
+    },
+    {
+      "texto": "instante.",
+      "inicio": 31.648,
+      "fin": 32.48
+    }
+  ]
+}

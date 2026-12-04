@@ -1,0 +1,999 @@
+1
+00:00:00,200 --> 00:00:02,080
+Escribí un número en una celda que
+
+2
+00:00:02,140 --> 00:00:05,040
+ninguna fórmula usa, y Excel tardó
+
+3
+00:00:05,080 --> 00:00:07,200
+más de cuatro segundos en responder.
+
+4
+00:00:07,493 --> 00:00:10,320
+El mismo archivo, con otra fórmula
+
+5
+00:00:10,400 --> 00:00:13,280
+que da el mismo resultado, tardó seis
+
+6
+00:00:13,360 --> 00:00:14,240
+milésimas.
+
+7
+00:00:14,600 --> 00:00:16,960
+Hoy medí, con
+
+8
+00:00:17,040 --> 00:00:19,440
+números, qué hace que un archivo de
+
+9
+00:00:19,533 --> 00:00:22,240
+Excel se vuelva lento, pesado
+
+10
+00:00:22,400 --> 00:00:23,280
+y confuso.
+
+11
+00:00:23,752 --> 00:00:25,600
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:25,640 --> 00:00:28,640
+Vamos en busca del poder tecnológico.
+
+13
+00:00:28,704 --> 00:00:31,200
+Esto es Excel sin filtros.
+
+14
+00:00:31,240 --> 00:00:32,960
+Y quédate hasta el final, porque te
+
+15
+00:00:33,000 --> 00:00:35,200
+voy a mostrar el botón que Excel
+
+16
+00:00:35,253 --> 00:00:38,000
+agregó para limpiar archivos pesados.
+
+17
+00:00:38,400 --> 00:00:39,680
+Un dato de contexto.
+
+18
+00:00:39,867 --> 00:00:42,640
+El investigador Raymond Panko, de la Universidad
+
+19
+00:00:42,667 --> 00:00:45,440
+de Hawái, recopiló auditorías reales
+
+20
+00:00:45,520 --> 00:00:47,680
+de hojas de cálculo hechas entre mil
+
+21
+00:00:47,733 --> 00:00:49,680
+novecientos noventa y cinco y dos mil
+
+22
+00:00:49,760 --> 00:00:50,160
+siete.
+
+23
+00:00:50,453 --> 00:00:52,240
+En ciento trece hojas
+
+24
+00:00:52,307 --> 00:00:55,040
+revisadas, el ochenta y ocho por ciento
+
+25
+00:00:55,107 --> 00:00:57,040
+tenía al menos un error.
+
+26
+00:00:57,360 --> 00:00:59,280
+No es un dato sobre todos los
+
+27
+00:00:59,324 --> 00:01:02,160
+archivos del mundo, pero muestra algo claro:
+
+28
+00:01:02,227 --> 00:01:04,880
+entre más desordenado el archivo, más
+
+29
+00:01:04,960 --> 00:01:06,720
+fácil que un error se esconda.
+
+30
+00:01:07,120 --> 00:01:08,400
+Y el desorden no llega de un
+
+31
+00:01:08,460 --> 00:01:09,440
+día para otro.
+
+32
+00:01:09,547 --> 00:01:11,120
+Se acumula:
+
+33
+00:01:11,147 --> 00:01:13,440
+un formato por aquí, una fórmula por
+
+34
+00:01:13,480 --> 00:01:15,920
+allá, una hoja auxiliar que nadie
+
+35
+00:01:16,000 --> 00:01:16,640
+borra.
+
+36
+00:01:17,000 --> 00:01:18,880
+Hasta que un día el archivo tarda
+
+37
+00:01:18,907 --> 00:01:21,680
+en abrir, pesa demasiado para enviarlo por
+
+38
+00:01:21,749 --> 00:01:24,480
+correo, y nadie se atreve a tocarlo.
+
+39
+00:01:24,880 --> 00:01:25,600
+El escenario:
+
+40
+00:01:25,867 --> 00:01:28,800
+un libro con veinte mil ventas, con
+
+41
+00:01:28,880 --> 00:01:30,720
+zona, producto y monto.
+
+42
+00:01:31,040 --> 00:01:33,680
+Limpio, pesa quinientos treinta y cinco
+
+43
+00:01:33,740 --> 00:01:36,560
+kilobytes, y control fin me lleva a
+
+44
+00:01:36,613 --> 00:01:37,600
+la última venta.
+
+45
+00:01:37,920 --> 00:01:39,280
+Y el jefe dice:
+
+46
+00:01:39,530 --> 00:01:41,450
+Este archivo antes abría rápido.
+
+47
+00:01:41,610 --> 00:01:43,530
+Ahora cada vez que escribo algo se
+
+48
+00:01:43,594 --> 00:01:44,290
+congela.
+
+49
+00:01:44,390 --> 00:01:45,370
+¿Qué le hicieron?
+
+50
+00:01:45,770 --> 00:01:46,570
+Las reglas:
+
+51
+00:01:46,970 --> 00:01:49,450
+tomé cuatro hábitos muy
+
+52
+00:01:49,530 --> 00:01:52,330
+comunes y los apliqué al archivo
+
+53
+00:01:52,410 --> 00:01:53,770
+limpio, uno por uno.
+
+54
+00:01:54,070 --> 00:01:57,050
+Después de cada uno medí el peso
+
+55
+00:01:57,090 --> 00:01:59,450
+del archivo y el tiempo que tarda
+
+56
+00:01:59,490 --> 00:02:02,090
+Excel en recalcular cuando escribes algo.
+
+57
+00:02:02,310 --> 00:02:05,130
+Sin suposiciones, solo
+
+58
+00:02:05,237 --> 00:02:06,330
+mediciones.
+
+59
+00:02:06,730 --> 00:02:07,530
+Hábito uno:
+
+60
+00:02:07,730 --> 00:02:09,690
+las funciones volátiles.
+
+61
+00:02:10,090 --> 00:02:12,810
+Agregué una columna de acumulados,
+
+62
+00:02:12,970 --> 00:02:15,690
+con suma desde la primera venta
+
+63
+00:02:15,757 --> 00:02:17,050
+hasta la fila actual.
+
+64
+00:02:17,477 --> 00:02:19,290
+Escribir en una celda
+
+65
+00:02:19,354 --> 00:02:20,650
+cualquiera:
+
+66
+00:02:20,714 --> 00:02:22,330
+seis milésimas de segundo.
+
+67
+00:02:22,930 --> 00:02:25,770
+Luego cambié esa fórmula por
+
+68
+00:02:25,850 --> 00:02:28,730
+otra que da exactamente lo mismo,
+
+69
+00:02:28,778 --> 00:02:30,090
+pero usando indirecto.
+
+70
+00:02:30,463 --> 00:02:32,570
+Escribir en la misma celda:
+
+71
+00:02:32,684 --> 00:02:35,290
+cuatro mil cuatrocientos treinta y ocho
+
+72
+00:02:35,370 --> 00:02:36,250
+milésimas.
+
+73
+00:02:36,530 --> 00:02:39,210
+Más de ochocientas veces más
+
+74
+00:02:39,290 --> 00:02:39,770
+lento.
+
+75
+00:02:40,170 --> 00:02:40,650
+¿Por qué?
+
+76
+00:02:40,690 --> 00:02:42,730
+Porque indirecto es una función volátil:
+
+77
+00:02:42,783 --> 00:02:44,970
+Excel la recalcula cada vez que cambias
+
+78
+00:02:45,010 --> 00:02:47,050
+cualquier cosa en el libro, aunque no
+
+79
+00:02:47,090 --> 00:02:47,930
+tenga relación.
+
+80
+00:02:48,250 --> 00:02:50,810
+Otras volátiles son desref,
+
+81
+00:02:50,890 --> 00:02:52,650
+hoy, ahora y aleatorio.
+
+82
+00:02:52,970 --> 00:02:53,610
+Ojo:
+
+83
+00:02:53,797 --> 00:02:55,770
+no son malas por sí solas.
+
+84
+00:02:55,930 --> 00:02:58,570
+Con fórmulas sencillas, desref
+
+85
+00:02:58,698 --> 00:03:01,290
+tardó veintiún milésimas y hoy,
+
+86
+00:03:01,330 --> 00:03:02,010
+catorce.
+
+87
+00:03:02,277 --> 00:03:04,730
+El problema es combinarlas con cálculos
+
+88
+00:03:04,810 --> 00:03:06,810
+pesados, en miles de filas.
+
+89
+00:03:07,210 --> 00:03:08,090
+Hábito dos:
+
+90
+00:03:08,277 --> 00:03:09,450
+el formato.
+
+91
+00:03:09,770 --> 00:03:12,090
+Aquí me llevé una
+
+92
+00:03:12,150 --> 00:03:12,810
+sorpresa.
+
+93
+00:03:13,077 --> 00:03:15,930
+Seleccioné las columnas completas, de la A
+
+94
+00:03:16,050 --> 00:03:18,010
+a la zeta, y les puse
+
+95
+00:03:18,090 --> 00:03:19,210
+relleno.
+
+96
+00:03:19,397 --> 00:03:22,170
+El archivo pasó de quinientos treinta y
+
+97
+00:03:22,210 --> 00:03:24,250
+cinco a quinientos cuarenta y cuatro
+
+98
+00:03:24,330 --> 00:03:25,290
+kilobytes.
+
+99
+00:03:25,530 --> 00:03:27,010
+Casi nada.
+
+100
+00:03:27,130 --> 00:03:29,450
+Pero cuando seleccioné un bloque de cien
+
+101
+00:03:29,530 --> 00:03:32,490
+mil filas por veintiséis columnas, y
+
+102
+00:03:32,543 --> 00:03:35,210
+le puse relleno y bordes, el archivo
+
+103
+00:03:35,290 --> 00:03:38,090
+saltó a seis mil novecientos cincuenta
+
+104
+00:03:38,170 --> 00:03:39,130
+kilobytes.
+
+105
+00:03:39,310 --> 00:03:42,010
+Trece veces más pesado, por un
+
+106
+00:03:42,100 --> 00:03:44,490
+formato que ni siquiera tiene datos.
+
+107
+00:03:44,890 --> 00:03:47,050
+La diferencia es cómo lo guarda Excel.
+
+108
+00:03:47,084 --> 00:03:50,010
+Cuando das formato a una columna completa,
+
+109
+00:03:50,090 --> 00:03:52,730
+Excel guarda una sola instrucción para toda
+
+110
+00:03:52,783 --> 00:03:53,450
+la columna.
+
+111
+00:03:53,587 --> 00:03:55,850
+Cuando das formato a un bloque de
+
+112
+00:03:55,890 --> 00:03:58,890
+celdas, guarda la información celda por celda.
+
+113
+00:03:59,090 --> 00:04:02,010
+Por eso, si necesitas dar formato a
+
+114
+00:04:02,063 --> 00:04:04,730
+mucho espacio, es mejor la columna
+
+115
+00:04:04,801 --> 00:04:05,450
+completa.
+
+116
+00:04:05,570 --> 00:04:06,490
+O mejor aún:
+
+117
+00:04:06,630 --> 00:04:09,610
+una tabla, que aplica el formato solo
+
+118
+00:04:09,663 --> 00:04:10,650
+donde hay datos.
+
+119
+00:04:11,050 --> 00:04:12,010
+Hábito tres:
+
+120
+00:04:12,037 --> 00:04:13,130
+la celda olvidada.
+
+121
+00:04:13,530 --> 00:04:16,170
+Escribí la palabra prueba en la
+
+122
+00:04:16,250 --> 00:04:18,570
+fila un millón cuarenta y ocho mil,
+
+123
+00:04:18,890 --> 00:04:19,930
+y la borré.
+
+124
+00:04:20,110 --> 00:04:22,810
+Control fin ya no me llevaba a
+
+125
+00:04:22,837 --> 00:04:25,210
+la última venta, sino a esa fila.
+
+126
+00:04:25,690 --> 00:04:27,850
+Y si esa celda queda con algún
+
+127
+00:04:27,930 --> 00:04:30,890
+formato, como un relleno blanco, Excel
+
+128
+00:04:30,943 --> 00:04:32,890
+considera que tu hoja usa más de
+
+129
+00:04:32,943 --> 00:04:34,090
+un millón de filas.
+
+130
+00:04:34,357 --> 00:04:37,050
+La barra de desplazamiento se vuelve casi
+
+131
+00:04:37,103 --> 00:04:39,610
+inútil, y moverte por la hoja se
+
+132
+00:04:39,690 --> 00:04:40,570
+vuelve incómodo.
+
+133
+00:04:40,970 --> 00:04:41,690
+El arreglo:
+
+134
+00:04:41,738 --> 00:04:44,330
+selecciona todas las filas que sobran, desde
+
+135
+00:04:44,383 --> 00:04:46,490
+la primera fila vacía hasta el final,
+
+136
+00:04:46,690 --> 00:04:47,770
+y elimínalas.
+
+137
+00:04:47,957 --> 00:04:49,290
+No las borres:
+
+138
+00:04:49,338 --> 00:04:51,930
+elimínalas, con clic derecho, eliminar.
+
+139
+00:04:52,190 --> 00:04:54,970
+Haz lo mismo con las columnas sobrantes,
+
+140
+00:04:55,130 --> 00:04:55,930
+y guarda.
+
+141
+00:04:56,223 --> 00:04:58,810
+Al hacerlo, el rango usado volvió a
+
+142
+00:04:58,856 --> 00:05:00,570
+terminar en la última venta.
+
+143
+00:05:00,970 --> 00:05:01,930
+Hábito cuatro:
+
+144
+00:05:02,070 --> 00:05:03,530
+los nombres rotos.
+
+145
+00:05:03,810 --> 00:05:06,010
+Creé veinticinco hojas
+
+146
+00:05:06,090 --> 00:05:08,170
+auxiliares, cada una con un nombre
+
+147
+00:05:08,237 --> 00:05:10,890
+definido, como tasa uno o
+
+148
+00:05:11,010 --> 00:05:11,930
+tasa dos.
+
+149
+00:05:12,150 --> 00:05:14,250
+Después borré las hojas.
+
+150
+00:05:14,430 --> 00:05:17,290
+Los veinticinco nombres siguieron en el libro,
+
+151
+00:05:17,343 --> 00:05:19,290
+apuntando a referencias rotas.
+
+152
+00:05:19,610 --> 00:05:21,770
+Y cualquier fórmula que use uno de
+
+153
+00:05:21,837 --> 00:05:24,090
+ellos muestra el error referencia.
+
+154
+00:05:24,310 --> 00:05:27,050
+Son pequeñas minas escondidas que
+
+155
+00:05:27,090 --> 00:05:28,170
+alguien va a pisar.
+
+156
+00:05:28,570 --> 00:05:29,530
+El resultado.
+
+157
+00:05:29,717 --> 00:05:30,650
+Tiempo:
+
+158
+00:05:30,710 --> 00:05:32,890
+una sola columna con indirecto hizo el
+
+159
+00:05:32,960 --> 00:05:35,770
+archivo más de ochocientas veces más lento
+
+160
+00:05:35,850 --> 00:05:37,250
+al escribir.
+
+161
+00:05:37,550 --> 00:05:38,250
+Peso:
+
+162
+00:05:38,357 --> 00:05:40,730
+un formato mal aplicado lo hizo trece
+
+163
+00:05:40,797 --> 00:05:42,010
+veces más pesado.
+
+164
+00:05:42,410 --> 00:05:43,770
+Errores:
+
+165
+00:05:43,850 --> 00:05:46,810
+veinticinco nombres rotos, listos para dar
+
+166
+00:05:46,877 --> 00:05:48,090
+error referencia.
+
+167
+00:05:48,350 --> 00:05:49,810
+Calidad:
+
+168
+00:05:49,866 --> 00:05:52,170
+ninguno de estos problemas muestra un aviso.
+
+169
+00:05:52,330 --> 00:05:54,410
+Por eso los archivos se vuelven un
+
+170
+00:05:54,470 --> 00:05:56,730
+desastre sin que nadie sepa por qué.
+
+171
+00:05:57,130 --> 00:05:58,330
+Y aquí está el botón que te
+
+172
+00:05:58,378 --> 00:05:59,050
+prometí.
+
+173
+00:05:59,303 --> 00:06:02,250
+Excel para Microsoft trescientos sesenta
+
+174
+00:06:02,330 --> 00:06:04,090
+y cinco tiene, en la pestaña
+
+175
+00:06:04,183 --> 00:06:06,490
+revisar, una opción llamada
+
+176
+00:06:06,590 --> 00:06:08,330
+control de rendimiento.
+
+177
+00:06:08,650 --> 00:06:11,130
+Busca celdas vacías que tienen
+
+178
+00:06:11,210 --> 00:06:14,010
+formato y te ofrece limpiarlas, hoja
+
+179
+00:06:14,070 --> 00:06:14,730
+por hoja.
+
+180
+00:06:14,890 --> 00:06:17,530
+Microsoft lo llevó a Excel para
+
+181
+00:06:17,590 --> 00:06:19,450
+Windows en dos mil veinticuatro.
+
+182
+00:06:19,890 --> 00:06:21,850
+Úsalo con calma:
+
+183
+00:06:21,903 --> 00:06:24,010
+si una celda vacía tiene un formato
+
+184
+00:06:24,050 --> 00:06:26,570
+a propósito, también lo quita.
+
+185
+00:06:26,970 --> 00:06:27,850
+Para los nombres:
+
+186
+00:06:27,930 --> 00:06:30,570
+ve a fórmulas, administrador de nombres, y
+
+187
+00:06:30,597 --> 00:06:33,370
+en el filtro elige nombres con errores.
+
+188
+00:06:33,470 --> 00:06:36,010
+Los seleccionas todos y los eliminas.
+
+189
+00:06:36,362 --> 00:06:38,810
+Para las volátiles:
+
+190
+00:06:38,850 --> 00:06:41,210
+con buscar y seleccionar, busca en tus
+
+191
+00:06:41,250 --> 00:06:43,930
+fórmulas indirecto y desref.
+
+192
+00:06:44,058 --> 00:06:46,170
+Muchas veces se pueden reemplazar por
+
+193
+00:06:46,250 --> 00:06:49,130
+índice, por referencias de tabla, o por
+
+194
+00:06:49,170 --> 00:06:51,450
+funciones nuevas como filtrar, que no son
+
+195
+00:06:51,510 --> 00:06:52,170
+volátiles.
+
+196
+00:06:52,570 --> 00:06:54,970
+Y prevenir es más fácil que limpiar.
+
+197
+00:06:55,250 --> 00:06:58,010
+Pon tus datos en tablas, que aplican
+
+198
+00:06:58,037 --> 00:07:00,250
+el formato solo donde hay datos.
+
+199
+00:07:00,463 --> 00:07:03,370
+No pintes bloques enormes de celdas vacías.
+
+200
+00:07:03,610 --> 00:07:05,770
+Si creas una hoja auxiliar,
+
+201
+00:07:05,830 --> 00:07:08,330
+documéntala o bórrala cuando ya no sirva.
+
+202
+00:07:08,810 --> 00:07:11,450
+Y una vez al mes, presiona control
+
+203
+00:07:11,570 --> 00:07:12,730
+fin:
+
+204
+00:07:12,783 --> 00:07:14,250
+si te lleva muy lejos de tus
+
+205
+00:07:14,330 --> 00:07:15,930
+datos, algo sobra.
+
+206
+00:07:16,330 --> 00:07:17,850
+Cuando un cliente me dice que su
+
+207
+00:07:17,890 --> 00:07:20,010
+archivo está lento, lo primero que hago
+
+208
+00:07:20,063 --> 00:07:22,650
+es presionar control fin en cada hoja.
+
+209
+00:07:22,810 --> 00:07:25,370
+Muchas veces el problema aparece en ese
+
+210
+00:07:25,404 --> 00:07:26,170
+primer minuto.
+
+211
+00:07:26,570 --> 00:07:27,450
+El veredicto:
+
+212
+00:07:27,650 --> 00:07:30,410
+tus archivos no se vuelven un desastre
+
+213
+00:07:30,450 --> 00:07:33,050
+por culpa de Excel, sino por pequeños
+
+214
+00:07:33,103 --> 00:07:34,650
+hábitos que se acumulan.
+
+215
+00:07:34,997 --> 00:07:37,370
+Lo que sigue valiendo:
+
+216
+00:07:37,450 --> 00:07:40,090
+tablas, formato bien aplicado, el
+
+217
+00:07:40,150 --> 00:07:42,810
+control de rendimiento y revisar control
+
+218
+00:07:42,910 --> 00:07:43,730
+fin.
+
+219
+00:07:43,903 --> 00:07:46,250
+Lo que deberías dejar de hacer:
+
+220
+00:07:46,346 --> 00:07:49,130
+usar indirecto en miles de filas, pintar
+
+221
+00:07:49,190 --> 00:07:52,090
+bloques enormes de celdas vacías, y dejar
+
+222
+00:07:52,140 --> 00:07:53,850
+nombres rotos en el libro.
+
+223
+00:07:54,250 --> 00:07:55,210
+Te dejo un reto.
+
+224
+00:07:55,797 --> 00:07:58,570
+Abre el archivo más
+
+225
+00:07:58,650 --> 00:08:00,010
+pesado de tu trabajo.
+
+226
+00:08:00,314 --> 00:08:02,970
+Presiona control fin
+
+227
+00:08:03,103 --> 00:08:05,610
+en cada hoja, y
+
+228
+00:08:05,690 --> 00:08:08,330
+revisa en el administrador de nombres
+
+229
+00:08:08,517 --> 00:08:10,890
+cuántos nombres tienen errores.
+
+230
+00:08:11,270 --> 00:08:14,010
+Después usa el control de
+
+231
+00:08:14,058 --> 00:08:16,570
+rendimiento, y compara el peso
+
+232
+00:08:16,717 --> 00:08:18,730
+antes y después.
+
+233
+00:08:19,130 --> 00:08:20,490
+Cuéntame en los comentarios:
+
+234
+00:08:20,730 --> 00:08:23,050
+¿cuánto pesa el archivo de Excel más
+
+235
+00:08:23,107 --> 00:08:24,570
+grande que tienes que usar?
+
+236
+00:08:24,850 --> 00:08:27,450
+¿Y cuánto bajó después de limpiarlo?
+
+237
+00:08:27,850 --> 00:08:30,090
+En el canal tienes videos de tablas
+
+238
+00:08:30,170 --> 00:08:32,170
+y de buenas prácticas en Excel que
+
+239
+00:08:32,216 --> 00:08:35,210
+explican estos temas con mayor profundidad, con
+
+240
+00:08:35,274 --> 00:08:36,490
+pantallas reales.
+
+241
+00:08:36,850 --> 00:08:39,610
+Y pásate por la tienda, en edwin
+
+242
+00:08:39,670 --> 00:08:42,090
+ortiz punto net, donde encontrarás muchas
+
+243
+00:08:42,150 --> 00:08:44,010
+soluciones hechas con Excel.
+
+244
+00:08:44,410 --> 00:08:46,170
+En el próximo video te muestro los
+
+245
+00:08:46,250 --> 00:08:48,650
+atajos que de verdad funcionan en Excel
+
+246
+00:08:48,730 --> 00:08:50,970
+en español, porque muchos de los que
+
+247
+00:08:51,010 --> 00:08:52,890
+ves en internet no sirven.
+
+248
+00:08:53,090 --> 00:08:55,450
+Suscríbete para no perdértelo.
+
+249
+00:08:55,650 --> 00:08:56,411
+Y recuerda:
+
+250
+00:08:56,543 --> 00:08:59,130
+vamos en busca del poder tecnológico.

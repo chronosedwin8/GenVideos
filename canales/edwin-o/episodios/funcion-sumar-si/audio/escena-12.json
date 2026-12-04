@@ -1,0 +1,285 @@
+{
+  "num": "12",
+  "titulo": "Ejemplo 7: el porcentaje de cada vendedor",
+  "texto": "Séptimo ejemplo. Ya tengo el total de cada vendedor. ¿Qué parte del total representa cada uno? Divido el total de Juan entre la suma de todas las ventas, con el rango fijo. Juan: cuarenta y uno por ciento. Ana: veinticinco. Luis: treinta y cuatro. Con esos porcentajes, un gráfico circular queda listo en dos clics.",
+  "texto_tts": "Séptimo ejemplo. Ya tengo el total de cada vendedor. ¿Qué parte del total representa cada uno? Divido el total de Juan entre la suma de todas las ventas, con el rango fijo. Juan: cuarenta y uno por ciento. Ana: veinticinco. Luis: treinta y cuatro. Con esos porcentajes, un gráfico circular queda listo en dos clics.",
+  "modelo": "eleven_v3",
+  "duracion": 23.68,
+  "palabras": [
+    {
+      "texto": "Séptimo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.46,
+      "fin": 0.96
+    },
+    {
+      "texto": "Ya",
+      "inicio": 1.333,
+      "fin": 2.08
+    },
+    {
+      "texto": "tengo",
+      "inicio": 2.12,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "total",
+      "inicio": 2.453,
+      "fin": 2.72
+    },
+    {
+      "texto": "de",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "cada",
+      "inicio": 2.848,
+      "fin": 3.04
+    },
+    {
+      "texto": "vendedor.",
+      "inicio": 3.08,
+      "fin": 3.68
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 3.88,
+      "fin": 4.16
+    },
+    {
+      "texto": "parte",
+      "inicio": 4.227,
+      "fin": 4.56
+    },
+    {
+      "texto": "del",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "total",
+      "inicio": 4.773,
+      "fin": 5.04
+    },
+    {
+      "texto": "representa",
+      "inicio": 5.084,
+      "fin": 5.52
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.568,
+      "fin": 5.76
+    },
+    {
+      "texto": "uno?",
+      "inicio": 5.84,
+      "fin": 6.8
+    },
+    {
+      "texto": "Divido",
+      "inicio": 6.98,
+      "fin": 7.68
+    },
+    {
+      "texto": "el",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "total",
+      "inicio": 7.813,
+      "fin": 8.08
+    },
+    {
+      "texto": "de",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "Juan",
+      "inicio": 8.24,
+      "fin": 8.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.693,
+      "fin": 9.36
+    },
+    {
+      "texto": "la",
+      "inicio": 9.387,
+      "fin": 9.44
+    },
+    {
+      "texto": "suma",
+      "inicio": 9.504,
+      "fin": 9.76
+    },
+    {
+      "texto": "de",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "todas",
+      "inicio": 9.867,
+      "fin": 10.0
+    },
+    {
+      "texto": "las",
+      "inicio": 10.02,
+      "fin": 10.08
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 10.16,
+      "fin": 10.8
+    },
+    {
+      "texto": "con",
+      "inicio": 10.84,
+      "fin": 10.96
+    },
+    {
+      "texto": "el",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "rango",
+      "inicio": 11.12,
+      "fin": 11.36
+    },
+    {
+      "texto": "fijo.",
+      "inicio": 11.44,
+      "fin": 11.84
+    },
+    {
+      "texto": "Juan:",
+      "inicio": 12.048,
+      "fin": 12.96
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "texto": "y",
+      "inicio": 13.48,
+      "fin": 13.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 13.54,
+      "fin": 13.6
+    },
+    {
+      "texto": "por",
+      "inicio": 13.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 13.84,
+      "fin": 14.32
+    },
+    {
+      "texto": "Ana:",
+      "inicio": 14.6,
+      "fin": 15.6
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 15.627,
+      "fin": 16.4
+    },
+    {
+      "texto": "Luis:",
+      "inicio": 16.608,
+      "fin": 17.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 17.62,
+      "fin": 17.84
+    },
+    {
+      "texto": "y",
+      "inicio": 17.92,
+      "fin": 18.0
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 18.046,
+      "fin": 18.48
+    },
+    {
+      "texto": "Con",
+      "inicio": 18.76,
+      "fin": 19.6
+    },
+    {
+      "texto": "esos",
+      "inicio": 19.632,
+      "fin": 19.76
+    },
+    {
+      "texto": "porcentajes,",
+      "inicio": 19.8,
+      "fin": 20.72
+    },
+    {
+      "texto": "un",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 20.853,
+      "fin": 21.28
+    },
+    {
+      "texto": "circular",
+      "inicio": 21.333,
+      "fin": 21.76
+    },
+    {
+      "texto": "queda",
+      "inicio": 21.8,
+      "fin": 22.0
+    },
+    {
+      "texto": "listo",
+      "inicio": 22.08,
+      "fin": 22.48
+    },
+    {
+      "texto": "en",
+      "inicio": 22.587,
+      "fin": 22.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "texto": "clics.",
+      "inicio": 23.04,
+      "fin": 23.68
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "num": "14",
+  "titulo": "Errores comunes",
+  "texto": "Tres errores comunes. Uno: olvidar los espacios, y que todo quede pegado. Dos: unir números o fechas sin la función texto. Una fecha unida a un texto aparece como un número de cinco cifras. Y tres: darle a concat un rango completo, esperando que separe con comas. concat une todo seguido: Ana, Luis y Marta quedan pegados en una sola palabra.",
+  "texto_tts": "Tres errores comunes. Uno: olvidar los espacios, y que todo quede pegado. Dos: unir números o fechas sin la función texto. Una fecha unida a un texto aparece como un número de cinco cifras. Y tres: darle a concat un rango completo, esperando que separe con comas. concat une todo seguido: Ana, Luis y Marta quedan pegados en una sola palabra.",
+  "modelo": "eleven_v3",
+  "duracion": 29.12,
+  "palabras": [
+    {
+      "texto": "Tres",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.29,
+      "fin": 0.64
+    },
+    {
+      "texto": "comunes.",
+      "inicio": 0.68,
+      "fin": 1.36
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.58,
+      "fin": 3.04
+    },
+    {
+      "texto": "olvidar",
+      "inicio": 3.093,
+      "fin": 3.44
+    },
+    {
+      "texto": "los",
+      "inicio": 3.48,
+      "fin": 3.6
+    },
+    {
+      "texto": "espacios,",
+      "inicio": 3.68,
+      "fin": 4.64
+    },
+    {
+      "texto": "y",
+      "inicio": 4.68,
+      "fin": 4.72
+    },
+    {
+      "texto": "que",
+      "inicio": 4.76,
+      "fin": 4.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 4.928,
+      "fin": 5.12
+    },
+    {
+      "texto": "quede",
+      "inicio": 5.173,
+      "fin": 5.44
+    },
+    {
+      "texto": "pegado.",
+      "inicio": 5.5,
+      "fin": 6.0
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 6.36,
+      "fin": 8.16
+    },
+    {
+      "texto": "unir",
+      "inicio": 8.213,
+      "fin": 8.48
+    },
+    {
+      "texto": "números",
+      "inicio": 8.54,
+      "fin": 8.96
+    },
+    {
+      "texto": "o",
+      "inicio": 9.04,
+      "fin": 9.12
+    },
+    {
+      "texto": "fechas",
+      "inicio": 9.227,
+      "fin": 9.68
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.78,
+      "fin": 10.08
+    },
+    {
+      "texto": "la",
+      "inicio": 10.107,
+      "fin": 10.16
+    },
+    {
+      "texto": "función",
+      "inicio": 10.23,
+      "fin": 10.72
+    },
+    {
+      "texto": "texto.",
+      "inicio": 10.813,
+      "fin": 11.36
+    },
+    {
+      "texto": "Una",
+      "inicio": 11.58,
+      "fin": 12.24
+    },
+    {
+      "texto": "fecha",
+      "inicio": 12.307,
+      "fin": 12.64
+    },
+    {
+      "texto": "unida",
+      "inicio": 12.747,
+      "fin": 13.12
+    },
+    {
+      "texto": "a",
+      "inicio": 13.16,
+      "fin": 13.2
+    },
+    {
+      "texto": "un",
+      "inicio": 13.227,
+      "fin": 13.28
+    },
+    {
+      "texto": "texto",
+      "inicio": 13.36,
+      "fin": 13.76
+    },
+    {
+      "texto": "aparece",
+      "inicio": 13.84,
+      "fin": 14.4
+    },
+    {
+      "texto": "como",
+      "inicio": 14.432,
+      "fin": 14.56
+    },
+    {
+      "texto": "un",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "número",
+      "inicio": 14.766,
+      "fin": 15.04
+    },
+    {
+      "texto": "de",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "cinco",
+      "inicio": 15.173,
+      "fin": 15.44
+    },
+    {
+      "texto": "cifras.",
+      "inicio": 15.52,
+      "fin": 16.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.6,
+      "fin": 17.04
+    },
+    {
+      "texto": "tres:",
+      "inicio": 17.12,
+      "fin": 17.52
+    },
+    {
+      "texto": "darle",
+      "inicio": 17.72,
+      "fin": 18.4
+    },
+    {
+      "texto": "a",
+      "inicio": 18.54,
+      "fin": 18.68
+    },
+    {
+      "texto": "concat",
+      "inicio": 18.72,
+      "fin": 18.96
+    },
+    {
+      "texto": "un",
+      "inicio": 19.067,
+      "fin": 19.28
+    },
+    {
+      "texto": "rango",
+      "inicio": 19.32,
+      "fin": 19.6
+    },
+    {
+      "texto": "completo,",
+      "inicio": 19.671,
+      "fin": 20.4
+    },
+    {
+      "texto": "esperando",
+      "inicio": 20.453,
+      "fin": 20.88
+    },
+    {
+      "texto": "que",
+      "inicio": 20.92,
+      "fin": 21.04
+    },
+    {
+      "texto": "separe",
+      "inicio": 21.093,
+      "fin": 21.44
+    },
+    {
+      "texto": "con",
+      "inicio": 21.48,
+      "fin": 21.6
+    },
+    {
+      "texto": "comas.",
+      "inicio": 21.68,
+      "fin": 22.24
+    },
+    {
+      "texto": "concat",
+      "inicio": 22.4,
+      "fin": 23.36
+    },
+    {
+      "texto": "une",
+      "inicio": 23.44,
+      "fin": 23.68
+    },
+    {
+      "texto": "todo",
+      "inicio": 23.728,
+      "fin": 23.92
+    },
+    {
+      "texto": "seguido:",
+      "inicio": 23.98,
+      "fin": 25.04
+    },
+    {
+      "texto": "Ana,",
+      "inicio": 25.14,
+      "fin": 25.6
+    },
+    {
+      "texto": "Luis",
+      "inicio": 25.68,
+      "fin": 26.0
+    },
+    {
+      "texto": "y",
+      "inicio": 26.08,
+      "fin": 26.16
+    },
+    {
+      "texto": "Marta",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "texto": "quedan",
+      "inicio": 26.88,
+      "fin": 27.28
+    },
+    {
+      "texto": "pegados",
+      "inicio": 27.34,
+      "fin": 27.84
+    },
+    {
+      "texto": "en",
+      "inicio": 27.92,
+      "fin": 28.08
+    },
+    {
+      "texto": "una",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "sola",
+      "inicio": 28.368,
+      "fin": 28.56
+    },
+    {
+      "texto": "palabra.",
+      "inicio": 28.62,
+      "fin": 29.12
+    }
+  ]
+}

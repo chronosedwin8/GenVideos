@@ -1,0 +1,335 @@
+{
+  "num": "13",
+  "titulo": "El aporte de Edwin",
+  "texto": "Cuando desarrollé un sistema de hojas de vida, una de las tareas era armar automáticamente los encabezados de cada documento: el apellido en mayúsculas, una coma, el nombre, y el cargo. Todo eso es unir textos. La misma idea que hoy ves en Excel con concat y mayúsc, la usé en el software. Por eso digo que estas funciones son la base de muchas automatizaciones.",
+  "texto_tts": "Cuando desarrollé un sistema de hojas de vida, una de las tareas era armar automáticamente los encabezados de cada documento: el apellido en mayúsculas, una coma, el nombre, y el cargo. Todo eso es unir textos. La misma idea que hoy ves en Excel con concat y mayúsc, la usé en el software. Por eso digo que estas funciones son la base de muchas automatizaciones.",
+  "modelo": "eleven_v3",
+  "duracion": 28.8,
+  "palabras": [
+    {
+      "texto": "Cuando",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "desarrollé",
+      "inicio": 0.464,
+      "fin": 1.12
+    },
+    {
+      "texto": "un",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "sistema",
+      "inicio": 1.25,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "hojas",
+      "inicio": 1.707,
+      "fin": 1.92
+    },
+    {
+      "texto": "de",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "vida,",
+      "inicio": 2.08,
+      "fin": 3.12
+    },
+    {
+      "texto": "una",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "de",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "las",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "tareas",
+      "inicio": 3.6,
+      "fin": 4.08
+    },
+    {
+      "texto": "era",
+      "inicio": 4.18,
+      "fin": 4.48
+    },
+    {
+      "texto": "armar",
+      "inicio": 4.613,
+      "fin": 5.04
+    },
+    {
+      "texto": "automáticamente",
+      "inicio": 5.11,
+      "fin": 6.16
+    },
+    {
+      "texto": "los",
+      "inicio": 6.24,
+      "fin": 6.48
+    },
+    {
+      "texto": "encabezados",
+      "inicio": 6.54,
+      "fin": 7.28
+    },
+    {
+      "texto": "de",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 7.424,
+      "fin": 7.68
+    },
+    {
+      "texto": "documento:",
+      "inicio": 7.744,
+      "fin": 9.04
+    },
+    {
+      "texto": "el",
+      "inicio": 9.093,
+      "fin": 9.2
+    },
+    {
+      "texto": "apellido",
+      "inicio": 9.244,
+      "fin": 9.6
+    },
+    {
+      "texto": "en",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "mayúsculas,",
+      "inicio": 9.74,
+      "fin": 10.48
+    },
+    {
+      "texto": "una",
+      "inicio": 10.58,
+      "fin": 10.88
+    },
+    {
+      "texto": "coma,",
+      "inicio": 10.96,
+      "fin": 11.44
+    },
+    {
+      "texto": "el",
+      "inicio": 11.6,
+      "fin": 11.92
+    },
+    {
+      "texto": "nombre,",
+      "inicio": 11.989,
+      "fin": 12.72
+    },
+    {
+      "texto": "y",
+      "inicio": 12.76,
+      "fin": 12.8
+    },
+    {
+      "texto": "el",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "cargo.",
+      "inicio": 12.973,
+      "fin": 13.52
+    },
+    {
+      "texto": "Todo",
+      "inicio": 13.776,
+      "fin": 14.8
+    },
+    {
+      "texto": "eso",
+      "inicio": 14.94,
+      "fin": 15.36
+    },
+    {
+      "texto": "es",
+      "inicio": 15.493,
+      "fin": 15.76
+    },
+    {
+      "texto": "unir",
+      "inicio": 15.867,
+      "fin": 16.24
+    },
+    {
+      "texto": "textos.",
+      "inicio": 16.368,
+      "fin": 17.28
+    },
+    {
+      "texto": "La",
+      "inicio": 17.6,
+      "fin": 18.24
+    },
+    {
+      "texto": "misma",
+      "inicio": 18.293,
+      "fin": 18.56
+    },
+    {
+      "texto": "idea",
+      "inicio": 18.624,
+      "fin": 18.88
+    },
+    {
+      "texto": "que",
+      "inicio": 18.92,
+      "fin": 19.04
+    },
+    {
+      "texto": "hoy",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "ves",
+      "inicio": 19.26,
+      "fin": 19.44
+    },
+    {
+      "texto": "en",
+      "inicio": 19.493,
+      "fin": 19.6
+    },
+    {
+      "texto": "Excel",
+      "inicio": 19.667,
+      "fin": 20.0
+    },
+    {
+      "texto": "con",
+      "inicio": 20.08,
+      "fin": 20.32
+    },
+    {
+      "texto": "concat",
+      "inicio": 20.411,
+      "fin": 20.96
+    },
+    {
+      "texto": "y",
+      "inicio": 21.0,
+      "fin": 21.04
+    },
+    {
+      "texto": "mayúsc,",
+      "inicio": 21.1,
+      "fin": 21.68
+    },
+    {
+      "texto": "la",
+      "inicio": 21.867,
+      "fin": 22.24
+    },
+    {
+      "texto": "usé",
+      "inicio": 22.32,
+      "fin": 22.56
+    },
+    {
+      "texto": "en",
+      "inicio": 22.587,
+      "fin": 22.64
+    },
+    {
+      "texto": "el",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "software.",
+      "inicio": 22.773,
+      "fin": 23.28
+    },
+    {
+      "texto": "Por",
+      "inicio": 23.5,
+      "fin": 24.16
+    },
+    {
+      "texto": "eso",
+      "inicio": 24.22,
+      "fin": 24.4
+    },
+    {
+      "texto": "digo",
+      "inicio": 24.48,
+      "fin": 24.84
+    },
+    {
+      "texto": "que",
+      "inicio": 24.87,
+      "fin": 24.96
+    },
+    {
+      "texto": "estas",
+      "inicio": 25.013,
+      "fin": 25.28
+    },
+    {
+      "texto": "funciones",
+      "inicio": 25.344,
+      "fin": 25.92
+    },
+    {
+      "texto": "son",
+      "inicio": 25.96,
+      "fin": 26.08
+    },
+    {
+      "texto": "la",
+      "inicio": 26.16,
+      "fin": 26.32
+    },
+    {
+      "texto": "base",
+      "inicio": 26.432,
+      "fin": 26.88
+    },
+    {
+      "texto": "de",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "muchas",
+      "inicio": 27.109,
+      "fin": 27.52
+    },
+    {
+      "texto": "automatizaciones.",
+      "inicio": 27.59,
+      "fin": 28.8
+    }
+  ]
+}

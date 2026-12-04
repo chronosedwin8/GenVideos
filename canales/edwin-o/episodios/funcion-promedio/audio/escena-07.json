@@ -1,0 +1,440 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: vacío no es lo mismo que cero",
+  "texto": "Segundo ejemplo, y aquí está la trampa. Si el estudiante no presentó el tercer examen y dejo la celda vacía, promedio la ignora y divide entre cuatro: setenta y siete coma cinco. Pero si escribo un cero, promedio sí lo cuenta, y divide entre cinco: sesenta y dos. Ninguno de los dos está mal. Depende de tu regla. Si el examen no presentado vale cero, escribe el cero. Si está pendiente, déjala vacía. Lo importante es que decidas tú, y no que Excel decida por ti.",
+  "texto_tts": "Segundo ejemplo, y aquí está la trampa. Si el estudiante no presentó el tercer examen y dejo la celda vacía, promedio la ignora y divide entre cuatro: setenta y siete coma cinco. Pero si escribo un cero, promedio sí lo cuenta, y divide entre cinco: sesenta y dos. Ninguno de los dos está mal. Depende de tu regla. Si el examen no presentado vale cero, escribe el cero. Si está pendiente, déjala vacía. Lo importante es que decidas tú, y no que Excel decida por ti.",
+  "modelo": "eleven_v3",
+  "duracion": 34.32,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.45,
+      "fin": 0.88
+    },
+    {
+      "texto": "y",
+      "inicio": 0.92,
+      "fin": 0.96
+    },
+    {
+      "texto": "aquí",
+      "inicio": 0.992,
+      "fin": 1.12
+    },
+    {
+      "texto": "está",
+      "inicio": 1.168,
+      "fin": 1.36
+    },
+    {
+      "texto": "la",
+      "inicio": 1.387,
+      "fin": 1.44
+    },
+    {
+      "texto": "trampa.",
+      "inicio": 1.493,
+      "fin": 2.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.373,
+      "fin": 2.96
+    },
+    {
+      "texto": "el",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 3.1,
+      "fin": 3.68
+    },
+    {
+      "texto": "no",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "presentó",
+      "inicio": 3.82,
+      "fin": 4.28
+    },
+    {
+      "texto": "el",
+      "inicio": 4.293,
+      "fin": 4.32
+    },
+    {
+      "texto": "tercer",
+      "inicio": 4.377,
+      "fin": 4.72
+    },
+    {
+      "texto": "examen",
+      "inicio": 4.8,
+      "fin": 5.2
+    },
+    {
+      "texto": "y",
+      "inicio": 5.32,
+      "fin": 5.44
+    },
+    {
+      "texto": "dejo",
+      "inicio": 5.493,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "celda",
+      "inicio": 5.84,
+      "fin": 6.16
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 6.22,
+      "fin": 6.88
+    },
+    {
+      "texto": "promedio",
+      "inicio": 6.928,
+      "fin": 7.28
+    },
+    {
+      "texto": "la",
+      "inicio": 7.333,
+      "fin": 7.44
+    },
+    {
+      "texto": "ignora",
+      "inicio": 7.5,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 8.0,
+      "fin": 8.08
+    },
+    {
+      "texto": "divide",
+      "inicio": 8.126,
+      "fin": 8.4
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.453,
+      "fin": 8.72
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 8.777,
+      "fin": 9.36
+    },
+    {
+      "texto": "setenta",
+      "inicio": 9.42,
+      "fin": 9.84
+    },
+    {
+      "texto": "y",
+      "inicio": 9.92,
+      "fin": 10.0
+    },
+    {
+      "texto": "siete",
+      "inicio": 10.04,
+      "fin": 10.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 10.304,
+      "fin": 10.56
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 10.627,
+      "fin": 11.04
+    },
+    {
+      "texto": "Pero",
+      "inicio": 11.28,
+      "fin": 12.24
+    },
+    {
+      "texto": "si",
+      "inicio": 12.293,
+      "fin": 12.4
+    },
+    {
+      "texto": "escribo",
+      "inicio": 12.453,
+      "fin": 12.8
+    },
+    {
+      "texto": "un",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "cero,",
+      "inicio": 13.04,
+      "fin": 13.68
+    },
+    {
+      "texto": "promedio",
+      "inicio": 13.728,
+      "fin": 14.16
+    },
+    {
+      "texto": "sí",
+      "inicio": 14.213,
+      "fin": 14.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "cuenta,",
+      "inicio": 14.549,
+      "fin": 15.04
+    },
+    {
+      "texto": "y",
+      "inicio": 15.2,
+      "fin": 15.36
+    },
+    {
+      "texto": "divide",
+      "inicio": 15.406,
+      "fin": 15.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.733,
+      "fin": 16.0
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 16.08,
+      "fin": 16.88
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 16.94,
+      "fin": 17.36
+    },
+    {
+      "texto": "y",
+      "inicio": 17.44,
+      "fin": 17.52
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.6,
+      "fin": 18.0
+    },
+    {
+      "texto": "Ninguno",
+      "inicio": 18.288,
+      "fin": 19.68
+    },
+    {
+      "texto": "de",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "los",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.98,
+      "fin": 20.16
+    },
+    {
+      "texto": "está",
+      "inicio": 20.208,
+      "fin": 20.4
+    },
+    {
+      "texto": "mal.",
+      "inicio": 20.5,
+      "fin": 21.2
+    },
+    {
+      "texto": "Depende",
+      "inicio": 21.3,
+      "fin": 21.84
+    },
+    {
+      "texto": "de",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "regla.",
+      "inicio": 22.16,
+      "fin": 22.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.88,
+      "fin": 23.36
+    },
+    {
+      "texto": "el",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "examen",
+      "inicio": 23.504,
+      "fin": 23.92
+    },
+    {
+      "texto": "no",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "presentado",
+      "inicio": 24.14,
+      "fin": 24.8
+    },
+    {
+      "texto": "vale",
+      "inicio": 24.848,
+      "fin": 25.04
+    },
+    {
+      "texto": "cero,",
+      "inicio": 25.12,
+      "fin": 25.52
+    },
+    {
+      "texto": "escribe",
+      "inicio": 25.627,
+      "fin": 26.08
+    },
+    {
+      "texto": "el",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "cero.",
+      "inicio": 26.24,
+      "fin": 26.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 26.96,
+      "fin": 27.44
+    },
+    {
+      "texto": "está",
+      "inicio": 27.488,
+      "fin": 27.68
+    },
+    {
+      "texto": "pendiente,",
+      "inicio": 27.728,
+      "fin": 28.48
+    },
+    {
+      "texto": "déjala",
+      "inicio": 28.533,
+      "fin": 28.88
+    },
+    {
+      "texto": "vacía.",
+      "inicio": 28.94,
+      "fin": 29.44
+    },
+    {
+      "texto": "Lo",
+      "inicio": 29.707,
+      "fin": 30.24
+    },
+    {
+      "texto": "importante",
+      "inicio": 30.298,
+      "fin": 30.88
+    },
+    {
+      "texto": "es",
+      "inicio": 30.907,
+      "fin": 30.96
+    },
+    {
+      "texto": "que",
+      "inicio": 31.0,
+      "fin": 31.12
+    },
+    {
+      "texto": "decidas",
+      "inicio": 31.18,
+      "fin": 31.68
+    },
+    {
+      "texto": "tú,",
+      "inicio": 31.76,
+      "fin": 32.0
+    },
+    {
+      "texto": "y",
+      "inicio": 32.16,
+      "fin": 32.32
+    },
+    {
+      "texto": "no",
+      "inicio": 32.4,
+      "fin": 32.56
+    },
+    {
+      "texto": "que",
+      "inicio": 32.6,
+      "fin": 32.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 32.8,
+      "fin": 33.2
+    },
+    {
+      "texto": "decida",
+      "inicio": 33.28,
+      "fin": 33.76
+    },
+    {
+      "texto": "por",
+      "inicio": 33.8,
+      "fin": 33.92
+    },
+    {
+      "texto": "ti.",
+      "inicio": 34.0,
+      "fin": 34.32
+    }
+  ]
+}

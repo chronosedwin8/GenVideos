@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Cuántas casillas están marcadas? Excel te lo dice al instante.",
+  "texto_tts": "[excited] ¿Cuántas casillas están marcadas? Excel te lo dice al instante.",
+  "modelo": "eleven_v3",
+  "duracion": 4.08,
+  "palabras": [
+    {
+      "texto": "¿Cuántas",
+      "inicio": 0.06,
+      "fin": 0.32
+    },
+    {
+      "texto": "casillas",
+      "inicio": 0.38,
+      "fin": 0.8
+    },
+    {
+      "texto": "están",
+      "inicio": 0.853,
+      "fin": 1.12
+    },
+    {
+      "texto": "marcadas?",
+      "inicio": 1.184,
+      "fin": 1.92
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.013,
+      "fin": 2.48
+    },
+    {
+      "texto": "te",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "dice",
+      "inicio": 2.784,
+      "fin": 3.04
+    },
+    {
+      "texto": "al",
+      "inicio": 3.147,
+      "fin": 3.36
+    },
+    {
+      "texto": "instante.",
+      "inicio": 3.424,
+      "fin": 4.08
+    }
+  ]
+}

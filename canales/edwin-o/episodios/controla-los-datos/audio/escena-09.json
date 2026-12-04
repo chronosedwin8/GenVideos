@@ -1,0 +1,280 @@
+{
+  "num": "09",
+  "titulo": "Prueba 3: pegar solo valores",
+  "texto": "Prueba tres: pegado especial, solo valores. Esta vez la regla se quedó en la celda. Pero el dato inválido entró igual, sin aviso. La celda tiene una regla que dice Norte, Sur o Centro, y adentro dice Nortee. La validación solo revisa lo que se escribe con el teclado, no lo que se pega.",
+  "texto_tts": "Prueba tres: pegado especial, solo valores. Esta vez la regla se quedó en la celda. Pero el dato inválido entró igual, sin aviso. La celda tiene una regla que dice Norte, Sur o Centro, y adentro dice Nortee. La validación solo revisa lo que se escribe con el teclado, no lo que se pega.",
+  "modelo": "eleven_v3",
+  "duracion": 21.92,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.4,
+      "fin": 0.88
+    },
+    {
+      "texto": "pegado",
+      "inicio": 1.06,
+      "fin": 1.76
+    },
+    {
+      "texto": "especial,",
+      "inicio": 1.831,
+      "fin": 2.48
+    },
+    {
+      "texto": "solo",
+      "inicio": 2.608,
+      "fin": 3.12
+    },
+    {
+      "texto": "valores.",
+      "inicio": 3.19,
+      "fin": 3.76
+    },
+    {
+      "texto": "Esta",
+      "inicio": 3.936,
+      "fin": 4.64
+    },
+    {
+      "texto": "vez",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "la",
+      "inicio": 4.827,
+      "fin": 4.88
+    },
+    {
+      "texto": "regla",
+      "inicio": 4.94,
+      "fin": 5.28
+    },
+    {
+      "texto": "se",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "quedó",
+      "inicio": 5.472,
+      "fin": 5.64
+    },
+    {
+      "texto": "en",
+      "inicio": 5.653,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "celda.",
+      "inicio": 5.84,
+      "fin": 6.48
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.592,
+      "fin": 7.04
+    },
+    {
+      "texto": "el",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "dato",
+      "inicio": 7.168,
+      "fin": 7.36
+    },
+    {
+      "texto": "inválido",
+      "inicio": 7.42,
+      "fin": 8.0
+    },
+    {
+      "texto": "entró",
+      "inicio": 8.048,
+      "fin": 8.32
+    },
+    {
+      "texto": "igual,",
+      "inicio": 8.373,
+      "fin": 8.88
+    },
+    {
+      "texto": "sin",
+      "inicio": 8.94,
+      "fin": 9.12
+    },
+    {
+      "texto": "aviso.",
+      "inicio": 9.173,
+      "fin": 9.84
+    },
+    {
+      "texto": "La",
+      "inicio": 10.053,
+      "fin": 10.48
+    },
+    {
+      "texto": "celda",
+      "inicio": 10.52,
+      "fin": 10.8
+    },
+    {
+      "texto": "tiene",
+      "inicio": 10.827,
+      "fin": 10.96
+    },
+    {
+      "texto": "una",
+      "inicio": 11.0,
+      "fin": 11.12
+    },
+    {
+      "texto": "regla",
+      "inicio": 11.18,
+      "fin": 11.52
+    },
+    {
+      "texto": "que",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "dice",
+      "inicio": 11.76,
+      "fin": 12.08
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 12.187,
+      "fin": 12.8
+    },
+    {
+      "texto": "Sur",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "texto": "o",
+      "inicio": 13.16,
+      "fin": 13.2
+    },
+    {
+      "texto": "Centro,",
+      "inicio": 13.28,
+      "fin": 14.24
+    },
+    {
+      "texto": "y",
+      "inicio": 14.28,
+      "fin": 14.32
+    },
+    {
+      "texto": "adentro",
+      "inicio": 14.373,
+      "fin": 14.8
+    },
+    {
+      "texto": "dice",
+      "inicio": 14.88,
+      "fin": 15.2
+    },
+    {
+      "texto": "Nortee.",
+      "inicio": 15.44,
+      "fin": 16.64
+    },
+    {
+      "texto": "La",
+      "inicio": 16.907,
+      "fin": 17.44
+    },
+    {
+      "texto": "validación",
+      "inicio": 17.48,
+      "fin": 18.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.16,
+      "fin": 18.48
+    },
+    {
+      "texto": "revisa",
+      "inicio": 18.533,
+      "fin": 18.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.933,
+      "fin": 19.04
+    },
+    {
+      "texto": "que",
+      "inicio": 19.06,
+      "fin": 19.12
+    },
+    {
+      "texto": "se",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "escribe",
+      "inicio": 19.253,
+      "fin": 19.6
+    },
+    {
+      "texto": "con",
+      "inicio": 19.64,
+      "fin": 19.76
+    },
+    {
+      "texto": "el",
+      "inicio": 19.787,
+      "fin": 19.84
+    },
+    {
+      "texto": "teclado,",
+      "inicio": 19.893,
+      "fin": 20.8
+    },
+    {
+      "texto": "no",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "que",
+      "inicio": 21.08,
+      "fin": 21.2
+    },
+    {
+      "texto": "se",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "pega.",
+      "inicio": 21.4,
+      "fin": 21.92
+    }
+  ]
+}

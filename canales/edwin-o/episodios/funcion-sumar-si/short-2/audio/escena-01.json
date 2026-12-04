@@ -1,0 +1,75 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Tu fórmula está bien en la primera fila… y mal en la tercera.",
+  "texto_tts": "[curious] Tu fórmula está bien en la primera fila… y mal en la tercera.",
+  "modelo": "eleven_v3",
+  "duracion": 4.96,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.133,
+      "fin": 0.16
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 0.2,
+      "fin": 0.72
+    },
+    {
+      "texto": "está",
+      "inicio": 0.816,
+      "fin": 1.2
+    },
+    {
+      "texto": "bien",
+      "inicio": 1.264,
+      "fin": 1.52
+    },
+    {
+      "texto": "en",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "la",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "primera",
+      "inicio": 1.89,
+      "fin": 2.24
+    },
+    {
+      "texto": "fila…",
+      "inicio": 2.336,
+      "fin": 3.08
+    },
+    {
+      "texto": "y",
+      "inicio": 3.26,
+      "fin": 3.44
+    },
+    {
+      "texto": "mal",
+      "inicio": 3.52,
+      "fin": 3.76
+    },
+    {
+      "texto": "en",
+      "inicio": 3.92,
+      "fin": 4.24
+    },
+    {
+      "texto": "la",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "tercera.",
+      "inicio": 4.38,
+      "fin": 4.96
+    }
+  ]
+}

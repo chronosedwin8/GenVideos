@@ -1,0 +1,370 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: el clima con dos decimales",
+  "texto": "Tercer ejemplo, con los datos de Copernicus. Escribo los tres años y aplico promedio. El resultado es uno coma cincuenta y uno, seis, seis, seis… con muchos decimales. Para presentarlo bonito, lo envuelvo en redondear, con un dos para dejar dos decimales: uno coma cincuenta y dos. Más de un grado y medio. Ojo: redondear cambia el valor de verdad, mientras que los botones de quitar decimales solo cambian cómo se ve.",
+  "texto_tts": "Tercer ejemplo, con los datos de Copernicus. Escribo los tres años y aplico promedio. El resultado es uno coma cincuenta y uno, seis, seis, seis… con muchos decimales. Para presentarlo bonito, lo envuelvo en redondear, con un dos para dejar dos decimales: uno coma cincuenta y dos. Más de un grado y medio. Ojo: redondear cambia el valor de verdad, mientras que los botones de quitar decimales solo cambian cómo se ve.",
+  "modelo": "eleven_v3",
+  "duracion": 33.28,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.31,
+      "fin": 1.04
+    },
+    {
+      "texto": "con",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "los",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "datos",
+      "inicio": 1.333,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "Copernicus.",
+      "inicio": 1.74,
+      "fin": 2.64
+    },
+    {
+      "texto": "Escribo",
+      "inicio": 2.773,
+      "fin": 3.36
+    },
+    {
+      "texto": "los",
+      "inicio": 3.44,
+      "fin": 3.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.744,
+      "fin": 4.0
+    },
+    {
+      "texto": "años",
+      "inicio": 4.096,
+      "fin": 4.48
+    },
+    {
+      "texto": "y",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "aplico",
+      "inicio": 4.787,
+      "fin": 5.121
+    },
+    {
+      "texto": "promedio.",
+      "inicio": 5.184,
+      "fin": 5.84
+    },
+    {
+      "texto": "El",
+      "inicio": 6.107,
+      "fin": 6.64
+    },
+    {
+      "texto": "resultado",
+      "inicio": 6.704,
+      "fin": 7.28
+    },
+    {
+      "texto": "es",
+      "inicio": 7.36,
+      "fin": 7.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.62,
+      "fin": 7.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 8.0,
+      "fin": 8.32
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 8.4,
+      "fin": 8.88
+    },
+    {
+      "texto": "y",
+      "inicio": 8.96,
+      "fin": 9.04
+    },
+    {
+      "texto": "uno,",
+      "inicio": 9.1,
+      "fin": 9.6
+    },
+    {
+      "texto": "seis,",
+      "inicio": 9.696,
+      "fin": 10.32
+    },
+    {
+      "texto": "seis,",
+      "inicio": 10.368,
+      "fin": 10.88
+    },
+    {
+      "texto": "seis…",
+      "inicio": 10.928,
+      "fin": 11.36
+    },
+    {
+      "texto": "con",
+      "inicio": 11.54,
+      "fin": 12.08
+    },
+    {
+      "texto": "muchos",
+      "inicio": 12.126,
+      "fin": 12.4
+    },
+    {
+      "texto": "decimales.",
+      "inicio": 12.44,
+      "fin": 13.2
+    },
+    {
+      "texto": "Para",
+      "inicio": 13.392,
+      "fin": 14.16
+    },
+    {
+      "texto": "presentarlo",
+      "inicio": 14.2,
+      "fin": 14.72
+    },
+    {
+      "texto": "bonito,",
+      "inicio": 14.76,
+      "fin": 15.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "envuelvo",
+      "inicio": 15.56,
+      "fin": 15.84
+    },
+    {
+      "texto": "en",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "redondear,",
+      "inicio": 15.98,
+      "fin": 17.04
+    },
+    {
+      "texto": "con",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "un",
+      "inicio": 17.253,
+      "fin": 17.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.46,
+      "fin": 17.76
+    },
+    {
+      "texto": "para",
+      "inicio": 17.824,
+      "fin": 18.08
+    },
+    {
+      "texto": "dejar",
+      "inicio": 18.147,
+      "fin": 18.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 18.56,
+      "fin": 18.8
+    },
+    {
+      "texto": "decimales:",
+      "inicio": 18.84,
+      "fin": 20.16
+    },
+    {
+      "texto": "uno",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 20.88,
+      "fin": 21.52
+    },
+    {
+      "texto": "y",
+      "inicio": 21.6,
+      "fin": 21.68
+    },
+    {
+      "texto": "dos.",
+      "inicio": 21.8,
+      "fin": 22.72
+    },
+    {
+      "texto": "Más",
+      "inicio": 22.86,
+      "fin": 23.28
+    },
+    {
+      "texto": "de",
+      "inicio": 23.307,
+      "fin": 23.36
+    },
+    {
+      "texto": "un",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "grado",
+      "inicio": 23.48,
+      "fin": 23.68
+    },
+    {
+      "texto": "y",
+      "inicio": 23.72,
+      "fin": 23.76
+    },
+    {
+      "texto": "medio.",
+      "inicio": 23.84,
+      "fin": 24.32
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 25.04,
+      "fin": 26.08
+    },
+    {
+      "texto": "redondear",
+      "inicio": 26.22,
+      "fin": 27.12
+    },
+    {
+      "texto": "cambia",
+      "inicio": 27.2,
+      "fin": 27.6
+    },
+    {
+      "texto": "el",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "valor",
+      "inicio": 27.733,
+      "fin": 28.0
+    },
+    {
+      "texto": "de",
+      "inicio": 28.027,
+      "fin": 28.08
+    },
+    {
+      "texto": "verdad,",
+      "inicio": 28.149,
+      "fin": 29.2
+    },
+    {
+      "texto": "mientras",
+      "inicio": 29.236,
+      "fin": 29.52
+    },
+    {
+      "texto": "que",
+      "inicio": 29.54,
+      "fin": 29.6
+    },
+    {
+      "texto": "los",
+      "inicio": 29.64,
+      "fin": 29.76
+    },
+    {
+      "texto": "botones",
+      "inicio": 29.82,
+      "fin": 30.24
+    },
+    {
+      "texto": "de",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "quitar",
+      "inicio": 30.373,
+      "fin": 30.72
+    },
+    {
+      "texto": "decimales",
+      "inicio": 30.78,
+      "fin": 31.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 31.536,
+      "fin": 31.92
+    },
+    {
+      "texto": "cambian",
+      "inicio": 31.984,
+      "fin": 32.4
+    },
+    {
+      "texto": "cómo",
+      "inicio": 32.496,
+      "fin": 32.88
+    },
+    {
+      "texto": "se",
+      "inicio": 32.933,
+      "fin": 33.04
+    },
+    {
+      "texto": "ve.",
+      "inicio": 33.093,
+      "fin": 33.28
+    }
+  ]
+}

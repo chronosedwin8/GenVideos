@@ -1,0 +1,98 @@
+{
+ "titulo": "¿La IA convierte a cualquiera en analista de datos? La puse a prueba",
+ "titulos_alternativos": [
+  "ChatGPT vs la paradoja de Simpson",
+  "La IA eligió al médico equivocado: prueba real de análisis de datos"
+ ],
+ "intro": "Puse a prueba a ChatGPT (plan gratuito) con dos trampas clásicas del análisis de datos: la paradoja de Simpson y la variable oculta. Con los datos separados, acertó en las dos. Pero cuando le di solo los totales, como los traería alguien sin formación en análisis, recomendó darle el bono al médico equivocado. Te dejo las 4 preguntas que hace un analista de verdad.",
+ "aprenderas": [
+  "La paradoja de Simpson (caso Berkeley 1973)",
+  "Correlación no es causalidad",
+  "Por qué los totales pueden engañar",
+  "Las 4 preguntas del analista",
+  "Cómo pedirle a la IA que muestre sus dudas"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "El caso real: Berkeley, 1973",
+  "05": "Lo que había detrás",
+  "06": "El escenario",
+  "07": "Trampa A: chat contra teléfono",
+  "08": "La trampa",
+  "09": "ChatGPT contra la trampa A",
+  "10": "Trampa B: la publicidad",
+  "11": "Lo que había detrás",
+  "12": "El giro: la prueba del principiante",
+  "13": "Los dos médicos",
+  "14": "La advertencia que nadie lee",
+  "15": "Los datos completos",
+  "16": "Resultado",
+  "17": "El aporte de Edwin",
+  "18": "Veredicto",
+  "19": "Cómo usar la IA como un analista",
+  "20": "Debate",
+  "22": "Cierre"
+ },
+ "fuentes": [
+  "Bickel, Hammel y O'Connell (1975), «Sex Bias in Graduate Admissions: Data from Berkeley», Science 187:398-404",
+  "Prueba propia del 28 nov 2026 en chatgpt.com (plan gratuito); cálculos verificados en Python/numpy"
+ ],
+ "hashtags": [
+  "#AnalisisDeDatos",
+  "#ChatGPT",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "analista de datos ia",
+  "paradoja de simpson",
+  "correlacion no es causalidad",
+  "analisis de datos chatgpt",
+  "data analyst ia",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-16 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "La IA le dio el bono al médico equivocado #shorts",
+   "descripcion": "Con solo totales eligió mal; con los datos completos, cambió. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "analista de datos ia",
+    "paradoja de simpson",
+    "correlacion no es causalidad",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-17 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "El chat resuelve más… ¿cerramos el teléfono? #shorts",
+   "descripcion": "La paradoja de Simpson en 40 segundos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "analista de datos ia",
+    "paradoja de simpson",
+    "correlacion no es causalidad",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-20 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

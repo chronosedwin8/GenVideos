@@ -1,0 +1,247 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una lista de clientes con el nombre completo en una columna y el correo en otra. Y el pedido: Necesito el nombre de pila de cada cliente para personalizar un correo, y el usuario de cada correo para el sistema nuevo.",
+  "texto_tts": "El escenario: una lista de clientes con el nombre completo en una columna y el correo en otra. Y el pedido: {jefe}Necesito el nombre de pila de cada cliente para personalizar un correo, y el usuario de cada correo para el sistema nuevo.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 18.81,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.14,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 0.98,
+      "fin": 1.52
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.573,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "clientes",
+      "inicio": 2.089,
+      "fin": 2.8
+    },
+    {
+      "texto": "con",
+      "inicio": 2.88,
+      "fin": 3.12
+    },
+    {
+      "texto": "el",
+      "inicio": 3.147,
+      "fin": 3.2
+    },
+    {
+      "texto": "nombre",
+      "inicio": 3.257,
+      "fin": 3.6
+    },
+    {
+      "texto": "completo",
+      "inicio": 3.671,
+      "fin": 4.24
+    },
+    {
+      "texto": "en",
+      "inicio": 4.32,
+      "fin": 4.48
+    },
+    {
+      "texto": "una",
+      "inicio": 4.52,
+      "fin": 4.64
+    },
+    {
+      "texto": "columna",
+      "inicio": 4.71,
+      "fin": 5.2
+    },
+    {
+      "texto": "y",
+      "inicio": 5.36,
+      "fin": 5.52
+    },
+    {
+      "texto": "el",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "correo",
+      "inicio": 5.691,
+      "fin": 6.24
+    },
+    {
+      "texto": "en",
+      "inicio": 6.32,
+      "fin": 6.48
+    },
+    {
+      "texto": "otra.",
+      "inicio": 6.544,
+      "fin": 7.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 7.8,
+      "fin": 7.84
+    },
+    {
+      "texto": "el",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "pedido:",
+      "inicio": 8.0,
+      "fin": 8.56
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 8.81,
+      "fin": 9.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 9.317,
+      "fin": 9.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "nombre",
+      "inicio": 9.404,
+      "fin": 9.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 9.637,
+      "fin": 9.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "pila",
+      "inicio": 9.77,
+      "fin": 10.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.143,
+      "fin": 10.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.314,
+      "fin": 10.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cliente",
+      "inicio": 10.63,
+      "fin": 11.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 11.098,
+      "fin": 11.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "personalizar",
+      "inicio": 11.334,
+      "fin": 11.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "un",
+      "inicio": 12.01,
+      "fin": 12.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "correo,",
+      "inicio": 12.239,
+      "fin": 13.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 13.17,
+      "fin": 13.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 13.237,
+      "fin": 13.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "usuario",
+      "inicio": 13.34,
+      "fin": 13.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 13.717,
+      "fin": 13.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cada",
+      "inicio": 13.818,
+      "fin": 14.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "correo",
+      "inicio": 14.067,
+      "fin": 14.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 14.458,
+      "fin": 14.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 14.677,
+      "fin": 14.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "sistema",
+      "inicio": 14.77,
+      "fin": 15.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "nuevo.",
+      "inicio": 15.117,
+      "fin": 18.81,
+      "voz": "jefe"
+    }
+  ]
+}

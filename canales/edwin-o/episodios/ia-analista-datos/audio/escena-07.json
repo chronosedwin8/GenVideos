@@ -1,0 +1,267 @@
+{
+  "num": "07",
+  "titulo": "Trampa A: chat contra teléfono",
+  "texto": "Trampa A. Una empresa atiende clientes por chat y por teléfono. El chat resuelve el ochenta y dos por ciento de los casos, y el teléfono solo el sesenta y siete. Y la junta directiva ya decidió: El chat resuelve más casos. Cerremos la línea telefónica y ahorremos dinero.",
+  "texto_tts": "Trampa A. Una empresa atiende clientes por chat y por teléfono. El chat resuelve el ochenta y dos por ciento de los casos, y el teléfono solo el sesenta y siete. Y la junta directiva ya decidió: {jefe}El chat resuelve más casos. Cerremos la línea telefónica y ahorremos dinero.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 18.97,
+  "palabras": [
+    {
+      "texto": "Trampa",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "A.",
+      "inicio": 0.44,
+      "fin": 0.64
+    },
+    {
+      "texto": "Una",
+      "inicio": 0.86,
+      "fin": 1.52
+    },
+    {
+      "texto": "empresa",
+      "inicio": 1.59,
+      "fin": 2.08
+    },
+    {
+      "texto": "atiende",
+      "inicio": 2.187,
+      "fin": 2.64
+    },
+    {
+      "texto": "clientes",
+      "inicio": 2.702,
+      "fin": 3.2
+    },
+    {
+      "texto": "por",
+      "inicio": 3.26,
+      "fin": 3.44
+    },
+    {
+      "texto": "chat",
+      "inicio": 3.52,
+      "fin": 3.84
+    },
+    {
+      "texto": "y",
+      "inicio": 3.96,
+      "fin": 4.08
+    },
+    {
+      "texto": "por",
+      "inicio": 4.14,
+      "fin": 4.32
+    },
+    {
+      "texto": "teléfono.",
+      "inicio": 4.36,
+      "fin": 5.6
+    },
+    {
+      "texto": "El",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "chat",
+      "inicio": 5.76,
+      "fin": 6.08
+    },
+    {
+      "texto": "resuelve",
+      "inicio": 6.18,
+      "fin": 6.72
+    },
+    {
+      "texto": "el",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 6.84,
+      "fin": 7.2
+    },
+    {
+      "texto": "y",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.38,
+      "fin": 7.44
+    },
+    {
+      "texto": "por",
+      "inicio": 7.5,
+      "fin": 7.68
+    },
+    {
+      "texto": "ciento",
+      "inicio": 7.72,
+      "fin": 8.0
+    },
+    {
+      "texto": "de",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "los",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "casos,",
+      "inicio": 8.333,
+      "fin": 9.28
+    },
+    {
+      "texto": "y",
+      "inicio": 9.32,
+      "fin": 9.36
+    },
+    {
+      "texto": "el",
+      "inicio": 9.387,
+      "fin": 9.44
+    },
+    {
+      "texto": "teléfono",
+      "inicio": 9.48,
+      "fin": 10.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "texto": "el",
+      "inicio": 10.507,
+      "fin": 10.56
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 10.62,
+      "fin": 11.04
+    },
+    {
+      "texto": "y",
+      "inicio": 11.08,
+      "fin": 11.12
+    },
+    {
+      "texto": "siete.",
+      "inicio": 11.16,
+      "fin": 12.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.28,
+      "fin": 12.32
+    },
+    {
+      "texto": "la",
+      "inicio": 12.347,
+      "fin": 12.4
+    },
+    {
+      "texto": "junta",
+      "inicio": 12.46,
+      "fin": 12.72
+    },
+    {
+      "texto": "directiva",
+      "inicio": 12.777,
+      "fin": 13.36
+    },
+    {
+      "texto": "ya",
+      "inicio": 13.467,
+      "fin": 13.68
+    },
+    {
+      "texto": "decidió:",
+      "inicio": 13.74,
+      "fin": 14.4
+    },
+    {
+      "texto": "El",
+      "inicio": 14.65,
+      "fin": 14.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "chat",
+      "inicio": 14.794,
+      "fin": 15.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "resuelve",
+      "inicio": 15.13,
+      "fin": 15.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "más",
+      "inicio": 15.57,
+      "fin": 15.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "casos.",
+      "inicio": 15.757,
+      "fin": 16.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Cerremos",
+      "inicio": 16.37,
+      "fin": 17.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 17.157,
+      "fin": 17.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "línea",
+      "inicio": 17.25,
+      "fin": 17.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "telefónica",
+      "inicio": 17.498,
+      "fin": 18.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 18.17,
+      "fin": 18.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ahorremos",
+      "inicio": 18.29,
+      "fin": 18.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "dinero.",
+      "inicio": 18.627,
+      "fin": 18.97,
+      "voz": "jefe"
+    }
+  ]
+}

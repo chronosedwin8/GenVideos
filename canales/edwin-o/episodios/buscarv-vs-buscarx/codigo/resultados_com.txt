@@ -1,0 +1,13 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+BUSCARV(F1;A:C;3;FALSO) = 450 · BUSCARX(F1;A:A;C:C) = 450
+BUSCARV sin el 4.º argumento (aproximada, lista sin ordenar) = 1
+Tras insertar una columna B · BUSCARV ahora = =VLOOKUP(G1,A:D,3,FALSE) → Motor · BUSCARX ahora = =XLOOKUP(G1,A:A,D:D) → 450
+Buscar el código de «Batería» (hacia la izquierda) · BUSCARX("Batería";C:C;A:A) = P-310 · BUSCARV no puede (la columna de búsqueda debe ser la primera)
+Código que no existe · BUSCARV = #N/D · BUSCARX con «No existe» = No existe
+<string>:12: SyntaxWarning: "\d" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\d"? A raw string is also an option.
+regex P-3xx: 80
+comodín *ate*: 80
+BUSCARV con comodín: 80
+versión: 16.0 20625.0
+Varias columnas: Motor 450 True
+Primero (de arriba): 430 · último (de abajo hacia arriba): 450

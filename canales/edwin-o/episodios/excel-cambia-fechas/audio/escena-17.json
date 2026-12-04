@@ -1,0 +1,395 @@
+{
+  "num": "17",
+  "titulo": "¿Y lo que ya se dañó?",
+  "texto": "¿Y si el daño ya está hecho? Hay arreglos, también probados. Si los códigos tenían cinco dígitos, la función texto con cinco ceros les devuelve los ceros. Si una fecha quedó con el día y el mes al revés, la armas otra vez con la función fecha, intercambiando día y mes. Y las que quedaron como texto, las separas con derecha, izquierda y extrae. Lo único que no tiene arreglo es el dígito dieciséis: ese se perdió.",
+  "texto_tts": "¿Y si el daño ya está hecho? Hay arreglos, también probados. Si los códigos tenían cinco dígitos, la función texto con cinco ceros les devuelve los ceros. Si una fecha quedó con el día y el mes al revés, la armas otra vez con la función fecha, intercambiando día y mes. Y las que quedaron como texto, las separas con derecha, izquierda y extrae. Lo único que no tiene arreglo es el dígito dieciséis: ese se perdió.",
+  "modelo": "eleven_v3",
+  "duracion": 34.08,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "si",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "el",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "daño",
+      "inicio": 0.373,
+      "fin": 0.64
+    },
+    {
+      "texto": "ya",
+      "inicio": 0.693,
+      "fin": 0.8
+    },
+    {
+      "texto": "está",
+      "inicio": 0.848,
+      "fin": 1.04
+    },
+    {
+      "texto": "hecho?",
+      "inicio": 1.107,
+      "fin": 1.52
+    },
+    {
+      "texto": "Hay",
+      "inicio": 1.82,
+      "fin": 2.72
+    },
+    {
+      "texto": "arreglos,",
+      "inicio": 2.773,
+      "fin": 3.52
+    },
+    {
+      "texto": "también",
+      "inicio": 3.6,
+      "fin": 4.16
+    },
+    {
+      "texto": "probados.",
+      "inicio": 4.192,
+      "fin": 4.96
+    },
+    {
+      "texto": "Si",
+      "inicio": 5.227,
+      "fin": 5.76
+    },
+    {
+      "texto": "los",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "códigos",
+      "inicio": 6.0,
+      "fin": 6.4
+    },
+    {
+      "texto": "tenían",
+      "inicio": 6.44,
+      "fin": 6.8
+    },
+    {
+      "texto": "cinco",
+      "inicio": 6.853,
+      "fin": 7.12
+    },
+    {
+      "texto": "dígitos,",
+      "inicio": 7.2,
+      "fin": 7.92
+    },
+    {
+      "texto": "la",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "función",
+      "inicio": 8.46,
+      "fin": 8.88
+    },
+    {
+      "texto": "texto",
+      "inicio": 8.973,
+      "fin": 9.44
+    },
+    {
+      "texto": "con",
+      "inicio": 9.5,
+      "fin": 9.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.733,
+      "fin": 10.0
+    },
+    {
+      "texto": "ceros",
+      "inicio": 10.08,
+      "fin": 10.64
+    },
+    {
+      "texto": "les",
+      "inicio": 10.76,
+      "fin": 11.12
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 11.173,
+      "fin": 11.6
+    },
+    {
+      "texto": "los",
+      "inicio": 11.64,
+      "fin": 11.76
+    },
+    {
+      "texto": "ceros.",
+      "inicio": 11.84,
+      "fin": 12.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 12.693,
+      "fin": 13.28
+    },
+    {
+      "texto": "una",
+      "inicio": 13.32,
+      "fin": 13.44
+    },
+    {
+      "texto": "fecha",
+      "inicio": 13.507,
+      "fin": 13.84
+    },
+    {
+      "texto": "quedó",
+      "inicio": 13.888,
+      "fin": 14.16
+    },
+    {
+      "texto": "con",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "el",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "día",
+      "inicio": 14.54,
+      "fin": 14.72
+    },
+    {
+      "texto": "y",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "texto": "el",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "mes",
+      "inicio": 15.02,
+      "fin": 15.2
+    },
+    {
+      "texto": "al",
+      "inicio": 15.253,
+      "fin": 15.36
+    },
+    {
+      "texto": "revés,",
+      "inicio": 15.42,
+      "fin": 16.4
+    },
+    {
+      "texto": "la",
+      "inicio": 16.453,
+      "fin": 16.56
+    },
+    {
+      "texto": "armas",
+      "inicio": 16.62,
+      "fin": 17.04
+    },
+    {
+      "texto": "otra",
+      "inicio": 17.088,
+      "fin": 17.28
+    },
+    {
+      "texto": "vez",
+      "inicio": 17.32,
+      "fin": 17.44
+    },
+    {
+      "texto": "con",
+      "inicio": 17.48,
+      "fin": 17.6
+    },
+    {
+      "texto": "la",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "función",
+      "inicio": 17.75,
+      "fin": 18.24
+    },
+    {
+      "texto": "fecha,",
+      "inicio": 18.32,
+      "fin": 19.2
+    },
+    {
+      "texto": "intercambiando",
+      "inicio": 19.267,
+      "fin": 20.24
+    },
+    {
+      "texto": "día",
+      "inicio": 20.38,
+      "fin": 20.8
+    },
+    {
+      "texto": "y",
+      "inicio": 20.84,
+      "fin": 20.88
+    },
+    {
+      "texto": "mes.",
+      "inicio": 20.98,
+      "fin": 21.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.84,
+      "fin": 22.24
+    },
+    {
+      "texto": "las",
+      "inicio": 22.28,
+      "fin": 22.4
+    },
+    {
+      "texto": "que",
+      "inicio": 22.42,
+      "fin": 22.48
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 22.528,
+      "fin": 22.96
+    },
+    {
+      "texto": "como",
+      "inicio": 23.008,
+      "fin": 23.2
+    },
+    {
+      "texto": "texto,",
+      "inicio": 23.293,
+      "fin": 24.24
+    },
+    {
+      "texto": "las",
+      "inicio": 24.28,
+      "fin": 24.4
+    },
+    {
+      "texto": "separas",
+      "inicio": 24.467,
+      "fin": 24.96
+    },
+    {
+      "texto": "con",
+      "inicio": 25.02,
+      "fin": 25.2
+    },
+    {
+      "texto": "derecha,",
+      "inicio": 25.264,
+      "fin": 26.0
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 26.08,
+      "fin": 26.72
+    },
+    {
+      "texto": "y",
+      "inicio": 26.84,
+      "fin": 26.96
+    },
+    {
+      "texto": "extrae.",
+      "inicio": 27.04,
+      "fin": 28.32
+    },
+    {
+      "texto": "Lo",
+      "inicio": 28.56,
+      "fin": 29.04
+    },
+    {
+      "texto": "único",
+      "inicio": 29.093,
+      "fin": 29.36
+    },
+    {
+      "texto": "que",
+      "inicio": 29.38,
+      "fin": 29.44
+    },
+    {
+      "texto": "no",
+      "inicio": 29.493,
+      "fin": 29.6
+    },
+    {
+      "texto": "tiene",
+      "inicio": 29.64,
+      "fin": 29.84
+    },
+    {
+      "texto": "arreglo",
+      "inicio": 29.9,
+      "fin": 30.32
+    },
+    {
+      "texto": "es",
+      "inicio": 30.453,
+      "fin": 30.72
+    },
+    {
+      "texto": "el",
+      "inicio": 30.773,
+      "fin": 30.88
+    },
+    {
+      "texto": "dígito",
+      "inicio": 30.92,
+      "fin": 31.36
+    },
+    {
+      "texto": "dieciséis:",
+      "inicio": 31.42,
+      "fin": 33.12
+    },
+    {
+      "texto": "ese",
+      "inicio": 33.18,
+      "fin": 33.36
+    },
+    {
+      "texto": "se",
+      "inicio": 33.413,
+      "fin": 33.52
+    },
+    {
+      "texto": "perdió.",
+      "inicio": 33.58,
+      "fin": 34.08
+    }
+  ]
+}

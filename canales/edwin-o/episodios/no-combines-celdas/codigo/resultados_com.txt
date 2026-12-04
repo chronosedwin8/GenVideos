@@ -1,0 +1,14 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+Antes de combinar · SUMAR.SI Norte = 900
+Combinadas (A2:A4 Norte, A5:A7 Sur) · SUMAR.SI Norte = 300 (real 900)
+Valor de A3 (dentro de la combinada): None
+Ordenar por Ventas: ERROR → Para ello, es necesario que todas las celdas combinadas tengan el mismo tamaño.
+Filtro Zona = Norte → filas visibles: [2] ['Ana']
+Descombinado + relleno · SUMAR.SI Norte = 900
+Centrar en la selección: H1 sigue siendo una celda propia (MergeCells = False )
+CONTAR.SI Norte: 1 (real 3)
+Tabla dinámica: [('Norte', '300'), ('Sur', '500'), ('(en blanco)', '1150'), ('Total general', '1950')]
+Buscar con formato 'Combinar celdas' encuentra: $D$1
+Pegar en parte de la combinada: ERROR → No puede pegar esto aquí porque el área de Copiar y el área de pegado no tienen el mismo tamaño.
+
+Seleccione solo una celda en el área de pegado o un área que tenga el mismo tamaño e intente pegar de nuevo.

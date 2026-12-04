@@ -1,0 +1,255 @@
+{
+  "num": "15",
+  "titulo": "Y para las filas: repetir el dato",
+  "texto": "¿Y para las zonas, que van en filas? La regla es escribir la zona en cada fila. Norte, Norte, Norte. Se ve repetido, sí, pero es lo correcto. Si te molesta visualmente, puedes usar una tabla dinámica para el informe impreso, que agrupa las zonas sin romper los datos.",
+  "texto_tts": "¿Y para las zonas, que van en filas? La regla es escribir la zona en cada fila. Norte, Norte, Norte. Se ve repetido, sí, pero es lo correcto. Si te molesta visualmente, puedes usar una tabla dinámica para el informe impreso, que agrupa las zonas sin romper los datos.",
+  "modelo": "eleven_v3",
+  "duracion": 21.36,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "para",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "las",
+      "inicio": 0.36,
+      "fin": 0.48
+    },
+    {
+      "texto": "zonas,",
+      "inicio": 0.56,
+      "fin": 1.44
+    },
+    {
+      "texto": "que",
+      "inicio": 1.54,
+      "fin": 1.84
+    },
+    {
+      "texto": "van",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "en",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "filas?",
+      "inicio": 2.22,
+      "fin": 2.8
+    },
+    {
+      "texto": "La",
+      "inicio": 3.067,
+      "fin": 3.6
+    },
+    {
+      "texto": "regla",
+      "inicio": 3.68,
+      "fin": 4.0
+    },
+    {
+      "texto": "es",
+      "inicio": 4.053,
+      "fin": 4.16
+    },
+    {
+      "texto": "escribir",
+      "inicio": 4.2,
+      "fin": 4.64
+    },
+    {
+      "texto": "la",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "zona",
+      "inicio": 4.8,
+      "fin": 5.12
+    },
+    {
+      "texto": "en",
+      "inicio": 5.227,
+      "fin": 5.44
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.52,
+      "fin": 5.84
+    },
+    {
+      "texto": "fila.",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 6.547,
+      "fin": 8.16
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 8.24,
+      "fin": 9.08
+    },
+    {
+      "texto": "Norte.",
+      "inicio": 9.153,
+      "fin": 9.6
+    },
+    {
+      "texto": "Se",
+      "inicio": 9.84,
+      "fin": 10.32
+    },
+    {
+      "texto": "ve",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "repetido,",
+      "inicio": 10.547,
+      "fin": 11.28
+    },
+    {
+      "texto": "sí,",
+      "inicio": 11.36,
+      "fin": 11.6
+    },
+    {
+      "texto": "pero",
+      "inicio": 11.712,
+      "fin": 12.16
+    },
+    {
+      "texto": "es",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.293,
+      "fin": 12.4
+    },
+    {
+      "texto": "correcto.",
+      "inicio": 12.46,
+      "fin": 13.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 13.253,
+      "fin": 13.68
+    },
+    {
+      "texto": "te",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "molesta",
+      "inicio": 13.824,
+      "fin": 14.24
+    },
+    {
+      "texto": "visualmente,",
+      "inicio": 14.297,
+      "fin": 15.44
+    },
+    {
+      "texto": "puedes",
+      "inicio": 15.474,
+      "fin": 15.68
+    },
+    {
+      "texto": "usar",
+      "inicio": 15.744,
+      "fin": 16.0
+    },
+    {
+      "texto": "una",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "tabla",
+      "inicio": 16.213,
+      "fin": 16.48
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 16.54,
+      "fin": 17.04
+    },
+    {
+      "texto": "para",
+      "inicio": 17.088,
+      "fin": 17.28
+    },
+    {
+      "texto": "el",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "informe",
+      "inicio": 17.417,
+      "fin": 17.92
+    },
+    {
+      "texto": "impreso,",
+      "inicio": 17.96,
+      "fin": 18.48
+    },
+    {
+      "texto": "que",
+      "inicio": 18.58,
+      "fin": 18.88
+    },
+    {
+      "texto": "agrupa",
+      "inicio": 18.94,
+      "fin": 19.36
+    },
+    {
+      "texto": "las",
+      "inicio": 19.38,
+      "fin": 19.44
+    },
+    {
+      "texto": "zonas",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "sin",
+      "inicio": 19.94,
+      "fin": 20.24
+    },
+    {
+      "texto": "romper",
+      "inicio": 20.3,
+      "fin": 20.64
+    },
+    {
+      "texto": "los",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "datos.",
+      "inicio": 20.867,
+      "fin": 21.36
+    }
+  ]
+}

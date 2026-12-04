@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Camino 3: con IA y revisando",
+  "texto": "Camino tres: revisar. Le dije que la fecha de Marta había quedado vacía, y le pedí una columna que avisara cuando algo no se pudiera convertir. Su tercera versión agrega una columna llamada observaciones, y ahora la fila de Marta dice: fecha no convertible. Eso ya es útil, porque el error se ve. Pero ojo con un detalle: en la tabla de resultado esperado que me mostró, la fecha de Marta salía bien, y la de Pedro aparecía como siete de abril, cuando en día, mes y año es el cuatro de julio. Su propia tabla no coincidía con su código.",
+  "texto_tts": "Camino tres: revisar. Le dije que la fecha de Marta había quedado vacía, y le pedí una columna que avisara cuando algo no se pudiera convertir. Su tercera versión agrega una columna llamada observaciones, y ahora la fila de Marta dice: fecha no convertible. Eso ya es útil, porque el error se ve. Pero ojo con un detalle: en la tabla de resultado esperado que me mostró, la fecha de Marta salía bien, y la de Pedro aparecía como siete de abril, cuando en día, mes y año es el cuatro de julio. Su propia tabla no coincidía con su código.",
+  "modelo": "eleven_v3",
+  "duracion": 38.64,
+  "palabras": [
+    {
+      "texto": "Camino",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.464,
+      "fin": 0.96
+    },
+    {
+      "texto": "revisar.",
+      "inicio": 1.053,
+      "fin": 1.76
+    },
+    {
+      "texto": "Le",
+      "inicio": 2.027,
+      "fin": 2.56
+    },
+    {
+      "texto": "dije",
+      "inicio": 2.613,
+      "fin": 2.8
+    },
+    {
+      "texto": "que",
+      "inicio": 2.84,
+      "fin": 2.96
+    },
+    {
+      "texto": "la",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "fecha",
+      "inicio": 3.107,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "Marta",
+      "inicio": 3.584,
+      "fin": 3.92
+    },
+    {
+      "texto": "había",
+      "inicio": 3.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "quedado",
+      "inicio": 4.208,
+      "fin": 4.56
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 4.62,
+      "fin": 5.44
+    },
+    {
+      "texto": "y",
+      "inicio": 5.48,
+      "fin": 5.52
+    },
+    {
+      "texto": "le",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "pedí",
+      "inicio": 5.66,
+      "fin": 5.92
+    },
+    {
+      "texto": "una",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "columna",
+      "inicio": 6.14,
+      "fin": 6.56
+    },
+    {
+      "texto": "que",
+      "inicio": 6.6,
+      "fin": 6.72
+    },
+    {
+      "texto": "avisara",
+      "inicio": 6.768,
+      "fin": 7.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 7.246,
+      "fin": 7.52
+    },
+    {
+      "texto": "algo",
+      "inicio": 7.6,
+      "fin": 7.92
+    },
+    {
+      "texto": "no",
+      "inicio": 8.0,
+      "fin": 8.16
+    },
+    {
+      "texto": "se",
+      "inicio": 8.213,
+      "fin": 8.32
+    },
+    {
+      "texto": "pudiera",
+      "inicio": 8.36,
+      "fin": 8.64
+    },
+    {
+      "texto": "convertir.",
+      "inicio": 8.7,
+      "fin": 9.44
+    },
+    {
+      "texto": "Su",
+      "inicio": 9.787,
+      "fin": 10.48
+    },
+    {
+      "texto": "tercera",
+      "inicio": 10.54,
+      "fin": 10.88
+    },
+    {
+      "texto": "versión",
+      "inicio": 10.96,
+      "fin": 11.52
+    },
+    {
+      "texto": "agrega",
+      "inicio": 11.6,
+      "fin": 11.92
+    },
+    {
+      "texto": "una",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "columna",
+      "inicio": 12.13,
+      "fin": 12.48
+    },
+    {
+      "texto": "llamada",
+      "inicio": 12.528,
+      "fin": 12.96
+    },
+    {
+      "texto": "observaciones,",
+      "inicio": 13.04,
+      "fin": 14.56
+    },
+    {
+      "texto": "y",
+      "inicio": 14.6,
+      "fin": 14.64
+    },
+    {
+      "texto": "ahora",
+      "inicio": 14.693,
+      "fin": 14.96
+    },
+    {
+      "texto": "la",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "fila",
+      "inicio": 15.104,
+      "fin": 15.36
+    },
+    {
+      "texto": "de",
+      "inicio": 15.387,
+      "fin": 15.44
+    },
+    {
+      "texto": "Marta",
+      "inicio": 15.504,
+      "fin": 16.0
+    },
+    {
+      "texto": "dice:",
+      "inicio": 16.048,
+      "fin": 16.4
+    },
+    {
+      "texto": "fecha",
+      "inicio": 16.493,
+      "fin": 16.96
+    },
+    {
+      "texto": "no",
+      "inicio": 17.067,
+      "fin": 17.28
+    },
+    {
+      "texto": "convertible.",
+      "inicio": 17.34,
+      "fin": 18.08
+    },
+    {
+      "texto": "Eso",
+      "inicio": 18.68,
+      "fin": 19.44
+    },
+    {
+      "texto": "ya",
+      "inicio": 19.547,
+      "fin": 19.76
+    },
+    {
+      "texto": "es",
+      "inicio": 19.813,
+      "fin": 19.92
+    },
+    {
+      "texto": "útil,",
+      "inicio": 20.0,
+      "fin": 20.4
+    },
+    {
+      "texto": "porque",
+      "inicio": 20.434,
+      "fin": 20.64
+    },
+    {
+      "texto": "el",
+      "inicio": 20.667,
+      "fin": 20.72
+    },
+    {
+      "texto": "error",
+      "inicio": 20.773,
+      "fin": 21.04
+    },
+    {
+      "texto": "se",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "ve.",
+      "inicio": 21.28,
+      "fin": 21.52
+    },
+    {
+      "texto": "Pero",
+      "inicio": 21.696,
+      "fin": 22.4
+    },
+    {
+      "texto": "ojo",
+      "inicio": 22.44,
+      "fin": 22.64
+    },
+    {
+      "texto": "con",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "un",
+      "inicio": 22.827,
+      "fin": 22.88
+    },
+    {
+      "texto": "detalle:",
+      "inicio": 22.95,
+      "fin": 23.52
+    },
+    {
+      "texto": "en",
+      "inicio": 23.733,
+      "fin": 24.16
+    },
+    {
+      "texto": "la",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "tabla",
+      "inicio": 24.307,
+      "fin": 24.64
+    },
+    {
+      "texto": "de",
+      "inicio": 24.667,
+      "fin": 24.72
+    },
+    {
+      "texto": "resultado",
+      "inicio": 24.776,
+      "fin": 25.28
+    },
+    {
+      "texto": "esperado",
+      "inicio": 25.333,
+      "fin": 25.76
+    },
+    {
+      "texto": "que",
+      "inicio": 25.78,
+      "fin": 25.84
+    },
+    {
+      "texto": "me",
+      "inicio": 25.893,
+      "fin": 26.0
+    },
+    {
+      "texto": "mostró,",
+      "inicio": 26.067,
+      "fin": 26.96
+    },
+    {
+      "texto": "la",
+      "inicio": 27.013,
+      "fin": 27.12
+    },
+    {
+      "texto": "fecha",
+      "inicio": 27.173,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.467,
+      "fin": 27.52
+    },
+    {
+      "texto": "Marta",
+      "inicio": 27.584,
+      "fin": 27.92
+    },
+    {
+      "texto": "salía",
+      "inicio": 27.98,
+      "fin": 28.32
+    },
+    {
+      "texto": "bien,",
+      "inicio": 28.384,
+      "fin": 28.88
+    },
+    {
+      "texto": "y",
+      "inicio": 28.92,
+      "fin": 28.96
+    },
+    {
+      "texto": "la",
+      "inicio": 29.013,
+      "fin": 29.12
+    },
+    {
+      "texto": "de",
+      "inicio": 29.147,
+      "fin": 29.2
+    },
+    {
+      "texto": "Pedro",
+      "inicio": 29.28,
+      "fin": 29.68
+    },
+    {
+      "texto": "aparecía",
+      "inicio": 29.76,
+      "fin": 30.4
+    },
+    {
+      "texto": "como",
+      "inicio": 30.464,
+      "fin": 30.72
+    },
+    {
+      "texto": "siete",
+      "inicio": 30.84,
+      "fin": 31.12
+    },
+    {
+      "texto": "de",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "abril,",
+      "inicio": 31.267,
+      "fin": 32.08
+    },
+    {
+      "texto": "cuando",
+      "inicio": 32.126,
+      "fin": 32.4
+    },
+    {
+      "texto": "en",
+      "inicio": 32.427,
+      "fin": 32.48
+    },
+    {
+      "texto": "día,",
+      "inicio": 32.56,
+      "fin": 32.92
+    },
+    {
+      "texto": "mes",
+      "inicio": 32.95,
+      "fin": 33.04
+    },
+    {
+      "texto": "y",
+      "inicio": 33.08,
+      "fin": 33.12
+    },
+    {
+      "texto": "año",
+      "inicio": 33.22,
+      "fin": 33.52
+    },
+    {
+      "texto": "es",
+      "inicio": 33.6,
+      "fin": 33.76
+    },
+    {
+      "texto": "el",
+      "inicio": 33.813,
+      "fin": 33.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.977,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "julio.",
+      "inicio": 34.56,
+      "fin": 34.96
+    },
+    {
+      "texto": "Su",
+      "inicio": 35.307,
+      "fin": 36.0
+    },
+    {
+      "texto": "propia",
+      "inicio": 36.046,
+      "fin": 36.32
+    },
+    {
+      "texto": "tabla",
+      "inicio": 36.4,
+      "fin": 36.8
+    },
+    {
+      "texto": "no",
+      "inicio": 36.907,
+      "fin": 37.12
+    },
+    {
+      "texto": "coincidía",
+      "inicio": 37.173,
+      "fin": 37.76
+    },
+    {
+      "texto": "con",
+      "inicio": 37.8,
+      "fin": 37.92
+    },
+    {
+      "texto": "su",
+      "inicio": 37.973,
+      "fin": 38.08
+    },
+    {
+      "texto": "código.",
+      "inicio": 38.149,
+      "fin": 38.64
+    }
+  ]
+}

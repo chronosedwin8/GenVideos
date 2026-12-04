@@ -1,0 +1,320 @@
+{
+  "num": "19",
+  "titulo": "Veredicto",
+  "texto": "El veredicto: Power Query no reemplaza a las fórmulas, y las fórmulas no reemplazan a Power Query. Lo que sigue valiendo: revisar totales parciales, no solo el total general, y usar Power Query para lo que se repite. Lo que deberías dejar de hacer: copiar y pegar los meses a mano, y unir tablas por posición sin revisar que las columnas coincidan.",
+  "texto_tts": "El veredicto: Power Query no reemplaza a las fórmulas, y las fórmulas no reemplazan a Power Query. Lo que sigue valiendo: revisar totales parciales, no solo el total general, y usar Power Query para lo que se repite. Lo que deberías dejar de hacer: copiar y pegar los meses a mano, y unir tablas por posición sin revisar que las columnas coincidan.",
+  "modelo": "eleven_v3",
+  "duracion": 24.8,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "veredicto:",
+      "inicio": 0.12,
+      "fin": 1.24
+    },
+    {
+      "texto": "Power",
+      "inicio": 1.313,
+      "fin": 1.68
+    },
+    {
+      "texto": "Query",
+      "inicio": 1.747,
+      "fin": 2.08
+    },
+    {
+      "texto": "no",
+      "inicio": 2.24,
+      "fin": 2.56
+    },
+    {
+      "texto": "reemplaza",
+      "inicio": 2.613,
+      "fin": 3.12
+    },
+    {
+      "texto": "a",
+      "inicio": 3.16,
+      "fin": 3.2
+    },
+    {
+      "texto": "las",
+      "inicio": 3.22,
+      "fin": 3.28
+    },
+    {
+      "texto": "fórmulas,",
+      "inicio": 3.32,
+      "fin": 4.08
+    },
+    {
+      "texto": "y",
+      "inicio": 4.12,
+      "fin": 4.16
+    },
+    {
+      "texto": "las",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 4.36,
+      "fin": 4.88
+    },
+    {
+      "texto": "no",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "reemplazan",
+      "inicio": 5.413,
+      "fin": 6.0
+    },
+    {
+      "texto": "a",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "Power",
+      "inicio": 6.133,
+      "fin": 6.4
+    },
+    {
+      "texto": "Query.",
+      "inicio": 6.467,
+      "fin": 7.04
+    },
+    {
+      "texto": "Lo",
+      "inicio": 7.307,
+      "fin": 7.84
+    },
+    {
+      "texto": "que",
+      "inicio": 7.88,
+      "fin": 8.0
+    },
+    {
+      "texto": "sigue",
+      "inicio": 8.04,
+      "fin": 8.24
+    },
+    {
+      "texto": "valiendo:",
+      "inicio": 8.28,
+      "fin": 8.88
+    },
+    {
+      "texto": "revisar",
+      "inicio": 9.027,
+      "fin": 9.92
+    },
+    {
+      "texto": "totales",
+      "inicio": 9.96,
+      "fin": 10.32
+    },
+    {
+      "texto": "parciales,",
+      "inicio": 10.38,
+      "fin": 11.04
+    },
+    {
+      "texto": "no",
+      "inicio": 11.147,
+      "fin": 11.36
+    },
+    {
+      "texto": "solo",
+      "inicio": 11.408,
+      "fin": 11.6
+    },
+    {
+      "texto": "el",
+      "inicio": 11.627,
+      "fin": 11.68
+    },
+    {
+      "texto": "total",
+      "inicio": 11.733,
+      "fin": 12.0
+    },
+    {
+      "texto": "general,",
+      "inicio": 12.06,
+      "fin": 12.72
+    },
+    {
+      "texto": "y",
+      "inicio": 12.96,
+      "fin": 13.2
+    },
+    {
+      "texto": "usar",
+      "inicio": 13.264,
+      "fin": 13.52
+    },
+    {
+      "texto": "Power",
+      "inicio": 13.573,
+      "fin": 13.84
+    },
+    {
+      "texto": "Query",
+      "inicio": 13.907,
+      "fin": 14.24
+    },
+    {
+      "texto": "para",
+      "inicio": 14.304,
+      "fin": 14.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "que",
+      "inicio": 14.74,
+      "fin": 14.8
+    },
+    {
+      "texto": "se",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "repite.",
+      "inicio": 15.0,
+      "fin": 16.04
+    },
+    {
+      "texto": "Lo",
+      "inicio": 16.24,
+      "fin": 16.64
+    },
+    {
+      "texto": "que",
+      "inicio": 16.68,
+      "fin": 16.8
+    },
+    {
+      "texto": "deberías",
+      "inicio": 16.84,
+      "fin": 17.28
+    },
+    {
+      "texto": "dejar",
+      "inicio": 17.333,
+      "fin": 17.6
+    },
+    {
+      "texto": "de",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "hacer:",
+      "inicio": 17.747,
+      "fin": 18.48
+    },
+    {
+      "texto": "copiar",
+      "inicio": 18.58,
+      "fin": 19.04
+    },
+    {
+      "texto": "y",
+      "inicio": 19.08,
+      "fin": 19.12
+    },
+    {
+      "texto": "pegar",
+      "inicio": 19.16,
+      "fin": 19.44
+    },
+    {
+      "texto": "los",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "meses",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "a",
+      "inicio": 19.96,
+      "fin": 20.0
+    },
+    {
+      "texto": "mano,",
+      "inicio": 20.064,
+      "fin": 20.4
+    },
+    {
+      "texto": "y",
+      "inicio": 20.68,
+      "fin": 20.96
+    },
+    {
+      "texto": "unir",
+      "inicio": 21.013,
+      "fin": 21.28
+    },
+    {
+      "texto": "tablas",
+      "inicio": 21.36,
+      "fin": 21.76
+    },
+    {
+      "texto": "por",
+      "inicio": 21.8,
+      "fin": 21.92
+    },
+    {
+      "texto": "posición",
+      "inicio": 22.0,
+      "fin": 22.64
+    },
+    {
+      "texto": "sin",
+      "inicio": 22.72,
+      "fin": 22.96
+    },
+    {
+      "texto": "revisar",
+      "inicio": 23.013,
+      "fin": 23.44
+    },
+    {
+      "texto": "que",
+      "inicio": 23.48,
+      "fin": 23.6
+    },
+    {
+      "texto": "las",
+      "inicio": 23.62,
+      "fin": 23.68
+    },
+    {
+      "texto": "columnas",
+      "inicio": 23.737,
+      "fin": 24.16
+    },
+    {
+      "texto": "coincidan.",
+      "inicio": 24.213,
+      "fin": 24.8
+    }
+  ]
+}

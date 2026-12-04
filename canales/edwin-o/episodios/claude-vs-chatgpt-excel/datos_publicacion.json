@@ -1,0 +1,101 @@
+{
+ "titulo": "Claude vs ChatGPT en Excel: les hice las mismas pruebas (y el mes siguiente fallaron)",
+ "titulos_alternativos": [
+  "¿Claude es mejor que ChatGPT para Excel? La prueba real",
+  "El código de la IA funcionó perfecto… hasta el mes siguiente"
+ ],
+ "intro": "Le hice a Claude (claude.ai, plan Pro, Opus 5.5, chat incógnito) exactamente las mismas pruebas que a ChatGPT (plan gratuito) en esta serie, y ejecuté cada respuesta en Excel para Microsoft 365 en español. A la primera, Claude acertó más: atajos 5 de 7 (y uno a medias) frente a 4 de 7, y un código de Power Query que dio 7 de 7 filas correctas cuando el de ChatGPT ni siquiera cargó. Pero con la exportación del mes siguiente, ese mismo código acertó 2 de 6 y dejó 4 celdas vacías sin avisar. Ojo: no es una pelea pareja (plan de pago contra plan gratuito). Y 4 reglas para usar cualquier IA en Excel sin que te engañe.",
+ "aprenderas": [
+  "Las mismas 3 pruebas, medidas en Excel",
+  "Dónde acertó y dónde falló Claude",
+  "Por qué el código falló con datos nuevos",
+  "La columna de avisos que debes pedir siempre",
+  "4 reglas para usar cualquier IA en Excel"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "El escenario",
+  "05": "Las reglas",
+  "06": "Prueba 1: los atajos",
+  "08": "Lo que falló",
+  "09": "Prueba 2: la macro",
+  "10": "Las trampas",
+  "11": "Prueba 3: Power Query",
+  "12": "Claude, a la primera",
+  "13": "El giro: el mes siguiente",
+  "14": "Por qué pasó",
+  "15": "La columna de avisos",
+  "16": "Resultado",
+  "17": "¿Cuál es mejor?",
+  "18": "Una aclaración",
+  "19": "Las cuatro reglas",
+  "20": "Veredicto",
+  "21": "Tu reto",
+  "22": "Debate",
+  "24": "Cierre"
+ },
+ "fuentes": [
+  "Anthropic: Claude para Excel, disponible en los planes Pro, Max, Team y Enterprise (support.claude.com, «Use Claude for Excel»)",
+  "OpenAI: ChatGPT para Excel (2026)",
+  "Pruebas propias, 30 nov 2026: claude.ai (plan Pro, Opus 5.5, chat incógnito) con las mismas preguntas hechas a ChatGPT (plan gratuito, 28–30 nov 2026); todo ejecutado en Excel para Microsoft 365 en español"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#Claude",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "claude vs chatgpt",
+  "claude excel",
+  "chatgpt excel",
+  "ia para excel",
+  "power query con ia",
+  "macro vba con ia",
+  "atajos excel en español",
+  "excel sin filtros",
+  "excel",
+  "excel con ia",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-06-17 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Claude vs ChatGPT en Excel: la misma prueba, otro resultado #shorts",
+   "descripcion": "El mismo código de Power Query, dos IA. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "claude vs chatgpt",
+    "claude excel",
+    "power query con ia",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-18 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "El código de la IA funcionó perfecto… hasta el mes siguiente #shorts",
+   "descripcion": "Pide siempre una columna de avisos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "claude vs chatgpt",
+    "claude excel",
+    "power query con ia",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-21 12:00"
+  }
+ ],
+ "enlaces": [
+  "⚔️ El primer duelo: ChatGPT vs Claude combinando datos → https://youtu.be/J6WiQHiQq3Y",
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

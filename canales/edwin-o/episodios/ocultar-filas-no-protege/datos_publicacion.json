@@ -1,0 +1,100 @@
+{
+ "titulo": "Ocultar filas en Excel NO protege tus datos (mira esto)",
+ "titulos_alternativos": [
+  "Filas ocultas en Excel: lo que cualquiera puede ver",
+  "Hoja protegida con contraseña y una fórmula la lee"
+ ],
+ "intro": "Oculté los salarios de dos gerentes en una hoja de nómina y la envié. Al copiar y pegar, las filas ocultas aparecieron. Una hoja oculta, e incluso una hoja protegida con contraseña, se puede leer con una fórmula desde otra hoja. En 2008, filas ocultas en una hoja de cálculo hicieron que Barclays incluyera por error 179 contratos en la compra de activos de Lehman Brothers. Te muestro qué no protege y qué sí.",
+ "aprenderas": [
+  "Qué se ve al copiar filas ocultas",
+  "Por qué la protección de hoja no oculta datos",
+  "Copiar solo lo visible (Alt+;)",
+  "Inspeccionar documento antes de enviar",
+  "La única protección real: no enviar el dato"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "El caso real",
+  "04": "Qué pasó",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Intento 1: la suma delata",
+  "08": "Intento 2: copiar y pegar",
+  "09": "La diferencia con el filtro",
+  "10": "Intento 3: mostrar",
+  "11": "Bonus: la columna oculta",
+  "12": "Intento 4: hoja oculta y protegida",
+  "13": "Resultado",
+  "14": "Protección de verdad 1: no los envíes",
+  "15": "Protección de verdad 2: inspeccionar",
+  "16": "¿Y proteger el libro?",
+  "17": "Protección de verdad 3: cifrar",
+  "18": "La tabla de protecciones",
+  "19": "El aporte de Edwin",
+  "21": "Tu reto",
+  "22": "Debate",
+  "24": "Cierre"
+ },
+ "fuentes": [
+  "Computerworld, Finextra y The Register (oct 2008): filas ocultas en la hoja de Barclays en la compra de activos de Lehman Brothers",
+  "Microsoft Support: proteger una hoja de cálculo (la protección no es una función de seguridad)",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#SeguridadDeDatos",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "ocultar filas excel",
+  "proteger hoja excel",
+  "filas ocultas",
+  "inspeccionar documento excel",
+  "barclays lehman excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-08 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Ocultar filas NO protege tus datos #shorts",
+   "descripcion": "Copiar y pegar: aparecen las ocultas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "ocultar filas excel",
+    "proteger hoja excel",
+    "filas ocultas",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-09 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Hoja protegida con contraseña: una fórmula la lee #shorts",
+   "descripcion": "=Nomina!B5 desde otra hoja. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "ocultar filas excel",
+    "proteger hoja excel",
+    "filas ocultas",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-12 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

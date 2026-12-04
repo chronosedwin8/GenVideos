@@ -1,0 +1,89 @@
+{
+ "titulo": "Función PROMEDIO en Excel: la trampa del cero y el promedio ponderado",
+ "titulos_alternativos": [
+  "Cómo sacar el promedio en Excel (sin errores)",
+  "PROMEDIO en Excel: celda vacía vs cero"
+ ],
+ "intro": "Mismo estudiante, mismas notas y dos promedios distintos: la culpa es de una celda vacía. Te explico cómo funciona PROMEDIO en Excel, por qué una celda vacía no es lo mismo que un cero, cómo redondear el resultado, cómo ignorar los ceros con PROMEDIO.SI y la trampa del promedio de promedios (y cómo resolverla con el promedio ponderado).",
+ "aprenderas": [
+  "Sintaxis de PROMEDIO",
+  "Celda vacía vs. cero",
+  "REDONDEAR un promedio",
+  "PROMEDIO.SI para ignorar ceros",
+  "Promedio ponderado con SUMAPRODUCTO",
+  "Errores: #¡DIV/0!, texto y celda del total"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Mismas notas, dos promedios",
+  "02": "Bienvenida",
+  "03": "La temperatura del planeta",
+  "04": "Qué es PROMEDIO",
+  "05": "La sintaxis",
+  "06": "Ejemplo 1: el promedio de un estudiante",
+  "07": "Ejemplo 2: vacío no es lo mismo que cero",
+  "08": "Ejemplo 3: el clima con dos decimales",
+  "09": "Ejemplo 4: promedio de ventas por día",
+  "10": "Ejemplo 5: ignora los ceros con PROMEDIO.SI",
+  "11": "El aporte de Edwin",
+  "12": "La trampa del promedio de promedios",
+  "13": "Errores comunes",
+  "14": "El truco: la barra de estado",
+  "15": "Tu reto",
+  "16": "Resumen",
+  "17": "Más en el canal y en la tienda",
+  "18": "Despedida y próximo video"
+ },
+ "fuentes": [
+  "Copernicus Climate Change Service (C3S), ene 2026: 2025 fue el tercer año más cálido (+1,47 °C); 2024 +1,60 °C; 2023 +1,48 °C",
+  "Microsoft Support: función PROMEDIO"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FuncionesDeExcel",
+  "#PROMEDIO"
+ ],
+ "tags": [
+  "función promedio excel",
+  "promedio en excel",
+  "promedio ponderado excel",
+  "promedio.si excel",
+  "sacar promedio excel",
+  "sumaproducto excel",
+  "funciones de excel",
+  "fórmulas de excel",
+  "excel desde cero",
+  "excel para principiantes",
+  "trucos de excel",
+  "excel en español",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Funciones esenciales de Excel",
+ "programar": "2027-01-28 07:00",
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "¿Vacío o cero? Tu promedio cambia en Excel #shorts",
+   "descripcion": "Una celda vacía y un cero dan promedios distintos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "promedio excel"
+   ],
+   "programar": "2027-01-29 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "El promedio de promedios te engaña #shorts",
+   "descripcion": "Usa el promedio ponderado con SUMAPRODUCTO. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "promedio excel"
+   ],
+   "programar": "2027-02-01 12:00"
+  }
+ ],
+ "enlaces": [
+  "📺 Con pantallas reales de Excel: Nivel básico - Video 9-Funcion Promedio en Excel 2016 → https://youtu.be/q8DQXh4nkL4",
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

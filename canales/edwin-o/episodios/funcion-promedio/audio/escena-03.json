@@ -1,0 +1,495 @@
+{
+  "num": "03",
+  "titulo": "El caso: la temperatura del planeta",
+  "texto": "Un caso real. El servicio europeo Copernicus, que mide el clima del planeta, informó en enero de dos mil veintiséis que el año dos mil veinticinco fue el tercero más caliente desde que hay registros. Estuvo uno coma cuarenta y siete grados por encima de la época preindustrial. Dos mil veinticuatro estuvo en uno coma sesenta, y dos mil veintitrés, en uno coma cuarenta y ocho. Y el dato que más preocupó fue el promedio de esos tres años: por primera vez superó el grado y medio. Ese cálculo lo haces en Excel con una sola función.",
+  "texto_tts": "Un caso real. El servicio europeo Copernicus, que mide el clima del planeta, informó en enero de dos mil veintiséis que el año dos mil veinticinco fue el tercero más caliente desde que hay registros. Estuvo uno coma cuarenta y siete grados por encima de la época preindustrial. Dos mil veinticuatro estuvo en uno coma sesenta, y dos mil veintitrés, en uno coma cuarenta y ocho. Y el dato que más preocupó fue el promedio de esos tres años: por primera vez superó el grado y medio. Ese cálculo lo haces en Excel con una sola función.",
+  "modelo": "eleven_v3",
+  "duracion": 39.76,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "caso",
+      "inicio": 0.144,
+      "fin": 0.4
+    },
+    {
+      "texto": "real.",
+      "inicio": 0.48,
+      "fin": 0.88
+    },
+    {
+      "texto": "El",
+      "inicio": 1.04,
+      "fin": 1.36
+    },
+    {
+      "texto": "servicio",
+      "inicio": 1.422,
+      "fin": 1.92
+    },
+    {
+      "texto": "europeo",
+      "inicio": 1.977,
+      "fin": 2.4
+    },
+    {
+      "texto": "Copernicus,",
+      "inicio": 2.46,
+      "fin": 3.44
+    },
+    {
+      "texto": "que",
+      "inicio": 3.46,
+      "fin": 3.52
+    },
+    {
+      "texto": "mide",
+      "inicio": 3.6,
+      "fin": 3.84
+    },
+    {
+      "texto": "el",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "clima",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "del",
+      "inicio": 4.34,
+      "fin": 4.4
+    },
+    {
+      "texto": "planeta,",
+      "inicio": 4.448,
+      "fin": 5.6
+    },
+    {
+      "texto": "informó",
+      "inicio": 5.68,
+      "fin": 6.2
+    },
+    {
+      "texto": "en",
+      "inicio": 6.213,
+      "fin": 6.24
+    },
+    {
+      "texto": "enero",
+      "inicio": 6.293,
+      "fin": 6.56
+    },
+    {
+      "texto": "de",
+      "inicio": 6.587,
+      "fin": 6.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.84,
+      "fin": 6.96
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 7.013,
+      "fin": 7.6
+    },
+    {
+      "texto": "que",
+      "inicio": 7.72,
+      "fin": 8.08
+    },
+    {
+      "texto": "el",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "año",
+      "inicio": 8.2,
+      "fin": 8.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 8.693,
+      "fin": 9.44
+    },
+    {
+      "texto": "fue",
+      "inicio": 9.66,
+      "fin": 10.32
+    },
+    {
+      "texto": "el",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "tercero",
+      "inicio": 10.56,
+      "fin": 11.12
+    },
+    {
+      "texto": "más",
+      "inicio": 11.18,
+      "fin": 11.36
+    },
+    {
+      "texto": "caliente",
+      "inicio": 11.431,
+      "fin": 12.0
+    },
+    {
+      "texto": "desde",
+      "inicio": 12.053,
+      "fin": 12.32
+    },
+    {
+      "texto": "que",
+      "inicio": 12.34,
+      "fin": 12.4
+    },
+    {
+      "texto": "hay",
+      "inicio": 12.44,
+      "fin": 12.56
+    },
+    {
+      "texto": "registros.",
+      "inicio": 12.632,
+      "fin": 13.44
+    },
+    {
+      "texto": "Estuvo",
+      "inicio": 13.66,
+      "fin": 14.56
+    },
+    {
+      "texto": "uno",
+      "inicio": 14.68,
+      "fin": 15.04
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.12,
+      "fin": 15.44
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 15.52,
+      "fin": 16.0
+    },
+    {
+      "texto": "y",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "siete",
+      "inicio": 16.12,
+      "fin": 16.32
+    },
+    {
+      "texto": "grados",
+      "inicio": 16.4,
+      "fin": 16.88
+    },
+    {
+      "texto": "por",
+      "inicio": 16.94,
+      "fin": 17.12
+    },
+    {
+      "texto": "encima",
+      "inicio": 17.2,
+      "fin": 17.76
+    },
+    {
+      "texto": "de",
+      "inicio": 17.813,
+      "fin": 17.92
+    },
+    {
+      "texto": "la",
+      "inicio": 17.973,
+      "fin": 18.08
+    },
+    {
+      "texto": "época",
+      "inicio": 18.133,
+      "fin": 18.4
+    },
+    {
+      "texto": "preindustrial.",
+      "inicio": 18.46,
+      "fin": 19.36
+    },
+    {
+      "texto": "Dos",
+      "inicio": 19.62,
+      "fin": 20.4
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 20.613,
+      "fin": 21.36
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 21.48,
+      "fin": 22.0
+    },
+    {
+      "texto": "en",
+      "inicio": 22.027,
+      "fin": 22.08
+    },
+    {
+      "texto": "uno",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 22.32,
+      "fin": 22.64
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 22.7,
+      "fin": 23.36
+    },
+    {
+      "texto": "y",
+      "inicio": 23.68,
+      "fin": 24.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.22,
+      "fin": 24.4
+    },
+    {
+      "texto": "veintitrés,",
+      "inicio": 24.453,
+      "fin": 25.44
+    },
+    {
+      "texto": "en",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 25.6,
+      "fin": 25.84
+    },
+    {
+      "texto": "coma",
+      "inicio": 25.904,
+      "fin": 26.16
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 26.213,
+      "fin": 26.68
+    },
+    {
+      "texto": "y",
+      "inicio": 26.7,
+      "fin": 26.72
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 26.8,
+      "fin": 27.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.64,
+      "fin": 28.08
+    },
+    {
+      "texto": "el",
+      "inicio": 28.133,
+      "fin": 28.24
+    },
+    {
+      "texto": "dato",
+      "inicio": 28.304,
+      "fin": 28.56
+    },
+    {
+      "texto": "que",
+      "inicio": 28.58,
+      "fin": 28.64
+    },
+    {
+      "texto": "más",
+      "inicio": 28.7,
+      "fin": 28.88
+    },
+    {
+      "texto": "preocupó",
+      "inicio": 28.93,
+      "fin": 29.44
+    },
+    {
+      "texto": "fue",
+      "inicio": 29.54,
+      "fin": 29.84
+    },
+    {
+      "texto": "el",
+      "inicio": 29.867,
+      "fin": 29.92
+    },
+    {
+      "texto": "promedio",
+      "inicio": 29.984,
+      "fin": 30.56
+    },
+    {
+      "texto": "de",
+      "inicio": 30.613,
+      "fin": 30.72
+    },
+    {
+      "texto": "esos",
+      "inicio": 30.768,
+      "fin": 30.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.992,
+      "fin": 31.12
+    },
+    {
+      "texto": "años:",
+      "inicio": 31.216,
+      "fin": 32.24
+    },
+    {
+      "texto": "por",
+      "inicio": 32.3,
+      "fin": 32.48
+    },
+    {
+      "texto": "primera",
+      "inicio": 32.54,
+      "fin": 32.96
+    },
+    {
+      "texto": "vez",
+      "inicio": 33.04,
+      "fin": 33.28
+    },
+    {
+      "texto": "superó",
+      "inicio": 33.373,
+      "fin": 33.92
+    },
+    {
+      "texto": "el",
+      "inicio": 34.027,
+      "fin": 34.24
+    },
+    {
+      "texto": "grado",
+      "inicio": 34.293,
+      "fin": 34.56
+    },
+    {
+      "texto": "y",
+      "inicio": 34.6,
+      "fin": 34.64
+    },
+    {
+      "texto": "medio.",
+      "inicio": 34.72,
+      "fin": 35.68
+    },
+    {
+      "texto": "Ese",
+      "inicio": 35.96,
+      "fin": 36.32
+    },
+    {
+      "texto": "cálculo",
+      "inicio": 36.4,
+      "fin": 36.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 37.04,
+      "fin": 37.2
+    },
+    {
+      "texto": "haces",
+      "inicio": 37.24,
+      "fin": 37.52
+    },
+    {
+      "texto": "en",
+      "inicio": 37.547,
+      "fin": 37.6
+    },
+    {
+      "texto": "Excel",
+      "inicio": 37.693,
+      "fin": 38.16
+    },
+    {
+      "texto": "con",
+      "inicio": 38.26,
+      "fin": 38.56
+    },
+    {
+      "texto": "una",
+      "inicio": 38.64,
+      "fin": 38.88
+    },
+    {
+      "texto": "sola",
+      "inicio": 38.944,
+      "fin": 39.2
+    },
+    {
+      "texto": "función.",
+      "inicio": 39.27,
+      "fin": 39.76
+    }
+  ]
+}

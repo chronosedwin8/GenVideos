@@ -1,0 +1,943 @@
+1
+00:00:00,080 --> 00:00:02,160
+¿Puedes decirme qué hace esta fórmula?
+
+2
+00:00:02,427 --> 00:00:05,360
+Tiene ciento ochenta y un caracteres,
+
+3
+00:00:05,400 --> 00:00:07,680
+y repite la misma búsqueda tres veces.
+
+4
+00:00:08,053 --> 00:00:09,840
+Ahora mira esta otra:
+
+5
+00:00:10,032 --> 00:00:12,960
+hace exactamente lo mismo, con noventa
+
+6
+00:00:13,040 --> 00:00:15,440
+y tres caracteres, y se lee casi
+
+7
+00:00:15,488 --> 00:00:16,400
+como una frase.
+
+8
+00:00:16,640 --> 00:00:19,280
+Hoy te muestro el truco, y lo
+
+9
+00:00:19,320 --> 00:00:21,680
+pongo a prueba con veinte mil filas.
+
+10
+00:00:22,200 --> 00:00:23,760
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:24,080 --> 00:00:26,080
+Vamos en busca del poder
+
+12
+00:00:26,144 --> 00:00:27,120
+tecnológico.
+
+13
+00:00:27,248 --> 00:00:30,160
+Esto es Excel sin filtros.
+
+14
+00:00:30,320 --> 00:00:32,400
+Y quédate hasta el final, porque te
+
+15
+00:00:32,460 --> 00:00:34,560
+voy a mostrar cómo cambiar un valor
+
+16
+00:00:34,693 --> 00:00:37,440
+en veinte mil fórmulas tocando
+
+17
+00:00:37,560 --> 00:00:39,040
+una sola celda.
+
+18
+00:00:39,440 --> 00:00:40,320
+El contexto.
+
+19
+00:00:40,440 --> 00:00:43,440
+Los nombres definidos existen en Excel desde
+
+20
+00:00:43,488 --> 00:00:46,240
+hace muchos años, pero casi nadie los
+
+21
+00:00:46,340 --> 00:00:47,120
+usa.
+
+22
+00:00:47,360 --> 00:00:49,840
+Y la función let llegó a
+
+23
+00:00:49,904 --> 00:00:52,800
+Microsoft trescientos sesenta y cinco para todos
+
+24
+00:00:52,907 --> 00:00:54,640
+en noviembre de dos mil veinte.
+
+25
+00:00:54,980 --> 00:00:57,921
+Hoy está en Excel dos mil veintiuno,
+
+26
+00:00:58,020 --> 00:01:00,800
+dos mil veinticuatro y trescientos sesenta y
+
+27
+00:01:00,853 --> 00:01:01,760
+cinco.
+
+28
+00:01:01,920 --> 00:01:03,920
+Dos herramientas con el mismo
+
+29
+00:01:03,982 --> 00:01:05,120
+objetivo:
+
+30
+00:01:05,140 --> 00:01:07,360
+que una fórmula se entienda.
+
+31
+00:01:07,760 --> 00:01:08,640
+¿Por qué importa?
+
+32
+00:01:08,780 --> 00:01:11,280
+Porque una fórmula se escribe una vez,
+
+33
+00:01:11,328 --> 00:01:13,600
+pero se lee muchas veces:
+
+34
+00:01:13,653 --> 00:01:16,240
+tú mismo dentro de seis meses, el
+
+35
+00:01:16,309 --> 00:01:18,960
+compañero que hereda el archivo, o la
+
+36
+00:01:19,020 --> 00:01:21,360
+persona que tiene que revisar por qué
+
+37
+00:01:21,413 --> 00:01:22,800
+un total no cuadra.
+
+38
+00:01:23,020 --> 00:01:25,680
+Una fórmula que nadie entiende es una
+
+39
+00:01:25,760 --> 00:01:27,680
+fórmula que nadie se atreve a corregir.
+
+40
+00:01:28,080 --> 00:01:28,960
+El escenario:
+
+41
+00:01:28,987 --> 00:01:30,960
+veinte mil ventas con producto y
+
+42
+00:01:31,031 --> 00:01:33,520
+cantidad, y una hoja de tarifas con
+
+43
+00:01:33,573 --> 00:01:35,120
+el precio de cada producto.
+
+44
+00:01:35,440 --> 00:01:36,720
+La regla:
+
+45
+00:01:36,857 --> 00:01:39,680
+precio por cantidad, más el diecinueve por
+
+46
+00:01:39,760 --> 00:01:40,640
+ciento de IVA.
+
+47
+00:01:40,920 --> 00:01:42,640
+Y si el total pasa de cinco
+
+48
+00:01:42,700 --> 00:01:44,880
+mil, un diez por ciento de descuento.
+
+49
+00:01:45,520 --> 00:01:47,760
+Y el jefe, que acaba de heredar
+
+50
+00:01:47,787 --> 00:01:49,120
+el archivo, dice:
+
+51
+00:01:49,370 --> 00:01:51,050
+No entiendo nada de esta columna.
+
+52
+00:01:51,290 --> 00:01:53,210
+¿Qué pasa si el IVA cambia?
+
+53
+00:01:53,610 --> 00:01:54,330
+Las reglas:
+
+54
+00:01:54,477 --> 00:01:57,450
+escribí tres versiones de la misma fórmula.
+
+55
+00:01:57,530 --> 00:02:00,410
+La tradicional, una con let, y una
+
+56
+00:02:00,470 --> 00:02:02,010
+con let y nombres.
+
+57
+00:02:02,230 --> 00:02:04,570
+Comprobé que las tres dieran los mismos
+
+58
+00:02:04,621 --> 00:02:07,370
+resultados en las veinte mil filas, conté
+
+59
+00:02:07,390 --> 00:02:10,250
+los caracteres, medí el tiempo de cálculo,
+
+60
+00:02:10,290 --> 00:02:11,850
+y al final cambié el IVA.
+
+61
+00:02:12,250 --> 00:02:14,170
+Versión uno, la tradicional.
+
+62
+00:02:14,410 --> 00:02:16,890
+Un si que pregunta si el precio
+
+63
+00:02:16,930 --> 00:02:19,210
+por la cantidad por uno coma diecinueve
+
+64
+00:02:19,322 --> 00:02:20,650
+pasa de cinco mil.
+
+65
+00:02:20,858 --> 00:02:23,450
+Para eso busca el precio con buscar
+
+66
+00:02:23,530 --> 00:02:24,090
+equis.
+
+67
+00:02:24,290 --> 00:02:25,931
+Y si es verdadero, lo vuelve a
+
+68
+00:02:25,987 --> 00:02:27,770
+buscar para aplicar el descuento.
+
+69
+00:02:28,090 --> 00:02:30,010
+Y si es falso, lo busca una
+
+70
+00:02:30,070 --> 00:02:30,890
+tercera vez.
+
+71
+00:02:31,330 --> 00:02:33,850
+Ciento ochenta y un caracteres, la misma
+
+72
+00:02:33,903 --> 00:02:36,170
+búsqueda tres veces, y el uno coma
+
+73
+00:02:36,230 --> 00:02:38,410
+diecinueve escrito tres veces.
+
+74
+00:02:38,810 --> 00:02:40,490
+Versión dos, con let.
+
+75
+00:02:40,670 --> 00:02:42,730
+Let te deja ponerle nombre a un
+
+76
+00:02:42,770 --> 00:02:44,090
+cálculo dentro de la fórmula.
+
+77
+00:02:44,314 --> 00:02:45,850
+Primero digo:
+
+78
+00:02:45,964 --> 00:02:48,330
+precio es buscar equis del
+
+79
+00:02:48,392 --> 00:02:48,970
+producto.
+
+80
+00:02:49,370 --> 00:02:50,490
+Luego:
+
+81
+00:02:50,543 --> 00:02:53,290
+total es precio por cantidad por uno
+
+82
+00:02:53,354 --> 00:02:54,251
+coma diecinueve.
+
+83
+00:02:54,730 --> 00:02:57,210
+Y al final, la decisión:
+
+84
+00:02:57,237 --> 00:02:58,970
+si total es mayor que cinco mil,
+
+85
+00:02:59,090 --> 00:03:01,610
+total por cero coma nueve; si no,
+
+86
+00:03:01,663 --> 00:03:02,010
+total.
+
+87
+00:03:02,650 --> 00:03:05,530
+Ciento doce caracteres, y la búsqueda se
+
+88
+00:03:05,557 --> 00:03:07,130
+escribe una sola vez.
+
+89
+00:03:07,530 --> 00:03:08,410
+Versión tres:
+
+90
+00:03:08,550 --> 00:03:10,330
+let más nombres.
+
+91
+00:03:10,623 --> 00:03:12,650
+En la hoja de tarifas, a la
+
+92
+00:03:12,710 --> 00:03:14,970
+columna de productos le puse el nombre
+
+93
+00:03:15,050 --> 00:03:17,770
+Productos, a la de precios,
+
+94
+00:03:17,834 --> 00:03:20,650
+Precios, y a la celda del IVA,
+
+95
+00:03:20,770 --> 00:03:21,130
+IVA.
+
+96
+00:03:21,477 --> 00:03:23,370
+Ahora la fórmula dice:
+
+97
+00:03:23,553 --> 00:03:26,170
+precio es buscar equis del
+
+98
+00:03:26,241 --> 00:03:28,970
+producto en Productos, devolviendo
+
+99
+00:03:29,066 --> 00:03:31,690
+Precios; total es
+
+100
+00:03:31,770 --> 00:03:34,170
+precio por cantidad por IVA.
+
+101
+00:03:34,463 --> 00:03:37,050
+Noventa y tres caracteres, y se lee
+
+102
+00:03:37,114 --> 00:03:38,170
+como una frase.
+
+103
+00:03:38,570 --> 00:03:39,450
+¿Dan lo mismo?
+
+104
+00:03:39,557 --> 00:03:42,410
+Revisé las tres columnas, y en todas
+
+105
+00:03:42,450 --> 00:03:44,410
+las filas que comparé el resultado fue
+
+106
+00:03:44,517 --> 00:03:45,290
+idéntico.
+
+107
+00:03:45,350 --> 00:03:48,330
+Por ejemplo, tres mil trescientos setenta y
+
+108
+00:03:48,370 --> 00:03:50,330
+siete con setenta en la primera venta.
+
+109
+00:03:50,543 --> 00:03:52,650
+La lógica no cambió:
+
+110
+00:03:52,714 --> 00:03:54,970
+solo cambió lo fácil que es entenderla.
+
+111
+00:03:55,370 --> 00:03:56,250
+¿Y la velocidad?
+
+112
+00:03:56,390 --> 00:03:58,650
+Seguramente has leído que let hace las
+
+113
+00:03:58,690 --> 00:04:01,210
+fórmulas más rápidas, porque calcula una sola
+
+114
+00:04:01,250 --> 00:04:02,650
+vez lo que antes se repetía.
+
+115
+00:04:02,917 --> 00:04:04,330
+En teoría es así.
+
+116
+00:04:04,490 --> 00:04:06,490
+Pero en mi prueba, con veinte mil
+
+117
+00:04:06,590 --> 00:04:09,450
+filas, las tres versiones recalcularon
+
+118
+00:04:09,503 --> 00:04:12,410
+en centésimas de segundo, y las diferencias
+
+119
+00:04:12,444 --> 00:04:15,050
+fueron tan pequeñas que cambiaban de una
+
+120
+00:04:15,110 --> 00:04:16,450
+medición a otra.
+
+121
+00:04:16,597 --> 00:04:18,250
+Así que no te voy a vender
+
+122
+00:04:18,314 --> 00:04:18,970
+velocidad.
+
+123
+00:04:19,190 --> 00:04:20,970
+Aquí la ventaja es otra.
+
+124
+00:04:21,370 --> 00:04:22,570
+La ventaja de verdad:
+
+125
+00:04:22,730 --> 00:04:23,610
+el cambio.
+
+126
+00:04:23,970 --> 00:04:26,891
+Supongamos que el IVA baja al dieciséis
+
+127
+00:04:26,950 --> 00:04:27,690
+por ciento.
+
+128
+00:04:27,983 --> 00:04:30,410
+En la versión con nombres, cambié una
+
+129
+00:04:30,474 --> 00:04:32,730
+sola celda, la del IVA, y las
+
+130
+00:04:32,757 --> 00:04:35,530
+veinte mil fórmulas se actualizaron al instante.
+
+131
+00:04:35,877 --> 00:04:38,730
+En la versión tradicional, el uno
+
+132
+00:04:38,778 --> 00:04:41,050
+coma diecinueve está escrito tres
+
+133
+00:04:41,183 --> 00:04:43,370
+veces en cada una de las veinte
+
+134
+00:04:43,430 --> 00:04:44,330
+mil fórmulas.
+
+135
+00:04:44,530 --> 00:04:46,570
+Son sesenta mil números que
+
+136
+00:04:46,630 --> 00:04:49,130
+cambiar, con el riesgo de olvidar alguno.
+
+137
+00:04:49,530 --> 00:04:50,410
+El resultado.
+
+138
+00:04:50,517 --> 00:04:52,250
+Tiempo de cálculo:
+
+139
+00:04:52,290 --> 00:04:53,450
+prácticamente igual.
+
+140
+00:04:53,578 --> 00:04:54,570
+Precisión:
+
+141
+00:04:54,703 --> 00:04:56,170
+idéntica en las tres.
+
+142
+00:04:56,410 --> 00:04:57,450
+Errores:
+
+143
+00:04:57,590 --> 00:05:00,410
+con la fórmula tradicional, cambiar una
+
+144
+00:05:00,490 --> 00:05:02,890
+regla significa tocar sesenta mil
+
+145
+00:05:02,960 --> 00:05:05,530
+números; con nombres, una
+
+146
+00:05:05,610 --> 00:05:06,330
+celda.
+
+147
+00:05:06,490 --> 00:05:07,450
+Calidad:
+
+148
+00:05:07,663 --> 00:05:09,930
+de ciento ochenta y un caracteres a
+
+149
+00:05:09,983 --> 00:05:12,410
+noventa y tres, y una fórmula que
+
+150
+00:05:12,463 --> 00:05:13,850
+se explica sola.
+
+151
+00:05:14,250 --> 00:05:15,450
+¿Cómo se crea un nombre?
+
+152
+00:05:15,530 --> 00:05:16,490
+Es muy fácil.
+
+153
+00:05:16,650 --> 00:05:19,450
+Selecciona la celda o el rango, ve
+
+154
+00:05:19,477 --> 00:05:21,130
+al cuadro de nombres, que está a
+
+155
+00:05:21,157 --> 00:05:22,970
+la izquierda de la barra de fórmulas,
+
+156
+00:05:23,130 --> 00:05:25,850
+escribe el nombre, por ejemplo IVA,
+
+157
+00:05:26,050 --> 00:05:27,290
+y presiona Enter.
+
+158
+00:05:27,466 --> 00:05:30,330
+Para verlos todos, editarlos o
+
+159
+00:05:30,370 --> 00:05:32,490
+borrarlos, usa fórmulas,
+
+160
+00:05:32,570 --> 00:05:34,330
+administrador de nombres.
+
+161
+00:05:34,730 --> 00:05:35,290
+¿Y let?
+
+162
+00:05:35,397 --> 00:05:37,450
+La estructura es siempre la misma:
+
+163
+00:05:37,503 --> 00:05:40,090
+un nombre, su valor, otro
+
+164
+00:05:40,170 --> 00:05:42,650
+nombre, su valor, y al final el
+
+165
+00:05:42,730 --> 00:05:44,250
+cálculo que quieres mostrar.
+
+166
+00:05:44,597 --> 00:05:46,890
+Un consejo que cambia todo:
+
+167
+00:05:47,027 --> 00:05:49,770
+dentro de la barra de fórmulas, presiona
+
+168
+00:05:49,910 --> 00:05:52,730
+alt Enter para pasar al siguiente
+
+169
+00:05:52,783 --> 00:05:53,530
+renglón.
+
+170
+00:05:53,717 --> 00:05:56,010
+Así cada paso queda en su propia
+
+171
+00:05:56,077 --> 00:05:57,850
+línea, como una receta.
+
+172
+00:05:58,250 --> 00:05:59,610
+Algunas buenas prácticas.
+
+173
+00:05:59,710 --> 00:06:01,770
+Usa nombres cortos y claros, sin
+
+174
+00:06:01,830 --> 00:06:02,970
+espacios:
+
+175
+00:06:02,997 --> 00:06:05,210
+si necesitas dos palabras, únelas con un
+
+176
+00:06:05,237 --> 00:06:05,850
+guion bajo.
+
+177
+00:06:06,117 --> 00:06:08,810
+No uses nombres que parezcan una celda,
+
+178
+00:06:08,858 --> 00:06:11,690
+como IVA uno o A dos, porque
+
+179
+00:06:11,743 --> 00:06:12,890
+Excel los confunde.
+
+180
+00:06:13,290 --> 00:06:15,130
+Y de vez en cuando revisa el
+
+181
+00:06:15,170 --> 00:06:17,370
+administrador de nombres, para borrar los que
+
+182
+00:06:17,402 --> 00:06:18,410
+quedaron rotos.
+
+183
+00:06:18,810 --> 00:06:19,930
+¿Siempre hay que usarlos?
+
+184
+00:06:20,037 --> 00:06:20,570
+No.
+
+185
+00:06:20,634 --> 00:06:22,970
+Para una suma o un promedio sencillo,
+
+186
+00:06:22,997 --> 00:06:23,850
+no hace falta.
+
+187
+00:06:24,210 --> 00:06:27,050
+Úsalos cuando una fórmula repite el mismo
+
+188
+00:06:27,130 --> 00:06:29,770
+cálculo, cuando tiene números fijos que
+
+189
+00:06:29,834 --> 00:06:31,850
+podrían cambiar, como tasas o
+
+190
+00:06:31,930 --> 00:06:34,650
+porcentajes, o cuando otra persona
+
+191
+00:06:34,757 --> 00:06:36,250
+va a tener que entenderla.
+
+192
+00:06:36,650 --> 00:06:39,370
+En los archivos que entrego, las
+
+193
+00:06:39,450 --> 00:06:42,410
+tasas, porcentajes y metas siempre van en
+
+194
+00:06:42,490 --> 00:06:44,210
+celdas con nombre.
+
+195
+00:06:44,383 --> 00:06:47,370
+Así el cliente puede cambiarlas sin tocar
+
+196
+00:06:47,450 --> 00:06:50,010
+ni una fórmula.
+
+197
+00:06:50,410 --> 00:06:51,290
+El veredicto:
+
+198
+00:06:51,410 --> 00:06:54,090
+nombres y let no hacen
+
+199
+00:06:54,170 --> 00:06:56,890
+magia con la velocidad, pero hacen tus
+
+200
+00:06:56,930 --> 00:06:59,450
+fórmulas mucho más fáciles de entender y
+
+201
+00:06:59,477 --> 00:07:00,250
+de cambiar.
+
+202
+00:07:00,677 --> 00:07:02,570
+Lo que sigue valiendo:
+
+203
+00:07:02,700 --> 00:07:05,370
+nombres para las constantes,
+
+204
+00:07:05,490 --> 00:07:07,930
+let para las fórmulas largas y alt
+
+205
+00:07:08,023 --> 00:07:09,770
+Enter para ordenarlas.
+
+206
+00:07:10,090 --> 00:07:12,090
+Lo que deberías dejar de hacer:
+
+207
+00:07:12,250 --> 00:07:14,490
+escribir números fijos dentro de las
+
+208
+00:07:14,570 --> 00:07:17,210
+fórmulas, y repetir el mismo cálculo
+
+209
+00:07:17,301 --> 00:07:18,490
+varias veces.
+
+210
+00:07:18,890 --> 00:07:19,850
+Te dejo un reto.
+
+211
+00:07:20,210 --> 00:07:23,130
+Busca la fórmula más larga de
+
+212
+00:07:23,210 --> 00:07:25,690
+uno de tus archivos, y
+
+213
+00:07:25,797 --> 00:07:27,850
+reescríbela con let.
+
+214
+00:07:28,530 --> 00:07:31,130
+Cuenta los caracteres antes y
+
+215
+00:07:31,200 --> 00:07:31,850
+después.
+
+216
+00:07:32,290 --> 00:07:35,050
+Y si tiene algún número fijo,
+
+217
+00:07:35,110 --> 00:07:37,130
+pásalo a una celda con nombre.
+
+218
+00:07:37,530 --> 00:07:39,210
+Cuéntame en los comentarios:
+
+219
+00:07:39,250 --> 00:07:41,370
+¿ya usas nombres o let en tus
+
+220
+00:07:41,410 --> 00:07:42,410
+fórmulas?
+
+221
+00:07:42,610 --> 00:07:44,330
+¿Cuál es la fórmula más larga que
+
+222
+00:07:44,357 --> 00:07:45,690
+te ha tocado entender?
+
+223
+00:07:46,090 --> 00:07:47,930
+En el canal tienes videos de buscar
+
+224
+00:07:48,050 --> 00:07:50,970
+equis y de fórmulas avanzadas que
+
+225
+00:07:51,027 --> 00:07:53,850
+explican estos temas con mayor profundidad, con
+
+226
+00:07:53,914 --> 00:07:55,610
+pantallas reales de Excel.
+
+227
+00:07:56,010 --> 00:07:58,330
+Y pásate por la tienda, en edwin
+
+228
+00:07:58,390 --> 00:08:01,210
+ortiz punto net, donde encontrarás muchas
+
+229
+00:08:01,270 --> 00:08:03,050
+soluciones hechas con Excel.
+
+230
+00:08:03,450 --> 00:08:05,610
+En el próximo video respondo una pregunta
+
+231
+00:08:05,650 --> 00:08:06,570
+que me hacen mucho:
+
+232
+00:08:06,890 --> 00:08:09,690
+¿saber Excel básico es suficiente para
+
+233
+00:08:09,730 --> 00:08:12,570
+conseguir empleo en dos mil veintisiete?
+
+234
+00:08:12,630 --> 00:08:14,570
+Suscríbete para no perdértelo.
+
+235
+00:08:14,610 --> 00:08:15,530
+Y recuerda:
+
+236
+00:08:15,623 --> 00:08:17,610
+vamos en busca del poder tecnológico.

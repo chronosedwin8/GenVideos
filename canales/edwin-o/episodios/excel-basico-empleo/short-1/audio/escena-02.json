@@ -1,0 +1,325 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Son datos de O*NET y Lightcast, de Estados Unidos, de todo dos mil veinticinco. Excel aparece en tres millones doscientos mil avisos: el segundo lugar, solo detrás de Microsoft Office en general. Python aparece en ochocientos quince mil, y Power BI en trescientos cincuenta y ocho mil. Excel sigue siendo de lo más pedido. Lo que los avisos no dicen es qué nivel.",
+  "texto_tts": "Son datos de O*NET y Lightcast, de Estados Unidos, de todo dos mil veinticinco. Excel aparece en tres millones doscientos mil avisos: el segundo lugar, solo detrás de Microsoft Office en general. Python aparece en ochocientos quince mil, y Power BI en trescientos cincuenta y ocho mil. Excel sigue siendo de lo más pedido. Lo que los avisos no dicen es qué nivel.",
+  "modelo": "eleven_v3",
+  "duracion": 25.12,
+  "palabras": [
+    {
+      "texto": "Son",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "datos",
+      "inicio": 0.213,
+      "fin": 0.48
+    },
+    {
+      "texto": "de",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "O*NET",
+      "inicio": 0.64,
+      "fin": 1.04
+    },
+    {
+      "texto": "y",
+      "inicio": 1.12,
+      "fin": 1.2
+    },
+    {
+      "texto": "Lightcast,",
+      "inicio": 1.253,
+      "fin": 1.92
+    },
+    {
+      "texto": "de",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "Estados",
+      "inicio": 2.05,
+      "fin": 2.4
+    },
+    {
+      "texto": "Unidos,",
+      "inicio": 2.446,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 2.928,
+      "fin": 3.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "mil",
+      "inicio": 3.32,
+      "fin": 3.44
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 3.467,
+      "fin": 4.24
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.36,
+      "fin": 4.96
+    },
+    {
+      "texto": "aparece",
+      "inicio": 5.013,
+      "fin": 5.44
+    },
+    {
+      "texto": "en",
+      "inicio": 5.52,
+      "fin": 5.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.744,
+      "fin": 6.0
+    },
+    {
+      "texto": "millones",
+      "inicio": 6.053,
+      "fin": 6.48
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 6.56,
+      "fin": 7.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.28,
+      "fin": 7.52
+    },
+    {
+      "texto": "avisos:",
+      "inicio": 7.632,
+      "fin": 9.04
+    },
+    {
+      "texto": "el",
+      "inicio": 9.067,
+      "fin": 9.12
+    },
+    {
+      "texto": "segundo",
+      "inicio": 9.17,
+      "fin": 9.52
+    },
+    {
+      "texto": "lugar,",
+      "inicio": 9.587,
+      "fin": 10.0
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.08,
+      "fin": 10.4
+    },
+    {
+      "texto": "detrás",
+      "inicio": 10.448,
+      "fin": 10.72
+    },
+    {
+      "texto": "de",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 10.848,
+      "fin": 11.28
+    },
+    {
+      "texto": "Office",
+      "inicio": 11.337,
+      "fin": 11.68
+    },
+    {
+      "texto": "en",
+      "inicio": 11.733,
+      "fin": 11.84
+    },
+    {
+      "texto": "general.",
+      "inicio": 11.9,
+      "fin": 12.4
+    },
+    {
+      "texto": "Python",
+      "inicio": 12.594,
+      "fin": 13.76
+    },
+    {
+      "texto": "aparece",
+      "inicio": 13.813,
+      "fin": 14.24
+    },
+    {
+      "texto": "en",
+      "inicio": 14.293,
+      "fin": 14.4
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 14.46,
+      "fin": 15.12
+    },
+    {
+      "texto": "quince",
+      "inicio": 15.147,
+      "fin": 15.44
+    },
+    {
+      "texto": "mil,",
+      "inicio": 15.5,
+      "fin": 15.84
+    },
+    {
+      "texto": "y",
+      "inicio": 15.96,
+      "fin": 16.08
+    },
+    {
+      "texto": "Power",
+      "inicio": 16.147,
+      "fin": 16.48
+    },
+    {
+      "texto": "BI",
+      "inicio": 16.64,
+      "fin": 16.96
+    },
+    {
+      "texto": "en",
+      "inicio": 17.04,
+      "fin": 17.2
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 17.264,
+      "fin": 17.84
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 17.88,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "texto": "ocho",
+      "inicio": 18.4,
+      "fin": 18.56
+    },
+    {
+      "texto": "mil.",
+      "inicio": 18.64,
+      "fin": 18.96
+    },
+    {
+      "texto": "Excel",
+      "inicio": 19.12,
+      "fin": 19.92
+    },
+    {
+      "texto": "sigue",
+      "inicio": 19.973,
+      "fin": 20.24
+    },
+    {
+      "texto": "siendo",
+      "inicio": 20.297,
+      "fin": 20.64
+    },
+    {
+      "texto": "de",
+      "inicio": 20.72,
+      "fin": 20.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.933,
+      "fin": 21.04
+    },
+    {
+      "texto": "más",
+      "inicio": 21.1,
+      "fin": 21.28
+    },
+    {
+      "texto": "pedido.",
+      "inicio": 21.349,
+      "fin": 21.84
+    },
+    {
+      "texto": "Lo",
+      "inicio": 22.107,
+      "fin": 22.64
+    },
+    {
+      "texto": "que",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "los",
+      "inicio": 22.82,
+      "fin": 22.88
+    },
+    {
+      "texto": "avisos",
+      "inicio": 22.96,
+      "fin": 23.36
+    },
+    {
+      "texto": "no",
+      "inicio": 23.44,
+      "fin": 23.6
+    },
+    {
+      "texto": "dicen",
+      "inicio": 23.66,
+      "fin": 24.0
+    },
+    {
+      "texto": "es",
+      "inicio": 24.107,
+      "fin": 24.32
+    },
+    {
+      "texto": "qué",
+      "inicio": 24.38,
+      "fin": 24.56
+    },
+    {
+      "texto": "nivel.",
+      "inicio": 24.64,
+      "fin": 25.12
+    }
+  ]
+}

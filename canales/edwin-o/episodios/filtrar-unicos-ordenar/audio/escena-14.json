@@ -1,0 +1,270 @@
+{
+  "num": "14",
+  "titulo": "Trampa 2: cuando no hay resultados",
+  "texto": "Trampa dos: cuando no hay nada que filtrar. Si pido la zona Oeste, que no existe, filtrar devuelve el error calc. En un reporte, eso se ve feo y asusta. La solución está en el tercer argumento de filtrar: escribe lo que quieres mostrar si no hay resultados, por ejemplo, sin ventas.",
+  "texto_tts": "Trampa dos: cuando no hay nada que filtrar. Si pido la zona Oeste, que no existe, filtrar devuelve el error calc. En un reporte, eso se ve feo y asusta. La solución está en el tercer argumento de filtrar: escribe lo que quieres mostrar si no hay resultados, por ejemplo, sin ventas.",
+  "modelo": "eleven_v3",
+  "duracion": 21.68,
+  "palabras": [
+    {
+      "texto": "Trampa",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.5,
+      "fin": 1.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 1.257,
+      "fin": 1.6
+    },
+    {
+      "texto": "no",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 1.8,
+      "fin": 1.92
+    },
+    {
+      "texto": "nada",
+      "inicio": 1.984,
+      "fin": 2.24
+    },
+    {
+      "texto": "que",
+      "inicio": 2.28,
+      "fin": 2.4
+    },
+    {
+      "texto": "filtrar.",
+      "inicio": 2.467,
+      "fin": 3.56
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.733,
+      "fin": 4.08
+    },
+    {
+      "texto": "pido",
+      "inicio": 4.16,
+      "fin": 4.4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "zona",
+      "inicio": 4.544,
+      "fin": 4.8
+    },
+    {
+      "texto": "Oeste,",
+      "inicio": 4.84,
+      "fin": 5.36
+    },
+    {
+      "texto": "que",
+      "inicio": 5.42,
+      "fin": 5.6
+    },
+    {
+      "texto": "no",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "existe,",
+      "inicio": 5.76,
+      "fin": 6.64
+    },
+    {
+      "texto": "filtrar",
+      "inicio": 6.707,
+      "fin": 7.2
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 7.262,
+      "fin": 7.76
+    },
+    {
+      "texto": "el",
+      "inicio": 7.787,
+      "fin": 7.84
+    },
+    {
+      "texto": "error",
+      "inicio": 7.893,
+      "fin": 8.16
+    },
+    {
+      "texto": "calc.",
+      "inicio": 8.256,
+      "fin": 8.72
+    },
+    {
+      "texto": "En",
+      "inicio": 8.96,
+      "fin": 9.44
+    },
+    {
+      "texto": "un",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "reporte,",
+      "inicio": 9.589,
+      "fin": 10.32
+    },
+    {
+      "texto": "eso",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "se",
+      "inicio": 10.613,
+      "fin": 10.72
+    },
+    {
+      "texto": "ve",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "feo",
+      "inicio": 10.907,
+      "fin": 11.2
+    },
+    {
+      "texto": "y",
+      "inicio": 11.28,
+      "fin": 11.36
+    },
+    {
+      "texto": "asusta.",
+      "inicio": 11.44,
+      "fin": 12.0
+    },
+    {
+      "texto": "La",
+      "inicio": 12.293,
+      "fin": 12.88
+    },
+    {
+      "texto": "solución",
+      "inicio": 12.94,
+      "fin": 13.44
+    },
+    {
+      "texto": "está",
+      "inicio": 13.536,
+      "fin": 13.92
+    },
+    {
+      "texto": "en",
+      "inicio": 13.947,
+      "fin": 14.0
+    },
+    {
+      "texto": "el",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "tercer",
+      "inicio": 14.137,
+      "fin": 14.48
+    },
+    {
+      "texto": "argumento",
+      "inicio": 14.533,
+      "fin": 15.0
+    },
+    {
+      "texto": "de",
+      "inicio": 15.013,
+      "fin": 15.04
+    },
+    {
+      "texto": "filtrar:",
+      "inicio": 15.107,
+      "fin": 15.76
+    },
+    {
+      "texto": "escribe",
+      "inicio": 16.027,
+      "fin": 16.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "que",
+      "inicio": 17.0,
+      "fin": 17.12
+    },
+    {
+      "texto": "quieres",
+      "inicio": 17.16,
+      "fin": 17.44
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 17.51,
+      "fin": 18.0
+    },
+    {
+      "texto": "si",
+      "inicio": 18.133,
+      "fin": 18.4
+    },
+    {
+      "texto": "no",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 18.52,
+      "fin": 18.64
+    },
+    {
+      "texto": "resultados,",
+      "inicio": 18.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "por",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 19.98,
+      "fin": 20.48
+    },
+    {
+      "texto": "sin",
+      "inicio": 20.58,
+      "fin": 20.88
+    },
+    {
+      "texto": "ventas.",
+      "inicio": 20.971,
+      "fin": 21.68
+    }
+  ]
+}

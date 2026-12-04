@@ -1,0 +1,310 @@
+{
+  "num": "15",
+  "titulo": "Otros errores comunes",
+  "texto": "Otros tres errores. Uno: rangos de distinto tamaño. Excel no siempre te avisa: toma el primer rango como guía, y puede sumar celdas que no son. Usa siempre rangos del mismo tamaño. Dos: montos guardados como texto, que sumar si simplemente ignora. Y tres: espacios de más en los nombres. Juan con un espacio al final ya no es Juan.",
+  "texto_tts": "Otros tres errores. Uno: rangos de distinto tamaño. Excel no siempre te avisa: toma el primer rango como guía, y puede sumar celdas que no son. Usa siempre rangos del mismo tamaño. Dos: montos guardados como texto, que sumar si simplemente ignora. Y tres: espacios de más en los nombres. Juan con un espacio al final ya no es Juan.",
+  "modelo": "eleven_v3",
+  "duracion": 26.16,
+  "palabras": [
+    {
+      "texto": "Otros",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.288,
+      "fin": 0.48
+    },
+    {
+      "texto": "errores.",
+      "inicio": 0.53,
+      "fin": 0.96
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.02,
+      "fin": 1.44
+    },
+    {
+      "texto": "rangos",
+      "inicio": 1.6,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "distinto",
+      "inicio": 2.512,
+      "fin": 2.88
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 2.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.28,
+      "fin": 4.88
+    },
+    {
+      "texto": "no",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "siempre",
+      "inicio": 5.08,
+      "fin": 5.36
+    },
+    {
+      "texto": "te",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "avisa:",
+      "inicio": 5.573,
+      "fin": 6.08
+    },
+    {
+      "texto": "toma",
+      "inicio": 6.133,
+      "fin": 6.32
+    },
+    {
+      "texto": "el",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "primer",
+      "inicio": 6.446,
+      "fin": 6.72
+    },
+    {
+      "texto": "rango",
+      "inicio": 6.8,
+      "fin": 7.12
+    },
+    {
+      "texto": "como",
+      "inicio": 7.184,
+      "fin": 7.44
+    },
+    {
+      "texto": "guía,",
+      "inicio": 7.493,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 8.16,
+      "fin": 8.4
+    },
+    {
+      "texto": "puede",
+      "inicio": 8.44,
+      "fin": 8.64
+    },
+    {
+      "texto": "sumar",
+      "inicio": 8.7,
+      "fin": 8.96
+    },
+    {
+      "texto": "celdas",
+      "inicio": 9.04,
+      "fin": 9.36
+    },
+    {
+      "texto": "que",
+      "inicio": 9.38,
+      "fin": 9.44
+    },
+    {
+      "texto": "no",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "son.",
+      "inicio": 9.68,
+      "fin": 10.08
+    },
+    {
+      "texto": "Usa",
+      "inicio": 10.3,
+      "fin": 10.96
+    },
+    {
+      "texto": "siempre",
+      "inicio": 11.01,
+      "fin": 11.36
+    },
+    {
+      "texto": "rangos",
+      "inicio": 11.424,
+      "fin": 11.84
+    },
+    {
+      "texto": "del",
+      "inicio": 11.88,
+      "fin": 12.0
+    },
+    {
+      "texto": "mismo",
+      "inicio": 12.067,
+      "fin": 12.4
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 12.469,
+      "fin": 12.96
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 13.3,
+      "fin": 15.04
+    },
+    {
+      "texto": "montos",
+      "inicio": 15.104,
+      "fin": 15.44
+    },
+    {
+      "texto": "guardados",
+      "inicio": 15.493,
+      "fin": 15.92
+    },
+    {
+      "texto": "como",
+      "inicio": 15.968,
+      "fin": 16.16
+    },
+    {
+      "texto": "texto,",
+      "inicio": 16.24,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.22,
+      "fin": 17.28
+    },
+    {
+      "texto": "sumar",
+      "inicio": 17.36,
+      "fin": 17.76
+    },
+    {
+      "texto": "si",
+      "inicio": 17.84,
+      "fin": 18.0
+    },
+    {
+      "texto": "simplemente",
+      "inicio": 18.051,
+      "fin": 18.64
+    },
+    {
+      "texto": "ignora.",
+      "inicio": 18.7,
+      "fin": 19.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.64,
+      "fin": 20.08
+    },
+    {
+      "texto": "tres:",
+      "inicio": 20.16,
+      "fin": 20.56
+    },
+    {
+      "texto": "espacios",
+      "inicio": 20.74,
+      "fin": 21.52
+    },
+    {
+      "texto": "de",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "más",
+      "inicio": 21.66,
+      "fin": 21.84
+    },
+    {
+      "texto": "en",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "los",
+      "inicio": 21.96,
+      "fin": 22.08
+    },
+    {
+      "texto": "nombres.",
+      "inicio": 22.15,
+      "fin": 22.72
+    },
+    {
+      "texto": "Juan",
+      "inicio": 22.912,
+      "fin": 23.68
+    },
+    {
+      "texto": "con",
+      "inicio": 23.74,
+      "fin": 23.92
+    },
+    {
+      "texto": "un",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "espacio",
+      "inicio": 24.13,
+      "fin": 24.48
+    },
+    {
+      "texto": "al",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "final",
+      "inicio": 24.627,
+      "fin": 24.96
+    },
+    {
+      "texto": "ya",
+      "inicio": 25.147,
+      "fin": 25.52
+    },
+    {
+      "texto": "no",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "es",
+      "inicio": 25.627,
+      "fin": 25.68
+    },
+    {
+      "texto": "Juan.",
+      "inicio": 25.76,
+      "fin": 26.16
+    }
+  ]
+}

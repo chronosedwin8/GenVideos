@@ -1,0 +1,345 @@
+{
+  "num": "02",
+  "titulo": "El error escondido",
+  "texto": "La fórmula pide la columna tres de una tabla que solo tiene dos. Eso da un error de referencia, pero como está envuelta en si error, la hoja dice no encontrado. Una mentira. La solución es si punto ene de: solo atrapa el error de no encontrado, y deja ver cualquier otro error, para que lo corrijas. Regla: primero haz que la fórmula funcione, y después protégela.",
+  "texto_tts": "La fórmula pide la columna tres de una tabla que solo tiene dos. Eso da un error de referencia, pero como está envuelta en si error, la hoja dice no encontrado. Una mentira. La solución es si punto ene de: solo atrapa el error de no encontrado, y deja ver cualquier otro error, para que lo corrijas. Regla: primero haz que la fórmula funcione, y después protégela.",
+  "modelo": "eleven_v3",
+  "duracion": 28.08,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "pide",
+      "inicio": 0.76,
+      "fin": 1.12
+    },
+    {
+      "texto": "la",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "columna",
+      "inicio": 1.27,
+      "fin": 1.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.856,
+      "fin": 2.24
+    },
+    {
+      "texto": "de",
+      "inicio": 2.32,
+      "fin": 2.48
+    },
+    {
+      "texto": "una",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "tabla",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "que",
+      "inicio": 3.18,
+      "fin": 3.36
+    },
+    {
+      "texto": "solo",
+      "inicio": 3.408,
+      "fin": 3.6
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.64,
+      "fin": 3.84
+    },
+    {
+      "texto": "dos.",
+      "inicio": 3.94,
+      "fin": 4.4
+    },
+    {
+      "texto": "Eso",
+      "inicio": 4.84,
+      "fin": 5.44
+    },
+    {
+      "texto": "da",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "un",
+      "inicio": 5.573,
+      "fin": 5.68
+    },
+    {
+      "texto": "error",
+      "inicio": 5.72,
+      "fin": 5.92
+    },
+    {
+      "texto": "de",
+      "inicio": 5.973,
+      "fin": 6.08
+    },
+    {
+      "texto": "referencia,",
+      "inicio": 6.138,
+      "fin": 7.2
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.248,
+      "fin": 7.44
+    },
+    {
+      "texto": "como",
+      "inicio": 7.472,
+      "fin": 7.6
+    },
+    {
+      "texto": "está",
+      "inicio": 7.648,
+      "fin": 7.84
+    },
+    {
+      "texto": "envuelta",
+      "inicio": 7.88,
+      "fin": 8.24
+    },
+    {
+      "texto": "en",
+      "inicio": 8.293,
+      "fin": 8.4
+    },
+    {
+      "texto": "si",
+      "inicio": 8.48,
+      "fin": 8.64
+    },
+    {
+      "texto": "error,",
+      "inicio": 8.707,
+      "fin": 9.28
+    },
+    {
+      "texto": "la",
+      "inicio": 9.333,
+      "fin": 9.44
+    },
+    {
+      "texto": "hoja",
+      "inicio": 9.493,
+      "fin": 9.76
+    },
+    {
+      "texto": "dice",
+      "inicio": 9.84,
+      "fin": 10.16
+    },
+    {
+      "texto": "no",
+      "inicio": 10.267,
+      "fin": 10.48
+    },
+    {
+      "texto": "encontrado.",
+      "inicio": 10.553,
+      "fin": 11.68
+    },
+    {
+      "texto": "Una",
+      "inicio": 11.78,
+      "fin": 12.08
+    },
+    {
+      "texto": "mentira.",
+      "inicio": 12.144,
+      "fin": 12.72
+    },
+    {
+      "texto": "La",
+      "inicio": 12.853,
+      "fin": 13.12
+    },
+    {
+      "texto": "solución",
+      "inicio": 13.16,
+      "fin": 13.6
+    },
+    {
+      "texto": "es",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "si",
+      "inicio": 13.92,
+      "fin": 14.24
+    },
+    {
+      "texto": "punto",
+      "inicio": 14.32,
+      "fin": 14.72
+    },
+    {
+      "texto": "ene",
+      "inicio": 14.8,
+      "fin": 15.04
+    },
+    {
+      "texto": "de:",
+      "inicio": 15.227,
+      "fin": 15.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.824,
+      "fin": 16.4
+    },
+    {
+      "texto": "atrapa",
+      "inicio": 16.44,
+      "fin": 16.72
+    },
+    {
+      "texto": "el",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "error",
+      "inicio": 16.853,
+      "fin": 17.12
+    },
+    {
+      "texto": "de",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "no",
+      "inicio": 17.387,
+      "fin": 17.6
+    },
+    {
+      "texto": "encontrado,",
+      "inicio": 17.673,
+      "fin": 18.48
+    },
+    {
+      "texto": "y",
+      "inicio": 18.6,
+      "fin": 18.72
+    },
+    {
+      "texto": "deja",
+      "inicio": 18.8,
+      "fin": 19.12
+    },
+    {
+      "texto": "ver",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 19.344,
+      "fin": 19.92
+    },
+    {
+      "texto": "otro",
+      "inicio": 20.0,
+      "fin": 20.32
+    },
+    {
+      "texto": "error,",
+      "inicio": 20.387,
+      "fin": 21.2
+    },
+    {
+      "texto": "para",
+      "inicio": 21.232,
+      "fin": 21.36
+    },
+    {
+      "texto": "que",
+      "inicio": 21.38,
+      "fin": 21.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.493,
+      "fin": 21.6
+    },
+    {
+      "texto": "corrijas.",
+      "inicio": 21.64,
+      "fin": 22.32
+    },
+    {
+      "texto": "Regla:",
+      "inicio": 22.56,
+      "fin": 23.52
+    },
+    {
+      "texto": "primero",
+      "inicio": 23.63,
+      "fin": 24.4
+    },
+    {
+      "texto": "haz",
+      "inicio": 24.46,
+      "fin": 24.64
+    },
+    {
+      "texto": "que",
+      "inicio": 24.68,
+      "fin": 24.8
+    },
+    {
+      "texto": "la",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 25.0,
+      "fin": 25.36
+    },
+    {
+      "texto": "funcione,",
+      "inicio": 25.424,
+      "fin": 26.08
+    },
+    {
+      "texto": "y",
+      "inicio": 26.24,
+      "fin": 26.4
+    },
+    {
+      "texto": "después",
+      "inicio": 26.48,
+      "fin": 27.04
+    },
+    {
+      "texto": "protégela.",
+      "inicio": 27.152,
+      "fin": 28.08
+    }
+  ]
+}

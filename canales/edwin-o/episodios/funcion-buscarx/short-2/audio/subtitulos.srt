@@ -1,0 +1,71 @@
+1
+00:00:00,142 --> 00:00:03,040
+Un cliente compra treinta y siete unidades.
+
+2
+00:00:03,120 --> 00:00:04,560
+¿Qué descuento le toca?
+
+3
+00:00:04,960 --> 00:00:06,000
+Mi tabla dice:
+
+4
+00:00:06,053 --> 00:00:08,560
+desde diez unidades, cinco por ciento;
+
+5
+00:00:08,693 --> 00:00:11,680
+desde cincuenta, diez por ciento.
+
+6
+00:00:11,920 --> 00:00:13,760
+Treinta y siete no está en la
+
+7
+00:00:13,827 --> 00:00:16,080
+tabla, así que una búsqueda exacta da
+
+8
+00:00:16,147 --> 00:00:17,080
+error.
+
+9
+00:00:17,380 --> 00:00:19,960
+Uso buscar equis con el quinto argumento
+
+10
+00:00:19,973 --> 00:00:21,280
+en menos uno:
+
+11
+00:00:21,333 --> 00:00:23,200
+si no lo encuentra exacto, toma el
+
+12
+00:00:23,248 --> 00:00:24,480
+siguiente valor menor.
+
+13
+00:00:24,740 --> 00:00:26,880
+Treinta y siete cae en el rango
+
+14
+00:00:26,933 --> 00:00:27,920
+desde diez:
+
+15
+00:00:27,960 --> 00:00:28,960
+cinco por ciento.
+
+16
+00:00:29,060 --> 00:00:31,120
+Una fórmula, cero errores.
+
+17
+00:00:31,520 --> 00:00:33,920
+Mira el video completo en el canal,
+
+18
+00:00:33,960 --> 00:00:36,640
+y sígueme para no perderte la serie.

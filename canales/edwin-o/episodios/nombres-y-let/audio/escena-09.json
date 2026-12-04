@@ -1,0 +1,325 @@
+{
+  "num": "09",
+  "titulo": "Versión 3: LET y nombres",
+  "texto": "Versión tres: let más nombres. En la hoja de tarifas, a la columna de productos le puse el nombre Productos, a la de precios, Precios, y a la celda del IVA, IVA. Ahora la fórmula dice: precio es buscar equis del producto en Productos, devolviendo Precios; total es precio por cantidad por IVA. Noventa y tres caracteres, y se lee como una frase.",
+  "texto_tts": "Versión tres: let más nombres. En la hoja de tarifas, a la columna de productos le puse el nombre Productos, a la de precios, Precios, y a la celda del IVA, IVA. Ahora la fórmula dice: precio es buscar equis del producto en Productos, devolviendo Precios; total es precio por cantidad por IVA. Noventa y tres caracteres, y se lee como una frase.",
+  "modelo": "eleven_v3",
+  "duracion": 30.64,
+  "palabras": [
+    {
+      "texto": "Versión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.4,
+      "fin": 0.88
+    },
+    {
+      "texto": "let",
+      "inicio": 1.02,
+      "fin": 1.44
+    },
+    {
+      "texto": "más",
+      "inicio": 1.56,
+      "fin": 1.92
+    },
+    {
+      "texto": "nombres.",
+      "inicio": 2.02,
+      "fin": 2.8
+    },
+    {
+      "texto": "En",
+      "inicio": 3.093,
+      "fin": 3.68
+    },
+    {
+      "texto": "la",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "hoja",
+      "inicio": 3.813,
+      "fin": 4.08
+    },
+    {
+      "texto": "de",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "tarifas,",
+      "inicio": 4.227,
+      "fin": 4.8
+    },
+    {
+      "texto": "a",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "la",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "columna",
+      "inicio": 5.18,
+      "fin": 5.6
+    },
+    {
+      "texto": "de",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "productos",
+      "inicio": 5.76,
+      "fin": 6.48
+    },
+    {
+      "texto": "le",
+      "inicio": 6.56,
+      "fin": 6.72
+    },
+    {
+      "texto": "puse",
+      "inicio": 6.76,
+      "fin": 7.04
+    },
+    {
+      "texto": "el",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "nombre",
+      "inicio": 7.166,
+      "fin": 7.44
+    },
+    {
+      "texto": "Productos,",
+      "inicio": 7.52,
+      "fin": 8.48
+    },
+    {
+      "texto": "a",
+      "inicio": 8.76,
+      "fin": 9.04
+    },
+    {
+      "texto": "la",
+      "inicio": 9.067,
+      "fin": 9.12
+    },
+    {
+      "texto": "de",
+      "inicio": 9.173,
+      "fin": 9.28
+    },
+    {
+      "texto": "precios,",
+      "inicio": 9.36,
+      "fin": 10.24
+    },
+    {
+      "texto": "Precios,",
+      "inicio": 10.304,
+      "fin": 11.28
+    },
+    {
+      "texto": "y",
+      "inicio": 11.32,
+      "fin": 11.36
+    },
+    {
+      "texto": "a",
+      "inicio": 11.4,
+      "fin": 11.44
+    },
+    {
+      "texto": "la",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "celda",
+      "inicio": 11.6,
+      "fin": 12.0
+    },
+    {
+      "texto": "del",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "IVA,",
+      "inicio": 12.28,
+      "fin": 13.12
+    },
+    {
+      "texto": "IVA.",
+      "inicio": 13.24,
+      "fin": 13.6
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 13.947,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.773,
+      "fin": 14.88
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 14.96,
+      "fin": 15.36
+    },
+    {
+      "texto": "dice:",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "texto": "precio",
+      "inicio": 16.023,
+      "fin": 17.12
+    },
+    {
+      "texto": "es",
+      "inicio": 17.227,
+      "fin": 17.44
+    },
+    {
+      "texto": "buscar",
+      "inicio": 17.509,
+      "fin": 17.92
+    },
+    {
+      "texto": "equis",
+      "inicio": 18.02,
+      "fin": 18.4
+    },
+    {
+      "texto": "del",
+      "inicio": 18.46,
+      "fin": 18.64
+    },
+    {
+      "texto": "producto",
+      "inicio": 18.711,
+      "fin": 19.28
+    },
+    {
+      "texto": "en",
+      "inicio": 19.36,
+      "fin": 19.52
+    },
+    {
+      "texto": "Productos,",
+      "inicio": 19.59,
+      "fin": 20.48
+    },
+    {
+      "texto": "devolviendo",
+      "inicio": 20.52,
+      "fin": 21.44
+    },
+    {
+      "texto": "Precios;",
+      "inicio": 21.536,
+      "fin": 22.24
+    },
+    {
+      "texto": "total",
+      "inicio": 22.493,
+      "fin": 23.76
+    },
+    {
+      "texto": "es",
+      "inicio": 23.893,
+      "fin": 24.16
+    },
+    {
+      "texto": "precio",
+      "inicio": 24.24,
+      "fin": 24.72
+    },
+    {
+      "texto": "por",
+      "inicio": 24.78,
+      "fin": 24.96
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 25.04,
+      "fin": 25.68
+    },
+    {
+      "texto": "por",
+      "inicio": 25.76,
+      "fin": 26.0
+    },
+    {
+      "texto": "IVA.",
+      "inicio": 26.2,
+      "fin": 26.64
+    },
+    {
+      "texto": "Noventa",
+      "inicio": 26.933,
+      "fin": 27.76
+    },
+    {
+      "texto": "y",
+      "inicio": 27.84,
+      "fin": 27.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 27.952,
+      "fin": 28.08
+    },
+    {
+      "texto": "caracteres,",
+      "inicio": 28.153,
+      "fin": 28.96
+    },
+    {
+      "texto": "y",
+      "inicio": 29.04,
+      "fin": 29.12
+    },
+    {
+      "texto": "se",
+      "inicio": 29.173,
+      "fin": 29.28
+    },
+    {
+      "texto": "lee",
+      "inicio": 29.34,
+      "fin": 29.52
+    },
+    {
+      "texto": "como",
+      "inicio": 29.584,
+      "fin": 29.84
+    },
+    {
+      "texto": "una",
+      "inicio": 29.88,
+      "fin": 30.0
+    },
+    {
+      "texto": "frase.",
+      "inicio": 30.08,
+      "fin": 30.64
+    }
+  ]
+}

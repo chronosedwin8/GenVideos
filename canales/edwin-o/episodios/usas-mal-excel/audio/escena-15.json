@@ -1,0 +1,390 @@
+{
+  "num": "15",
+  "titulo": "Bonus: arreglar el libro A en un minuto",
+  "texto": "Un bonus, por si ya tienes un libro con una hoja por mes y no quieres rehacerlo a mano. La función apilar v junta los datos de varias hojas, uno debajo del otro, en una sola lista. Con eso, filtrar y sumar te da otra vez los mil seiscientos cincuenta de Ana. Es un puente útil. Pero la solución de fondo sigue siendo una sola tabla, porque cada mes nuevo te obliga a tocar la fórmula.",
+  "texto_tts": "Un bonus, por si ya tienes un libro con una hoja por mes y no quieres rehacerlo a mano. La función apilar v junta los datos de varias hojas, uno debajo del otro, en una sola lista. Con eso, filtrar y sumar te da otra vez los mil seiscientos cincuenta de Ana. Es un puente útil. Pero la solución de fondo sigue siendo una sola tabla, porque cada mes nuevo te obliga a tocar la fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 29.84,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "bonus,",
+      "inicio": 0.24,
+      "fin": 1.12
+    },
+    {
+      "texto": "por",
+      "inicio": 1.16,
+      "fin": 1.28
+    },
+    {
+      "texto": "si",
+      "inicio": 1.307,
+      "fin": 1.36
+    },
+    {
+      "texto": "ya",
+      "inicio": 1.413,
+      "fin": 1.52
+    },
+    {
+      "texto": "tienes",
+      "inicio": 1.566,
+      "fin": 1.84
+    },
+    {
+      "texto": "un",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "libro",
+      "inicio": 2.067,
+      "fin": 2.4
+    },
+    {
+      "texto": "con",
+      "inicio": 2.5,
+      "fin": 2.8
+    },
+    {
+      "texto": "una",
+      "inicio": 2.86,
+      "fin": 3.04
+    },
+    {
+      "texto": "hoja",
+      "inicio": 3.12,
+      "fin": 3.36
+    },
+    {
+      "texto": "por",
+      "inicio": 3.42,
+      "fin": 3.6
+    },
+    {
+      "texto": "mes",
+      "inicio": 3.74,
+      "fin": 4.16
+    },
+    {
+      "texto": "y",
+      "inicio": 4.36,
+      "fin": 4.56
+    },
+    {
+      "texto": "no",
+      "inicio": 4.613,
+      "fin": 4.72
+    },
+    {
+      "texto": "quieres",
+      "inicio": 4.76,
+      "fin": 5.04
+    },
+    {
+      "texto": "rehacerlo",
+      "inicio": 5.08,
+      "fin": 5.48
+    },
+    {
+      "texto": "a",
+      "inicio": 5.5,
+      "fin": 5.52
+    },
+    {
+      "texto": "mano.",
+      "inicio": 5.584,
+      "fin": 6.0
+    },
+    {
+      "texto": "La",
+      "inicio": 6.187,
+      "fin": 6.56
+    },
+    {
+      "texto": "función",
+      "inicio": 6.62,
+      "fin": 7.04
+    },
+    {
+      "texto": "apilar",
+      "inicio": 7.173,
+      "fin": 7.76
+    },
+    {
+      "texto": "v",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "junta",
+      "inicio": 8.52,
+      "fin": 9.04
+    },
+    {
+      "texto": "los",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "datos",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "de",
+      "inicio": 9.547,
+      "fin": 9.6
+    },
+    {
+      "texto": "varias",
+      "inicio": 9.657,
+      "fin": 10.0
+    },
+    {
+      "texto": "hojas,",
+      "inicio": 10.053,
+      "fin": 10.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 11.06,
+      "fin": 11.36
+    },
+    {
+      "texto": "debajo",
+      "inicio": 11.44,
+      "fin": 11.92
+    },
+    {
+      "texto": "del",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "otro,",
+      "inicio": 12.144,
+      "fin": 12.72
+    },
+    {
+      "texto": "en",
+      "inicio": 12.773,
+      "fin": 12.88
+    },
+    {
+      "texto": "una",
+      "inicio": 12.94,
+      "fin": 13.12
+    },
+    {
+      "texto": "sola",
+      "inicio": 13.168,
+      "fin": 13.36
+    },
+    {
+      "texto": "lista.",
+      "inicio": 13.427,
+      "fin": 13.84
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.04,
+      "fin": 14.64
+    },
+    {
+      "texto": "eso,",
+      "inicio": 14.7,
+      "fin": 15.04
+    },
+    {
+      "texto": "filtrar",
+      "inicio": 15.107,
+      "fin": 15.6
+    },
+    {
+      "texto": "y",
+      "inicio": 15.68,
+      "fin": 15.76
+    },
+    {
+      "texto": "sumar",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "texto": "te",
+      "inicio": 16.427,
+      "fin": 16.8
+    },
+    {
+      "texto": "da",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "otra",
+      "inicio": 17.008,
+      "fin": 17.2
+    },
+    {
+      "texto": "vez",
+      "inicio": 17.32,
+      "fin": 17.68
+    },
+    {
+      "texto": "los",
+      "inicio": 17.78,
+      "fin": 18.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.12,
+      "fin": 18.24
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 18.32,
+      "fin": 18.88
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 18.92,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.44,
+      "fin": 19.6
+    },
+    {
+      "texto": "Ana.",
+      "inicio": 19.66,
+      "fin": 19.92
+    },
+    {
+      "texto": "Es",
+      "inicio": 20.107,
+      "fin": 20.48
+    },
+    {
+      "texto": "un",
+      "inicio": 20.533,
+      "fin": 20.64
+    },
+    {
+      "texto": "puente",
+      "inicio": 20.693,
+      "fin": 21.04
+    },
+    {
+      "texto": "útil.",
+      "inicio": 21.12,
+      "fin": 21.92
+    },
+    {
+      "texto": "Pero",
+      "inicio": 22.0,
+      "fin": 22.32
+    },
+    {
+      "texto": "la",
+      "inicio": 22.373,
+      "fin": 22.48
+    },
+    {
+      "texto": "solución",
+      "inicio": 22.54,
+      "fin": 22.96
+    },
+    {
+      "texto": "de",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "fondo",
+      "inicio": 23.2,
+      "fin": 23.6
+    },
+    {
+      "texto": "sigue",
+      "inicio": 23.733,
+      "fin": 24.4
+    },
+    {
+      "texto": "siendo",
+      "inicio": 24.457,
+      "fin": 24.8
+    },
+    {
+      "texto": "una",
+      "inicio": 24.92,
+      "fin": 25.28
+    },
+    {
+      "texto": "sola",
+      "inicio": 25.344,
+      "fin": 25.6
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 25.667,
+      "fin": 26.64
+    },
+    {
+      "texto": "porque",
+      "inicio": 26.697,
+      "fin": 27.04
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.088,
+      "fin": 27.28
+    },
+    {
+      "texto": "mes",
+      "inicio": 27.34,
+      "fin": 27.52
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 27.6,
+      "fin": 28.0
+    },
+    {
+      "texto": "te",
+      "inicio": 28.107,
+      "fin": 28.32
+    },
+    {
+      "texto": "obliga",
+      "inicio": 28.387,
+      "fin": 28.76
+    },
+    {
+      "texto": "a",
+      "inicio": 28.78,
+      "fin": 28.8
+    },
+    {
+      "texto": "tocar",
+      "inicio": 28.853,
+      "fin": 29.12
+    },
+    {
+      "texto": "la",
+      "inicio": 29.147,
+      "fin": 29.2
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 29.28,
+      "fin": 29.84
+    }
+  ]
+}

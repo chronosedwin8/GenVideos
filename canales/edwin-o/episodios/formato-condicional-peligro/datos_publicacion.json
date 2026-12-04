@@ -1,0 +1,99 @@
+{
+ "titulo": "¿Puedes confiar en los colores de Excel? El peligro del formato condicional",
+ "titulos_alternativos": [
+  "Debe 500 y Excel lo pinta como si debiera más de 1000",
+  "4 errores del formato condicional que no muestran aviso"
+ ],
+ "intro": "Puse a prueba el formato condicional con cuatro errores de la vida real: un saldo de 500 guardado como texto que se pinta como si fuera mayor a 1000, cuatro celdas rojas cuando CONTAR.SI dice dos, una regla sin el signo $ que pinta media fila, reglas en el orden equivocado y una escala de color que esconde las diferencias. Leí el color real que muestra Excel en cada celda. Y te muestro cómo hacer informes que se entiendan sin depender del color.",
+ "aprenderas": [
+  "Por qué un texto se pinta como número grande",
+  "ESNUMERO para encontrar números guardados como texto",
+  "Reglas con fórmula y el signo $",
+  "El orden de las reglas",
+  "Escalas de 2 y 3 colores",
+  "Informes legibles sin color"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Prueba 1: el texto que se pinta",
+  "08": "El conteo que no cuadra",
+  "09": "Prueba 2: la fórmula sin el signo pesos",
+  "10": "Prueba 3: el orden de las reglas",
+  "11": "Prueba 4: la escala engañosa",
+  "12": "Lo que el color no puede hacer",
+  "13": "Resultado",
+  "14": "Solución 1: el dato primero",
+  "15": "Solución 2: más que color",
+  "16": "Solución 3: revisar las reglas",
+  "17": "Comprobar si son números",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "MedlinePlus (Biblioteca Nacional de Medicina de EE. UU.): deficiencia de visión del color",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FormatoCondicional",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "formato condicional excel",
+  "formato condicional con formula",
+  "escala de color excel",
+  "numeros como texto excel",
+  "accesibilidad excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-05-06 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Debe 500 y Excel lo pinta como si debiera más de 1000 #shorts",
+   "descripcion": "Un número guardado como texto engaña al formato condicional. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "formato condicional excel",
+    "formato condicional con formula",
+    "escala de color excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-07 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tu formato condicional pinta la mitad de la fila #shorts",
+   "descripcion": "La solución es un solo signo: $B2. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "formato condicional excel",
+    "formato condicional con formula",
+    "escala de color excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-10 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

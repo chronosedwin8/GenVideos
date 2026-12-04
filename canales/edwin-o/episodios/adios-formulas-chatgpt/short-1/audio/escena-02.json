@@ -1,0 +1,315 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Le pedí las ventas de Ana del uno al quince de marzo. Usó menor o igual que el quince. Pero una venta del quince a las tres de la tarde quedó por fuera, porque el quince, para Excel, es el quince a la medianoche. Dio mil cincuenta en vez de dos mil cincuenta. La versión segura es: menor que el dieciséis.",
+  "texto_tts": "Le pedí las ventas de Ana del uno al quince de marzo. Usó menor o igual que el quince. Pero una venta del quince a las tres de la tarde quedó por fuera, porque el quince, para Excel, es el quince a la medianoche. Dio mil cincuenta en vez de dos mil cincuenta. La versión segura es: menor que el dieciséis.",
+  "modelo": "eleven_v3",
+  "duracion": 21.04,
+  "palabras": [
+    {
+      "texto": "Le",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "pedí",
+      "inicio": 0.14,
+      "fin": 0.4
+    },
+    {
+      "texto": "las",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "ventas",
+      "inicio": 0.606,
+      "fin": 0.88
+    },
+    {
+      "texto": "de",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "Ana",
+      "inicio": 1.1,
+      "fin": 1.28
+    },
+    {
+      "texto": "del",
+      "inicio": 1.34,
+      "fin": 1.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 1.58,
+      "fin": 1.76
+    },
+    {
+      "texto": "al",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "quince",
+      "inicio": 1.893,
+      "fin": 2.24
+    },
+    {
+      "texto": "de",
+      "inicio": 2.293,
+      "fin": 2.4
+    },
+    {
+      "texto": "marzo.",
+      "inicio": 2.467,
+      "fin": 2.88
+    },
+    {
+      "texto": "Usó",
+      "inicio": 2.987,
+      "fin": 3.28
+    },
+    {
+      "texto": "menor",
+      "inicio": 3.347,
+      "fin": 3.68
+    },
+    {
+      "texto": "o",
+      "inicio": 3.8,
+      "fin": 3.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 3.973,
+      "fin": 4.24
+    },
+    {
+      "texto": "que",
+      "inicio": 4.28,
+      "fin": 4.4
+    },
+    {
+      "texto": "el",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "quince.",
+      "inicio": 4.533,
+      "fin": 5.12
+    },
+    {
+      "texto": "Pero",
+      "inicio": 5.28,
+      "fin": 5.92
+    },
+    {
+      "texto": "una",
+      "inicio": 5.98,
+      "fin": 6.16
+    },
+    {
+      "texto": "venta",
+      "inicio": 6.227,
+      "fin": 6.56
+    },
+    {
+      "texto": "del",
+      "inicio": 6.6,
+      "fin": 6.72
+    },
+    {
+      "texto": "quince",
+      "inicio": 6.8,
+      "fin": 7.12
+    },
+    {
+      "texto": "a",
+      "inicio": 7.2,
+      "fin": 7.28
+    },
+    {
+      "texto": "las",
+      "inicio": 7.3,
+      "fin": 7.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 7.392,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "la",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "tarde",
+      "inicio": 7.827,
+      "fin": 8.16
+    },
+    {
+      "texto": "quedó",
+      "inicio": 8.224,
+      "fin": 8.56
+    },
+    {
+      "texto": "por",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "fuera,",
+      "inicio": 8.787,
+      "fin": 9.68
+    },
+    {
+      "texto": "porque",
+      "inicio": 9.714,
+      "fin": 9.92
+    },
+    {
+      "texto": "el",
+      "inicio": 9.947,
+      "fin": 10.0
+    },
+    {
+      "texto": "quince,",
+      "inicio": 10.08,
+      "fin": 10.64
+    },
+    {
+      "texto": "para",
+      "inicio": 10.672,
+      "fin": 10.8
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 10.867,
+      "fin": 11.44
+    },
+    {
+      "texto": "es",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "el",
+      "inicio": 11.573,
+      "fin": 11.68
+    },
+    {
+      "texto": "quince",
+      "inicio": 11.76,
+      "fin": 12.16
+    },
+    {
+      "texto": "a",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "la",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "medianoche.",
+      "inicio": 12.54,
+      "fin": 13.28
+    },
+    {
+      "texto": "Dio",
+      "inicio": 13.52,
+      "fin": 14.24
+    },
+    {
+      "texto": "mil",
+      "inicio": 14.3,
+      "fin": 14.48
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 14.56,
+      "fin": 15.2
+    },
+    {
+      "texto": "en",
+      "inicio": 15.333,
+      "fin": 15.6
+    },
+    {
+      "texto": "vez",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "de",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.94,
+      "fin": 16.0
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.06,
+      "fin": 16.24
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 16.28,
+      "fin": 16.96
+    },
+    {
+      "texto": "La",
+      "inicio": 17.2,
+      "fin": 17.68
+    },
+    {
+      "texto": "versión",
+      "inicio": 17.73,
+      "fin": 18.08
+    },
+    {
+      "texto": "segura",
+      "inicio": 18.14,
+      "fin": 18.56
+    },
+    {
+      "texto": "es:",
+      "inicio": 18.693,
+      "fin": 19.32
+    },
+    {
+      "texto": "menor",
+      "inicio": 19.38,
+      "fin": 19.68
+    },
+    {
+      "texto": "que",
+      "inicio": 19.78,
+      "fin": 20.08
+    },
+    {
+      "texto": "el",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 20.2,
+      "fin": 21.04
+    }
+  ]
+}

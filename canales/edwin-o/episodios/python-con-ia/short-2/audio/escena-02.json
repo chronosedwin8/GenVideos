@@ -1,0 +1,290 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Cuando tienes un libro de Excel abierto, Excel crea en la misma carpeta un archivo temporal que empieza con una virgulilla y un signo de dólar. Si tu programa lee todos los archivos de la carpeta, intenta abrir ese también, y falla. La solución es una línea: si el nombre empieza con virgulilla y dólar, sáltalo.",
+  "texto_tts": "Cuando tienes un libro de Excel abierto, Excel crea en la misma carpeta un archivo temporal que empieza con una virgulilla y un signo de dólar. Si tu programa lee todos los archivos de la carpeta, intenta abrir ese también, y falla. La solución es una línea: si el nombre empieza con virgulilla y dólar, sáltalo.",
+  "modelo": "eleven_v3",
+  "duracion": 21.28,
+  "palabras": [
+    {
+      "texto": "Cuando",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tienes",
+      "inicio": 0.286,
+      "fin": 0.56
+    },
+    {
+      "texto": "un",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "libro",
+      "inicio": 0.68,
+      "fin": 0.88
+    },
+    {
+      "texto": "de",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "Excel",
+      "inicio": 1.107,
+      "fin": 1.44
+    },
+    {
+      "texto": "abierto,",
+      "inicio": 1.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.707,
+      "fin": 3.04
+    },
+    {
+      "texto": "crea",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "en",
+      "inicio": 3.493,
+      "fin": 3.6
+    },
+    {
+      "texto": "la",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "misma",
+      "inicio": 3.72,
+      "fin": 3.92
+    },
+    {
+      "texto": "carpeta",
+      "inicio": 3.984,
+      "fin": 4.56
+    },
+    {
+      "texto": "un",
+      "inicio": 4.64,
+      "fin": 4.8
+    },
+    {
+      "texto": "archivo",
+      "inicio": 4.86,
+      "fin": 5.28
+    },
+    {
+      "texto": "temporal",
+      "inicio": 5.351,
+      "fin": 5.92
+    },
+    {
+      "texto": "que",
+      "inicio": 6.0,
+      "fin": 6.24
+    },
+    {
+      "texto": "empieza",
+      "inicio": 6.28,
+      "fin": 6.56
+    },
+    {
+      "texto": "con",
+      "inicio": 6.6,
+      "fin": 6.72
+    },
+    {
+      "texto": "una",
+      "inicio": 6.76,
+      "fin": 6.88
+    },
+    {
+      "texto": "virgulilla",
+      "inicio": 6.94,
+      "fin": 7.6
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 7.92
+    },
+    {
+      "texto": "un",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "signo",
+      "inicio": 8.064,
+      "fin": 8.4
+    },
+    {
+      "texto": "de",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "dólar.",
+      "inicio": 8.533,
+      "fin": 9.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 9.627,
+      "fin": 10.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.053,
+      "fin": 10.16
+    },
+    {
+      "texto": "programa",
+      "inicio": 10.213,
+      "fin": 10.64
+    },
+    {
+      "texto": "lee",
+      "inicio": 10.72,
+      "fin": 10.96
+    },
+    {
+      "texto": "todos",
+      "inicio": 11.027,
+      "fin": 11.36
+    },
+    {
+      "texto": "los",
+      "inicio": 11.38,
+      "fin": 11.44
+    },
+    {
+      "texto": "archivos",
+      "inicio": 11.493,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "la",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "carpeta,",
+      "inicio": 12.144,
+      "fin": 12.96
+    },
+    {
+      "texto": "intenta",
+      "inicio": 13.017,
+      "fin": 13.44
+    },
+    {
+      "texto": "abrir",
+      "inicio": 13.48,
+      "fin": 13.68
+    },
+    {
+      "texto": "ese",
+      "inicio": 13.74,
+      "fin": 13.92
+    },
+    {
+      "texto": "también,",
+      "inicio": 13.98,
+      "fin": 14.48
+    },
+    {
+      "texto": "y",
+      "inicio": 14.84,
+      "fin": 15.2
+    },
+    {
+      "texto": "falla.",
+      "inicio": 15.28,
+      "fin": 15.76
+    },
+    {
+      "texto": "La",
+      "inicio": 16.053,
+      "fin": 16.64
+    },
+    {
+      "texto": "solución",
+      "inicio": 16.7,
+      "fin": 17.12
+    },
+    {
+      "texto": "es",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "una",
+      "inicio": 17.24,
+      "fin": 17.36
+    },
+    {
+      "texto": "línea:",
+      "inicio": 17.427,
+      "fin": 18.08
+    },
+    {
+      "texto": "si",
+      "inicio": 18.107,
+      "fin": 18.16
+    },
+    {
+      "texto": "el",
+      "inicio": 18.187,
+      "fin": 18.24
+    },
+    {
+      "texto": "nombre",
+      "inicio": 18.286,
+      "fin": 18.56
+    },
+    {
+      "texto": "empieza",
+      "inicio": 18.6,
+      "fin": 18.96
+    },
+    {
+      "texto": "con",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "virgulilla",
+      "inicio": 19.18,
+      "fin": 19.68
+    },
+    {
+      "texto": "y",
+      "inicio": 19.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "dólar,",
+      "inicio": 19.813,
+      "fin": 20.64
+    },
+    {
+      "texto": "sáltalo.",
+      "inicio": 20.72,
+      "fin": 21.28
+    }
+  ]
+}

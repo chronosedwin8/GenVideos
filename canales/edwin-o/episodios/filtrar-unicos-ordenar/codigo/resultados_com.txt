@@ -1,0 +1,14 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (COM).
+Forma antigua (INDICE+COINCIDIR+CONTAR.SI, 7 fórmulas copiadas hacia abajo): ['Ana', 'Luis', 'Marta', 'Pedro', 'Sofía', 'Juan', '']
+Texto de una de esas fórmulas: =SI.ERROR(INDICE($A$2:$A$13;COINCIDIR(0;CONTAR.SI($F$1:F2;$A$2:$A$13);0));"")
+UNICOS (1 fórmula) =UNICOS(A2:A13): [['Ana'], ['Luis'], ['Marta'], ['Pedro'], ['Sofía'], ['Juan']]
+ORDENAR(UNICOS) =ORDENAR(UNICOS(A2:A13)): [['Ana'], ['Juan'], ['Luis'], ['Marta'], ['Pedro'], ['Sofía']]
+FILTRAR zona Norte ordenado por monto desc =ORDENAR(FILTRAR(A2:D13;B2:B13="Norte");4;-1): [['Marta', 'Norte', 'Pan', '450'], ['Ana', 'Norte', 'Café', '300'], ['Ana', 'Norte', 'Té', '200'], ['Marta', 'Norte', 'Café', '150']]
+Top 3 general =TOMAR(ORDENAR(A2:D13;4;-1);3): [['Sofía', 'Sur', 'Café', '510'], ['Marta', 'Norte', 'Pan', '450'], ['Juan', 'Centro', 'Café', '400']]
+Suma por vendedor con UNICOS + SUMAR.SI =SUMAR.SI(A2:A13;UNICOS(A2:A13);D2:D13): [['500'], ['210'], ['600'], ['350'], ['570'], ['730']]
+Zona inexistente sin 3.er argumento =FILTRAR(A2:D13;B2:B13="Oeste"): #CALC!
+Con 3.er argumento =FILTRAR(A2:D13;B2:B13="Oeste";"Sin ventas"): Sin ventas
+Con un dato en H5 (dentro del derrame de UNICOS en H2): #¡DESBORDAMIENTO!
+Fila nueva A14 = «ANA» · UNICOS(A2:A14) = [['Ana'], ['Luis'], ['Marta'], ['Pedro'], ['Sofía'], ['Juan']] (no distingue mayúsculas)
+Las fórmulas con rango fijo A2:A13 no ven la fila 14 · ORDENAR(UNICOS(A2:A13)) sigue con 6 nombres
+Con Tabla (Ctrl+T) · =ORDENAR(UNICOS(Ventas[Vendedor])) antes: [['Ana'], ['Juan'], ['Luis'], ['Marta'], ['Pedro'], ['Sofía']] · después de agregar Valeria: [['Ana'], ['Juan'], ['Luis'], ['Marta'], ['Pedro'], ['Sofía'], ['Valeria']]

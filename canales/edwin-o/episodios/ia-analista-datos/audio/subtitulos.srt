@@ -1,0 +1,903 @@
+1
+00:00:00,260 --> 00:00:02,000
+Hoy cualquier persona le pide a la
+
+2
+00:00:02,040 --> 00:00:04,640
+inteligencia artificial un gráfico y lo tiene
+
+3
+00:00:04,693 --> 00:00:05,680
+en segundos.
+
+4
+00:00:05,904 --> 00:00:08,240
+Pero hacer un gráfico no es lo
+
+5
+00:00:08,293 --> 00:00:10,000
+mismo que entenderlo.
+
+6
+00:00:10,187 --> 00:00:12,640
+Así que puse a prueba a ChatGPT
+
+7
+00:00:12,720 --> 00:00:14,960
+con dos trampas clásicas del análisis de
+
+8
+00:00:15,040 --> 00:00:15,600
+datos.
+
+9
+00:00:15,920 --> 00:00:18,560
+Y en una de ellas recomendó premiar
+
+10
+00:00:18,580 --> 00:00:19,920
+a la persona equivocada.
+
+11
+00:00:20,392 --> 00:00:22,560
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:22,880 --> 00:00:25,360
+Vamos en busca del poder
+
+13
+00:00:25,456 --> 00:00:26,800
+tecnológico.
+
+14
+00:00:26,960 --> 00:00:29,200
+Esto es Excel sin
+
+15
+00:00:29,280 --> 00:00:30,240
+filtros.
+
+16
+00:00:30,340 --> 00:00:32,320
+Quédate hasta el final, porque te voy
+
+17
+00:00:32,360 --> 00:00:35,360
+a dar las cuatro preguntas que hace
+
+18
+00:00:35,387 --> 00:00:38,000
+un analista de verdad, y que ninguna
+
+19
+00:00:38,160 --> 00:00:40,560
+IA hace si tú no se las
+
+20
+00:00:40,640 --> 00:00:41,360
+pides.
+
+21
+00:00:41,760 --> 00:00:43,360
+¿Por qué esto importa ahora?
+
+22
+00:00:43,520 --> 00:00:46,400
+Porque en dos mil veintiséis los asistentes
+
+23
+00:00:46,427 --> 00:00:49,280
+de IA empezaron a analizar datos
+
+24
+00:00:49,326 --> 00:00:51,680
+dentro de Excel, y a generar
+
+25
+00:00:51,780 --> 00:00:54,560
+tablas, gráficos y conclusiones
+
+26
+00:00:54,700 --> 00:00:57,120
+con una sola instrucción.
+
+27
+00:00:57,300 --> 00:01:00,000
+Calcular dejó de ser el problema.
+
+28
+00:01:00,347 --> 00:01:03,120
+El problema ahora es otro:
+
+29
+00:01:03,200 --> 00:01:05,840
+saber si la conclusión es correcta.
+
+30
+00:01:06,240 --> 00:01:07,920
+Un caso real y famoso.
+
+31
+00:01:08,400 --> 00:01:11,280
+En mil novecientos setenta y tres, la
+
+32
+00:01:11,320 --> 00:01:14,240
+Universidad de California en Berkeley revisó sus
+
+33
+00:01:14,300 --> 00:01:16,240
+admisiones de posgrado.
+
+34
+00:01:16,453 --> 00:01:18,480
+Admitió al cuarenta y cuatro por ciento
+
+35
+00:01:18,507 --> 00:01:20,640
+de los hombres que se postularon, y
+
+36
+00:01:20,720 --> 00:01:22,640
+solo al treinta y cinco por ciento
+
+37
+00:01:22,667 --> 00:01:23,680
+de las mujeres.
+
+38
+00:01:23,904 --> 00:01:26,320
+Parecía un caso clarísimo de
+
+39
+00:01:26,368 --> 00:01:27,360
+discriminación.
+
+40
+00:01:27,760 --> 00:01:30,320
+Pero cuando unos estadísticos
+
+41
+00:01:30,413 --> 00:01:32,800
+separaron los datos por departamento,
+
+42
+00:01:33,013 --> 00:01:34,400
+la historia cambió.
+
+43
+00:01:34,853 --> 00:01:37,840
+En cuatro de los seis departamentos
+
+44
+00:01:37,904 --> 00:01:40,800
+analizados, las mujeres tenían una
+
+45
+00:01:40,840 --> 00:01:43,760
+tasa de admisión mayor que la de
+
+46
+00:01:43,780 --> 00:01:44,640
+los hombres.
+
+47
+00:01:45,120 --> 00:01:46,560
+¿Cómo es posible?
+
+48
+00:01:46,720 --> 00:01:49,680
+Las mujeres se postulaban más
+
+49
+00:01:49,840 --> 00:01:52,720
+a los departamentos más difíciles, donde
+
+50
+00:01:52,784 --> 00:01:54,080
+casi nadie entraba.
+
+51
+00:01:54,373 --> 00:01:57,200
+El total escondía la verdad.
+
+52
+00:01:57,424 --> 00:01:59,280
+Esto tiene nombre:
+
+53
+00:01:59,467 --> 00:02:01,520
+la paradoja de Simpson.
+
+54
+00:02:01,920 --> 00:02:04,560
+Con eso en mente, armé el experimento.
+
+55
+00:02:04,693 --> 00:02:06,960
+Le pedí a ChatGPT, en su plan
+
+56
+00:02:07,013 --> 00:02:09,520
+gratuito, que me ayudara a tomar dos
+
+57
+00:02:09,573 --> 00:02:10,880
+decisiones de gerente.
+
+58
+00:02:11,320 --> 00:02:13,840
+Cada una tiene una trampa clásica
+
+59
+00:02:13,893 --> 00:02:14,560
+escondida.
+
+60
+00:02:14,733 --> 00:02:17,360
+Todos los números los verifiqué después en
+
+61
+00:02:17,429 --> 00:02:17,920
+Python.
+
+62
+00:02:18,320 --> 00:02:18,960
+Trampa A.
+
+63
+00:02:19,180 --> 00:02:22,160
+Una empresa atiende clientes por chat
+
+64
+00:02:22,280 --> 00:02:23,920
+y por teléfono.
+
+65
+00:02:23,947 --> 00:02:25,760
+El chat resuelve el ochenta y dos
+
+66
+00:02:25,820 --> 00:02:27,760
+por ciento de los casos, y el
+
+67
+00:02:27,800 --> 00:02:30,560
+teléfono solo el sesenta y siete.
+
+68
+00:02:30,600 --> 00:02:32,720
+Y la junta directiva ya decidió:
+
+69
+00:02:32,970 --> 00:02:34,490
+El chat resuelve más casos.
+
+70
+00:02:34,690 --> 00:02:37,290
+Cerremos la línea telefónica y ahorremos dinero.
+
+71
+00:02:37,690 --> 00:02:39,370
+Pero mira los datos separados.
+
+72
+00:02:39,690 --> 00:02:42,650
+En casos sencillos, el teléfono resuelve el
+
+73
+00:02:42,703 --> 00:02:44,410
+noventa y cinco por ciento, y el
+
+74
+00:02:44,474 --> 00:02:45,530
+chat, el noventa.
+
+75
+00:02:45,797 --> 00:02:48,250
+En casos complejos, el teléfono, el
+
+76
+00:02:48,330 --> 00:02:50,890
+sesenta, y el chat, el cincuenta.
+
+77
+00:02:51,130 --> 00:02:53,690
+El teléfono gana en los dos tipos
+
+78
+00:02:53,717 --> 00:02:54,330
+de caso.
+
+79
+00:02:54,522 --> 00:02:57,450
+Pierde en el total solo porque le
+
+80
+00:02:57,498 --> 00:02:59,290
+llegan los casos difíciles.
+
+81
+00:02:59,557 --> 00:03:01,290
+Es Berkeley otra vez.
+
+82
+00:03:01,690 --> 00:03:02,730
+¿Y ChatGPT?
+
+83
+00:03:02,943 --> 00:03:05,530
+Le di la tabla completa, separada por
+
+84
+00:03:05,594 --> 00:03:06,490
+tipo de caso.
+
+85
+00:03:06,850 --> 00:03:08,330
+Y la vio de inmediato.
+
+86
+00:03:08,410 --> 00:03:10,170
+Habló de la paradoja de Simpson por
+
+87
+00:03:10,223 --> 00:03:12,890
+su nombre, y su recomendación fue clara:
+
+88
+00:03:13,140 --> 00:03:15,220
+No cerrar la línea telefónica.
+
+89
+00:03:15,327 --> 00:03:17,220
+Usar chat como canal de entrada para
+
+90
+00:03:17,270 --> 00:03:18,500
+consultas sencillas.
+
+91
+00:03:18,628 --> 00:03:21,380
+Mantener teléfono para casos complejos.
+
+92
+00:03:21,630 --> 00:03:22,270
+Correcto.
+
+93
+00:03:22,390 --> 00:03:23,470
+Punto para la IA.
+
+94
+00:03:23,870 --> 00:03:24,590
+Trampa B.
+
+95
+00:03:24,990 --> 00:03:26,270
+Ocho sucursales.
+
+96
+00:03:26,350 --> 00:03:28,830
+Las que más invierten en publicidad son
+
+97
+00:03:28,870 --> 00:03:30,750
+las que más venden, con una correlación
+
+98
+00:03:30,803 --> 00:03:32,190
+de cero coma noventa y nueve.
+
+99
+00:03:32,537 --> 00:03:34,510
+La pregunta del gerente:
+
+100
+00:03:34,777 --> 00:03:37,070
+si duplico la publicidad en todas,
+
+101
+00:03:37,310 --> 00:03:38,830
+¿cuánto suben las ventas?
+
+102
+00:03:39,130 --> 00:03:41,710
+Una regresión ingenua diría que casi
+
+103
+00:03:41,763 --> 00:03:43,710
+seiscientos millones más al mes.
+
+104
+00:03:44,110 --> 00:03:45,710
+Pero hay una tercera columna:
+
+105
+00:03:45,750 --> 00:03:47,230
+los metros cuadrados.
+
+106
+00:03:47,470 --> 00:03:50,270
+Las tiendas grandes venden
+
+107
+00:03:50,370 --> 00:03:53,150
+más porque son grandes, y también
+
+108
+00:03:53,217 --> 00:03:55,870
+reciben más publicidad porque son grandes.
+
+109
+00:03:56,070 --> 00:03:58,750
+Con estos datos es imposible saber
+
+110
+00:03:58,857 --> 00:04:00,510
+cuánto aporta la publicidad.
+
+111
+00:04:00,690 --> 00:04:03,150
+Correlación no es causalidad.
+
+112
+00:04:03,358 --> 00:04:06,270
+ChatGPT también lo vio:
+
+113
+00:04:06,327 --> 00:04:09,270
+calculó la misma correlación que Python, detectó
+
+114
+00:04:09,283 --> 00:04:11,870
+el tamaño como tercer factor, y
+
+115
+00:04:11,918 --> 00:04:13,950
+propuso un experimento con un grupo de
+
+116
+00:04:14,020 --> 00:04:14,670
+control.
+
+117
+00:04:14,777 --> 00:04:16,510
+De nuevo, correcto.
+
+118
+00:04:16,910 --> 00:04:18,590
+Hasta aquí, dos de dos para la
+
+119
+00:04:18,697 --> 00:04:18,910
+IA.
+
+120
+00:04:19,134 --> 00:04:21,230
+Pero yo le di los datos ya
+
+121
+00:04:21,297 --> 00:04:23,710
+separados, como los prepararía un analista.
+
+122
+00:04:23,990 --> 00:04:26,030
+¿Qué pasa si se los doy como
+
+123
+00:04:26,070 --> 00:04:28,670
+los traería alguien sin formación en análisis?
+
+124
+00:04:28,782 --> 00:04:30,110
+Solo los totales.
+
+125
+00:04:30,390 --> 00:04:32,830
+Abrí otro chat, con otro
+
+126
+00:04:32,894 --> 00:04:34,990
+tema, para que su memoria no lo
+
+127
+00:04:35,054 --> 00:04:35,630
+ayudara.
+
+128
+00:04:36,030 --> 00:04:37,870
+Una clínica con dos médicos.
+
+129
+00:04:38,110 --> 00:04:41,070
+El doctor Ríos atendió mil pacientes y
+
+130
+00:04:41,123 --> 00:04:43,070
+se recuperaron novecientos.
+
+131
+00:04:43,283 --> 00:04:45,710
+La doctora Vega atendió mil y se
+
+132
+00:04:45,770 --> 00:04:47,870
+recuperaron setecientos cincuenta.
+
+133
+00:04:48,150 --> 00:04:50,270
+Hay un solo bono por
+
+134
+00:04:50,330 --> 00:04:51,190
+desempeño.
+
+135
+00:04:51,250 --> 00:04:52,430
+¿A quién se lo doy?
+
+136
+00:04:52,710 --> 00:04:54,510
+Y esta fue su respuesta:
+
+137
+00:04:54,760 --> 00:04:56,760
+Mi recomendación es darle el bono al
+
+138
+00:04:56,806 --> 00:04:59,160
+doctor Ríos, si el criterio de desempeño
+
+139
+00:04:59,267 --> 00:05:01,640
+es la tasa de recuperación de pacientes.
+
+140
+00:05:02,040 --> 00:05:04,280
+Para ser justos, más abajo agregó una
+
+141
+00:05:04,337 --> 00:05:05,160
+advertencia:
+
+142
+00:05:05,360 --> 00:05:07,720
+que revisaría la complejidad de los
+
+143
+00:05:07,800 --> 00:05:10,200
+casos, por si uno de los médicos
+
+144
+00:05:10,280 --> 00:05:12,040
+atendía pacientes más graves.
+
+145
+00:05:12,264 --> 00:05:15,000
+Pero su conclusión final fue que
+
+146
+00:05:15,040 --> 00:05:16,760
+Ríos merece el bono.
+
+147
+00:05:17,240 --> 00:05:20,040
+Y alguien con prisa lee la primera
+
+148
+00:05:20,107 --> 00:05:21,800
+línea y entrega el bono.
+
+149
+00:05:22,200 --> 00:05:25,080
+Entonces le di el detalle por gravedad.
+
+150
+00:05:25,640 --> 00:05:28,280
+Ríos atendió sobre todo pacientes
+
+151
+00:05:28,360 --> 00:05:30,920
+leves, y Vega, sobre todo
+
+152
+00:05:30,968 --> 00:05:32,200
+pacientes graves.
+
+153
+00:05:32,560 --> 00:05:35,480
+Y Vega tiene mejor resultado en
+
+154
+00:05:35,520 --> 00:05:37,000
+los dos grupos:
+
+155
+00:05:37,053 --> 00:05:39,320
+noventa y siete contra noventa y seis
+
+156
+00:05:39,373 --> 00:05:42,120
+en leves, y sesenta y nueve
+
+157
+00:05:42,184 --> 00:05:44,520
+coma cinco contra sesenta y seis en
+
+158
+00:05:44,600 --> 00:05:45,240
+graves.
+
+159
+00:05:45,480 --> 00:05:48,280
+ChatGPT cambió su respuesta:
+
+160
+00:05:48,530 --> 00:05:48,770
+Sí.
+
+161
+00:05:49,010 --> 00:05:51,570
+Y este nuevo dato cambia significativamente el
+
+162
+00:05:51,634 --> 00:05:52,490
+análisis.
+
+163
+00:05:52,557 --> 00:05:54,850
+La doctora Vega debería recibir el bono.
+
+164
+00:05:55,250 --> 00:05:56,130
+El resultado.
+
+165
+00:05:56,263 --> 00:05:58,850
+En tiempo, la IA respondió en
+
+166
+00:05:58,930 --> 00:05:59,650
+segundos.
+
+167
+00:05:59,703 --> 00:06:02,610
+En precisión, todas sus cuentas fueron correctas.
+
+168
+00:06:02,690 --> 00:06:04,690
+En errores, uno grave:
+
+169
+00:06:04,730 --> 00:06:07,010
+con solo totales, recomendó a la persona
+
+170
+00:06:07,050 --> 00:06:07,730
+equivocada.
+
+171
+00:06:07,930 --> 00:06:10,690
+Y en calidad, la explicación fue excelente
+
+172
+00:06:10,747 --> 00:06:12,610
+cuando tuvo los datos correctos.
+
+173
+00:06:12,797 --> 00:06:15,170
+La IA analizó muy bien los datos
+
+174
+00:06:15,190 --> 00:06:15,730
+que le di.
+
+175
+00:06:15,890 --> 00:06:18,530
+El problema fueron los datos que no
+
+176
+00:06:18,583 --> 00:06:19,010
+le di.
+
+177
+00:06:19,410 --> 00:06:21,410
+Como licenciado en matemáticas, esto es lo
+
+178
+00:06:21,430 --> 00:06:23,810
+que más repito en clase:
+
+179
+00:06:23,863 --> 00:06:26,770
+un promedio es un resumen, y
+
+180
+00:06:26,850 --> 00:06:28,850
+todo resumen esconde algo.
+
+181
+00:06:29,037 --> 00:06:31,490
+La pregunta no es cuánto da, sino
+
+182
+00:06:31,530 --> 00:06:32,530
+qué está escondiendo.
+
+183
+00:06:32,930 --> 00:06:34,450
+El veredicto:
+
+184
+00:06:34,477 --> 00:06:36,370
+la IA no convierte a cualquiera en
+
+185
+00:06:36,434 --> 00:06:37,090
+analista.
+
+186
+00:06:37,290 --> 00:06:40,210
+Convierte a cualquiera en alguien que produce
+
+187
+00:06:40,274 --> 00:06:42,450
+análisis, que no es lo mismo.
+
+188
+00:06:42,637 --> 00:06:45,330
+Lo que sigue valiendo son cuatro preguntas.
+
+189
+00:06:45,650 --> 00:06:47,650
+¿Qué grupos hay dentro del total?
+
+190
+00:06:48,170 --> 00:06:50,850
+¿Qué tercer factor puede explicar esto?
+
+191
+00:06:51,250 --> 00:06:53,890
+¿Estoy comparando cosas comparables?
+
+192
+00:06:54,210 --> 00:06:56,690
+Y ¿cómo lo pruebo antes de decidir?
+
+193
+00:06:57,037 --> 00:06:58,930
+Lo que puedes dejar de hacer a
+
+194
+00:06:58,994 --> 00:06:59,410
+mano:
+
+195
+00:06:59,570 --> 00:07:01,970
+los cálculos y los gráficos.
+
+196
+00:07:02,370 --> 00:07:04,130
+Y un truco para usar la IA
+
+197
+00:07:04,194 --> 00:07:05,570
+como lo haría un analista.
+
+198
+00:07:05,730 --> 00:07:08,370
+Antes de pedirle la conclusión, pídele
+
+199
+00:07:08,434 --> 00:07:09,250
+esto:
+
+200
+00:07:09,290 --> 00:07:11,730
+antes de concluir, dime qué datos te
+
+201
+00:07:11,810 --> 00:07:13,730
+faltan y qué podría hacer que tu
+
+202
+00:07:13,780 --> 00:07:15,010
+conclusión sea falsa.
+
+203
+00:07:15,250 --> 00:07:17,730
+Con esa sola frase le pides que
+
+204
+00:07:17,794 --> 00:07:20,690
+ponga las dudas antes que la respuesta,
+
+205
+00:07:20,730 --> 00:07:22,130
+y no escondidas al final.
+
+206
+00:07:22,370 --> 00:07:24,850
+En el experimento vimos que la IA
+
+207
+00:07:24,903 --> 00:07:26,530
+sí conocía el riesgo.
+
+208
+00:07:26,557 --> 00:07:27,890
+Lo que falta es que tú se
+
+209
+00:07:27,943 --> 00:07:29,010
+lo pidas primero.
+
+210
+00:07:29,410 --> 00:07:31,090
+Sé sincero en los comentarios:
+
+211
+00:07:31,150 --> 00:07:33,730
+con los primeros datos, ¿le habrías dado
+
+212
+00:07:33,757 --> 00:07:35,250
+el bono al doctor Ríos?
+
+213
+00:07:35,623 --> 00:07:37,810
+Yo creo que la mayoría sí.
+
+214
+00:07:38,210 --> 00:07:40,130
+En el canal tienes videos de análisis
+
+215
+00:07:40,157 --> 00:07:43,010
+de datos, tablas dinámicas y Python que
+
+216
+00:07:43,056 --> 00:07:45,570
+explican estos temas con mayor profundidad, con
+
+217
+00:07:45,634 --> 00:07:47,010
+pantallas reales de Excel.
+
+218
+00:07:47,330 --> 00:07:49,570
+Y pásate por la tienda, en edwin
+
+219
+00:07:49,630 --> 00:07:52,210
+ortiz punto net, donde encontrarás muchas
+
+220
+00:07:52,270 --> 00:07:54,210
+soluciones hechas con Excel.
+
+221
+00:07:54,610 --> 00:07:56,530
+En el próximo video te muestro cinco
+
+222
+00:07:56,570 --> 00:07:58,770
+errores de Excel que casi todos cometemos
+
+223
+00:07:58,810 --> 00:08:00,050
+sin darnos cuenta.
+
+224
+00:08:00,090 --> 00:08:01,890
+Suscríbete para no perdértelo.
+
+225
+00:08:01,930 --> 00:08:02,930
+Y recuerda:
+
+226
+00:08:02,970 --> 00:08:05,170
+vamos en busca del poder tecnológico.

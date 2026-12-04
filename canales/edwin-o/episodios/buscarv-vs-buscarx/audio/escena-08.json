@@ -1,0 +1,342 @@
+{
+  "num": "08",
+  "titulo": "Prueba 3: insertar una columna",
+  "texto": "Prueba tres, la que te conté al inicio. Llega un compañero y dice: Le agregué a la lista una columna de categoría, para organizarla mejor. La inserta entre el código y el producto. Buscar uve sigue pidiendo la columna tres, que ahora es la del producto. Resultado: motor. Ningún error, solo un dato equivocado. Buscar equis se ajustó sola y sigue mostrando cuatrocientos cincuenta.",
+  "texto_tts": "Prueba tres, la que te conté al inicio. Llega un compañero y dice: {jefe}Le agregué a la lista una columna de categoría, para organizarla mejor.{/jefe} La inserta entre el código y el producto. Buscar uve sigue pidiendo la columna tres, que ahora es la del producto. Resultado: motor. Ningún error, solo un dato equivocado. Buscar equis se ajustó sola y sigue mostrando cuatrocientos cincuenta.",
+  "modelo": "eleven_v3",
+  "duracion": 25.3,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres,",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "texto": "la",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "que",
+      "inicio": 0.98,
+      "fin": 1.04
+    },
+    {
+      "texto": "te",
+      "inicio": 1.093,
+      "fin": 1.2
+    },
+    {
+      "texto": "conté",
+      "inicio": 1.248,
+      "fin": 1.52
+    },
+    {
+      "texto": "al",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "inicio.",
+      "inicio": 1.657,
+      "fin": 2.08
+    },
+    {
+      "texto": "Llega",
+      "inicio": 2.44,
+      "fin": 3.0
+    },
+    {
+      "texto": "un",
+      "inicio": 3.013,
+      "fin": 3.04
+    },
+    {
+      "texto": "compañero",
+      "inicio": 3.097,
+      "fin": 3.6
+    },
+    {
+      "texto": "y",
+      "inicio": 3.68,
+      "fin": 3.76
+    },
+    {
+      "texto": "dice:",
+      "inicio": 3.84,
+      "fin": 4.24
+    },
+    {
+      "texto": "Le",
+      "inicio": 4.97,
+      "fin": 5.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "agregué",
+      "inicio": 5.09,
+      "fin": 5.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "a",
+      "inicio": 5.39,
+      "fin": 5.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 5.423,
+      "fin": 5.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "lista",
+      "inicio": 5.53,
+      "fin": 5.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "una",
+      "inicio": 5.99,
+      "fin": 6.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "columna",
+      "inicio": 6.23,
+      "fin": 6.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 6.677,
+      "fin": 6.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "categoría,",
+      "inicio": 6.78,
+      "fin": 7.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 7.802,
+      "fin": 7.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "organizarla",
+      "inicio": 7.97,
+      "fin": 8.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mejor.",
+      "inicio": 8.543,
+      "fin": 8.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "La",
+      "inicio": 9.14,
+      "fin": 9.3
+    },
+    {
+      "texto": "inserta",
+      "inicio": 9.357,
+      "fin": 9.78
+    },
+    {
+      "texto": "entre",
+      "inicio": 9.82,
+      "fin": 10.02
+    },
+    {
+      "texto": "el",
+      "inicio": 10.047,
+      "fin": 10.1
+    },
+    {
+      "texto": "código",
+      "inicio": 10.169,
+      "fin": 10.58
+    },
+    {
+      "texto": "y",
+      "inicio": 10.62,
+      "fin": 10.66
+    },
+    {
+      "texto": "el",
+      "inicio": 10.687,
+      "fin": 10.74
+    },
+    {
+      "texto": "producto.",
+      "inicio": 10.811,
+      "fin": 11.46
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 11.54,
+      "fin": 12.02
+    },
+    {
+      "texto": "uve",
+      "inicio": 12.06,
+      "fin": 12.18
+    },
+    {
+      "texto": "sigue",
+      "inicio": 12.247,
+      "fin": 12.58
+    },
+    {
+      "texto": "pidiendo",
+      "inicio": 12.7,
+      "fin": 13.14
+    },
+    {
+      "texto": "la",
+      "inicio": 13.193,
+      "fin": 13.3
+    },
+    {
+      "texto": "columna",
+      "inicio": 13.35,
+      "fin": 13.7
+    },
+    {
+      "texto": "tres,",
+      "inicio": 13.78,
+      "fin": 14.26
+    },
+    {
+      "texto": "que",
+      "inicio": 14.28,
+      "fin": 14.34
+    },
+    {
+      "texto": "ahora",
+      "inicio": 14.38,
+      "fin": 14.58
+    },
+    {
+      "texto": "es",
+      "inicio": 14.607,
+      "fin": 14.66
+    },
+    {
+      "texto": "la",
+      "inicio": 14.687,
+      "fin": 14.74
+    },
+    {
+      "texto": "del",
+      "inicio": 14.78,
+      "fin": 14.9
+    },
+    {
+      "texto": "producto.",
+      "inicio": 14.971,
+      "fin": 15.62
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 15.7,
+      "fin": 16.5
+    },
+    {
+      "texto": "motor.",
+      "inicio": 16.593,
+      "fin": 17.58
+    },
+    {
+      "texto": "Ningún",
+      "inicio": 17.684,
+      "fin": 18.18
+    },
+    {
+      "texto": "error,",
+      "inicio": 18.247,
+      "fin": 18.9
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.948,
+      "fin": 19.14
+    },
+    {
+      "texto": "un",
+      "inicio": 19.167,
+      "fin": 19.22
+    },
+    {
+      "texto": "dato",
+      "inicio": 19.268,
+      "fin": 19.46
+    },
+    {
+      "texto": "equivocado.",
+      "inicio": 19.5,
+      "fin": 20.18
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 20.44,
+      "fin": 21.38
+    },
+    {
+      "texto": "equis",
+      "inicio": 21.44,
+      "fin": 21.7
+    },
+    {
+      "texto": "se",
+      "inicio": 21.833,
+      "fin": 22.1
+    },
+    {
+      "texto": "ajustó",
+      "inicio": 22.167,
+      "fin": 22.74
+    },
+    {
+      "texto": "sola",
+      "inicio": 22.788,
+      "fin": 22.98
+    },
+    {
+      "texto": "y",
+      "inicio": 23.1,
+      "fin": 23.22
+    },
+    {
+      "texto": "sigue",
+      "inicio": 23.273,
+      "fin": 23.54
+    },
+    {
+      "texto": "mostrando",
+      "inicio": 23.58,
+      "fin": 24.02
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 24.077,
+      "fin": 24.66
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 24.7,
+      "fin": 25.3
+    }
+  ]
+}

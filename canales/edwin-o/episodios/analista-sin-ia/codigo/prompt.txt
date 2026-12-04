@@ -1,0 +1,13 @@
+## Mensaje 1 (28 nov 2026, chat nuevo, plan gratuito)
+Soy analista y uso Excel 365 en español. Tengo una tabla de Excel llamada Datos con esta exportación (columnas Fecha, Cliente y Monto; todo llega como texto):
+[exportacion.csv]
+Necesito el código M completo de Power Query para limpiarla: Fecha como tipo fecha (los datos vienen en día/mes/año), Cliente sin espacios sobrantes y en formato nombre propio, Monto como número decimal, y quitar las filas duplicadas. Dame solo el código para pegar en el editor avanzado; la consulta debe empezar con Excel.CurrentWorkbook(){[Name="Datos"]}[Content].
+→ Respuesta: m_chatgpt_v1.pq
+
+## Mensaje 2
+Al cargar la consulta me sale este error: [DataFormat.Error] We couldn't parse the input provided as a Date value. Corrígelo y dame el código completo.
+→ Respuesta: m_chatgpt_v2.pq. ChatGPT añadió: «6 abr 2026 → 06/04/2026», «1.050 → 1050», «Los valores que no puedan convertirse se quedan como null en lugar de generar un error que interrumpa toda la consulta».
+
+## Mensaje 3
+Revisé el resultado: la fecha de Marta Díaz (6 abr 2026) quedó vacía, aunque dijiste que se convertiría en 06/04/2026. Corrígelo y haz que la consulta agregue una columna que avise cuando una fecha o un monto no se pudo convertir, en lugar de dejarlo vacío sin avisar. Dame el código completo.
+→ Respuesta: m_chatgpt_v3.pq (columna Observaciones). La tabla de «resultado esperado» que mostró ChatGPT dice Marta 06/04/2026 «OK» y Pedro Gómez «07/04/2026» (el dato original 04/07/2026 en día/mes/año es el 4 de julio).

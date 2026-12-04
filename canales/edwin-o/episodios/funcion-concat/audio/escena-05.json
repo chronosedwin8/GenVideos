@@ -1,0 +1,250 @@
+{
+  "num": "05",
+  "titulo": "La sintaxis",
+  "texto": "La sintaxis: igual, concat, abres paréntesis, y escribes las piezas separadas con punto y coma. Y aquí va lo más importante: Excel no agrega espacios por su cuenta. Si quieres un espacio entre dos palabras, el espacio es una pieza más, y se escribe así: comillas, espacio, comillas.",
+  "texto_tts": "La sintaxis: igual, concat, abres paréntesis, y escribes las piezas separadas con punto y coma. Y aquí va lo más importante: Excel no agrega espacios por su cuenta. Si quieres un espacio entre dos palabras, el espacio es una pieza más, y se escribe así: comillas, espacio, comillas.",
+  "modelo": "eleven_v3",
+  "duracion": 24.32,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "sintaxis:",
+      "inicio": 0.144,
+      "fin": 1.04
+    },
+    {
+      "texto": "igual,",
+      "inicio": 1.16,
+      "fin": 1.84
+    },
+    {
+      "texto": "concat,",
+      "inicio": 1.977,
+      "fin": 2.88
+    },
+    {
+      "texto": "abres",
+      "inicio": 3.013,
+      "fin": 3.44
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 3.48,
+      "fin": 4.24
+    },
+    {
+      "texto": "y",
+      "inicio": 4.48,
+      "fin": 4.72
+    },
+    {
+      "texto": "escribes",
+      "inicio": 4.8,
+      "fin": 5.28
+    },
+    {
+      "texto": "las",
+      "inicio": 5.34,
+      "fin": 5.52
+    },
+    {
+      "texto": "piezas",
+      "inicio": 5.56,
+      "fin": 5.84
+    },
+    {
+      "texto": "separadas",
+      "inicio": 5.893,
+      "fin": 6.48
+    },
+    {
+      "texto": "con",
+      "inicio": 6.54,
+      "fin": 6.72
+    },
+    {
+      "texto": "punto",
+      "inicio": 6.773,
+      "fin": 7.04
+    },
+    {
+      "texto": "y",
+      "inicio": 7.08,
+      "fin": 7.12
+    },
+    {
+      "texto": "coma.",
+      "inicio": 7.184,
+      "fin": 7.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 8.0,
+      "fin": 8.48
+    },
+    {
+      "texto": "aquí",
+      "inicio": 8.528,
+      "fin": 8.72
+    },
+    {
+      "texto": "va",
+      "inicio": 8.773,
+      "fin": 8.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 8.96,
+      "fin": 9.12
+    },
+    {
+      "texto": "más",
+      "inicio": 9.18,
+      "fin": 9.36
+    },
+    {
+      "texto": "importante:",
+      "inicio": 9.425,
+      "fin": 10.88
+    },
+    {
+      "texto": "Excel",
+      "inicio": 10.973,
+      "fin": 11.44
+    },
+    {
+      "texto": "no",
+      "inicio": 11.573,
+      "fin": 11.84
+    },
+    {
+      "texto": "agrega",
+      "inicio": 11.893,
+      "fin": 12.24
+    },
+    {
+      "texto": "espacios",
+      "inicio": 12.3,
+      "fin": 12.72
+    },
+    {
+      "texto": "por",
+      "inicio": 12.76,
+      "fin": 12.88
+    },
+    {
+      "texto": "su",
+      "inicio": 12.933,
+      "fin": 13.04
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 13.109,
+      "fin": 13.96
+    },
+    {
+      "texto": "Si",
+      "inicio": 14.107,
+      "fin": 14.4
+    },
+    {
+      "texto": "quieres",
+      "inicio": 14.45,
+      "fin": 14.8
+    },
+    {
+      "texto": "un",
+      "inicio": 14.88,
+      "fin": 15.04
+    },
+    {
+      "texto": "espacio",
+      "inicio": 15.11,
+      "fin": 15.6
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.64,
+      "fin": 15.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.88,
+      "fin": 16.0
+    },
+    {
+      "texto": "palabras,",
+      "inicio": 16.08,
+      "fin": 16.88
+    },
+    {
+      "texto": "el",
+      "inicio": 17.093,
+      "fin": 17.52
+    },
+    {
+      "texto": "espacio",
+      "inicio": 17.59,
+      "fin": 18.08
+    },
+    {
+      "texto": "es",
+      "inicio": 18.16,
+      "fin": 18.32
+    },
+    {
+      "texto": "una",
+      "inicio": 18.38,
+      "fin": 18.56
+    },
+    {
+      "texto": "pieza",
+      "inicio": 18.6,
+      "fin": 18.88
+    },
+    {
+      "texto": "más,",
+      "inicio": 18.98,
+      "fin": 19.36
+    },
+    {
+      "texto": "y",
+      "inicio": 19.68,
+      "fin": 20.0
+    },
+    {
+      "texto": "se",
+      "inicio": 20.053,
+      "fin": 20.16
+    },
+    {
+      "texto": "escribe",
+      "inicio": 20.187,
+      "fin": 20.48
+    },
+    {
+      "texto": "así:",
+      "inicio": 20.56,
+      "fin": 21.44
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 21.5,
+      "fin": 22.32
+    },
+    {
+      "texto": "espacio,",
+      "inicio": 22.42,
+      "fin": 23.52
+    },
+    {
+      "texto": "comillas.",
+      "inicio": 23.58,
+      "fin": 24.32
+    }
+  ]
+}

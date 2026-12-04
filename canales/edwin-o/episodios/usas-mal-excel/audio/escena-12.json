@@ -1,0 +1,295 @@
+{
+  "num": "12",
+  "titulo": "Error 4: usar colores como datos",
+  "texto": "Error cuatro, de los más comunes: usar colores como datos. Las facturas pagadas, en amarillo. Las vencidas, en rojo. Se ve clarísimo. Pero ahora pregúntale a Excel cuánto está pagado. No existe una función de Excel que sume por color. Puedes filtrar por color, pero no puedes calcular con él, y la IA tampoco lo ve fácilmente.",
+  "texto_tts": "Error cuatro, de los más comunes: usar colores como datos. Las facturas pagadas, en amarillo. Las vencidas, en rojo. Se ve clarísimo. Pero ahora pregúntale a Excel cuánto está pagado. No existe una función de Excel que sume por color. Puedes filtrar por color, pero no puedes calcular con él, y la IA tampoco lo ve fácilmente.",
+  "modelo": "eleven_v3",
+  "duracion": 24.4,
+  "palabras": [
+    {
+      "texto": "Error",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 0.457,
+      "fin": 1.04
+    },
+    {
+      "texto": "de",
+      "inicio": 1.093,
+      "fin": 1.2
+    },
+    {
+      "texto": "los",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "más",
+      "inicio": 1.36,
+      "fin": 1.6
+    },
+    {
+      "texto": "comunes:",
+      "inicio": 1.64,
+      "fin": 2.4
+    },
+    {
+      "texto": "usar",
+      "inicio": 2.592,
+      "fin": 3.36
+    },
+    {
+      "texto": "colores",
+      "inicio": 3.42,
+      "fin": 3.84
+    },
+    {
+      "texto": "como",
+      "inicio": 3.888,
+      "fin": 4.08
+    },
+    {
+      "texto": "datos.",
+      "inicio": 4.187,
+      "fin": 4.96
+    },
+    {
+      "texto": "Las",
+      "inicio": 5.02,
+      "fin": 5.2
+    },
+    {
+      "texto": "facturas",
+      "inicio": 5.264,
+      "fin": 5.68
+    },
+    {
+      "texto": "pagadas,",
+      "inicio": 5.76,
+      "fin": 6.48
+    },
+    {
+      "texto": "en",
+      "inicio": 6.587,
+      "fin": 6.8
+    },
+    {
+      "texto": "amarillo.",
+      "inicio": 6.853,
+      "fin": 7.44
+    },
+    {
+      "texto": "Las",
+      "inicio": 7.58,
+      "fin": 8.0
+    },
+    {
+      "texto": "vencidas,",
+      "inicio": 8.04,
+      "fin": 9.0
+    },
+    {
+      "texto": "en",
+      "inicio": 9.067,
+      "fin": 9.2
+    },
+    {
+      "texto": "rojo.",
+      "inicio": 9.28,
+      "fin": 9.76
+    },
+    {
+      "texto": "Se",
+      "inicio": 9.947,
+      "fin": 10.32
+    },
+    {
+      "texto": "ve",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "clarísimo.",
+      "inicio": 10.528,
+      "fin": 11.52
+    },
+    {
+      "texto": "Pero",
+      "inicio": 11.584,
+      "fin": 11.84
+    },
+    {
+      "texto": "ahora",
+      "inicio": 11.893,
+      "fin": 12.16
+    },
+    {
+      "texto": "pregúntale",
+      "inicio": 12.224,
+      "fin": 12.8
+    },
+    {
+      "texto": "a",
+      "inicio": 12.84,
+      "fin": 12.88
+    },
+    {
+      "texto": "Excel",
+      "inicio": 12.947,
+      "fin": 13.28
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 13.36,
+      "fin": 13.68
+    },
+    {
+      "texto": "está",
+      "inicio": 13.712,
+      "fin": 13.84
+    },
+    {
+      "texto": "pagado.",
+      "inicio": 13.9,
+      "fin": 14.4
+    },
+    {
+      "texto": "No",
+      "inicio": 14.667,
+      "fin": 15.2
+    },
+    {
+      "texto": "existe",
+      "inicio": 15.257,
+      "fin": 15.6
+    },
+    {
+      "texto": "una",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "función",
+      "inicio": 15.81,
+      "fin": 16.16
+    },
+    {
+      "texto": "de",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "Excel",
+      "inicio": 16.293,
+      "fin": 16.56
+    },
+    {
+      "texto": "que",
+      "inicio": 16.6,
+      "fin": 16.72
+    },
+    {
+      "texto": "sume",
+      "inicio": 16.78,
+      "fin": 17.08
+    },
+    {
+      "texto": "por",
+      "inicio": 17.11,
+      "fin": 17.2
+    },
+    {
+      "texto": "color.",
+      "inicio": 17.267,
+      "fin": 17.68
+    },
+    {
+      "texto": "Puedes",
+      "inicio": 18.04,
+      "fin": 18.64
+    },
+    {
+      "texto": "filtrar",
+      "inicio": 18.707,
+      "fin": 19.2
+    },
+    {
+      "texto": "por",
+      "inicio": 19.24,
+      "fin": 19.36
+    },
+    {
+      "texto": "color,",
+      "inicio": 19.427,
+      "fin": 19.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 19.92,
+      "fin": 20.24
+    },
+    {
+      "texto": "no",
+      "inicio": 20.293,
+      "fin": 20.4
+    },
+    {
+      "texto": "puedes",
+      "inicio": 20.446,
+      "fin": 20.72
+    },
+    {
+      "texto": "calcular",
+      "inicio": 20.782,
+      "fin": 21.28
+    },
+    {
+      "texto": "con",
+      "inicio": 21.34,
+      "fin": 21.52
+    },
+    {
+      "texto": "él,",
+      "inicio": 21.573,
+      "fin": 22.0
+    },
+    {
+      "texto": "y",
+      "inicio": 22.04,
+      "fin": 22.08
+    },
+    {
+      "texto": "la",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "IA",
+      "inicio": 22.347,
+      "fin": 22.56
+    },
+    {
+      "texto": "tampoco",
+      "inicio": 22.656,
+      "fin": 23.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.253,
+      "fin": 23.36
+    },
+    {
+      "texto": "ve",
+      "inicio": 23.413,
+      "fin": 23.52
+    },
+    {
+      "texto": "fácilmente.",
+      "inicio": 23.587,
+      "fin": 24.4
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+1
+00:00:00,067 --> 00:00:02,080
+Si tu programa de Python falla al
+
+2
+00:00:02,144 --> 00:00:04,800
+leer archivos de Excel, revisa esto.
+
+3
+00:00:05,200 --> 00:00:07,840
+Cuando tienes un libro de Excel abierto,
+
+4
+00:00:07,907 --> 00:00:10,000
+Excel crea en la misma carpeta un
+
+5
+00:00:10,060 --> 00:00:12,800
+archivo temporal que empieza con una virgulilla
+
+6
+00:00:12,960 --> 00:00:14,640
+y un signo de dólar.
+
+7
+00:00:14,827 --> 00:00:17,120
+Si tu programa lee todos los archivos
+
+8
+00:00:17,147 --> 00:00:19,680
+de la carpeta, intenta abrir ese también,
+
+9
+00:00:20,040 --> 00:00:20,960
+y falla.
+
+10
+00:00:21,253 --> 00:00:23,280
+La solución es una línea:
+
+11
+00:00:23,307 --> 00:00:24,960
+si el nombre empieza con virgulilla y
+
+12
+00:00:25,013 --> 00:00:26,480
+dólar, sáltalo.
+
+13
+00:00:26,880 --> 00:00:29,840
+El video completo, con el experimento entero,
+
+14
+00:00:29,904 --> 00:00:31,120
+está en el canal.
+
+15
+00:00:31,320 --> 00:00:33,440
+¡Sígueme para más de Excel sin
+
+16
+00:00:33,504 --> 00:00:34,400
+filtros!

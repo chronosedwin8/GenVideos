@@ -1,0 +1,320 @@
+{
+  "num": "15",
+  "titulo": "El paso intermedio: Power Query y el modelo de datos",
+  "texto": "¿Y si todavía no estás listo para una base de datos? Hay un paso intermedio dentro del mismo Excel: Power Query con el modelo de datos. En lugar de cargar los datos en una hoja, los cargas solo como conexión y los agregas al modelo de datos. Así puedes hacer tablas dinámicas sobre millones de filas, sin el límite de la hoja.",
+  "texto_tts": "¿Y si todavía no estás listo para una base de datos? Hay un paso intermedio dentro del mismo Excel: Power Query con el modelo de datos. En lugar de cargar los datos en una hoja, los cargas solo como conexión y los agregas al modelo de datos. Así puedes hacer tablas dinámicas sobre millones de filas, sin el límite de la hoja.",
+  "modelo": "eleven_v3",
+  "duracion": 21.52,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "si",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "todavía",
+      "inicio": 0.3,
+      "fin": 0.72
+    },
+    {
+      "texto": "no",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "estás",
+      "inicio": 0.92,
+      "fin": 1.12
+    },
+    {
+      "texto": "listo",
+      "inicio": 1.184,
+      "fin": 1.56
+    },
+    {
+      "texto": "para",
+      "inicio": 1.584,
+      "fin": 1.68
+    },
+    {
+      "texto": "una",
+      "inicio": 1.72,
+      "fin": 1.84
+    },
+    {
+      "texto": "base",
+      "inicio": 1.904,
+      "fin": 2.16
+    },
+    {
+      "texto": "de",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "datos?",
+      "inicio": 2.32,
+      "fin": 2.8
+    },
+    {
+      "texto": "Hay",
+      "inicio": 2.94,
+      "fin": 3.36
+    },
+    {
+      "texto": "un",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "paso",
+      "inicio": 3.568,
+      "fin": 3.76
+    },
+    {
+      "texto": "intermedio",
+      "inicio": 3.827,
+      "fin": 4.4
+    },
+    {
+      "texto": "dentro",
+      "inicio": 4.457,
+      "fin": 4.8
+    },
+    {
+      "texto": "del",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "mismo",
+      "inicio": 5.013,
+      "fin": 5.28
+    },
+    {
+      "texto": "Excel:",
+      "inicio": 5.347,
+      "fin": 6.32
+    },
+    {
+      "texto": "Power",
+      "inicio": 6.373,
+      "fin": 6.64
+    },
+    {
+      "texto": "Query",
+      "inicio": 6.707,
+      "fin": 7.04
+    },
+    {
+      "texto": "con",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "el",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "modelo",
+      "inicio": 7.337,
+      "fin": 7.68
+    },
+    {
+      "texto": "de",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "datos.",
+      "inicio": 7.853,
+      "fin": 8.48
+    },
+    {
+      "texto": "En",
+      "inicio": 8.667,
+      "fin": 9.04
+    },
+    {
+      "texto": "lugar",
+      "inicio": 9.093,
+      "fin": 9.36
+    },
+    {
+      "texto": "de",
+      "inicio": 9.387,
+      "fin": 9.44
+    },
+    {
+      "texto": "cargar",
+      "inicio": 9.497,
+      "fin": 9.84
+    },
+    {
+      "texto": "los",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "datos",
+      "inicio": 10.067,
+      "fin": 10.4
+    },
+    {
+      "texto": "en",
+      "inicio": 10.453,
+      "fin": 10.56
+    },
+    {
+      "texto": "una",
+      "inicio": 10.62,
+      "fin": 10.8
+    },
+    {
+      "texto": "hoja,",
+      "inicio": 10.853,
+      "fin": 11.68
+    },
+    {
+      "texto": "los",
+      "inicio": 11.72,
+      "fin": 11.84
+    },
+    {
+      "texto": "cargas",
+      "inicio": 11.904,
+      "fin": 12.32
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.4,
+      "fin": 12.72
+    },
+    {
+      "texto": "como",
+      "inicio": 12.768,
+      "fin": 12.96
+    },
+    {
+      "texto": "conexión",
+      "inicio": 13.031,
+      "fin": 13.6
+    },
+    {
+      "texto": "y",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "los",
+      "inicio": 13.9,
+      "fin": 14.08
+    },
+    {
+      "texto": "agregas",
+      "inicio": 14.133,
+      "fin": 14.56
+    },
+    {
+      "texto": "al",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "modelo",
+      "inicio": 14.697,
+      "fin": 15.04
+    },
+    {
+      "texto": "de",
+      "inicio": 15.093,
+      "fin": 15.2
+    },
+    {
+      "texto": "datos.",
+      "inicio": 15.28,
+      "fin": 15.84
+    },
+    {
+      "texto": "Así",
+      "inicio": 16.053,
+      "fin": 16.56
+    },
+    {
+      "texto": "puedes",
+      "inicio": 16.606,
+      "fin": 16.88
+    },
+    {
+      "texto": "hacer",
+      "inicio": 16.92,
+      "fin": 17.12
+    },
+    {
+      "texto": "tablas",
+      "inicio": 17.2,
+      "fin": 17.52
+    },
+    {
+      "texto": "dinámicas",
+      "inicio": 17.58,
+      "fin": 18.24
+    },
+    {
+      "texto": "sobre",
+      "inicio": 18.28,
+      "fin": 18.48
+    },
+    {
+      "texto": "millones",
+      "inicio": 18.542,
+      "fin": 19.04
+    },
+    {
+      "texto": "de",
+      "inicio": 19.067,
+      "fin": 19.12
+    },
+    {
+      "texto": "filas,",
+      "inicio": 19.22,
+      "fin": 20.08
+    },
+    {
+      "texto": "sin",
+      "inicio": 20.14,
+      "fin": 20.32
+    },
+    {
+      "texto": "el",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "límite",
+      "inicio": 20.48,
+      "fin": 20.88
+    },
+    {
+      "texto": "de",
+      "inicio": 20.933,
+      "fin": 21.04
+    },
+    {
+      "texto": "la",
+      "inicio": 21.067,
+      "fin": 21.12
+    },
+    {
+      "texto": "hoja.",
+      "inicio": 21.2,
+      "fin": 21.52
+    }
+  ]
+}

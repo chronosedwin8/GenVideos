@@ -1,0 +1,6 @@
+Pruebas del 30 nov 2026 en Excel para Microsoft 365 en español (COM).
+12 archivos mensuales de 1.500 ventas cada uno (18.000 ventas) en una carpeta · total real 8,183,143
+Power Query desde la carpeta: 18,000 ventas en 3.7 s · suma 8,183,143 (coincide: True)
+Llega un archivo nuevo a la carpeta → Actualizar: 19,500 ventas en 2.4 s · suma 8,866,832 (coincide: True)
+Paso a paso manual por archivo: abrir · ir a la hoja · seleccionar los datos · copiar · cambiar al consolidado · ir al final · pegar · cerrar = 8 acciones
+A mano: 12 archivos × 8 acciones = 96 acciones cada mes (y cada copiar/pegar es una oportunidad de saltarse o repetir un archivo). Automatizado: 1 clic en Actualizar.

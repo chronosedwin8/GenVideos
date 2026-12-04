@@ -1,0 +1,290 @@
+{
+  "num": "10",
+  "titulo": "Caso 3: las filas corridas",
+  "texto": "Tercer caso. Junio de dos mil tres. La empresa de energía TransAlta anuncia una pérdida de veinticuatro millones de dólares por un error administrativo en una subasta de contratos de transmisión eléctrica. Su director ejecutivo lo describió, literalmente, como un error de cortar y pegar en una hoja de Excel.",
+  "texto_tts": "Tercer caso. {noticiero}Junio de dos mil tres. La empresa de energía TransAlta anuncia una pérdida de veinticuatro millones de dólares por un error administrativo en una subasta de contratos de transmisión eléctrica.{/noticiero} Su director ejecutivo lo describió, literalmente, como un error de cortar y pegar en una hoja de Excel.",
+  "modelo": "eleven_v3",
+  "duracion": 18.66,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "caso.",
+      "inicio": 0.48,
+      "fin": 0.96
+    },
+    {
+      "texto": "Junio",
+      "inicio": 1.21,
+      "fin": 1.45,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.477,
+      "fin": 1.53,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.59,
+      "fin": 1.77,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.81,
+      "fin": 1.93,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "tres.",
+      "inicio": 2.01,
+      "fin": 2.41,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "La",
+      "inicio": 2.597,
+      "fin": 2.97,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "empresa",
+      "inicio": 3.02,
+      "fin": 3.37,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 3.397,
+      "fin": 3.45,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "energía",
+      "inicio": 3.503,
+      "fin": 3.93,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "TransAlta",
+      "inicio": 4.01,
+      "fin": 4.65,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "anuncia",
+      "inicio": 4.703,
+      "fin": 5.13,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "una",
+      "inicio": 5.17,
+      "fin": 5.29,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "pérdida",
+      "inicio": 5.343,
+      "fin": 5.77,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.797,
+      "fin": 5.85,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 5.903,
+      "fin": 6.49,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "millones",
+      "inicio": 6.543,
+      "fin": 6.97,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 6.997,
+      "fin": 7.05,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "dólares",
+      "inicio": 7.103,
+      "fin": 7.61,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "por",
+      "inicio": 7.75,
+      "fin": 8.17,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "un",
+      "inicio": 8.197,
+      "fin": 8.25,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "error",
+      "inicio": 8.303,
+      "fin": 8.57,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "administrativo",
+      "inicio": 8.618,
+      "fin": 9.37,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "en",
+      "inicio": 9.397,
+      "fin": 9.45,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "una",
+      "inicio": 9.49,
+      "fin": 9.61,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "subasta",
+      "inicio": 9.69,
+      "fin": 10.09,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.143,
+      "fin": 10.25,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "contratos",
+      "inicio": 10.303,
+      "fin": 10.81,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.837,
+      "fin": 10.89,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "transmisión",
+      "inicio": 10.943,
+      "fin": 11.53,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "eléctrica.",
+      "inicio": 11.57,
+      "fin": 12.25,
+      "voz": "noticiero"
+    },
+    {
+      "texto": "Su",
+      "inicio": 12.5,
+      "fin": 12.58
+    },
+    {
+      "texto": "director",
+      "inicio": 12.624,
+      "fin": 12.98
+    },
+    {
+      "texto": "ejecutivo",
+      "inicio": 13.028,
+      "fin": 13.7
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.78,
+      "fin": 13.94
+    },
+    {
+      "texto": "describió,",
+      "inicio": 13.986,
+      "fin": 14.74
+    },
+    {
+      "texto": "literalmente,",
+      "inicio": 14.8,
+      "fin": 15.7
+    },
+    {
+      "texto": "como",
+      "inicio": 15.748,
+      "fin": 15.94
+    },
+    {
+      "texto": "un",
+      "inicio": 15.967,
+      "fin": 16.02
+    },
+    {
+      "texto": "error",
+      "inicio": 16.073,
+      "fin": 16.34
+    },
+    {
+      "texto": "de",
+      "inicio": 16.367,
+      "fin": 16.42
+    },
+    {
+      "texto": "cortar",
+      "inicio": 16.5,
+      "fin": 16.9
+    },
+    {
+      "texto": "y",
+      "inicio": 16.94,
+      "fin": 16.98
+    },
+    {
+      "texto": "pegar",
+      "inicio": 17.04,
+      "fin": 17.38
+    },
+    {
+      "texto": "en",
+      "inicio": 17.433,
+      "fin": 17.54
+    },
+    {
+      "texto": "una",
+      "inicio": 17.6,
+      "fin": 17.78
+    },
+    {
+      "texto": "hoja",
+      "inicio": 17.833,
+      "fin": 18.02
+    },
+    {
+      "texto": "de",
+      "inicio": 18.047,
+      "fin": 18.1
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 18.18,
+      "fin": 18.66
+    }
+  ]
+}

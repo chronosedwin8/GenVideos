@@ -1,0 +1,911 @@
+1
+00:00:00,112 --> 00:00:02,480
+¿Para qué aprender Python si puedes pedirle
+
+2
+00:00:02,500 --> 00:00:04,560
+a la inteligencia artificial que escriba el
+
+3
+00:00:04,617 --> 00:00:05,600
+código por ti?
+
+4
+00:00:05,920 --> 00:00:08,560
+Le pedí a ChatGPT un programa
+
+5
+00:00:08,640 --> 00:00:11,600
+real, lo ejecuté con datos reales,
+
+6
+00:00:11,640 --> 00:00:14,000
+y el programa terminó diciendo proceso
+
+7
+00:00:14,060 --> 00:00:15,840
+completado correctamente.
+
+8
+00:00:16,080 --> 00:00:18,400
+El problema es que no era cierto.
+
+9
+00:00:18,872 --> 00:00:20,560
+¡Bienvenidos, amigos del canal!
+
+10
+00:00:20,760 --> 00:00:23,360
+Vamos en busca del poder tecnológico.
+
+11
+00:00:23,488 --> 00:00:26,480
+Esto es Excel sin filtros.
+
+12
+00:00:26,580 --> 00:00:28,480
+Quédate hasta el final, porque te voy
+
+13
+00:00:28,520 --> 00:00:31,360
+a decir exactamente qué parte de
+
+14
+00:00:31,440 --> 00:00:34,320
+Python ya no necesitas memorizar,
+
+15
+00:00:34,400 --> 00:00:36,880
+y cuál es más importante que nunca.
+
+16
+00:00:37,280 --> 00:00:39,600
+En noviembre de dos mil veinticinco, el
+
+17
+00:00:39,660 --> 00:00:42,640
+diccionario Collins eligió como palabra del año
+
+18
+00:00:42,800 --> 00:00:45,600
+vibe coding, algo así como
+
+19
+00:00:45,680 --> 00:00:47,360
+programar por intuición.
+
+20
+00:00:47,520 --> 00:00:50,240
+Describe una forma de programar en la
+
+21
+00:00:50,280 --> 00:00:52,480
+que le explicas a la inteligencia artificial
+
+22
+00:00:52,560 --> 00:00:55,040
+lo que quieres, en tu idioma, y
+
+23
+00:00:55,104 --> 00:00:56,480
+ella escribe el código.
+
+24
+00:00:56,853 --> 00:00:59,680
+El término lo popularizó el investigador
+
+25
+00:00:59,747 --> 00:01:02,080
+Andrej Karpathy a comienzos de ese año.
+
+26
+00:01:02,480 --> 00:01:04,400
+Entonces la pregunta es lógica.
+
+27
+00:01:04,613 --> 00:01:07,280
+Si antes había que memorizar cómo se
+
+28
+00:01:07,307 --> 00:01:10,080
+escribe cada instrucción, y ahora basta con
+
+29
+00:01:10,149 --> 00:01:12,800
+describir lo que quieres,
+
+30
+00:01:12,840 --> 00:01:15,200
+¿todavía vale la pena aprender Python?
+
+31
+00:01:15,680 --> 00:01:17,920
+Vamos a comprobarlo con un caso de
+
+32
+00:01:17,973 --> 00:01:18,480
+oficina.
+
+33
+00:01:18,880 --> 00:01:20,240
+El escenario:
+
+34
+00:01:20,300 --> 00:01:22,720
+una carpeta con tres libros de Excel,
+
+35
+00:01:22,760 --> 00:01:24,400
+uno por mes, con las ventas de
+
+36
+00:01:24,440 --> 00:01:25,120
+una tienda.
+
+37
+00:01:25,480 --> 00:01:27,280
+Y el pedido de siempre:
+
+38
+00:01:27,530 --> 00:01:29,130
+Une las ventas de los tres meses
+
+39
+00:01:29,250 --> 00:01:30,890
+y sácame el total por producto.
+
+40
+00:01:31,170 --> 00:01:32,890
+Y que sirva para los próximos meses
+
+41
+00:01:32,950 --> 00:01:33,450
+también.
+
+42
+00:01:33,700 --> 00:01:35,620
+Un trabajo perfecto para un programa de
+
+43
+00:01:35,689 --> 00:01:36,180
+Python.
+
+44
+00:01:36,580 --> 00:01:38,740
+Pero dejé dos trampas de la vida
+
+45
+00:01:38,820 --> 00:01:39,220
+real.
+
+46
+00:01:39,300 --> 00:01:40,100
+La primera:
+
+47
+00:01:40,260 --> 00:01:42,340
+cuando tienes un libro de Excel
+
+48
+00:01:42,380 --> 00:01:44,980
+abierto, Excel crea en la misma
+
+49
+00:01:45,044 --> 00:01:47,940
+carpeta un archivo temporal que empieza
+
+50
+00:01:47,980 --> 00:01:49,780
+con una virgulilla y un signo de
+
+51
+00:01:49,833 --> 00:01:50,820
+dólar.
+
+52
+00:01:51,033 --> 00:01:52,100
+La segunda:
+
+53
+00:01:52,287 --> 00:01:55,060
+en marzo, una venta de trece cafés
+
+54
+00:01:55,207 --> 00:01:57,860
+tiene el precio escrito como ene
+
+55
+00:01:58,100 --> 00:02:00,660
+a, porque alguien no lo sabía.
+
+56
+00:02:01,060 --> 00:02:03,940
+Le pedí a ChatGPT, en su plan
+
+57
+00:02:04,011 --> 00:02:06,900
+gratuito, un programa que
+
+58
+00:02:06,980 --> 00:02:09,700
+una todos los archivos de la carpeta,
+
+59
+00:02:09,940 --> 00:02:12,580
+agregue el nombre del archivo,
+
+60
+00:02:12,804 --> 00:02:15,780
+calcule el total y guarde un
+
+61
+00:02:15,840 --> 00:02:17,300
+resumen por producto.
+
+62
+00:02:17,588 --> 00:02:19,380
+Solo el código.
+
+63
+00:02:19,780 --> 00:02:21,780
+En segundos me dio un código
+
+64
+00:02:21,920 --> 00:02:24,580
+limpio, bien organizado y con
+
+65
+00:02:24,633 --> 00:02:25,940
+comentarios en español.
+
+66
+00:02:26,200 --> 00:02:28,820
+Recorre la carpeta, lee cada
+
+67
+00:02:28,887 --> 00:02:30,980
+libro, calcula cantidad por
+
+68
+00:02:31,060 --> 00:02:34,020
+precio, une todo y agrupa por
+
+69
+00:02:34,091 --> 00:02:34,740
+producto.
+
+70
+00:02:35,100 --> 00:02:37,140
+A simple vista, perfecto.
+
+71
+00:02:37,327 --> 00:02:40,100
+Un principiante habría tardado horas en
+
+72
+00:02:40,140 --> 00:02:41,060
+escribir esto.
+
+73
+00:02:41,460 --> 00:02:42,740
+Lo ejecuté tal cual.
+
+74
+00:02:43,140 --> 00:02:44,020
+Y falló:
+
+75
+00:02:44,100 --> 00:02:45,620
+un error en inglés que dice que
+
+76
+00:02:45,673 --> 00:02:47,620
+no puede determinar el formato de un
+
+77
+00:02:47,680 --> 00:02:48,740
+archivo de Excel.
+
+78
+00:02:49,100 --> 00:02:50,340
+¿Cuál archivo?
+
+79
+00:02:50,473 --> 00:02:53,300
+El temporal, el que empieza con virgulilla.
+
+80
+00:02:53,620 --> 00:02:56,260
+El código intentó abrirlo como si fuera
+
+81
+00:02:56,287 --> 00:02:57,300
+un libro normal.
+
+82
+00:02:57,700 --> 00:02:59,780
+Hice lo que haría cualquiera:
+
+83
+00:02:59,833 --> 00:03:01,540
+le pegué el error a ChatGPT.
+
+84
+00:03:02,060 --> 00:03:04,100
+Y el diagnóstico fue correcto:
+
+85
+00:03:05,230 --> 00:03:07,550
+Ese error ocurre porque pandas no logra
+
+86
+00:03:07,590 --> 00:03:09,310
+identificar el formato de alguno de los
+
+87
+00:03:09,381 --> 00:03:10,190
+archivos.
+
+88
+00:03:10,297 --> 00:03:11,470
+La causa más común:
+
+89
+00:03:11,610 --> 00:03:14,270
+hay archivos temporales de Excel que comienzan
+
+90
+00:03:14,330 --> 00:03:16,430
+con virgulilla y signo de dólar.
+
+91
+00:03:16,680 --> 00:03:19,560
+Me dio una versión corregida que
+
+92
+00:03:19,640 --> 00:03:21,080
+ignora esos archivos.
+
+93
+00:03:21,480 --> 00:03:22,680
+Segunda ejecución.
+
+94
+00:03:22,960 --> 00:03:25,720
+Procesó los tres archivos y terminó con
+
+95
+00:03:25,747 --> 00:03:27,400
+un mensaje feliz:
+
+96
+00:03:27,470 --> 00:03:28,920
+proceso completado.
+
+97
+00:03:29,240 --> 00:03:31,480
+El resumen se veía bien:
+
+98
+00:03:31,576 --> 00:03:33,640
+café, tres mil quinientos diez;
+
+99
+00:03:33,736 --> 00:03:36,280
+chocolate, mil novecientos ochenta.
+
+100
+00:03:36,400 --> 00:03:37,480
+Total:
+
+101
+00:03:37,540 --> 00:03:40,280
+siete mil ochocientos sesenta y siete coma
+
+102
+00:03:40,347 --> 00:03:40,681
+cinco.
+
+103
+00:03:41,200 --> 00:03:43,000
+¿Listo para enviarlo al jefe?
+
+104
+00:03:43,400 --> 00:03:43,640
+No.
+
+105
+00:03:43,840 --> 00:03:45,160
+Faltaba una venta.
+
+106
+00:03:45,400 --> 00:03:48,280
+La biblioteca pandas leyó el ene
+
+107
+00:03:48,360 --> 00:03:49,720
+a como un valor vacío.
+
+108
+00:03:50,040 --> 00:03:52,040
+Al multiplicar trece por
+
+109
+00:03:52,100 --> 00:03:54,680
+vacío, el total de esa venta quedó
+
+110
+00:03:54,740 --> 00:03:57,560
+vacío, y la suma simplemente lo
+
+111
+00:03:57,613 --> 00:03:58,040
+ignoró.
+
+112
+00:03:58,360 --> 00:04:01,280
+Trece cafés, doscientos
+
+113
+00:04:01,310 --> 00:04:04,200
+treinta y cuatro de ventas, desaparecieron
+
+114
+00:04:04,260 --> 00:04:05,480
+sin ningún aviso.
+
+115
+00:04:05,880 --> 00:04:08,680
+Y el programa dijo correctamente.
+
+116
+00:04:09,080 --> 00:04:11,800
+Y la versión corregida trae otro riesgo
+
+117
+00:04:11,853 --> 00:04:12,520
+escondido.
+
+118
+00:04:12,813 --> 00:04:15,240
+Agregó un bloque que, si un archivo
+
+119
+00:04:15,320 --> 00:04:18,040
+falla, solo imprime un mensaje y sigue
+
+120
+00:04:18,080 --> 00:04:18,920
+con los demás.
+
+121
+00:04:19,160 --> 00:04:22,120
+Si un libro llega dañado, desaparece del
+
+122
+00:04:22,180 --> 00:04:24,440
+resumen, con una línea en la consola
+
+123
+00:04:24,480 --> 00:04:25,320
+que nadie lee.
+
+124
+00:04:25,416 --> 00:04:27,320
+Funciona, pero en silencio.
+
+125
+00:04:27,720 --> 00:04:30,280
+Entonces escribí una versión revisada, de diecinueve
+
+126
+00:04:30,360 --> 00:04:31,000
+líneas.
+
+127
+00:04:31,293 --> 00:04:34,200
+La diferencia está en tres líneas:
+
+128
+00:04:34,232 --> 00:04:36,680
+convierte el precio a número y,
+
+129
+00:04:36,920 --> 00:04:38,920
+si alguna venta no tiene un precio
+
+130
+00:04:38,977 --> 00:04:41,640
+válido, avisa cuál es, en qué
+
+131
+00:04:41,700 --> 00:04:43,480
+archivo y cuántas unidades.
+
+132
+00:04:43,747 --> 00:04:45,960
+Al ejecutarla, mostró la venta de los
+
+133
+00:04:46,020 --> 00:04:47,080
+trece cafés.
+
+134
+00:04:47,320 --> 00:04:49,800
+Ahora el total viene con una advertencia,
+
+135
+00:04:49,827 --> 00:04:50,920
+en lugar de una mentira.
+
+136
+00:04:51,320 --> 00:04:52,200
+El resultado.
+
+137
+00:04:52,467 --> 00:04:55,240
+En tiempo, la inteligencia artificial
+
+138
+00:04:55,300 --> 00:04:56,360
+ganó por mucho:
+
+139
+00:04:56,566 --> 00:04:59,400
+código en segundos y
+
+140
+00:04:59,460 --> 00:05:02,280
+una corrección acertada en cuanto le mostré
+
+141
+00:05:02,307 --> 00:05:02,840
+el error.
+
+142
+00:05:03,240 --> 00:05:06,120
+En precisión, el resumen
+
+143
+00:05:06,173 --> 00:05:08,760
+se veía bien, pero estaba incompleto.
+
+144
+00:05:09,160 --> 00:05:11,880
+En errores, hubo uno
+
+145
+00:05:11,920 --> 00:05:14,760
+ruidoso, que se arregló fácil, y uno
+
+146
+00:05:14,820 --> 00:05:17,640
+silencioso, que nadie habría notado.
+
+147
+00:05:18,200 --> 00:05:20,920
+Y en calidad, el código era
+
+148
+00:05:20,980 --> 00:05:23,720
+bonito; le faltaba desconfiar de los
+
+149
+00:05:23,813 --> 00:05:24,360
+datos.
+
+150
+00:05:24,960 --> 00:05:25,880
+Ojo:
+
+151
+00:05:26,093 --> 00:05:28,360
+el problema no fue que la inteligencia
+
+152
+00:05:28,425 --> 00:05:31,080
+artificial sea mala programando.
+
+153
+00:05:31,360 --> 00:05:33,160
+Fue que nadie le dijo que los
+
+154
+00:05:33,227 --> 00:05:36,120
+datos podían venir sucios, y nadie
+
+155
+00:05:36,200 --> 00:05:38,680
+revisó el total antes de entregarlo.
+
+156
+00:05:39,080 --> 00:05:41,320
+La próxima vez, pídelo mejor desde el
+
+157
+00:05:41,392 --> 00:05:42,640
+principio.
+
+158
+00:05:42,726 --> 00:05:45,160
+Además de lo que quieres, dile qué
+
+159
+00:05:45,224 --> 00:05:47,000
+debe vigilar:
+
+160
+00:05:47,020 --> 00:05:49,560
+que ignore los archivos temporales, que te
+
+161
+00:05:49,587 --> 00:05:51,480
+avise si hay precios o cantidades que
+
+162
+00:05:51,533 --> 00:05:54,360
+no son números, y que muestre cuántas
+
+163
+00:05:54,420 --> 00:05:55,880
+filas leyó de cada archivo.
+
+164
+00:05:56,120 --> 00:05:59,080
+Con esa última instrucción, si un archivo
+
+165
+00:05:59,128 --> 00:06:01,560
+llega vacío o dañado, lo notas en
+
+166
+00:06:01,587 --> 00:06:03,200
+el mismo momento.
+
+167
+00:06:03,373 --> 00:06:04,920
+No es magia:
+
+168
+00:06:04,947 --> 00:06:07,000
+es saber qué puede salir mal.
+
+169
+00:06:07,400 --> 00:06:10,120
+Entonces, ¿qué sí debes aprender de
+
+170
+00:06:10,189 --> 00:06:10,680
+Python?
+
+171
+00:06:10,780 --> 00:06:12,600
+Cinco cosas que la IA no te
+
+172
+00:06:12,640 --> 00:06:13,400
+puede ahorrar.
+
+173
+00:06:13,540 --> 00:06:15,080
+Los tipos de datos:
+
+174
+00:06:15,194 --> 00:06:17,720
+número, texto, fecha.
+
+175
+00:06:17,920 --> 00:06:20,200
+Qué pasa con los valores vacíos.
+
+176
+00:06:20,600 --> 00:06:23,480
+Cómo funcionan las rutas y los archivos.
+
+177
+00:06:23,656 --> 00:06:26,360
+Leer un mensaje de error sin miedo.
+
+178
+00:06:26,760 --> 00:06:29,320
+Y verificar un total contra la fuente.
+
+179
+00:06:29,540 --> 00:06:32,440
+Con eso, puedes revisar cualquier código que
+
+180
+00:06:32,493 --> 00:06:34,600
+te escriba una inteligencia artificial.
+
+181
+00:06:35,000 --> 00:06:37,160
+Lo que les digo a mis estudiantes:
+
+182
+00:06:37,213 --> 00:06:39,240
+la IA es como un asistente muy
+
+183
+00:06:39,354 --> 00:06:41,800
+rápido y muy seguro de sí mismo.
+
+184
+00:06:42,040 --> 00:06:44,840
+Le puedes delegar el trabajo, pero no
+
+185
+00:06:44,893 --> 00:06:46,680
+la responsabilidad de revisarlo.
+
+186
+00:06:47,080 --> 00:06:47,960
+El veredicto:
+
+187
+00:06:48,227 --> 00:06:50,840
+sí vale la pena aprender Python, pero
+
+188
+00:06:50,893 --> 00:06:51,880
+no como antes.
+
+189
+00:06:51,987 --> 00:06:53,560
+Lo que puedes dejar de hacer:
+
+190
+00:06:53,693 --> 00:06:56,680
+memorizar la sintaxis y escribir todo desde
+
+191
+00:06:56,760 --> 00:06:57,160
+cero.
+
+192
+00:06:57,288 --> 00:06:59,400
+Para eso, la IA es una ayuda
+
+193
+00:06:59,469 --> 00:06:59,960
+enorme.
+
+194
+00:07:00,093 --> 00:07:01,800
+Lo que vale más que nunca:
+
+195
+00:07:01,960 --> 00:07:04,440
+leer código y entender qué hace cada
+
+196
+00:07:04,507 --> 00:07:07,400
+línea, conocer tus datos y verificar los
+
+197
+00:07:07,460 --> 00:07:08,840
+totales contra la fuente.
+
+198
+00:07:09,000 --> 00:07:10,360
+La IA escribe.
+
+199
+00:07:10,600 --> 00:07:12,760
+Tú respondes por el resultado.
+
+200
+00:07:13,160 --> 00:07:15,560
+Y mi recomendación para aprender en dos
+
+201
+00:07:15,600 --> 00:07:16,600
+mil veintisiete.
+
+202
+00:07:17,040 --> 00:07:19,000
+Pide el código a la IA.
+
+203
+00:07:19,280 --> 00:07:22,200
+Después pídele que te lo explique línea
+
+204
+00:07:22,260 --> 00:07:22,920
+por línea.
+
+205
+00:07:23,347 --> 00:07:26,200
+Ejecútalo con datos difíciles,
+
+206
+00:07:26,280 --> 00:07:27,960
+no solo con los perfectos.
+
+207
+00:07:28,360 --> 00:07:30,960
+Y compara el total con Excel.
+
+208
+00:07:31,160 --> 00:07:34,040
+Así aprendes Python de verdad, y a
+
+209
+00:07:34,093 --> 00:07:36,520
+la vez aprendes a desconfiar como un
+
+210
+00:07:36,580 --> 00:07:37,400
+profesional.
+
+211
+00:07:37,800 --> 00:07:39,560
+Cuéntame en los comentarios:
+
+212
+00:07:39,561 --> 00:07:42,361
+¿has usado código hecho por inteligencia artificial
+
+213
+00:07:42,414 --> 00:07:43,241
+en tu trabajo?
+
+214
+00:07:43,561 --> 00:07:46,041
+¿Y lo revisaste línea por línea?
+
+215
+00:07:46,441 --> 00:07:49,001
+En el canal tienes videos de Python
+
+216
+00:07:49,041 --> 00:07:51,721
+con Excel y de automatización que
+
+217
+00:07:51,767 --> 00:07:54,761
+explican estos temas con mayor profundidad,
+
+218
+00:07:54,781 --> 00:07:56,041
+con pantallas reales.
+
+219
+00:07:56,401 --> 00:07:58,761
+Y pásate por la tienda, en edwin
+
+220
+00:07:58,801 --> 00:08:01,641
+ortiz punto net, donde encontrarás muchas
+
+221
+00:08:01,681 --> 00:08:03,481
+soluciones hechas con Excel.
+
+222
+00:08:03,881 --> 00:08:06,281
+En el próximo video te muestro una
+
+223
+00:08:06,414 --> 00:08:09,401
+tarea que mucha gente hace a mano
+
+224
+00:08:09,471 --> 00:08:11,641
+durante minutos, y que Excel
+
+225
+00:08:11,761 --> 00:08:13,801
+resuelve en un segundo.
+
+226
+00:08:14,021 --> 00:08:16,282
+Suscríbete para no perdértelo.
+
+227
+00:08:16,441 --> 00:08:17,481
+Y recuerda:
+
+228
+00:08:17,561 --> 00:08:20,441
+vamos en busca del poder tecnológico.

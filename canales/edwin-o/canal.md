@@ -3,7 +3,7 @@ nombre: Edwin O
 slug: edwin-o
 handle: "@edwino"
 channel_id: UCdCwWiuiJ-stJcZoGoUDCMA
-ritmo_ppm: 140            # voz clonada "Edwin" (acento latinoamericano desde 25 nov 2026) mide ~140 ppm
+ritmo_ppm: 150            # Edwin_v2 (3 dic 2026): prueba de 2 escenas = 151 ppm (la v1 daba 138 en las mismas); provisional, recalibrar con el 1.er video completo
 trato: tú
 variante: español neutro latinoamericano
 zona_horaria_utc: -5
@@ -18,7 +18,7 @@ Python o IA, y ahorre horas cada semana.
 Chile 6,2 % y España 4,9 %. Son empresarios, emprendedores, auxiliares administrativos, personal de sistemas,
 docentes y universitarios. El 66 % ve desde computador, normalmente mientras trabaja: llega buscando una solución concreta.
 Nivel de entrada: de básico a intermedio.
-**Voz:** `ELEVENLABS_VOICE_ID_EDWIN_O` → **"Edwin" (clon de la voz de Edwin, IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v3`.
+**Voz:** `ELEVENLABS_VOICE_ID_EDWIN_O` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v3`.
 Desde el 25 nov 2026 la voz tiene el acento **español latinoamericano** (`es-latin-american`, ajustado por Edwin en ElevenLabs)
 y el script pide `language_code: es`.
 Tono cercano, enérgico, radiante y con ritmo de creador de contenido.
@@ -31,6 +31,12 @@ inventarios, matrículas, exámenes, hojas de vida y simuladores con IA (Fundale
 secretarias, auxiliares administrativos y emprendedores, y vende plantillas de Excel en edwinortiz.net.
 Fuente: https://www.edwinortiz.net/cv
 
+**Voces de personajes** (pedido de Edwin del 28 nov 2026, todos los canales): en [VOZ] se marcan con `{personaje}…{/personaje}`.
+- `{ia}` → **Luisa** (`ELEVENLABS_VOICE_ID_EDWIN_O_IA`, narradora latinoamericana): lee las respuestas reales de ChatGPT u otra IA.
+- `{jefe}` → **Jaider** (`ELEVENLABS_VOICE_ID_EDWIN_O_JEFE`): el jefe, el cliente o la junta que pide algo.
+- `{noticiero}` → **JC** (`ELEVENLABS_VOICE_ID_EDWIN_O_NOTICIERO`): titulares de casos reales.
+La descripción lo declara sola (generar_publicacion.py). Efectos de sonido CC0 automáticos (ver skill construir-escenas).
+
 ## Formatos
 | Tipo | Duración | Palabras de [VOZ] | Estructura | Para qué |
 |------|----------|-------------------|------------|----------|
@@ -38,7 +44,7 @@ Fuente: https://www.edwinortiz.net/cv
 | lista | **8–10 min** | 1.100–1.300 | `estructura-lista.md` | "7 funciones…", "5 errores…": descubrimiento y suscriptores |
 | short | 20–60 s | 50–140 | ver skill crear-short | captar público nuevo (son la mayor fuente de alcance del canal) |
 
-**Duración mínima: 8 minutos** (pedido de Edwin, nov 2026). Con la voz clonada a ~134 ppm, eso son unas 1.100–1.300 palabras de [VOZ];
+**Duración mínima: 8 minutos** (pedido de Edwin, nov 2026). Con Edwin_v2 a ~150 ppm (3 dic 2026), eso son unas 1.250–1.450 palabras de [VOZ];
 el conteo estimado debe dar ≥ 8,5 min porque el audio real sale un poco más corto.
 
 **Producción 100 % animada:** Edwin pidió no grabar pantalla. Excel, Word y Outlook se recrean en Remotion con los

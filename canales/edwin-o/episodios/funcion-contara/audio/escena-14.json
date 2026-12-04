@@ -1,0 +1,310 @@
+{
+  "num": "14",
+  "titulo": "Errores comunes",
+  "texto": "Tres errores comunes. Uno: los espacios y las fórmulas con comillas vacías, que hacen que contara cuente de más. Dos: incluir el encabezado en el rango. Si cuentas la columna completa, recuerda restar uno. Y tres: usar contara cuando solo quieres los números. Si una columna de precios tiene la palabra pendiente, contara la cuenta como si fuera un precio.",
+  "texto_tts": "Tres errores comunes. Uno: los espacios y las fórmulas con comillas vacías, que hacen que contara cuente de más. Dos: incluir el encabezado en el rango. Si cuentas la columna completa, recuerda restar uno. Y tres: usar contara cuando solo quieres los números. Si una columna de precios tiene la palabra pendiente, contara la cuenta como si fuera un precio.",
+  "modelo": "eleven_v3",
+  "duracion": 32.08,
+  "palabras": [
+    {
+      "texto": "Tres",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.22,
+      "fin": 0.64
+    },
+    {
+      "texto": "comunes.",
+      "inicio": 0.7,
+      "fin": 1.44
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.68,
+      "fin": 3.52
+    },
+    {
+      "texto": "los",
+      "inicio": 3.56,
+      "fin": 3.68
+    },
+    {
+      "texto": "espacios",
+      "inicio": 3.76,
+      "fin": 4.4
+    },
+    {
+      "texto": "y",
+      "inicio": 4.44,
+      "fin": 4.48
+    },
+    {
+      "texto": "las",
+      "inicio": 4.52,
+      "fin": 4.64
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 4.68,
+      "fin": 5.2
+    },
+    {
+      "texto": "con",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "comillas",
+      "inicio": 5.44,
+      "fin": 5.92
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 5.98,
+      "fin": 6.72
+    },
+    {
+      "texto": "que",
+      "inicio": 6.86,
+      "fin": 7.28
+    },
+    {
+      "texto": "hacen",
+      "inicio": 7.32,
+      "fin": 7.52
+    },
+    {
+      "texto": "que",
+      "inicio": 7.58,
+      "fin": 7.76
+    },
+    {
+      "texto": "contara",
+      "inicio": 7.84,
+      "fin": 8.4
+    },
+    {
+      "texto": "cuente",
+      "inicio": 8.533,
+      "fin": 9.12
+    },
+    {
+      "texto": "de",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "más.",
+      "inicio": 9.32,
+      "fin": 9.84
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 10.22,
+      "fin": 11.44
+    },
+    {
+      "texto": "incluir",
+      "inicio": 11.664,
+      "fin": 12.8
+    },
+    {
+      "texto": "el",
+      "inicio": 12.88,
+      "fin": 13.04
+    },
+    {
+      "texto": "encabezado",
+      "inicio": 13.12,
+      "fin": 13.84
+    },
+    {
+      "texto": "en",
+      "inicio": 13.867,
+      "fin": 13.92
+    },
+    {
+      "texto": "el",
+      "inicio": 13.973,
+      "fin": 14.08
+    },
+    {
+      "texto": "rango.",
+      "inicio": 14.16,
+      "fin": 14.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.013,
+      "fin": 15.6
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 15.653,
+      "fin": 16.0
+    },
+    {
+      "texto": "la",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "columna",
+      "inicio": 16.21,
+      "fin": 16.56
+    },
+    {
+      "texto": "completa,",
+      "inicio": 16.64,
+      "fin": 17.52
+    },
+    {
+      "texto": "recuerda",
+      "inicio": 17.58,
+      "fin": 18.08
+    },
+    {
+      "texto": "restar",
+      "inicio": 18.128,
+      "fin": 18.48
+    },
+    {
+      "texto": "uno.",
+      "inicio": 18.56,
+      "fin": 18.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.4,
+      "fin": 19.92
+    },
+    {
+      "texto": "tres:",
+      "inicio": 20.016,
+      "fin": 20.56
+    },
+    {
+      "texto": "usar",
+      "inicio": 20.768,
+      "fin": 21.6
+    },
+    {
+      "texto": "contara",
+      "inicio": 21.696,
+      "fin": 22.4
+    },
+    {
+      "texto": "cuando",
+      "inicio": 22.469,
+      "fin": 22.88
+    },
+    {
+      "texto": "solo",
+      "inicio": 22.944,
+      "fin": 23.2
+    },
+    {
+      "texto": "quieres",
+      "inicio": 23.24,
+      "fin": 23.52
+    },
+    {
+      "texto": "los",
+      "inicio": 23.56,
+      "fin": 23.68
+    },
+    {
+      "texto": "números.",
+      "inicio": 23.75,
+      "fin": 24.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 24.64,
+      "fin": 25.12
+    },
+    {
+      "texto": "una",
+      "inicio": 25.16,
+      "fin": 25.28
+    },
+    {
+      "texto": "columna",
+      "inicio": 25.33,
+      "fin": 25.68
+    },
+    {
+      "texto": "de",
+      "inicio": 25.733,
+      "fin": 25.84
+    },
+    {
+      "texto": "precios",
+      "inicio": 25.92,
+      "fin": 26.48
+    },
+    {
+      "texto": "tiene",
+      "inicio": 26.547,
+      "fin": 26.88
+    },
+    {
+      "texto": "la",
+      "inicio": 26.907,
+      "fin": 26.96
+    },
+    {
+      "texto": "palabra",
+      "inicio": 27.02,
+      "fin": 27.44
+    },
+    {
+      "texto": "pendiente,",
+      "inicio": 27.52,
+      "fin": 28.48
+    },
+    {
+      "texto": "contara",
+      "inicio": 28.656,
+      "fin": 29.52
+    },
+    {
+      "texto": "la",
+      "inicio": 29.573,
+      "fin": 29.68
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 29.749,
+      "fin": 30.16
+    },
+    {
+      "texto": "como",
+      "inicio": 30.224,
+      "fin": 30.48
+    },
+    {
+      "texto": "si",
+      "inicio": 30.533,
+      "fin": 30.64
+    },
+    {
+      "texto": "fuera",
+      "inicio": 30.707,
+      "fin": 31.04
+    },
+    {
+      "texto": "un",
+      "inicio": 31.2,
+      "fin": 31.52
+    },
+    {
+      "texto": "precio.",
+      "inicio": 31.6,
+      "fin": 32.08
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "num": "09",
+  "titulo": "El efecto del dato",
+  "texto": "¿Y qué importa una sola fila entre cien mil? Mira esto. Por esa venta, la tienda T diez apareció como la segunda mejor del año. Sin el error, cae al octavo puesto. Y agosto apareció como el mejor mes, cuando en realidad fue enero. Un solo dato mal digitado cambió dos de las cinco respuestas.",
+  "texto_tts": "¿Y qué importa una sola fila entre cien mil? Mira esto. Por esa venta, la tienda T diez apareció como la segunda mejor del año. Sin el error, cae al octavo puesto. Y agosto apareció como el mejor mes, cuando en realidad fue enero. Un solo dato mal digitado cambió dos de las cinco respuestas.",
+  "modelo": "eleven_v3",
+  "duracion": 25.52,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.12,
+      "fin": 0.24
+    },
+    {
+      "texto": "importa",
+      "inicio": 0.297,
+      "fin": 0.76
+    },
+    {
+      "texto": "una",
+      "inicio": 0.79,
+      "fin": 0.88
+    },
+    {
+      "texto": "sola",
+      "inicio": 0.944,
+      "fin": 1.2
+    },
+    {
+      "texto": "fila",
+      "inicio": 1.28,
+      "fin": 1.6
+    },
+    {
+      "texto": "entre",
+      "inicio": 1.733,
+      "fin": 2.4
+    },
+    {
+      "texto": "cien",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "mil?",
+      "inicio": 2.76,
+      "fin": 3.76
+    },
+    {
+      "texto": "Mira",
+      "inicio": 4.08,
+      "fin": 4.56
+    },
+    {
+      "texto": "esto.",
+      "inicio": 4.624,
+      "fin": 4.96
+    },
+    {
+      "texto": "Por",
+      "inicio": 5.18,
+      "fin": 5.84
+    },
+    {
+      "texto": "esa",
+      "inicio": 5.9,
+      "fin": 6.08
+    },
+    {
+      "texto": "venta,",
+      "inicio": 6.16,
+      "fin": 6.8
+    },
+    {
+      "texto": "la",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "tienda",
+      "inicio": 7.013,
+      "fin": 7.36
+    },
+    {
+      "texto": "T",
+      "inicio": 7.48,
+      "fin": 7.6
+    },
+    {
+      "texto": "diez",
+      "inicio": 7.68,
+      "fin": 8.08
+    },
+    {
+      "texto": "apareció",
+      "inicio": 8.16,
+      "fin": 8.72
+    },
+    {
+      "texto": "como",
+      "inicio": 8.768,
+      "fin": 8.96
+    },
+    {
+      "texto": "la",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "segunda",
+      "inicio": 9.12,
+      "fin": 9.68
+    },
+    {
+      "texto": "mejor",
+      "inicio": 9.733,
+      "fin": 10.0
+    },
+    {
+      "texto": "del",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "año.",
+      "inicio": 10.32,
+      "fin": 10.64
+    },
+    {
+      "texto": "Sin",
+      "inicio": 10.94,
+      "fin": 11.84
+    },
+    {
+      "texto": "el",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "error,",
+      "inicio": 11.987,
+      "fin": 12.72
+    },
+    {
+      "texto": "cae",
+      "inicio": 12.8,
+      "fin": 13.04
+    },
+    {
+      "texto": "al",
+      "inicio": 13.12,
+      "fin": 13.28
+    },
+    {
+      "texto": "octavo",
+      "inicio": 13.34,
+      "fin": 13.68
+    },
+    {
+      "texto": "puesto.",
+      "inicio": 13.749,
+      "fin": 14.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.88,
+      "fin": 15.12
+    },
+    {
+      "texto": "agosto",
+      "inicio": 15.2,
+      "fin": 15.68
+    },
+    {
+      "texto": "apareció",
+      "inicio": 15.747,
+      "fin": 16.32
+    },
+    {
+      "texto": "como",
+      "inicio": 16.352,
+      "fin": 16.48
+    },
+    {
+      "texto": "el",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "mejor",
+      "inicio": 16.627,
+      "fin": 16.96
+    },
+    {
+      "texto": "mes,",
+      "inicio": 17.08,
+      "fin": 17.92
+    },
+    {
+      "texto": "cuando",
+      "inicio": 17.954,
+      "fin": 18.16
+    },
+    {
+      "texto": "en",
+      "inicio": 18.187,
+      "fin": 18.24
+    },
+    {
+      "texto": "realidad",
+      "inicio": 18.302,
+      "fin": 18.8
+    },
+    {
+      "texto": "fue",
+      "inicio": 18.9,
+      "fin": 19.2
+    },
+    {
+      "texto": "enero.",
+      "inicio": 19.307,
+      "fin": 19.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 20.32,
+      "fin": 21.12
+    },
+    {
+      "texto": "solo",
+      "inicio": 21.2,
+      "fin": 21.52
+    },
+    {
+      "texto": "dato",
+      "inicio": 21.584,
+      "fin": 21.84
+    },
+    {
+      "texto": "mal",
+      "inicio": 21.88,
+      "fin": 22.0
+    },
+    {
+      "texto": "digitado",
+      "inicio": 22.067,
+      "fin": 22.64
+    },
+    {
+      "texto": "cambió",
+      "inicio": 22.784,
+      "fin": 23.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.62,
+      "fin": 23.92
+    },
+    {
+      "texto": "de",
+      "inicio": 24.0,
+      "fin": 24.16
+    },
+    {
+      "texto": "las",
+      "inicio": 24.18,
+      "fin": 24.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 24.307,
+      "fin": 24.64
+    },
+    {
+      "texto": "respuestas.",
+      "inicio": 24.704,
+      "fin": 25.52
+    }
+  ]
+}

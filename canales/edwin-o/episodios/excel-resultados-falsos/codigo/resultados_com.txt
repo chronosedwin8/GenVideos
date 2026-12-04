@@ -1,0 +1,7 @@
+E1 total SUMA(D2:D20) = 16250 · real SUMA(D2:D25) = 20560 · faltan 4310 en 5 filas
+E2 comisión fila 7 =  75 (debería ser 32.0 ) · ESFORMULA(E7)= FALSO
+E3 se ve: ['1', '1', '1', '4'] → 1+1+1 = 4?? valor real 4.199999999999999
+   SUMA(REDONDEAR(J1:J3;0)) = 3
+E4 con filtro Norte: SUMA = 20560 · SUBTOTALES(109) = 13350 · SUMAR.SI Norte = 13350
+E5 manual: cambié D2 de 1200 a 5000 → SUMA(D2:D25) sigue mostrando 20560
+   automático →  24360

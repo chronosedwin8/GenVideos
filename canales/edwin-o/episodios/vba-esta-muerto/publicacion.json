@@ -1,0 +1,60 @@
+{
+  "titulo": "¿VBA está muerto? Lo puse a prueba en 2027 (y le pedí una macro a ChatGPT)",
+  "descripcion": "Ejecuté macros de VBA en Excel para Microsoft 365 en noviembre de 2026: siguen funcionando. Una macro que recorre 20.000 filas celda por celda tardó 2,5 s; la misma lógica en memoria, 0,061 s (41 veces más rápida). Y le pedí a ChatGPT (plan gratuito) la macro de un resumen: con datos limpios fue exacta, pero con datos reales creó una zona aparte por una minúscula y contó «N/A» como cero sin avisar.\n\nEn este video aprenderás:\n✅ Si VBA sigue funcionando en 2027\n✅ Por qué las macros celda por celda son lentas\n✅ Cómo trabajar con matrices en memoria\n✅ Qué revisar en una macro escrita por IA\n✅ Alternativas: Power Query, Office Scripts, Python en Excel\n\n📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos\n\nCapítulos\n0:00 Provocación\n0:22 Bienvenida\n0:37 Contexto\n1:06 Por qué importa\n1:26 El escenario\n1:42 Las reglas\n2:09 Prueba 1: ¿sigue vivo?\n2:35 Prueba 2: la macro lenta\n3:00 La macro bien escrita\n3:24 Prueba 3: la macro de ChatGPT\n3:53 Con datos limpios\n4:19 Con datos con trampas\n4:48 Lo que eso significa\n5:10 Resultado\n5:37 Dónde VBA sí está en riesgo\n5:58 Las alternativas\n6:24 Entonces, ¿qué aprender?\n7:02 El aporte de Edwin\n7:16 Veredicto\n7:44 Tu reto\n8:02 Debate\n8:23 Cierre\n\n📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/\n🌐 Plantillas y cursos: https://www.edwinortiz.net\n\nFuentes\nMicrosoft: las macros de VBA de archivos descargados de internet se bloquean por defecto en Office (anuncio de feb 2022)\nPrueba propia en chatgpt.com (plan gratuito), 30 nov 2026; macro ejecutada en Excel 365\nPruebas propias en Excel para Microsoft 365 en español (30 nov 2026); resultados en el archivo del episodio\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nLas voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.\n\nVamos en busca del poder tecnológico. 🚀\n#Excel #VBA #Macros\n\n🛒 Tienda de plantillas y recursos: https://www.edwinortiz.net/tienda/\n\nPuedes encontrar mucha más información en mi página web https://www.edwinortiz.net/ ademas también podrás ingresar a mi plataforma online de aprendizaje donde podrás realizar cursos acordes a tus necesidades en  https://www.miaulaweb.com/\n\nTe invito a que me sigas en twitter en @chronosedwin8  y en Instagram https://www.instagram.com/edwinortizherazo/\n\n\n►MI BLOG: https://www.edwinortiz.net/\n►AULA EN LINEA: https://aula.miaulaweb.com/\n►2do CANAL: https://www.youtube.com/user/chronosedwin8\n►FANPAGE: https://www.facebook.com/EdwinOrtizHerazo\n►TWITTER:https://twitter.com/chronosedwin8\n►MI EMPRESA: https://www.miaulaweb.com/\n►¿QUIÉN SOY?: https://www.linkedin.com/in/edwin-ortiz-herazo-a3714a47?trk=nav_responsive_tab_profile",
+  "tags": [
+    "vba esta muerto",
+    "macros excel 2027",
+    "vba excel",
+    "macro chatgpt",
+    "office scripts",
+    "excel sin filtros",
+    "excel",
+    "trucos de excel",
+    "errores de excel",
+    "excel en español",
+    "excel 2027",
+    "excel con ia",
+    "curso de excel",
+    "edwin o"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2027-05-25 07:00",
+  "playlist": "Excel sin filtros",
+  "archivo": "render/vba-esta-muerto.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "La misma macro, 41 veces más rápida #shorts",
+      "descripcion": "Celda por celda vs. matriz en memoria. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "vba esta muerto",
+        "macros excel 2027",
+        "vba excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-26 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "La macro de ChatGPT funcionó… hasta que escribí «norte» #shorts",
+      "descripcion": "La IA escribe VBA; alguien tiene que probarlo con datos reales. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "vba esta muerto",
+        "macros excel 2027",
+        "vba excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-29 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

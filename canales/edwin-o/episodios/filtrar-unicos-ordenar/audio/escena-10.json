@@ -1,0 +1,405 @@
+{
+  "num": "10",
+  "titulo": "FILTRAR",
+  "texto": "Segundo reporte: las ventas de la zona Norte, de mayor a menor. Filtrar devuelve las filas que cumplen una condición: la tabla, y la condición, zona igual a Norte. Y lo envuelvo en ordenar, por la columna cuatro, la del monto, con menos uno para que sea de mayor a menor. Cuatro ventas: Marta con cuatrocientos cincuenta, Ana con trescientos, Ana con doscientos y Marta con ciento cincuenta. Antes, esto era filtrar a mano, copiar y pegar cada vez.",
+  "texto_tts": "Segundo reporte: las ventas de la zona Norte, de mayor a menor. Filtrar devuelve las filas que cumplen una condición: la tabla, y la condición, zona igual a Norte. Y lo envuelvo en ordenar, por la columna cuatro, la del monto, con menos uno para que sea de mayor a menor. Cuatro ventas: Marta con cuatrocientos cincuenta, Ana con trescientos, Ana con doscientos y Marta con ciento cincuenta. Antes, esto era filtrar a mano, copiar y pegar cada vez.",
+  "modelo": "eleven_v3",
+  "duracion": 34.72,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "reporte:",
+      "inicio": 0.549,
+      "fin": 1.12
+    },
+    {
+      "texto": "las",
+      "inicio": 1.24,
+      "fin": 1.6
+    },
+    {
+      "texto": "ventas",
+      "inicio": 1.669,
+      "fin": 2.08
+    },
+    {
+      "texto": "de",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "la",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "zona",
+      "inicio": 2.304,
+      "fin": 2.56
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 2.64,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "mayor",
+      "inicio": 3.507,
+      "fin": 3.84
+    },
+    {
+      "texto": "a",
+      "inicio": 3.96,
+      "fin": 4.08
+    },
+    {
+      "texto": "menor.",
+      "inicio": 4.147,
+      "fin": 4.56
+    },
+    {
+      "texto": "Filtrar",
+      "inicio": 4.74,
+      "fin": 5.52
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 5.573,
+      "fin": 6.0
+    },
+    {
+      "texto": "las",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "filas",
+      "inicio": 6.22,
+      "fin": 6.48
+    },
+    {
+      "texto": "que",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "cumplen",
+      "inicio": 6.693,
+      "fin": 7.12
+    },
+    {
+      "texto": "una",
+      "inicio": 7.2,
+      "fin": 7.44
+    },
+    {
+      "texto": "condición:",
+      "inicio": 7.504,
+      "fin": 8.64
+    },
+    {
+      "texto": "la",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 8.813,
+      "fin": 9.36
+    },
+    {
+      "texto": "y",
+      "inicio": 9.48,
+      "fin": 9.6
+    },
+    {
+      "texto": "la",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "condición,",
+      "inicio": 9.744,
+      "fin": 10.56
+    },
+    {
+      "texto": "zona",
+      "inicio": 10.688,
+      "fin": 11.2
+    },
+    {
+      "texto": "igual",
+      "inicio": 11.293,
+      "fin": 11.76
+    },
+    {
+      "texto": "a",
+      "inicio": 11.92,
+      "fin": 12.08
+    },
+    {
+      "texto": "Norte.",
+      "inicio": 12.16,
+      "fin": 12.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.84,
+      "fin": 13.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "envuelvo",
+      "inicio": 13.18,
+      "fin": 13.6
+    },
+    {
+      "texto": "en",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "ordenar,",
+      "inicio": 13.747,
+      "fin": 14.48
+    },
+    {
+      "texto": "por",
+      "inicio": 14.5,
+      "fin": 14.56
+    },
+    {
+      "texto": "la",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "columna",
+      "inicio": 14.78,
+      "fin": 15.2
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 15.269,
+      "fin": 15.76
+    },
+    {
+      "texto": "la",
+      "inicio": 15.84,
+      "fin": 16.0
+    },
+    {
+      "texto": "del",
+      "inicio": 16.06,
+      "fin": 16.24
+    },
+    {
+      "texto": "monto,",
+      "inicio": 16.28,
+      "fin": 17.12
+    },
+    {
+      "texto": "con",
+      "inicio": 17.16,
+      "fin": 17.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.333,
+      "fin": 17.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 17.66,
+      "fin": 17.84
+    },
+    {
+      "texto": "para",
+      "inicio": 17.904,
+      "fin": 18.16
+    },
+    {
+      "texto": "que",
+      "inicio": 18.2,
+      "fin": 18.32
+    },
+    {
+      "texto": "sea",
+      "inicio": 18.4,
+      "fin": 18.64
+    },
+    {
+      "texto": "de",
+      "inicio": 18.72,
+      "fin": 18.88
+    },
+    {
+      "texto": "mayor",
+      "inicio": 18.947,
+      "fin": 19.28
+    },
+    {
+      "texto": "a",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "menor.",
+      "inicio": 19.6,
+      "fin": 20.08
+    },
+    {
+      "texto": "Cuatro",
+      "inicio": 20.373,
+      "fin": 21.12
+    },
+    {
+      "texto": "ventas:",
+      "inicio": 21.211,
+      "fin": 22.0
+    },
+    {
+      "texto": "Marta",
+      "inicio": 22.064,
+      "fin": 22.4
+    },
+    {
+      "texto": "con",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 22.617,
+      "fin": 23.28
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 23.32,
+      "fin": 23.92
+    },
+    {
+      "texto": "Ana",
+      "inicio": 24.14,
+      "fin": 24.8
+    },
+    {
+      "texto": "con",
+      "inicio": 24.86,
+      "fin": 25.04
+    },
+    {
+      "texto": "trescientos,",
+      "inicio": 25.104,
+      "fin": 26.32
+    },
+    {
+      "texto": "Ana",
+      "inicio": 26.4,
+      "fin": 26.64
+    },
+    {
+      "texto": "con",
+      "inicio": 26.7,
+      "fin": 26.88
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 26.92,
+      "fin": 27.76
+    },
+    {
+      "texto": "y",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "Marta",
+      "inicio": 28.08,
+      "fin": 28.48
+    },
+    {
+      "texto": "con",
+      "inicio": 28.54,
+      "fin": 28.72
+    },
+    {
+      "texto": "ciento",
+      "inicio": 28.76,
+      "fin": 28.96
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 29.08,
+      "fin": 29.84
+    },
+    {
+      "texto": "Antes,",
+      "inicio": 30.1,
+      "fin": 31.32
+    },
+    {
+      "texto": "esto",
+      "inicio": 31.344,
+      "fin": 31.44
+    },
+    {
+      "texto": "era",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "filtrar",
+      "inicio": 31.667,
+      "fin": 32.08
+    },
+    {
+      "texto": "a",
+      "inicio": 32.12,
+      "fin": 32.16
+    },
+    {
+      "texto": "mano,",
+      "inicio": 32.224,
+      "fin": 32.72
+    },
+    {
+      "texto": "copiar",
+      "inicio": 32.78,
+      "fin": 33.2
+    },
+    {
+      "texto": "y",
+      "inicio": 33.32,
+      "fin": 33.44
+    },
+    {
+      "texto": "pegar",
+      "inicio": 33.48,
+      "fin": 33.84
+    },
+    {
+      "texto": "cada",
+      "inicio": 33.904,
+      "fin": 34.16
+    },
+    {
+      "texto": "vez.",
+      "inicio": 34.28,
+      "fin": 34.72
+    }
+  ]
+}

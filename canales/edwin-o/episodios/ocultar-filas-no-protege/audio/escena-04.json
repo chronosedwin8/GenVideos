@@ -1,0 +1,495 @@
+{
+  "num": "04",
+  "titulo": "Qué pasó",
+  "texto": "Según lo que se informó en el tribunal, la lista de contratos venía en una hoja de Excel con filas ocultas, marcadas para no incluirse. Esa noche, al reformatear la hoja para convertirla en PDF, se ajustó el alto de todas las filas. Las filas ocultas volvieron a aparecer, sin su marca. Y el PDF final incluyó contratos que nunca debieron estar ahí. La venta se cerró el veintidós de septiembre, y el error se descubrió el primero de octubre, cuando ya era tarde para corregirlo sin ir al tribunal. Ocultar no es lo mismo que quitar.",
+  "texto_tts": "Según lo que se informó en el tribunal, la lista de contratos venía en una hoja de Excel con filas ocultas, marcadas para no incluirse. Esa noche, al reformatear la hoja para convertirla en PDF, se ajustó el alto de todas las filas. Las filas ocultas volvieron a aparecer, sin su marca. Y el PDF final incluyó contratos que nunca debieron estar ahí. La venta se cerró el veintidós de septiembre, y el error se descubrió el primero de octubre, cuando ya era tarde para corregirlo sin ir al tribunal. Ocultar no es lo mismo que quitar.",
+  "modelo": "eleven_v3",
+  "duracion": 35.2,
+  "palabras": [
+    {
+      "texto": "Según",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "que",
+      "inicio": 0.42,
+      "fin": 0.48
+    },
+    {
+      "texto": "se",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "informó",
+      "inicio": 0.617,
+      "fin": 1.0
+    },
+    {
+      "texto": "en",
+      "inicio": 1.013,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "tribunal,",
+      "inicio": 1.182,
+      "fin": 1.76
+    },
+    {
+      "texto": "la",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.893,
+      "fin": 2.16
+    },
+    {
+      "texto": "de",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "contratos",
+      "inicio": 2.307,
+      "fin": 2.88
+    },
+    {
+      "texto": "venía",
+      "inicio": 2.94,
+      "fin": 3.28
+    },
+    {
+      "texto": "en",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "una",
+      "inicio": 3.42,
+      "fin": 3.6
+    },
+    {
+      "texto": "hoja",
+      "inicio": 3.653,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.08,
+      "fin": 4.48
+    },
+    {
+      "texto": "con",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "filas",
+      "inicio": 4.88,
+      "fin": 5.2
+    },
+    {
+      "texto": "ocultas,",
+      "inicio": 5.307,
+      "fin": 6.4
+    },
+    {
+      "texto": "marcadas",
+      "inicio": 6.464,
+      "fin": 7.04
+    },
+    {
+      "texto": "para",
+      "inicio": 7.072,
+      "fin": 7.2
+    },
+    {
+      "texto": "no",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "incluirse.",
+      "inicio": 7.408,
+      "fin": 8.16
+    },
+    {
+      "texto": "Esa",
+      "inicio": 8.4,
+      "fin": 8.72
+    },
+    {
+      "texto": "noche,",
+      "inicio": 8.787,
+      "fin": 9.2
+    },
+    {
+      "texto": "al",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "reformatear",
+      "inicio": 9.406,
+      "fin": 9.92
+    },
+    {
+      "texto": "la",
+      "inicio": 9.973,
+      "fin": 10.08
+    },
+    {
+      "texto": "hoja",
+      "inicio": 10.133,
+      "fin": 10.32
+    },
+    {
+      "texto": "para",
+      "inicio": 10.368,
+      "fin": 10.56
+    },
+    {
+      "texto": "convertirla",
+      "inicio": 10.61,
+      "fin": 11.12
+    },
+    {
+      "texto": "en",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "PDF,",
+      "inicio": 11.34,
+      "fin": 12.08
+    },
+    {
+      "texto": "se",
+      "inicio": 12.133,
+      "fin": 12.24
+    },
+    {
+      "texto": "ajustó",
+      "inicio": 12.307,
+      "fin": 12.72
+    },
+    {
+      "texto": "el",
+      "inicio": 12.827,
+      "fin": 13.04
+    },
+    {
+      "texto": "alto",
+      "inicio": 13.104,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.413,
+      "fin": 13.52
+    },
+    {
+      "texto": "todas",
+      "inicio": 13.573,
+      "fin": 13.84
+    },
+    {
+      "texto": "las",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "filas.",
+      "inicio": 14.08,
+      "fin": 14.56
+    },
+    {
+      "texto": "Las",
+      "inicio": 14.68,
+      "fin": 15.04
+    },
+    {
+      "texto": "filas",
+      "inicio": 15.1,
+      "fin": 15.36
+    },
+    {
+      "texto": "ocultas",
+      "inicio": 15.44,
+      "fin": 15.92
+    },
+    {
+      "texto": "volvieron",
+      "inicio": 15.96,
+      "fin": 16.4
+    },
+    {
+      "texto": "a",
+      "inicio": 16.46,
+      "fin": 16.52
+    },
+    {
+      "texto": "aparecer,",
+      "inicio": 16.54,
+      "fin": 17.04
+    },
+    {
+      "texto": "sin",
+      "inicio": 17.12,
+      "fin": 17.36
+    },
+    {
+      "texto": "su",
+      "inicio": 17.413,
+      "fin": 17.52
+    },
+    {
+      "texto": "marca.",
+      "inicio": 17.587,
+      "fin": 18.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.28,
+      "fin": 18.48
+    },
+    {
+      "texto": "el",
+      "inicio": 18.507,
+      "fin": 18.56
+    },
+    {
+      "texto": "PDF",
+      "inicio": 18.7,
+      "fin": 19.12
+    },
+    {
+      "texto": "final",
+      "inicio": 19.187,
+      "fin": 19.52
+    },
+    {
+      "texto": "incluyó",
+      "inicio": 19.584,
+      "fin": 20.2
+    },
+    {
+      "texto": "contratos",
+      "inicio": 20.233,
+      "fin": 20.72
+    },
+    {
+      "texto": "que",
+      "inicio": 20.76,
+      "fin": 20.88
+    },
+    {
+      "texto": "nunca",
+      "inicio": 20.947,
+      "fin": 21.28
+    },
+    {
+      "texto": "debieron",
+      "inicio": 21.34,
+      "fin": 21.76
+    },
+    {
+      "texto": "estar",
+      "inicio": 21.813,
+      "fin": 22.08
+    },
+    {
+      "texto": "ahí.",
+      "inicio": 22.133,
+      "fin": 22.4
+    },
+    {
+      "texto": "La",
+      "inicio": 22.667,
+      "fin": 23.2
+    },
+    {
+      "texto": "venta",
+      "inicio": 23.267,
+      "fin": 23.6
+    },
+    {
+      "texto": "se",
+      "inicio": 23.653,
+      "fin": 23.76
+    },
+    {
+      "texto": "cerró",
+      "inicio": 23.808,
+      "fin": 24.04
+    },
+    {
+      "texto": "el",
+      "inicio": 24.053,
+      "fin": 24.08
+    },
+    {
+      "texto": "veintidós",
+      "inicio": 24.107,
+      "fin": 24.56
+    },
+    {
+      "texto": "de",
+      "inicio": 24.587,
+      "fin": 24.64
+    },
+    {
+      "texto": "septiembre,",
+      "inicio": 24.704,
+      "fin": 25.68
+    },
+    {
+      "texto": "y",
+      "inicio": 25.72,
+      "fin": 25.76
+    },
+    {
+      "texto": "el",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "error",
+      "inicio": 25.907,
+      "fin": 26.24
+    },
+    {
+      "texto": "se",
+      "inicio": 26.293,
+      "fin": 26.4
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 26.464,
+      "fin": 27.04
+    },
+    {
+      "texto": "el",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "primero",
+      "inicio": 27.33,
+      "fin": 27.68
+    },
+    {
+      "texto": "de",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "octubre,",
+      "inicio": 27.82,
+      "fin": 28.64
+    },
+    {
+      "texto": "cuando",
+      "inicio": 28.674,
+      "fin": 28.88
+    },
+    {
+      "texto": "ya",
+      "inicio": 28.933,
+      "fin": 29.04
+    },
+    {
+      "texto": "era",
+      "inicio": 29.1,
+      "fin": 29.28
+    },
+    {
+      "texto": "tarde",
+      "inicio": 29.333,
+      "fin": 29.6
+    },
+    {
+      "texto": "para",
+      "inicio": 29.648,
+      "fin": 29.84
+    },
+    {
+      "texto": "corregirlo",
+      "inicio": 29.88,
+      "fin": 30.56
+    },
+    {
+      "texto": "sin",
+      "inicio": 30.64,
+      "fin": 30.88
+    },
+    {
+      "texto": "ir",
+      "inicio": 30.96,
+      "fin": 31.12
+    },
+    {
+      "texto": "al",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "tribunal.",
+      "inicio": 31.333,
+      "fin": 31.92
+    },
+    {
+      "texto": "Ocultar",
+      "inicio": 32.107,
+      "fin": 33.04
+    },
+    {
+      "texto": "no",
+      "inicio": 33.227,
+      "fin": 33.6
+    },
+    {
+      "texto": "es",
+      "inicio": 33.68,
+      "fin": 33.84
+    },
+    {
+      "texto": "lo",
+      "inicio": 33.92,
+      "fin": 34.08
+    },
+    {
+      "texto": "mismo",
+      "inicio": 34.147,
+      "fin": 34.48
+    },
+    {
+      "texto": "que",
+      "inicio": 34.52,
+      "fin": 34.64
+    },
+    {
+      "texto": "quitar.",
+      "inicio": 34.693,
+      "fin": 35.2
+    }
+  ]
+}

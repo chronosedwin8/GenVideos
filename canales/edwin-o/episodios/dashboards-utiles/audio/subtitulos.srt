@@ -1,0 +1,951 @@
+1
+00:00:00,070 --> 00:00:01,040
+Mira este gráfico.
+
+2
+00:00:01,307 --> 00:00:04,240
+La sede Sur parece vender más del
+
+3
+00:00:04,309 --> 00:00:05,920
+triple que la sede Norte.
+
+4
+00:00:06,213 --> 00:00:08,720
+La diferencia real es del dos por
+
+5
+00:00:08,800 --> 00:00:09,360
+ciento.
+
+6
+00:00:09,680 --> 00:00:12,640
+No hay ningún error en los datos:
+
+7
+00:00:12,693 --> 00:00:14,560
+el truco está en el gráfico.
+
+8
+00:00:14,860 --> 00:00:17,600
+Hoy pongo a prueba los dashboards de
+
+9
+00:00:17,680 --> 00:00:20,400
+Excel, con gráficos reales, y te
+
+10
+00:00:20,440 --> 00:00:23,280
+muestro cuándo un tablero informa y cuándo
+
+11
+00:00:23,344 --> 00:00:24,160
+solo decora.
+
+12
+00:00:24,860 --> 00:00:26,640
+¡Bienvenidos, amigos del canal!
+
+13
+00:00:26,740 --> 00:00:28,480
+Vamos en busca del poder
+
+14
+00:00:28,544 --> 00:00:29,760
+tecnológico.
+
+15
+00:00:29,840 --> 00:00:32,320
+Esto es Excel sin filtros.
+
+16
+00:00:32,360 --> 00:00:34,320
+Y quédate hasta el final, porque te
+
+17
+00:00:34,380 --> 00:00:36,400
+voy a dar las cinco preguntas que
+
+18
+00:00:36,464 --> 00:00:39,360
+debe responder cualquier tablero antes
+
+19
+00:00:39,440 --> 00:00:40,240
+de mostrarlo.
+
+20
+00:00:40,640 --> 00:00:41,600
+El contexto.
+
+21
+00:00:41,780 --> 00:00:44,720
+Los investigadores de visualización de datos
+
+22
+00:00:44,800 --> 00:00:47,440
+han estudiado mucho el eje recortado.
+
+23
+00:00:47,920 --> 00:00:50,720
+En un estudio presentado en CHI,
+
+24
+00:00:50,780 --> 00:00:52,640
+una de las conferencias más importantes de
+
+25
+00:00:52,680 --> 00:00:55,680
+interacción entre personas y computadores,
+
+26
+00:00:55,730 --> 00:00:58,160
+encontraron que recortar el eje hace que
+
+27
+00:00:58,200 --> 00:01:00,480
+las diferencias parezcan más grandes.
+
+28
+00:01:00,840 --> 00:01:03,040
+Y que el efecto se mantiene incluso
+
+29
+00:01:03,097 --> 00:01:04,960
+cuando el gráfico avisa que el eje
+
+30
+00:01:05,008 --> 00:01:05,840
+está cortado.
+
+31
+00:01:06,240 --> 00:01:07,120
+¿Por qué importa?
+
+32
+00:01:07,280 --> 00:01:09,600
+Porque un tablero no se lee con
+
+33
+00:01:09,700 --> 00:01:10,640
+calma:
+
+34
+00:01:10,667 --> 00:01:13,120
+se mira en segundos, en una reunión,
+
+35
+00:01:13,160 --> 00:01:14,960
+y con eso se toman decisiones.
+
+36
+00:01:15,147 --> 00:01:17,680
+Si el gráfico exagera o esconde
+
+37
+00:01:17,744 --> 00:01:20,720
+algo, la decisión sale mal, aunque
+
+38
+00:01:20,800 --> 00:01:22,480
+todos los números de la hoja estén
+
+39
+00:01:22,540 --> 00:01:23,200
+correctos.
+
+40
+00:01:23,600 --> 00:01:24,720
+El escenario:
+
+41
+00:01:24,747 --> 00:01:26,960
+un tablero de ventas con tres gráficos.
+
+42
+00:01:27,104 --> 00:01:30,000
+Ventas por sede, ventas por canal
+
+43
+00:01:30,120 --> 00:01:31,280
+y ventas por mes.
+
+44
+00:01:31,440 --> 00:01:33,920
+Datos sencillos, que cualquier empresa
+
+45
+00:01:33,987 --> 00:01:34,680
+tiene.
+
+46
+00:01:34,860 --> 00:01:36,240
+Y el gerente dice:
+
+47
+00:01:36,490 --> 00:01:38,570
+Quiero un tablero bonito para la junta.
+
+48
+00:01:38,630 --> 00:01:40,010
+Que se vea profesional.
+
+49
+00:01:40,410 --> 00:01:41,210
+Las reglas:
+
+50
+00:01:41,370 --> 00:01:44,330
+hice cada gráfico en Excel y lo
+
+51
+00:01:44,387 --> 00:01:46,810
+exporté tal cual, sin retoques.
+
+52
+00:01:47,066 --> 00:01:49,930
+Probé tres trampas muy comunes en los
+
+53
+00:01:49,990 --> 00:01:52,650
+tableros, y para cada una, la versión
+
+54
+00:01:52,810 --> 00:01:53,290
+útil.
+
+55
+00:01:53,690 --> 00:01:54,650
+Trampa uno:
+
+56
+00:01:54,703 --> 00:01:55,770
+el eje recortado.
+
+57
+00:01:55,957 --> 00:01:58,650
+Norte vendió novecientos ochenta y
+
+58
+00:01:58,730 --> 00:01:59,530
+Sur mil.
+
+59
+00:01:59,810 --> 00:02:02,570
+Con el eje desde cero, las dos
+
+60
+00:02:02,627 --> 00:02:04,730
+columnas se ven casi iguales, que es
+
+61
+00:02:04,757 --> 00:02:05,290
+la verdad.
+
+62
+00:02:05,514 --> 00:02:08,250
+Pero si el eje empieza en novecientos
+
+63
+00:02:08,290 --> 00:02:10,810
+setenta, la columna de Norte mide
+
+64
+00:02:10,910 --> 00:02:12,890
+diez y la de Sur treinta y
+
+65
+00:02:12,970 --> 00:02:14,250
+cinco.
+
+66
+00:02:14,319 --> 00:02:17,290
+Visualmente, Sur parece vender tres veces y
+
+67
+00:02:17,343 --> 00:02:18,170
+media más.
+
+68
+00:02:18,570 --> 00:02:19,450
+¿Y por qué pasa?
+
+69
+00:02:19,490 --> 00:02:21,290
+A veces Excel ajusta el eje
+
+70
+00:02:21,355 --> 00:02:24,250
+automáticamente, y a veces alguien lo recorta
+
+71
+00:02:24,290 --> 00:02:26,170
+a propósito para que la diferencia se
+
+72
+00:02:26,197 --> 00:02:27,570
+vea más dramática.
+
+73
+00:02:27,743 --> 00:02:30,170
+La regla es sencilla:
+
+74
+00:02:30,223 --> 00:02:32,890
+en gráficos de columnas y de barras,
+
+75
+00:02:32,943 --> 00:02:35,370
+el eje debe empezar en cero, porque
+
+76
+00:02:35,397 --> 00:02:37,130
+lo que comparamos es el largo de
+
+77
+00:02:37,157 --> 00:02:38,330
+la barra.
+
+78
+00:02:38,490 --> 00:02:41,450
+Revísalo en formato del eje, en límites,
+
+79
+00:02:41,541 --> 00:02:42,170
+mínimo.
+
+80
+00:02:42,570 --> 00:02:43,450
+Trampa dos:
+
+81
+00:02:43,610 --> 00:02:46,010
+la torta en tres dimensiones.
+
+82
+00:02:46,410 --> 00:02:47,690
+Mismos datos:
+
+83
+00:02:47,877 --> 00:02:50,690
+tienda treinta, web veinticinco,
+
+84
+00:02:50,725 --> 00:02:53,690
+distribuidores veinticinco y teléfono veinte.
+
+85
+00:02:53,983 --> 00:02:56,570
+En la torta 3D, la porción de
+
+86
+00:02:56,610 --> 00:02:58,970
+distribuidores, que está al frente, se ve
+
+87
+00:02:59,010 --> 00:03:00,890
+más grande que la de tienda, aunque
+
+88
+00:03:00,917 --> 00:03:01,450
+es menor.
+
+89
+00:03:01,663 --> 00:03:04,330
+La perspectiva agranda lo que está
+
+90
+00:03:04,410 --> 00:03:04,890
+cerca.
+
+91
+00:03:05,210 --> 00:03:07,770
+En un gráfico de barras, el orden
+
+92
+00:03:07,850 --> 00:03:09,690
+es obvio al primer vistazo.
+
+93
+00:03:10,010 --> 00:03:11,850
+Y si tienes que usar una torta,
+
+94
+00:03:11,890 --> 00:03:14,330
+que sea plana, con pocas porciones y
+
+95
+00:03:14,370 --> 00:03:16,410
+con los porcentajes escritos.
+
+96
+00:03:16,810 --> 00:03:17,770
+Trampa tres:
+
+97
+00:03:17,930 --> 00:03:20,490
+el gráfico que no se actualiza.
+
+98
+00:03:20,970 --> 00:03:23,370
+Hice un gráfico de ventas por mes
+
+99
+00:03:23,430 --> 00:03:25,770
+con el rango de enero a junio.
+
+100
+00:03:25,983 --> 00:03:28,810
+Agregué julio en la fila siguiente, y
+
+101
+00:03:28,837 --> 00:03:31,130
+el gráfico siguió mostrando seis
+
+102
+00:03:31,210 --> 00:03:31,930
+meses.
+
+103
+00:03:32,130 --> 00:03:34,730
+Nadie se da cuenta, porque el gráfico
+
+104
+00:03:34,810 --> 00:03:35,930
+se ve completo.
+
+105
+00:03:36,197 --> 00:03:38,810
+Es de los errores más peligrosos, porque
+
+106
+00:03:38,837 --> 00:03:40,970
+el gráfico no se ve roto:
+
+107
+00:03:40,997 --> 00:03:42,090
+se ve completo.
+
+108
+00:03:42,450 --> 00:03:45,130
+Luego convertí los datos en tabla con
+
+109
+00:03:45,200 --> 00:03:47,770
+control T, rehice el gráfico,
+
+110
+00:03:47,903 --> 00:03:50,890
+agregué agosto, y apareció solo.
+
+111
+00:03:51,290 --> 00:03:54,090
+Ahora imagina las tres trampas juntas en
+
+112
+00:03:54,117 --> 00:03:55,450
+el tablero de la junta.
+
+113
+00:03:55,750 --> 00:03:58,730
+Una sede que parece vender el triple,
+
+114
+00:03:59,050 --> 00:04:01,290
+un canal que parece más grande de
+
+115
+00:04:01,317 --> 00:04:03,290
+lo que es, y un mes que
+
+116
+00:04:03,317 --> 00:04:04,170
+no aparece.
+
+117
+00:04:04,730 --> 00:04:07,370
+Tres errores, y ningún
+
+118
+00:04:07,430 --> 00:04:08,490
+mensaje de Excel.
+
+119
+00:04:09,050 --> 00:04:11,290
+Y el tablero se ve muy
+
+120
+00:04:11,350 --> 00:04:12,170
+profesional.
+
+121
+00:04:12,570 --> 00:04:13,450
+El resultado.
+
+122
+00:04:13,730 --> 00:04:15,050
+Eje recortado:
+
+123
+00:04:15,090 --> 00:04:17,210
+una diferencia del dos por ciento se
+
+124
+00:04:17,263 --> 00:04:19,210
+ve como tres veces y media.
+
+125
+00:04:19,418 --> 00:04:20,970
+Torta 3D:
+
+126
+00:04:21,183 --> 00:04:23,610
+un veinticinco parece más grande que un
+
+127
+00:04:23,670 --> 00:04:24,170
+treinta.
+
+128
+00:04:24,610 --> 00:04:26,170
+Rango fijo:
+
+129
+00:04:26,223 --> 00:04:28,890
+un mes completo desaparece del gráfico.
+
+130
+00:04:29,170 --> 00:04:31,450
+Y en los tres casos, Excel no
+
+131
+00:04:31,503 --> 00:04:33,690
+mostró ninguna advertencia.
+
+132
+00:04:33,850 --> 00:04:36,090
+Los datos estaban bien; el
+
+133
+00:04:36,150 --> 00:04:37,210
+tablero, no.
+
+134
+00:04:37,610 --> 00:04:39,610
+Entonces, ¿qué hace útil a un
+
+135
+00:04:39,670 --> 00:04:40,970
+tablero?
+
+136
+00:04:41,114 --> 00:04:43,930
+Primero, responde una pregunta concreta, por
+
+137
+00:04:43,980 --> 00:04:46,810
+ejemplo, ¿estamos cumpliendo la meta del mes?
+
+138
+00:04:47,210 --> 00:04:49,770
+Segundo, compara con
+
+139
+00:04:49,866 --> 00:04:50,490
+algo:
+
+140
+00:04:50,550 --> 00:04:53,050
+una meta, el mes anterior o el
+
+141
+00:04:53,110 --> 00:04:53,850
+año pasado.
+
+142
+00:04:54,530 --> 00:04:57,530
+Tercero, muestra pocas cifras
+
+143
+00:04:57,610 --> 00:04:59,050
+clave, no veinte.
+
+144
+00:04:59,503 --> 00:05:01,930
+Cuarto, está al día.
+
+145
+00:05:02,530 --> 00:05:05,450
+Y quinto, dice de dónde salen
+
+146
+00:05:05,490 --> 00:05:07,850
+los datos y cuándo se actualizaron.
+
+147
+00:05:07,890 --> 00:05:08,890
+Por ejemplo:
+
+148
+00:05:08,981 --> 00:05:11,690
+ventas del mes, ciento cinco por
+
+149
+00:05:11,730 --> 00:05:14,170
+ciento de la meta, cuatro puntos más
+
+150
+00:05:14,210 --> 00:05:15,290
+que el mes pasado.
+
+151
+00:05:15,650 --> 00:05:17,850
+Eso se entiende en un segundo.
+
+152
+00:05:18,250 --> 00:05:19,450
+¿Y qué gráfico usar?
+
+153
+00:05:19,610 --> 00:05:22,410
+Para comparar categorías, barras.
+
+154
+00:05:22,506 --> 00:05:24,490
+Para ver la evolución en el tiempo,
+
+155
+00:05:24,570 --> 00:05:25,210
+líneas.
+
+156
+00:05:25,338 --> 00:05:27,930
+Para mostrar partes de un total, barras
+
+157
+00:05:27,983 --> 00:05:30,410
+apiladas, o una torta plana si son
+
+158
+00:05:30,470 --> 00:05:31,690
+muy pocas partes.
+
+159
+00:05:31,970 --> 00:05:34,410
+Y para una cifra importante, una tarjeta
+
+160
+00:05:34,467 --> 00:05:36,650
+grande con el número y su comparación.
+
+161
+00:05:36,970 --> 00:05:39,930
+Los efectos 3D, las sombras y
+
+162
+00:05:39,950 --> 00:05:42,090
+los degradados casi nunca ayudan.
+
+163
+00:05:42,490 --> 00:05:44,490
+Y para que esté al día, la
+
+164
+00:05:44,570 --> 00:05:46,250
+base es la misma que vimos en
+
+165
+00:05:46,282 --> 00:05:47,530
+toda la serie:
+
+166
+00:05:47,570 --> 00:05:50,170
+los datos en una tabla, los cálculos
+
+167
+00:05:50,210 --> 00:05:52,570
+con tablas dinámicas o con fórmulas como
+
+168
+00:05:52,610 --> 00:05:55,050
+agrupar por, y los gráficos encima.
+
+169
+00:05:55,397 --> 00:05:57,530
+Si tus datos vienen de varios
+
+170
+00:05:57,592 --> 00:06:00,330
+archivos, Power Query los trae y los
+
+171
+00:06:00,394 --> 00:06:01,610
+limpia antes.
+
+172
+00:06:01,823 --> 00:06:04,490
+Así, cuando llegan datos nuevos,
+
+173
+00:06:04,538 --> 00:06:07,130
+presionas actualizar todo y el tablero
+
+174
+00:06:07,183 --> 00:06:08,410
+completo se pone al día.
+
+175
+00:06:08,810 --> 00:06:11,370
+Ojo, que bonito también importa.
+
+176
+00:06:11,690 --> 00:06:14,250
+Un tablero ordenado, con colores
+
+177
+00:06:14,310 --> 00:06:17,130
+sobrios y buena tipografía, se entiende más
+
+178
+00:06:17,187 --> 00:06:17,610
+rápido.
+
+179
+00:06:17,903 --> 00:06:20,490
+El problema no es que sea bonito,
+
+180
+00:06:20,538 --> 00:06:22,650
+sino que sea solo bonito.
+
+181
+00:06:22,810 --> 00:06:25,370
+Un truco que funciona muy bien:
+
+182
+00:06:25,390 --> 00:06:27,290
+que el título de cada gráfico diga
+
+183
+00:06:27,317 --> 00:06:28,650
+la conclusión.
+
+184
+00:06:28,810 --> 00:06:30,810
+No ventas por sede, sino:
+
+185
+00:06:31,010 --> 00:06:33,610
+Sur supera a Norte por dos por
+
+186
+00:06:33,690 --> 00:06:34,170
+ciento.
+
+187
+00:06:34,570 --> 00:06:37,050
+Y las cinco preguntas que te prometí,
+
+188
+00:06:37,098 --> 00:06:39,690
+para revisar cualquier tablero antes de
+
+189
+00:06:39,750 --> 00:06:40,410
+mostrarlo.
+
+190
+00:06:40,730 --> 00:06:42,490
+¿Qué pregunta responde?
+
+191
+00:06:42,730 --> 00:06:44,410
+¿Contra qué compara?
+
+192
+00:06:44,770 --> 00:06:47,690
+¿Los ejes de barras empiezan en cero?
+
+193
+00:06:47,970 --> 00:06:49,210
+¿Está al día?
+
+194
+00:06:49,610 --> 00:06:52,330
+¿Y dice de dónde salen los datos?
+
+195
+00:06:52,543 --> 00:06:54,890
+Si falla en una, todavía no está
+
+196
+00:06:54,954 --> 00:06:55,450
+listo.
+
+197
+00:06:55,850 --> 00:06:58,170
+Cuando diseño un tablero, empiezo con una
+
+198
+00:06:58,223 --> 00:07:00,570
+hoja en blanco y una sola pregunta
+
+199
+00:07:00,610 --> 00:07:01,450
+del cliente.
+
+200
+00:07:01,670 --> 00:07:04,410
+Los gráficos vienen después.
+
+201
+00:07:04,810 --> 00:07:06,250
+El veredicto:
+
+202
+00:07:06,277 --> 00:07:08,090
+un tablero de Excel puede ser muy
+
+203
+00:07:08,170 --> 00:07:10,970
+útil, si responde una pregunta y dice
+
+204
+00:07:11,023 --> 00:07:11,610
+la verdad.
+
+205
+00:07:11,850 --> 00:07:13,450
+Lo que sigue valiendo:
+
+206
+00:07:13,590 --> 00:07:16,410
+una pregunta clara, barras y líneas,
+
+207
+00:07:16,543 --> 00:07:19,450
+datos en tablas y títulos que digan
+
+208
+00:07:19,477 --> 00:07:20,810
+la conclusión.
+
+209
+00:07:20,997 --> 00:07:22,810
+Lo que deberías dejar de hacer:
+
+210
+00:07:22,990 --> 00:07:25,450
+recortar ejes en gráficos de barras,
+
+211
+00:07:25,578 --> 00:07:28,170
+usar tortas en 3D, y hacer
+
+212
+00:07:28,223 --> 00:07:29,930
+gráficos con rangos fijos.
+
+213
+00:07:30,330 --> 00:07:31,370
+Te dejo un reto.
+
+214
+00:07:31,610 --> 00:07:33,770
+Toma un tablero de tu trabajo y
+
+215
+00:07:33,850 --> 00:07:35,930
+pásale las cinco preguntas.
+
+216
+00:07:36,090 --> 00:07:37,370
+¿Cuántas cumple?
+
+217
+00:07:37,650 --> 00:07:40,090
+Y si encuentras un eje recortado o
+
+218
+00:07:40,130 --> 00:07:42,970
+una torta 3D, ya sabes qué cambiar.
+
+219
+00:07:43,370 --> 00:07:44,730
+Cuéntame en los comentarios:
+
+220
+00:07:44,943 --> 00:07:47,610
+en tu trabajo, ¿los tableros son
+
+221
+00:07:47,730 --> 00:07:49,610
+útiles o solo bonitos?
+
+222
+00:07:50,010 --> 00:07:52,090
+¿Cuál es el peor gráfico que has
+
+223
+00:07:52,157 --> 00:07:52,650
+visto?
+
+224
+00:07:53,050 --> 00:07:55,210
+En el canal tienes videos de gráficos
+
+225
+00:07:55,290 --> 00:07:57,530
+y tableros con pantallas reales de
+
+226
+00:07:57,597 --> 00:08:00,170
+Excel, que explican estos temas con mayor
+
+227
+00:08:00,230 --> 00:08:01,130
+profundidad.
+
+228
+00:08:01,530 --> 00:08:04,090
+Y pásate por la tienda, en edwin
+
+229
+00:08:04,150 --> 00:08:07,050
+ortiz punto net, donde encontrarás muchas
+
+230
+00:08:07,110 --> 00:08:09,050
+soluciones hechas con Excel.
+
+231
+00:08:09,450 --> 00:08:12,090
+En el próximo video te muestro, con
+
+232
+00:08:12,117 --> 00:08:14,170
+un archivo de un millón cien mil
+
+233
+00:08:14,250 --> 00:08:16,570
+filas, por qué Excel no es una
+
+234
+00:08:16,650 --> 00:08:18,890
+base de datos, y cuándo dar el
+
+235
+00:08:18,950 --> 00:08:19,690
+salto.
+
+236
+00:08:19,790 --> 00:08:22,010
+Suscríbete para no perdértelo.
+
+237
+00:08:22,050 --> 00:08:23,050
+Y recuerda:
+
+238
+00:08:23,103 --> 00:08:25,770
+vamos en busca del poder tecnológico.

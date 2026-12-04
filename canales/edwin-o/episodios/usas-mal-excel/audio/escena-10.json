@@ -1,0 +1,280 @@
+{
+  "num": "10",
+  "titulo": "Error 3: subtotales dentro de los datos",
+  "texto": "Error tres: meter subtotales y filas vacías en medio de los datos. Se ve bonito para imprimir. Pero si después alguien suma la columna completa, suma también los subtotales, y el total queda duplicado. Y las filas vacías hacen que los filtros, el orden y las tablas dinámicas se detengan a mitad de camino.",
+  "texto_tts": "Error tres: meter subtotales y filas vacías en medio de los datos. Se ve bonito para imprimir. Pero si después alguien suma la columna completa, suma también los subtotales, y el total queda duplicado. Y las filas vacías hacen que los filtros, el orden y las tablas dinámicas se detengan a mitad de camino.",
+  "modelo": "eleven_v3",
+  "duracion": 22.48,
+  "palabras": [
+    {
+      "texto": "Error",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.48,
+      "fin": 0.96
+    },
+    {
+      "texto": "meter",
+      "inicio": 1.12,
+      "fin": 1.92
+    },
+    {
+      "texto": "subtotales",
+      "inicio": 2.0,
+      "fin": 2.8
+    },
+    {
+      "texto": "y",
+      "inicio": 2.92,
+      "fin": 3.04
+    },
+    {
+      "texto": "filas",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "vacías",
+      "inicio": 3.52,
+      "fin": 4.16
+    },
+    {
+      "texto": "en",
+      "inicio": 4.293,
+      "fin": 4.56
+    },
+    {
+      "texto": "medio",
+      "inicio": 4.613,
+      "fin": 4.88
+    },
+    {
+      "texto": "de",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "los",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "datos.",
+      "inicio": 5.213,
+      "fin": 5.76
+    },
+    {
+      "texto": "Se",
+      "inicio": 6.027,
+      "fin": 6.56
+    },
+    {
+      "texto": "ve",
+      "inicio": 6.613,
+      "fin": 6.72
+    },
+    {
+      "texto": "bonito",
+      "inicio": 6.76,
+      "fin": 7.04
+    },
+    {
+      "texto": "para",
+      "inicio": 7.088,
+      "fin": 7.28
+    },
+    {
+      "texto": "imprimir.",
+      "inicio": 7.333,
+      "fin": 7.84
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.984,
+      "fin": 8.56
+    },
+    {
+      "texto": "si",
+      "inicio": 8.613,
+      "fin": 8.72
+    },
+    {
+      "texto": "después",
+      "inicio": 8.76,
+      "fin": 9.04
+    },
+    {
+      "texto": "alguien",
+      "inicio": 9.09,
+      "fin": 9.44
+    },
+    {
+      "texto": "suma",
+      "inicio": 9.488,
+      "fin": 9.68
+    },
+    {
+      "texto": "la",
+      "inicio": 9.733,
+      "fin": 9.84
+    },
+    {
+      "texto": "columna",
+      "inicio": 9.89,
+      "fin": 10.24
+    },
+    {
+      "texto": "completa,",
+      "inicio": 10.302,
+      "fin": 11.28
+    },
+    {
+      "texto": "suma",
+      "inicio": 11.344,
+      "fin": 11.6
+    },
+    {
+      "texto": "también",
+      "inicio": 11.64,
+      "fin": 11.92
+    },
+    {
+      "texto": "los",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "subtotales,",
+      "inicio": 12.12,
+      "fin": 12.96
+    },
+    {
+      "texto": "y",
+      "inicio": 13.16,
+      "fin": 13.36
+    },
+    {
+      "texto": "el",
+      "inicio": 13.413,
+      "fin": 13.52
+    },
+    {
+      "texto": "total",
+      "inicio": 13.587,
+      "fin": 13.92
+    },
+    {
+      "texto": "queda",
+      "inicio": 13.987,
+      "fin": 14.32
+    },
+    {
+      "texto": "duplicado.",
+      "inicio": 14.366,
+      "fin": 15.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.4,
+      "fin": 15.76
+    },
+    {
+      "texto": "las",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "filas",
+      "inicio": 15.98,
+      "fin": 16.24
+    },
+    {
+      "texto": "vacías",
+      "inicio": 16.3,
+      "fin": 16.88
+    },
+    {
+      "texto": "hacen",
+      "inicio": 16.987,
+      "fin": 17.52
+    },
+    {
+      "texto": "que",
+      "inicio": 17.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "los",
+      "inicio": 17.72,
+      "fin": 17.84
+    },
+    {
+      "texto": "filtros,",
+      "inicio": 17.904,
+      "fin": 18.56
+    },
+    {
+      "texto": "el",
+      "inicio": 18.613,
+      "fin": 18.72
+    },
+    {
+      "texto": "orden",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "texto": "y",
+      "inicio": 19.32,
+      "fin": 19.44
+    },
+    {
+      "texto": "las",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "tablas",
+      "inicio": 19.64,
+      "fin": 19.92
+    },
+    {
+      "texto": "dinámicas",
+      "inicio": 19.96,
+      "fin": 20.72
+    },
+    {
+      "texto": "se",
+      "inicio": 20.88,
+      "fin": 21.2
+    },
+    {
+      "texto": "detengan",
+      "inicio": 21.24,
+      "fin": 21.6
+    },
+    {
+      "texto": "a",
+      "inicio": 21.64,
+      "fin": 21.68
+    },
+    {
+      "texto": "mitad",
+      "inicio": 21.72,
+      "fin": 21.92
+    },
+    {
+      "texto": "de",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "camino.",
+      "inicio": 22.057,
+      "fin": 22.48
+    }
+  ]
+}

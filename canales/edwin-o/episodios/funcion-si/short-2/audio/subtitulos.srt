@@ -1,0 +1,71 @@
+1
+00:00:00,200 --> 00:00:01,840
+Sacó noventa y dos, y Excel dice
+
+2
+00:00:01,860 --> 00:00:02,640
+que reprobó.
+
+3
+00:00:02,760 --> 00:00:03,440
+¿Qué pasó?
+
+4
+00:00:03,840 --> 00:00:04,880
+Mira la fórmula:
+
+5
+00:00:04,907 --> 00:00:06,640
+el sesenta está entre comillas.
+
+6
+00:00:06,800 --> 00:00:09,280
+Con comillas, Excel ya no lo trata
+
+7
+00:00:09,328 --> 00:00:11,200
+como número, sino como texto.
+
+8
+00:00:11,480 --> 00:00:13,840
+Y para Excel, cualquier número es menor
+
+9
+00:00:13,880 --> 00:00:14,960
+que cualquier texto.
+
+10
+00:00:15,173 --> 00:00:18,000
+Así que la condición nunca se cumple,
+
+11
+00:00:18,040 --> 00:00:19,120
+y todos reprueban.
+
+12
+00:00:19,280 --> 00:00:21,840
+Quita las comillas del número, y todo
+
+13
+00:00:21,880 --> 00:00:23,040
+vuelve a la normalidad.
+
+14
+00:00:23,320 --> 00:00:24,800
+Regla de oro:
+
+15
+00:00:24,960 --> 00:00:27,760
+los textos llevan comillas, los
+
+16
+00:00:27,850 --> 00:00:29,200
+números no.
+
+17
+00:00:29,600 --> 00:00:31,280
+Mira el video completo en el canal,
+
+18
+00:00:31,440 --> 00:00:33,760
+y sígueme para no perderte la serie.

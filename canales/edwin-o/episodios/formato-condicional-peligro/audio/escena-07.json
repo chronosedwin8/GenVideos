@@ -1,0 +1,330 @@
+{
+  "num": "07",
+  "titulo": "Prueba 1: el texto que se pinta",
+  "texto": "Prueba uno. Creo la regla más sencilla: si el valor de la celda es mayor que mil, relleno rojo. Ana y Pedro se pintan, bien. Pero Marta, que debe quinientos, también aparece en rojo. ¿Por qué? Porque su saldo es texto, y en Excel, al comparar, cualquier texto se considera mayor que cualquier número. Para la regla, ese quinientos es más grande que mil.",
+  "texto_tts": "Prueba uno. Creo la regla más sencilla: si el valor de la celda es mayor que mil, relleno rojo. Ana y Pedro se pintan, bien. Pero Marta, que debe quinientos, también aparece en rojo. ¿Por qué? Porque su saldo es texto, y en Excel, al comparar, cualquier texto se considera mayor que cualquier número. Para la regla, ese quinientos es más grande que mil.",
+  "modelo": "eleven_v3",
+  "duracion": 28.08,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.36,
+      "fin": 0.8
+    },
+    {
+      "texto": "Creo",
+      "inicio": 1.06,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "regla",
+      "inicio": 2.08,
+      "fin": 2.4
+    },
+    {
+      "texto": "más",
+      "inicio": 2.5,
+      "fin": 2.8
+    },
+    {
+      "texto": "sencilla:",
+      "inicio": 2.84,
+      "fin": 4.08
+    },
+    {
+      "texto": "si",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "el",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "valor",
+      "inicio": 4.36,
+      "fin": 4.56
+    },
+    {
+      "texto": "de",
+      "inicio": 4.613,
+      "fin": 4.72
+    },
+    {
+      "texto": "la",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "celda",
+      "inicio": 4.88,
+      "fin": 5.28
+    },
+    {
+      "texto": "es",
+      "inicio": 5.387,
+      "fin": 5.6
+    },
+    {
+      "texto": "mayor",
+      "inicio": 5.653,
+      "fin": 5.92
+    },
+    {
+      "texto": "que",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "mil,",
+      "inicio": 6.16,
+      "fin": 6.8
+    },
+    {
+      "texto": "relleno",
+      "inicio": 6.853,
+      "fin": 7.2
+    },
+    {
+      "texto": "rojo.",
+      "inicio": 7.28,
+      "fin": 7.68
+    },
+    {
+      "texto": "Ana",
+      "inicio": 7.96,
+      "fin": 8.8
+    },
+    {
+      "texto": "y",
+      "inicio": 8.84,
+      "fin": 8.88
+    },
+    {
+      "texto": "Pedro",
+      "inicio": 8.947,
+      "fin": 9.28
+    },
+    {
+      "texto": "se",
+      "inicio": 9.387,
+      "fin": 9.6
+    },
+    {
+      "texto": "pintan,",
+      "inicio": 9.68,
+      "fin": 10.4
+    },
+    {
+      "texto": "bien.",
+      "inicio": 10.48,
+      "fin": 10.88
+    },
+    {
+      "texto": "Pero",
+      "inicio": 11.056,
+      "fin": 11.76
+    },
+    {
+      "texto": "Marta,",
+      "inicio": 11.84,
+      "fin": 12.4
+    },
+    {
+      "texto": "que",
+      "inicio": 12.44,
+      "fin": 12.56
+    },
+    {
+      "texto": "debe",
+      "inicio": 12.608,
+      "fin": 12.8
+    },
+    {
+      "texto": "quinientos,",
+      "inicio": 12.827,
+      "fin": 13.84
+    },
+    {
+      "texto": "también",
+      "inicio": 13.88,
+      "fin": 14.16
+    },
+    {
+      "texto": "aparece",
+      "inicio": 14.213,
+      "fin": 14.56
+    },
+    {
+      "texto": "en",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "rojo.",
+      "inicio": 14.8,
+      "fin": 15.44
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 15.6,
+      "fin": 15.92
+    },
+    {
+      "texto": "qué?",
+      "inicio": 15.98,
+      "fin": 16.32
+    },
+    {
+      "texto": "Porque",
+      "inicio": 16.56,
+      "fin": 17.36
+    },
+    {
+      "texto": "su",
+      "inicio": 17.413,
+      "fin": 17.52
+    },
+    {
+      "texto": "saldo",
+      "inicio": 17.573,
+      "fin": 17.84
+    },
+    {
+      "texto": "es",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "texto,",
+      "inicio": 18.013,
+      "fin": 18.88
+    },
+    {
+      "texto": "y",
+      "inicio": 18.92,
+      "fin": 18.96
+    },
+    {
+      "texto": "en",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 19.2,
+      "fin": 19.68
+    },
+    {
+      "texto": "al",
+      "inicio": 19.733,
+      "fin": 19.84
+    },
+    {
+      "texto": "comparar,",
+      "inicio": 19.897,
+      "fin": 20.48
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 20.56,
+      "fin": 21.28
+    },
+    {
+      "texto": "texto",
+      "inicio": 21.36,
+      "fin": 21.76
+    },
+    {
+      "texto": "se",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "considera",
+      "inicio": 21.973,
+      "fin": 22.6
+    },
+    {
+      "texto": "mayor",
+      "inicio": 22.633,
+      "fin": 22.8
+    },
+    {
+      "texto": "que",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 23.0,
+      "fin": 23.36
+    },
+    {
+      "texto": "número.",
+      "inicio": 23.417,
+      "fin": 23.84
+    },
+    {
+      "texto": "Para",
+      "inicio": 24.016,
+      "fin": 24.72
+    },
+    {
+      "texto": "la",
+      "inicio": 24.747,
+      "fin": 24.8
+    },
+    {
+      "texto": "regla,",
+      "inicio": 24.88,
+      "fin": 25.52
+    },
+    {
+      "texto": "ese",
+      "inicio": 25.58,
+      "fin": 25.76
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 25.787,
+      "fin": 26.48
+    },
+    {
+      "texto": "es",
+      "inicio": 26.613,
+      "fin": 26.88
+    },
+    {
+      "texto": "más",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "texto": "grande",
+      "inicio": 27.257,
+      "fin": 27.6
+    },
+    {
+      "texto": "que",
+      "inicio": 27.64,
+      "fin": 27.76
+    },
+    {
+      "texto": "mil.",
+      "inicio": 27.84,
+      "fin": 28.08
+    }
+  ]
+}

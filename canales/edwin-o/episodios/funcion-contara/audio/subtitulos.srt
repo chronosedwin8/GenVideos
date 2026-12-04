@@ -1,0 +1,979 @@
+1
+00:00:00,070 --> 00:00:02,000
+¿Cuántas personas hay en esta lista?
+
+2
+00:00:02,400 --> 00:00:04,880
+¿Y cuántas no han entregado la
+
+3
+00:00:04,947 --> 00:00:05,440
+tarea?
+
+4
+00:00:06,945 --> 00:00:08,960
+Con dos fórmulas cortas lo sabes en
+
+5
+00:00:09,013 --> 00:00:11,480
+un segundo, sin contar con el dedo
+
+6
+00:00:11,493 --> 00:00:12,240
+en la pantalla.
+
+7
+00:00:12,500 --> 00:00:15,280
+Hoy te muestro contara, la
+
+8
+00:00:15,340 --> 00:00:17,680
+función que cuenta todo lo que no
+
+9
+00:00:17,744 --> 00:00:18,800
+está vacío.
+
+10
+00:00:19,380 --> 00:00:20,880
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:20,920 --> 00:00:23,200
+Vamos en busca del poder
+
+12
+00:00:23,264 --> 00:00:24,160
+tecnológico.
+
+13
+00:00:24,224 --> 00:00:26,000
+Este es el cuarto video de la
+
+14
+00:00:26,080 --> 00:00:28,560
+serie de funciones esenciales de
+
+15
+00:00:28,627 --> 00:00:29,440
+Excel.
+
+16
+00:00:29,493 --> 00:00:31,680
+En el anterior vimos contar, que solo
+
+17
+00:00:31,726 --> 00:00:32,720
+cuenta números.
+
+18
+00:00:32,800 --> 00:00:35,680
+Hoy vemos a su hermana, contara, que
+
+19
+00:00:35,749 --> 00:00:38,640
+cuenta textos, números, fechas, y
+
+20
+00:00:38,693 --> 00:00:40,240
+hasta cosas que no se ven.
+
+21
+00:00:40,340 --> 00:00:42,000
+Quédate hasta el final, porque te voy
+
+22
+00:00:42,040 --> 00:00:44,720
+a mostrar el truco nuevo de Excel
+
+23
+00:00:44,784 --> 00:00:47,760
+para contar columnas completas sin que
+
+24
+00:00:47,813 --> 00:00:49,360
+tu archivo se ponga lento.
+
+25
+00:00:49,760 --> 00:00:51,120
+Un caso reciente.
+
+26
+00:00:51,413 --> 00:00:53,920
+En marzo de dos mil veinticinco,
+
+27
+00:00:54,000 --> 00:00:56,560
+Microsoft habilitó para todos los usuarios de
+
+28
+00:00:56,613 --> 00:00:58,960
+Excel trescientos sesenta y cinco en Windows
+
+29
+00:00:59,120 --> 00:01:01,280
+una función llamada recortar
+
+30
+00:01:01,360 --> 00:01:04,000
+rango, y un atajo que se escribe
+
+31
+00:01:04,040 --> 00:01:05,440
+con un simple punto.
+
+32
+00:01:05,840 --> 00:01:08,720
+Su objetivo es resolver un problema muy
+
+33
+00:01:08,800 --> 00:01:09,840
+viejo:
+
+34
+00:01:09,874 --> 00:01:11,760
+cuando usas la columna completa en una
+
+35
+00:01:11,840 --> 00:01:14,560
+fórmula, Excel revisa más de un millón
+
+36
+00:01:14,587 --> 00:01:16,640
+de filas, aunque solo uses cien.
+
+37
+00:01:16,940 --> 00:01:19,920
+Con el punto, Excel recorta el rango
+
+38
+00:01:19,973 --> 00:01:21,840
+hasta donde realmente hay datos.
+
+39
+00:01:22,240 --> 00:01:23,920
+Y una de las funciones que más
+
+40
+00:01:23,947 --> 00:01:25,520
+se beneficia de eso es la de
+
+41
+00:01:25,580 --> 00:01:25,760
+hoy.
+
+42
+00:01:26,160 --> 00:01:28,720
+La función contara cuenta cuántas
+
+43
+00:01:28,760 --> 00:01:31,521
+celdas de un rango no están vacías.
+
+44
+00:01:31,867 --> 00:01:33,840
+La A del final viene de la
+
+45
+00:01:33,890 --> 00:01:36,080
+palabra en inglés all, todo.
+
+46
+00:01:36,520 --> 00:01:38,960
+A contara no le importa qué hay
+
+47
+00:01:38,987 --> 00:01:40,080
+en la celda:
+
+48
+00:01:40,133 --> 00:01:43,120
+un nombre, un número, una fecha, un
+
+49
+00:01:43,200 --> 00:01:44,640
+error, o un sí.
+
+50
+00:01:44,933 --> 00:01:47,040
+Si la celda tiene algo,
+
+51
+00:01:47,120 --> 00:01:48,080
+cuenta.
+
+52
+00:01:48,176 --> 00:01:50,240
+Solo deja por fuera las celdas que
+
+53
+00:01:50,307 --> 00:01:52,080
+están realmente vacías.
+
+54
+00:01:52,320 --> 00:01:54,960
+Por eso es la función ideal para
+
+55
+00:01:55,008 --> 00:01:56,640
+responder preguntas como:
+
+56
+00:01:56,773 --> 00:01:59,120
+cuántos clientes tengo registrados,
+
+57
+00:01:59,280 --> 00:02:02,160
+cuántas personas llenaron el formulario, o
+
+58
+00:02:02,240 --> 00:02:04,560
+cuántos productos tiene mi inventario.
+
+59
+00:02:04,960 --> 00:02:06,640
+Se escribe igual que contar.
+
+60
+00:02:07,120 --> 00:02:09,600
+Igual, contara, abres
+
+61
+00:02:09,640 --> 00:02:11,880
+paréntesis, y le das el rango.
+
+62
+00:02:11,935 --> 00:02:14,480
+También acepta varios rangos separados con punto
+
+63
+00:02:14,520 --> 00:02:14,881
+y coma.
+
+64
+00:02:15,253 --> 00:02:17,360
+La diferencia está en lo que
+
+65
+00:02:17,451 --> 00:02:18,480
+cuenta:
+
+66
+00:02:18,537 --> 00:02:21,440
+contar solo números, contara cualquier cosa.
+
+67
+00:02:21,680 --> 00:02:24,160
+Por eso, para listas de nombres,
+
+68
+00:02:24,232 --> 00:02:27,200
+productos o clientes, contara es
+
+69
+00:02:27,227 --> 00:02:28,240
+la que necesitas.
+
+70
+00:02:28,640 --> 00:02:29,360
+Primer ejemplo.
+
+71
+00:02:29,720 --> 00:02:32,480
+Tengo una lista de asistencia con quince
+
+72
+00:02:32,560 --> 00:02:35,360
+renglones, pero algunos están vacíos.
+
+73
+00:02:35,520 --> 00:02:36,600
+Escribo:
+
+74
+00:02:36,660 --> 00:02:39,360
+igual, contara, K tres dos
+
+75
+00:02:39,451 --> 00:02:42,160
+puntos K diecisiete, y Enter.
+
+76
+00:02:42,274 --> 00:02:43,280
+Resultado:
+
+77
+00:02:43,493 --> 00:02:44,880
+doce personas.
+
+78
+00:02:45,013 --> 00:02:47,760
+Si hubiera usado contar, me habría dado
+
+79
+00:02:47,840 --> 00:02:50,080
+cero, porque los nombres son texto.
+
+80
+00:02:50,320 --> 00:02:52,160
+Y si mañana agrego a alguien en
+
+81
+00:02:52,213 --> 00:02:54,880
+un renglón vacío, el conteo sube a
+
+82
+00:02:54,940 --> 00:02:56,160
+trece solito.
+
+83
+00:02:56,560 --> 00:02:57,440
+Segundo ejemplo.
+
+84
+00:02:57,627 --> 00:03:00,240
+Al lado de cada nombre, escribo sí
+
+85
+00:03:00,309 --> 00:03:02,160
+cuando la persona entrega la tarea.
+
+86
+00:03:02,576 --> 00:03:05,440
+contara sobre esa columna
+
+87
+00:03:05,520 --> 00:03:08,240
+me dice cuántas tareas llegaron:
+
+88
+00:03:08,320 --> 00:03:08,800
+nueve.
+
+89
+00:03:09,160 --> 00:03:10,560
+¿Y cuántas faltan?
+
+90
+00:03:10,768 --> 00:03:12,200
+Resto:
+
+91
+00:03:12,288 --> 00:03:14,800
+contara de los nombres, menos contara de
+
+92
+00:03:14,820 --> 00:03:15,520
+las tareas.
+
+93
+00:03:15,787 --> 00:03:17,920
+Doce menos nueve:
+
+94
+00:03:17,960 --> 00:03:18,880
+faltan tres.
+
+95
+00:03:19,240 --> 00:03:22,160
+Y con un formato condicional, puedo pintar
+
+96
+00:03:22,187 --> 00:03:23,760
+de rojo a esas tres personas para
+
+97
+00:03:23,806 --> 00:03:24,640
+recordarles.
+
+98
+00:03:25,040 --> 00:03:26,000
+Tercer ejemplo.
+
+99
+00:03:26,373 --> 00:03:28,400
+Si lo que quieres es contar las
+
+100
+00:03:28,440 --> 00:03:31,280
+celdas vacías, existe contar punto
+
+101
+00:03:31,349 --> 00:03:31,840
+blanco.
+
+102
+00:03:32,360 --> 00:03:34,560
+Sobre la columna de tareas me da
+
+103
+00:03:34,704 --> 00:03:35,360
+seis.
+
+104
+00:03:35,680 --> 00:03:36,480
+¿Seis?
+
+105
+00:03:36,920 --> 00:03:39,600
+Sí, porque también cuenta los tres renglones
+
+106
+00:03:39,620 --> 00:03:40,640
+que no tienen nombre.
+
+107
+00:03:40,900 --> 00:03:43,440
+Por eso, en este caso, la resta
+
+108
+00:03:43,460 --> 00:03:45,840
+del ejemplo anterior es más precisa.
+
+109
+00:03:46,020 --> 00:03:47,040
+Moraleja:
+
+110
+00:03:47,240 --> 00:03:50,240
+antes de confiar en un número, piensa
+
+111
+00:03:50,300 --> 00:03:52,320
+qué celdas está mirando la fórmula.
+
+112
+00:03:52,720 --> 00:03:54,880
+Cuarto ejemplo, y es una trampa
+
+113
+00:03:54,960 --> 00:03:56,280
+clásica.
+
+114
+00:03:56,450 --> 00:03:58,960
+Aquí veo dos nombres y una celda
+
+115
+00:03:59,020 --> 00:04:01,600
+vacía, pero contara me dice tres.
+
+116
+00:04:02,000 --> 00:04:03,040
+¿Qué pasó?
+
+117
+00:04:03,440 --> 00:04:05,760
+La celda del medio no está
+
+118
+00:04:05,820 --> 00:04:06,720
+vacía:
+
+119
+00:04:06,760 --> 00:04:07,600
+tiene un espacio.
+
+120
+00:04:07,893 --> 00:04:10,720
+No se ve, pero existe, y contara
+
+121
+00:04:10,773 --> 00:04:11,440
+lo cuenta.
+
+122
+00:04:11,787 --> 00:04:14,000
+Lo mismo pasa con una fórmula que
+
+123
+00:04:14,044 --> 00:04:15,920
+devuelve comillas vacías:
+
+124
+00:04:15,977 --> 00:04:18,520
+parece vacía, pero tiene algo.
+
+125
+00:04:18,720 --> 00:04:19,840
+La solución:
+
+126
+00:04:19,984 --> 00:04:22,880
+selecciona esas celdas y presiona la
+
+127
+00:04:22,933 --> 00:04:25,680
+tecla Suprimir, para dejarlas vacías de
+
+128
+00:04:25,737 --> 00:04:26,080
+verdad.
+
+129
+00:04:26,480 --> 00:04:28,560
+Quinto ejemplo, con la novedad del principio.
+
+130
+00:04:28,827 --> 00:04:31,360
+Si tu lista crece cada semana, puedes
+
+131
+00:04:31,406 --> 00:04:33,040
+contar la columna completa:
+
+132
+00:04:33,104 --> 00:04:35,920
+contara de K dos puntos K, y
+
+133
+00:04:35,947 --> 00:04:37,760
+le restas uno por el encabezado.
+
+134
+00:04:37,920 --> 00:04:40,800
+Funciona, pero Excel revisa la columna entera.
+
+135
+00:04:41,013 --> 00:04:43,520
+En Excel trescientos sesenta y cinco, escribe
+
+136
+00:04:43,600 --> 00:04:45,600
+un punto justo después de los dos
+
+137
+00:04:45,680 --> 00:04:46,560
+puntos:
+
+138
+00:04:46,720 --> 00:04:49,360
+K, dos puntos, punto, K.
+
+139
+00:04:49,653 --> 00:04:51,840
+Ahora Excel solo mira hasta la última
+
+140
+00:04:51,888 --> 00:04:52,880
+fila con datos.
+
+141
+00:04:53,200 --> 00:04:53,840
+Ojo:
+
+142
+00:04:53,973 --> 00:04:56,680
+la fórmula solo funciona en Excel trescientos
+
+143
+00:04:56,710 --> 00:04:57,680
+sesenta y cinco.
+
+144
+00:04:58,080 --> 00:05:00,480
+Sexto ejemplo, uno que impresiona.
+
+145
+00:05:00,507 --> 00:05:02,640
+Quiero numerar la lista, pero saltando los
+
+146
+00:05:02,693 --> 00:05:03,840
+renglones vacíos.
+
+147
+00:05:03,920 --> 00:05:04,560
+Escribo:
+
+148
+00:05:04,933 --> 00:05:07,760
+si, K tres igual a
+
+149
+00:05:07,860 --> 00:05:10,800
+comillas vacías, entonces comillas
+
+150
+00:05:10,880 --> 00:05:13,680
+vacías; si no, contara
+
+151
+00:05:13,733 --> 00:05:16,720
+desde K tres fijo, hasta K tres.
+
+152
+00:05:17,280 --> 00:05:19,760
+Fíjate que solo el inicio del
+
+153
+00:05:19,840 --> 00:05:21,680
+rango lleva signos de dólar.
+
+154
+00:05:21,947 --> 00:05:24,400
+Al arrastrar, el rango crece
+
+155
+00:05:24,512 --> 00:05:27,200
+fila por fila, y contara va
+
+156
+00:05:27,248 --> 00:05:29,760
+contando cuántos nombres lleva.
+
+157
+00:05:29,840 --> 00:05:30,720
+Resultado:
+
+158
+00:05:30,900 --> 00:05:33,520
+uno, dos, el renglón vacío
+
+159
+00:05:33,587 --> 00:05:36,240
+queda sin número, tres,
+
+160
+00:05:36,309 --> 00:05:38,800
+cuatro… Y si agregas un nombre, la
+
+161
+00:05:38,853 --> 00:05:41,120
+numeración se reacomoda sola.
+
+162
+00:05:41,520 --> 00:05:42,880
+Una pregunta frecuente:
+
+163
+00:05:43,040 --> 00:05:45,920
+si le doy dos columnas, ¿contara cuenta
+
+164
+00:05:45,991 --> 00:05:46,800
+personas?
+
+165
+00:05:47,013 --> 00:05:47,441
+No.
+
+166
+00:05:47,760 --> 00:05:49,520
+Cuenta celdas.
+
+167
+00:05:49,627 --> 00:05:51,760
+Si selecciono los nombres y las tareas
+
+168
+00:05:51,800 --> 00:05:54,400
+juntos, me da veintiuno:
+
+169
+00:05:54,480 --> 00:05:56,720
+doce nombres más nueve tareas.
+
+170
+00:05:56,860 --> 00:05:59,840
+Por eso, para contar personas, usa solo
+
+171
+00:05:59,867 --> 00:06:02,080
+la columna de nombres, o la columna
+
+172
+00:06:02,120 --> 00:06:03,360
+que siempre se llena.
+
+173
+00:06:03,760 --> 00:06:05,840
+En el colegio uso esta combinación todo
+
+174
+00:06:05,867 --> 00:06:06,920
+el tiempo.
+
+175
+00:06:07,220 --> 00:06:09,200
+Cada semana reviso
+
+176
+00:06:09,400 --> 00:06:12,400
+quiénes entregaron un trabajo,
+
+177
+00:06:12,440 --> 00:06:13,920
+y en vez de contar uno por
+
+178
+00:06:14,000 --> 00:06:16,480
+uno, la hoja me dice cuántos
+
+179
+00:06:16,528 --> 00:06:18,480
+llegaron y cuántos faltan.
+
+180
+00:06:18,674 --> 00:06:21,600
+Además, cuando alguien me pasa una
+
+181
+00:06:21,653 --> 00:06:24,000
+lista que no cuadra, lo primero que
+
+182
+00:06:24,080 --> 00:06:26,320
+reviso son los espacios invisibles.
+
+183
+00:06:26,720 --> 00:06:29,200
+Casi siempre ese es el problema.
+
+184
+00:06:29,600 --> 00:06:31,040
+Tres errores comunes.
+
+185
+00:06:31,280 --> 00:06:33,120
+Uno:
+
+186
+00:06:33,160 --> 00:06:35,520
+los espacios y las fórmulas con comillas
+
+187
+00:06:35,580 --> 00:06:38,000
+vacías, que hacen que contara
+
+188
+00:06:38,133 --> 00:06:39,440
+cuente de más.
+
+189
+00:06:39,820 --> 00:06:41,040
+Dos:
+
+190
+00:06:41,264 --> 00:06:43,680
+incluir el encabezado en el
+
+191
+00:06:43,760 --> 00:06:44,320
+rango.
+
+192
+00:06:44,613 --> 00:06:47,120
+Si cuentas la columna completa,
+
+193
+00:06:47,180 --> 00:06:48,480
+recuerda restar uno.
+
+194
+00:06:49,000 --> 00:06:50,160
+Y tres:
+
+195
+00:06:50,368 --> 00:06:53,280
+usar contara cuando solo quieres los
+
+196
+00:06:53,350 --> 00:06:54,000
+números.
+
+197
+00:06:54,240 --> 00:06:56,560
+Si una columna de precios tiene la
+
+198
+00:06:56,620 --> 00:06:59,280
+palabra pendiente, contara la
+
+199
+00:06:59,349 --> 00:07:01,680
+cuenta como si fuera un precio.
+
+200
+00:07:02,080 --> 00:07:03,280
+El truco rápido:
+
+201
+00:07:03,368 --> 00:07:05,840
+selecciona tu lista y mira la barra
+
+202
+00:07:05,867 --> 00:07:06,480
+de estado.
+
+203
+00:07:06,587 --> 00:07:09,120
+El valor que dice Recuento funciona igual
+
+204
+00:07:09,160 --> 00:07:09,920
+que contara.
+
+205
+00:07:10,107 --> 00:07:12,560
+Es perfecto para un conteo rápido, sin
+
+206
+00:07:12,600 --> 00:07:13,680
+escribir fórmulas.
+
+207
+00:07:13,776 --> 00:07:16,000
+Pero cuando necesites que el número quede
+
+208
+00:07:16,053 --> 00:07:18,320
+en la hoja y se actualice solo,
+
+209
+00:07:18,380 --> 00:07:19,280
+usa la fórmula.
+
+210
+00:07:19,680 --> 00:07:20,320
+Tu reto.
+
+211
+00:07:20,507 --> 00:07:22,160
+En una columna tienes:
+
+212
+00:07:22,187 --> 00:07:24,400
+el nombre Ana, el número
+
+213
+00:07:24,427 --> 00:07:27,200
+veinticinco, una celda vacía,
+
+214
+00:07:27,380 --> 00:07:30,160
+una celda con un espacio, un
+
+215
+00:07:30,227 --> 00:07:32,880
+error ene de, y la palabra sí.
+
+216
+00:07:33,160 --> 00:07:34,560
+¿Cuánto da contara?
+
+217
+00:07:34,960 --> 00:07:36,480
+¿Y cuánto da contar?
+
+218
+00:07:36,760 --> 00:07:39,520
+Escríbeme tus dos respuestas en los
+
+219
+00:07:39,593 --> 00:07:40,560
+comentarios.
+
+220
+00:07:40,960 --> 00:07:41,680
+Repasemos.
+
+221
+00:07:41,820 --> 00:07:43,040
+Uno:
+
+222
+00:07:43,088 --> 00:07:45,440
+contara cuenta todo lo que no está
+
+223
+00:07:45,500 --> 00:07:48,480
+vacío, sea texto, número o error.
+
+224
+00:07:48,780 --> 00:07:49,760
+Dos:
+
+225
+00:07:49,960 --> 00:07:52,800
+con una resta de dos contara sabes
+
+226
+00:07:52,907 --> 00:07:54,080
+cuántos faltan.
+
+227
+00:07:54,520 --> 00:07:55,280
+Tres:
+
+228
+00:07:55,440 --> 00:07:58,320
+cuidado con los espacios invisibles, y en
+
+229
+00:07:58,387 --> 00:08:01,120
+Excel trescientos sesenta y cinco, usa el
+
+230
+00:08:01,227 --> 00:08:04,080
+punto para contar columnas completas.
+
+231
+00:08:04,480 --> 00:08:06,000
+Si quieres ver estos temas con mayor
+
+232
+00:08:06,060 --> 00:08:08,800
+profundidad, en el canal encontrarás videos con
+
+233
+00:08:08,848 --> 00:08:10,560
+pantallas reales de Excel.
+
+234
+00:08:10,800 --> 00:08:13,280
+Y pásate por la tienda, en edwinortiz
+
+235
+00:08:13,320 --> 00:08:16,240
+punto net barra tienda, donde encontrarás muchas
+
+236
+00:08:16,280 --> 00:08:18,240
+soluciones hechas en Excel.
+
+237
+00:08:18,640 --> 00:08:20,720
+En el próximo video llega una de
+
+238
+00:08:20,760 --> 00:08:22,000
+las más poderosas:
+
+239
+00:08:22,160 --> 00:08:24,800
+la función si, para que tus hojas
+
+240
+00:08:24,853 --> 00:08:26,560
+tomen decisiones solas.
+
+241
+00:08:26,740 --> 00:08:29,520
+Suscríbete y activa la campanita para no
+
+242
+00:08:29,568 --> 00:08:30,240
+perdértela.
+
+243
+00:08:30,400 --> 00:08:31,200
+Recuerda:
+
+244
+00:08:31,440 --> 00:08:33,680
+el poder de la tecnología te va
+
+245
+00:08:33,720 --> 00:08:34,800
+a cambiar el mundo.

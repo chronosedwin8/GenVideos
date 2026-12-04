@@ -1,0 +1,16 @@
+Claude (claude.ai, plan Pro, Opus 5.5, chat incógnito, 30 nov 2026) escribió la macro CrearResumen (macro_claude.bas, sin cambios salvo MsgBox → Debug.Print).
+Ejecutada en Excel para Microsoft 365 en español (COM).
+== Datos limpios (20.000 ventas): macro ejecutada en 0.33 s · hoja Resumen 5 filas × 5 columnas
+    Zona | Café | Pan | Té | Total
+    Centro | 973,357 | 1,007,144 | 1,000,264 | 2,980,765
+    Norte | 1,001,719 | 1,004,378 | 1,043,277 | 3,049,374
+    Sur | 987,975 | 1,013,109 | 1,031,786 | 3,032,870
+    Total | 2,963,051 | 3,024,631 | 3,075,327 | 9,063,009
+   Comparación con la suma calculada en Python: todas las celdas coinciden ✓ · total general real 9,063,009
+== Con 3 filas trampa: «norte» en minúscula, Monto «N/A» y Monto «1.200» como texto: macro ejecutada en 0.32 s · hoja Resumen 5 filas × 5 columnas
+    Zona | Café | Pan | Té | Total
+    Centro | 973,357 | 1,007,144 | 1,000,264 | 2,980,765
+    Norte | 1,002,219 | 1,004,378 | 1,043,277 | 3,049,874
+    Sur | 987,975 | 1,014,309 | 1,031,786 | 3,034,070
+    Total | 2,963,551 | 3,025,831 | 3,075,327 | 9,064,709
+   Zonas en el resumen: ['Centro', 'Norte', 'Sur']

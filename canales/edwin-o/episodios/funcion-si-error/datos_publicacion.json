@@ -1,0 +1,90 @@
+{
+  "titulo": "SI.ERROR en Excel: adiós #¡DIV/0! (y cuándo NO usarlo)",
+  "titulos_alternativos": [
+    "Cómo quitar los errores en Excel con SI.ERROR",
+    "SI.ERROR vs SI.ND en Excel"
+  ],
+  "intro": "Los errores como #¡DIV/0! o #N/D afean tus reportes, y SI.ERROR los quita. Pero si la usas mal, también esconde errores reales. Te enseño a usarla con ceros, mensajes y celdas vacías, por qué un cero puede dañar tu promedio, cómo usarla con BUSCARV y cuándo es mejor SI.ND.",
+  "aprenderas": [
+    "Sintaxis de SI.ERROR",
+    "División entre cero",
+    "Mensaje, cero o celda vacía",
+    "El cero que daña el promedio",
+    "Búsquedas que no encuentran",
+    "SI.ND: el error escondido",
+    "Los 5 errores más comunes"
+  ],
+  "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+  "capitulos": {
+    "01": "Errores que desaparecen",
+    "02": "Bienvenida",
+    "03": "La IA ya corrige fórmulas rotas",
+    "04": "Qué es SI.ERROR",
+    "05": "La sintaxis",
+    "06": "Ejemplo 1: la división entre cero",
+    "07": "Ejemplo 2: un mensaje claro",
+    "08": "Ejemplo 3: el cero que daña el promedio",
+    "09": "Ejemplo 4: búsquedas que no encuentran",
+    "10": "Ejemplo 5: el error escondido",
+    "11": "Los cinco errores más comunes",
+    "12": "Cuándo SÍ y cuándo NO usar SI.ERROR",
+    "13": "El aporte de Edwin",
+    "14": "Errores comunes",
+    "15": "El truco: el promedio real",
+    "16": "Tu reto",
+    "17": "Resumen",
+    "18": "Más en el canal y en la tienda",
+    "19": "Despedida y próximo video"
+  },
+  "fuentes": [
+    "Blog de Excel de Microsoft, 27 ene 2026: el modo agente de Copilot, disponible de forma general en Excel para Windows; Windows Central sobre la corrección de fórmulas",
+    "Microsoft Support: función SI.ERROR y función SI.ND"
+  ],
+  "hashtags": [
+    "#Excel",
+    "#FuncionesDeExcel",
+    "#SIERROR"
+  ],
+  "tags": [
+    "si.error excel",
+    "si error excel",
+    "quitar errores excel",
+    "div/0 excel",
+    "si.nd excel",
+    "errores de excel",
+    "funciones de excel",
+    "fórmulas de excel",
+    "excel desde cero",
+    "excel para principiantes",
+    "trucos de excel",
+    "excel en español",
+    "curso de excel",
+    "edwin o"
+  ],
+  "playlist": "Funciones esenciales de Excel",
+  "programar": "2027-02-23 07:00",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Adiós al #¡DIV/0! en Excel #shorts",
+      "descripcion": "SI.ERROR: cero, mensaje o celda vacía. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "si.error excel"
+      ],
+      "programar": "2027-02-24 12:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "SI.ERROR te puede MENTIR #shorts",
+      "descripcion": "Usa SI.ND para no esconder errores reales. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "si.error excel"
+      ],
+      "programar": "2027-02-27 12:00"
+    }
+  ],
+  "enlaces": [
+    "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+    "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+  ]
+}

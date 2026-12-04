@@ -1,0 +1,298 @@
+{
+  "num": "04",
+  "titulo": "El escenario",
+  "texto": "El escenario: una cadena de supermercados con veinte tiendas y ocho categorías de productos, de bebidas a carnes. Cada fila es una venta: fecha, tienda, categoría, cantidad y precio. Y la gerente pide lo de siempre: Necesito las ventas del año, las tres mejores tiendas, la mejor categoría y el mejor mes. Hoy mismo.",
+  "texto_tts": "El escenario: una cadena de supermercados con veinte tiendas y ocho categorías de productos, de bebidas a carnes. Cada fila es una venta: fecha, tienda, categoría, cantidad y precio. Y la gerente pide lo de siempre: {jefe}Necesito las ventas del año, las tres mejores tiendas, la mejor categoría y el mejor mes. Hoy mismo.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 25.53,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.14,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 0.96,
+      "fin": 1.44
+    },
+    {
+      "texto": "cadena",
+      "inicio": 1.486,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "supermercados",
+      "inicio": 1.907,
+      "fin": 2.8
+    },
+    {
+      "texto": "con",
+      "inicio": 2.88,
+      "fin": 3.12
+    },
+    {
+      "texto": "veinte",
+      "inicio": 3.173,
+      "fin": 3.52
+    },
+    {
+      "texto": "tiendas",
+      "inicio": 3.6,
+      "fin": 4.24
+    },
+    {
+      "texto": "y",
+      "inicio": 4.44,
+      "fin": 4.64
+    },
+    {
+      "texto": "ocho",
+      "inicio": 4.84,
+      "fin": 5.12
+    },
+    {
+      "texto": "categorías",
+      "inicio": 5.17,
+      "fin": 5.68
+    },
+    {
+      "texto": "de",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "productos,",
+      "inicio": 5.824,
+      "fin": 6.72
+    },
+    {
+      "texto": "de",
+      "inicio": 6.773,
+      "fin": 6.88
+    },
+    {
+      "texto": "bebidas",
+      "inicio": 6.94,
+      "fin": 7.52
+    },
+    {
+      "texto": "a",
+      "inicio": 7.64,
+      "fin": 7.76
+    },
+    {
+      "texto": "carnes.",
+      "inicio": 7.84,
+      "fin": 8.48
+    },
+    {
+      "texto": "Cada",
+      "inicio": 8.88,
+      "fin": 9.44
+    },
+    {
+      "texto": "fila",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "es",
+      "inicio": 9.973,
+      "fin": 10.24
+    },
+    {
+      "texto": "una",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "venta:",
+      "inicio": 10.48,
+      "fin": 11.44
+    },
+    {
+      "texto": "fecha,",
+      "inicio": 11.533,
+      "fin": 12.48
+    },
+    {
+      "texto": "tienda,",
+      "inicio": 12.533,
+      "fin": 13.44
+    },
+    {
+      "texto": "categoría,",
+      "inicio": 13.5,
+      "fin": 14.56
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 14.649,
+      "fin": 15.36
+    },
+    {
+      "texto": "y",
+      "inicio": 15.56,
+      "fin": 15.76
+    },
+    {
+      "texto": "precio.",
+      "inicio": 15.829,
+      "fin": 16.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.88,
+      "fin": 17.44
+    },
+    {
+      "texto": "la",
+      "inicio": 17.467,
+      "fin": 17.52
+    },
+    {
+      "texto": "gerente",
+      "inicio": 17.58,
+      "fin": 18.08
+    },
+    {
+      "texto": "pide",
+      "inicio": 18.12,
+      "fin": 18.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "de",
+      "inicio": 18.453,
+      "fin": 18.56
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 18.63,
+      "fin": 19.2
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 19.45,
+      "fin": 19.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 19.97,
+      "fin": 20.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ventas",
+      "inicio": 20.136,
+      "fin": 20.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "del",
+      "inicio": 20.43,
+      "fin": 20.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "año,",
+      "inicio": 20.57,
+      "fin": 21.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 21.25,
+      "fin": 21.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "tres",
+      "inicio": 21.418,
+      "fin": 21.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mejores",
+      "inicio": 21.66,
+      "fin": 22.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "tiendas,",
+      "inicio": 22.037,
+      "fin": 22.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 22.757,
+      "fin": 22.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mejor",
+      "inicio": 22.85,
+      "fin": 23.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "categoría",
+      "inicio": 23.1,
+      "fin": 23.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 23.73,
+      "fin": 23.85,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 23.877,
+      "fin": 23.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mejor",
+      "inicio": 23.97,
+      "fin": 24.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mes.",
+      "inicio": 24.27,
+      "fin": 24.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 24.82,
+      "fin": 24.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 25.05,
+      "fin": 25.53,
+      "voz": "jefe"
+    }
+  ]
+}

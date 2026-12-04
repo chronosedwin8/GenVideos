@@ -1,0 +1,315 @@
+{
+  "num": "02",
+  "titulo": "El error",
+  "texto": "Mira la fórmula: el sesenta está entre comillas. Con comillas, Excel ya no lo trata como número, sino como texto. Y para Excel, cualquier número es menor que cualquier texto. Así que la condición nunca se cumple, y todos reprueban. Quita las comillas del número, y todo vuelve a la normalidad. Regla de oro: los textos llevan comillas, los números no.",
+  "texto_tts": "Mira la fórmula: el sesenta está entre comillas. Con comillas, Excel ya no lo trata como número, sino como texto. Y para Excel, cualquier número es menor que cualquier texto. Así que la condición nunca se cumple, y todos reprueban. Quita las comillas del número, y todo vuelve a la normalidad. Regla de oro: los textos llevan comillas, los números no.",
+  "modelo": "eleven_v3",
+  "duracion": 25.36,
+  "palabras": [
+    {
+      "texto": "Mira",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "la",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 0.4,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 1.18,
+      "fin": 1.6
+    },
+    {
+      "texto": "está",
+      "inicio": 1.648,
+      "fin": 1.84
+    },
+    {
+      "texto": "entre",
+      "inicio": 1.88,
+      "fin": 2.08
+    },
+    {
+      "texto": "comillas.",
+      "inicio": 2.12,
+      "fin": 2.8
+    },
+    {
+      "texto": "Con",
+      "inicio": 2.96,
+      "fin": 3.44
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 3.5,
+      "fin": 4.16
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.24,
+      "fin": 4.64
+    },
+    {
+      "texto": "ya",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "no",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.013,
+      "fin": 5.12
+    },
+    {
+      "texto": "trata",
+      "inicio": 5.173,
+      "fin": 5.44
+    },
+    {
+      "texto": "como",
+      "inicio": 5.488,
+      "fin": 5.68
+    },
+    {
+      "texto": "número,",
+      "inicio": 5.737,
+      "fin": 6.24
+    },
+    {
+      "texto": "sino",
+      "inicio": 6.288,
+      "fin": 6.48
+    },
+    {
+      "texto": "como",
+      "inicio": 6.512,
+      "fin": 6.64
+    },
+    {
+      "texto": "texto.",
+      "inicio": 6.733,
+      "fin": 7.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 7.64,
+      "fin": 7.92
+    },
+    {
+      "texto": "para",
+      "inicio": 7.952,
+      "fin": 8.08
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 8.147,
+      "fin": 8.56
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 8.6,
+      "fin": 8.96
+    },
+    {
+      "texto": "número",
+      "inicio": 9.029,
+      "fin": 9.44
+    },
+    {
+      "texto": "es",
+      "inicio": 9.547,
+      "fin": 9.76
+    },
+    {
+      "texto": "menor",
+      "inicio": 9.8,
+      "fin": 10.0
+    },
+    {
+      "texto": "que",
+      "inicio": 10.04,
+      "fin": 10.16
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 10.2,
+      "fin": 10.56
+    },
+    {
+      "texto": "texto.",
+      "inicio": 10.64,
+      "fin": 11.12
+    },
+    {
+      "texto": "Así",
+      "inicio": 11.333,
+      "fin": 11.84
+    },
+    {
+      "texto": "que",
+      "inicio": 11.86,
+      "fin": 11.92
+    },
+    {
+      "texto": "la",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "condición",
+      "inicio": 12.128,
+      "fin": 12.64
+    },
+    {
+      "texto": "nunca",
+      "inicio": 12.733,
+      "fin": 13.2
+    },
+    {
+      "texto": "se",
+      "inicio": 13.28,
+      "fin": 13.44
+    },
+    {
+      "texto": "cumple,",
+      "inicio": 13.52,
+      "fin": 14.16
+    },
+    {
+      "texto": "y",
+      "inicio": 14.2,
+      "fin": 14.24
+    },
+    {
+      "texto": "todos",
+      "inicio": 14.307,
+      "fin": 14.64
+    },
+    {
+      "texto": "reprueban.",
+      "inicio": 14.704,
+      "fin": 15.28
+    },
+    {
+      "texto": "Quita",
+      "inicio": 15.44,
+      "fin": 16.16
+    },
+    {
+      "texto": "las",
+      "inicio": 16.18,
+      "fin": 16.24
+    },
+    {
+      "texto": "comillas",
+      "inicio": 16.3,
+      "fin": 16.72
+    },
+    {
+      "texto": "del",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "número,",
+      "inicio": 16.949,
+      "fin": 17.6
+    },
+    {
+      "texto": "y",
+      "inicio": 17.64,
+      "fin": 17.68
+    },
+    {
+      "texto": "todo",
+      "inicio": 17.744,
+      "fin": 18.0
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 18.04,
+      "fin": 18.32
+    },
+    {
+      "texto": "a",
+      "inicio": 18.36,
+      "fin": 18.4
+    },
+    {
+      "texto": "la",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "normalidad.",
+      "inicio": 18.537,
+      "fin": 19.2
+    },
+    {
+      "texto": "Regla",
+      "inicio": 19.48,
+      "fin": 20.48
+    },
+    {
+      "texto": "de",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "oro:",
+      "inicio": 20.64,
+      "fin": 20.96
+    },
+    {
+      "texto": "los",
+      "inicio": 21.12,
+      "fin": 21.6
+    },
+    {
+      "texto": "textos",
+      "inicio": 21.696,
+      "fin": 22.4
+    },
+    {
+      "texto": "llevan",
+      "inicio": 22.448,
+      "fin": 22.72
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 22.78,
+      "fin": 23.76
+    },
+    {
+      "texto": "los",
+      "inicio": 23.8,
+      "fin": 23.92
+    },
+    {
+      "texto": "números",
+      "inicio": 24.01,
+      "fin": 24.64
+    },
+    {
+      "texto": "no.",
+      "inicio": 24.853,
+      "fin": 25.36
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "titulo": "¿Puedes confiar en los colores de Excel? El peligro del formato condicional",
+  "descripcion": "Puse a prueba el formato condicional con cuatro errores de la vida real: un saldo de 500 guardado como texto que se pinta como si fuera mayor a 1000, cuatro celdas rojas cuando CONTAR.SI dice dos, una regla sin el signo $ que pinta media fila, reglas en el orden equivocado y una escala de color que esconde las diferencias. Leí el color real que muestra Excel en cada celda. Y te muestro cómo hacer informes que se entiendan sin depender del color.\n\nEn este video aprenderás:\n✅ Por qué un texto se pinta como número grande\n✅ ESNUMERO para encontrar números guardados como texto\n✅ Reglas con fórmula y el signo $\n✅ El orden de las reglas\n✅ Escalas de 2 y 3 colores\n✅ Informes legibles sin color\n\n📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos\n\nCapítulos\n0:00 Provocación\n0:20 Bienvenida\n0:36 Contexto\n1:09 Por qué importa\n1:28 El escenario\n1:51 Las reglas\n2:05 Prueba 1: el texto que se pinta\n2:34 El conteo que no cuadra\n2:59 Prueba 2: la fórmula sin el signo pesos\n3:35 Prueba 3: el orden de las reglas\n4:06 Prueba 4: la escala engañosa\n4:36 Lo que el color no puede hacer\n4:56 Resultado\n5:22 Solución 1: el dato primero\n5:57 Solución 2: más que color\n6:16 Solución 3: revisar las reglas\n6:37 Comprobar si son números\n6:58 El aporte de Edwin\n7:34 Tu reto\n7:52 Debate\n8:20 Cierre\n\n📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/\n🌐 Plantillas y cursos: https://www.edwinortiz.net\n\nFuentes\nMedlinePlus (Biblioteca Nacional de Medicina de EE. UU.): deficiencia de visión del color\nPruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nLas voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.\n\nVamos en busca del poder tecnológico. 🚀\n#Excel #FormatoCondicional #ExcelSinFiltros\n\n🛒 Tienda de plantillas y recursos: https://www.edwinortiz.net/tienda/\n\nPuedes encontrar mucha más información en mi página web https://www.edwinortiz.net/ ademas también podrás ingresar a mi plataforma online de aprendizaje donde podrás realizar cursos acordes a tus necesidades en  https://www.miaulaweb.com/\n\nTe invito a que me sigas en twitter en @chronosedwin8  y en Instagram https://www.instagram.com/edwinortizherazo/\n\n\n►MI BLOG: https://www.edwinortiz.net/\n►AULA EN LINEA: https://aula.miaulaweb.com/\n►2do CANAL: https://www.youtube.com/user/chronosedwin8\n►FANPAGE: https://www.facebook.com/EdwinOrtizHerazo\n►TWITTER:https://twitter.com/chronosedwin8\n►MI EMPRESA: https://www.miaulaweb.com/\n►¿QUIÉN SOY?: https://www.linkedin.com/in/edwin-ortiz-herazo-a3714a47?trk=nav_responsive_tab_profile",
+  "tags": [
+    "formato condicional excel",
+    "formato condicional con formula",
+    "escala de color excel",
+    "numeros como texto excel",
+    "accesibilidad excel",
+    "excel sin filtros",
+    "excel",
+    "trucos de excel",
+    "errores de excel",
+    "excel en español",
+    "excel 2027",
+    "excel con ia",
+    "curso de excel",
+    "edwin o"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2027-05-06 07:00",
+  "playlist": "Excel sin filtros",
+  "archivo": "render/formato-condicional-peligro.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Debe 500 y Excel lo pinta como si debiera más de 1000 #shorts",
+      "descripcion": "Un número guardado como texto engaña al formato condicional. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "formato condicional excel",
+        "formato condicional con formula",
+        "escala de color excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-07 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Tu formato condicional pinta la mitad de la fila #shorts",
+      "descripcion": "La solución es un solo signo: $B2. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "formato condicional excel",
+        "formato condicional con formula",
+        "escala de color excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-10 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "titulo": "¿Ya no necesitas aprender fórmulas de Excel gracias a ChatGPT? Lo comprobé",
+ "titulos_alternativos": [
+  "Le pedí 6 fórmulas a ChatGPT y las probé en Excel",
+  "Fórmulas de Excel con ChatGPT: lo que nadie revisa"
+ ],
+ "intro": "Le pedí a ChatGPT (plan gratuito) seis fórmulas de Excel para problemas reales de oficina y las probé en Excel con casos difíciles. Las seis funcionan en el caso normal, pero dos fallan en casos límite: una venta con hora queda por fuera del total y una columna vacía da error. Y la misma pregunta, hecha dos veces, dio dos fórmulas distintas.",
+ "aprenderas": [
+  "SUMAR.SI.CONJUNTO con fechas que traen hora",
+  "DIAS.LAB, SIFECHA y BUSCARX",
+  "El promedio con celdas vacías",
+  "4 preguntas para revisar cualquier fórmula de IA",
+  "Una plantilla para pedir fórmulas"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "La duda real",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "La respuesta",
+  "08": "Prueba 1: la quincena de Ana",
+  "09": "Por qué falló",
+  "10": "La misma pregunta, otra fórmula",
+  "11": "Pruebas 2 y 3",
+  "12": "Prueba 4: la función que Excel esconde",
+  "13": "Prueba 5: el precio",
+  "14": "Prueba 6: el promedio raro",
+  "15": "Resultado",
+  "16": "El aporte de Edwin",
+  "18": "La regla práctica",
+  "19": "Cómo pedirla bien",
+  "20": "Debate",
+  "22": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft: Copilot con funciones de agente por defecto en Microsoft 365 (22 abr 2026)",
+  "Prueba propia del 28 nov 2026 en chatgpt.com (plan gratuito); fórmulas verificadas en Excel 365"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#ChatGPT",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "formulas de excel con chatgpt",
+  "chatgpt formulas excel",
+  "aprender formulas excel",
+  "sumar si conjunto fechas",
+  "sifecha excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-09 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "La fórmula de ChatGPT que pierde ventas #shorts",
+   "descripcion": "Cuando la fecha trae la hora, \"<=\" se queda corto. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "formulas de excel con chatgpt",
+    "chatgpt formulas excel",
+    "aprender formulas excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-10 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "4 preguntas antes de usar una fórmula de IA #shorts",
+   "descripcion": "Hora, vacío, no existe y algo más simple. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "formulas de excel con chatgpt",
+    "chatgpt formulas excel",
+    "aprender formulas excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-13 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

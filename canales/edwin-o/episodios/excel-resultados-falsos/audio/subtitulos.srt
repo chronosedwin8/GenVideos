@@ -1,0 +1,907 @@
+1
+00:00:00,067 --> 00:00:01,600
+Tu archivo no muestra ni un solo
+
+2
+00:00:01,667 --> 00:00:02,080
+error.
+
+3
+00:00:02,224 --> 00:00:04,880
+Ningún numeral, ningún triángulo verde.
+
+4
+00:00:04,940 --> 00:00:06,720
+Los totales se ven perfectos.
+
+5
+00:00:07,080 --> 00:00:09,360
+Y aun así, puede estar calculando algo
+
+6
+00:00:09,417 --> 00:00:10,800
+completamente diferente.
+
+7
+00:00:11,080 --> 00:00:13,920
+Hoy te muestro cinco trampas reales, y
+
+8
+00:00:13,968 --> 00:00:16,160
+cómo descubrirlas en segundos.
+
+9
+00:00:16,740 --> 00:00:18,480
+¡Bienvenidos, amigos del canal!
+
+10
+00:00:18,560 --> 00:00:21,040
+Vamos en busca del poder tecnológico.
+
+11
+00:00:21,152 --> 00:00:23,840
+Esto es Excel sin filtros, la
+
+12
+00:00:23,907 --> 00:00:25,840
+serie donde ponemos a prueba lo que
+
+13
+00:00:25,920 --> 00:00:27,280
+casi nadie revisa.
+
+14
+00:00:27,420 --> 00:00:29,680
+Quédate hasta el final, porque la quinta
+
+15
+00:00:29,733 --> 00:00:32,400
+trampa hace que Excel te muestre números
+
+16
+00:00:32,480 --> 00:00:34,480
+viejos como si fueran nuevos.
+
+17
+00:00:34,880 --> 00:00:35,920
+Esto no es teoría.
+
+18
+00:00:36,133 --> 00:00:38,400
+En dos mil diez, dos economistas de
+
+19
+00:00:38,460 --> 00:00:40,960
+Harvard, Reinhart y Rogoff,
+
+20
+00:00:41,006 --> 00:00:43,760
+publicaron un estudio sobre deuda y crecimiento
+
+21
+00:00:43,920 --> 00:00:46,720
+que políticos de varios países citaron
+
+22
+00:00:46,816 --> 00:00:48,800
+para defender recortes de gasto.
+
+23
+00:00:49,173 --> 00:00:51,920
+En dos mil trece, un estudiante de
+
+24
+00:00:51,980 --> 00:00:54,720
+posgrado intentó repetir sus cálculos y no
+
+25
+00:00:54,747 --> 00:00:55,280
+le daban.
+
+26
+00:00:55,627 --> 00:00:58,160
+Revisó la hoja de cálculo original y
+
+27
+00:00:58,210 --> 00:00:59,280
+encontró el problema:
+
+28
+00:00:59,547 --> 00:01:02,240
+la fórmula del promedio llegaba hasta la
+
+29
+00:01:02,304 --> 00:01:04,720
+fila cuarenta y cuatro, cuando los datos
+
+30
+00:01:04,768 --> 00:01:06,560
+llegaban hasta la cuarenta y nueve.
+
+31
+00:01:06,960 --> 00:01:09,360
+Cinco países quedaron por fuera del cálculo:
+
+32
+00:01:09,424 --> 00:01:12,000
+Australia, Austria, Bélgica, Canadá y
+
+33
+00:01:12,040 --> 00:01:12,800
+Dinamarca.
+
+34
+00:01:13,067 --> 00:01:15,040
+El error de la fórmula, por sí
+
+35
+00:01:15,136 --> 00:01:17,200
+solo, movía el resultado unas tres
+
+36
+00:01:17,280 --> 00:01:18,320
+décimas.
+
+37
+00:01:18,440 --> 00:01:20,880
+Y al corregirlo junto con otras decisiones
+
+38
+00:01:20,912 --> 00:01:23,600
+discutibles del estudio, el crecimiento de los
+
+39
+00:01:23,657 --> 00:01:26,080
+países más endeudados pasaba de menos cero
+
+40
+00:01:26,144 --> 00:01:28,480
+coma uno por ciento a más dos
+
+41
+00:01:28,544 --> 00:01:29,280
+coma dos.
+
+42
+00:01:29,500 --> 00:01:31,840
+Los autores reconocieron el error de
+
+43
+00:01:31,907 --> 00:01:34,320
+Excel, aunque defendieron su conclusión
+
+44
+00:01:34,390 --> 00:01:34,960
+general.
+
+45
+00:01:35,253 --> 00:01:37,680
+La lección es enorme:
+
+46
+00:01:37,733 --> 00:01:40,520
+el archivo no mostró ningún error.
+
+47
+00:01:40,610 --> 00:01:42,320
+Simplemente estaba mal.
+
+48
+00:01:42,720 --> 00:01:44,720
+Así que armé un archivo trampa.
+
+49
+00:01:45,120 --> 00:01:48,080
+Un informe de ventas del mes,
+
+50
+00:01:48,360 --> 00:01:51,280
+con veinticuatro ventas, la
+
+51
+00:01:51,360 --> 00:01:53,840
+zona, el monto y la comisión de
+
+52
+00:01:53,888 --> 00:01:55,360
+cada vendedor.
+
+53
+00:01:55,680 --> 00:01:57,360
+Y el jefe lo pide con prisa:
+
+54
+00:01:57,610 --> 00:01:59,610
+Necesito el total de ventas y las
+
+55
+00:01:59,650 --> 00:02:01,530
+comisiones antes de la reunión.
+
+56
+00:02:01,710 --> 00:02:03,210
+Están bien, ¿verdad?
+
+57
+00:02:03,610 --> 00:02:05,930
+Las reglas del experimento:
+
+58
+00:02:05,983 --> 00:02:07,770
+escondí cinco trampas.
+
+59
+00:02:07,946 --> 00:02:10,570
+Ninguna muestra un mensaje de error.
+
+60
+00:02:10,830 --> 00:02:12,890
+Todas las probé en Excel
+
+61
+00:02:13,002 --> 00:02:15,050
+real, con los mismos datos.
+
+62
+00:02:15,330 --> 00:02:17,050
+Y para cada una te doy dos
+
+63
+00:02:17,130 --> 00:02:17,610
+cosas:
+
+64
+00:02:17,770 --> 00:02:20,170
+cómo se ve el problema y cómo
+
+65
+00:02:20,197 --> 00:02:21,130
+lo descubres.
+
+66
+00:02:21,530 --> 00:02:22,330
+Trampa uno:
+
+67
+00:02:22,490 --> 00:02:24,170
+el rango que no creció.
+
+68
+00:02:24,517 --> 00:02:27,370
+El total dice dieciséis mil doscientos
+
+69
+00:02:27,410 --> 00:02:28,170
+cincuenta.
+
+70
+00:02:28,250 --> 00:02:29,290
+Se ve perfecto.
+
+71
+00:02:29,498 --> 00:02:31,850
+Pero el informe se armó cuando había
+
+72
+00:02:31,930 --> 00:02:34,730
+diecinueve ventas, y después alguien
+
+73
+00:02:34,783 --> 00:02:37,170
+agregó cinco filas debajo.
+
+74
+00:02:37,343 --> 00:02:39,770
+La fórmula sigue sumando de la dos
+
+75
+00:02:39,890 --> 00:02:40,810
+a la veinte.
+
+76
+00:02:41,023 --> 00:02:43,690
+El total real es veinte mil
+
+77
+00:02:43,770 --> 00:02:45,130
+quinientos sesenta.
+
+78
+00:02:45,530 --> 00:02:48,170
+Faltan cuatro mil trescientos diez.
+
+79
+00:02:48,490 --> 00:02:51,450
+Es exactamente el error
+
+80
+00:02:51,557 --> 00:02:53,290
+de Reinhart y Rogoff.
+
+81
+00:02:53,690 --> 00:02:54,890
+¿Cómo la descubres?
+
+82
+00:02:55,010 --> 00:02:56,970
+Haz doble clic en el total.
+
+83
+00:02:57,210 --> 00:02:59,690
+Excel pinta el rango que está
+
+84
+00:02:59,750 --> 00:03:02,250
+sumando, y verás que no llega al
+
+85
+00:03:02,330 --> 00:03:03,370
+final.
+
+86
+00:03:03,583 --> 00:03:05,210
+La solución de fondo:
+
+87
+00:03:05,370 --> 00:03:08,090
+convierte los datos en una tabla
+
+88
+00:03:08,170 --> 00:03:09,890
+con control T.
+
+89
+00:03:10,090 --> 00:03:13,050
+Así, cada fila nueva entra sola
+
+90
+00:03:13,103 --> 00:03:13,850
+en el total.
+
+91
+00:03:14,250 --> 00:03:15,050
+Trampa dos:
+
+92
+00:03:15,237 --> 00:03:17,530
+la comisión es el cinco por ciento
+
+93
+00:03:17,583 --> 00:03:19,770
+de cada venta, y toda la columna
+
+94
+00:03:19,823 --> 00:03:20,810
+tiene la fórmula.
+
+95
+00:03:21,210 --> 00:03:23,290
+Toda, menos una celda.
+
+96
+00:03:23,557 --> 00:03:25,850
+Alguien escribió ahí setenta y cinco a
+
+97
+00:03:25,914 --> 00:03:27,930
+mano, porque así quedó el mes pasado.
+
+98
+00:03:28,170 --> 00:03:30,010
+Debería ser treinta y dos.
+
+99
+00:03:30,290 --> 00:03:32,170
+Y como setenta y cinco parece una
+
+100
+00:03:32,210 --> 00:03:34,250
+comisión normal, nadie lo nota.
+
+101
+00:03:34,650 --> 00:03:36,170
+La descubres con un clic:
+
+102
+00:03:36,330 --> 00:03:38,890
+en la pestaña fórmulas, mostrar
+
+103
+00:03:38,970 --> 00:03:39,770
+fórmulas.
+
+104
+00:03:40,463 --> 00:03:43,210
+De repente toda la columna
+
+105
+00:03:43,260 --> 00:03:45,770
+muestra fórmulas, y el número escrito a
+
+106
+00:03:45,834 --> 00:03:47,210
+mano salta a la vista.
+
+107
+00:03:47,850 --> 00:03:49,610
+Y si quieres una alarma
+
+108
+00:03:49,667 --> 00:03:52,570
+permanente, usa formato condicional
+
+109
+00:03:52,650 --> 00:03:55,610
+con la función es fórmula, para
+
+110
+00:03:55,674 --> 00:03:58,090
+pintar de rojo cualquier celda que no
+
+111
+00:03:58,143 --> 00:03:59,130
+tenga fórmula.
+
+112
+00:03:59,530 --> 00:04:00,890
+Trampa tres, mi favorita.
+
+113
+00:04:00,917 --> 00:04:03,690
+La hoja muestra uno, uno y uno,
+
+114
+00:04:03,730 --> 00:04:05,130
+y el total dice cuatro.
+
+115
+00:04:06,010 --> 00:04:08,250
+Parece que Excel no sabe sumar.
+
+116
+00:04:08,378 --> 00:04:10,890
+Pero cada valor en realidad es uno
+
+117
+00:04:10,938 --> 00:04:11,770
+coma cuatro.
+
+118
+00:04:11,903 --> 00:04:14,570
+El formato oculta los decimales, pero
+
+119
+00:04:14,650 --> 00:04:16,650
+Excel suma los valores reales.
+
+120
+00:04:16,970 --> 00:04:19,610
+Quitar decimales solo cambia cómo se ve
+
+121
+00:04:19,663 --> 00:04:21,450
+el número, no el número.
+
+122
+00:04:21,850 --> 00:04:24,650
+Si necesitas que el total coincida
+
+123
+00:04:24,710 --> 00:04:26,170
+con lo que se ve, por ejemplo
+
+124
+00:04:26,197 --> 00:04:28,890
+en una factura, redondea el valor de
+
+125
+00:04:28,947 --> 00:04:30,970
+verdad con la función redondear.
+
+126
+00:04:31,370 --> 00:04:34,090
+Y si no, aumenta los decimales
+
+127
+00:04:34,170 --> 00:04:35,930
+antes de discutir con Excel.
+
+128
+00:04:36,330 --> 00:04:37,290
+Trampa cuatro.
+
+129
+00:04:37,390 --> 00:04:39,530
+Filtras la zona Norte y miras el
+
+130
+00:04:39,610 --> 00:04:40,170
+total.
+
+131
+00:04:40,314 --> 00:04:42,650
+Dice veinte mil quinientos
+
+132
+00:04:42,690 --> 00:04:43,370
+sesenta.
+
+133
+00:04:43,610 --> 00:04:45,850
+Pero ese es el total de todas
+
+134
+00:04:45,890 --> 00:04:48,650
+las zonas, porque la función suma
+
+135
+00:04:48,720 --> 00:04:51,130
+también cuenta las filas ocultas.
+
+136
+00:04:51,370 --> 00:04:53,930
+Lo que se ve en Norte suma
+
+137
+00:04:54,030 --> 00:04:56,330
+trece mil trescientos cincuenta.
+
+138
+00:04:56,554 --> 00:04:59,290
+Para sumar solo lo visible,
+
+139
+00:04:59,390 --> 00:05:01,850
+usa subtotales con el código
+
+140
+00:05:02,010 --> 00:05:02,970
+ciento nueve.
+
+141
+00:05:03,370 --> 00:05:05,130
+Y la quinta, la más peligrosa.
+
+142
+00:05:05,210 --> 00:05:07,690
+Cambio una venta de mil doscientos a
+
+143
+00:05:07,757 --> 00:05:10,490
+cinco mil, y el total no se
+
+144
+00:05:10,550 --> 00:05:10,970
+mueve.
+
+145
+00:05:11,130 --> 00:05:13,690
+Sigue en veinte mil quinientos sesenta.
+
+146
+00:05:13,890 --> 00:05:14,570
+¿Por qué?
+
+147
+00:05:14,690 --> 00:05:16,810
+Porque el libro está en cálculo manual.
+
+148
+00:05:17,130 --> 00:05:19,290
+Basta con abrir primero un archivo que
+
+149
+00:05:19,343 --> 00:05:21,370
+tenga esa opción, y los demás quedan
+
+150
+00:05:21,423 --> 00:05:21,770
+igual.
+
+151
+00:05:21,917 --> 00:05:24,810
+Excel te muestra números viejos como si
+
+152
+00:05:24,858 --> 00:05:25,930
+fueran nuevos.
+
+153
+00:05:26,330 --> 00:05:27,770
+La pista está en la barra de
+
+154
+00:05:27,827 --> 00:05:28,410
+estado:
+
+155
+00:05:28,437 --> 00:05:30,090
+si abajo aparece la palabra
+
+156
+00:05:30,179 --> 00:05:32,730
+calcular, el libro tiene cálculos
+
+157
+00:05:32,778 --> 00:05:33,610
+pendientes.
+
+158
+00:05:33,877 --> 00:05:35,610
+Ve a fórmulas,
+
+159
+00:05:35,752 --> 00:05:38,410
+opciones para el cálculo, y
+
+160
+00:05:38,490 --> 00:05:40,090
+elige automático.
+
+161
+00:05:40,410 --> 00:05:43,210
+En ese instante el total salta a
+
+162
+00:05:43,263 --> 00:05:45,530
+veinticuatro mil trescientos sesenta.
+
+163
+00:05:45,930 --> 00:05:47,530
+Un bonus que casi nadie usa.
+
+164
+00:05:47,690 --> 00:05:50,090
+Selecciona el total, ve a
+
+165
+00:05:50,170 --> 00:05:52,490
+fórmulas y pulsa rastrear
+
+166
+00:05:52,547 --> 00:05:53,610
+precedentes.
+
+167
+00:05:53,863 --> 00:05:56,490
+Excel dibuja flechas azules
+
+168
+00:05:56,570 --> 00:05:59,370
+desde cada celda que alimenta ese resultado.
+
+169
+00:05:59,770 --> 00:06:02,010
+Si una flecha llega desde un lugar
+
+170
+00:06:02,090 --> 00:06:04,570
+raro, o si faltan flechas, ya sabes
+
+171
+00:06:04,623 --> 00:06:06,050
+dónde buscar.
+
+172
+00:06:06,390 --> 00:06:08,650
+Y en la misma pestaña, comprobación de
+
+173
+00:06:08,710 --> 00:06:11,130
+errores revisa la hoja completa por ti.
+
+174
+00:06:11,530 --> 00:06:13,210
+Resultado del experimento:
+
+175
+00:06:13,277 --> 00:06:15,770
+cinco trampas, cero mensajes de error,
+
+176
+00:06:16,090 --> 00:06:17,850
+y un informe que habría llegado a
+
+177
+00:06:17,877 --> 00:06:20,090
+la reunión con un total equivocado, una
+
+178
+00:06:20,150 --> 00:06:22,890
+comisión inflada y números desactualizados.
+
+179
+00:06:23,237 --> 00:06:25,370
+Lo que las descubrió no fue una
+
+180
+00:06:25,414 --> 00:06:26,490
+herramienta mágica.
+
+181
+00:06:26,810 --> 00:06:29,450
+Fueron cinco hábitos que toman segundos.
+
+182
+00:06:29,650 --> 00:06:30,970
+Y fíjate en el costo:
+
+183
+00:06:31,117 --> 00:06:33,370
+revisar todo tomó menos de un
+
+184
+00:06:33,430 --> 00:06:36,090
+minuto, mientras que explicar en la reunión
+
+185
+00:06:36,150 --> 00:06:38,090
+por qué el total estaba mal habría
+
+186
+00:06:38,150 --> 00:06:40,810
+tomado mucho más, y habría costado tu
+
+187
+00:06:40,858 --> 00:06:41,610
+credibilidad.
+
+188
+00:06:41,930 --> 00:06:44,810
+En Excel, revisar siempre es
+
+189
+00:06:44,850 --> 00:06:46,090
+más barato que corregir.
+
+190
+00:06:46,490 --> 00:06:48,250
+Te cuento lo que hago yo antes
+
+191
+00:06:48,277 --> 00:06:49,770
+de entregar cualquier archivo.
+
+192
+00:06:49,873 --> 00:06:52,330
+Calculo el mismo total por dos caminos
+
+193
+00:06:52,400 --> 00:06:55,290
+distintos, por ejemplo sumando por filas
+
+194
+00:06:55,410 --> 00:06:56,490
+y por columnas.
+
+195
+00:06:56,863 --> 00:06:59,610
+Si los dos no coinciden, no envío
+
+196
+00:06:59,690 --> 00:07:01,610
+nada hasta encontrar la diferencia.
+
+197
+00:07:02,010 --> 00:07:02,810
+El veredicto:
+
+198
+00:07:02,970 --> 00:07:05,610
+un archivo sin errores visibles no es
+
+199
+00:07:05,663 --> 00:07:06,810
+un archivo correcto.
+
+200
+00:07:07,050 --> 00:07:09,770
+Lo que vale es la revisión:
+
+201
+00:07:09,823 --> 00:07:12,170
+doble clic al total, mostrar
+
+202
+00:07:12,250 --> 00:07:14,730
+fórmulas, mirar los decimales,
+
+203
+00:07:14,870 --> 00:07:17,690
+sumar con subtotales cuando hay filtros
+
+204
+00:07:17,810 --> 00:07:20,090
+y confirmar el cálculo automático.
+
+205
+00:07:20,450 --> 00:07:22,650
+Y lo que deberías dejar de hacer:
+
+206
+00:07:22,858 --> 00:07:25,850
+confiar en un número solo porque se
+
+207
+00:07:25,903 --> 00:07:26,570
+ve bonito.
+
+208
+00:07:26,970 --> 00:07:28,770
+Cuéntame en los comentarios:
+
+209
+00:07:28,910 --> 00:07:31,290
+¿cuál de estas cinco trampas te ha
+
+210
+00:07:31,336 --> 00:07:32,490
+pasado alguna vez?
+
+211
+00:07:32,690 --> 00:07:34,890
+¿Y cuál crees que es la más
+
+212
+00:07:34,930 --> 00:07:36,730
+peligrosa en una empresa?
+
+213
+00:07:37,130 --> 00:07:38,890
+En el canal tienes videos que explican
+
+214
+00:07:38,930 --> 00:07:41,370
+las tablas, subtotales y el formato condicional
+
+215
+00:07:41,410 --> 00:07:44,410
+con mayor profundidad, con pantallas reales de
+
+216
+00:07:44,490 --> 00:07:45,330
+Excel.
+
+217
+00:07:45,550 --> 00:07:47,770
+Y pásate por la tienda, en edwin
+
+218
+00:07:47,830 --> 00:07:50,570
+ortiz punto net, donde encontrarás muchas
+
+219
+00:07:50,610 --> 00:07:52,250
+soluciones hechas con Excel.
+
+220
+00:07:52,650 --> 00:07:54,570
+En el próximo video le pongo a
+
+221
+00:07:54,634 --> 00:07:57,050
+ChatGPT seis problemas de Excel,
+
+222
+00:07:57,226 --> 00:07:59,690
+para responder una pregunta incómoda:
+
+223
+00:08:00,050 --> 00:08:02,810
+¿todavía vale la pena aprender fórmulas?
+
+224
+00:08:03,090 --> 00:08:05,850
+Suscríbete para no perdértelo.
+
+225
+00:08:05,890 --> 00:08:06,570
+Y recuerda:
+
+226
+00:08:06,703 --> 00:08:08,810
+vamos en busca del poder
+
+227
+00:08:08,906 --> 00:08:09,850
+tecnológico.

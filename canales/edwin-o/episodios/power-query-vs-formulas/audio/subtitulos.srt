@@ -1,0 +1,939 @@
+1
+00:00:00,204 --> 00:00:02,320
+Uní tres meses de ventas con una
+
+2
+00:00:02,400 --> 00:00:05,200
+fórmula moderna, y el total general
+
+3
+00:00:05,320 --> 00:00:06,480
+dio perfecto.
+
+4
+00:00:06,656 --> 00:00:09,120
+Pero el total del café estaba mal,
+
+5
+00:00:09,160 --> 00:00:11,200
+y Excel no mostró ningún error.
+
+6
+00:00:11,420 --> 00:00:13,360
+Hoy pongo frente a frente a las
+
+7
+00:00:13,400 --> 00:00:15,760
+fórmulas y a Power Query, con un
+
+8
+00:00:15,820 --> 00:00:18,240
+archivo que llega un poco distinto.
+
+9
+00:00:18,560 --> 00:00:21,040
+Y te digo cuándo conviene cada uno.
+
+10
+00:00:21,512 --> 00:00:23,520
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:23,560 --> 00:00:26,560
+Vamos en busca del poder tecnológico.
+
+12
+00:00:26,640 --> 00:00:29,040
+Esto es Excel sin filtros.
+
+13
+00:00:29,360 --> 00:00:31,360
+Y quédate hasta el final, porque te
+
+14
+00:00:31,400 --> 00:00:33,360
+voy a mostrar el único paso de
+
+15
+00:00:33,427 --> 00:00:35,920
+Power Query que casi todo el mundo
+
+16
+00:00:36,000 --> 00:00:36,640
+olvida.
+
+17
+00:00:37,040 --> 00:00:38,160
+Un poco de historia.
+
+18
+00:00:38,267 --> 00:00:40,720
+Power Query nació como un
+
+19
+00:00:40,771 --> 00:00:43,520
+complemento gratuito para Excel dos mil diez,
+
+20
+00:00:44,040 --> 00:00:46,640
+y desde Excel dos mil dieciséis viene
+
+21
+00:00:46,697 --> 00:00:49,360
+integrado, en la pestaña datos, con el
+
+22
+00:00:49,417 --> 00:00:51,361
+nombre obtener y transformar.
+
+23
+00:00:51,960 --> 00:00:54,720
+Y en los últimos años, las fórmulas
+
+24
+00:00:54,760 --> 00:00:56,160
+también crecieron:
+
+25
+00:00:56,200 --> 00:00:58,720
+hoy existen funciones como apilar
+
+26
+00:00:58,880 --> 00:01:00,720
+v, que unen varias tablas en una
+
+27
+00:01:00,768 --> 00:01:01,760
+sola fórmula.
+
+28
+00:01:01,940 --> 00:01:03,920
+Por eso la pregunta es válida:
+
+29
+00:01:04,200 --> 00:01:06,240
+¿todavía necesitas Power Query?
+
+30
+00:01:06,640 --> 00:01:08,480
+Esto importa porque es una de las
+
+31
+00:01:08,520 --> 00:01:11,520
+tareas más comunes en una oficina:
+
+32
+00:01:11,568 --> 00:01:14,000
+cada mes llega un archivo nuevo, y
+
+33
+00:01:14,040 --> 00:01:15,920
+hay que unirlo con los anteriores para
+
+34
+00:01:15,960 --> 00:01:16,880
+hacer el informe.
+
+35
+00:01:17,227 --> 00:01:19,920
+Si lo haces mal una vez, el
+
+36
+00:01:19,973 --> 00:01:22,160
+error se repite todos los meses.
+
+37
+00:01:22,560 --> 00:01:23,440
+El escenario:
+
+38
+00:01:23,488 --> 00:01:26,080
+tres hojas de ventas, enero,
+
+39
+00:01:26,133 --> 00:01:29,040
+febrero y marzo, con fecha, producto y
+
+40
+00:01:29,080 --> 00:01:29,520
+monto.
+
+41
+00:01:29,600 --> 00:01:30,720
+Tres ventas por mes.
+
+42
+00:01:30,912 --> 00:01:33,360
+Pero marzo llegó de otro sistema, y
+
+43
+00:01:33,400 --> 00:01:35,680
+sus columnas vienen en otro orden:
+
+44
+00:01:35,730 --> 00:01:37,600
+primero el producto, después la fecha.
+
+45
+00:01:37,840 --> 00:01:40,240
+Algo muy normal cuando la información viene
+
+46
+00:01:40,267 --> 00:01:41,440
+de distintas personas.
+
+47
+00:01:41,760 --> 00:01:43,280
+Y el jefe pide:
+
+48
+00:01:43,530 --> 00:01:45,610
+Necesito el consolidado del trimestre y el
+
+49
+00:01:45,663 --> 00:01:47,050
+total vendido de café.
+
+50
+00:01:47,450 --> 00:01:48,170
+Las reglas:
+
+51
+00:01:48,290 --> 00:01:50,970
+los mismos datos, dos caminos.
+
+52
+00:01:51,018 --> 00:01:52,250
+Primero, con fórmulas.
+
+53
+00:01:52,390 --> 00:01:53,930
+Después, con Power Query.
+
+54
+00:01:54,330 --> 00:01:57,050
+Reviso el total general y el
+
+55
+00:01:57,117 --> 00:02:00,090
+total del café, que debería dar setecientos
+
+56
+00:02:00,130 --> 00:02:00,730
+setenta.
+
+57
+00:02:01,290 --> 00:02:03,290
+Y al final hago la prueba más
+
+58
+00:02:03,354 --> 00:02:04,490
+real de todas:
+
+59
+00:02:04,538 --> 00:02:06,010
+llega el archivo de abril.
+
+60
+00:02:06,410 --> 00:02:07,450
+Camino uno:
+
+61
+00:02:07,490 --> 00:02:08,690
+fórmulas.
+
+62
+00:02:08,863 --> 00:02:11,210
+En una hoja de resumen escribo apilar
+
+63
+00:02:11,450 --> 00:02:13,450
+v, y le doy los tres rangos,
+
+64
+00:02:13,510 --> 00:02:14,730
+uno de cada mes.
+
+65
+00:02:14,917 --> 00:02:16,010
+Enter.
+
+66
+00:02:16,330 --> 00:02:18,890
+Aparecen las nueve ventas, una debajo de
+
+67
+00:02:18,954 --> 00:02:19,290
+otra.
+
+68
+00:02:19,490 --> 00:02:20,970
+Rápido y elegante.
+
+69
+00:02:21,183 --> 00:02:24,170
+El total general, con suma, da mil
+
+70
+00:02:24,223 --> 00:02:25,370
+novecientos setenta.
+
+71
+00:02:25,510 --> 00:02:26,650
+Correcto.
+
+72
+00:02:26,890 --> 00:02:28,730
+Y si cambio una venta de enero,
+
+73
+00:02:28,757 --> 00:02:30,570
+el resultado cambia al instante.
+
+74
+00:02:30,970 --> 00:02:32,730
+Pero miremos las filas de marzo.
+
+75
+00:02:33,077 --> 00:02:35,770
+En la columna de fecha dice té,
+
+76
+00:02:35,866 --> 00:02:37,610
+café y pan.
+
+77
+00:02:37,930 --> 00:02:40,170
+Y en la columna de producto aparecen
+
+78
+00:02:40,220 --> 00:02:41,690
+números raros:
+
+79
+00:02:41,750 --> 00:02:44,730
+son las fechas, vistas como números.
+
+80
+00:02:45,157 --> 00:02:48,010
+Apilar v unió las tablas
+
+81
+00:02:48,050 --> 00:02:50,170
+por posición, no por nombre de
+
+82
+00:02:50,240 --> 00:02:51,250
+columna.
+
+83
+00:02:51,380 --> 00:02:53,850
+Por eso, sumar si del café da
+
+84
+00:02:53,903 --> 00:02:56,730
+quinientos, cuando el total real es setecientos
+
+85
+00:02:56,810 --> 00:02:57,530
+setenta.
+
+86
+00:02:57,750 --> 00:03:00,730
+Las ventas de café de marzo desaparecieron
+
+87
+00:03:00,770 --> 00:03:01,970
+del cálculo.
+
+88
+00:03:02,230 --> 00:03:05,050
+Y el total general seguía cuadrando,
+
+89
+00:03:05,096 --> 00:03:07,370
+porque la columna de monto sí estaba
+
+90
+00:03:07,397 --> 00:03:08,010
+en su lugar.
+
+91
+00:03:08,410 --> 00:03:10,090
+¿Se puede arreglar con fórmulas?
+
+92
+00:03:10,170 --> 00:03:10,410
+Sí.
+
+93
+00:03:10,610 --> 00:03:13,450
+Con elegir cols puedo reordenar las
+
+94
+00:03:13,496 --> 00:03:14,570
+columnas de marzo:
+
+95
+00:03:14,623 --> 00:03:16,170
+la dos, la uno y la tres.
+
+96
+00:03:16,383 --> 00:03:18,250
+Lo probé y funciona.
+
+97
+00:03:18,517 --> 00:03:20,730
+El problema es que primero tienes que
+
+98
+00:03:20,810 --> 00:03:22,010
+darte cuenta del error.
+
+99
+00:03:22,410 --> 00:03:24,890
+Y el próximo mes, si otro archivo
+
+100
+00:03:24,938 --> 00:03:27,570
+llega distinto, la fórmula vuelve a
+
+101
+00:03:27,590 --> 00:03:29,130
+equivocarse en silencio.
+
+102
+00:03:29,530 --> 00:03:30,410
+Camino dos:
+
+103
+00:03:30,530 --> 00:03:32,290
+Power Query.
+
+104
+00:03:32,365 --> 00:03:35,210
+Convertí cada mes en una tabla,
+
+105
+00:03:35,250 --> 00:03:37,690
+con nombres que empiezan por mes guion
+
+106
+00:03:37,786 --> 00:03:38,250
+bajo.
+
+107
+00:03:38,610 --> 00:03:41,610
+Luego creé una consulta que toma todas
+
+108
+00:03:41,670 --> 00:03:44,570
+las tablas cuyo nombre empieza así,
+
+109
+00:03:44,610 --> 00:03:46,650
+las combina y les pone el tipo
+
+110
+00:03:46,677 --> 00:03:48,650
+de dato a cada columna.
+
+111
+00:03:48,783 --> 00:03:50,650
+La parte importante:
+
+112
+00:03:50,703 --> 00:03:53,050
+Power Query combina por el nombre de
+
+113
+00:03:53,077 --> 00:03:55,450
+la columna, no por su posición.
+
+114
+00:03:55,730 --> 00:03:57,690
+Y cada paso queda guardado en la
+
+115
+00:03:57,757 --> 00:04:00,170
+lista de pasos aplicados, a la derecha
+
+116
+00:04:00,210 --> 00:04:00,970
+del editor.
+
+117
+00:04:01,370 --> 00:04:02,170
+El resultado:
+
+118
+00:04:02,230 --> 00:04:04,170
+las nueve ventas, cada dato en su
+
+119
+00:04:04,240 --> 00:04:07,130
+columna, aunque marzo venía en otro orden.
+
+120
+00:04:07,290 --> 00:04:10,010
+El total del café da setecientos setenta,
+
+121
+00:04:10,130 --> 00:04:12,890
+y el total general, mil novecientos setenta.
+
+122
+00:04:13,110 --> 00:04:15,850
+Las dos cifras correctas, sin que yo
+
+123
+00:04:15,903 --> 00:04:17,610
+tuviera que detectar el problema.
+
+124
+00:04:18,010 --> 00:04:19,290
+Ahora la prueba más real:
+
+125
+00:04:19,338 --> 00:04:22,170
+llega abril, con dos ventas.
+
+126
+00:04:22,330 --> 00:04:24,650
+Lo convierto en tabla con el mismo
+
+127
+00:04:24,714 --> 00:04:25,530
+tipo de nombre.
+
+128
+00:04:25,717 --> 00:04:28,090
+La fórmula de apilar v sigue con
+
+129
+00:04:28,130 --> 00:04:31,050
+nueve filas, porque solo conoce los
+
+130
+00:04:31,082 --> 00:04:32,330
+tres rangos que le escribí.
+
+131
+00:04:32,450 --> 00:04:34,250
+Hay que editarla a mano cada mes.
+
+132
+00:04:34,650 --> 00:04:35,930
+¿Y Power Query?
+
+133
+00:04:36,010 --> 00:04:37,930
+También sigue con nueve filas.
+
+134
+00:04:38,450 --> 00:04:40,810
+Y aquí está el paso que todo
+
+135
+00:04:40,837 --> 00:04:41,850
+el mundo olvida.
+
+136
+00:04:42,250 --> 00:04:44,970
+Power Query no se actualiza solo.
+
+137
+00:04:45,110 --> 00:04:46,970
+Hay que ir a la pestaña datos
+
+138
+00:04:47,130 --> 00:04:49,130
+y presionar actualizar todo.
+
+139
+00:04:49,610 --> 00:04:52,490
+Al hacerlo, la consulta encontró la
+
+140
+00:04:52,530 --> 00:04:54,570
+tabla de abril por su nombre, y
+
+141
+00:04:54,623 --> 00:04:57,210
+ahora muestra once filas, con un
+
+142
+00:04:57,330 --> 00:04:59,690
+total de dos mil quinientos diez.
+
+143
+00:05:00,090 --> 00:05:02,890
+No tuve que tocar la consulta:
+
+144
+00:05:02,943 --> 00:05:05,610
+antes de actualizar, nueve filas;
+
+145
+00:05:05,680 --> 00:05:07,210
+después, once.
+
+146
+00:05:07,450 --> 00:05:10,410
+Pero si nadie presiona actualizar, el
+
+147
+00:05:10,479 --> 00:05:13,370
+informe muestra los datos viejos, igual que
+
+148
+00:05:13,410 --> 00:05:14,570
+una tabla dinámica.
+
+149
+00:05:14,970 --> 00:05:15,850
+El resultado.
+
+150
+00:05:16,143 --> 00:05:17,210
+Tiempo:
+
+151
+00:05:17,322 --> 00:05:20,170
+para unir tres rangos una sola vez,
+
+152
+00:05:20,357 --> 00:05:22,490
+la fórmula es más rápida de escribir.
+
+153
+00:05:22,682 --> 00:05:25,530
+Para algo que se repite cada mes,
+
+154
+00:05:25,583 --> 00:05:27,450
+Power Query gana, porque no hay que
+
+155
+00:05:27,498 --> 00:05:28,610
+editarlo.
+
+156
+00:05:28,730 --> 00:05:30,410
+Precisión:
+
+157
+00:05:30,437 --> 00:05:32,650
+la fórmula falló en silencio con las
+
+158
+00:05:32,707 --> 00:05:35,450
+columnas en otro orden; Power Query
+
+159
+00:05:35,557 --> 00:05:36,410
+no.
+
+160
+00:05:36,623 --> 00:05:37,530
+Errores:
+
+161
+00:05:37,797 --> 00:05:40,250
+el riesgo de Power Query es olvidar
+
+162
+00:05:40,315 --> 00:05:41,050
+actualizar.
+
+163
+00:05:41,350 --> 00:05:43,530
+Calidad:
+
+164
+00:05:43,583 --> 00:05:46,410
+Power Query deja cada paso registrado, y
+
+165
+00:05:46,490 --> 00:05:48,090
+cualquiera puede revisarlo.
+
+166
+00:05:48,490 --> 00:05:50,330
+Entonces, ¿cuándo usar fórmulas?
+
+167
+00:05:50,376 --> 00:05:52,810
+Cuando son pocos datos, la estructura no
+
+168
+00:05:52,874 --> 00:05:55,210
+cambia y necesitas que el resultado se
+
+169
+00:05:55,250 --> 00:05:57,690
+recalcule al instante, mientras escribes.
+
+170
+00:05:57,850 --> 00:06:00,570
+Por ejemplo, un resumen dentro del mismo
+
+171
+00:06:00,650 --> 00:06:03,370
+libro, o un cálculo que depende de
+
+172
+00:06:03,397 --> 00:06:04,890
+lo que el usuario escribe en una
+
+173
+00:06:04,970 --> 00:06:05,450
+celda.
+
+174
+00:06:05,850 --> 00:06:07,210
+¿Y cuándo Power Query?
+
+175
+00:06:07,336 --> 00:06:09,850
+Cuando cada mes llegan archivos
+
+176
+00:06:09,919 --> 00:06:12,730
+nuevos, cuando las columnas pueden venir
+
+177
+00:06:12,810 --> 00:06:15,290
+en otro orden, cuando hay que limpiar
+
+178
+00:06:15,330 --> 00:06:18,250
+los mismos errores una y otra vez,
+
+179
+00:06:18,330 --> 00:06:19,930
+o cuando son muchos datos.
+
+180
+00:06:20,330 --> 00:06:22,810
+Y un consejo para el paso olvidado:
+
+181
+00:06:22,863 --> 00:06:25,290
+en las propiedades de la consulta puedes
+
+182
+00:06:25,343 --> 00:06:28,170
+activar actualizar al abrir el archivo.
+
+183
+00:06:28,570 --> 00:06:29,370
+Y lo mejor:
+
+184
+00:06:29,557 --> 00:06:31,450
+no tienes que elegir uno solo.
+
+185
+00:06:31,717 --> 00:06:34,650
+Mi forma favorita es usar Power Query
+
+186
+00:06:34,746 --> 00:06:36,970
+para traer y limpiar los datos, y
+
+187
+00:06:37,030 --> 00:06:39,770
+encima de esa tabla limpia, usar fórmulas
+
+188
+00:06:39,802 --> 00:06:40,570
+para el informe.
+
+189
+00:06:41,010 --> 00:06:43,930
+Cada herramienta hace lo que mejor sabe
+
+190
+00:06:43,983 --> 00:06:44,410
+hacer.
+
+191
+00:06:44,810 --> 00:06:46,650
+Mi regla personal es simple:
+
+192
+00:06:46,943 --> 00:06:49,450
+si una tarea la voy a repetir
+
+193
+00:06:49,590 --> 00:06:51,890
+más de tres veces, la paso a
+
+194
+00:06:51,923 --> 00:06:53,130
+Power Query.
+
+195
+00:06:53,370 --> 00:06:55,530
+Si es algo de una sola vez,
+
+196
+00:06:55,590 --> 00:06:57,450
+una fórmula es suficiente.
+
+197
+00:06:57,850 --> 00:06:59,090
+El veredicto:
+
+198
+00:06:59,163 --> 00:07:01,930
+Power Query no reemplaza a las fórmulas,
+
+199
+00:07:01,970 --> 00:07:04,250
+y las fórmulas no reemplazan a Power
+
+200
+00:07:04,317 --> 00:07:04,890
+Query.
+
+201
+00:07:05,157 --> 00:07:06,730
+Lo que sigue valiendo:
+
+202
+00:07:06,877 --> 00:07:09,850
+revisar totales parciales, no solo el total
+
+203
+00:07:09,910 --> 00:07:12,570
+general, y usar Power Query para lo
+
+204
+00:07:12,590 --> 00:07:13,890
+que se repite.
+
+205
+00:07:14,090 --> 00:07:16,330
+Lo que deberías dejar de hacer:
+
+206
+00:07:16,430 --> 00:07:18,250
+copiar y pegar los meses a mano,
+
+207
+00:07:18,530 --> 00:07:21,290
+y unir tablas por posición sin revisar
+
+208
+00:07:21,330 --> 00:07:22,650
+que las columnas coincidan.
+
+209
+00:07:23,050 --> 00:07:24,170
+Te dejo un reto.
+
+210
+00:07:24,730 --> 00:07:27,370
+Crea tres tablas pequeñas
+
+211
+00:07:27,730 --> 00:07:29,930
+y cambia el orden de las columnas
+
+212
+00:07:30,037 --> 00:07:31,210
+en una de ellas.
+
+213
+00:07:31,770 --> 00:07:34,330
+Únelas con apilar v y con Power
+
+214
+00:07:34,410 --> 00:07:36,970
+Query, y compara el total de un
+
+215
+00:07:37,018 --> 00:07:37,850
+solo producto.
+
+216
+00:07:38,170 --> 00:07:40,330
+Vas a ver la diferencia con tus
+
+217
+00:07:40,378 --> 00:07:41,210
+propios ojos.
+
+218
+00:07:41,610 --> 00:07:42,970
+Cuéntame en los comentarios:
+
+219
+00:07:43,210 --> 00:07:44,970
+¿tú eres más de fórmulas o de
+
+220
+00:07:45,037 --> 00:07:45,930
+Power Query?
+
+221
+00:07:45,950 --> 00:07:47,530
+¿Y qué tarea repites cada mes que
+
+222
+00:07:47,570 --> 00:07:48,810
+deberías automatizar?
+
+223
+00:07:49,210 --> 00:07:51,930
+En el canal tienes videos de Power
+
+224
+00:07:52,010 --> 00:07:54,890
+Query y de apilar v que explican
+
+225
+00:07:54,957 --> 00:07:57,930
+estos temas con mayor profundidad, con pantallas
+
+226
+00:07:57,983 --> 00:07:58,890
+reales de Excel.
+
+227
+00:07:59,490 --> 00:08:02,090
+Y pásate por la tienda, en edwin
+
+228
+00:08:02,130 --> 00:08:04,970
+ortiz punto net, donde encontrarás muchas
+
+229
+00:08:05,010 --> 00:08:06,570
+soluciones hechas con Excel.
+
+230
+00:08:06,970 --> 00:08:08,570
+En el próximo video pongo a prueba
+
+231
+00:08:08,597 --> 00:08:09,770
+el formato condicional:
+
+232
+00:08:09,970 --> 00:08:12,410
+¿puedes confiar en los colores de Excel?
+
+233
+00:08:12,570 --> 00:08:14,570
+Suscríbete para no perdértelo.
+
+234
+00:08:14,610 --> 00:08:15,290
+Y recuerda:
+
+235
+00:08:15,410 --> 00:08:18,170
+vamos en busca del poder tecnológico.

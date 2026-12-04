@@ -1,0 +1,13 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (COM).
+Reglas: Zona lista Norte/Sur/Centro · Cantidad entero 1–100 · Código sin repetidos
+Pegar (Ctrl+V normal) «Nortee» en C4 y 5000 en D4 → valores: Nortee 5000 · validación que queda en C4: SIN VALIDACIÓN · en D4: SIN VALIDACIÓN
+Pegado especial › Valores «Nortee» en C5 → valor: Nortee · validación en C5: lista · ¿cumple la regla? (Validation.Value): False
+Regla creada DESPUÉS de escribir «Norte», «norte␣», «Nrte» → Excel no avisa nada; Validation.Value: [True, False, False]
+Rodear con un círculo datos no válidos: círculos dibujados = 2
+Hoja protegida (celdas de entrada desbloqueadas) · pegar 5000 en D6 → 5000 · validación en D6: entero
+Código repetido «C-01» escrito (por código) en A6 → Validation.Value: False
+Prueba con teclado (pulsaciones reales): escribir «Nortee» + Enter en una celda con lista Norte;Sur;Centro (estilo Detener) → Excel muestra el diálogo «Este valor no coincide con las restricciones de validación de datos definidas para esta celda.» con botones Reintentar y Cancelar (captura: dialogo_validacion.png).
+Lista que sale de una Tabla (TZonas: Norte, Sur, Centro) · se agrega «Oeste» · la tabla ahora va hasta $A$1:$A$5
+Lista con rango fijo =Listas!$A$2:$A$4 · «Oeste» cumple la regla: False
+Lista =INDIRECTO("TZonas[Zonas]") · «Oeste» cumple la regla: True
+(Estas tres líneas se copiaron de la salida en consola de com_lote3.py, sección D; el archivo no se reescribió porque Excel se cerró con error en la sección E.)

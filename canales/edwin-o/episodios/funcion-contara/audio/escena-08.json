@@ -1,0 +1,320 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: CONTAR.BLANCO, la otra cara",
+  "texto": "Tercer ejemplo. Si lo que quieres es contar las celdas vacías, existe contar punto blanco. Sobre la columna de tareas me da seis. ¿Seis? Sí, porque también cuenta los tres renglones que no tienen nombre. Por eso, en este caso, la resta del ejemplo anterior es más precisa. Moraleja: antes de confiar en un número, piensa qué celdas está mirando la fórmula.",
+  "texto_tts": "Tercer ejemplo. Si lo que quieres es contar las celdas vacías, existe contar punto blanco. Sobre la columna de tareas me da seis. ¿Seis? Sí, porque también cuenta los tres renglones que no tienen nombre. Por eso, en este caso, la resta del ejemplo anterior es más precisa. Moraleja: antes de confiar en un número, piensa qué celdas está mirando la fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 27.28,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.32,
+      "fin": 0.96
+    },
+    {
+      "texto": "Si",
+      "inicio": 1.333,
+      "fin": 2.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "que",
+      "inicio": 2.26,
+      "fin": 2.32
+    },
+    {
+      "texto": "quieres",
+      "inicio": 2.36,
+      "fin": 2.64
+    },
+    {
+      "texto": "es",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "contar",
+      "inicio": 2.857,
+      "fin": 3.2
+    },
+    {
+      "texto": "las",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "celdas",
+      "inicio": 3.4,
+      "fin": 3.68
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 3.74,
+      "fin": 4.48
+    },
+    {
+      "texto": "existe",
+      "inicio": 4.617,
+      "fin": 5.44
+    },
+    {
+      "texto": "contar",
+      "inicio": 5.509,
+      "fin": 5.92
+    },
+    {
+      "texto": "punto",
+      "inicio": 5.973,
+      "fin": 6.24
+    },
+    {
+      "texto": "blanco.",
+      "inicio": 6.309,
+      "fin": 6.8
+    },
+    {
+      "texto": "Sobre",
+      "inicio": 7.32,
+      "fin": 8.0
+    },
+    {
+      "texto": "la",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "columna",
+      "inicio": 8.21,
+      "fin": 8.56
+    },
+    {
+      "texto": "de",
+      "inicio": 8.587,
+      "fin": 8.64
+    },
+    {
+      "texto": "tareas",
+      "inicio": 8.68,
+      "fin": 9.04
+    },
+    {
+      "texto": "me",
+      "inicio": 9.067,
+      "fin": 9.12
+    },
+    {
+      "texto": "da",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "seis.",
+      "inicio": 9.664,
+      "fin": 10.32
+    },
+    {
+      "texto": "¿Seis?",
+      "inicio": 10.64,
+      "fin": 11.44
+    },
+    {
+      "texto": "Sí,",
+      "inicio": 11.88,
+      "fin": 12.56
+    },
+    {
+      "texto": "porque",
+      "inicio": 12.617,
+      "fin": 12.96
+    },
+    {
+      "texto": "también",
+      "inicio": 13.01,
+      "fin": 13.36
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 13.406,
+      "fin": 13.68
+    },
+    {
+      "texto": "los",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.872,
+      "fin": 14.0
+    },
+    {
+      "texto": "renglones",
+      "inicio": 14.053,
+      "fin": 14.56
+    },
+    {
+      "texto": "que",
+      "inicio": 14.58,
+      "fin": 14.64
+    },
+    {
+      "texto": "no",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "tienen",
+      "inicio": 14.834,
+      "fin": 15.04
+    },
+    {
+      "texto": "nombre.",
+      "inicio": 15.109,
+      "fin": 15.6
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.86,
+      "fin": 16.64
+    },
+    {
+      "texto": "eso,",
+      "inicio": 16.7,
+      "fin": 16.96
+    },
+    {
+      "texto": "en",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "este",
+      "inicio": 17.088,
+      "fin": 17.28
+    },
+    {
+      "texto": "caso,",
+      "inicio": 17.36,
+      "fin": 17.84
+    },
+    {
+      "texto": "la",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "resta",
+      "inicio": 18.067,
+      "fin": 18.4
+    },
+    {
+      "texto": "del",
+      "inicio": 18.42,
+      "fin": 18.48
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 18.53,
+      "fin": 18.88
+    },
+    {
+      "texto": "anterior",
+      "inicio": 18.924,
+      "fin": 19.28
+    },
+    {
+      "texto": "es",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "más",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "precisa.",
+      "inicio": 19.59,
+      "fin": 20.8
+    },
+    {
+      "texto": "Moraleja:",
+      "inicio": 20.98,
+      "fin": 22.0
+    },
+    {
+      "texto": "antes",
+      "inicio": 22.2,
+      "fin": 23.2
+    },
+    {
+      "texto": "de",
+      "inicio": 23.227,
+      "fin": 23.28
+    },
+    {
+      "texto": "confiar",
+      "inicio": 23.344,
+      "fin": 23.68
+    },
+    {
+      "texto": "en",
+      "inicio": 23.733,
+      "fin": 23.84
+    },
+    {
+      "texto": "un",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "número,",
+      "inicio": 23.989,
+      "fin": 24.8
+    },
+    {
+      "texto": "piensa",
+      "inicio": 24.853,
+      "fin": 25.2
+    },
+    {
+      "texto": "qué",
+      "inicio": 25.26,
+      "fin": 25.44
+    },
+    {
+      "texto": "celdas",
+      "inicio": 25.52,
+      "fin": 26.0
+    },
+    {
+      "texto": "está",
+      "inicio": 26.048,
+      "fin": 26.24
+    },
+    {
+      "texto": "mirando",
+      "inicio": 26.28,
+      "fin": 26.56
+    },
+    {
+      "texto": "la",
+      "inicio": 26.613,
+      "fin": 26.72
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 26.76,
+      "fin": 27.28
+    }
+  ]
+}

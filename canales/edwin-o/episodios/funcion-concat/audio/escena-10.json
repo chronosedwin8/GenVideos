@@ -1,0 +1,465 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: el número que sale feo",
+  "texto": "Quinto ejemplo, el que te prometí. Quiero la frase: total, mil doscientos cincuenta con cincuenta. Pero al unirlo, Excel me muestra mil doscientos cincuenta coma cinco, sin separador de miles y con un solo decimal. ¿Por qué? Porque concat usa el valor, no el formato de la celda. La solución es la función texto, que le da formato al número antes de unirlo. Ojo: el código de formato depende de tu configuración regional. En mi Excel, los miles van con punto y los decimales con coma. En otros, es al revés.",
+  "texto_tts": "Quinto ejemplo, el que te prometí. Quiero la frase: total, mil doscientos cincuenta con cincuenta. Pero al unirlo, Excel me muestra mil doscientos cincuenta coma cinco, sin separador de miles y con un solo decimal. ¿Por qué? Porque concat usa el valor, no el formato de la celda. La solución es la función texto, que le da formato al número antes de unirlo. Ojo: el código de formato depende de tu configuración regional. En mi Excel, los miles van con punto y los decimales con coma. En otros, es al revés.",
+  "modelo": "eleven_v3",
+  "duracion": 43.76,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.37,
+      "fin": 0.8
+    },
+    {
+      "texto": "el",
+      "inicio": 0.827,
+      "fin": 0.88
+    },
+    {
+      "texto": "que",
+      "inicio": 0.9,
+      "fin": 0.96
+    },
+    {
+      "texto": "te",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 1.168,
+      "fin": 1.76
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 1.867,
+      "fin": 2.32
+    },
+    {
+      "texto": "la",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "frase:",
+      "inicio": 2.493,
+      "fin": 3.12
+    },
+    {
+      "texto": "total,",
+      "inicio": 3.267,
+      "fin": 4.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.32,
+      "fin": 4.8
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 4.86,
+      "fin": 5.36
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 5.4,
+      "fin": 5.84
+    },
+    {
+      "texto": "con",
+      "inicio": 5.92,
+      "fin": 6.16
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 6.2,
+      "fin": 6.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.184,
+      "fin": 8.08
+    },
+    {
+      "texto": "al",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "unirlo,",
+      "inicio": 8.293,
+      "fin": 8.88
+    },
+    {
+      "texto": "Excel",
+      "inicio": 8.96,
+      "fin": 9.36
+    },
+    {
+      "texto": "me",
+      "inicio": 9.413,
+      "fin": 9.52
+    },
+    {
+      "texto": "muestra",
+      "inicio": 9.62,
+      "fin": 10.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.48,
+      "fin": 10.96
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 11.02,
+      "fin": 11.52
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 11.56,
+      "fin": 12.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.288,
+      "fin": 12.8
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 12.947,
+      "fin": 14.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 14.43,
+      "fin": 14.88
+    },
+    {
+      "texto": "separador",
+      "inicio": 14.947,
+      "fin": 15.52
+    },
+    {
+      "texto": "de",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "miles",
+      "inicio": 15.733,
+      "fin": 16.4
+    },
+    {
+      "texto": "y",
+      "inicio": 16.52,
+      "fin": 16.64
+    },
+    {
+      "texto": "con",
+      "inicio": 16.68,
+      "fin": 16.8
+    },
+    {
+      "texto": "un",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 17.024,
+      "fin": 17.28
+    },
+    {
+      "texto": "decimal.",
+      "inicio": 17.35,
+      "fin": 18.0
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 18.4,
+      "fin": 18.88
+    },
+    {
+      "texto": "qué?",
+      "inicio": 18.96,
+      "fin": 19.52
+    },
+    {
+      "texto": "Porque",
+      "inicio": 19.6,
+      "fin": 19.92
+    },
+    {
+      "texto": "concat",
+      "inicio": 20.023,
+      "fin": 20.64
+    },
+    {
+      "texto": "usa",
+      "inicio": 20.76,
+      "fin": 21.12
+    },
+    {
+      "texto": "el",
+      "inicio": 21.147,
+      "fin": 21.2
+    },
+    {
+      "texto": "valor,",
+      "inicio": 21.267,
+      "fin": 22.08
+    },
+    {
+      "texto": "no",
+      "inicio": 22.187,
+      "fin": 22.4
+    },
+    {
+      "texto": "el",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "formato",
+      "inicio": 22.55,
+      "fin": 23.04
+    },
+    {
+      "texto": "de",
+      "inicio": 23.067,
+      "fin": 23.12
+    },
+    {
+      "texto": "la",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "celda.",
+      "inicio": 23.36,
+      "fin": 24.32
+    },
+    {
+      "texto": "La",
+      "inicio": 24.507,
+      "fin": 24.88
+    },
+    {
+      "texto": "solución",
+      "inicio": 24.94,
+      "fin": 25.44
+    },
+    {
+      "texto": "es",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "la",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "función",
+      "inicio": 25.67,
+      "fin": 26.16
+    },
+    {
+      "texto": "texto,",
+      "inicio": 26.28,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "le",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "da",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "formato",
+      "inicio": 27.83,
+      "fin": 28.32
+    },
+    {
+      "texto": "al",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "número",
+      "inicio": 28.469,
+      "fin": 28.88
+    },
+    {
+      "texto": "antes",
+      "inicio": 28.973,
+      "fin": 29.44
+    },
+    {
+      "texto": "de",
+      "inicio": 29.467,
+      "fin": 29.52
+    },
+    {
+      "texto": "unirlo.",
+      "inicio": 29.573,
+      "fin": 30.52
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 30.78,
+      "fin": 31.28
+    },
+    {
+      "texto": "el",
+      "inicio": 31.52,
+      "fin": 32.0
+    },
+    {
+      "texto": "código",
+      "inicio": 32.057,
+      "fin": 32.4
+    },
+    {
+      "texto": "de",
+      "inicio": 32.453,
+      "fin": 32.56
+    },
+    {
+      "texto": "formato",
+      "inicio": 32.64,
+      "fin": 33.2
+    },
+    {
+      "texto": "depende",
+      "inicio": 33.291,
+      "fin": 33.92
+    },
+    {
+      "texto": "de",
+      "inicio": 33.947,
+      "fin": 34.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 34.053,
+      "fin": 34.16
+    },
+    {
+      "texto": "configuración",
+      "inicio": 34.222,
+      "fin": 35.04
+    },
+    {
+      "texto": "regional.",
+      "inicio": 35.12,
+      "fin": 35.84
+    },
+    {
+      "texto": "En",
+      "inicio": 36.133,
+      "fin": 36.72
+    },
+    {
+      "texto": "mi",
+      "inicio": 36.773,
+      "fin": 36.88
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 36.96,
+      "fin": 37.68
+    },
+    {
+      "texto": "los",
+      "inicio": 37.74,
+      "fin": 37.92
+    },
+    {
+      "texto": "miles",
+      "inicio": 37.973,
+      "fin": 38.24
+    },
+    {
+      "texto": "van",
+      "inicio": 38.3,
+      "fin": 38.48
+    },
+    {
+      "texto": "con",
+      "inicio": 38.54,
+      "fin": 38.72
+    },
+    {
+      "texto": "punto",
+      "inicio": 38.84,
+      "fin": 39.44
+    },
+    {
+      "texto": "y",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "los",
+      "inicio": 39.72,
+      "fin": 39.84
+    },
+    {
+      "texto": "decimales",
+      "inicio": 39.88,
+      "fin": 40.4
+    },
+    {
+      "texto": "con",
+      "inicio": 40.44,
+      "fin": 40.56
+    },
+    {
+      "texto": "coma.",
+      "inicio": 40.672,
+      "fin": 41.2
+    },
+    {
+      "texto": "En",
+      "inicio": 41.467,
+      "fin": 42.0
+    },
+    {
+      "texto": "otros,",
+      "inicio": 42.08,
+      "fin": 42.56
+    },
+    {
+      "texto": "es",
+      "inicio": 42.667,
+      "fin": 42.88
+    },
+    {
+      "texto": "al",
+      "inicio": 42.933,
+      "fin": 43.04
+    },
+    {
+      "texto": "revés.",
+      "inicio": 43.1,
+      "fin": 43.76
+    }
+  ]
+}

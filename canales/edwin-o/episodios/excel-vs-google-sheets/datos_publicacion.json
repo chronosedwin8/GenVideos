@@ -1,0 +1,100 @@
+{
+ "titulo": "Excel vs Google Sheets: ¿estás usando la herramienta equivocada?",
+ "titulos_alternativos": [
+  "La misma fórmula da 450 en Excel y 150 en Google Sheets",
+  "17 fórmulas en Excel y en Google Sheets: esto pasó"
+ ],
+ "intro": "Escribí las mismas 17 fórmulas en Excel y en Google Sheets, con los mismos datos. Siete funcionaron igual, cuatro solo existen en Excel, cuatro solo en Sheets, y ORDENAR con -1 dio 450 en Excel y 150 en Sheets, sin ningún error. Te digo cuándo conviene cada programa y qué revisar cuando un archivo pasa de uno a otro.",
+ "aprenderas": [
+  "Las funciones que funcionan igual",
+  "Por qué ORDENAR(…;-1) cambia de resultado",
+  "Lo que solo tiene Excel (AGRUPARPOR, PIVOTARPOR, TOMAR)",
+  "Lo que solo tiene Sheets (QUERY, GOOGLEFINANCE, AI)",
+  "Cuándo usar cada uno"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Lo que funciona en los dos",
+  "08": "La fórmula que cambia de resultado",
+  "09": "Por qué pasa",
+  "10": "Lo que solo tiene Excel",
+  "11": "Lo que solo tiene Sheets",
+  "12": "¿Y la IA en Excel?",
+  "13": "Resultado",
+  "14": "Cuándo Google Sheets",
+  "15": "Cuándo Excel",
+  "16": "Si tu archivo viaja entre los dos",
+  "17": "¿Herramienta equivocada?",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Google Workspace Updates: función AI en Sheets (jun 2025) y límite de 20 millones de celdas (sep 2026)",
+  "Microsoft Support: función COPILOT (requiere licencia con Copilot)",
+  "Pruebas propias en Google Sheets y en Excel para Microsoft 365 (28 nov 2026)"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#GoogleSheets",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "excel vs google sheets",
+  "google sheets o excel",
+  "diferencias excel google sheets",
+  "funcion sort google sheets",
+  "query google sheets",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-05-13 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "La misma fórmula da 450 en Excel y 150 en Google Sheets #shorts",
+   "descripcion": "El tercer argumento de ORDENAR significa cosas distintas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel vs google sheets",
+    "google sheets o excel",
+    "diferencias excel google sheets",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-14 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "4 funciones que solo tiene Google Sheets (y 4 que solo tiene Excel) #shorts",
+   "descripcion": "Si mueves un archivo, esas fórmulas se rompen. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel vs google sheets",
+    "google sheets o excel",
+    "diferencias excel google sheets",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-17 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

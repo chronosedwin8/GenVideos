@@ -1,0 +1,271 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: un libro con veinte mil ventas, con zona, producto y monto. Limpio, pesa quinientos treinta y cinco kilobytes, y control fin me lleva a la última venta. Y el jefe dice: Este archivo antes abría rápido. Ahora cada vez que escribo algo se congela. ¿Qué le hicieron?",
+  "texto_tts": "El escenario: un libro con veinte mil ventas, con zona, producto y monto. Limpio, pesa quinientos treinta y cinco kilobytes, y control fin me lleva a la última venta. Y el jefe dice: {jefe}Este archivo antes abría rápido. Ahora cada vez que escribo algo se congela. ¿Qué le hicieron?{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 20.49,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.12,
+      "fin": 0.72
+    },
+    {
+      "texto": "un",
+      "inicio": 0.987,
+      "fin": 1.52
+    },
+    {
+      "texto": "libro",
+      "inicio": 1.587,
+      "fin": 1.92
+    },
+    {
+      "texto": "con",
+      "inicio": 1.96,
+      "fin": 2.08
+    },
+    {
+      "texto": "veinte",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.46,
+      "fin": 2.64
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 2.731,
+      "fin": 3.76
+    },
+    {
+      "texto": "con",
+      "inicio": 3.8,
+      "fin": 3.92
+    },
+    {
+      "texto": "zona,",
+      "inicio": 4.0,
+      "fin": 4.4
+    },
+    {
+      "texto": "producto",
+      "inicio": 4.471,
+      "fin": 5.04
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "monto.",
+      "inicio": 5.32,
+      "fin": 5.84
+    },
+    {
+      "texto": "Limpio,",
+      "inicio": 6.16,
+      "fin": 6.96
+    },
+    {
+      "texto": "pesa",
+      "inicio": 7.08,
+      "fin": 7.52
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 7.547,
+      "fin": 8.0
+    },
+    {
+      "texto": "treinta",
+      "inicio": 8.06,
+      "fin": 8.4
+    },
+    {
+      "texto": "y",
+      "inicio": 8.48,
+      "fin": 8.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 8.6,
+      "fin": 8.8
+    },
+    {
+      "texto": "kilobytes,",
+      "inicio": 8.86,
+      "fin": 10.0
+    },
+    {
+      "texto": "y",
+      "inicio": 10.04,
+      "fin": 10.08
+    },
+    {
+      "texto": "control",
+      "inicio": 10.14,
+      "fin": 10.56
+    },
+    {
+      "texto": "fin",
+      "inicio": 10.66,
+      "fin": 10.96
+    },
+    {
+      "texto": "me",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "lleva",
+      "inicio": 11.184,
+      "fin": 11.52
+    },
+    {
+      "texto": "a",
+      "inicio": 11.6,
+      "fin": 11.68
+    },
+    {
+      "texto": "la",
+      "inicio": 11.733,
+      "fin": 11.84
+    },
+    {
+      "texto": "última",
+      "inicio": 11.897,
+      "fin": 12.24
+    },
+    {
+      "texto": "venta.",
+      "inicio": 12.307,
+      "fin": 12.72
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.04,
+      "fin": 13.36
+    },
+    {
+      "texto": "el",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "jefe",
+      "inicio": 13.48,
+      "fin": 13.76
+    },
+    {
+      "texto": "dice:",
+      "inicio": 13.84,
+      "fin": 14.4
+    },
+    {
+      "texto": "Este",
+      "inicio": 14.65,
+      "fin": 14.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "archivo",
+      "inicio": 14.95,
+      "fin": 15.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "antes",
+      "inicio": 15.437,
+      "fin": 15.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "abría",
+      "inicio": 15.797,
+      "fin": 16.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "rápido.",
+      "inicio": 16.079,
+      "fin": 16.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 16.73,
+      "fin": 17.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cada",
+      "inicio": 17.274,
+      "fin": 17.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "vez",
+      "inicio": 17.57,
+      "fin": 17.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 17.71,
+      "fin": 17.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "escribo",
+      "inicio": 17.81,
+      "fin": 18.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "algo",
+      "inicio": 18.234,
+      "fin": 18.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "se",
+      "inicio": 18.543,
+      "fin": 18.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "congela.",
+      "inicio": 18.714,
+      "fin": 19.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 19.51,
+      "fin": 19.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "le",
+      "inicio": 19.717,
+      "fin": 19.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "hicieron?",
+      "inicio": 19.81,
+      "fin": 20.49,
+      "voz": "jefe"
+    }
+  ]
+}

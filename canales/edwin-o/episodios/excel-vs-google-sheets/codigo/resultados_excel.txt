@@ -1,0 +1,20 @@
+Excel para Microsoft 365 en español (COM), 28 nov 2026. Mismos datos; fórmulas escritas en inglés con Formula2 (Excel las traduce).
+SUM                              =SUMA(D2:D13) → 2960
+UNIQUE                           =CONTARA(UNICOS(A2:A13)) → 6
+SORT con FALSE (estilo Sheets)   =INDICE(ORDENAR(FILTRAR(A2:D13;B2:B13="Norte");4;FALSO);1;4) → #¡VALOR!
+SORT con -1 (estilo Excel)       =INDICE(ORDENAR(FILTRAR(A2:D13;B2:B13="Norte");4;-1);1;4) → 450
+XLOOKUP                          =BUSCARX("Pedro";A2:A13;D2:D13) → 80
+LET                              =LET(x;5;x*2) → 10
+VSTACK                           =FILAS(APILARV(A2:A4;A5:A7)) → 6
+TAKE                             =INDICE(TOMAR(ORDENAR(D2:D13;1;-1);3);3;1) → 400
+GROUPBY                          =FILAS(AGRUPARPOR(B2:B13;D2:D13;SUMA)) → 4
+PIVOTBY                          =FILAS(PIVOTARPOR(B2:B13;C2:C13;D2:D13;SUMA)) → 5
+TEXTBEFORE                       =TEXTOANTES("Ana María Ruiz";" ") → Ana
+REGEXEXTRACT                     =REGEXEXTRACCION("P-205";"\d+") → 205
+QUERY                            =INDICE(QUERY(A1:D13;"select B, sum(D) group by B";1);2;2) → #¿NOMBRE?
+GOOGLETRANSLATE                  =GOOGLETRANSLATE("hoja de cálculo";"es";"en") → #¿NOMBRE?
+TRANSLATE (Excel)                =TRADUCIR("hoja de cálculo";"es";"en") → #¡OCUPADO!
+GOOGLEFINANCE                    =GOOGLEFINANCE("CURRENCY:USDCOP") → #¿NOMBRE?
+AI                               =AI("Clasifica como alto o bajo: 510") → #¿NOMBRE?
+COPILOT (Excel)                  =COPILOT("Clasifica como alto o bajo";510) → #¿NOMBRE?
+Límite de una hoja de Excel: 1,048,576 filas × 16,384 columnas

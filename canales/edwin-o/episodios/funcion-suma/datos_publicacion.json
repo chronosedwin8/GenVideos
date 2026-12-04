@@ -1,0 +1,88 @@
+{
+ "titulo": "Función SUMA en Excel: 5 ejemplos y 3 errores que dañan tu total",
+ "titulos_alternativos": [
+  "Cómo usar SUMA en Excel (Autosuma, rangos y varias hojas)",
+  "Suma 12 hojas con UNA fórmula en Excel"
+ ],
+ "intro": "La función SUMA es la más usada de Excel, y aun así tiene trucos que casi nadie conoce. Te enseño a usarla con 5 ejemplos reales: gastos de la semana, Autosuma con Alt + =, rangos separados, suma de varias hojas a la vez (suma 3D) y el porcentaje de cada gasto, además de los 3 errores que hacen que tu total salga mal sin que te des cuenta.",
+ "aprenderas": [
+  "Sintaxis de SUMA y el separador ; o ,",
+  "Autosuma con Alt + =",
+  "Sumar rangos separados",
+  "Sumar varias hojas: =SUMA(Enero:Marzo!B2)",
+  "Porcentaje de cada valor con $ (F4)",
+  "3 errores: números como texto, celdas con error y filas nuevas"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "El total que se corrige solo",
+  "02": "Bienvenida",
+  "03": "El Mundial de los goles",
+  "04": "Qué es SUMA",
+  "05": "La sintaxis",
+  "06": "Ejemplo 1: los gastos de la semana",
+  "07": "Ejemplo 2: Autosuma en un segundo",
+  "08": "Ejemplo 3: rangos separados",
+  "09": "Ejemplo 4: sumar varias hojas a la vez",
+  "10": "Ejemplo 5: el porcentaje de cada gasto",
+  "11": "El aporte de Edwin",
+  "12": "Tres errores que dañan tu total",
+  "13": "El truco: conviértelo en tabla",
+  "14": "Tu reto",
+  "15": "Resumen",
+  "16": "Más en el canal y en la tienda",
+  "17": "Despedida y próximo video"
+ },
+ "fuentes": [
+  "Crónica y Récord (México), 20 jul 2026: el Mundial 2026 cerró con 308 goles en 104 partidos (Catar 2022: 172)",
+  "Microsoft Support: función SUMA"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FuncionesDeExcel",
+  "#SUMA"
+ ],
+ "tags": [
+  "función suma excel",
+  "suma en excel",
+  "autosuma excel",
+  "sumar varias hojas excel",
+  "suma 3d excel",
+  "alt + = excel",
+  "funciones de excel",
+  "fórmulas de excel",
+  "excel desde cero",
+  "excel para principiantes",
+  "trucos de excel",
+  "excel en español",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Funciones esenciales de Excel",
+ "programar": "2027-01-26 07:00",
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "¿Sigues escribiendo SUMA? Usa Alt + = #shorts",
+   "descripcion": "El atajo de Autosuma: Alt + = escribe la fórmula por ti. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "suma excel"
+   ],
+   "programar": "2027-01-27 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Suma 12 hojas con UNA fórmula en Excel #shorts",
+   "descripcion": "Suma 3D: =SUMA(Enero:Diciembre!B2). Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "suma excel"
+   ],
+   "programar": "2027-01-30 12:00"
+  }
+ ],
+ "enlaces": [
+  "📺 Con pantallas reales de Excel: Nivel básico - Video 7-Función SUMA en Excel 2016 → https://youtu.be/CmDJRL-6eqA",
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

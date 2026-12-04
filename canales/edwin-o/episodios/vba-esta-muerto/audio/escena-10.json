@@ -1,0 +1,350 @@
+{
+  "num": "10",
+  "titulo": "Prueba 3: la macro de ChatGPT",
+  "texto": "Prueba tres. Le pedí a ChatGPT, en su plan gratuito, la macro del jefe: una hoja de resumen con zonas en las filas, productos en las columnas, totales y formato de miles. En segundos me entregó ciento cincuenta y cinco líneas. Y la revisé antes de ejecutarla: usa matrices en memoria y diccionarios, que es la forma rápida. Mejor escrita que muchas macros que he visto en empresas.",
+  "texto_tts": "Prueba tres. Le pedí a ChatGPT, en su plan gratuito, la macro del jefe: una hoja de resumen con zonas en las filas, productos en las columnas, totales y formato de miles. En segundos me entregó ciento cincuenta y cinco líneas. Y la revisé antes de ejecutarla: usa matrices en memoria y diccionarios, que es la forma rápida. Mejor escrita que muchas macros que he visto en empresas.",
+  "modelo": "eleven_v3",
+  "duracion": 28.88,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres.",
+      "inicio": 0.352,
+      "fin": 0.88
+    },
+    {
+      "texto": "Le",
+      "inicio": 1.173,
+      "fin": 1.76
+    },
+    {
+      "texto": "pedí",
+      "inicio": 1.8,
+      "fin": 2.08
+    },
+    {
+      "texto": "a",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "texto": "ChatGPT,",
+      "inicio": 2.224,
+      "fin": 3.2
+    },
+    {
+      "texto": "en",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "su",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "plan",
+      "inicio": 3.488,
+      "fin": 3.68
+    },
+    {
+      "texto": "gratuito,",
+      "inicio": 3.76,
+      "fin": 4.72
+    },
+    {
+      "texto": "la",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "macro",
+      "inicio": 4.867,
+      "fin": 5.2
+    },
+    {
+      "texto": "del",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "jefe:",
+      "inicio": 5.44,
+      "fin": 6.64
+    },
+    {
+      "texto": "una",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "hoja",
+      "inicio": 6.88,
+      "fin": 7.12
+    },
+    {
+      "texto": "de",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "resumen",
+      "inicio": 7.34,
+      "fin": 7.84
+    },
+    {
+      "texto": "con",
+      "inicio": 7.92,
+      "fin": 8.16
+    },
+    {
+      "texto": "zonas",
+      "inicio": 8.24,
+      "fin": 8.56
+    },
+    {
+      "texto": "en",
+      "inicio": 8.613,
+      "fin": 8.72
+    },
+    {
+      "texto": "las",
+      "inicio": 8.76,
+      "fin": 8.88
+    },
+    {
+      "texto": "filas,",
+      "inicio": 8.94,
+      "fin": 9.76
+    },
+    {
+      "texto": "productos",
+      "inicio": 9.8,
+      "fin": 10.16
+    },
+    {
+      "texto": "en",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "las",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "columnas,",
+      "inicio": 10.457,
+      "fin": 11.12
+    },
+    {
+      "texto": "totales",
+      "inicio": 11.22,
+      "fin": 11.92
+    },
+    {
+      "texto": "y",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "formato",
+      "inicio": 12.23,
+      "fin": 12.72
+    },
+    {
+      "texto": "de",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "miles.",
+      "inicio": 12.893,
+      "fin": 13.68
+    },
+    {
+      "texto": "En",
+      "inicio": 13.867,
+      "fin": 14.24
+    },
+    {
+      "texto": "segundos",
+      "inicio": 14.329,
+      "fin": 15.04
+    },
+    {
+      "texto": "me",
+      "inicio": 15.12,
+      "fin": 15.28
+    },
+    {
+      "texto": "entregó",
+      "inicio": 15.326,
+      "fin": 15.68
+    },
+    {
+      "texto": "ciento",
+      "inicio": 15.76,
+      "fin": 16.0
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 16.08,
+      "fin": 16.56
+    },
+    {
+      "texto": "y",
+      "inicio": 16.6,
+      "fin": 16.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 16.693,
+      "fin": 16.96
+    },
+    {
+      "texto": "líneas.",
+      "inicio": 17.04,
+      "fin": 17.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.08,
+      "fin": 18.24
+    },
+    {
+      "texto": "la",
+      "inicio": 18.267,
+      "fin": 18.32
+    },
+    {
+      "texto": "revisé",
+      "inicio": 18.4,
+      "fin": 18.96
+    },
+    {
+      "texto": "antes",
+      "inicio": 19.027,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.387,
+      "fin": 19.44
+    },
+    {
+      "texto": "ejecutarla:",
+      "inicio": 19.504,
+      "fin": 20.88
+    },
+    {
+      "texto": "usa",
+      "inicio": 20.94,
+      "fin": 21.12
+    },
+    {
+      "texto": "matrices",
+      "inicio": 21.182,
+      "fin": 21.68
+    },
+    {
+      "texto": "en",
+      "inicio": 21.707,
+      "fin": 21.76
+    },
+    {
+      "texto": "memoria",
+      "inicio": 21.84,
+      "fin": 22.4
+    },
+    {
+      "texto": "y",
+      "inicio": 22.52,
+      "fin": 22.64
+    },
+    {
+      "texto": "diccionarios,",
+      "inicio": 22.7,
+      "fin": 23.6
+    },
+    {
+      "texto": "que",
+      "inicio": 23.62,
+      "fin": 23.68
+    },
+    {
+      "texto": "es",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "la",
+      "inicio": 23.787,
+      "fin": 23.84
+    },
+    {
+      "texto": "forma",
+      "inicio": 23.907,
+      "fin": 24.24
+    },
+    {
+      "texto": "rápida.",
+      "inicio": 24.3,
+      "fin": 25.04
+    },
+    {
+      "texto": "Mejor",
+      "inicio": 25.18,
+      "fin": 25.68
+    },
+    {
+      "texto": "escrita",
+      "inicio": 25.749,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.4,
+      "fin": 26.64
+    },
+    {
+      "texto": "muchas",
+      "inicio": 26.697,
+      "fin": 27.04
+    },
+    {
+      "texto": "macros",
+      "inicio": 27.097,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "he",
+      "inicio": 27.547,
+      "fin": 27.6
+    },
+    {
+      "texto": "visto",
+      "inicio": 27.64,
+      "fin": 27.84
+    },
+    {
+      "texto": "en",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "empresas.",
+      "inicio": 28.0,
+      "fin": 28.88
+    }
+  ]
+}

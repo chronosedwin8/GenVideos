@@ -1,0 +1,420 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: promedio de ventas por día",
+  "texto": "Cuarto ejemplo, uno de negocio. Tengo las ventas de una semana, y el jueves la tienda estuvo cerrada. Si escribo cero ese día, el promedio diario baja, porque ese cero cuenta como un día de venta. Si la pregunta es cuánto vendo en un día abierto, mejor dejo el jueves vacío. Con el cero, el promedio da trescientos tres. Sin el cero, trescientos sesenta y cuatro. Mismo dato, dos preguntas distintas. Por eso, antes de calcular un promedio, pregúntate qué quieres medir.",
+  "texto_tts": "Cuarto ejemplo, uno de negocio. Tengo las ventas de una semana, y el jueves la tienda estuvo cerrada. Si escribo cero ese día, el promedio diario baja, porque ese cero cuenta como un día de venta. Si la pregunta es cuánto vendo en un día abierto, mejor dejo el jueves vacío. Con el cero, el promedio da trescientos tres. Sin el cero, trescientos sesenta y cuatro. Mismo dato, dos preguntas distintas. Por eso, antes de calcular un promedio, pregúntate qué quieres medir.",
+  "modelo": "eleven_v3",
+  "duracion": 40.8,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.51,
+      "fin": 0.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 0.94,
+      "fin": 1.12
+    },
+    {
+      "texto": "de",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "negocio.",
+      "inicio": 1.28,
+      "fin": 1.92
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 2.52,
+      "fin": 3.28
+    },
+    {
+      "texto": "las",
+      "inicio": 3.32,
+      "fin": 3.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 3.497,
+      "fin": 3.84
+    },
+    {
+      "texto": "de",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "una",
+      "inicio": 3.96,
+      "fin": 4.08
+    },
+    {
+      "texto": "semana,",
+      "inicio": 4.16,
+      "fin": 5.4
+    },
+    {
+      "texto": "y",
+      "inicio": 5.78,
+      "fin": 6.16
+    },
+    {
+      "texto": "el",
+      "inicio": 6.187,
+      "fin": 6.24
+    },
+    {
+      "texto": "jueves",
+      "inicio": 6.32,
+      "fin": 6.88
+    },
+    {
+      "texto": "la",
+      "inicio": 6.987,
+      "fin": 7.2
+    },
+    {
+      "texto": "tienda",
+      "inicio": 7.253,
+      "fin": 7.52
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 7.56,
+      "fin": 7.84
+    },
+    {
+      "texto": "cerrada.",
+      "inicio": 7.888,
+      "fin": 8.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 8.933,
+      "fin": 10.0
+    },
+    {
+      "texto": "escribo",
+      "inicio": 10.053,
+      "fin": 10.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 10.68,
+      "fin": 11.2
+    },
+    {
+      "texto": "ese",
+      "inicio": 11.3,
+      "fin": 11.6
+    },
+    {
+      "texto": "día,",
+      "inicio": 11.7,
+      "fin": 12.48
+    },
+    {
+      "texto": "el",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "promedio",
+      "inicio": 12.704,
+      "fin": 13.2
+    },
+    {
+      "texto": "diario",
+      "inicio": 13.28,
+      "fin": 13.84
+    },
+    {
+      "texto": "baja,",
+      "inicio": 13.968,
+      "fin": 15.2
+    },
+    {
+      "texto": "porque",
+      "inicio": 15.246,
+      "fin": 15.52
+    },
+    {
+      "texto": "ese",
+      "inicio": 15.58,
+      "fin": 15.76
+    },
+    {
+      "texto": "cero",
+      "inicio": 15.8,
+      "fin": 16.08
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 16.149,
+      "fin": 16.56
+    },
+    {
+      "texto": "como",
+      "inicio": 16.608,
+      "fin": 16.8
+    },
+    {
+      "texto": "un",
+      "inicio": 16.827,
+      "fin": 16.88
+    },
+    {
+      "texto": "día",
+      "inicio": 16.96,
+      "fin": 17.2
+    },
+    {
+      "texto": "de",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "venta.",
+      "inicio": 17.36,
+      "fin": 17.761
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.107,
+      "fin": 18.8
+    },
+    {
+      "texto": "la",
+      "inicio": 18.853,
+      "fin": 18.96
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 19.013,
+      "fin": 19.44
+    },
+    {
+      "texto": "es",
+      "inicio": 19.52,
+      "fin": 19.68
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 19.84,
+      "fin": 20.48
+    },
+    {
+      "texto": "vendo",
+      "inicio": 20.52,
+      "fin": 20.96
+    },
+    {
+      "texto": "en",
+      "inicio": 21.093,
+      "fin": 21.36
+    },
+    {
+      "texto": "un",
+      "inicio": 21.387,
+      "fin": 21.44
+    },
+    {
+      "texto": "día",
+      "inicio": 21.5,
+      "fin": 21.68
+    },
+    {
+      "texto": "abierto,",
+      "inicio": 21.74,
+      "fin": 22.96
+    },
+    {
+      "texto": "mejor",
+      "inicio": 23.027,
+      "fin": 23.36
+    },
+    {
+      "texto": "dejo",
+      "inicio": 23.413,
+      "fin": 23.6
+    },
+    {
+      "texto": "el",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "jueves",
+      "inicio": 23.72,
+      "fin": 24.0
+    },
+    {
+      "texto": "vacío.",
+      "inicio": 24.06,
+      "fin": 24.56
+    },
+    {
+      "texto": "Con",
+      "inicio": 24.86,
+      "fin": 25.76
+    },
+    {
+      "texto": "el",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "cero,",
+      "inicio": 25.92,
+      "fin": 26.48
+    },
+    {
+      "texto": "el",
+      "inicio": 26.507,
+      "fin": 26.56
+    },
+    {
+      "texto": "promedio",
+      "inicio": 26.624,
+      "fin": 27.12
+    },
+    {
+      "texto": "da",
+      "inicio": 27.2,
+      "fin": 27.36
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 27.456,
+      "fin": 28.16
+    },
+    {
+      "texto": "tres.",
+      "inicio": 28.224,
+      "fin": 28.64
+    },
+    {
+      "texto": "Sin",
+      "inicio": 28.9,
+      "fin": 29.68
+    },
+    {
+      "texto": "el",
+      "inicio": 29.707,
+      "fin": 29.76
+    },
+    {
+      "texto": "cero,",
+      "inicio": 29.84,
+      "fin": 30.24
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 30.336,
+      "fin": 31.04
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 31.08,
+      "fin": 31.44
+    },
+    {
+      "texto": "y",
+      "inicio": 31.52,
+      "fin": 31.6
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 31.646,
+      "fin": 32.0
+    },
+    {
+      "texto": "Mismo",
+      "inicio": 32.44,
+      "fin": 33.12
+    },
+    {
+      "texto": "dato,",
+      "inicio": 33.2,
+      "fin": 33.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.74,
+      "fin": 34.16
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 34.208,
+      "fin": 34.64
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 34.71,
+      "fin": 35.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 35.74,
+      "fin": 36.4
+    },
+    {
+      "texto": "eso,",
+      "inicio": 36.48,
+      "fin": 36.96
+    },
+    {
+      "texto": "antes",
+      "inicio": 37.027,
+      "fin": 37.36
+    },
+    {
+      "texto": "de",
+      "inicio": 37.387,
+      "fin": 37.44
+    },
+    {
+      "texto": "calcular",
+      "inicio": 37.493,
+      "fin": 37.92
+    },
+    {
+      "texto": "un",
+      "inicio": 37.947,
+      "fin": 38.0
+    },
+    {
+      "texto": "promedio,",
+      "inicio": 38.048,
+      "fin": 38.88
+    },
+    {
+      "texto": "pregúntate",
+      "inicio": 38.912,
+      "fin": 39.6
+    },
+    {
+      "texto": "qué",
+      "inicio": 39.7,
+      "fin": 40.0
+    },
+    {
+      "texto": "quieres",
+      "inicio": 40.04,
+      "fin": 40.32
+    },
+    {
+      "texto": "medir.",
+      "inicio": 40.38,
+      "fin": 40.8
+    }
+  ]
+}

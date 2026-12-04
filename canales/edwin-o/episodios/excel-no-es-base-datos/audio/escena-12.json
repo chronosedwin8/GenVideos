@@ -1,0 +1,310 @@
+{
+  "num": "12",
+  "titulo": "Resultado",
+  "texto": "El resultado. Tiempo: Excel tardó más de tres minutos en abrir el archivo; SQLite, seis segundos en cargarlo. Precisión: Excel dejó por fuera cincuenta y un mil ventas, y el formato antiguo perdió más de cuatro mil. Errores: la base de datos rechazó un duplicado que Excel habría aceptado. Calidad: para este volumen, Excel ya no era la herramienta correcta.",
+  "texto_tts": "El resultado. Tiempo: Excel tardó más de tres minutos en abrir el archivo; SQLite, seis segundos en cargarlo. Precisión: Excel dejó por fuera cincuenta y un mil ventas, y el formato antiguo perdió más de cuatro mil. Errores: la base de datos rechazó un duplicado que Excel habría aceptado. Calidad: para este volumen, Excel ya no era la herramienta correcta.",
+  "modelo": "eleven_v3",
+  "duracion": 35.52,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "resultado.",
+      "inicio": 0.152,
+      "fin": 0.88
+    },
+    {
+      "texto": "Tiempo:",
+      "inicio": 1.2,
+      "fin": 2.32
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.467,
+      "fin": 3.2
+    },
+    {
+      "texto": "tardó",
+      "inicio": 3.264,
+      "fin": 3.6
+    },
+    {
+      "texto": "más",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.984,
+      "fin": 4.24
+    },
+    {
+      "texto": "minutos",
+      "inicio": 4.34,
+      "fin": 5.04
+    },
+    {
+      "texto": "en",
+      "inicio": 5.12,
+      "fin": 5.28
+    },
+    {
+      "texto": "abrir",
+      "inicio": 5.347,
+      "fin": 5.68
+    },
+    {
+      "texto": "el",
+      "inicio": 5.76,
+      "fin": 5.92
+    },
+    {
+      "texto": "archivo;",
+      "inicio": 5.99,
+      "fin": 7.2
+    },
+    {
+      "texto": "SQLite,",
+      "inicio": 7.303,
+      "fin": 8.08
+    },
+    {
+      "texto": "seis",
+      "inicio": 8.224,
+      "fin": 8.8
+    },
+    {
+      "texto": "segundos",
+      "inicio": 8.88,
+      "fin": 9.52
+    },
+    {
+      "texto": "en",
+      "inicio": 9.627,
+      "fin": 9.84
+    },
+    {
+      "texto": "cargarlo.",
+      "inicio": 9.909,
+      "fin": 11.24
+    },
+    {
+      "texto": "Precisión:",
+      "inicio": 11.392,
+      "fin": 12.56
+    },
+    {
+      "texto": "Excel",
+      "inicio": 12.76,
+      "fin": 13.76
+    },
+    {
+      "texto": "dejó",
+      "inicio": 13.82,
+      "fin": 14.08
+    },
+    {
+      "texto": "por",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "fuera",
+      "inicio": 14.307,
+      "fin": 14.64
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 14.8,
+      "fin": 15.36
+    },
+    {
+      "texto": "y",
+      "inicio": 15.44,
+      "fin": 15.52
+    },
+    {
+      "texto": "un",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.68,
+      "fin": 15.92
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 16.023,
+      "fin": 16.72
+    },
+    {
+      "texto": "y",
+      "inicio": 17.04,
+      "fin": 17.36
+    },
+    {
+      "texto": "el",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "formato",
+      "inicio": 17.51,
+      "fin": 18.0
+    },
+    {
+      "texto": "antiguo",
+      "inicio": 18.067,
+      "fin": 18.56
+    },
+    {
+      "texto": "perdió",
+      "inicio": 18.64,
+      "fin": 19.04
+    },
+    {
+      "texto": "más",
+      "inicio": 19.12,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 19.566,
+      "fin": 19.84
+    },
+    {
+      "texto": "mil.",
+      "inicio": 19.92,
+      "fin": 20.24
+    },
+    {
+      "texto": "Errores:",
+      "inicio": 20.747,
+      "fin": 22.32
+    },
+    {
+      "texto": "la",
+      "inicio": 22.587,
+      "fin": 23.12
+    },
+    {
+      "texto": "base",
+      "inicio": 23.184,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.493,
+      "fin": 23.6
+    },
+    {
+      "texto": "datos",
+      "inicio": 23.68,
+      "fin": 24.08
+    },
+    {
+      "texto": "rechazó",
+      "inicio": 24.213,
+      "fin": 24.8
+    },
+    {
+      "texto": "un",
+      "inicio": 24.907,
+      "fin": 25.12
+    },
+    {
+      "texto": "duplicado",
+      "inicio": 25.177,
+      "fin": 25.84
+    },
+    {
+      "texto": "que",
+      "inicio": 25.94,
+      "fin": 26.24
+    },
+    {
+      "texto": "Excel",
+      "inicio": 26.32,
+      "fin": 26.72
+    },
+    {
+      "texto": "habría",
+      "inicio": 26.8,
+      "fin": 27.36
+    },
+    {
+      "texto": "aceptado.",
+      "inicio": 27.453,
+      "fin": 28.24
+    },
+    {
+      "texto": "Calidad:",
+      "inicio": 28.64,
+      "fin": 30.32
+    },
+    {
+      "texto": "para",
+      "inicio": 30.512,
+      "fin": 31.28
+    },
+    {
+      "texto": "este",
+      "inicio": 31.328,
+      "fin": 31.52
+    },
+    {
+      "texto": "volumen,",
+      "inicio": 31.587,
+      "fin": 32.48
+    },
+    {
+      "texto": "Excel",
+      "inicio": 32.56,
+      "fin": 32.96
+    },
+    {
+      "texto": "ya",
+      "inicio": 33.093,
+      "fin": 33.36
+    },
+    {
+      "texto": "no",
+      "inicio": 33.413,
+      "fin": 33.52
+    },
+    {
+      "texto": "era",
+      "inicio": 33.6,
+      "fin": 33.84
+    },
+    {
+      "texto": "la",
+      "inicio": 33.92,
+      "fin": 34.08
+    },
+    {
+      "texto": "herramienta",
+      "inicio": 34.131,
+      "fin": 34.72
+    },
+    {
+      "texto": "correcta.",
+      "inicio": 34.8,
+      "fin": 35.52
+    }
+  ]
+}

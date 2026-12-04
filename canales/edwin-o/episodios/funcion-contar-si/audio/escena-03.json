@@ -1,0 +1,400 @@
+{
+  "num": "03",
+  "titulo": "El caso: las casillas de verificación llegaron a las celdas",
+  "texto": "Un caso reciente. Durante años, para poner una casilla de verificación en Excel había que activar herramientas de programador y dibujar controles uno por uno. En dos mil veinticuatro, Microsoft llevó las casillas directamente a las celdas en Excel trescientos sesenta y cinco: seleccionas el rango, vas a Insertar, y eliges Casilla. Por dentro, una casilla marcada vale verdadero, y una sin marcar vale falso. Y eso significa que se pueden contar con una fórmula. La de hoy.",
+  "texto_tts": "Un caso reciente. Durante años, para poner una casilla de verificación en Excel había que activar herramientas de programador y dibujar controles uno por uno. En dos mil veinticuatro, Microsoft llevó las casillas directamente a las celdas en Excel trescientos sesenta y cinco: seleccionas el rango, vas a Insertar, y eliges Casilla. Por dentro, una casilla marcada vale verdadero, y una sin marcar vale falso. Y eso significa que se pueden contar con una fórmula. La de hoy.",
+  "modelo": "eleven_v3",
+  "duracion": 36.72,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "caso",
+      "inicio": 0.144,
+      "fin": 0.4
+    },
+    {
+      "texto": "reciente.",
+      "inicio": 0.46,
+      "fin": 1.2
+    },
+    {
+      "texto": "Durante",
+      "inicio": 1.42,
+      "fin": 2.48
+    },
+    {
+      "texto": "años,",
+      "inicio": 2.56,
+      "fin": 3.04
+    },
+    {
+      "texto": "para",
+      "inicio": 3.072,
+      "fin": 3.2
+    },
+    {
+      "texto": "poner",
+      "inicio": 3.267,
+      "fin": 3.6
+    },
+    {
+      "texto": "una",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "casilla",
+      "inicio": 3.82,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "verificación",
+      "inicio": 4.44,
+      "fin": 5.12
+    },
+    {
+      "texto": "en",
+      "inicio": 5.173,
+      "fin": 5.28
+    },
+    {
+      "texto": "Excel",
+      "inicio": 5.387,
+      "fin": 5.92
+    },
+    {
+      "texto": "había",
+      "inicio": 6.04,
+      "fin": 6.64
+    },
+    {
+      "texto": "que",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "activar",
+      "inicio": 6.867,
+      "fin": 7.28
+    },
+    {
+      "texto": "herramientas",
+      "inicio": 7.331,
+      "fin": 7.92
+    },
+    {
+      "texto": "de",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "programador",
+      "inicio": 8.06,
+      "fin": 8.96
+    },
+    {
+      "texto": "y",
+      "inicio": 9.2,
+      "fin": 9.44
+    },
+    {
+      "texto": "dibujar",
+      "inicio": 9.5,
+      "fin": 9.92
+    },
+    {
+      "texto": "controles",
+      "inicio": 10.0,
+      "fin": 10.72
+    },
+    {
+      "texto": "uno",
+      "inicio": 10.84,
+      "fin": 11.2
+    },
+    {
+      "texto": "por",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "uno.",
+      "inicio": 11.5,
+      "fin": 11.76
+    },
+    {
+      "texto": "En",
+      "inicio": 12.133,
+      "fin": 12.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.9,
+      "fin": 12.96
+    },
+    {
+      "texto": "mil",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "veinticuatro,",
+      "inicio": 13.253,
+      "fin": 14.48
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 14.536,
+      "fin": 15.04
+    },
+    {
+      "texto": "llevó",
+      "inicio": 15.104,
+      "fin": 15.36
+    },
+    {
+      "texto": "las",
+      "inicio": 15.4,
+      "fin": 15.52
+    },
+    {
+      "texto": "casillas",
+      "inicio": 15.6,
+      "fin": 16.08
+    },
+    {
+      "texto": "directamente",
+      "inicio": 16.149,
+      "fin": 16.96
+    },
+    {
+      "texto": "a",
+      "inicio": 17.0,
+      "fin": 17.04
+    },
+    {
+      "texto": "las",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "celdas",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "en",
+      "inicio": 17.84,
+      "fin": 18.0
+    },
+    {
+      "texto": "Excel",
+      "inicio": 18.067,
+      "fin": 18.4
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 18.448,
+      "fin": 18.96
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 19.0,
+      "fin": 19.28
+    },
+    {
+      "texto": "y",
+      "inicio": 19.36,
+      "fin": 19.44
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 19.493,
+      "fin": 19.761
+    },
+    {
+      "texto": "seleccionas",
+      "inicio": 19.904,
+      "fin": 21.28
+    },
+    {
+      "texto": "el",
+      "inicio": 21.333,
+      "fin": 21.44
+    },
+    {
+      "texto": "rango,",
+      "inicio": 21.48,
+      "fin": 22.4
+    },
+    {
+      "texto": "vas",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "a",
+      "inicio": 22.6,
+      "fin": 22.64
+    },
+    {
+      "texto": "Insertar,",
+      "inicio": 22.709,
+      "fin": 23.68
+    },
+    {
+      "texto": "y",
+      "inicio": 23.72,
+      "fin": 23.76
+    },
+    {
+      "texto": "eliges",
+      "inicio": 23.808,
+      "fin": 24.16
+    },
+    {
+      "texto": "Casilla.",
+      "inicio": 24.22,
+      "fin": 24.8
+    },
+    {
+      "texto": "Por",
+      "inicio": 25.04,
+      "fin": 25.76
+    },
+    {
+      "texto": "dentro,",
+      "inicio": 25.84,
+      "fin": 26.56
+    },
+    {
+      "texto": "una",
+      "inicio": 26.6,
+      "fin": 26.72
+    },
+    {
+      "texto": "casilla",
+      "inicio": 26.78,
+      "fin": 27.2
+    },
+    {
+      "texto": "marcada",
+      "inicio": 27.28,
+      "fin": 27.84
+    },
+    {
+      "texto": "vale",
+      "inicio": 27.92,
+      "fin": 28.24
+    },
+    {
+      "texto": "verdadero,",
+      "inicio": 28.304,
+      "fin": 29.44
+    },
+    {
+      "texto": "y",
+      "inicio": 29.52,
+      "fin": 29.6
+    },
+    {
+      "texto": "una",
+      "inicio": 29.66,
+      "fin": 29.84
+    },
+    {
+      "texto": "sin",
+      "inicio": 29.9,
+      "fin": 30.08
+    },
+    {
+      "texto": "marcar",
+      "inicio": 30.16,
+      "fin": 30.56
+    },
+    {
+      "texto": "vale",
+      "inicio": 30.656,
+      "fin": 31.04
+    },
+    {
+      "texto": "falso.",
+      "inicio": 31.08,
+      "fin": 31.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.96,
+      "fin": 32.32
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.36,
+      "fin": 32.48
+    },
+    {
+      "texto": "significa",
+      "inicio": 32.544,
+      "fin": 33.12
+    },
+    {
+      "texto": "que",
+      "inicio": 33.16,
+      "fin": 33.28
+    },
+    {
+      "texto": "se",
+      "inicio": 33.333,
+      "fin": 33.44
+    },
+    {
+      "texto": "pueden",
+      "inicio": 33.497,
+      "fin": 33.84
+    },
+    {
+      "texto": "contar",
+      "inicio": 33.909,
+      "fin": 34.32
+    },
+    {
+      "texto": "con",
+      "inicio": 34.38,
+      "fin": 34.56
+    },
+    {
+      "texto": "una",
+      "inicio": 34.6,
+      "fin": 34.72
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 34.8,
+      "fin": 35.44
+    },
+    {
+      "texto": "La",
+      "inicio": 35.68,
+      "fin": 36.16
+    },
+    {
+      "texto": "de",
+      "inicio": 36.213,
+      "fin": 36.32
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 36.38,
+      "fin": 36.72
+    }
+  ]
+}

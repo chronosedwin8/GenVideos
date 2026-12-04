@@ -1,0 +1,315 @@
+{
+  "num": "05",
+  "titulo": "La sintaxis",
+  "texto": "Tiene tres partes. Primero, el rango donde Excel revisa la condición, por ejemplo, la columna de vendedores. Segundo, el criterio: qué estás buscando, como Juan. Y tercero, el rango que se suma: la columna de montos. Este tercer argumento es opcional. Si no lo pones, Excel suma el mismo rango donde revisó la condición. Ya vas a ver cuándo sirve eso.",
+  "texto_tts": "Tiene tres partes. Primero, el rango donde Excel revisa la condición, por ejemplo, la columna de vendedores. Segundo, el criterio: qué estás buscando, como Juan. Y tercero, el rango que se suma: la columna de montos. Este tercer argumento es opcional. Si no lo pones, Excel suma el mismo rango donde revisó la condición. Ya vas a ver cuándo sirve eso.",
+  "modelo": "eleven_v3",
+  "duracion": 27.04,
+  "palabras": [
+    {
+      "texto": "Tiene",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.4,
+      "fin": 0.72
+    },
+    {
+      "texto": "partes.",
+      "inicio": 0.823,
+      "fin": 1.84
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 1.92,
+      "fin": 2.64
+    },
+    {
+      "texto": "el",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "rango",
+      "inicio": 2.88,
+      "fin": 3.36
+    },
+    {
+      "texto": "donde",
+      "inicio": 3.427,
+      "fin": 3.76
+    },
+    {
+      "texto": "Excel",
+      "inicio": 3.827,
+      "fin": 4.16
+    },
+    {
+      "texto": "revisa",
+      "inicio": 4.227,
+      "fin": 4.64
+    },
+    {
+      "texto": "la",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "condición,",
+      "inicio": 4.784,
+      "fin": 5.44
+    },
+    {
+      "texto": "por",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 5.64,
+      "fin": 6.0
+    },
+    {
+      "texto": "la",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "columna",
+      "inicio": 6.13,
+      "fin": 6.48
+    },
+    {
+      "texto": "de",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "vendedores.",
+      "inicio": 6.68,
+      "fin": 7.6
+    },
+    {
+      "texto": "Segundo,",
+      "inicio": 7.86,
+      "fin": 9.12
+    },
+    {
+      "texto": "el",
+      "inicio": 9.173,
+      "fin": 9.28
+    },
+    {
+      "texto": "criterio:",
+      "inicio": 9.36,
+      "fin": 10.0
+    },
+    {
+      "texto": "qué",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "estás",
+      "inicio": 10.28,
+      "fin": 10.56
+    },
+    {
+      "texto": "buscando,",
+      "inicio": 10.608,
+      "fin": 11.28
+    },
+    {
+      "texto": "como",
+      "inicio": 11.328,
+      "fin": 11.52
+    },
+    {
+      "texto": "Juan.",
+      "inicio": 11.584,
+      "fin": 11.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.32,
+      "fin": 12.72
+    },
+    {
+      "texto": "tercero,",
+      "inicio": 12.8,
+      "fin": 13.44
+    },
+    {
+      "texto": "el",
+      "inicio": 13.52,
+      "fin": 13.68
+    },
+    {
+      "texto": "rango",
+      "inicio": 13.76,
+      "fin": 14.08
+    },
+    {
+      "texto": "que",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "se",
+      "inicio": 14.293,
+      "fin": 14.4
+    },
+    {
+      "texto": "suma:",
+      "inicio": 14.48,
+      "fin": 15.04
+    },
+    {
+      "texto": "la",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "columna",
+      "inicio": 15.18,
+      "fin": 15.6
+    },
+    {
+      "texto": "de",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "montos.",
+      "inicio": 15.776,
+      "fin": 16.48
+    },
+    {
+      "texto": "Este",
+      "inicio": 16.704,
+      "fin": 17.6
+    },
+    {
+      "texto": "tercer",
+      "inicio": 17.657,
+      "fin": 18.0
+    },
+    {
+      "texto": "argumento",
+      "inicio": 18.071,
+      "fin": 18.72
+    },
+    {
+      "texto": "es",
+      "inicio": 18.8,
+      "fin": 18.96
+    },
+    {
+      "texto": "opcional.",
+      "inicio": 19.04,
+      "fin": 19.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 19.947,
+      "fin": 20.32
+    },
+    {
+      "texto": "no",
+      "inicio": 20.4,
+      "fin": 20.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.613,
+      "fin": 20.72
+    },
+    {
+      "texto": "pones,",
+      "inicio": 20.76,
+      "fin": 21.36
+    },
+    {
+      "texto": "Excel",
+      "inicio": 21.44,
+      "fin": 21.84
+    },
+    {
+      "texto": "suma",
+      "inicio": 21.904,
+      "fin": 22.16
+    },
+    {
+      "texto": "el",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "mismo",
+      "inicio": 22.32,
+      "fin": 22.72
+    },
+    {
+      "texto": "rango",
+      "inicio": 22.76,
+      "fin": 23.12
+    },
+    {
+      "texto": "donde",
+      "inicio": 23.173,
+      "fin": 23.44
+    },
+    {
+      "texto": "revisó",
+      "inicio": 23.493,
+      "fin": 23.84
+    },
+    {
+      "texto": "la",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "condición.",
+      "inicio": 23.984,
+      "fin": 24.64
+    },
+    {
+      "texto": "Ya",
+      "inicio": 24.853,
+      "fin": 25.28
+    },
+    {
+      "texto": "vas",
+      "inicio": 25.32,
+      "fin": 25.44
+    },
+    {
+      "texto": "a",
+      "inicio": 25.48,
+      "fin": 25.52
+    },
+    {
+      "texto": "ver",
+      "inicio": 25.58,
+      "fin": 25.76
+    },
+    {
+      "texto": "cuándo",
+      "inicio": 25.867,
+      "fin": 26.32
+    },
+    {
+      "texto": "sirve",
+      "inicio": 26.38,
+      "fin": 26.64
+    },
+    {
+      "texto": "eso.",
+      "inicio": 26.72,
+      "fin": 27.04
+    }
+  ]
+}

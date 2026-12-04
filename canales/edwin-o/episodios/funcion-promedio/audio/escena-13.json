@@ -1,0 +1,280 @@
+{
+  "num": "13",
+  "titulo": "Errores comunes",
+  "texto": "Tres errores rápidos. Uno: si el rango no tiene ningún número, promedio devuelve el error de división entre cero. Dos: si las notas se guardaron como texto, promedio no las ve. Y tres, muy común: seleccionas el rango y, sin querer, incluyes la celda del total. Ese número gigante dispara el promedio hacia arriba.",
+  "texto_tts": "Tres errores rápidos. Uno: si el rango no tiene ningún número, promedio devuelve el error de división entre cero. Dos: si las notas se guardaron como texto, promedio no las ve. Y tres, muy común: seleccionas el rango y, sin querer, incluyes la celda del total. Ese número gigante dispara el promedio hacia arriba.",
+  "modelo": "eleven_v3",
+  "duracion": 24.88,
+  "palabras": [
+    {
+      "texto": "Tres",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.21,
+      "fin": 0.56
+    },
+    {
+      "texto": "rápidos.",
+      "inicio": 0.64,
+      "fin": 1.28
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.34,
+      "fin": 1.68
+    },
+    {
+      "texto": "si",
+      "inicio": 1.92,
+      "fin": 2.4
+    },
+    {
+      "texto": "el",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "rango",
+      "inicio": 2.56,
+      "fin": 2.96
+    },
+    {
+      "texto": "no",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.093,
+      "fin": 3.36
+    },
+    {
+      "texto": "ningún",
+      "inicio": 3.417,
+      "fin": 3.76
+    },
+    {
+      "texto": "número,",
+      "inicio": 3.84,
+      "fin": 4.72
+    },
+    {
+      "texto": "promedio",
+      "inicio": 4.784,
+      "fin": 5.44
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 5.502,
+      "fin": 6.0
+    },
+    {
+      "texto": "el",
+      "inicio": 6.053,
+      "fin": 6.16
+    },
+    {
+      "texto": "error",
+      "inicio": 6.2,
+      "fin": 6.4
+    },
+    {
+      "texto": "de",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "división",
+      "inicio": 6.533,
+      "fin": 6.88
+    },
+    {
+      "texto": "entre",
+      "inicio": 6.933,
+      "fin": 7.2
+    },
+    {
+      "texto": "cero.",
+      "inicio": 7.28,
+      "fin": 7.6
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 7.96,
+      "fin": 9.52
+    },
+    {
+      "texto": "si",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "las",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "notas",
+      "inicio": 9.907,
+      "fin": 10.24
+    },
+    {
+      "texto": "se",
+      "inicio": 10.293,
+      "fin": 10.4
+    },
+    {
+      "texto": "guardaron",
+      "inicio": 10.44,
+      "fin": 10.8
+    },
+    {
+      "texto": "como",
+      "inicio": 10.864,
+      "fin": 11.12
+    },
+    {
+      "texto": "texto,",
+      "inicio": 11.2,
+      "fin": 12.08
+    },
+    {
+      "texto": "promedio",
+      "inicio": 12.144,
+      "fin": 12.72
+    },
+    {
+      "texto": "no",
+      "inicio": 12.853,
+      "fin": 13.12
+    },
+    {
+      "texto": "las",
+      "inicio": 13.16,
+      "fin": 13.28
+    },
+    {
+      "texto": "ve.",
+      "inicio": 13.387,
+      "fin": 13.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.16,
+      "fin": 14.64
+    },
+    {
+      "texto": "tres,",
+      "inicio": 14.736,
+      "fin": 15.2
+    },
+    {
+      "texto": "muy",
+      "inicio": 15.32,
+      "fin": 15.68
+    },
+    {
+      "texto": "común:",
+      "inicio": 15.74,
+      "fin": 16.24
+    },
+    {
+      "texto": "seleccionas",
+      "inicio": 16.336,
+      "fin": 17.36
+    },
+    {
+      "texto": "el",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "rango",
+      "inicio": 17.52,
+      "fin": 18.0
+    },
+    {
+      "texto": "y,",
+      "inicio": 18.08,
+      "fin": 18.24
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "querer,",
+      "inicio": 18.544,
+      "fin": 19.12
+    },
+    {
+      "texto": "incluyes",
+      "inicio": 19.184,
+      "fin": 19.68
+    },
+    {
+      "texto": "la",
+      "inicio": 19.733,
+      "fin": 19.84
+    },
+    {
+      "texto": "celda",
+      "inicio": 19.88,
+      "fin": 20.16
+    },
+    {
+      "texto": "del",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "total.",
+      "inicio": 20.4,
+      "fin": 20.88
+    },
+    {
+      "texto": "Ese",
+      "inicio": 21.24,
+      "fin": 21.76
+    },
+    {
+      "texto": "número",
+      "inicio": 21.817,
+      "fin": 22.16
+    },
+    {
+      "texto": "gigante",
+      "inicio": 22.22,
+      "fin": 22.88
+    },
+    {
+      "texto": "dispara",
+      "inicio": 23.06,
+      "fin": 23.76
+    },
+    {
+      "texto": "el",
+      "inicio": 23.787,
+      "fin": 23.84
+    },
+    {
+      "texto": "promedio",
+      "inicio": 23.888,
+      "fin": 24.24
+    },
+    {
+      "texto": "hacia",
+      "inicio": 24.28,
+      "fin": 24.48
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 24.507,
+      "fin": 24.88
+    }
+  ]
+}

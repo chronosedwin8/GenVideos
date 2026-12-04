@@ -1,0 +1,530 @@
+{
+  "num": "04",
+  "titulo": "Qué es BUSCARX",
+  "texto": "La función buscar equis busca un valor en una columna, y te devuelve el dato que está en la misma fila de otra columna. Como cuando buscas el nombre de alguien en una lista para encontrar su teléfono. La gran diferencia con buscar uve es que no tienes que contar columnas: le dices directamente dónde buscar y qué devolver. Y puede buscar en cualquier dirección. Además, si mañana alguien inserta una columna nueva en medio de la tabla, buscar equis sigue funcionando, porque no depende de un número de columna. Con buscar uve, ese simple cambio hacía que la fórmula devolviera el dato equivocado.",
+  "texto_tts": "La función buscar equis busca un valor en una columna, y te devuelve el dato que está en la misma fila de otra columna. Como cuando buscas el nombre de alguien en una lista para encontrar su teléfono. La gran diferencia con buscar uve es que no tienes que contar columnas: le dices directamente dónde buscar y qué devolver. Y puede buscar en cualquier dirección. Además, si mañana alguien inserta una columna nueva en medio de la tabla, buscar equis sigue funcionando, porque no depende de un número de columna. Con buscar uve, ese simple cambio hacía que la fórmula devolviera el dato equivocado.",
+  "modelo": "eleven_v3",
+  "duracion": 39.36,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "función",
+      "inicio": 0.22,
+      "fin": 0.64
+    },
+    {
+      "texto": "buscar",
+      "inicio": 0.709,
+      "fin": 1.12
+    },
+    {
+      "texto": "equis",
+      "inicio": 1.18,
+      "fin": 1.44
+    },
+    {
+      "texto": "busca",
+      "inicio": 1.52,
+      "fin": 1.92
+    },
+    {
+      "texto": "un",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "valor",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "en",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "una",
+      "inicio": 2.7,
+      "fin": 2.88
+    },
+    {
+      "texto": "columna,",
+      "inicio": 2.94,
+      "fin": 4.56
+    },
+    {
+      "texto": "y",
+      "inicio": 4.6,
+      "fin": 4.64
+    },
+    {
+      "texto": "te",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 4.862,
+      "fin": 5.36
+    },
+    {
+      "texto": "el",
+      "inicio": 5.44,
+      "fin": 5.6
+    },
+    {
+      "texto": "dato",
+      "inicio": 5.648,
+      "fin": 5.84
+    },
+    {
+      "texto": "que",
+      "inicio": 5.88,
+      "fin": 6.0
+    },
+    {
+      "texto": "está",
+      "inicio": 6.032,
+      "fin": 6.16
+    },
+    {
+      "texto": "en",
+      "inicio": 6.187,
+      "fin": 6.24
+    },
+    {
+      "texto": "la",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "misma",
+      "inicio": 6.373,
+      "fin": 6.64
+    },
+    {
+      "texto": "fila",
+      "inicio": 6.704,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 7.04,
+      "fin": 7.2
+    },
+    {
+      "texto": "otra",
+      "inicio": 7.248,
+      "fin": 7.44
+    },
+    {
+      "texto": "columna.",
+      "inicio": 7.49,
+      "fin": 8.0
+    },
+    {
+      "texto": "Como",
+      "inicio": 8.064,
+      "fin": 8.32
+    },
+    {
+      "texto": "cuando",
+      "inicio": 8.354,
+      "fin": 8.56
+    },
+    {
+      "texto": "buscas",
+      "inicio": 8.62,
+      "fin": 8.96
+    },
+    {
+      "texto": "el",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "nombre",
+      "inicio": 9.086,
+      "fin": 9.36
+    },
+    {
+      "texto": "de",
+      "inicio": 9.387,
+      "fin": 9.44
+    },
+    {
+      "texto": "alguien",
+      "inicio": 9.49,
+      "fin": 9.84
+    },
+    {
+      "texto": "en",
+      "inicio": 9.893,
+      "fin": 10.0
+    },
+    {
+      "texto": "una",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "lista",
+      "inicio": 10.293,
+      "fin": 10.56
+    },
+    {
+      "texto": "para",
+      "inicio": 10.592,
+      "fin": 10.72
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 10.76,
+      "fin": 11.12
+    },
+    {
+      "texto": "su",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "teléfono.",
+      "inicio": 11.24,
+      "fin": 12.2
+    },
+    {
+      "texto": "La",
+      "inicio": 12.347,
+      "fin": 12.64
+    },
+    {
+      "texto": "gran",
+      "inicio": 12.688,
+      "fin": 12.88
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 12.938,
+      "fin": 13.52
+    },
+    {
+      "texto": "con",
+      "inicio": 13.56,
+      "fin": 13.68
+    },
+    {
+      "texto": "buscar",
+      "inicio": 13.726,
+      "fin": 14.0
+    },
+    {
+      "texto": "uve",
+      "inicio": 14.04,
+      "fin": 14.32
+    },
+    {
+      "texto": "es",
+      "inicio": 14.507,
+      "fin": 14.88
+    },
+    {
+      "texto": "que",
+      "inicio": 14.9,
+      "fin": 14.96
+    },
+    {
+      "texto": "no",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "tienes",
+      "inicio": 15.166,
+      "fin": 15.44
+    },
+    {
+      "texto": "que",
+      "inicio": 15.46,
+      "fin": 15.52
+    },
+    {
+      "texto": "contar",
+      "inicio": 15.566,
+      "fin": 15.84
+    },
+    {
+      "texto": "columnas:",
+      "inicio": 15.897,
+      "fin": 16.96
+    },
+    {
+      "texto": "le",
+      "inicio": 17.013,
+      "fin": 17.12
+    },
+    {
+      "texto": "dices",
+      "inicio": 17.16,
+      "fin": 17.52
+    },
+    {
+      "texto": "directamente",
+      "inicio": 17.589,
+      "fin": 18.48
+    },
+    {
+      "texto": "dónde",
+      "inicio": 18.613,
+      "fin": 18.96
+    },
+    {
+      "texto": "buscar",
+      "inicio": 19.04,
+      "fin": 19.52
+    },
+    {
+      "texto": "y",
+      "inicio": 19.64,
+      "fin": 19.76
+    },
+    {
+      "texto": "qué",
+      "inicio": 19.82,
+      "fin": 20.0
+    },
+    {
+      "texto": "devolver.",
+      "inicio": 20.04,
+      "fin": 20.96
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.16,
+      "fin": 21.36
+    },
+    {
+      "texto": "puede",
+      "inicio": 21.413,
+      "fin": 21.68
+    },
+    {
+      "texto": "buscar",
+      "inicio": 21.749,
+      "fin": 22.16
+    },
+    {
+      "texto": "en",
+      "inicio": 22.24,
+      "fin": 22.4
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 22.44,
+      "fin": 22.8
+    },
+    {
+      "texto": "dirección.",
+      "inicio": 22.856,
+      "fin": 23.44
+    },
+    {
+      "texto": "Además,",
+      "inicio": 23.566,
+      "fin": 24.8
+    },
+    {
+      "texto": "si",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "mañana",
+      "inicio": 25.04,
+      "fin": 25.52
+    },
+    {
+      "texto": "alguien",
+      "inicio": 25.57,
+      "fin": 25.92
+    },
+    {
+      "texto": "inserta",
+      "inicio": 25.977,
+      "fin": 26.4
+    },
+    {
+      "texto": "una",
+      "inicio": 26.42,
+      "fin": 26.48
+    },
+    {
+      "texto": "columna",
+      "inicio": 26.53,
+      "fin": 26.88
+    },
+    {
+      "texto": "nueva",
+      "inicio": 26.947,
+      "fin": 27.28
+    },
+    {
+      "texto": "en",
+      "inicio": 27.36,
+      "fin": 27.52
+    },
+    {
+      "texto": "medio",
+      "inicio": 27.573,
+      "fin": 27.84
+    },
+    {
+      "texto": "de",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "la",
+      "inicio": 27.947,
+      "fin": 28.0
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 28.053,
+      "fin": 28.88
+    },
+    {
+      "texto": "buscar",
+      "inicio": 28.937,
+      "fin": 29.28
+    },
+    {
+      "texto": "equis",
+      "inicio": 29.32,
+      "fin": 29.6
+    },
+    {
+      "texto": "sigue",
+      "inicio": 29.68,
+      "fin": 30.08
+    },
+    {
+      "texto": "funcionando,",
+      "inicio": 30.13,
+      "fin": 31.12
+    },
+    {
+      "texto": "porque",
+      "inicio": 31.154,
+      "fin": 31.36
+    },
+    {
+      "texto": "no",
+      "inicio": 31.413,
+      "fin": 31.52
+    },
+    {
+      "texto": "depende",
+      "inicio": 31.577,
+      "fin": 32.0
+    },
+    {
+      "texto": "de",
+      "inicio": 32.053,
+      "fin": 32.16
+    },
+    {
+      "texto": "un",
+      "inicio": 32.187,
+      "fin": 32.24
+    },
+    {
+      "texto": "número",
+      "inicio": 32.297,
+      "fin": 32.64
+    },
+    {
+      "texto": "de",
+      "inicio": 32.667,
+      "fin": 32.72
+    },
+    {
+      "texto": "columna.",
+      "inicio": 32.78,
+      "fin": 33.72
+    },
+    {
+      "texto": "Con",
+      "inicio": 33.85,
+      "fin": 34.24
+    },
+    {
+      "texto": "buscar",
+      "inicio": 34.297,
+      "fin": 34.64
+    },
+    {
+      "texto": "uve,",
+      "inicio": 34.72,
+      "fin": 35.44
+    },
+    {
+      "texto": "ese",
+      "inicio": 35.5,
+      "fin": 35.68
+    },
+    {
+      "texto": "simple",
+      "inicio": 35.737,
+      "fin": 36.08
+    },
+    {
+      "texto": "cambio",
+      "inicio": 36.137,
+      "fin": 36.48
+    },
+    {
+      "texto": "hacía",
+      "inicio": 36.56,
+      "fin": 36.88
+    },
+    {
+      "texto": "que",
+      "inicio": 36.92,
+      "fin": 37.04
+    },
+    {
+      "texto": "la",
+      "inicio": 37.067,
+      "fin": 37.12
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 37.2,
+      "fin": 37.6
+    },
+    {
+      "texto": "devolviera",
+      "inicio": 37.68,
+      "fin": 38.32
+    },
+    {
+      "texto": "el",
+      "inicio": 38.4,
+      "fin": 38.56
+    },
+    {
+      "texto": "dato",
+      "inicio": 38.608,
+      "fin": 38.8
+    },
+    {
+      "texto": "equivocado.",
+      "inicio": 38.84,
+      "fin": 39.36
+    }
+  ]
+}

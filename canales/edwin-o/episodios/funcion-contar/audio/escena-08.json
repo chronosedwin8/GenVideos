@@ -1,0 +1,365 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: las fechas también cuentan",
+  "texto": "Tercer ejemplo. Tengo una columna de fechas de entrega, y uno de los pedidos dice sin fecha. Si aplico contar, me da tres. ¿Por qué cuenta las fechas? Porque Excel guarda cada fecha como un número de días contados desde el año mil novecientos. Por eso puedes restar fechas, y por eso contar las ve. Así que si quieres saber cuántos pedidos ya tienen fecha de entrega, contar te lo dice.",
+  "texto_tts": "Tercer ejemplo. Tengo una columna de fechas de entrega, y uno de los pedidos dice sin fecha. Si aplico contar, me da tres. ¿Por qué cuenta las fechas? Porque Excel guarda cada fecha como un número de días contados desde el año mil novecientos. Por eso puedes restar fechas, y por eso contar las ve. Así que si quieres saber cuántos pedidos ya tienen fecha de entrega, contar te lo dice.",
+  "modelo": "eleven_v3",
+  "duracion": 25.6,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.39,
+      "fin": 0.96
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.32,
+      "fin": 1.84
+    },
+    {
+      "texto": "una",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "columna",
+      "inicio": 2.05,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "fechas",
+      "inicio": 2.533,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "entrega,",
+      "inicio": 2.95,
+      "fin": 3.52
+    },
+    {
+      "texto": "y",
+      "inicio": 3.88,
+      "fin": 4.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.28,
+      "fin": 4.4
+    },
+    {
+      "texto": "de",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "los",
+      "inicio": 4.5,
+      "fin": 4.56
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 4.62,
+      "fin": 4.96
+    },
+    {
+      "texto": "dice",
+      "inicio": 5.024,
+      "fin": 5.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 5.4,
+      "fin": 5.76
+    },
+    {
+      "texto": "fecha.",
+      "inicio": 5.84,
+      "fin": 6.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 6.507,
+      "fin": 6.88
+    },
+    {
+      "texto": "aplico",
+      "inicio": 6.947,
+      "fin": 7.52
+    },
+    {
+      "texto": "contar,",
+      "inicio": 7.554,
+      "fin": 8.0
+    },
+    {
+      "texto": "me",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "da",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "tres.",
+      "inicio": 8.32,
+      "fin": 8.72
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 9.04,
+      "fin": 9.44
+    },
+    {
+      "texto": "qué",
+      "inicio": 9.48,
+      "fin": 9.6
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 9.646,
+      "fin": 9.92
+    },
+    {
+      "texto": "las",
+      "inicio": 9.96,
+      "fin": 10.08
+    },
+    {
+      "texto": "fechas?",
+      "inicio": 10.16,
+      "fin": 10.72
+    },
+    {
+      "texto": "Porque",
+      "inicio": 10.9,
+      "fin": 11.52
+    },
+    {
+      "texto": "Excel",
+      "inicio": 11.587,
+      "fin": 11.92
+    },
+    {
+      "texto": "guarda",
+      "inicio": 11.977,
+      "fin": 12.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 12.368,
+      "fin": 12.56
+    },
+    {
+      "texto": "fecha",
+      "inicio": 12.627,
+      "fin": 12.96
+    },
+    {
+      "texto": "como",
+      "inicio": 13.008,
+      "fin": 13.2
+    },
+    {
+      "texto": "un",
+      "inicio": 13.227,
+      "fin": 13.28
+    },
+    {
+      "texto": "número",
+      "inicio": 13.337,
+      "fin": 13.68
+    },
+    {
+      "texto": "de",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "días",
+      "inicio": 13.824,
+      "fin": 14.08
+    },
+    {
+      "texto": "contados",
+      "inicio": 14.144,
+      "fin": 14.64
+    },
+    {
+      "texto": "desde",
+      "inicio": 14.68,
+      "fin": 14.88
+    },
+    {
+      "texto": "el",
+      "inicio": 14.907,
+      "fin": 14.96
+    },
+    {
+      "texto": "año",
+      "inicio": 15.02,
+      "fin": 15.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "novecientos.",
+      "inicio": 15.413,
+      "fin": 16.32
+    },
+    {
+      "texto": "Por",
+      "inicio": 16.48,
+      "fin": 16.96
+    },
+    {
+      "texto": "eso",
+      "inicio": 17.02,
+      "fin": 17.2
+    },
+    {
+      "texto": "puedes",
+      "inicio": 17.234,
+      "fin": 17.44
+    },
+    {
+      "texto": "restar",
+      "inicio": 17.488,
+      "fin": 17.84
+    },
+    {
+      "texto": "fechas,",
+      "inicio": 17.893,
+      "fin": 18.4
+    },
+    {
+      "texto": "y",
+      "inicio": 18.6,
+      "fin": 18.8
+    },
+    {
+      "texto": "por",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "eso",
+      "inicio": 19.04,
+      "fin": 19.28
+    },
+    {
+      "texto": "contar",
+      "inicio": 19.337,
+      "fin": 19.68
+    },
+    {
+      "texto": "las",
+      "inicio": 19.74,
+      "fin": 19.92
+    },
+    {
+      "texto": "ve.",
+      "inicio": 20.0,
+      "fin": 20.24
+    },
+    {
+      "texto": "Así",
+      "inicio": 20.507,
+      "fin": 21.04
+    },
+    {
+      "texto": "que",
+      "inicio": 21.08,
+      "fin": 21.2
+    },
+    {
+      "texto": "si",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "quieres",
+      "inicio": 21.39,
+      "fin": 21.6
+    },
+    {
+      "texto": "saber",
+      "inicio": 21.653,
+      "fin": 21.92
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 22.0,
+      "fin": 22.4
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 22.46,
+      "fin": 22.88
+    },
+    {
+      "texto": "ya",
+      "inicio": 22.933,
+      "fin": 23.04
+    },
+    {
+      "texto": "tienen",
+      "inicio": 23.086,
+      "fin": 23.36
+    },
+    {
+      "texto": "fecha",
+      "inicio": 23.4,
+      "fin": 23.6
+    },
+    {
+      "texto": "de",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "entrega,",
+      "inicio": 23.73,
+      "fin": 24.48
+    },
+    {
+      "texto": "contar",
+      "inicio": 24.549,
+      "fin": 24.96
+    },
+    {
+      "texto": "te",
+      "inicio": 25.013,
+      "fin": 25.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "dice.",
+      "inicio": 25.28,
+      "fin": 25.6
+    }
+  ]
+}

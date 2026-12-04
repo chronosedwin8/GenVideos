@@ -1,0 +1,99 @@
+{
+ "titulo": "El analista de datos que no usa IA podría quedarse atrás (prueba real con ChatGPT)",
+ "titulos_alternativos": [
+  "Le pedí a ChatGPT limpiar mis datos con Power Query: esto pasó",
+  "Analista con IA vs sin IA: el que peor terminó no fue el que crees"
+ ],
+ "intro": "Limpié la misma exportación desordenada por tres caminos: sin IA, con los botones de Power Query; con ChatGPT (plan gratuito) copiando y pegando, y con ChatGPT revisando el resultado. Su primer código no cargó y leía «1.050» como 1,05; el segundo cargó, pero dejó una fecha vacía sin avisar, aunque había dicho que la convertiría; el tercero la marcó. Con un arreglo del analista, 7 de 7 filas correctas. Todo el código se ejecutó en Excel.",
+ "aprenderas": [
+  "Por qué el total puede cuadrar y el informe estar mal",
+  "try … otherwise null: el error que se esconde",
+  "Separadores de miles y configuración regional en Power Query",
+  "El detalle de «abr.» con punto",
+  "Los tres perfiles de analista"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Camino 1: sin IA",
+  "08": "Camino 2: la primera respuesta",
+  "09": "El error que venía detrás",
+  "10": "La segunda respuesta",
+  "11": "Por qué es peligroso",
+  "12": "Camino 3: con IA y revisando",
+  "13": "El detalle que nadie conocía",
+  "14": "Resultado",
+  "15": "Lo que la IA hizo bien",
+  "16": "Lo que puso el analista",
+  "17": "Entonces, ¿quién se queda atrás?",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Foro Económico Mundial: Future of Jobs Report 2025 (ene 2025), habilidades de mayor crecimiento",
+  "Prueba propia del 28 nov 2026 en chatgpt.com (plan gratuito); código M ejecutado en Power Query de Excel 365"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#PowerQuery",
+  "#ChatGPT"
+ ],
+ "tags": [
+  "analista de datos ia",
+  "power query chatgpt",
+  "limpiar datos power query",
+  "chatgpt codigo m",
+  "analisis de datos 2027",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-27 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "La IA dijo que funcionaba… y borró una fecha #shorts",
+   "descripcion": "El total cuadraba, pero una venta desapareció del informe por mes. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "analista de datos ia",
+    "power query chatgpt",
+    "limpiar datos power query",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-28 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Power Query no entiende esta fecha (y la IA tampoco) #shorts",
+   "descripcion": "La abreviatura del mes necesita punto: «abr.». Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "analista de datos ia",
+    "power query chatgpt",
+    "limpiar datos power query",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-01 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

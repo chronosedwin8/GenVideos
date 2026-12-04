@@ -1,0 +1,315 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El reto: una cadena con tres sucursales, cada una con su propio archivo de ventas del primer trimestre. Y llega el pedido: Necesito el total por producto y por mes de las tres sucursales juntas. Y el mes que viene, lo mismo. Fíjate en la segunda parte. No es un informe. Es un informe que se repite.",
+  "texto_tts": "El reto: una cadena con tres sucursales, cada una con su propio archivo de ventas del primer trimestre. Y llega el pedido: {jefe}Necesito el total por producto y por mes de las tres sucursales juntas. Y el mes que viene, lo mismo.{/jefe} Fíjate en la segunda parte. No es un informe. Es un informe que se repite.",
+  "modelo": "eleven_v3",
+  "duracion": 23.94,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto:",
+      "inicio": 0.16,
+      "fin": 1.04
+    },
+    {
+      "texto": "una",
+      "inicio": 1.14,
+      "fin": 1.44
+    },
+    {
+      "texto": "cadena",
+      "inicio": 1.509,
+      "fin": 1.92
+    },
+    {
+      "texto": "con",
+      "inicio": 2.0,
+      "fin": 2.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.304,
+      "fin": 2.56
+    },
+    {
+      "texto": "sucursales,",
+      "inicio": 2.62,
+      "fin": 3.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 3.984,
+      "fin": 4.24
+    },
+    {
+      "texto": "una",
+      "inicio": 4.32,
+      "fin": 4.56
+    },
+    {
+      "texto": "con",
+      "inicio": 4.62,
+      "fin": 4.8
+    },
+    {
+      "texto": "su",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "propio",
+      "inicio": 5.097,
+      "fin": 5.44
+    },
+    {
+      "texto": "archivo",
+      "inicio": 5.49,
+      "fin": 5.84
+    },
+    {
+      "texto": "de",
+      "inicio": 5.867,
+      "fin": 5.92
+    },
+    {
+      "texto": "ventas",
+      "inicio": 5.977,
+      "fin": 6.32
+    },
+    {
+      "texto": "del",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "primer",
+      "inicio": 6.526,
+      "fin": 6.8
+    },
+    {
+      "texto": "trimestre.",
+      "inicio": 6.85,
+      "fin": 7.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 7.8,
+      "fin": 8.16
+    },
+    {
+      "texto": "llega",
+      "inicio": 8.208,
+      "fin": 8.44
+    },
+    {
+      "texto": "el",
+      "inicio": 8.453,
+      "fin": 8.48
+    },
+    {
+      "texto": "pedido:",
+      "inicio": 8.56,
+      "fin": 9.2
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 9.45,
+      "fin": 9.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 9.983,
+      "fin": 10.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "total",
+      "inicio": 10.143,
+      "fin": 10.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 10.47,
+      "fin": 10.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "producto",
+      "inicio": 10.712,
+      "fin": 11.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 11.29,
+      "fin": 11.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 11.43,
+      "fin": 11.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mes",
+      "inicio": 11.71,
+      "fin": 12.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 12.17,
+      "fin": 12.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 12.53,
+      "fin": 12.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.682,
+      "fin": 12.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "sucursales",
+      "inicio": 12.85,
+      "fin": 13.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "juntas.",
+      "inicio": 13.57,
+      "fin": 14.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.57,
+      "fin": 14.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 14.917,
+      "fin": 14.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mes",
+      "inicio": 15.01,
+      "fin": 15.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 15.17,
+      "fin": 15.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "viene,",
+      "inicio": 15.343,
+      "fin": 15.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.797,
+      "fin": 16.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 16.09,
+      "fin": 16.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 16.98,
+      "fin": 17.38
+    },
+    {
+      "texto": "en",
+      "inicio": 17.487,
+      "fin": 17.7
+    },
+    {
+      "texto": "la",
+      "inicio": 17.727,
+      "fin": 17.78
+    },
+    {
+      "texto": "segunda",
+      "inicio": 17.84,
+      "fin": 18.26
+    },
+    {
+      "texto": "parte.",
+      "inicio": 18.353,
+      "fin": 18.9
+    },
+    {
+      "texto": "No",
+      "inicio": 19.033,
+      "fin": 19.3
+    },
+    {
+      "texto": "es",
+      "inicio": 19.38,
+      "fin": 19.54
+    },
+    {
+      "texto": "un",
+      "inicio": 19.647,
+      "fin": 19.86
+    },
+    {
+      "texto": "informe.",
+      "inicio": 19.94,
+      "fin": 20.66
+    },
+    {
+      "texto": "Es",
+      "inicio": 20.98,
+      "fin": 21.62
+    },
+    {
+      "texto": "un",
+      "inicio": 21.673,
+      "fin": 21.78
+    },
+    {
+      "texto": "informe",
+      "inicio": 21.86,
+      "fin": 22.5
+    },
+    {
+      "texto": "que",
+      "inicio": 22.6,
+      "fin": 22.9
+    },
+    {
+      "texto": "se",
+      "inicio": 22.98,
+      "fin": 23.14
+    },
+    {
+      "texto": "repite.",
+      "inicio": 23.22,
+      "fin": 23.94
+    }
+  ]
+}

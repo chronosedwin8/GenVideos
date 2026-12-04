@@ -1,0 +1,480 @@
+{
+  "num": "04",
+  "titulo": "Qué es SUMAR.SI",
+  "texto": "La función sumar si suma los valores de un rango, pero solo los que cumplen una condición. Por ejemplo, solo las ventas de Juan, solo las de la región Sur, o solo las mayores a quinientos. Es la prima de contar si. La diferencia es que contar si te dice cuántas filas cumplen, y sumar si te dice cuánto suman. Piensa en todas las preguntas de una oficina que empiezan con cuánto: cuánto vendió cada vendedor, cuánto gastamos en transporte, cuánto nos deben los clientes con facturas vencidas. Todas se responden con esta función.",
+  "texto_tts": "La función sumar si suma los valores de un rango, pero solo los que cumplen una condición. Por ejemplo, solo las ventas de Juan, solo las de la región Sur, o solo las mayores a quinientos. Es la prima de contar si. La diferencia es que contar si te dice cuántas filas cumplen, y sumar si te dice cuánto suman. Piensa en todas las preguntas de una oficina que empiezan con cuánto: cuánto vendió cada vendedor, cuánto gastamos en transporte, cuánto nos deben los clientes con facturas vencidas. Todas se responden con esta función.",
+  "modelo": "eleven_v3",
+  "duracion": 48.48,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.14,
+      "fin": 0.56
+    },
+    {
+      "texto": "sumar",
+      "inicio": 0.64,
+      "fin": 1.28
+    },
+    {
+      "texto": "si",
+      "inicio": 1.573,
+      "fin": 2.16
+    },
+    {
+      "texto": "suma",
+      "inicio": 2.256,
+      "fin": 2.64
+    },
+    {
+      "texto": "los",
+      "inicio": 2.74,
+      "fin": 3.04
+    },
+    {
+      "texto": "valores",
+      "inicio": 3.1,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "un",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "rango,",
+      "inicio": 3.76,
+      "fin": 4.96
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.024,
+      "fin": 5.28
+    },
+    {
+      "texto": "solo",
+      "inicio": 5.36,
+      "fin": 5.68
+    },
+    {
+      "texto": "los",
+      "inicio": 5.76,
+      "fin": 6.0
+    },
+    {
+      "texto": "que",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "cumplen",
+      "inicio": 6.213,
+      "fin": 6.64
+    },
+    {
+      "texto": "una",
+      "inicio": 6.72,
+      "fin": 6.96
+    },
+    {
+      "texto": "condición.",
+      "inicio": 7.008,
+      "fin": 7.76
+    },
+    {
+      "texto": "Por",
+      "inicio": 7.94,
+      "fin": 8.48
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 8.56,
+      "fin": 9.2
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.392,
+      "fin": 10.16
+    },
+    {
+      "texto": "las",
+      "inicio": 10.24,
+      "fin": 10.48
+    },
+    {
+      "texto": "ventas",
+      "inicio": 10.537,
+      "fin": 10.88
+    },
+    {
+      "texto": "de",
+      "inicio": 10.907,
+      "fin": 10.96
+    },
+    {
+      "texto": "Juan,",
+      "inicio": 11.04,
+      "fin": 12.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.336,
+      "fin": 12.72
+    },
+    {
+      "texto": "las",
+      "inicio": 12.82,
+      "fin": 13.12
+    },
+    {
+      "texto": "de",
+      "inicio": 13.147,
+      "fin": 13.2
+    },
+    {
+      "texto": "la",
+      "inicio": 13.227,
+      "fin": 13.28
+    },
+    {
+      "texto": "región",
+      "inicio": 13.34,
+      "fin": 13.68
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 13.78,
+      "fin": 14.88
+    },
+    {
+      "texto": "o",
+      "inicio": 14.96,
+      "fin": 15.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.136,
+      "fin": 15.52
+    },
+    {
+      "texto": "las",
+      "inicio": 15.62,
+      "fin": 15.92
+    },
+    {
+      "texto": "mayores",
+      "inicio": 16.01,
+      "fin": 16.64
+    },
+    {
+      "texto": "a",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "quinientos.",
+      "inicio": 16.933,
+      "fin": 17.84
+    },
+    {
+      "texto": "Es",
+      "inicio": 18.32,
+      "fin": 19.28
+    },
+    {
+      "texto": "la",
+      "inicio": 19.387,
+      "fin": 19.6
+    },
+    {
+      "texto": "prima",
+      "inicio": 19.68,
+      "fin": 20.08
+    },
+    {
+      "texto": "de",
+      "inicio": 20.16,
+      "fin": 20.32
+    },
+    {
+      "texto": "contar",
+      "inicio": 20.389,
+      "fin": 20.8
+    },
+    {
+      "texto": "si.",
+      "inicio": 20.907,
+      "fin": 21.28
+    },
+    {
+      "texto": "La",
+      "inicio": 21.627,
+      "fin": 22.32
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 22.4,
+      "fin": 23.2
+    },
+    {
+      "texto": "es",
+      "inicio": 23.253,
+      "fin": 23.36
+    },
+    {
+      "texto": "que",
+      "inicio": 23.38,
+      "fin": 23.44
+    },
+    {
+      "texto": "contar",
+      "inicio": 23.509,
+      "fin": 23.92
+    },
+    {
+      "texto": "si",
+      "inicio": 24.053,
+      "fin": 24.32
+    },
+    {
+      "texto": "te",
+      "inicio": 24.427,
+      "fin": 24.64
+    },
+    {
+      "texto": "dice",
+      "inicio": 24.704,
+      "fin": 24.96
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 25.067,
+      "fin": 25.68
+    },
+    {
+      "texto": "filas",
+      "inicio": 25.74,
+      "fin": 26.0
+    },
+    {
+      "texto": "cumplen,",
+      "inicio": 26.08,
+      "fin": 27.36
+    },
+    {
+      "texto": "y",
+      "inicio": 27.4,
+      "fin": 27.44
+    },
+    {
+      "texto": "sumar",
+      "inicio": 27.52,
+      "fin": 27.84
+    },
+    {
+      "texto": "si",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "te",
+      "inicio": 28.347,
+      "fin": 28.56
+    },
+    {
+      "texto": "dice",
+      "inicio": 28.64,
+      "fin": 28.96
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 29.067,
+      "fin": 29.6
+    },
+    {
+      "texto": "suman.",
+      "inicio": 29.68,
+      "fin": 30.16
+    },
+    {
+      "texto": "Piensa",
+      "inicio": 30.667,
+      "fin": 32.08
+    },
+    {
+      "texto": "en",
+      "inicio": 32.213,
+      "fin": 32.48
+    },
+    {
+      "texto": "todas",
+      "inicio": 32.52,
+      "fin": 32.72
+    },
+    {
+      "texto": "las",
+      "inicio": 32.78,
+      "fin": 32.96
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 32.992,
+      "fin": 33.52
+    },
+    {
+      "texto": "de",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "una",
+      "inicio": 33.64,
+      "fin": 33.76
+    },
+    {
+      "texto": "oficina",
+      "inicio": 33.813,
+      "fin": 34.4
+    },
+    {
+      "texto": "que",
+      "inicio": 34.46,
+      "fin": 34.64
+    },
+    {
+      "texto": "empiezan",
+      "inicio": 34.7,
+      "fin": 35.28
+    },
+    {
+      "texto": "con",
+      "inicio": 35.34,
+      "fin": 35.52
+    },
+    {
+      "texto": "cuánto:",
+      "inicio": 35.6,
+      "fin": 37.2
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 37.253,
+      "fin": 37.6
+    },
+    {
+      "texto": "vendió",
+      "inicio": 37.648,
+      "fin": 38.08
+    },
+    {
+      "texto": "cada",
+      "inicio": 38.144,
+      "fin": 38.4
+    },
+    {
+      "texto": "vendedor,",
+      "inicio": 38.44,
+      "fin": 39.52
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 39.573,
+      "fin": 39.92
+    },
+    {
+      "texto": "gastamos",
+      "inicio": 39.984,
+      "fin": 40.48
+    },
+    {
+      "texto": "en",
+      "inicio": 40.507,
+      "fin": 40.56
+    },
+    {
+      "texto": "transporte,",
+      "inicio": 40.633,
+      "fin": 42.08
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 42.107,
+      "fin": 42.48
+    },
+    {
+      "texto": "nos",
+      "inicio": 42.54,
+      "fin": 42.72
+    },
+    {
+      "texto": "deben",
+      "inicio": 42.76,
+      "fin": 42.96
+    },
+    {
+      "texto": "los",
+      "inicio": 43.02,
+      "fin": 43.2
+    },
+    {
+      "texto": "clientes",
+      "inicio": 43.262,
+      "fin": 43.76
+    },
+    {
+      "texto": "con",
+      "inicio": 43.82,
+      "fin": 44.0
+    },
+    {
+      "texto": "facturas",
+      "inicio": 44.048,
+      "fin": 44.48
+    },
+    {
+      "texto": "vencidas.",
+      "inicio": 44.56,
+      "fin": 45.28
+    },
+    {
+      "texto": "Todas",
+      "inicio": 45.52,
+      "fin": 46.56
+    },
+    {
+      "texto": "se",
+      "inicio": 46.613,
+      "fin": 46.72
+    },
+    {
+      "texto": "responden",
+      "inicio": 46.78,
+      "fin": 47.44
+    },
+    {
+      "texto": "con",
+      "inicio": 47.48,
+      "fin": 47.6
+    },
+    {
+      "texto": "esta",
+      "inicio": 47.648,
+      "fin": 47.84
+    },
+    {
+      "texto": "función.",
+      "inicio": 47.91,
+      "fin": 48.48
+    }
+  ]
+}

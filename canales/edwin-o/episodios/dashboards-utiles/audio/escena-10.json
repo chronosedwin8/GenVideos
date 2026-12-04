@@ -1,0 +1,400 @@
+{
+  "num": "10",
+  "titulo": "Trampa 3: el gráfico que no se actualiza",
+  "texto": "Trampa tres: el gráfico que no se actualiza. Hice un gráfico de ventas por mes con el rango de enero a junio. Agregué julio en la fila siguiente, y el gráfico siguió mostrando seis meses. Nadie se da cuenta, porque el gráfico se ve completo. Es de los errores más peligrosos, porque el gráfico no se ve roto: se ve completo. Luego convertí los datos en tabla con control T, rehice el gráfico, agregué agosto, y apareció solo.",
+  "texto_tts": "Trampa tres: el gráfico que no se actualiza. Hice un gráfico de ventas por mes con el rango de enero a junio. Agregué julio en la fila siguiente, y el gráfico siguió mostrando seis meses. Nadie se da cuenta, porque el gráfico se ve completo. Es de los errores más peligrosos, porque el gráfico no se ve roto: se ve completo. Luego convertí los datos en tabla con control T, rehice el gráfico, agregué agosto, y apareció solo.",
+  "modelo": "eleven_v3",
+  "duracion": 34.08,
+  "palabras": [
+    {
+      "texto": "Trampa",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.48,
+      "fin": 0.96
+    },
+    {
+      "texto": "el",
+      "inicio": 1.12,
+      "fin": 1.44
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 1.52,
+      "fin": 2.08
+    },
+    {
+      "texto": "que",
+      "inicio": 2.16,
+      "fin": 2.4
+    },
+    {
+      "texto": "no",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "se",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "actualiza.",
+      "inicio": 2.937,
+      "fin": 3.68
+    },
+    {
+      "texto": "Hice",
+      "inicio": 4.16,
+      "fin": 4.72
+    },
+    {
+      "texto": "un",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 4.853,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 5.497,
+      "fin": 5.84
+    },
+    {
+      "texto": "por",
+      "inicio": 5.9,
+      "fin": 6.08
+    },
+    {
+      "texto": "mes",
+      "inicio": 6.2,
+      "fin": 6.56
+    },
+    {
+      "texto": "con",
+      "inicio": 6.62,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "rango",
+      "inicio": 7.0,
+      "fin": 7.36
+    },
+    {
+      "texto": "de",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "enero",
+      "inicio": 7.573,
+      "fin": 7.92
+    },
+    {
+      "texto": "a",
+      "inicio": 8.04,
+      "fin": 8.16
+    },
+    {
+      "texto": "junio.",
+      "inicio": 8.26,
+      "fin": 8.96
+    },
+    {
+      "texto": "Agregué",
+      "inicio": 9.173,
+      "fin": 9.84
+    },
+    {
+      "texto": "julio",
+      "inicio": 9.94,
+      "fin": 10.32
+    },
+    {
+      "texto": "en",
+      "inicio": 10.4,
+      "fin": 10.56
+    },
+    {
+      "texto": "la",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "fila",
+      "inicio": 10.688,
+      "fin": 10.88
+    },
+    {
+      "texto": "siguiente,",
+      "inicio": 10.944,
+      "fin": 11.92
+    },
+    {
+      "texto": "y",
+      "inicio": 11.96,
+      "fin": 12.0
+    },
+    {
+      "texto": "el",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 12.16,
+      "fin": 12.64
+    },
+    {
+      "texto": "siguió",
+      "inicio": 12.72,
+      "fin": 13.12
+    },
+    {
+      "texto": "mostrando",
+      "inicio": 13.173,
+      "fin": 13.84
+    },
+    {
+      "texto": "seis",
+      "inicio": 13.936,
+      "fin": 14.32
+    },
+    {
+      "texto": "meses.",
+      "inicio": 14.4,
+      "fin": 15.12
+    },
+    {
+      "texto": "Nadie",
+      "inicio": 15.32,
+      "fin": 16.08
+    },
+    {
+      "texto": "se",
+      "inicio": 16.107,
+      "fin": 16.16
+    },
+    {
+      "texto": "da",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "cuenta,",
+      "inicio": 16.389,
+      "fin": 16.96
+    },
+    {
+      "texto": "porque",
+      "inicio": 16.994,
+      "fin": 17.2
+    },
+    {
+      "texto": "el",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 17.333,
+      "fin": 17.92
+    },
+    {
+      "texto": "se",
+      "inicio": 18.0,
+      "fin": 18.16
+    },
+    {
+      "texto": "ve",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "completo.",
+      "inicio": 18.382,
+      "fin": 19.12
+    },
+    {
+      "texto": "Es",
+      "inicio": 19.387,
+      "fin": 19.92
+    },
+    {
+      "texto": "de",
+      "inicio": 19.947,
+      "fin": 20.0
+    },
+    {
+      "texto": "los",
+      "inicio": 20.04,
+      "fin": 20.16
+    },
+    {
+      "texto": "errores",
+      "inicio": 20.22,
+      "fin": 20.64
+    },
+    {
+      "texto": "más",
+      "inicio": 20.7,
+      "fin": 20.88
+    },
+    {
+      "texto": "peligrosos,",
+      "inicio": 20.92,
+      "fin": 21.76
+    },
+    {
+      "texto": "porque",
+      "inicio": 21.794,
+      "fin": 22.0
+    },
+    {
+      "texto": "el",
+      "inicio": 22.027,
+      "fin": 22.08
+    },
+    {
+      "texto": "gráfico",
+      "inicio": 22.133,
+      "fin": 22.64
+    },
+    {
+      "texto": "no",
+      "inicio": 22.747,
+      "fin": 22.96
+    },
+    {
+      "texto": "se",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "ve",
+      "inicio": 23.2,
+      "fin": 23.36
+    },
+    {
+      "texto": "roto:",
+      "inicio": 23.413,
+      "fin": 24.16
+    },
+    {
+      "texto": "se",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "ve",
+      "inicio": 24.293,
+      "fin": 24.4
+    },
+    {
+      "texto": "completo.",
+      "inicio": 24.471,
+      "fin": 25.28
+    },
+    {
+      "texto": "Luego",
+      "inicio": 25.64,
+      "fin": 26.32
+    },
+    {
+      "texto": "convertí",
+      "inicio": 26.39,
+      "fin": 26.96
+    },
+    {
+      "texto": "los",
+      "inicio": 26.98,
+      "fin": 27.04
+    },
+    {
+      "texto": "datos",
+      "inicio": 27.107,
+      "fin": 27.44
+    },
+    {
+      "texto": "en",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "tabla",
+      "inicio": 27.68,
+      "fin": 28.08
+    },
+    {
+      "texto": "con",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "control",
+      "inicio": 28.39,
+      "fin": 28.88
+    },
+    {
+      "texto": "T,",
+      "inicio": 29.0,
+      "fin": 29.76
+    },
+    {
+      "texto": "rehice",
+      "inicio": 29.84,
+      "fin": 30.24
+    },
+    {
+      "texto": "el",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "gráfico,",
+      "inicio": 30.373,
+      "fin": 30.96
+    },
+    {
+      "texto": "agregué",
+      "inicio": 31.093,
+      "fin": 31.84
+    },
+    {
+      "texto": "agosto,",
+      "inicio": 31.92,
+      "fin": 32.48
+    },
+    {
+      "texto": "y",
+      "inicio": 32.72,
+      "fin": 32.96
+    },
+    {
+      "texto": "apareció",
+      "inicio": 33.013,
+      "fin": 33.44
+    },
+    {
+      "texto": "solo.",
+      "inicio": 33.52,
+      "fin": 34.08
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "num": "13",
+  "titulo": "Trampa 4: el filtro que no filtra la suma",
+  "texto": "Trampa cuatro. Filtras la zona Norte y miras el total. Dice veinte mil quinientos sesenta. Pero ese es el total de todas las zonas, porque la función suma también cuenta las filas ocultas. Lo que se ve en Norte suma trece mil trescientos cincuenta. Para sumar solo lo visible, usa subtotales con el código ciento nueve.",
+  "texto_tts": "Trampa cuatro. Filtras la zona Norte y miras el total. Dice veinte mil quinientos sesenta. Pero ese es el total de todas las zonas, porque la función suma también cuenta las filas ocultas. Lo que se ve en Norte suma trece mil trescientos cincuenta. Para sumar solo lo visible, usa subtotales con el código ciento nueve.",
+  "modelo": "eleven_v3",
+  "duracion": 26.64,
+  "palabras": [
+    {
+      "texto": "Trampa",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 0.389,
+      "fin": 0.96
+    },
+    {
+      "texto": "Filtras",
+      "inicio": 1.06,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "zona",
+      "inicio": 1.728,
+      "fin": 1.92
+    },
+    {
+      "texto": "Norte",
+      "inicio": 2.0,
+      "fin": 2.4
+    },
+    {
+      "texto": "y",
+      "inicio": 2.56,
+      "fin": 2.72
+    },
+    {
+      "texto": "miras",
+      "inicio": 2.76,
+      "fin": 3.04
+    },
+    {
+      "texto": "el",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "total.",
+      "inicio": 3.28,
+      "fin": 3.84
+    },
+    {
+      "texto": "Dice",
+      "inicio": 3.984,
+      "fin": 4.56
+    },
+    {
+      "texto": "veinte",
+      "inicio": 4.773,
+      "fin": 5.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 5.68,
+      "fin": 6.32
+    },
+    {
+      "texto": "sesenta.",
+      "inicio": 6.36,
+      "fin": 7.04
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.28,
+      "fin": 8.24
+    },
+    {
+      "texto": "ese",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "es",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "el",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "total",
+      "inicio": 8.707,
+      "fin": 9.04
+    },
+    {
+      "texto": "de",
+      "inicio": 9.12,
+      "fin": 9.28
+    },
+    {
+      "texto": "todas",
+      "inicio": 9.32,
+      "fin": 9.52
+    },
+    {
+      "texto": "las",
+      "inicio": 9.56,
+      "fin": 9.68
+    },
+    {
+      "texto": "zonas,",
+      "inicio": 9.76,
+      "fin": 10.8
+    },
+    {
+      "texto": "porque",
+      "inicio": 10.846,
+      "fin": 11.12
+    },
+    {
+      "texto": "la",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "función",
+      "inicio": 11.25,
+      "fin": 11.6
+    },
+    {
+      "texto": "suma",
+      "inicio": 11.744,
+      "fin": 12.32
+    },
+    {
+      "texto": "también",
+      "inicio": 12.39,
+      "fin": 12.88
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 12.949,
+      "fin": 13.36
+    },
+    {
+      "texto": "las",
+      "inicio": 13.4,
+      "fin": 13.52
+    },
+    {
+      "texto": "filas",
+      "inicio": 13.56,
+      "fin": 13.84
+    },
+    {
+      "texto": "ocultas.",
+      "inicio": 13.893,
+      "fin": 14.8
+    },
+    {
+      "texto": "Lo",
+      "inicio": 15.04,
+      "fin": 15.52
+    },
+    {
+      "texto": "que",
+      "inicio": 15.56,
+      "fin": 15.68
+    },
+    {
+      "texto": "se",
+      "inicio": 15.733,
+      "fin": 15.84
+    },
+    {
+      "texto": "ve",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "en",
+      "inicio": 15.973,
+      "fin": 16.08
+    },
+    {
+      "texto": "Norte",
+      "inicio": 16.173,
+      "fin": 16.64
+    },
+    {
+      "texto": "suma",
+      "inicio": 16.832,
+      "fin": 17.6
+    },
+    {
+      "texto": "trece",
+      "inicio": 17.7,
+      "fin": 18.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.22,
+      "fin": 18.4
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 18.496,
+      "fin": 19.2
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 19.24,
+      "fin": 20.0
+    },
+    {
+      "texto": "Para",
+      "inicio": 20.224,
+      "fin": 21.12
+    },
+    {
+      "texto": "sumar",
+      "inicio": 21.18,
+      "fin": 21.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 21.504,
+      "fin": 21.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "visible,",
+      "inicio": 22.0,
+      "fin": 22.96
+    },
+    {
+      "texto": "usa",
+      "inicio": 23.06,
+      "fin": 23.36
+    },
+    {
+      "texto": "subtotales",
+      "inicio": 23.48,
+      "fin": 24.48
+    },
+    {
+      "texto": "con",
+      "inicio": 24.58,
+      "fin": 24.88
+    },
+    {
+      "texto": "el",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "código",
+      "inicio": 25.04,
+      "fin": 25.52
+    },
+    {
+      "texto": "ciento",
+      "inicio": 25.68,
+      "fin": 26.16
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 26.22,
+      "fin": 26.64
+    }
+  ]
+}

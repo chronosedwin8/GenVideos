@@ -1,0 +1,947 @@
+1
+00:00:00,120 --> 00:00:02,400
+Durante años, la tabla dinámica fue la
+
+2
+00:00:02,444 --> 00:00:03,920
+herramienta estrella de Excel.
+
+3
+00:00:04,112 --> 00:00:07,040
+Pero desde dos mil veinticuatro, Excel
+
+4
+00:00:07,080 --> 00:00:08,800
+tiene fórmulas que hacen lo mismo y
+
+5
+00:00:08,827 --> 00:00:10,000
+se actualizan solas.
+
+6
+00:00:10,220 --> 00:00:12,960
+Entonces, ¿las tablas dinámicas
+
+7
+00:00:13,040 --> 00:00:14,560
+siguen siendo necesarias?
+
+8
+00:00:14,860 --> 00:00:17,280
+Las puse frente a frente, con los
+
+9
+00:00:17,328 --> 00:00:19,280
+mismos datos, y una de ellas me
+
+10
+00:00:19,320 --> 00:00:21,200
+mostró un número viejo como si fuera
+
+11
+00:00:21,253 --> 00:00:21,600
+nuevo.
+
+12
+00:00:22,072 --> 00:00:24,640
+¡Bienvenidos, amigos del canal!
+
+13
+00:00:24,760 --> 00:00:26,720
+Vamos en busca del poder
+
+14
+00:00:26,800 --> 00:00:27,920
+tecnológico.
+
+15
+00:00:28,080 --> 00:00:30,080
+Esto es Excel sin
+
+16
+00:00:30,160 --> 00:00:31,120
+filtros.
+
+17
+00:00:31,200 --> 00:00:33,520
+Quédate hasta el final, porque te voy
+
+18
+00:00:33,560 --> 00:00:36,000
+a dar una regla muy clara para
+
+19
+00:00:36,067 --> 00:00:38,960
+saber cuándo usar cada una.
+
+20
+00:00:39,360 --> 00:00:42,160
+Las tablas dinámicas llegaron a Excel
+
+21
+00:00:42,267 --> 00:00:44,800
+en los años noventa, y desde
+
+22
+00:00:44,862 --> 00:00:47,600
+entonces resumen millones de informes en
+
+23
+00:00:47,664 --> 00:00:48,560
+todo el mundo.
+
+24
+00:00:48,960 --> 00:00:50,720
+En septiembre de dos mil
+
+25
+00:00:50,773 --> 00:00:53,600
+veinticuatro, Microsoft dejó disponibles
+
+26
+00:00:53,664 --> 00:00:56,160
+para todos los usuarios de Microsoft trescientos
+
+27
+00:00:56,200 --> 00:00:58,320
+sesenta y cinco dos funciones
+
+28
+00:00:58,377 --> 00:00:59,520
+nuevas:
+
+29
+00:00:59,560 --> 00:01:02,480
+agrupar por y pivotar por.
+
+30
+00:01:02,760 --> 00:01:04,800
+Hacen resúmenes como una tabla
+
+31
+00:01:04,860 --> 00:01:07,440
+dinámica, pero escritos como una fórmula.
+
+32
+00:01:07,840 --> 00:01:09,520
+¿Por qué importa esta discusión?
+
+33
+00:01:09,660 --> 00:01:11,920
+Porque cambia la forma de trabajar.
+
+34
+00:01:12,120 --> 00:01:14,720
+Una tabla dinámica se arma
+
+35
+00:01:14,820 --> 00:01:17,200
+arrastrando campos con el mouse.
+
+36
+00:01:17,480 --> 00:01:20,160
+Una fórmula se escribe
+
+37
+00:01:20,280 --> 00:01:22,480
+una vez y vive en la
+
+38
+00:01:22,560 --> 00:01:23,760
+celda.
+
+39
+00:01:23,940 --> 00:01:26,480
+Las dos dan resúmenes, pero se
+
+40
+00:01:26,540 --> 00:01:29,360
+comportan muy distinto cuando los datos
+
+41
+00:01:29,424 --> 00:01:30,000
+cambian.
+
+42
+00:01:30,360 --> 00:01:33,040
+Y ahí está la clave del experimento.
+
+43
+00:01:33,440 --> 00:01:34,240
+El escenario:
+
+44
+00:01:34,420 --> 00:01:36,800
+una pequeña tabla de ventas por zona
+
+45
+00:01:36,940 --> 00:01:39,040
+y producto, convertida en tabla de Excel
+
+46
+00:01:39,080 --> 00:01:40,000
+con control T.
+
+47
+00:01:40,293 --> 00:01:42,800
+Seis ventas, tres zonas y dos
+
+48
+00:01:42,864 --> 00:01:43,600
+productos.
+
+49
+00:01:43,840 --> 00:01:46,560
+Pocos datos, para que puedas comprobar cada
+
+50
+00:01:46,606 --> 00:01:47,840
+número con calculadora.
+
+51
+00:01:48,240 --> 00:01:49,200
+Las reglas:
+
+52
+00:01:49,227 --> 00:01:51,040
+el mismo resumen hecho con las dos
+
+53
+00:01:51,098 --> 00:01:52,000
+herramientas.
+
+54
+00:01:52,440 --> 00:01:54,001
+Y tres pruebas:
+
+55
+00:01:54,180 --> 00:01:57,040
+resumir las ventas por zona, cambiar un
+
+56
+00:01:57,088 --> 00:01:59,040
+dato a última hora, y cruzar zonas
+
+57
+00:01:59,100 --> 00:02:00,160
+con productos.
+
+58
+00:02:00,560 --> 00:02:01,200
+Prueba uno:
+
+59
+00:02:01,293 --> 00:02:02,480
+total por zona.
+
+60
+00:02:02,660 --> 00:02:04,480
+Con la tabla dinámica:
+
+61
+00:02:04,560 --> 00:02:06,800
+insertar, tabla dinámica,
+
+62
+00:02:07,000 --> 00:02:09,920
+arrastro zona a las filas y monto
+
+63
+00:02:10,040 --> 00:02:11,200
+a los valores.
+
+64
+00:02:11,480 --> 00:02:13,041
+Con la fórmula:
+
+65
+00:02:13,173 --> 00:02:15,920
+igual, agrupar por, la
+
+66
+00:02:15,970 --> 00:02:18,800
+columna zona, la columna monto y la
+
+67
+00:02:18,860 --> 00:02:20,160
+palabra suma.
+
+68
+00:02:20,380 --> 00:02:22,800
+Los dos dan exactamente lo
+
+69
+00:02:22,867 --> 00:02:23,840
+mismo:
+
+70
+00:02:23,931 --> 00:02:25,440
+Centro, setenta.
+
+71
+00:02:25,573 --> 00:02:27,760
+Norte, doscientos setenta.
+
+72
+00:02:27,920 --> 00:02:30,160
+Sur, doscientos ochenta.
+
+73
+00:02:30,240 --> 00:02:32,640
+Total, seiscientos veinte.
+
+74
+00:02:32,760 --> 00:02:33,600
+Empate.
+
+75
+00:02:34,000 --> 00:02:36,080
+Prueba dos, la de la vida real.
+
+76
+00:02:36,360 --> 00:02:39,040
+Cinco minutos antes de la reunión
+
+77
+00:02:39,152 --> 00:02:40,240
+llega esto:
+
+78
+00:02:41,130 --> 00:02:42,970
+Corrige la venta de café en Norte:
+
+79
+00:02:43,050 --> 00:02:45,450
+no eran ciento veinte, eran mil ciento
+
+80
+00:02:45,503 --> 00:02:45,930
+veinte.
+
+81
+00:02:46,180 --> 00:02:47,540
+Cambio el dato en la tabla.
+
+82
+00:02:47,980 --> 00:02:49,780
+Y miro los dos resúmenes.
+
+83
+00:02:50,180 --> 00:02:52,820
+La fórmula se actualizó al instante:
+
+84
+00:02:52,887 --> 00:02:55,780
+Norte, mil doscientos setenta, y el total,
+
+85
+00:02:55,880 --> 00:02:57,460
+mil seiscientos veinte.
+
+86
+00:02:57,780 --> 00:03:00,420
+La tabla dinámica siguió mostrando
+
+87
+00:03:00,520 --> 00:03:03,220
+doscientos setenta y seiscientos veinte.
+
+88
+00:03:03,487 --> 00:03:05,460
+No muestra ningún aviso.
+
+89
+00:03:05,604 --> 00:03:08,500
+Para que cambie, alguien tiene que acordarse
+
+90
+00:03:08,553 --> 00:03:09,940
+de presionar actualizar.
+
+91
+00:03:10,207 --> 00:03:12,260
+Si no, el gerente llega a la
+
+92
+00:03:12,324 --> 00:03:14,020
+reunión con el número viejo.
+
+93
+00:03:14,420 --> 00:03:16,980
+Cuando presioné actualizar, la tabla
+
+94
+00:03:17,020 --> 00:03:19,460
+dinámica mostró mil doscientos
+
+95
+00:03:19,580 --> 00:03:20,500
+setenta.
+
+96
+00:03:20,900 --> 00:03:23,060
+El problema no es que esté mal.
+
+97
+00:03:23,380 --> 00:03:25,780
+Es que depende de que alguien recuerde
+
+98
+00:03:25,860 --> 00:03:27,420
+actualizarla.
+
+99
+00:03:27,720 --> 00:03:30,580
+Puedes configurarla para que se actualice al
+
+100
+00:03:30,633 --> 00:03:32,340
+abrir el archivo:
+
+101
+00:03:32,388 --> 00:03:35,060
+clic derecho en la tabla dinámica, opciones
+
+102
+00:03:35,113 --> 00:03:37,140
+de tabla dinámica, pestaña
+
+103
+00:03:37,273 --> 00:03:40,100
+datos, y marcas actualizar
+
+104
+00:03:40,180 --> 00:03:41,460
+al abrir el archivo.
+
+105
+00:03:41,700 --> 00:03:44,500
+Pero mientras lo tienes abierto,
+
+106
+00:03:44,567 --> 00:03:47,060
+sigue congelada hasta que presiones
+
+107
+00:03:47,133 --> 00:03:49,860
+actualizar, o el atajo alt
+
+108
+00:03:50,220 --> 00:03:51,700
+efe cinco.
+
+109
+00:03:52,100 --> 00:03:53,140
+Prueba tres:
+
+110
+00:03:53,220 --> 00:03:55,220
+zonas en las filas y productos en
+
+111
+00:03:55,260 --> 00:03:56,180
+las columnas.
+
+112
+00:03:56,420 --> 00:03:58,740
+La tabla dinámica lo hace arrastrando
+
+113
+00:03:58,820 --> 00:04:00,660
+producto a columnas.
+
+114
+00:04:00,820 --> 00:04:03,300
+La fórmula pivotar por lo hace en
+
+115
+00:04:03,340 --> 00:04:04,340
+una línea:
+
+116
+00:04:04,420 --> 00:04:06,660
+zona, producto, monto y
+
+117
+00:04:06,756 --> 00:04:07,460
+suma.
+
+118
+00:04:07,700 --> 00:04:10,620
+Norte vendió mil doscientos diez
+
+119
+00:04:10,660 --> 00:04:12,820
+en café y sesenta en té.
+
+120
+00:04:13,020 --> 00:04:15,540
+Los mismos números en las dos.
+
+121
+00:04:15,940 --> 00:04:18,660
+Pero ojo, la tabla dinámica no
+
+122
+00:04:18,724 --> 00:04:19,700
+está muerta.
+
+123
+00:04:20,100 --> 00:04:23,060
+Sigue haciendo cosas que las fórmulas no
+
+124
+00:04:23,113 --> 00:04:23,940
+hacen igual.
+
+125
+00:04:24,140 --> 00:04:26,820
+Las segmentaciones, esos botones para
+
+126
+00:04:26,887 --> 00:04:28,260
+filtrar con un clic.
+
+127
+00:04:28,409 --> 00:04:30,980
+Expandir y contraer niveles.
+
+128
+00:04:31,120 --> 00:04:32,980
+Los gráficos dinámicos.
+
+129
+00:04:33,260 --> 00:04:35,300
+Y algo muy importante:
+
+130
+00:04:35,380 --> 00:04:38,180
+no hay que saber escribir ninguna fórmula.
+
+131
+00:04:38,356 --> 00:04:41,140
+Para alguien que explora datos sin saber
+
+132
+00:04:41,180 --> 00:04:44,100
+qué busca, sigue siendo la herramienta más
+
+133
+00:04:44,153 --> 00:04:44,900
+amigable.
+
+134
+00:04:45,300 --> 00:04:46,980
+Y la fórmula gana en otras cosas.
+
+135
+00:04:47,060 --> 00:04:49,140
+Se actualiza sola, como vimos.
+
+136
+00:04:49,380 --> 00:04:52,260
+Su resultado puede alimentar otras fórmulas, por
+
+137
+00:04:52,320 --> 00:04:54,500
+ejemplo un buscar equis o un
+
+138
+00:04:54,553 --> 00:04:55,580
+gráfico.
+
+139
+00:04:55,727 --> 00:04:58,260
+Se combina con filtrar, ordenar o
+
+140
+00:04:58,360 --> 00:04:58,820
+let.
+
+141
+00:04:59,100 --> 00:05:02,100
+Y cualquiera puede ver cómo se calculó,
+
+142
+00:05:02,146 --> 00:05:04,020
+porque la fórmula está escrita en la
+
+143
+00:05:04,100 --> 00:05:04,580
+celda.
+
+144
+00:05:04,980 --> 00:05:06,660
+Un bonus que casi nadie conoce.
+
+145
+00:05:06,840 --> 00:05:09,620
+Agrupar por tiene más argumentos
+
+146
+00:05:09,666 --> 00:05:10,420
+opcionales.
+
+147
+00:05:10,900 --> 00:05:13,220
+El cuarto dice si quieres
+
+148
+00:05:13,300 --> 00:05:14,420
+encabezados.
+
+149
+00:05:14,607 --> 00:05:16,500
+El quinto, si quieres la fila de
+
+150
+00:05:16,580 --> 00:05:17,060
+total.
+
+151
+00:05:17,420 --> 00:05:20,180
+Y el sexto ordena el resultado:
+
+152
+00:05:20,220 --> 00:05:22,500
+menos dos significa ordenar por la segunda
+
+153
+00:05:22,560 --> 00:05:24,580
+columna, de mayor a menor.
+
+154
+00:05:24,760 --> 00:05:27,460
+Con cero, cero y menos dos,
+
+155
+00:05:27,500 --> 00:05:30,260
+obtienes un ranking de zonas limpio, sin
+
+156
+00:05:30,327 --> 00:05:32,580
+total, del que más vende al que
+
+157
+00:05:32,647 --> 00:05:33,060
+menos.
+
+158
+00:05:33,380 --> 00:05:35,620
+Y se reordena solo cada vez que
+
+159
+00:05:35,668 --> 00:05:36,660
+cambian los datos.
+
+160
+00:05:37,060 --> 00:05:38,980
+¿Y si escribes agrupar por y tu
+
+161
+00:05:39,047 --> 00:05:40,580
+Excel no la reconoce?
+
+162
+00:05:40,820 --> 00:05:43,701
+Estas funciones solo existen en las versiones
+
+163
+00:05:43,760 --> 00:05:46,340
+recientes de Microsoft trescientos sesenta y cinco.
+
+164
+00:05:46,607 --> 00:05:49,380
+Si trabajas con una versión más antigua,
+
+165
+00:05:49,420 --> 00:05:51,220
+o compartes el archivo con alguien que
+
+166
+00:05:51,273 --> 00:05:53,940
+la tiene, la tabla dinámica sigue siendo
+
+167
+00:05:53,967 --> 00:05:56,660
+tu mejor opción, porque funciona en todas
+
+168
+00:05:56,700 --> 00:05:57,460
+las versiones.
+
+169
+00:05:57,860 --> 00:05:59,540
+El resultado en cuatro criterios.
+
+170
+00:05:59,673 --> 00:06:01,860
+En tiempo de armado, empate:
+
+171
+00:06:01,900 --> 00:06:03,140
+los dos se hacen en menos de
+
+172
+00:06:03,167 --> 00:06:03,780
+un minuto.
+
+173
+00:06:04,047 --> 00:06:06,420
+En precisión, empate:
+
+174
+00:06:06,460 --> 00:06:07,540
+los mismos números.
+
+175
+00:06:07,780 --> 00:06:10,740
+En errores, la tabla dinámica perdió:
+
+176
+00:06:10,820 --> 00:06:12,900
+mostró un dato viejo sin avisar.
+
+177
+00:06:13,220 --> 00:06:15,860
+Y en calidad, depende:
+
+178
+00:06:15,887 --> 00:06:18,260
+la tabla dinámica es mejor para explorar
+
+179
+00:06:18,340 --> 00:06:21,300
+e interactuar; la fórmula, para informes que
+
+180
+00:06:21,340 --> 00:06:22,820
+deben estar siempre al día.
+
+181
+00:06:23,220 --> 00:06:25,300
+Entonces, la regla que te prometí.
+
+182
+00:06:25,487 --> 00:06:28,020
+Si vas a explorar datos, filtrar con
+
+183
+00:06:28,060 --> 00:06:30,900
+botones o presentar un informe interactivo,
+
+184
+00:06:30,980 --> 00:06:32,180
+usa tabla dinámica.
+
+185
+00:06:32,500 --> 00:06:35,220
+Si necesitas un resumen que se actualice
+
+186
+00:06:35,300 --> 00:06:38,180
+solo, o que alimente otros cálculos,
+
+187
+00:06:38,260 --> 00:06:40,660
+usa agrupar por o pivotar por.
+
+188
+00:06:41,180 --> 00:06:44,180
+Y si usas tabla dinámica, acostúmbrate a
+
+189
+00:06:44,212 --> 00:06:46,900
+presionar actualizar antes de cualquier
+
+190
+00:06:46,980 --> 00:06:47,620
+reunión.
+
+191
+00:06:48,020 --> 00:06:49,460
+Lo que veo en las oficinas:
+
+192
+00:06:49,636 --> 00:06:52,340
+casi nadie recuerda actualizar sus tablas
+
+193
+00:06:52,400 --> 00:06:53,220
+dinámicas.
+
+194
+00:06:53,400 --> 00:06:55,300
+Por eso, en los informes que se
+
+195
+00:06:55,353 --> 00:06:58,340
+revisan todos los días, prefiero las fórmulas.
+
+196
+00:06:58,553 --> 00:07:00,740
+En los que se exploran una vez,
+
+197
+00:07:01,007 --> 00:07:02,500
+la tabla dinámica.
+
+198
+00:07:02,900 --> 00:07:03,780
+El veredicto:
+
+199
+00:07:03,960 --> 00:07:06,340
+las tablas dinámicas no están
+
+200
+00:07:06,420 --> 00:07:09,140
+obsoletas, pero ya no son la única
+
+201
+00:07:09,209 --> 00:07:09,700
+opción.
+
+202
+00:07:09,993 --> 00:07:11,700
+Lo que sigue valiendo:
+
+203
+00:07:11,847 --> 00:07:14,500
+saber armarlas, convertir tus
+
+204
+00:07:14,580 --> 00:07:16,900
+datos en tabla y entender
+
+205
+00:07:17,060 --> 00:07:18,900
+cuándo hay que actualizar.
+
+206
+00:07:19,247 --> 00:07:22,060
+Lo que deberías dejar de hacer:
+
+207
+00:07:22,164 --> 00:07:24,980
+usar tablas dinámicas para informes diarios
+
+208
+00:07:25,047 --> 00:07:27,860
+esperando que se actualicen solas, porque no
+
+209
+00:07:27,887 --> 00:07:28,420
+lo hacen.
+
+210
+00:07:28,820 --> 00:07:29,860
+Te dejo un reto.
+
+211
+00:07:30,140 --> 00:07:32,740
+Toma cualquier tabla de ventas que tengas
+
+212
+00:07:33,020 --> 00:07:35,060
+y arma el mismo resumen de las
+
+213
+00:07:35,100 --> 00:07:36,180
+dos formas:
+
+214
+00:07:36,240 --> 00:07:39,220
+una tabla dinámica y un agrupar por,
+
+215
+00:07:39,320 --> 00:07:40,660
+uno al lado del otro.
+
+216
+00:07:40,820 --> 00:07:43,300
+Después cambia un solo
+
+217
+00:07:43,428 --> 00:07:45,700
+dato y mira cuál de los dos
+
+218
+00:07:45,833 --> 00:07:47,140
+se entera primero.
+
+219
+00:07:47,353 --> 00:07:49,380
+Es la mejor manera de entender la
+
+220
+00:07:49,445 --> 00:07:52,420
+diferencia, y de no olvidarla nunca.
+
+221
+00:07:52,820 --> 00:07:54,180
+Y tú, ¿qué usas más:
+
+222
+00:07:54,240 --> 00:07:56,980
+tablas dinámicas o fórmulas como agrupar por?
+
+223
+00:07:57,273 --> 00:07:59,860
+Cuéntame en los comentarios y por qué.
+
+224
+00:08:00,260 --> 00:08:02,900
+En el canal tienes videos de tablas
+
+225
+00:08:02,960 --> 00:08:05,780
+dinámicas y de agrupar por
+
+226
+00:08:05,980 --> 00:08:08,500
+que explican estos temas con mayor
+
+227
+00:08:08,560 --> 00:08:11,380
+profundidad, con pantallas reales de
+
+228
+00:08:11,460 --> 00:08:11,940
+Excel.
+
+229
+00:08:12,380 --> 00:08:14,980
+Y pásate por la tienda, en edwin
+
+230
+00:08:15,060 --> 00:08:17,780
+ortiz punto net, donde encontrarás
+
+231
+00:08:17,860 --> 00:08:20,500
+muchas soluciones hechas con Excel.
+
+232
+00:08:20,900 --> 00:08:22,580
+En el próximo video te muestro por
+
+233
+00:08:22,640 --> 00:08:25,060
+qué ocultar filas en Excel no protege
+
+234
+00:08:25,120 --> 00:08:28,100
+tus datos, y cómo protegerlos de verdad.
+
+235
+00:08:28,240 --> 00:08:30,340
+Suscríbete para no perdértelo.
+
+236
+00:08:30,500 --> 00:08:31,620
+Y recuerda:
+
+237
+00:08:31,673 --> 00:08:33,780
+vamos en busca del poder tecnológico.

@@ -1,0 +1,295 @@
+{
+  "num": "13",
+  "titulo": "Excel encuentra el error en un segundo",
+  "texto": "Y ahora lo interesante. En Excel, el precio absurdo apareció con una sola fórmula: el máximo de la columna de precios. Trescientos cuarenta y uno, cuando la mediana es tres coma ochenta y cuatro. Con buscar equis encontré el ID de esa venta en un segundo. No hizo falta estadística avanzada. Solo mirar el valor más alto.",
+  "texto_tts": "Y ahora lo interesante. En Excel, el precio absurdo apareció con una sola fórmula: el máximo de la columna de precios. Trescientos cuarenta y uno, cuando la mediana es tres coma ochenta y cuatro. Con buscar equis encontré el ID de esa venta en un segundo. No hizo falta estadística avanzada. Solo mirar el valor más alto.",
+  "modelo": "eleven_v3",
+  "duracion": 22.64,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "ahora",
+      "inicio": 0.12,
+      "fin": 0.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "interesante.",
+      "inicio": 0.45,
+      "fin": 1.2
+    },
+    {
+      "texto": "En",
+      "inicio": 1.28,
+      "fin": 1.44
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 1.507,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "precio",
+      "inicio": 2.206,
+      "fin": 2.48
+    },
+    {
+      "texto": "absurdo",
+      "inicio": 2.54,
+      "fin": 2.96
+    },
+    {
+      "texto": "apareció",
+      "inicio": 3.013,
+      "fin": 3.52
+    },
+    {
+      "texto": "con",
+      "inicio": 3.58,
+      "fin": 3.76
+    },
+    {
+      "texto": "una",
+      "inicio": 3.86,
+      "fin": 4.16
+    },
+    {
+      "texto": "sola",
+      "inicio": 4.208,
+      "fin": 4.4
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 4.44,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 5.253,
+      "fin": 6.0
+    },
+    {
+      "texto": "máximo",
+      "inicio": 6.091,
+      "fin": 6.64
+    },
+    {
+      "texto": "de",
+      "inicio": 6.747,
+      "fin": 6.96
+    },
+    {
+      "texto": "la",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "columna",
+      "inicio": 7.09,
+      "fin": 7.44
+    },
+    {
+      "texto": "de",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "precios.",
+      "inicio": 7.59,
+      "fin": 8.24
+    },
+    {
+      "texto": "Trescientos",
+      "inicio": 8.84,
+      "fin": 9.84
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 9.867,
+      "fin": 10.2
+    },
+    {
+      "texto": "y",
+      "inicio": 10.22,
+      "fin": 10.24
+    },
+    {
+      "texto": "uno,",
+      "inicio": 10.3,
+      "fin": 10.76
+    },
+    {
+      "texto": "cuando",
+      "inicio": 10.8,
+      "fin": 11.04
+    },
+    {
+      "texto": "la",
+      "inicio": 11.067,
+      "fin": 11.12
+    },
+    {
+      "texto": "mediana",
+      "inicio": 11.18,
+      "fin": 11.52
+    },
+    {
+      "texto": "es",
+      "inicio": 11.573,
+      "fin": 11.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.696,
+      "fin": 11.76
+    },
+    {
+      "texto": "coma",
+      "inicio": 11.808,
+      "fin": 12.0
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 12.04,
+      "fin": 12.32
+    },
+    {
+      "texto": "y",
+      "inicio": 12.4,
+      "fin": 12.48
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 12.526,
+      "fin": 12.96
+    },
+    {
+      "texto": "Con",
+      "inicio": 13.3,
+      "fin": 14.32
+    },
+    {
+      "texto": "buscar",
+      "inicio": 14.377,
+      "fin": 14.72
+    },
+    {
+      "texto": "equis",
+      "inicio": 14.82,
+      "fin": 15.28
+    },
+    {
+      "texto": "encontré",
+      "inicio": 15.36,
+      "fin": 15.92
+    },
+    {
+      "texto": "el",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "ID",
+      "inicio": 16.133,
+      "fin": 16.4
+    },
+    {
+      "texto": "de",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.52,
+      "fin": 16.64
+    },
+    {
+      "texto": "venta",
+      "inicio": 16.707,
+      "fin": 17.04
+    },
+    {
+      "texto": "en",
+      "inicio": 17.12,
+      "fin": 17.28
+    },
+    {
+      "texto": "un",
+      "inicio": 17.333,
+      "fin": 17.44
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 17.5,
+      "fin": 18.0
+    },
+    {
+      "texto": "No",
+      "inicio": 18.267,
+      "fin": 18.8
+    },
+    {
+      "texto": "hizo",
+      "inicio": 18.832,
+      "fin": 18.96
+    },
+    {
+      "texto": "falta",
+      "inicio": 19.013,
+      "fin": 19.28
+    },
+    {
+      "texto": "estadística",
+      "inicio": 19.32,
+      "fin": 19.76
+    },
+    {
+      "texto": "avanzada.",
+      "inicio": 19.813,
+      "fin": 20.76
+    },
+    {
+      "texto": "Solo",
+      "inicio": 20.848,
+      "fin": 21.2
+    },
+    {
+      "texto": "mirar",
+      "inicio": 21.24,
+      "fin": 21.52
+    },
+    {
+      "texto": "el",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "valor",
+      "inicio": 21.653,
+      "fin": 21.92
+    },
+    {
+      "texto": "más",
+      "inicio": 21.98,
+      "fin": 22.16
+    },
+    {
+      "texto": "alto.",
+      "inicio": 22.24,
+      "fin": 22.64
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: CONTAR frente a CONTARA",
+  "texto": "Segundo ejemplo. Al lado, uso contara, con A al final, sobre el mismo rango. contara cuenta todas las celdas que no están vacías, sin importar qué tengan. Me da ocho. ¿Y la diferencia entre ocho y seis? Son las dos celdas con texto: el pendiente y el ene a. Esa resta es un detector rápido de textos en una columna que debería tener solo números. contara es la protagonista del próximo video.",
+  "texto_tts": "Segundo ejemplo. Al lado, uso contara, con A al final, sobre el mismo rango. contara cuenta todas las celdas que no están vacías, sin importar qué tengan. Me da ocho. ¿Y la diferencia entre ocho y seis? Son las dos celdas con texto: el pendiente y el ene a. Esa resta es un detector rápido de textos en una columna que debería tener solo números. contara es la protagonista del próximo video.",
+  "modelo": "eleven_v3",
+  "duracion": 33.6,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.37,
+      "fin": 0.88
+    },
+    {
+      "texto": "Al",
+      "inicio": 1.12,
+      "fin": 1.6
+    },
+    {
+      "texto": "lado,",
+      "inicio": 1.696,
+      "fin": 2.16
+    },
+    {
+      "texto": "uso",
+      "inicio": 2.26,
+      "fin": 2.56
+    },
+    {
+      "texto": "contara,",
+      "inicio": 2.624,
+      "fin": 3.28
+    },
+    {
+      "texto": "con",
+      "inicio": 3.34,
+      "fin": 3.52
+    },
+    {
+      "texto": "A",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "al",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "final,",
+      "inicio": 3.987,
+      "fin": 4.48
+    },
+    {
+      "texto": "sobre",
+      "inicio": 4.52,
+      "fin": 4.72
+    },
+    {
+      "texto": "el",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "mismo",
+      "inicio": 4.853,
+      "fin": 5.12
+    },
+    {
+      "texto": "rango.",
+      "inicio": 5.2,
+      "fin": 5.92
+    },
+    {
+      "texto": "contara",
+      "inicio": 6.064,
+      "fin": 6.88
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 7.074,
+      "fin": 8.24
+    },
+    {
+      "texto": "todas",
+      "inicio": 8.4,
+      "fin": 9.2
+    },
+    {
+      "texto": "las",
+      "inicio": 9.24,
+      "fin": 9.36
+    },
+    {
+      "texto": "celdas",
+      "inicio": 9.44,
+      "fin": 9.92
+    },
+    {
+      "texto": "que",
+      "inicio": 9.98,
+      "fin": 10.16
+    },
+    {
+      "texto": "no",
+      "inicio": 10.267,
+      "fin": 10.48
+    },
+    {
+      "texto": "están",
+      "inicio": 10.573,
+      "fin": 11.04
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 11.12,
+      "fin": 11.92
+    },
+    {
+      "texto": "sin",
+      "inicio": 11.98,
+      "fin": 12.16
+    },
+    {
+      "texto": "importar",
+      "inicio": 12.206,
+      "fin": 12.56
+    },
+    {
+      "texto": "qué",
+      "inicio": 12.6,
+      "fin": 12.72
+    },
+    {
+      "texto": "tengan.",
+      "inicio": 12.76,
+      "fin": 13.36
+    },
+    {
+      "texto": "Me",
+      "inicio": 13.707,
+      "fin": 14.4
+    },
+    {
+      "texto": "da",
+      "inicio": 14.453,
+      "fin": 14.56
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 14.8,
+      "fin": 15.36
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 15.8,
+      "fin": 16.24
+    },
+    {
+      "texto": "la",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 16.364,
+      "fin": 16.8
+    },
+    {
+      "texto": "entre",
+      "inicio": 16.853,
+      "fin": 17.12
+    },
+    {
+      "texto": "ocho",
+      "inicio": 17.28,
+      "fin": 17.6
+    },
+    {
+      "texto": "y",
+      "inicio": 17.8,
+      "fin": 18.0
+    },
+    {
+      "texto": "seis?",
+      "inicio": 18.096,
+      "fin": 18.56
+    },
+    {
+      "texto": "Son",
+      "inicio": 18.74,
+      "fin": 19.28
+    },
+    {
+      "texto": "las",
+      "inicio": 19.32,
+      "fin": 19.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.5,
+      "fin": 19.68
+    },
+    {
+      "texto": "celdas",
+      "inicio": 19.76,
+      "fin": 20.16
+    },
+    {
+      "texto": "con",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "texto:",
+      "inicio": 20.4,
+      "fin": 21.12
+    },
+    {
+      "texto": "el",
+      "inicio": 21.147,
+      "fin": 21.2
+    },
+    {
+      "texto": "pendiente",
+      "inicio": 21.28,
+      "fin": 22.32
+    },
+    {
+      "texto": "y",
+      "inicio": 22.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "el",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "ene",
+      "inicio": 22.827,
+      "fin": 23.12
+    },
+    {
+      "texto": "a.",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "texto": "Esa",
+      "inicio": 24.0,
+      "fin": 24.64
+    },
+    {
+      "texto": "resta",
+      "inicio": 24.72,
+      "fin": 25.12
+    },
+    {
+      "texto": "es",
+      "inicio": 25.227,
+      "fin": 25.44
+    },
+    {
+      "texto": "un",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "detector",
+      "inicio": 25.573,
+      "fin": 26.0
+    },
+    {
+      "texto": "rápido",
+      "inicio": 26.08,
+      "fin": 26.56
+    },
+    {
+      "texto": "de",
+      "inicio": 26.587,
+      "fin": 26.64
+    },
+    {
+      "texto": "textos",
+      "inicio": 26.704,
+      "fin": 27.12
+    },
+    {
+      "texto": "en",
+      "inicio": 27.2,
+      "fin": 27.36
+    },
+    {
+      "texto": "una",
+      "inicio": 27.4,
+      "fin": 27.52
+    },
+    {
+      "texto": "columna",
+      "inicio": 27.58,
+      "fin": 28.0
+    },
+    {
+      "texto": "que",
+      "inicio": 28.04,
+      "fin": 28.16
+    },
+    {
+      "texto": "debería",
+      "inicio": 28.187,
+      "fin": 28.4
+    },
+    {
+      "texto": "tener",
+      "inicio": 28.453,
+      "fin": 28.72
+    },
+    {
+      "texto": "solo",
+      "inicio": 28.848,
+      "fin": 29.36
+    },
+    {
+      "texto": "números.",
+      "inicio": 29.42,
+      "fin": 29.92
+    },
+    {
+      "texto": "contara",
+      "inicio": 30.144,
+      "fin": 31.36
+    },
+    {
+      "texto": "es",
+      "inicio": 31.44,
+      "fin": 31.6
+    },
+    {
+      "texto": "la",
+      "inicio": 31.653,
+      "fin": 31.76
+    },
+    {
+      "texto": "protagonista",
+      "inicio": 31.804,
+      "fin": 32.4
+    },
+    {
+      "texto": "del",
+      "inicio": 32.44,
+      "fin": 32.56
+    },
+    {
+      "texto": "próximo",
+      "inicio": 32.62,
+      "fin": 33.04
+    },
+    {
+      "texto": "video.",
+      "inicio": 33.107,
+      "fin": 33.6
+    }
+  ]
+}

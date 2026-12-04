@@ -1,0 +1,979 @@
+1
+00:00:00,107 --> 00:00:02,800
+Quinientos nombres completos, y necesitas
+
+2
+00:00:02,864 --> 00:00:04,160
+solo el nombre de pila.
+
+3
+00:00:04,720 --> 00:00:07,200
+O quinientos correos, y
+
+4
+00:00:07,267 --> 00:00:09,600
+necesitas solo el usuario.
+
+5
+00:00:09,760 --> 00:00:12,240
+Mucha gente lo hace a mano, fila
+
+6
+00:00:12,300 --> 00:00:14,240
+por fila, durante minutos.
+
+7
+00:00:14,400 --> 00:00:16,960
+Excel lo hace con un ejemplo y
+
+8
+00:00:17,000 --> 00:00:18,640
+una combinación de teclas.
+
+9
+00:00:18,800 --> 00:00:21,360
+Pero ojo, porque en mi prueba
+
+10
+00:00:21,440 --> 00:00:23,360
+también se equivocó, y te voy a
+
+11
+00:00:23,410 --> 00:00:25,360
+mostrar exactamente dónde.
+
+12
+00:00:26,000 --> 00:00:27,760
+¡Bienvenidos, amigos del canal!
+
+13
+00:00:28,120 --> 00:00:30,880
+Vamos en busca del poder
+
+14
+00:00:30,976 --> 00:00:32,640
+tecnológico.
+
+15
+00:00:32,720 --> 00:00:35,480
+Esto es Excel sin filtros.
+
+16
+00:00:35,590 --> 00:00:38,080
+Quédate hasta el final, porque te voy
+
+17
+00:00:38,120 --> 00:00:40,640
+a mostrar cuándo usar el relleno
+
+18
+00:00:40,789 --> 00:00:43,760
+rápido y cuándo una fórmula
+
+19
+00:00:43,920 --> 00:00:44,960
+es mejor.
+
+20
+00:00:45,360 --> 00:00:47,360
+Antes de que todos habláramos de inteligencia
+
+21
+00:00:47,425 --> 00:00:49,920
+artificial, Excel ya tenía una función que
+
+22
+00:00:49,966 --> 00:00:51,120
+aprende de ejemplos.
+
+23
+00:00:51,280 --> 00:00:53,760
+Se llama relleno rápido, y llegó en
+
+24
+00:00:53,827 --> 00:00:55,120
+Excel dos mil trece.
+
+25
+00:00:55,440 --> 00:00:58,400
+Nació en Microsoft Research, del
+
+26
+00:00:58,450 --> 00:01:01,440
+trabajo del investigador Sumit Gulwani sobre
+
+27
+00:01:01,493 --> 00:01:02,800
+síntesis de programas:
+
+28
+00:01:02,853 --> 00:01:05,200
+tú das un ejemplo, y Excel deduce
+
+29
+00:01:05,253 --> 00:01:06,880
+un pequeño programa que lo repite en
+
+30
+00:01:06,900 --> 00:01:07,840
+las demás filas.
+
+31
+00:01:08,240 --> 00:01:10,320
+Y sigue siendo de las herramientas más
+
+32
+00:01:10,560 --> 00:01:13,440
+útiles, porque limpiar y separar
+
+33
+00:01:13,533 --> 00:01:16,400
+datos es probablemente la tarea más repetitiva
+
+34
+00:01:16,507 --> 00:01:17,440
+en una oficina.
+
+35
+00:01:17,840 --> 00:01:20,080
+Nombres, correos, códigos de
+
+36
+00:01:20,152 --> 00:01:22,000
+productos, direcciones.
+
+37
+00:01:22,128 --> 00:01:24,080
+Todo eso que llega pegado en una
+
+38
+00:01:24,144 --> 00:01:26,640
+sola columna y hay que separar.
+
+39
+00:01:27,040 --> 00:01:27,840
+El escenario:
+
+40
+00:01:28,020 --> 00:01:30,640
+una lista de clientes con el nombre
+
+41
+00:01:30,711 --> 00:01:33,280
+completo en una columna y el correo
+
+42
+00:01:33,360 --> 00:01:34,800
+en otra.
+
+43
+00:01:34,840 --> 00:01:35,600
+Y el pedido:
+
+44
+00:01:35,850 --> 00:01:37,610
+Necesito el nombre de pila de cada
+
+45
+00:01:37,670 --> 00:01:40,330
+cliente para personalizar un correo, y el
+
+46
+00:01:40,380 --> 00:01:42,090
+usuario de cada correo para el sistema
+
+47
+00:01:42,157 --> 00:01:45,850
+nuevo.
+
+48
+00:01:46,250 --> 00:01:46,890
+Las reglas:
+
+49
+00:01:46,970 --> 00:01:48,970
+comparar la forma manual con el relleno
+
+50
+00:01:49,039 --> 00:01:49,530
+rápido.
+
+51
+00:01:49,642 --> 00:01:52,330
+Contar cuántos pasos lleva cada una.
+
+52
+00:01:52,370 --> 00:01:54,890
+Y revisar cada resultado, uno por uno,
+
+53
+00:01:54,947 --> 00:01:57,690
+porque rápido no siempre significa correcto.
+
+54
+00:01:58,090 --> 00:01:59,930
+La forma manual:
+
+55
+00:01:59,983 --> 00:02:02,810
+lees el nombre completo, escribes el
+
+56
+00:02:02,867 --> 00:02:04,250
+nombre de pila en la celda de
+
+57
+00:02:04,277 --> 00:02:06,810
+al lado, y bajas a la siguiente.
+
+58
+00:02:07,010 --> 00:02:09,410
+Una escritura por fila.
+
+59
+00:02:09,560 --> 00:02:11,850
+Con seis filas es soportable.
+
+60
+00:02:12,070 --> 00:02:15,050
+Con quinientas, es una mañana entera,
+
+61
+00:02:15,410 --> 00:02:17,850
+y con muchas oportunidades de equivocarte por
+
+62
+00:02:17,930 --> 00:02:18,650
+cansancio.
+
+63
+00:02:19,050 --> 00:02:20,170
+Con relleno rápido:
+
+64
+00:02:20,223 --> 00:02:22,730
+escribo un solo ejemplo, Ana María, en
+
+65
+00:02:22,783 --> 00:02:23,690
+la primera fila.
+
+66
+00:02:23,983 --> 00:02:26,090
+Me paso a la celda de abajo
+
+67
+00:02:26,210 --> 00:02:29,050
+y presiono control, shift y E.
+
+68
+00:02:29,237 --> 00:02:31,610
+Excel llena toda la columna en un
+
+69
+00:02:31,658 --> 00:02:32,330
+instante.
+
+70
+00:02:32,570 --> 00:02:35,530
+Un ejemplo y tres teclas, sin
+
+71
+00:02:35,587 --> 00:02:38,410
+importar si son seis filas o quinientas.
+
+72
+00:02:38,810 --> 00:02:40,570
+Y ojo con este detalle, que
+
+73
+00:02:40,634 --> 00:02:41,850
+probé:
+
+74
+00:02:41,877 --> 00:02:44,010
+en Excel en español el atajo es
+
+75
+00:02:44,100 --> 00:02:46,170
+control, shift y E.
+
+76
+00:02:46,330 --> 00:02:48,650
+Control E, sola,
+
+77
+00:02:48,730 --> 00:02:50,650
+selecciona toda la tabla.
+
+78
+00:02:50,917 --> 00:02:53,210
+Si tu Excel está en inglés, ahí
+
+79
+00:02:53,290 --> 00:02:54,970
+sí es control E.
+
+80
+00:02:55,120 --> 00:02:58,090
+También está en la pestaña datos, con
+
+81
+00:02:58,117 --> 00:02:59,850
+el botón relleno rápido.
+
+82
+00:03:00,250 --> 00:03:01,610
+Prueba uno:
+
+83
+00:03:01,637 --> 00:03:02,810
+el usuario del correo.
+
+84
+00:03:03,183 --> 00:03:05,850
+Escribí ana punto ruiz como
+
+85
+00:03:05,920 --> 00:03:08,810
+ejemplo, y relleno rápido sacó todos
+
+86
+00:03:08,850 --> 00:03:10,170
+los demás:
+
+87
+00:03:10,210 --> 00:03:13,050
+luis punto peña, marta,
+
+88
+00:03:13,110 --> 00:03:15,730
+pedro punto gómez y sofía.
+
+89
+00:03:15,860 --> 00:03:18,010
+Cinco de cinco, perfecto.
+
+90
+00:03:18,170 --> 00:03:21,050
+Cuando el patrón es claro, como todo
+
+91
+00:03:21,077 --> 00:03:23,050
+lo que está antes de la arroba,
+
+92
+00:03:23,103 --> 00:03:24,810
+relleno rápido no falla.
+
+93
+00:03:25,210 --> 00:03:25,930
+Prueba dos:
+
+94
+00:03:26,063 --> 00:03:27,570
+el nombre de pila.
+
+95
+00:03:27,663 --> 00:03:30,410
+Le di dos ejemplos, Ana María y
+
+96
+00:03:30,490 --> 00:03:31,050
+Luis.
+
+97
+00:03:31,290 --> 00:03:34,170
+Acertó en Marta Lucía y en Pedro.
+
+98
+00:03:34,362 --> 00:03:36,650
+Pero con Sofía Torres Vega
+
+99
+00:03:36,750 --> 00:03:39,690
+devolvió Sofía Torres, y con Juan
+
+100
+00:03:39,747 --> 00:03:42,410
+Carlos Pérez Mora devolvió Juan Carlos
+
+101
+00:03:42,463 --> 00:03:42,970
+Pérez.
+
+102
+00:03:43,183 --> 00:03:45,690
+Se equivocó en dos de seis.
+
+103
+00:03:46,090 --> 00:03:46,490
+¿Por qué?
+
+104
+00:03:46,530 --> 00:03:49,450
+Porque relleno rápido dedujo una regla:
+
+105
+00:03:49,690 --> 00:03:51,850
+quitar la última palabra.
+
+106
+00:03:52,050 --> 00:03:54,890
+Con nombres de un solo apellido funciona.
+
+107
+00:03:55,082 --> 00:03:57,770
+Pero en Latinoamérica es común tener dos
+
+108
+00:03:57,850 --> 00:04:00,330
+apellidos, y ahí la regla falla.
+
+109
+00:04:00,490 --> 00:04:02,730
+Excel no sabe qué es un nombre
+
+110
+00:04:02,850 --> 00:04:04,090
+y qué es un apellido.
+
+111
+00:04:04,266 --> 00:04:07,010
+Solo ve patrones de texto.
+
+112
+00:04:07,230 --> 00:04:08,890
+Y no te avisa cuando duda.
+
+113
+00:04:09,157 --> 00:04:11,770
+Es exactamente lo mismo que vimos con
+
+114
+00:04:11,797 --> 00:04:14,090
+la inteligencia artificial en otros videos de
+
+115
+00:04:14,138 --> 00:04:15,530
+esta serie:
+
+116
+00:04:15,574 --> 00:04:18,490
+herramientas muy rápidas, que dan resultados con
+
+117
+00:04:18,554 --> 00:04:21,290
+mucha seguridad, y que necesitan a alguien
+
+118
+00:04:21,350 --> 00:04:23,850
+que conozca los datos para revisarlos.
+
+119
+00:04:24,143 --> 00:04:26,570
+La diferencia es que aquí la revisión
+
+120
+00:04:26,650 --> 00:04:28,330
+toma diez segundos.
+
+121
+00:04:28,730 --> 00:04:30,970
+Y relleno rápido no solo separa:
+
+122
+00:04:31,160 --> 00:04:33,290
+también une y
+
+123
+00:04:33,354 --> 00:04:34,170
+transforma.
+
+124
+00:04:34,590 --> 00:04:37,450
+Tenía el nombre en una columna y
+
+125
+00:04:37,477 --> 00:04:39,610
+el apellido en otra, los dos en
+
+126
+00:04:39,670 --> 00:04:40,490
+minúsculas.
+
+127
+00:04:40,863 --> 00:04:43,130
+Escribí Ana Ruiz, con
+
+128
+00:04:43,170 --> 00:04:45,770
+mayúsculas, presioné control,
+
+129
+00:04:45,850 --> 00:04:48,250
+shift y E, y armó todos los
+
+130
+00:04:48,300 --> 00:04:50,490
+nombres completos con la primera letra en
+
+131
+00:04:50,530 --> 00:04:51,770
+mayúscula.
+
+132
+00:04:52,090 --> 00:04:54,650
+Y con códigos como P doscientos cinco
+
+133
+00:04:54,850 --> 00:04:57,690
+o PX treinta y tres, con un
+
+134
+00:04:57,738 --> 00:05:00,410
+solo ejemplo sacó el número de todos,
+
+135
+00:05:00,490 --> 00:05:03,450
+incluso con prefijos de distinto largo.
+
+136
+00:05:03,637 --> 00:05:06,410
+Ahí no se equivocó en ninguno.
+
+137
+00:05:06,810 --> 00:05:08,250
+¿Y si presionas el atajo y no
+
+138
+00:05:08,314 --> 00:05:09,050
+pasa nada?
+
+139
+00:05:09,210 --> 00:05:11,290
+Primero, revisa el idioma:
+
+140
+00:05:11,317 --> 00:05:13,930
+en Excel en inglés es control E,
+
+141
+00:05:14,250 --> 00:05:16,970
+y en español, control, shift
+
+142
+00:05:17,170 --> 00:05:17,770
+y E.
+
+143
+00:05:18,030 --> 00:05:20,170
+Después revisa tres cosas.
+
+144
+00:05:20,463 --> 00:05:22,490
+El ejemplo tiene que estar en una
+
+145
+00:05:22,560 --> 00:05:24,490
+columna pegada a los datos.
+
+146
+00:05:24,783 --> 00:05:27,530
+No puede haber filas vacías en medio,
+
+147
+00:05:27,564 --> 00:05:29,850
+porque Excel se detiene en la primera.
+
+148
+00:05:30,130 --> 00:05:32,810
+Y la opción de relleno rápido automático
+
+149
+00:05:32,890 --> 00:05:35,690
+debe estar activada, en archivo,
+
+150
+00:05:35,779 --> 00:05:37,690
+opciones, avanzadas.
+
+151
+00:05:38,010 --> 00:05:40,970
+Si nada de eso funciona, escribe un
+
+152
+00:05:41,020 --> 00:05:42,810
+segundo ejemplo:
+
+153
+00:05:42,890 --> 00:05:45,610
+a veces Excel necesita dos para
+
+154
+00:05:45,654 --> 00:05:46,570
+entender el patrón.
+
+155
+00:05:46,970 --> 00:05:47,930
+El resultado.
+
+156
+00:05:48,117 --> 00:05:50,890
+En tiempo, relleno rápido
+
+157
+00:05:51,050 --> 00:05:52,650
+gana por goleada:
+
+158
+00:05:52,703 --> 00:05:54,330
+un ejemplo frente a una escritura por
+
+159
+00:05:54,410 --> 00:05:55,170
+fila.
+
+160
+00:05:55,317 --> 00:05:57,290
+En precisión, depende del
+
+161
+00:05:57,370 --> 00:05:58,330
+patrón:
+
+162
+00:05:58,383 --> 00:06:00,730
+cinco de cinco en los correos, cuatro
+
+163
+00:06:00,783 --> 00:06:02,090
+de seis en los nombres.
+
+164
+00:06:02,330 --> 00:06:04,650
+En errores, los dos fallos fueron
+
+165
+00:06:04,690 --> 00:06:05,770
+silenciosos:
+
+166
+00:06:05,850 --> 00:06:08,810
+Sofía Torres parece un nombre perfectamente normal.
+
+167
+00:06:09,210 --> 00:06:12,170
+Y en calidad, el resultado son valores
+
+168
+00:06:12,250 --> 00:06:13,850
+fijos, no fórmulas.
+
+169
+00:06:14,250 --> 00:06:16,250
+Eso de valores fijos importa.
+
+170
+00:06:16,610 --> 00:06:19,370
+Relleno rápido escribe el resultado una sola
+
+171
+00:06:19,470 --> 00:06:19,850
+vez.
+
+172
+00:06:20,117 --> 00:06:22,330
+Si mañana corriges un nombre en la
+
+173
+00:06:22,380 --> 00:06:25,370
+columna original, la columna del relleno rápido
+
+174
+00:06:25,477 --> 00:06:26,970
+no se entera.
+
+175
+00:06:27,114 --> 00:06:29,690
+Para datos que cambian, necesitas una
+
+176
+00:06:29,730 --> 00:06:30,250
+fórmula.
+
+177
+00:06:30,650 --> 00:06:32,330
+Y aquí están las fórmulas modernas de
+
+178
+00:06:32,410 --> 00:06:32,970
+texto.
+
+179
+00:06:33,114 --> 00:06:36,010
+Texto antes, con un espacio, devuelve
+
+180
+00:06:36,063 --> 00:06:38,410
+lo que está antes del primer espacio:
+
+181
+00:06:38,470 --> 00:06:39,130
+Sofía.
+
+182
+00:06:39,338 --> 00:06:42,170
+Texto después, con menos uno,
+
+183
+00:06:42,232 --> 00:06:44,330
+devuelve la última palabra:
+
+184
+00:06:44,410 --> 00:06:44,970
+Vega.
+
+185
+00:06:45,370 --> 00:06:48,330
+Y dividir texto separa todas las palabras
+
+186
+00:06:48,383 --> 00:06:49,530
+en columnas:
+
+187
+00:06:49,610 --> 00:06:52,330
+Juan, Carlos, Pérez y Mora.
+
+188
+00:06:52,677 --> 00:06:55,370
+Se actualizan solas y tú decides la
+
+189
+00:06:55,450 --> 00:06:57,370
+regla, en lugar de que Excel la
+
+190
+00:06:57,410 --> 00:06:58,170
+adivine.
+
+191
+00:06:58,570 --> 00:07:00,730
+Entonces, ¿cuándo usar cada uno?
+
+192
+00:07:01,090 --> 00:07:03,610
+Relleno rápido, para
+
+193
+00:07:03,690 --> 00:07:05,930
+limpiezas de una sola vez con un
+
+194
+00:07:05,990 --> 00:07:07,690
+patrón claro, como
+
+195
+00:07:07,783 --> 00:07:10,490
+correos, códigos o fechas en
+
+196
+00:07:10,570 --> 00:07:11,050
+texto.
+
+197
+00:07:11,770 --> 00:07:14,650
+Fórmulas, cuando los datos
+
+198
+00:07:14,730 --> 00:07:16,970
+van a cambiar o cuando la regla
+
+199
+00:07:17,010 --> 00:07:19,850
+tiene excepciones, como los nombres con dos
+
+200
+00:07:19,903 --> 00:07:20,650
+apellidos.
+
+201
+00:07:20,970 --> 00:07:23,210
+Y en los dos casos, revisa una
+
+202
+00:07:23,270 --> 00:07:25,050
+muestra antes de entregar.
+
+203
+00:07:25,450 --> 00:07:27,050
+Mi truco con el relleno rápido:
+
+204
+00:07:27,150 --> 00:07:30,090
+después de usarlo, ordeno la columna
+
+205
+00:07:30,183 --> 00:07:32,730
+nueva y miro los resultados más largos
+
+206
+00:07:32,810 --> 00:07:33,850
+y los más cortos.
+
+207
+00:07:34,143 --> 00:07:36,730
+Ahí aparecen casi siempre los casos donde
+
+208
+00:07:36,757 --> 00:07:37,450
+se equivocó.
+
+209
+00:07:37,850 --> 00:07:38,810
+El veredicto:
+
+210
+00:07:39,002 --> 00:07:41,610
+deja de escribir a mano fila por
+
+211
+00:07:41,706 --> 00:07:42,170
+fila.
+
+212
+00:07:42,290 --> 00:07:44,090
+Eso sí es tiempo perdido.
+
+213
+00:07:44,330 --> 00:07:45,850
+Lo que sigue valiendo:
+
+214
+00:07:45,978 --> 00:07:48,970
+usar relleno rápido para patrones claros,
+
+215
+00:07:49,037 --> 00:07:51,690
+revisar una muestra del resultado, y
+
+216
+00:07:51,750 --> 00:07:53,850
+conocer las fórmulas de texto para cuando
+
+217
+00:07:53,903 --> 00:07:55,690
+la regla es más complicada.
+
+218
+00:07:56,090 --> 00:07:58,970
+Rápido y revisado, siempre gana
+
+219
+00:07:59,090 --> 00:08:00,330
+a rápido y ya.
+
+220
+00:08:00,730 --> 00:08:01,690
+Te dejo un reto.
+
+221
+00:08:02,250 --> 00:08:05,050
+Escribe diez nombres con
+
+222
+00:08:05,130 --> 00:08:08,090
+dos apellidos y separa el nombre de
+
+223
+00:08:08,130 --> 00:08:09,770
+pila de dos formas:
+
+224
+00:08:09,950 --> 00:08:12,650
+con relleno rápido y con texto
+
+225
+00:08:12,730 --> 00:08:13,290
+antes.
+
+226
+00:08:13,730 --> 00:08:16,570
+Cuenta cuántos aciertos tiene cada una.
+
+227
+00:08:16,837 --> 00:08:18,410
+Te vas a sorprender.
+
+228
+00:08:18,810 --> 00:08:20,170
+Cuéntame en los comentarios:
+
+229
+00:08:20,370 --> 00:08:22,650
+¿ya conocías el relleno rápido?
+
+230
+00:08:23,050 --> 00:08:24,890
+¿Y en qué tarea te ha ahorrado
+
+231
+00:08:24,950 --> 00:08:25,690
+más tiempo?
+
+232
+00:08:26,090 --> 00:08:28,170
+En el canal tienes videos de funciones
+
+233
+00:08:28,197 --> 00:08:30,650
+de texto y de limpieza de datos
+
+234
+00:08:30,710 --> 00:08:32,330
+que explican estos temas con mayor
+
+235
+00:08:32,390 --> 00:08:35,370
+profundidad, con pantallas reales de Excel.
+
+236
+00:08:35,770 --> 00:08:38,090
+Y pásate por la tienda, en edwin
+
+237
+00:08:38,150 --> 00:08:40,890
+ortiz punto net, donde encontrarás muchas
+
+238
+00:08:40,930 --> 00:08:42,730
+soluciones hechas con Excel.
+
+239
+00:08:43,130 --> 00:08:45,370
+Con este video cerramos otro bloque de
+
+240
+00:08:45,423 --> 00:08:47,370
+Excel sin filtros, y lo que viene
+
+241
+00:08:47,503 --> 00:08:50,170
+trae todavía más experimentos.
+
+242
+00:08:50,350 --> 00:08:52,890
+Suscríbete y activa la campana para no
+
+243
+00:08:52,922 --> 00:08:53,690
+perderte nada.
+
+244
+00:08:53,890 --> 00:08:54,730
+Y recuerda:
+
+245
+00:08:54,863 --> 00:08:57,610
+vamos en busca del poder tecnológico.

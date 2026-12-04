@@ -1,0 +1,100 @@
+{
+ "titulo": "¿Las tablas dinámicas siguen siendo necesarias en 2027?",
+ "titulos_alternativos": [
+  "Tabla dinámica vs AGRUPARPOR: la prueba",
+  "Tu tabla dinámica te muestra datos viejos (y no avisa)"
+ ],
+ "intro": "Cambié una venta en los datos y la tabla dinámica siguió mostrando 270 hasta que presioné Actualizar. AGRUPARPOR y PIVOTARPOR, en cambio, se recalcularon al instante. Comparo las dos formas con los mismos datos: cuándo una tabla dinámica sigue siendo la mejor opción, cuándo una fórmula es mejor y cómo evitar los datos viejos.",
+ "aprenderas": [
+  "Por qué la tabla dinámica no se actualiza sola",
+  "Actualizar al abrir y Actualizar todo",
+  "AGRUPARPOR y PIVOTARPOR paso a paso",
+  "Ordenar el resultado con -2",
+  "Cuándo usar cada una"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Prueba 1: resumir",
+  "08": "Prueba 2: el cambio de última hora",
+  "09": "El resultado",
+  "10": "Actualizar",
+  "11": "Prueba 3: cruzar dos campos",
+  "12": "Lo que la tabla dinámica hace mejor",
+  "13": "Lo que la fórmula hace mejor",
+  "14": "Bonus: ordenar y quitar totales",
+  "15": "¿Y si mi Excel no la tiene?",
+  "16": "Resultado",
+  "17": "La regla",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft Support: AGRUPARPOR y PIVOTARPOR (Microsoft 365, 2024)",
+  "Microsoft: tablas dinámicas desde Excel 5 (1993)",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#TablasDinamicas",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "tablas dinamicas excel",
+  "agruparpor excel",
+  "pivotarpor excel",
+  "tabla dinamica no se actualiza",
+  "groupby excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-06 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Tu tabla dinámica te muestra datos viejos #shorts",
+   "descripcion": "Cambié una venta y seguía en 270. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "tablas dinamicas excel",
+    "agruparpor excel",
+    "pivotarpor excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-07 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "AGRUPARPOR: el resumen que se actualiza solo #shorts",
+   "descripcion": "Una fórmula, el mismo resumen, sin Actualizar. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "tablas dinamicas excel",
+    "agruparpor excel",
+    "pivotarpor excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-10 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

@@ -1,0 +1,959 @@
+1
+00:00:00,130 --> 00:00:02,520
+Cien mil quinientas filas de ventas.
+
+2
+00:00:02,587 --> 00:00:05,120
+Un año completo de una cadena de
+
+3
+00:00:05,200 --> 00:00:06,400
+veinte tiendas.
+
+4
+00:00:06,800 --> 00:00:09,760
+Le di el mismo archivo a ChatGPT
+
+5
+00:00:09,920 --> 00:00:12,320
+y a Excel, con cinco
+
+6
+00:00:12,453 --> 00:00:14,080
+trampas escondidas.
+
+7
+00:00:14,520 --> 00:00:17,120
+Y un solo dato mal escrito, entre
+
+8
+00:00:17,180 --> 00:00:20,080
+más de cien mil, cambió dos
+
+9
+00:00:20,213 --> 00:00:22,640
+de las cinco respuestas de la inteligencia
+
+10
+00:00:22,698 --> 00:00:23,360
+artificial.
+
+11
+00:00:23,940 --> 00:00:25,680
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:25,880 --> 00:00:28,560
+Vamos en busca del poder
+
+13
+00:00:28,624 --> 00:00:29,520
+tecnológico.
+
+14
+00:00:29,696 --> 00:00:31,760
+Esto es Excel sin
+
+15
+00:00:31,840 --> 00:00:32,800
+filtros.
+
+16
+00:00:32,920 --> 00:00:35,760
+Quédate hasta el final, porque Excel también
+
+17
+00:00:35,820 --> 00:00:38,640
+tropezó, y de una forma que
+
+18
+00:00:38,720 --> 00:00:40,720
+seguramente te ha pasado.
+
+19
+00:00:41,120 --> 00:00:42,480
+¿Por qué importa esta prueba?
+
+20
+00:00:42,540 --> 00:00:45,360
+Porque hoy cualquiera puede subirle un archivo
+
+21
+00:00:45,486 --> 00:00:48,480
+enorme a la inteligencia artificial y
+
+22
+00:00:48,540 --> 00:00:50,080
+pedirle conclusiones.
+
+23
+00:00:50,256 --> 00:00:53,120
+ChatGPT ya trabaja incluso dentro de
+
+24
+00:00:53,213 --> 00:00:55,840
+Excel, con un complemento que desde mayo
+
+25
+00:00:55,867 --> 00:00:57,280
+de dos mil veintiséis está en todos
+
+26
+00:00:57,320 --> 00:00:58,000
+sus planes.
+
+27
+00:00:58,213 --> 00:00:59,920
+La pregunta ya no es si la
+
+28
+00:01:00,027 --> 00:01:02,000
+IA puede leer cien mil filas.
+
+29
+00:01:02,267 --> 00:01:04,720
+Es si podemos confiar en lo que
+
+30
+00:01:04,787 --> 00:01:05,440
+concluye.
+
+31
+00:01:05,840 --> 00:01:06,640
+El escenario:
+
+32
+00:01:06,800 --> 00:01:09,360
+una cadena de supermercados con veinte
+
+33
+00:01:09,440 --> 00:01:11,600
+tiendas y ocho categorías de
+
+34
+00:01:11,664 --> 00:01:14,320
+productos, de bebidas a carnes.
+
+35
+00:01:14,720 --> 00:01:17,280
+Cada fila es una venta:
+
+36
+00:01:17,373 --> 00:01:19,280
+fecha, tienda,
+
+37
+00:01:19,340 --> 00:01:22,160
+categoría, cantidad y precio.
+
+38
+00:01:22,720 --> 00:01:25,040
+Y la gerente pide lo de siempre:
+
+39
+00:01:25,290 --> 00:01:27,450
+Necesito las ventas del año, las tres
+
+40
+00:01:27,500 --> 00:01:29,770
+mejores tiendas, la mejor categoría y el
+
+41
+00:01:29,810 --> 00:01:30,610
+mejor mes.
+
+42
+00:01:30,660 --> 00:01:31,370
+Hoy mismo.
+
+43
+00:01:31,770 --> 00:01:33,370
+Escondí cinco trampas.
+
+44
+00:01:33,557 --> 00:01:35,770
+Quinientas filas duplicadas.
+
+45
+00:01:35,970 --> 00:01:38,970
+Trescientas dos devoluciones con cantidad negativa.
+
+46
+00:01:39,290 --> 00:01:41,050
+Cien ventas sin precio.
+
+47
+00:01:41,230 --> 00:01:43,690
+Las categorías escritas de veinticuatro
+
+48
+00:01:43,781 --> 00:01:44,970
+formas:
+
+49
+00:01:45,030 --> 00:01:47,530
+carnes, carnes en mayúsculas
+
+50
+00:01:47,810 --> 00:01:49,930
+y carnes con un espacio al final.
+
+51
+00:01:50,370 --> 00:01:53,050
+Y la más pequeña de todas:
+
+52
+00:01:53,130 --> 00:01:55,930
+una sola venta donde alguien escribió el
+
+53
+00:01:55,999 --> 00:01:58,010
+precio cien veces más alto.
+
+54
+00:01:58,298 --> 00:02:01,130
+Once bebidas a trescientos cuarenta y
+
+55
+00:02:01,190 --> 00:02:04,010
+uno, cuando valían tres coma cuarenta y
+
+56
+00:02:04,070 --> 00:02:04,410
+uno.
+
+57
+00:02:04,810 --> 00:02:06,170
+Las reglas:
+
+58
+00:02:06,357 --> 00:02:08,490
+el mismo archivo y el mismo
+
+59
+00:02:08,580 --> 00:02:09,930
+mensaje.
+
+60
+00:02:10,074 --> 00:02:12,330
+ChatGPT en su plan
+
+61
+00:02:12,410 --> 00:02:15,050
+gratuito, con el archivo adjunto.
+
+62
+00:02:15,277 --> 00:02:18,010
+Excel en su versión de Microsoft
+
+63
+00:02:18,058 --> 00:02:19,530
+trescientos sesenta y cinco.
+
+64
+00:02:20,090 --> 00:02:22,970
+Y la respuesta correcta la calculé
+
+65
+00:02:23,050 --> 00:02:25,530
+antes en Python, para saber
+
+66
+00:02:25,597 --> 00:02:28,090
+exactamente quién acierta y quién no.
+
+67
+00:02:28,490 --> 00:02:30,730
+Ronda uno, ChatGPT.
+
+68
+00:02:31,157 --> 00:02:33,610
+Escribió código, lo
+
+69
+00:02:33,690 --> 00:02:36,330
+ejecutó, y en menos de un minuto
+
+70
+00:02:36,463 --> 00:02:37,370
+me dio todo.
+
+71
+00:02:37,626 --> 00:02:39,610
+Ventas del año:
+
+72
+00:02:39,658 --> 00:02:41,450
+tres millones cincuenta y dos mil.
+
+73
+00:02:41,710 --> 00:02:43,610
+Sin duplicados:
+
+74
+00:02:43,642 --> 00:02:45,450
+tres millones treinta y siete mil.
+
+75
+00:02:45,650 --> 00:02:48,330
+Los dos números, exactos.
+
+76
+00:02:48,650 --> 00:02:51,290
+Y además encontró cuatro de las
+
+77
+00:02:51,357 --> 00:02:52,970
+cinco trampas:
+
+78
+00:02:53,010 --> 00:02:55,690
+los duplicados, las devoluciones, los
+
+79
+00:02:55,750 --> 00:02:58,730
+precios vacíos y las categorías mal escritas.
+
+80
+00:02:59,130 --> 00:03:00,730
+Pero hubo una frase que me llamó
+
+81
+00:03:00,757 --> 00:03:01,690
+la atención.
+
+82
+00:03:01,770 --> 00:03:04,330
+Al revisar los precios, dijo
+
+83
+00:03:04,410 --> 00:03:04,890
+esto:
+
+84
+00:03:05,140 --> 00:03:07,380
+Los precios disponibles no son negativos ni
+
+85
+00:03:07,460 --> 00:03:08,100
+cero.
+
+86
+00:03:08,350 --> 00:03:10,590
+Revisó que no hubiera precios negativos ni
+
+87
+00:03:10,643 --> 00:03:11,230
+en cero.
+
+88
+00:03:11,582 --> 00:03:14,270
+Pero no revisó si había precios
+
+89
+00:03:14,339 --> 00:03:15,150
+absurdos.
+
+90
+00:03:15,790 --> 00:03:17,630
+Y ahí estaba la venta de las
+
+91
+00:03:17,678 --> 00:03:19,790
+once bebidas a trescientos cuarenta y uno.
+
+92
+00:03:20,190 --> 00:03:22,590
+¿Y qué importa una sola fila entre
+
+93
+00:03:22,670 --> 00:03:23,950
+cien mil?
+
+94
+00:03:24,270 --> 00:03:25,150
+Mira esto.
+
+95
+00:03:25,370 --> 00:03:28,270
+Por esa venta, la tienda T diez
+
+96
+00:03:28,350 --> 00:03:30,830
+apareció como la segunda mejor del año.
+
+97
+00:03:31,130 --> 00:03:33,870
+Sin el error, cae al octavo
+
+98
+00:03:33,939 --> 00:03:34,830
+puesto.
+
+99
+00:03:35,070 --> 00:03:37,150
+Y agosto apareció como el mejor
+
+100
+00:03:37,270 --> 00:03:40,110
+mes, cuando en realidad fue enero.
+
+101
+00:03:40,510 --> 00:03:42,830
+Un solo dato mal digitado
+
+102
+00:03:42,974 --> 00:03:45,710
+cambió dos de las cinco respuestas.
+
+103
+00:03:46,110 --> 00:03:48,030
+Entonces le hice una pregunta concreta:
+
+104
+00:03:48,150 --> 00:03:50,190
+¿revisaste si hay precios fuera de lo
+
+105
+00:03:50,247 --> 00:03:51,790
+normal para su categoría?
+
+106
+00:03:52,230 --> 00:03:53,870
+Y fue honesto:
+
+107
+00:03:54,120 --> 00:03:54,360
+No.
+
+108
+00:03:54,520 --> 00:03:57,000
+En el análisis anterior revisé precios
+
+109
+00:03:57,060 --> 00:04:00,040
+vacíos, precios negativos, cantidades negativas
+
+110
+00:04:00,080 --> 00:04:02,200
+y duplicados, pero no hice una prueba
+
+111
+00:04:02,240 --> 00:04:04,840
+estadística para detectar precios atípicos.
+
+112
+00:04:05,090 --> 00:04:07,810
+En quince segundos encontró la venta, calculó
+
+113
+00:04:07,830 --> 00:04:09,730
+que era unas noventa y tres veces
+
+114
+00:04:09,757 --> 00:04:12,130
+el precio normal, y advirtió que la
+
+115
+00:04:12,210 --> 00:04:14,530
+tienda y el mes quedaban artificialmente
+
+116
+00:04:14,590 --> 00:04:15,490
+favorecidos.
+
+117
+00:04:15,890 --> 00:04:17,330
+Ronda dos, Excel.
+
+118
+00:04:17,730 --> 00:04:19,810
+Y aquí viene el tropiezo que te
+
+119
+00:04:19,858 --> 00:04:20,530
+prometí.
+
+120
+00:04:20,810 --> 00:04:23,170
+Abrí el archivo en Excel en
+
+121
+00:04:23,250 --> 00:04:25,810
+español, y todo quedó en una sola
+
+122
+00:04:25,870 --> 00:04:28,530
+columna, porque el archivo
+
+123
+00:04:28,637 --> 00:04:31,450
+usaba comas como separador.
+
+124
+00:04:31,590 --> 00:04:34,370
+Separé las columnas y calculé el total:
+
+125
+00:04:34,930 --> 00:04:35,890
+cero.
+
+126
+00:04:36,610 --> 00:04:37,810
+¿Cero?
+
+127
+00:04:38,070 --> 00:04:40,050
+Los precios venían con punto
+
+128
+00:04:40,120 --> 00:04:42,930
+decimal, y Excel en español los guardó
+
+129
+00:04:42,962 --> 00:04:43,650
+como texto.
+
+130
+00:04:44,050 --> 00:04:44,930
+La solución:
+
+131
+00:04:45,143 --> 00:04:48,130
+la función valor punto
+
+132
+00:04:48,221 --> 00:04:51,090
+número, indicándole que el separador
+
+133
+00:04:51,160 --> 00:04:53,490
+decimal del archivo es el punto.
+
+134
+00:04:53,930 --> 00:04:56,850
+O mejor, importar el archivo con
+
+135
+00:04:56,930 --> 00:04:59,730
+Power Query y la configuración regional
+
+136
+00:04:59,790 --> 00:05:01,970
+correcta, como te mostré en el video
+
+137
+00:05:01,997 --> 00:05:03,090
+de las fechas.
+
+138
+00:05:03,390 --> 00:05:05,890
+Una vez arreglado, el total
+
+139
+00:05:05,943 --> 00:05:06,930
+coincidió:
+
+140
+00:05:07,058 --> 00:05:09,570
+tres millones cincuenta y dos mil.
+
+141
+00:05:09,970 --> 00:05:11,170
+Y ahora lo interesante.
+
+142
+00:05:11,250 --> 00:05:13,730
+En Excel, el precio absurdo apareció con
+
+143
+00:05:13,830 --> 00:05:14,850
+una sola fórmula:
+
+144
+00:05:15,223 --> 00:05:18,210
+el máximo de la columna de precios.
+
+145
+00:05:18,810 --> 00:05:21,490
+Trescientos cuarenta y uno, cuando la mediana
+
+146
+00:05:21,543 --> 00:05:22,930
+es tres coma ochenta y cuatro.
+
+147
+00:05:23,270 --> 00:05:25,970
+Con buscar equis encontré el
+
+148
+00:05:26,103 --> 00:05:27,970
+ID de esa venta en un segundo.
+
+149
+00:05:28,237 --> 00:05:30,730
+No hizo falta estadística avanzada.
+
+150
+00:05:30,818 --> 00:05:32,610
+Solo mirar el valor más alto.
+
+151
+00:05:33,010 --> 00:05:35,810
+Después quité los duplicados con la herramienta
+
+152
+00:05:35,837 --> 00:05:38,690
+de datos, y con agrupar por armé
+
+153
+00:05:38,717 --> 00:05:40,930
+el ranking sin la venta errónea.
+
+154
+00:05:41,130 --> 00:05:42,610
+Mejores tiendas:
+
+155
+00:05:42,810 --> 00:05:45,810
+T dieciocho, T dieciséis y T trece.
+
+156
+00:05:45,990 --> 00:05:47,250
+Mejor mes:
+
+157
+00:05:47,357 --> 00:05:47,890
+enero.
+
+158
+00:05:48,090 --> 00:05:50,610
+Exactamente la verdad que había calculado en
+
+159
+00:05:50,667 --> 00:05:51,090
+Python.
+
+160
+00:05:51,490 --> 00:05:52,370
+El resultado.
+
+161
+00:05:52,610 --> 00:05:54,930
+En tiempo, ChatGPT ganó:
+
+162
+00:05:55,063 --> 00:05:57,170
+un análisis completo en menos de un
+
+163
+00:05:57,210 --> 00:05:58,170
+minuto.
+
+164
+00:05:58,343 --> 00:06:01,091
+En precisión, los dos calcularon bien.
+
+165
+00:06:01,463 --> 00:06:04,370
+En errores, ChatGPT no
+
+166
+00:06:04,450 --> 00:06:07,250
+vio el precio absurdo, y eso cambió
+
+167
+00:06:07,370 --> 00:06:08,610
+dos respuestas.
+
+168
+00:06:08,797 --> 00:06:10,850
+Excel tropezó al abrir el
+
+169
+00:06:10,910 --> 00:06:13,570
+archivo, pero el tropiezo fue evidente:
+
+170
+00:06:13,597 --> 00:06:15,370
+un total en cero no engaña a
+
+171
+00:06:15,400 --> 00:06:16,090
+nadie.
+
+172
+00:06:16,310 --> 00:06:19,170
+Y en calidad, ChatGPT explicó
+
+173
+00:06:19,210 --> 00:06:21,970
+mejor, pero Excel me dejó ver cada
+
+174
+00:06:22,039 --> 00:06:22,450
+número.
+
+175
+00:06:22,850 --> 00:06:24,930
+Y esta es la lección más importante.
+
+176
+00:06:25,010 --> 00:06:27,330
+El error de Excel fue ruidoso:
+
+177
+00:06:27,383 --> 00:06:28,930
+un total en cero te obliga a
+
+178
+00:06:28,983 --> 00:06:29,570
+revisar.
+
+179
+00:06:29,783 --> 00:06:32,290
+El error de la inteligencia artificial fue
+
+180
+00:06:32,350 --> 00:06:33,650
+silencioso:
+
+181
+00:06:33,677 --> 00:06:36,450
+un ranking que se veía perfectamente razonable.
+
+182
+00:06:36,630 --> 00:06:38,930
+Los errores silenciosos son los
+
+183
+00:06:38,990 --> 00:06:41,330
+peligrosos, porque nadie los busca.
+
+184
+00:06:41,730 --> 00:06:44,210
+Te dejo el mensaje que yo usaría
+
+185
+00:06:44,317 --> 00:06:45,570
+la próxima vez.
+
+186
+00:06:45,870 --> 00:06:48,290
+Antes de calcular,
+
+187
+00:06:48,357 --> 00:06:50,210
+revisa duplicados,
+
+188
+00:06:50,360 --> 00:06:53,250
+valores vacíos, valores
+
+189
+00:06:53,290 --> 00:06:56,290
+negativos y valores fuera de lo normal
+
+190
+00:06:56,450 --> 00:06:57,890
+en cada categoría.
+
+191
+00:06:58,250 --> 00:07:01,090
+Después dime qué filas
+
+192
+00:07:01,154 --> 00:07:02,930
+excluiste y por qué.
+
+193
+00:07:03,310 --> 00:07:06,210
+Con esa sola instrucción,
+
+194
+00:07:06,263 --> 00:07:08,610
+la IA hace desde el principio la
+
+195
+00:07:08,677 --> 00:07:10,370
+revisión que en mi prueba tuve que
+
+196
+00:07:10,430 --> 00:07:11,330
+pedirle al final.
+
+197
+00:07:11,730 --> 00:07:14,530
+Y tú sabes exactamente qué
+
+198
+00:07:14,578 --> 00:07:15,410
+quedó por fuera.
+
+199
+00:07:15,810 --> 00:07:18,130
+Mi regla con cualquier archivo grande, lo
+
+200
+00:07:18,194 --> 00:07:20,370
+analice yo o lo analice una IA:
+
+201
+00:07:20,597 --> 00:07:23,410
+antes de creer un resultado,
+
+202
+00:07:23,450 --> 00:07:25,970
+miro el valor más alto, el más
+
+203
+00:07:26,050 --> 00:07:27,730
+bajo y el que más se repite.
+
+204
+00:07:28,330 --> 00:07:30,370
+Tres fórmulas, y la mitad de los
+
+205
+00:07:30,420 --> 00:07:31,650
+errores aparecen solos.
+
+206
+00:07:32,050 --> 00:07:32,930
+El veredicto:
+
+207
+00:07:33,090 --> 00:07:35,890
+para cien mil filas, la IA
+
+208
+00:07:35,997 --> 00:07:38,530
+es una herramienta excelente, y
+
+209
+00:07:38,583 --> 00:07:39,730
+deberías usarla.
+
+210
+00:07:39,986 --> 00:07:42,930
+Pero no reemplaza a quien sabe
+
+211
+00:07:42,970 --> 00:07:43,730
+qué revisar.
+
+212
+00:07:44,103 --> 00:07:45,970
+Lo que sigue valiendo:
+
+213
+00:07:46,157 --> 00:07:48,610
+revisar los valores extremos,
+
+214
+00:07:48,757 --> 00:07:51,330
+saber qué preguntarle a la IA
+
+215
+00:07:51,570 --> 00:07:53,490
+e importar bien los datos.
+
+216
+00:07:53,810 --> 00:07:56,050
+Lo que puedes dejar de hacer:
+
+217
+00:07:56,290 --> 00:07:59,090
+resumir a mano miles de filas.
+
+218
+00:07:59,450 --> 00:08:01,730
+Y lo que nunca deberías hacer:
+
+219
+00:08:01,870 --> 00:08:04,690
+presentar la primera respuesta sin
+
+220
+00:08:04,757 --> 00:08:05,410
+revisarla.
+
+221
+00:08:05,810 --> 00:08:06,530
+Sé sincero:
+
+222
+00:08:06,610 --> 00:08:09,410
+si ChatGPT te hubiera entregado ese ranking,
+
+223
+00:08:09,450 --> 00:08:10,850
+¿te habrías dado cuenta de que la
+
+224
+00:08:10,900 --> 00:08:12,610
+segunda tienda estaba inflada?
+
+225
+00:08:12,930 --> 00:08:14,690
+Te leo en los comentarios.
+
+226
+00:08:15,090 --> 00:08:17,650
+En el canal tienes videos de Power
+
+227
+00:08:17,717 --> 00:08:20,610
+Query, de agrupar por y de análisis
+
+228
+00:08:20,637 --> 00:08:23,330
+de datos que explican estos temas con
+
+229
+00:08:23,370 --> 00:08:25,970
+mayor profundidad, con pantallas reales de
+
+230
+00:08:26,037 --> 00:08:26,450
+Excel.
+
+231
+00:08:26,930 --> 00:08:29,570
+Y pásate por la tienda, en edwin
+
+232
+00:08:29,610 --> 00:08:32,290
+ortiz punto net, donde encontrarás muchas
+
+233
+00:08:32,330 --> 00:08:33,970
+soluciones hechas con Excel.
+
+234
+00:08:34,370 --> 00:08:36,130
+En el próximo video te muestro por
+
+235
+00:08:36,190 --> 00:08:38,130
+qué combinar celdas parece buena
+
+236
+00:08:38,210 --> 00:08:41,010
+idea, hasta que intentas ordenar,
+
+237
+00:08:41,077 --> 00:08:42,770
+filtrar o sumar.
+
+238
+00:08:42,990 --> 00:08:45,410
+Suscríbete para no perdértelo.
+
+239
+00:08:45,450 --> 00:08:46,610
+Y recuerda:
+
+240
+00:08:46,677 --> 00:08:48,930
+vamos en busca del poder tecnológico.

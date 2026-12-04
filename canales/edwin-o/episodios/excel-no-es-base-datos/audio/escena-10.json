@@ -1,0 +1,290 @@
+{
+  "num": "10",
+  "titulo": "Lo que una base de datos sí hace",
+  "texto": "Y hay algo que una base de datos hace y Excel no. Le dije que el código de venta era una clave única, e intenté agregar otra vez la misma venta. La base de datos la rechazó con un mensaje de error. En Excel, esa venta repetida habría entrado sin aviso, y habría inflado el total.",
+  "texto_tts": "Y hay algo que una base de datos hace y Excel no. Le dije que el código de venta era una clave única, e intenté agregar otra vez la misma venta. La base de datos la rechazó con un mensaje de error. En Excel, esa venta repetida habría entrado sin aviso, y habría inflado el total.",
+  "modelo": "eleven_v3",
+  "duracion": 19.44,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "hay",
+      "inicio": 0.12,
+      "fin": 0.24
+    },
+    {
+      "texto": "algo",
+      "inicio": 0.288,
+      "fin": 0.48
+    },
+    {
+      "texto": "que",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "una",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "base",
+      "inicio": 0.848,
+      "fin": 1.04
+    },
+    {
+      "texto": "de",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "datos",
+      "inicio": 1.2,
+      "fin": 1.6
+    },
+    {
+      "texto": "hace",
+      "inicio": 1.648,
+      "fin": 1.84
+    },
+    {
+      "texto": "y",
+      "inicio": 1.92,
+      "fin": 2.0
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.067,
+      "fin": 2.4
+    },
+    {
+      "texto": "no.",
+      "inicio": 2.507,
+      "fin": 2.8
+    },
+    {
+      "texto": "Le",
+      "inicio": 2.987,
+      "fin": 3.36
+    },
+    {
+      "texto": "dije",
+      "inicio": 3.413,
+      "fin": 3.6
+    },
+    {
+      "texto": "que",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "el",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "código",
+      "inicio": 3.897,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "venta",
+      "inicio": 4.373,
+      "fin": 4.64
+    },
+    {
+      "texto": "era",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "una",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "clave",
+      "inicio": 5.027,
+      "fin": 5.36
+    },
+    {
+      "texto": "única,",
+      "inicio": 5.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "e",
+      "inicio": 6.52,
+      "fin": 6.56
+    },
+    {
+      "texto": "intenté",
+      "inicio": 6.617,
+      "fin": 7.04
+    },
+    {
+      "texto": "agregar",
+      "inicio": 7.1,
+      "fin": 7.52
+    },
+    {
+      "texto": "otra",
+      "inicio": 7.568,
+      "fin": 7.76
+    },
+    {
+      "texto": "vez",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "la",
+      "inicio": 8.107,
+      "fin": 8.32
+    },
+    {
+      "texto": "misma",
+      "inicio": 8.387,
+      "fin": 8.72
+    },
+    {
+      "texto": "venta.",
+      "inicio": 8.787,
+      "fin": 9.28
+    },
+    {
+      "texto": "La",
+      "inicio": 9.547,
+      "fin": 10.08
+    },
+    {
+      "texto": "base",
+      "inicio": 10.144,
+      "fin": 10.4
+    },
+    {
+      "texto": "de",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "datos",
+      "inicio": 10.533,
+      "fin": 10.8
+    },
+    {
+      "texto": "la",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "rechazó",
+      "inicio": 10.96,
+      "fin": 11.52
+    },
+    {
+      "texto": "con",
+      "inicio": 11.58,
+      "fin": 11.76
+    },
+    {
+      "texto": "un",
+      "inicio": 11.813,
+      "fin": 11.92
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 11.98,
+      "fin": 12.4
+    },
+    {
+      "texto": "de",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "error.",
+      "inicio": 12.533,
+      "fin": 12.88
+    },
+    {
+      "texto": "En",
+      "inicio": 13.227,
+      "fin": 13.92
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 14.0,
+      "fin": 14.64
+    },
+    {
+      "texto": "esa",
+      "inicio": 14.7,
+      "fin": 14.88
+    },
+    {
+      "texto": "venta",
+      "inicio": 14.933,
+      "fin": 15.2
+    },
+    {
+      "texto": "repetida",
+      "inicio": 15.267,
+      "fin": 15.84
+    },
+    {
+      "texto": "habría",
+      "inicio": 15.92,
+      "fin": 16.32
+    },
+    {
+      "texto": "entrado",
+      "inicio": 16.368,
+      "fin": 16.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 16.78,
+      "fin": 16.96
+    },
+    {
+      "texto": "aviso,",
+      "inicio": 17.013,
+      "fin": 17.52
+    },
+    {
+      "texto": "y",
+      "inicio": 17.8,
+      "fin": 18.08
+    },
+    {
+      "texto": "habría",
+      "inicio": 18.12,
+      "fin": 18.4
+    },
+    {
+      "texto": "inflado",
+      "inicio": 18.464,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "total.",
+      "inicio": 19.027,
+      "fin": 19.44
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "num": "15",
+  "titulo": "Error 2: el error silencioso",
+  "texto": "El segundo es peor. Como la pregunta se envió tres veces por error, me dio tres versiones distintas. En una generó los doce meses del año y los sumó con una sola fórmula. Excel no mostró ningún error. Solo ceros. Doce ceros. La razón: la función fecha punto mes no acepta ese rango derramado. Si sumas cero al rango, funciona. Si no sabes Excel, entregas un informe con ceros sin darte cuenta.",
+  "texto_tts": "El segundo es peor. Como la pregunta se envió tres veces por error, me dio tres versiones distintas. En una generó los doce meses del año y los sumó con una sola fórmula. Excel no mostró ningún error. Solo ceros. Doce ceros. La razón: la función fecha punto mes no acepta ese rango derramado. Si sumas cero al rango, funciona. Si no sabes Excel, entregas un informe con ceros sin darte cuenta.",
+  "modelo": "eleven_v3",
+  "duracion": 30.321,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "segundo",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "es",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "peor.",
+      "inicio": 0.64,
+      "fin": 1.04
+    },
+    {
+      "texto": "Como",
+      "inicio": 1.136,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 1.724,
+      "fin": 2.08
+    },
+    {
+      "texto": "se",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "envió",
+      "inicio": 2.28,
+      "fin": 2.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.608,
+      "fin": 2.8
+    },
+    {
+      "texto": "veces",
+      "inicio": 2.867,
+      "fin": 3.2
+    },
+    {
+      "texto": "por",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "error,",
+      "inicio": 3.427,
+      "fin": 4.16
+    },
+    {
+      "texto": "me",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "dio",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "versiones",
+      "inicio": 4.78,
+      "fin": 5.202
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 5.271,
+      "fin": 5.921
+    },
+    {
+      "texto": "En",
+      "inicio": 6.108,
+      "fin": 6.481
+    },
+    {
+      "texto": "una",
+      "inicio": 6.541,
+      "fin": 6.721
+    },
+    {
+      "texto": "generó",
+      "inicio": 6.774,
+      "fin": 7.121
+    },
+    {
+      "texto": "los",
+      "inicio": 7.161,
+      "fin": 7.281
+    },
+    {
+      "texto": "doce",
+      "inicio": 7.334,
+      "fin": 7.521
+    },
+    {
+      "texto": "meses",
+      "inicio": 7.588,
+      "fin": 7.921
+    },
+    {
+      "texto": "del",
+      "inicio": 7.961,
+      "fin": 8.081
+    },
+    {
+      "texto": "año",
+      "inicio": 8.161,
+      "fin": 8.401
+    },
+    {
+      "texto": "y",
+      "inicio": 8.641,
+      "fin": 8.881
+    },
+    {
+      "texto": "los",
+      "inicio": 8.941,
+      "fin": 9.121
+    },
+    {
+      "texto": "sumó",
+      "inicio": 9.181,
+      "fin": 9.441
+    },
+    {
+      "texto": "con",
+      "inicio": 9.501,
+      "fin": 9.681
+    },
+    {
+      "texto": "una",
+      "inicio": 9.741,
+      "fin": 9.921
+    },
+    {
+      "texto": "sola",
+      "inicio": 9.985,
+      "fin": 10.241
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 10.281,
+      "fin": 10.801
+    },
+    {
+      "texto": "Excel",
+      "inicio": 10.948,
+      "fin": 11.681
+    },
+    {
+      "texto": "no",
+      "inicio": 11.734,
+      "fin": 11.841
+    },
+    {
+      "texto": "mostró",
+      "inicio": 11.894,
+      "fin": 12.241
+    },
+    {
+      "texto": "ningún",
+      "inicio": 12.31,
+      "fin": 12.721
+    },
+    {
+      "texto": "error.",
+      "inicio": 12.788,
+      "fin": 13.201
+    },
+    {
+      "texto": "Solo",
+      "inicio": 13.345,
+      "fin": 13.921
+    },
+    {
+      "texto": "ceros.",
+      "inicio": 14.001,
+      "fin": 14.641
+    },
+    {
+      "texto": "Doce",
+      "inicio": 14.934,
+      "fin": 15.681
+    },
+    {
+      "texto": "ceros.",
+      "inicio": 15.921,
+      "fin": 16.641
+    },
+    {
+      "texto": "La",
+      "inicio": 16.908,
+      "fin": 17.441
+    },
+    {
+      "texto": "razón:",
+      "inicio": 17.501,
+      "fin": 18.481
+    },
+    {
+      "texto": "la",
+      "inicio": 18.508,
+      "fin": 18.561
+    },
+    {
+      "texto": "función",
+      "inicio": 18.631,
+      "fin": 19.121
+    },
+    {
+      "texto": "fecha",
+      "inicio": 19.241,
+      "fin": 19.841
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.921,
+      "fin": 20.321
+    },
+    {
+      "texto": "mes",
+      "inicio": 20.441,
+      "fin": 20.801
+    },
+    {
+      "texto": "no",
+      "inicio": 20.988,
+      "fin": 21.361
+    },
+    {
+      "texto": "acepta",
+      "inicio": 21.428,
+      "fin": 21.881
+    },
+    {
+      "texto": "ese",
+      "inicio": 21.911,
+      "fin": 22.001
+    },
+    {
+      "texto": "rango",
+      "inicio": 22.041,
+      "fin": 22.321
+    },
+    {
+      "texto": "derramado.",
+      "inicio": 22.361,
+      "fin": 23.041
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.228,
+      "fin": 23.601
+    },
+    {
+      "texto": "sumas",
+      "inicio": 23.681,
+      "fin": 24.081
+    },
+    {
+      "texto": "cero",
+      "inicio": 24.241,
+      "fin": 24.561
+    },
+    {
+      "texto": "al",
+      "inicio": 24.588,
+      "fin": 24.641
+    },
+    {
+      "texto": "rango,",
+      "inicio": 24.721,
+      "fin": 25.121
+    },
+    {
+      "texto": "funciona.",
+      "inicio": 25.183,
+      "fin": 25.841
+    },
+    {
+      "texto": "Si",
+      "inicio": 26.001,
+      "fin": 26.321
+    },
+    {
+      "texto": "no",
+      "inicio": 26.374,
+      "fin": 26.481
+    },
+    {
+      "texto": "sabes",
+      "inicio": 26.541,
+      "fin": 26.801
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 26.881,
+      "fin": 27.361
+    },
+    {
+      "texto": "entregas",
+      "inicio": 27.418,
+      "fin": 27.841
+    },
+    {
+      "texto": "un",
+      "inicio": 27.894,
+      "fin": 28.001
+    },
+    {
+      "texto": "informe",
+      "inicio": 28.047,
+      "fin": 28.401
+    },
+    {
+      "texto": "con",
+      "inicio": 28.441,
+      "fin": 28.561
+    },
+    {
+      "texto": "ceros",
+      "inicio": 28.641,
+      "fin": 29.041
+    },
+    {
+      "texto": "sin",
+      "inicio": 29.141,
+      "fin": 29.441
+    },
+    {
+      "texto": "darte",
+      "inicio": 29.481,
+      "fin": 29.761
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 29.83,
+      "fin": 30.321
+    }
+  ]
+}

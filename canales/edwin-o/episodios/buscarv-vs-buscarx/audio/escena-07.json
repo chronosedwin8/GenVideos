@@ -1,0 +1,295 @@
+{
+  "num": "07",
+  "titulo": "Prueba 2: olvidar el último argumento",
+  "texto": "Prueba dos, el error más común. Escribo buscar uve sin el último argumento. Excel no se queja, y devuelve uno. ¡Uno! Ese es el precio del tornillo, no del motor. Sin el falso, buscar uve hace una búsqueda aproximada, que solo funciona si la lista está ordenada. Buscar equis, en cambio, busca la coincidencia exacta por defecto.",
+  "texto_tts": "Prueba dos, el error más común. Escribo buscar uve sin el último argumento. Excel no se queja, y devuelve uno. ¡Uno! Ese es el precio del tornillo, no del motor. Sin el falso, buscar uve hace una búsqueda aproximada, que solo funciona si la lista está ordenada. Buscar equis, en cambio, busca la coincidencia exacta por defecto.",
+  "modelo": "eleven_v3",
+  "duracion": 28.64,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 0.34,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.8,
+      "fin": 0.96
+    },
+    {
+      "texto": "error",
+      "inicio": 1.0,
+      "fin": 1.2
+    },
+    {
+      "texto": "más",
+      "inicio": 1.24,
+      "fin": 1.36
+    },
+    {
+      "texto": "común.",
+      "inicio": 1.42,
+      "fin": 1.84
+    },
+    {
+      "texto": "Escribo",
+      "inicio": 2.053,
+      "fin": 2.88
+    },
+    {
+      "texto": "buscar",
+      "inicio": 3.017,
+      "fin": 3.84
+    },
+    {
+      "texto": "uve",
+      "inicio": 4.04,
+      "fin": 4.4
+    },
+    {
+      "texto": "sin",
+      "inicio": 4.6,
+      "fin": 5.2
+    },
+    {
+      "texto": "el",
+      "inicio": 5.253,
+      "fin": 5.36
+    },
+    {
+      "texto": "último",
+      "inicio": 5.429,
+      "fin": 5.84
+    },
+    {
+      "texto": "argumento.",
+      "inicio": 5.902,
+      "fin": 6.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 6.787,
+      "fin": 7.52
+    },
+    {
+      "texto": "no",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "se",
+      "inicio": 7.653,
+      "fin": 7.76
+    },
+    {
+      "texto": "queja,",
+      "inicio": 7.8,
+      "fin": 8.24
+    },
+    {
+      "texto": "y",
+      "inicio": 8.52,
+      "fin": 8.8
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 8.862,
+      "fin": 9.36
+    },
+    {
+      "texto": "uno.",
+      "inicio": 9.54,
+      "fin": 10.24
+    },
+    {
+      "texto": "¡Uno!",
+      "inicio": 10.52,
+      "fin": 11.52
+    },
+    {
+      "texto": "Ese",
+      "inicio": 11.84,
+      "fin": 12.24
+    },
+    {
+      "texto": "es",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "el",
+      "inicio": 12.373,
+      "fin": 12.48
+    },
+    {
+      "texto": "precio",
+      "inicio": 12.526,
+      "fin": 12.8
+    },
+    {
+      "texto": "del",
+      "inicio": 12.84,
+      "fin": 12.96
+    },
+    {
+      "texto": "tornillo,",
+      "inicio": 13.024,
+      "fin": 13.84
+    },
+    {
+      "texto": "no",
+      "inicio": 13.893,
+      "fin": 14.0
+    },
+    {
+      "texto": "del",
+      "inicio": 14.06,
+      "fin": 14.24
+    },
+    {
+      "texto": "motor.",
+      "inicio": 14.307,
+      "fin": 14.88
+    },
+    {
+      "texto": "Sin",
+      "inicio": 15.08,
+      "fin": 15.68
+    },
+    {
+      "texto": "el",
+      "inicio": 15.733,
+      "fin": 15.84
+    },
+    {
+      "texto": "falso,",
+      "inicio": 15.92,
+      "fin": 16.8
+    },
+    {
+      "texto": "buscar",
+      "inicio": 16.857,
+      "fin": 17.2
+    },
+    {
+      "texto": "uve",
+      "inicio": 17.36,
+      "fin": 17.68
+    },
+    {
+      "texto": "hace",
+      "inicio": 17.76,
+      "fin": 18.08
+    },
+    {
+      "texto": "una",
+      "inicio": 18.12,
+      "fin": 18.24
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 18.284,
+      "fin": 18.64
+    },
+    {
+      "texto": "aproximada,",
+      "inicio": 18.72,
+      "fin": 19.84
+    },
+    {
+      "texto": "que",
+      "inicio": 19.92,
+      "fin": 20.16
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.208,
+      "fin": 20.4
+    },
+    {
+      "texto": "funciona",
+      "inicio": 20.462,
+      "fin": 20.96
+    },
+    {
+      "texto": "si",
+      "inicio": 21.04,
+      "fin": 21.2
+    },
+    {
+      "texto": "la",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "lista",
+      "inicio": 21.333,
+      "fin": 21.6
+    },
+    {
+      "texto": "está",
+      "inicio": 21.632,
+      "fin": 21.76
+    },
+    {
+      "texto": "ordenada.",
+      "inicio": 21.813,
+      "fin": 22.56
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 22.72,
+      "fin": 23.36
+    },
+    {
+      "texto": "equis,",
+      "inicio": 23.46,
+      "fin": 24.16
+    },
+    {
+      "texto": "en",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "cambio,",
+      "inicio": 24.389,
+      "fin": 25.36
+    },
+    {
+      "texto": "busca",
+      "inicio": 25.413,
+      "fin": 25.68
+    },
+    {
+      "texto": "la",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "coincidencia",
+      "inicio": 25.813,
+      "fin": 26.64
+    },
+    {
+      "texto": "exacta",
+      "inicio": 26.76,
+      "fin": 27.44
+    },
+    {
+      "texto": "por",
+      "inicio": 27.56,
+      "fin": 27.92
+    },
+    {
+      "texto": "defecto.",
+      "inicio": 28.011,
+      "fin": 28.64
+    }
+  ]
+}

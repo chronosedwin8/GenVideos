@@ -1,0 +1,999 @@
+1
+00:00:00,112 --> 00:00:02,320
+Pusiste una lista desplegable para que nadie
+
+2
+00:00:02,373 --> 00:00:04,000
+escriba mal la zona.
+
+3
+00:00:04,070 --> 00:00:04,720
+Perfecto.
+
+4
+00:00:04,848 --> 00:00:07,040
+Pero alguien copia y pega, y el
+
+5
+00:00:07,104 --> 00:00:08,880
+dato equivocado entra igual.
+
+6
+00:00:09,160 --> 00:00:10,880
+Y la regla desaparece.
+
+7
+00:00:11,040 --> 00:00:13,200
+Hoy pongo a prueba la validación de
+
+8
+00:00:13,267 --> 00:00:14,560
+datos de Excel:
+
+9
+00:00:14,613 --> 00:00:16,560
+lo que sí protege, y por dónde
+
+10
+00:00:16,613 --> 00:00:18,000
+se escapan los errores.
+
+11
+00:00:18,472 --> 00:00:20,000
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:20,120 --> 00:00:22,720
+Vamos en busca del poder tecnológico.
+
+13
+00:00:22,800 --> 00:00:25,360
+Esto es Excel sin filtros.
+
+14
+00:00:25,400 --> 00:00:26,960
+Y quédate hasta el final, porque te
+
+15
+00:00:27,000 --> 00:00:29,200
+voy a mostrar cómo encontrar en dos
+
+16
+00:00:29,264 --> 00:00:32,160
+clics los datos inválidos que ya
+
+17
+00:00:32,227 --> 00:00:33,520
+están en tu archivo.
+
+18
+00:00:33,920 --> 00:00:36,000
+Abril de dos mil dieciocho.
+
+19
+00:00:36,053 --> 00:00:38,800
+En Samsung Securities, un pago de dividendos
+
+20
+00:00:38,840 --> 00:00:41,280
+a los empleados se registra en acciones
+
+21
+00:00:41,360 --> 00:00:42,640
+en lugar de en wones.
+
+22
+00:00:42,907 --> 00:00:45,520
+El sistema emite unos dos mil ochocientos
+
+23
+00:00:45,564 --> 00:00:48,400
+millones de acciones que no existían, valoradas
+
+24
+00:00:48,453 --> 00:00:50,000
+en más de cien mil millones de
+
+25
+00:00:50,053 --> 00:00:50,640
+dólares.
+
+26
+00:00:50,960 --> 00:00:53,840
+Algunos empleados alcanzan a venderlas,
+
+27
+00:00:53,920 --> 00:00:55,440
+y la acción llega a caer cerca
+
+28
+00:00:55,467 --> 00:00:56,720
+de un doce por ciento en el
+
+29
+00:00:56,800 --> 00:00:57,040
+día.
+
+30
+00:00:57,290 --> 00:00:58,090
+No fue Excel.
+
+31
+00:00:58,330 --> 00:01:00,090
+Fue un sistema que aceptó un dato
+
+32
+00:01:00,170 --> 00:01:02,170
+absurdo sin preguntar.
+
+33
+00:01:02,570 --> 00:01:05,450
+Y el regulador coreano señaló justamente
+
+34
+00:01:05,530 --> 00:01:06,250
+eso:
+
+35
+00:01:06,290 --> 00:01:07,530
+faltaban controles.
+
+36
+00:01:07,930 --> 00:01:09,690
+En Excel pasa lo mismo a menor
+
+37
+00:01:09,730 --> 00:01:10,250
+escala.
+
+38
+00:01:10,387 --> 00:01:12,890
+Cuando una plantilla la llenan muchas
+
+39
+00:01:12,961 --> 00:01:15,050
+personas, cada una escribe a su
+
+40
+00:01:15,107 --> 00:01:16,010
+manera:
+
+41
+00:01:16,090 --> 00:01:18,650
+Norte, norte con un espacio, o N
+
+42
+00:01:18,810 --> 00:01:19,770
+r t e.
+
+43
+00:01:20,090 --> 00:01:22,250
+Y después ninguna suma,
+
+44
+00:01:22,376 --> 00:01:24,970
+ningún filtro y ninguna tabla
+
+45
+00:01:25,010 --> 00:01:26,610
+dinámica cuadra.
+
+46
+00:01:26,810 --> 00:01:29,690
+La validación de datos existe para evitar
+
+47
+00:01:29,770 --> 00:01:30,410
+eso.
+
+48
+00:01:30,543 --> 00:01:32,810
+La pregunta es si de verdad lo
+
+49
+00:01:32,863 --> 00:01:33,290
+evita.
+
+50
+00:01:33,690 --> 00:01:34,490
+El escenario:
+
+51
+00:01:34,630 --> 00:01:37,610
+una plantilla de pedidos con código, cliente,
+
+52
+00:01:37,658 --> 00:01:38,570
+zona y cantidad.
+
+53
+00:01:38,863 --> 00:01:41,410
+Le puse tres reglas de validación.
+
+54
+00:01:41,503 --> 00:01:43,930
+La zona, una lista desplegable con
+
+55
+00:01:44,010 --> 00:01:46,090
+Norte, Sur y Centro.
+
+56
+00:01:46,223 --> 00:01:48,970
+La cantidad, un número entero entre uno
+
+57
+00:01:49,010 --> 00:01:49,530
+y cien.
+
+58
+00:01:49,850 --> 00:01:52,570
+Y el código, sin repetidos, con una
+
+59
+00:01:52,630 --> 00:01:55,530
+regla personalizada que usa contar si.
+
+60
+00:01:55,770 --> 00:01:56,970
+Y el jefe dice:
+
+61
+00:01:57,220 --> 00:01:57,980
+Perfecto.
+
+62
+00:01:58,047 --> 00:01:59,780
+Ya la comparto con todo el equipo.
+
+63
+00:01:59,880 --> 00:02:02,260
+Con esas reglas, nadie se puede equivocar.
+
+64
+00:02:02,660 --> 00:02:04,820
+Las reglas del experimento:
+
+65
+00:02:04,868 --> 00:02:06,660
+probé cinco formas en que un dato
+
+66
+00:02:06,713 --> 00:02:07,940
+entra a una hoja en la vida
+
+67
+00:02:08,020 --> 00:02:08,420
+real.
+
+68
+00:02:08,633 --> 00:02:11,140
+Escribiéndolo, copiando y pegando,
+
+69
+00:02:11,280 --> 00:02:14,100
+pegando solo los valores, en una hoja
+
+70
+00:02:14,153 --> 00:02:16,580
+protegida, y con datos que ya estaban
+
+71
+00:02:16,647 --> 00:02:18,020
+antes de crear la regla.
+
+72
+00:02:18,420 --> 00:02:19,060
+Prueba uno:
+
+73
+00:02:19,140 --> 00:02:20,260
+escribir.
+
+74
+00:02:20,393 --> 00:02:23,220
+Si alguien escribe Nortee, con doble
+
+75
+00:02:23,380 --> 00:02:25,860
+e, Excel lo detiene con un mensaje:
+
+76
+00:02:25,940 --> 00:02:28,260
+el valor no coincide con las restricciones
+
+77
+00:02:28,287 --> 00:02:29,540
+de validación.
+
+78
+00:02:29,727 --> 00:02:31,460
+Lo mismo con una cantidad de cinco
+
+79
+00:02:31,540 --> 00:02:31,781
+mil.
+
+80
+00:02:31,980 --> 00:02:34,900
+Aquí la validación funciona bien, siempre que
+
+81
+00:02:34,927 --> 00:02:37,140
+el estilo del error sea detener.
+
+82
+00:02:37,273 --> 00:02:39,940
+Si eliges advertencia o información,
+
+83
+00:02:40,073 --> 00:02:42,220
+la persona puede aceptar el dato malo
+
+84
+00:02:42,270 --> 00:02:42,980
+con un clic.
+
+85
+00:02:43,380 --> 00:02:44,100
+Prueba dos:
+
+86
+00:02:44,240 --> 00:02:45,460
+copiar y pegar.
+
+87
+00:02:45,753 --> 00:02:48,580
+Escribí Nortee en otra celda, la
+
+88
+00:02:48,660 --> 00:02:51,540
+copié, y la pegué en la columna
+
+89
+00:02:51,567 --> 00:02:53,380
+de zona con control V.
+
+90
+00:02:53,652 --> 00:02:56,180
+Entró sin ningún aviso.
+
+91
+00:02:56,660 --> 00:02:57,940
+Y lo peor:
+
+92
+00:02:58,043 --> 00:03:00,820
+cuando revisé la validación de esa celda,
+
+93
+00:03:00,953 --> 00:03:02,740
+ya no tenía ninguna regla.
+
+94
+00:03:03,087 --> 00:03:05,940
+Al pegar, Excel pegó también el
+
+95
+00:03:06,000 --> 00:03:08,100
+formato de la celda de origen, y
+
+96
+00:03:08,140 --> 00:03:11,140
+eso incluye su validación, que estaba vacía.
+
+97
+00:03:11,513 --> 00:03:13,540
+Lo mismo pasó con la cantidad de
+
+98
+00:03:13,593 --> 00:03:14,420
+cinco mil.
+
+99
+00:03:14,820 --> 00:03:15,700
+Prueba tres:
+
+100
+00:03:15,880 --> 00:03:18,580
+pegado especial, solo valores.
+
+101
+00:03:18,756 --> 00:03:20,500
+Esta vez la regla se quedó en
+
+102
+00:03:20,527 --> 00:03:21,300
+la celda.
+
+103
+00:03:21,412 --> 00:03:23,940
+Pero el dato inválido entró igual, sin
+
+104
+00:03:23,993 --> 00:03:24,660
+aviso.
+
+105
+00:03:24,873 --> 00:03:26,900
+La celda tiene una regla que dice
+
+106
+00:03:27,007 --> 00:03:29,620
+Norte, Sur o Centro, y adentro
+
+107
+00:03:29,700 --> 00:03:31,460
+dice Nortee.
+
+108
+00:03:31,727 --> 00:03:34,020
+La validación solo revisa lo que se
+
+109
+00:03:34,073 --> 00:03:36,020
+escribe con el teclado, no lo que
+
+110
+00:03:36,073 --> 00:03:36,740
+se pega.
+
+111
+00:03:37,140 --> 00:03:37,940
+Prueba cuatro.
+
+112
+00:03:38,084 --> 00:03:38,900
+Pensé:
+
+113
+00:03:39,167 --> 00:03:41,620
+si protejo la hoja, dejando
+
+114
+00:03:41,660 --> 00:03:44,180
+desbloqueadas solo las celdas donde se
+
+115
+00:03:44,233 --> 00:03:47,060
+escribe, el pegado quedará controlado.
+
+116
+00:03:47,320 --> 00:03:49,140
+Pegué cinco mil en la
+
+117
+00:03:49,211 --> 00:03:50,380
+cantidad.
+
+118
+00:03:50,500 --> 00:03:51,300
+Entró.
+
+119
+00:03:51,524 --> 00:03:54,020
+Esta vez la regla no se
+
+120
+00:03:54,084 --> 00:03:57,060
+borró, porque la hoja protegida no
+
+121
+00:03:57,124 --> 00:03:58,580
+deja cambiar el formato.
+
+122
+00:03:58,772 --> 00:04:01,700
+Pero el dato inválido quedó adentro
+
+123
+00:04:01,820 --> 00:04:02,500
+igual.
+
+124
+00:04:02,900 --> 00:04:04,140
+Prueba cinco:
+
+125
+00:04:04,250 --> 00:04:05,780
+los datos que ya estaban.
+
+126
+00:04:05,980 --> 00:04:08,820
+Tenía tres zonas escritas antes de crear
+
+127
+00:04:08,847 --> 00:04:10,020
+la regla:
+
+128
+00:04:10,113 --> 00:04:12,582
+Norte, norte con un espacio al final,
+
+129
+00:04:12,822 --> 00:04:14,982
+y N r t e.
+
+130
+00:04:15,302 --> 00:04:17,942
+Creé la lista desplegable encima.
+
+131
+00:04:18,089 --> 00:04:19,702
+Excel no dijo nada.
+
+132
+00:04:19,882 --> 00:04:22,742
+Las reglas nuevas no revisan lo que
+
+133
+00:04:22,795 --> 00:04:23,542
+ya existe.
+
+134
+00:04:23,942 --> 00:04:25,142
+Y aquí está el truco que te
+
+135
+00:04:25,190 --> 00:04:25,782
+prometí.
+
+136
+00:04:26,129 --> 00:04:28,982
+En la pestaña datos, en el
+
+137
+00:04:29,042 --> 00:04:31,622
+botón de validación de datos, hay una
+
+138
+00:04:31,668 --> 00:04:33,142
+opción que casi nadie usa:
+
+139
+00:04:33,238 --> 00:04:36,102
+rodear con un círculo datos no válidos.
+
+140
+00:04:36,395 --> 00:04:39,302
+La usé y Excel dibujó dos círculos
+
+141
+00:04:39,382 --> 00:04:42,262
+rojos, justo en norte con espacio y
+
+142
+00:04:42,315 --> 00:04:43,942
+en N r t e.
+
+143
+00:04:44,289 --> 00:04:46,742
+En dos clics encuentras todo lo que
+
+144
+00:04:46,795 --> 00:04:48,902
+se coló, sin importar cómo entró.
+
+145
+00:04:49,302 --> 00:04:50,262
+El resultado.
+
+146
+00:04:50,395 --> 00:04:52,422
+De cinco formas de meter un dato,
+
+147
+00:04:52,449 --> 00:04:54,102
+la validación detuvo una:
+
+148
+00:04:54,155 --> 00:04:54,902
+escribirlo.
+
+149
+00:04:55,169 --> 00:04:57,502
+En las otras cuatro, el dato malo
+
+150
+00:04:57,526 --> 00:04:59,462
+entró sin aviso, y en una de
+
+151
+00:04:59,502 --> 00:05:00,982
+ellas la regla desapareció.
+
+152
+00:05:01,355 --> 00:05:03,062
+Tiempo:
+
+153
+00:05:03,102 --> 00:05:05,062
+crear las reglas toma un minuto.
+
+154
+00:05:05,190 --> 00:05:06,182
+Precisión:
+
+155
+00:05:06,329 --> 00:05:09,142
+buena para quien escribe, débil para quien
+
+156
+00:05:09,222 --> 00:05:09,702
+pega.
+
+157
+00:05:09,982 --> 00:05:11,382
+Calidad:
+
+158
+00:05:11,409 --> 00:05:13,462
+la validación es una ayuda, no una
+
+159
+00:05:13,531 --> 00:05:14,182
+garantía.
+
+160
+00:05:14,582 --> 00:05:15,702
+¿Cómo hacerlo mejor?
+
+161
+00:05:15,922 --> 00:05:17,302
+Solución uno:
+
+162
+00:05:17,422 --> 00:05:19,462
+que la lista salga de una tabla.
+
+163
+00:05:19,862 --> 00:05:22,262
+Puse las zonas en una tabla llamada
+
+164
+00:05:22,382 --> 00:05:24,342
+T zonas y agregué una nueva:
+
+165
+00:05:24,502 --> 00:05:25,142
+Oeste.
+
+166
+00:05:25,409 --> 00:05:27,782
+La lista que apuntaba a un rango
+
+167
+00:05:27,862 --> 00:05:29,462
+fijo no la reconoció.
+
+168
+00:05:29,702 --> 00:05:31,702
+La que usa indirecto con el nombre
+
+169
+00:05:31,729 --> 00:05:32,822
+de la tabla, sí.
+
+170
+00:05:33,089 --> 00:05:35,542
+Así, cuando cambie la lista, no tienes
+
+171
+00:05:35,582 --> 00:05:36,982
+que corregir las reglas.
+
+172
+00:05:37,382 --> 00:05:38,422
+Solución dos:
+
+173
+00:05:38,702 --> 00:05:40,742
+una columna de control.
+
+174
+00:05:41,022 --> 00:05:43,942
+Una fórmula al lado de cada fila
+
+175
+00:05:44,022 --> 00:05:46,742
+que revise el dato, sin importar cómo
+
+176
+00:05:46,790 --> 00:05:47,622
+entró.
+
+177
+00:05:47,722 --> 00:05:48,662
+Por ejemplo:
+
+178
+00:05:48,875 --> 00:05:50,822
+si contar si de la zona en
+
+179
+00:05:50,849 --> 00:05:53,622
+la lista da cero, que diga revisar
+
+180
+00:05:53,718 --> 00:05:54,182
+zona.
+
+181
+00:05:54,702 --> 00:05:57,302
+Esa columna sí detecta lo que se
+
+182
+00:05:57,342 --> 00:05:59,782
+pegó, y se puede filtrar y
+
+183
+00:05:59,862 --> 00:06:00,422
+contar.
+
+184
+00:06:00,822 --> 00:06:01,782
+Solución tres:
+
+185
+00:06:01,962 --> 00:06:03,942
+que la gente no escriba directo en
+
+186
+00:06:03,995 --> 00:06:04,902
+tu base de datos.
+
+187
+00:06:05,302 --> 00:06:07,302
+Si muchas personas registran
+
+188
+00:06:07,362 --> 00:06:10,022
+información, un formulario, por ejemplo de
+
+189
+00:06:10,070 --> 00:06:12,582
+Microsoft Forms, obliga a elegir de una
+
+190
+00:06:12,649 --> 00:06:15,142
+lista, y nadie toca directamente tu
+
+191
+00:06:15,222 --> 00:06:15,702
+tabla.
+
+192
+00:06:15,902 --> 00:06:18,662
+Las respuestas se pueden abrir en Excel,
+
+193
+00:06:18,942 --> 00:06:21,222
+y tú las revisas antes de usarlas.
+
+194
+00:06:21,442 --> 00:06:23,702
+Con macros también se puede bloquear el
+
+195
+00:06:23,742 --> 00:06:25,862
+pegado, pero eso es tema para otro
+
+196
+00:06:25,929 --> 00:06:26,342
+video.
+
+197
+00:06:26,742 --> 00:06:28,502
+Y un hábito que te recomiendo:
+
+198
+00:06:28,722 --> 00:06:31,382
+una revisión rápida cada semana.
+
+199
+00:06:31,462 --> 00:06:33,302
+Rodear con un círculo los datos no
+
+200
+00:06:33,362 --> 00:06:36,022
+válidos, filtrar la columna de control,
+
+201
+00:06:36,222 --> 00:06:37,862
+y sacar una lista de las zonas
+
+202
+00:06:37,942 --> 00:06:40,022
+con únicos para ver si apareció alguna
+
+203
+00:06:40,102 --> 00:06:40,502
+rara.
+
+204
+00:06:40,862 --> 00:06:43,862
+Tres minutos que evitan horas de corregir
+
+205
+00:06:43,931 --> 00:06:44,742
+informes.
+
+206
+00:06:45,142 --> 00:06:47,702
+Cuando diseño una plantilla para un equipo,
+
+207
+00:06:47,742 --> 00:06:49,382
+siempre agrego un mensaje de entrada en
+
+208
+00:06:49,409 --> 00:06:51,942
+la validación, que explica qué se debe
+
+209
+00:06:51,995 --> 00:06:52,582
+escribir.
+
+210
+00:06:52,822 --> 00:06:55,782
+Muchos errores no son descuidos:
+
+211
+00:06:55,835 --> 00:06:58,182
+la persona simplemente no sabía qué se
+
+212
+00:06:58,235 --> 00:06:58,822
+esperaba.
+
+213
+00:06:59,222 --> 00:07:00,182
+El veredicto:
+
+214
+00:07:00,209 --> 00:07:02,502
+la validación de datos sí sirve, pero
+
+215
+00:07:02,529 --> 00:07:03,302
+no es un muro.
+
+216
+00:07:03,515 --> 00:07:04,982
+Lo que sigue valiendo:
+
+217
+00:07:05,110 --> 00:07:07,862
+usarla con el estilo detener, con listas
+
+218
+00:07:07,902 --> 00:07:09,862
+que salgan de tablas, una columna de
+
+219
+00:07:09,952 --> 00:07:12,422
+control y la revisión con círculos.
+
+220
+00:07:12,662 --> 00:07:14,582
+Lo que deberías dejar de hacer:
+
+221
+00:07:14,742 --> 00:07:16,902
+creer que, porque pusiste una lista
+
+222
+00:07:16,942 --> 00:07:19,222
+desplegable, nadie se puede equivocar.
+
+223
+00:07:19,622 --> 00:07:20,742
+Te dejo un reto.
+
+224
+00:07:21,222 --> 00:07:23,862
+Abre una plantilla de tu
+
+225
+00:07:23,932 --> 00:07:26,422
+trabajo que tenga validación de datos,
+
+226
+00:07:27,302 --> 00:07:29,462
+y usa rodear con un
+
+227
+00:07:29,542 --> 00:07:31,862
+círculo datos no válidos.
+
+228
+00:07:32,542 --> 00:07:34,422
+Cuenta cuántos círculos
+
+229
+00:07:34,489 --> 00:07:36,022
+aparecen.
+
+230
+00:07:36,315 --> 00:07:38,102
+Te apuesto a que más de uno.
+
+231
+00:07:38,502 --> 00:07:39,862
+Cuéntame en los comentarios:
+
+232
+00:07:39,882 --> 00:07:41,462
+¿cuántos círculos te salieron?
+
+233
+00:07:41,702 --> 00:07:43,462
+¿Y cuál es el error de digitación
+
+234
+00:07:43,562 --> 00:07:45,222
+más raro que has encontrado en un
+
+235
+00:07:45,282 --> 00:07:45,942
+archivo?
+
+236
+00:07:46,342 --> 00:07:48,342
+En el canal tienes videos de validación
+
+237
+00:07:48,369 --> 00:07:50,822
+de datos y listas desplegables que explican
+
+238
+00:07:50,875 --> 00:07:53,782
+estos temas con mayor profundidad, con pantallas
+
+239
+00:07:53,809 --> 00:07:54,662
+reales de Excel.
+
+240
+00:07:55,102 --> 00:07:57,542
+Y pásate por la tienda, en edwin
+
+241
+00:07:57,602 --> 00:08:00,422
+ortiz punto net, donde encontrarás muchas
+
+242
+00:08:00,482 --> 00:08:02,262
+soluciones hechas con Excel.
+
+243
+00:08:02,662 --> 00:08:04,822
+En el próximo video pongo frente a
+
+244
+00:08:04,879 --> 00:08:07,382
+frente a Excel y a Google Sheets,
+
+245
+00:08:07,402 --> 00:08:08,982
+con las mismas fórmulas.
+
+246
+00:08:09,022 --> 00:08:10,422
+Y una de ellas da un resultado
+
+247
+00:08:10,486 --> 00:08:12,342
+distinto en cada uno.
+
+248
+00:08:12,442 --> 00:08:14,342
+Suscríbete para no perdértelo.
+
+249
+00:08:14,382 --> 00:08:15,302
+Y recuerda:
+
+250
+00:08:15,342 --> 00:08:17,702
+vamos en busca del poder tecnológico.

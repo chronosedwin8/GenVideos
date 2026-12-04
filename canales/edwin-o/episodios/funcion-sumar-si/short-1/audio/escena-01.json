@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Diez ventas mezcladas. ¿Cuánto vendió cada uno? Una fórmula.",
+  "texto_tts": "[excited] Diez ventas mezcladas. ¿Cuánto vendió cada uno? Una fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 6.56,
+  "palabras": [
+    {
+      "texto": "Diez",
+      "inicio": 0.204,
+      "fin": 0.32
+    },
+    {
+      "texto": "ventas",
+      "inicio": 0.377,
+      "fin": 0.72
+    },
+    {
+      "texto": "mezcladas.",
+      "inicio": 0.78,
+      "fin": 1.52
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 1.6,
+      "fin": 2.0
+    },
+    {
+      "texto": "vendió",
+      "inicio": 2.048,
+      "fin": 2.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 2.384,
+      "fin": 2.64
+    },
+    {
+      "texto": "uno?",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "Una",
+      "inicio": 3.38,
+      "fin": 4.16
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 4.24,
+      "fin": 6.56
+    }
+  ]
+}

@@ -1,0 +1,927 @@
+1
+00:00:00,133 --> 00:00:01,200
+Un signo menos.
+
+2
+00:00:01,560 --> 00:00:04,080
+Una división mal hecha.
+
+3
+00:00:04,480 --> 00:00:06,960
+Unas filas pegadas en el lugar
+
+4
+00:00:07,000 --> 00:00:07,760
+equivocado.
+
+5
+00:00:08,187 --> 00:00:11,120
+Errores que cualquiera comete un lunes
+
+6
+00:00:11,160 --> 00:00:13,600
+por la mañana, y que a empresas
+
+7
+00:00:13,680 --> 00:00:15,760
+reales les costaron millones.
+
+8
+00:00:16,020 --> 00:00:18,320
+Hoy te cuento tres casos
+
+9
+00:00:18,368 --> 00:00:21,280
+verdaderos, los repito en Excel delante de
+
+10
+00:00:21,360 --> 00:00:24,000
+ti, y te doy los controles para
+
+11
+00:00:24,020 --> 00:00:24,800
+que no te pase.
+
+12
+00:00:25,272 --> 00:00:27,040
+¡Bienvenidos, amigos del canal!
+
+13
+00:00:27,200 --> 00:00:29,280
+Vamos en busca del poder
+
+14
+00:00:29,360 --> 00:00:30,400
+tecnológico.
+
+15
+00:00:30,544 --> 00:00:33,440
+Esto es Excel sin filtros.
+
+16
+00:00:33,600 --> 00:00:35,760
+Y quédate hasta el final, porque te
+
+17
+00:00:35,820 --> 00:00:37,840
+voy a dar una lista de cinco
+
+18
+00:00:37,920 --> 00:00:40,480
+controles que puedes aplicar hoy
+
+19
+00:00:40,587 --> 00:00:43,360
+mismo en cualquier archivo que
+
+20
+00:00:43,440 --> 00:00:44,800
+maneje dinero.
+
+21
+00:00:45,200 --> 00:00:46,240
+¿Por qué hablar de esto en dos
+
+22
+00:00:46,280 --> 00:00:47,280
+mil veintisiete?
+
+23
+00:00:47,340 --> 00:00:49,680
+Porque hoy más gente que nunca toma
+
+24
+00:00:49,742 --> 00:00:52,240
+decisiones con hojas de cálculo, y ahora
+
+25
+00:00:52,290 --> 00:00:54,640
+también con fórmulas que escribe la inteligencia
+
+26
+00:00:54,705 --> 00:00:55,440
+artificial.
+
+27
+00:00:55,840 --> 00:00:57,440
+Y los tres casos que vas a
+
+28
+00:00:57,500 --> 00:00:59,440
+ver tienen algo en común:
+
+29
+00:00:59,488 --> 00:01:01,280
+ninguno fue un virus ni un ataque.
+
+30
+00:01:01,520 --> 00:01:04,400
+Fueron errores humanos en Excel que
+
+31
+00:01:04,460 --> 00:01:06,080
+nadie revisó a tiempo.
+
+32
+00:01:06,480 --> 00:01:07,360
+Primer caso.
+
+33
+00:01:07,610 --> 00:01:10,090
+Diciembre de mil novecientos noventa y cuatro.
+
+34
+00:01:10,463 --> 00:01:13,050
+El fondo de inversión Magellan, de
+
+35
+00:01:13,090 --> 00:01:15,770
+Fidelity, anuncia que no pagará el dividendo
+
+36
+00:01:15,797 --> 00:01:17,450
+de fin de año que había estimado.
+
+37
+00:01:17,700 --> 00:01:18,420
+¿La razón?
+
+38
+00:01:18,687 --> 00:01:21,060
+Un error en una hoja de cálculo
+
+39
+00:01:21,087 --> 00:01:21,940
+de impuestos.
+
+40
+00:01:22,340 --> 00:01:24,820
+Un contador registró una pérdida de mil
+
+41
+00:01:24,916 --> 00:01:27,620
+trescientos millones de dólares, pero
+
+42
+00:01:27,700 --> 00:01:29,060
+sin el signo menos.
+
+43
+00:01:29,273 --> 00:01:31,380
+Así, la pérdida se convirtió en una
+
+44
+00:01:31,440 --> 00:01:34,100
+ganancia de mil trescientos millones.
+
+45
+00:01:34,367 --> 00:01:36,660
+La diferencia entre lo que debía ser
+
+46
+00:01:36,780 --> 00:01:37,700
+y lo que quedó:
+
+47
+00:01:37,880 --> 00:01:40,740
+dos mil seiscientos millones de dólares.
+
+48
+00:01:41,007 --> 00:01:42,980
+El fondo tuvo que comunicar a sus
+
+49
+00:01:43,028 --> 00:01:45,780
+inversionistas que el dividendo anunciado no se
+
+50
+00:01:45,820 --> 00:01:46,340
+pagaría.
+
+51
+00:01:46,740 --> 00:01:47,940
+Lo repetí en Excel.
+
+52
+00:01:48,140 --> 00:01:50,980
+Menos uno coma tres contra
+
+53
+00:01:51,080 --> 00:01:52,420
+uno coma tres.
+
+54
+00:01:52,660 --> 00:01:55,300
+La diferencia entre las dos celdas:
+
+55
+00:01:55,480 --> 00:01:56,820
+dos coma seis.
+
+56
+00:01:57,140 --> 00:02:00,020
+Un solo carácter, el guion del signo
+
+57
+00:02:00,060 --> 00:02:02,500
+menos, y la cifra cambia en el
+
+58
+00:02:02,633 --> 00:02:04,340
+doble del valor.
+
+59
+00:02:04,820 --> 00:02:06,020
+Y lo peor:
+
+60
+00:02:06,300 --> 00:02:08,900
+los dos números se ven
+
+61
+00:02:08,970 --> 00:02:10,740
+perfectamente normales.
+
+62
+00:02:11,140 --> 00:02:13,620
+Segundo caso, el más famoso.
+
+63
+00:02:13,870 --> 00:02:15,390
+Dos mil doce.
+
+64
+00:02:15,590 --> 00:02:18,430
+JPMorgan Chase reporta pérdidas de unos seis
+
+65
+00:02:18,470 --> 00:02:20,750
+mil doscientos millones de dólares por las
+
+66
+00:02:20,798 --> 00:02:23,470
+operaciones de un operador apodado la ballena
+
+67
+00:02:23,523 --> 00:02:24,190
+de Londres.
+
+68
+00:02:24,440 --> 00:02:26,280
+Las causas fueron muchas.
+
+69
+00:02:26,472 --> 00:02:28,920
+Pero el informe interno del banco
+
+70
+00:02:29,010 --> 00:02:31,000
+encontró un error en la hoja de
+
+71
+00:02:31,080 --> 00:02:33,240
+cálculo que medía el riesgo.
+
+72
+00:02:33,640 --> 00:02:35,320
+En un paso del modelo, la fórmula
+
+73
+00:02:35,373 --> 00:02:37,480
+tenía que dividir entre el promedio de
+
+74
+00:02:37,540 --> 00:02:40,360
+dos tasas, y dividía entre su
+
+75
+00:02:40,440 --> 00:02:40,840
+suma.
+
+76
+00:02:41,080 --> 00:02:43,560
+Según el informe, eso redujo la
+
+77
+00:02:43,600 --> 00:02:45,800
+volatilidad calculada más o menos a la
+
+78
+00:02:45,860 --> 00:02:46,281
+mitad.
+
+79
+00:02:46,600 --> 00:02:49,320
+Es decir, el riesgo se veía
+
+80
+00:02:49,400 --> 00:02:50,920
+más pequeño de lo que era.
+
+81
+00:02:51,267 --> 00:02:53,720
+El modelo, además,
+
+82
+00:02:53,777 --> 00:02:55,720
+dependía de copiar y pegar datos a
+
+83
+00:02:55,800 --> 00:02:57,800
+mano en hojas de cálculo.
+
+84
+00:02:57,960 --> 00:03:00,200
+El informe lo describió como un proceso
+
+85
+00:03:00,248 --> 00:03:02,760
+propenso a errores, y el banco dejó
+
+86
+00:03:02,787 --> 00:03:04,360
+de usar ese modelo en dos mil
+
+87
+00:03:04,440 --> 00:03:07,160
+doce, después de descubrir los fallos.
+
+88
+00:03:07,720 --> 00:03:08,520
+Ojo:
+
+89
+00:03:08,733 --> 00:03:11,080
+el error de la fórmula no causó
+
+90
+00:03:11,120 --> 00:03:13,480
+por sí solo la pérdida, pero hizo
+
+91
+00:03:13,500 --> 00:03:16,120
+que el riesgo pareciera menor justo cuando
+
+92
+00:03:16,160 --> 00:03:17,080
+más importaba.
+
+93
+00:03:17,480 --> 00:03:19,160
+Lo repetí con números sencillos.
+
+94
+00:03:19,400 --> 00:03:21,400
+Tasa vieja, dos por ciento.
+
+95
+00:03:21,520 --> 00:03:23,720
+Tasa nueva, tres por ciento.
+
+96
+00:03:23,773 --> 00:03:25,640
+Si divido el cambio entre el promedio,
+
+97
+00:03:25,667 --> 00:03:27,160
+el resultado es cero coma cuatro.
+
+98
+00:03:27,320 --> 00:03:29,480
+Si lo divido entre la suma, cero
+
+99
+00:03:29,528 --> 00:03:30,200
+coma dos.
+
+100
+00:03:30,333 --> 00:03:32,240
+Exactamente la mitad.
+
+101
+00:03:32,330 --> 00:03:34,680
+Una palabra distinta en la fórmula, suma
+
+102
+00:03:34,733 --> 00:03:36,680
+en lugar de promedio, y el riesgo
+
+103
+00:03:36,720 --> 00:03:38,120
+aparece reducido a la mitad.
+
+104
+00:03:38,520 --> 00:03:39,480
+Tercer caso.
+
+105
+00:03:39,730 --> 00:03:40,930
+Junio de dos mil tres.
+
+106
+00:03:41,117 --> 00:03:43,810
+La empresa de energía TransAlta anuncia una
+
+107
+00:03:43,863 --> 00:03:46,690
+pérdida de veinticuatro millones de dólares por
+
+108
+00:03:46,717 --> 00:03:48,770
+un error administrativo en una subasta de
+
+109
+00:03:48,823 --> 00:03:50,770
+contratos de transmisión eléctrica.
+
+110
+00:03:51,020 --> 00:03:53,260
+Su director ejecutivo lo describió,
+
+111
+00:03:53,320 --> 00:03:55,500
+literalmente, como un error de cortar y
+
+112
+00:03:55,560 --> 00:03:57,180
+pegar en una hoja de Excel.
+
+113
+00:03:57,580 --> 00:04:00,460
+Al preparar las ofertas, unas filas quedaron
+
+114
+00:04:00,500 --> 00:04:02,940
+desalineadas, y la empresa terminó
+
+115
+00:04:02,993 --> 00:04:05,820
+comprando más contratos de los que quería,
+
+116
+00:04:05,860 --> 00:04:07,180
+a precios más altos.
+
+117
+00:04:07,500 --> 00:04:09,260
+Y como las ofertas no se podían
+
+118
+00:04:09,313 --> 00:04:12,180
+retirar una vez enviadas, no hubo marcha
+
+119
+00:04:12,210 --> 00:04:12,700
+atrás.
+
+120
+00:04:13,100 --> 00:04:15,180
+Te muestro un error parecido, muy común
+
+121
+00:04:15,207 --> 00:04:16,300
+en cualquier oficina.
+
+122
+00:04:16,580 --> 00:04:18,460
+Tengo productos y precios:
+
+123
+00:04:18,513 --> 00:04:19,420
+cable, doce.
+
+124
+00:04:19,580 --> 00:04:20,860
+Tornillo, uno.
+
+125
+00:04:21,007 --> 00:04:23,340
+Motor, cuatrocientos cincuenta.
+
+126
+00:04:23,460 --> 00:04:25,260
+Batería, ochenta.
+
+127
+00:04:25,367 --> 00:04:27,900
+Si selecciono solo la columna de precios
+
+128
+00:04:28,020 --> 00:04:30,540
+y la ordeno, los precios se mueven,
+
+129
+00:04:30,572 --> 00:04:31,740
+pero los productos no.
+
+130
+00:04:32,033 --> 00:04:34,940
+Ahora el cable cuesta cuatrocientos cincuenta
+
+131
+00:04:35,060 --> 00:04:36,540
+y el motor, doce.
+
+132
+00:04:36,687 --> 00:04:39,260
+Excel lo advierte, y ofrece ampliar la
+
+133
+00:04:39,308 --> 00:04:39,980
+selección.
+
+134
+00:04:40,140 --> 00:04:42,380
+Pero si eliges continuar con la selección
+
+135
+00:04:42,449 --> 00:04:45,180
+actual, los datos quedan mezclados para
+
+136
+00:04:45,240 --> 00:04:45,740
+siempre.
+
+137
+00:04:46,140 --> 00:04:47,020
+El resultado.
+
+138
+00:04:47,180 --> 00:04:49,420
+Los tres errores se cometen en menos
+
+139
+00:04:49,447 --> 00:04:50,780
+de un segundo:
+
+140
+00:04:50,820 --> 00:04:53,020
+borrar un signo, escribir suma en vez
+
+141
+00:04:53,047 --> 00:04:55,980
+de promedio, ordenar la columna equivocada.
+
+142
+00:04:56,156 --> 00:04:59,020
+Ninguno muestra un mensaje de error, porque
+
+143
+00:04:59,052 --> 00:05:01,260
+para Excel son operaciones válidas.
+
+144
+00:05:01,540 --> 00:05:03,580
+Y en los tres casos, el problema
+
+145
+00:05:03,633 --> 00:05:05,660
+no fue solo el error, sino que
+
+146
+00:05:05,720 --> 00:05:07,460
+nadie lo detectó a tiempo.
+
+147
+00:05:07,607 --> 00:05:09,700
+Ahí está la verdadera lección.
+
+148
+00:05:09,847 --> 00:05:11,500
+Un error que se detecta en cinco
+
+149
+00:05:11,580 --> 00:05:13,740
+minutos cuesta cinco minutos.
+
+150
+00:05:13,953 --> 00:05:16,140
+El mismo error, detectado meses
+
+151
+00:05:16,200 --> 00:05:18,460
+después, puede costar millones.
+
+152
+00:05:18,780 --> 00:05:20,700
+Y casi siempre había alguna
+
+153
+00:05:20,780 --> 00:05:21,820
+señal:
+
+154
+00:05:21,847 --> 00:05:23,900
+un número que no cuadraba, una cifra
+
+155
+00:05:23,957 --> 00:05:26,140
+demasiado buena o un riesgo que de
+
+156
+00:05:26,209 --> 00:05:27,980
+pronto parecía muy pequeño.
+
+157
+00:05:28,180 --> 00:05:30,140
+Las señales estaban ahí.
+
+158
+00:05:30,420 --> 00:05:33,260
+Faltó alguien que se detuviera a mirarlas.
+
+159
+00:05:33,660 --> 00:05:35,500
+Entonces, los cinco controles.
+
+160
+00:05:35,620 --> 00:05:36,700
+Uno:
+
+161
+00:05:36,760 --> 00:05:37,900
+totales de control.
+
+162
+00:05:37,980 --> 00:05:40,700
+Calcula el mismo resultado por dos caminos
+
+163
+00:05:40,770 --> 00:05:42,300
+distintos y compara.
+
+164
+00:05:42,460 --> 00:05:44,620
+Si no coinciden, algo está mal.
+
+165
+00:05:44,900 --> 00:05:45,820
+Dos:
+
+166
+00:05:45,980 --> 00:05:48,140
+que otra persona revise.
+
+167
+00:05:48,353 --> 00:05:49,820
+En los bancos se le llama el
+
+168
+00:05:49,876 --> 00:05:51,580
+principio de los cuatro ojos.
+
+169
+00:05:51,767 --> 00:05:53,980
+Un archivo que maneja dinero
+
+170
+00:05:54,127 --> 00:05:56,700
+nunca debería pasar por una sola
+
+171
+00:05:56,770 --> 00:05:57,340
+persona.
+
+172
+00:05:57,740 --> 00:05:58,140
+Tres:
+
+173
+00:05:58,243 --> 00:06:00,860
+conecta los datos en lugar de copiarlos
+
+174
+00:06:00,940 --> 00:06:02,060
+y pegarlos a mano.
+
+175
+00:06:02,207 --> 00:06:04,700
+Power Query y las tablas reducen
+
+176
+00:06:04,780 --> 00:06:07,260
+muchísimo los errores de filas corridas.
+
+177
+00:06:07,580 --> 00:06:08,540
+Cuatro:
+
+178
+00:06:08,654 --> 00:06:10,780
+define reglas claras para los
+
+179
+00:06:10,860 --> 00:06:13,660
+signos, por ejemplo, las pérdidas siempre en
+
+180
+00:06:13,700 --> 00:06:16,460
+negativo, y usa validación de datos y
+
+181
+00:06:16,520 --> 00:06:19,500
+formato condicional para que un signo equivocado
+
+182
+00:06:19,600 --> 00:06:20,620
+salte a la vista.
+
+183
+00:06:21,020 --> 00:06:21,580
+Y cinco:
+
+184
+00:06:21,633 --> 00:06:22,860
+protege las fórmulas.
+
+185
+00:06:22,960 --> 00:06:25,420
+Desbloquea solo las celdas donde se escriben
+
+186
+00:06:25,500 --> 00:06:27,500
+datos y protege la hoja.
+
+187
+00:06:27,633 --> 00:06:29,581
+Así nadie borra un signo o cambia
+
+188
+00:06:29,620 --> 00:06:31,100
+una fórmula por accidente.
+
+189
+00:06:31,260 --> 00:06:33,900
+Además, cuando ordenes, selecciona
+
+190
+00:06:33,960 --> 00:06:36,860
+siempre la tabla completa, o mejor, usa
+
+191
+00:06:36,900 --> 00:06:39,620
+una tabla con control T, que ordena
+
+192
+00:06:39,653 --> 00:06:41,180
+todas las columnas juntas.
+
+193
+00:06:41,580 --> 00:06:43,660
+En las empresas donde he trabajado como
+
+194
+00:06:43,740 --> 00:06:45,980
+consultor, el error más caro
+
+195
+00:06:46,204 --> 00:06:48,380
+casi nunca fue una fórmula
+
+196
+00:06:48,440 --> 00:06:49,260
+complicada.
+
+197
+00:06:50,060 --> 00:06:52,620
+Fue una fórmula sencilla
+
+198
+00:06:52,840 --> 00:06:55,500
+que nadie revisó porque
+
+199
+00:06:55,593 --> 00:06:57,900
+todos confiaban en el archivo.
+
+200
+00:06:58,300 --> 00:06:59,260
+El veredicto:
+
+201
+00:06:59,407 --> 00:07:01,980
+Excel casi nunca se equivoca.
+
+202
+00:07:02,340 --> 00:07:04,780
+Hace exactamente lo que le pides,
+
+203
+00:07:04,860 --> 00:07:07,500
+incluso cuando le pides algo equivocado.
+
+204
+00:07:07,793 --> 00:07:10,060
+Lo que sigue valiendo, y vale
+
+205
+00:07:10,131 --> 00:07:12,460
+millones, es la disciplina de revisar:
+
+206
+00:07:12,680 --> 00:07:14,940
+totales de control, otra
+
+207
+00:07:15,020 --> 00:07:17,260
+persona, datos conectados,
+
+208
+00:07:17,440 --> 00:07:19,580
+reglas de signos y fórmulas
+
+209
+00:07:19,633 --> 00:07:20,460
+protegidas.
+
+210
+00:07:20,900 --> 00:07:23,580
+Y lo que deberías dejar de hacer:
+
+211
+00:07:23,628 --> 00:07:26,300
+confiar en un archivo solo porque siempre
+
+212
+00:07:26,327 --> 00:07:27,100
+ha funcionado.
+
+213
+00:07:27,500 --> 00:07:28,940
+Te leo en los comentarios:
+
+214
+00:07:29,260 --> 00:07:31,340
+¿cuál ha sido el error más caro
+
+215
+00:07:31,360 --> 00:07:32,380
+que has visto en una hoja de
+
+216
+00:07:32,447 --> 00:07:33,020
+Excel?
+
+217
+00:07:33,100 --> 00:07:35,180
+No hace falta que sea de millones.
+
+218
+00:07:35,580 --> 00:07:37,740
+En el canal tienes videos de validación
+
+219
+00:07:37,767 --> 00:07:40,700
+de datos, protección de hojas y
+
+220
+00:07:40,780 --> 00:07:43,500
+Power Query que explican estos temas con
+
+221
+00:07:43,553 --> 00:07:46,060
+mayor profundidad, con pantallas reales de
+
+222
+00:07:46,140 --> 00:07:46,620
+Excel.
+
+223
+00:07:46,980 --> 00:07:49,420
+Y pásate por la tienda, en edwin
+
+224
+00:07:49,480 --> 00:07:52,060
+ortiz punto net, donde encontrarás muchas
+
+225
+00:07:52,100 --> 00:07:53,740
+soluciones hechas con Excel.
+
+226
+00:07:54,140 --> 00:07:55,900
+Este fue el último video de este
+
+227
+00:07:55,957 --> 00:07:58,380
+primer bloque de Excel sin filtros, y
+
+228
+00:07:58,407 --> 00:08:01,020
+lo que viene es todavía más interesante.
+
+229
+00:08:01,160 --> 00:08:03,660
+Suscríbete y activa la campana para no
+
+230
+00:08:03,708 --> 00:08:04,700
+perderte nada.
+
+231
+00:08:04,740 --> 00:08:05,580
+Y recuerda:
+
+232
+00:08:05,673 --> 00:08:08,300
+vamos en busca del poder tecnológico.

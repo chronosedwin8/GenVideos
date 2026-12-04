@@ -1,0 +1,959 @@
+1
+00:00:00,067 --> 00:00:01,600
+En casi todas las hojas de vida
+
+2
+00:00:01,667 --> 00:00:03,120
+aparece la misma línea:
+
+3
+00:00:03,227 --> 00:00:04,560
+Excel básico.
+
+4
+00:00:04,920 --> 00:00:06,640
+Y es verdad que Excel es una
+
+5
+00:00:06,667 --> 00:00:08,720
+de las herramientas más pedidas del mundo
+
+6
+00:00:08,760 --> 00:00:09,280
+laboral.
+
+7
+00:00:09,456 --> 00:00:11,760
+Pero ¿qué significa básico?
+
+8
+00:00:12,000 --> 00:00:14,080
+¿Y alcanza para conseguir empleo en dos
+
+9
+00:00:14,120 --> 00:00:15,040
+mil veintisiete?
+
+10
+00:00:15,260 --> 00:00:17,880
+Hoy reviso los datos de casi cuarenta
+
+11
+00:00:17,900 --> 00:00:20,160
+y siete millones de avisos de empleo,
+
+12
+00:00:20,200 --> 00:00:21,760
+y te digo lo que dicen y
+
+13
+00:00:21,787 --> 00:00:23,360
+lo que no dicen.
+
+14
+00:00:24,000 --> 00:00:25,760
+¡Bienvenidos, amigos del canal!
+
+15
+00:00:25,840 --> 00:00:28,080
+Vamos en busca del poder
+
+16
+00:00:28,160 --> 00:00:29,200
+tecnológico.
+
+17
+00:00:29,328 --> 00:00:31,200
+Esto es Excel sin
+
+18
+00:00:31,296 --> 00:00:32,400
+filtros.
+
+19
+00:00:32,440 --> 00:00:34,480
+Y quédate hasta el final, porque te
+
+20
+00:00:34,520 --> 00:00:37,120
+voy a mostrar cómo escribir Excel en
+
+21
+00:00:37,200 --> 00:00:39,280
+tu hoja de vida para que de
+
+22
+00:00:39,360 --> 00:00:41,040
+verdad sume.
+
+23
+00:00:41,440 --> 00:00:42,400
+El contexto.
+
+24
+00:00:42,520 --> 00:00:44,320
+O*NET es la base de datos de
+
+25
+00:00:44,384 --> 00:00:47,120
+ocupaciones del Departamento de Trabajo de Estados
+
+26
+00:00:47,189 --> 00:00:47,840
+Unidos.
+
+27
+00:00:47,989 --> 00:00:50,880
+Publica cuáles son las tecnologías que más
+
+28
+00:00:50,960 --> 00:00:53,360
+piden los empleadores, con datos de la
+
+29
+00:00:53,410 --> 00:00:54,640
+empresa Lightcast.
+
+30
+00:00:54,880 --> 00:00:57,680
+La versión que consulté cubre todo dos
+
+31
+00:00:57,720 --> 00:00:59,360
+mil veinticinco:
+
+32
+00:00:59,387 --> 00:01:01,760
+cuarenta y seis millones ochocientos ochenta y
+
+33
+00:01:01,800 --> 00:01:04,240
+cinco mil avisos de empleo únicos.
+
+34
+00:01:04,640 --> 00:01:05,680
+¿Por qué importa?
+
+35
+00:01:05,760 --> 00:01:08,080
+Porque muchas empresas
+
+36
+00:01:08,300 --> 00:01:11,200
+filtran las hojas de vida buscando
+
+37
+00:01:11,262 --> 00:01:14,080
+palabras clave, y Excel es una de
+
+38
+00:01:14,100 --> 00:01:15,120
+las más comunes.
+
+39
+00:01:15,312 --> 00:01:18,080
+Pero escribir Excel no es lo mismo
+
+40
+00:01:18,100 --> 00:01:19,560
+que saber usarlo.
+
+41
+00:01:19,780 --> 00:01:22,000
+Y en la entrevista, la diferencia se
+
+42
+00:01:22,080 --> 00:01:23,360
+nota en minutos.
+
+43
+00:01:23,760 --> 00:01:24,720
+El escenario:
+
+44
+00:01:24,920 --> 00:01:27,440
+dos personas aplican al mismo cargo de
+
+45
+00:01:27,493 --> 00:01:29,440
+asistente administrativo.
+
+46
+00:01:29,580 --> 00:01:30,640
+Una escribió:
+
+47
+00:01:30,747 --> 00:01:31,920
+Excel básico.
+
+48
+00:01:32,107 --> 00:01:33,360
+La otra escribió:
+
+49
+00:01:33,533 --> 00:01:36,160
+Excel, tablas dinámicas, buscar
+
+50
+00:01:36,220 --> 00:01:37,760
+equis y Power Query.
+
+51
+00:01:38,280 --> 00:01:40,400
+Y el reclutador pregunta:
+
+52
+00:01:40,650 --> 00:01:43,050
+¿Qué significa para ti Excel básico?
+
+53
+00:01:43,330 --> 00:01:45,770
+¿Podrías armarme un resumen de ventas ahora
+
+54
+00:01:45,837 --> 00:01:46,490
+mismo?
+
+55
+00:01:46,890 --> 00:01:48,410
+Las reglas del análisis:
+
+56
+00:01:48,470 --> 00:01:51,210
+una sola fuente, pública y verificable.
+
+57
+00:01:51,336 --> 00:01:54,330
+Comparo cuántos avisos mencionan Excel y
+
+58
+00:01:54,410 --> 00:01:56,810
+cuántos mencionan otras herramientas, como
+
+59
+00:01:56,890 --> 00:01:59,290
+Python, SQL o Power BI.
+
+60
+00:01:59,690 --> 00:02:02,170
+Y separo con cuidado lo que dicen
+
+61
+00:02:02,210 --> 00:02:04,170
+los datos de lo que no dicen,
+
+62
+00:02:04,204 --> 00:02:06,090
+porque aquí es fácil exagerar.
+
+63
+00:02:06,490 --> 00:02:07,770
+Lo que dicen los datos.
+
+64
+00:02:08,010 --> 00:02:10,650
+El primer lugar lo tiene Microsoft
+
+65
+00:02:10,719 --> 00:02:13,450
+Office en general, con tres millones
+
+66
+00:02:13,519 --> 00:02:15,450
+cuatrocientos mil avisos.
+
+67
+00:02:15,810 --> 00:02:18,490
+Y el segundo lugar es Excel, con
+
+68
+00:02:18,538 --> 00:02:20,650
+tres millones doscientos once mil.
+
+69
+00:02:20,930 --> 00:02:22,970
+Eso es cerca del siete por ciento
+
+70
+00:02:23,050 --> 00:02:24,730
+de todos los avisos de empleo del
+
+71
+00:02:24,790 --> 00:02:25,570
+año.
+
+72
+00:02:25,690 --> 00:02:28,330
+Ninguna otra herramienta individual
+
+73
+00:02:28,410 --> 00:02:29,530
+aparece tanto.
+
+74
+00:02:29,930 --> 00:02:32,170
+Ahora compáralo con las herramientas de las
+
+75
+00:02:32,210 --> 00:02:33,930
+que más se habla.
+
+76
+00:02:34,044 --> 00:02:36,810
+Python aparece en ochocientos quince
+
+77
+00:02:36,870 --> 00:02:38,010
+mil avisos.
+
+78
+00:02:38,410 --> 00:02:41,290
+SQL, en setecientos cincuenta y
+
+79
+00:02:41,370 --> 00:02:42,570
+ocho mil.
+
+80
+00:02:42,690 --> 00:02:45,610
+Power BI, en trescientos cincuenta y ocho
+
+81
+00:02:45,710 --> 00:02:46,450
+mil.
+
+82
+00:02:46,597 --> 00:02:49,370
+Es decir, Excel aparece casi cuatro
+
+83
+00:02:49,423 --> 00:02:52,170
+veces más que Python, y nueve veces
+
+84
+00:02:52,270 --> 00:02:53,770
+más que Power BI.
+
+85
+00:02:54,010 --> 00:02:56,810
+Excel no está pasando de moda
+
+86
+00:02:56,890 --> 00:02:58,250
+en los avisos de empleo.
+
+87
+00:02:58,650 --> 00:03:00,090
+Pero ahora, lo que los datos no
+
+88
+00:03:00,150 --> 00:03:00,570
+dicen.
+
+89
+00:03:00,770 --> 00:03:01,930
+Uno:
+
+90
+00:03:01,970 --> 00:03:03,690
+son avisos de Estados Unidos.
+
+91
+00:03:03,957 --> 00:03:06,650
+No encontré una fuente pública
+
+92
+00:03:06,720 --> 00:03:09,210
+equivalente y verificada para
+
+93
+00:03:09,267 --> 00:03:11,050
+Latinoamérica, así que no te voy a
+
+94
+00:03:11,090 --> 00:03:12,650
+dar un porcentaje inventado.
+
+95
+00:03:12,970 --> 00:03:14,010
+Dos:
+
+96
+00:03:14,190 --> 00:03:16,410
+los avisos dicen
+
+97
+00:03:16,530 --> 00:03:19,130
+Excel, pero no dicen qué nivel.
+
+98
+00:03:19,570 --> 00:03:20,650
+Y tres:
+
+99
+00:03:20,850 --> 00:03:23,370
+que una herramienta aparezca en un
+
+100
+00:03:23,423 --> 00:03:26,330
+aviso no significa que saberla
+
+101
+00:03:26,444 --> 00:03:27,930
+garantice el empleo.
+
+102
+00:03:28,330 --> 00:03:30,410
+Entonces, ¿qué es Excel básico?
+
+103
+00:03:30,463 --> 00:03:32,650
+No hay una definición oficial, así que
+
+104
+00:03:32,703 --> 00:03:34,090
+te doy la mía, la misma que
+
+105
+00:03:34,143 --> 00:03:36,730
+usé en la serie de funciones esenciales
+
+106
+00:03:36,750 --> 00:03:37,890
+del canal.
+
+107
+00:03:38,090 --> 00:03:39,930
+Escribir y dar formato,
+
+108
+00:03:40,170 --> 00:03:42,490
+suma, promedio y contar,
+
+109
+00:03:42,757 --> 00:03:45,530
+la función si, contar si y
+
+110
+00:03:45,610 --> 00:03:48,250
+sumar si, buscar equis,
+
+111
+00:03:48,397 --> 00:03:51,290
+filtrar y ordenar, convertir
+
+112
+00:03:51,343 --> 00:03:54,010
+en tabla y hacer gráficos sencillos.
+
+113
+00:03:54,303 --> 00:03:57,050
+Si dominas eso, tu Excel básico es
+
+114
+00:03:57,130 --> 00:03:58,010
+sólido.
+
+115
+00:03:58,210 --> 00:04:00,650
+Y la prueba de fuego es sencilla:
+
+116
+00:04:00,703 --> 00:04:02,250
+si te dan una tabla de ventas
+
+117
+00:04:02,310 --> 00:04:05,210
+desordenada, ¿puedes limpiarla y sacar el
+
+118
+00:04:05,277 --> 00:04:07,290
+total por mes sin buscar ayuda?
+
+119
+00:04:07,690 --> 00:04:08,730
+¿Y qué te diferencia?
+
+120
+00:04:08,863 --> 00:04:10,970
+Lo que vimos en esta serie:
+
+121
+00:04:11,010 --> 00:04:13,450
+tablas dinámicas, Power Query para limpiar y
+
+122
+00:04:13,477 --> 00:04:16,010
+unir datos, fórmulas modernas como
+
+123
+00:04:16,090 --> 00:04:18,970
+filtrar, únicos y agrupar por,
+
+124
+00:04:19,103 --> 00:04:21,690
+validación de datos, y sobre
+
+125
+00:04:21,770 --> 00:04:24,010
+todo, la capacidad de revisar si un
+
+126
+00:04:24,058 --> 00:04:25,370
+resultado tiene sentido.
+
+127
+00:04:25,810 --> 00:04:27,850
+Eso es lo que convierte a alguien
+
+128
+00:04:27,890 --> 00:04:30,650
+que usa Excel en alguien que resuelve
+
+129
+00:04:30,706 --> 00:04:31,850
+problemas con Excel.
+
+130
+00:04:32,250 --> 00:04:35,210
+¿Y la inteligencia artificial no hace que
+
+131
+00:04:35,290 --> 00:04:36,970
+esto importe menos?
+
+132
+00:04:37,397 --> 00:04:39,930
+En esta serie la puse a prueba
+
+133
+00:04:39,999 --> 00:04:41,130
+muchas veces.
+
+134
+00:04:41,370 --> 00:04:44,250
+Escribió fórmulas, código de Power
+
+135
+00:04:44,343 --> 00:04:47,210
+Query y macros, y casi siempre
+
+136
+00:04:47,324 --> 00:04:49,290
+rápido y bien organizado.
+
+137
+00:04:49,530 --> 00:04:52,090
+Pero en varias pruebas dejó
+
+138
+00:04:52,200 --> 00:04:54,810
+errores que solo detectó quien
+
+139
+00:04:54,867 --> 00:04:56,890
+entendía los datos:
+
+140
+00:04:56,930 --> 00:04:59,210
+una fecha vacía, un mil
+
+141
+00:04:59,290 --> 00:05:02,250
+cincuenta convertido en uno coma
+
+142
+00:05:02,290 --> 00:05:05,210
+cero cinco, una zona duplicada.
+
+143
+00:05:05,530 --> 00:05:08,010
+Saber Excel ahora
+
+144
+00:05:08,100 --> 00:05:11,050
+también es saber revisar a la IA.
+
+145
+00:05:11,450 --> 00:05:12,170
+El resultado.
+
+146
+00:05:12,310 --> 00:05:13,130
+Demanda:
+
+147
+00:05:13,277 --> 00:05:15,770
+Excel es la segunda tecnología más
+
+148
+00:05:15,834 --> 00:05:17,690
+mencionada en los avisos de empleo de
+
+149
+00:05:17,740 --> 00:05:20,090
+Estados Unidos, de ciento setenta y seis.
+
+150
+00:05:20,204 --> 00:05:21,370
+Comparación:
+
+151
+00:05:21,517 --> 00:05:24,010
+aparece casi cuatro veces más que
+
+152
+00:05:24,079 --> 00:05:24,930
+Python.
+
+153
+00:05:25,077 --> 00:05:26,090
+Lo que falta:
+
+154
+00:05:26,210 --> 00:05:28,730
+los avisos no dicen qué nivel piden.
+
+155
+00:05:29,050 --> 00:05:31,050
+Y la diferencia real está en lo
+
+156
+00:05:31,090 --> 00:05:32,970
+que va más allá de lo básico,
+
+157
+00:05:33,010 --> 00:05:34,090
+y en saber revisar.
+
+158
+00:05:34,490 --> 00:05:36,250
+¿Cómo escribirlo en tu hoja de vida?
+
+159
+00:05:36,330 --> 00:05:38,490
+En lugar de Excel básico, que no
+
+160
+00:05:38,554 --> 00:05:41,290
+dice nada, escribe lo que sabes hacer.
+
+161
+00:05:41,450 --> 00:05:42,570
+Por ejemplo:
+
+162
+00:05:42,650 --> 00:05:45,370
+Excel, tablas dinámicas, buscar
+
+163
+00:05:45,470 --> 00:05:48,090
+equis, Power Query, tablas y
+
+164
+00:05:48,170 --> 00:05:49,050
+gráficos.
+
+165
+00:05:49,343 --> 00:05:51,930
+Así pasas los filtros de palabras clave
+
+166
+00:05:52,050 --> 00:05:54,250
+y el reclutador sabe qué preguntarte.
+
+167
+00:05:54,650 --> 00:05:55,530
+Y mejor aún:
+
+168
+00:05:55,590 --> 00:05:56,331
+demuéstralo.
+
+169
+00:05:56,678 --> 00:05:58,971
+Arma un archivo de ejemplo con datos
+
+170
+00:05:59,051 --> 00:06:01,131
+públicos, por ejemplo un resumen de ventas
+
+171
+00:06:01,171 --> 00:06:03,451
+con una tabla dinámica y un gráfico,
+
+172
+00:06:03,491 --> 00:06:04,731
+y llévalo a la entrevista.
+
+173
+00:06:05,051 --> 00:06:08,011
+Si quieres algo formal, Microsoft tiene
+
+174
+00:06:08,038 --> 00:06:10,811
+la certificación Microsoft Office Specialist en
+
+175
+00:06:10,878 --> 00:06:11,291
+Excel.
+
+176
+00:06:11,483 --> 00:06:14,091
+Pero un archivo bien hecho habla más
+
+177
+00:06:14,131 --> 00:06:15,291
+que cualquier línea en la hoja de
+
+178
+00:06:15,355 --> 00:06:15,611
+vida.
+
+179
+00:06:16,011 --> 00:06:17,451
+La ruta que te recomiendo.
+
+180
+00:06:17,563 --> 00:06:20,011
+Primero, un básico sólido.
+
+181
+00:06:20,291 --> 00:06:23,291
+Segundo, tablas dinámicas y Power
+
+182
+00:06:23,358 --> 00:06:23,851
+Query.
+
+183
+00:06:24,331 --> 00:06:27,291
+Tercero, el hábito de revisar datos
+
+184
+00:06:27,331 --> 00:06:28,331
+y resultados.
+
+185
+00:06:28,691 --> 00:06:31,611
+Y cuarto, según tu área, Power
+
+186
+00:06:31,744 --> 00:06:33,611
+BI, SQL o Python.
+
+187
+00:06:33,904 --> 00:06:36,491
+No para reemplazar a Excel, sino para
+
+188
+00:06:36,549 --> 00:06:37,531
+complementarlo.
+
+189
+00:06:37,971 --> 00:06:40,171
+Y no necesitas pagar para empezar:
+
+190
+00:06:40,351 --> 00:06:42,571
+con Excel y datos públicos de tu
+
+191
+00:06:42,651 --> 00:06:45,211
+ciudad o de tu sector puedes practicar
+
+192
+00:06:45,291 --> 00:06:46,491
+todo lo que vimos.
+
+193
+00:06:46,891 --> 00:06:48,651
+Entonces, la respuesta corta.
+
+194
+00:06:48,891 --> 00:06:50,811
+¿Alcanza con Excel básico?
+
+195
+00:06:50,971 --> 00:06:53,851
+Para entrar a muchos cargos, puede
+
+196
+00:06:53,891 --> 00:06:55,771
+que sí, porque Excel es de lo
+
+197
+00:06:55,831 --> 00:06:56,491
+más pedido.
+
+198
+00:06:56,683 --> 00:06:59,651
+Pero para destacar, no.
+
+199
+00:06:59,871 --> 00:07:01,451
+Y en un mundo donde la IA
+
+200
+00:07:01,558 --> 00:07:04,251
+escribe las fórmulas, lo que más vale
+
+201
+00:07:04,304 --> 00:07:06,491
+es entender lo que esas fórmulas hacen.
+
+202
+00:07:06,891 --> 00:07:09,371
+A mis estudiantes siempre les pido que
+
+203
+00:07:09,403 --> 00:07:11,451
+lleguen a la entrevista con un archivo
+
+204
+00:07:11,518 --> 00:07:12,571
+hecho por ellos.
+
+205
+00:07:12,864 --> 00:07:14,811
+Mostrar lo que sabes hacer
+
+206
+00:07:14,971 --> 00:07:17,851
+convence más que decir que sabes.
+
+207
+00:07:18,251 --> 00:07:19,211
+El veredicto:
+
+208
+00:07:19,344 --> 00:07:21,611
+Excel sigue siendo una de las habilidades
+
+209
+00:07:21,691 --> 00:07:23,771
+más pedidas, y eso no lo cambió
+
+210
+00:07:23,824 --> 00:07:24,331
+la IA.
+
+211
+00:07:24,544 --> 00:07:26,091
+Lo que sigue valiendo:
+
+212
+00:07:26,211 --> 00:07:28,891
+dominar bien lo básico, subir al nivel
+
+213
+00:07:28,958 --> 00:07:31,451
+intermedio y demostrarlo con archivos.
+
+214
+00:07:31,611 --> 00:07:33,451
+Lo que deberías dejar de hacer:
+
+215
+00:07:33,571 --> 00:07:35,931
+escribir solo Excel básico en tu hoja
+
+216
+00:07:35,958 --> 00:07:37,851
+de vida, y creer que la IA
+
+217
+00:07:37,931 --> 00:07:39,291
+te ahorra aprender Excel.
+
+218
+00:07:39,691 --> 00:07:40,571
+Te dejo un reto.
+
+219
+00:07:40,891 --> 00:07:43,131
+Abre tu hoja de vida y cambia
+
+220
+00:07:43,184 --> 00:07:45,131
+la línea de Excel por cuatro cosas
+
+221
+00:07:45,191 --> 00:07:46,571
+concretas que sabes hacer.
+
+222
+00:07:46,891 --> 00:07:49,451
+Si no llegas a cuatro, ya sabes
+
+223
+00:07:49,471 --> 00:07:50,651
+qué aprender este mes.
+
+224
+00:07:51,051 --> 00:07:52,491
+Cuéntame en los comentarios:
+
+225
+00:07:52,571 --> 00:07:54,011
+¿te han hecho una prueba de Excel
+
+226
+00:07:54,038 --> 00:07:55,291
+en una entrevista?
+
+227
+00:07:55,491 --> 00:07:57,371
+¿Qué te pidieron?
+
+228
+00:07:57,771 --> 00:07:59,611
+En el canal tienes cursos de Excel
+
+229
+00:07:59,731 --> 00:08:02,731
+básico e intermedio, con pantallas
+
+230
+00:08:02,784 --> 00:08:05,611
+reales, que explican todos estos temas
+
+231
+00:08:05,671 --> 00:08:06,971
+con mayor profundidad.
+
+232
+00:08:07,371 --> 00:08:09,611
+Y pásate por la tienda, en edwin
+
+233
+00:08:09,671 --> 00:08:12,251
+ortiz punto net, donde encontrarás
+
+234
+00:08:12,320 --> 00:08:14,811
+muchas soluciones hechas con Excel.
+
+235
+00:08:15,211 --> 00:08:17,211
+En el próximo video pongo a prueba
+
+236
+00:08:17,251 --> 00:08:19,131
+los dashboards de Excel:
+
+237
+00:08:19,231 --> 00:08:22,091
+¿información útil o solo gráficos bonitos?
+
+238
+00:08:22,251 --> 00:08:24,651
+Suscríbete para no perdértelo.
+
+239
+00:08:24,691 --> 00:08:25,851
+Y recuerda:
+
+240
+00:08:25,918 --> 00:08:28,651
+vamos en busca del poder tecnológico.

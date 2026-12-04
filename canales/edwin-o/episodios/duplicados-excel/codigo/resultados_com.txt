@@ -1,0 +1,7 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+Datos: ['Ana Ruiz', 'Luis Peña', 'ana ruiz', 'Ana Ruiz ', 'ANA RUIZ', 'Luis Peña', 'Marta Díaz']
+FILAS(UNICOS(A2:A8)) = 4 · con ESPACIOS = 3
+CONTAR.SI(A:A;"Ana Ruiz") = 3 · SUMA total = 1100 (real sin repetidos: 600)
+Datos › Quitar duplicados → ['Ana Ruiz', 'Luis Peña', 'Ana Ruiz ', 'Marta Díaz']
+UNICOS(...;;VERDADERO) (aparecen una sola vez): ['Marta Díaz', '', '']
+Limpio + Quitar duplicados: [('Ana Ruiz', 100.0), ('Luis Peña', 200.0), ('Marta Díaz', 300.0)] · suma: 600.0

@@ -1,0 +1,395 @@
+{
+  "num": "09",
+  "titulo": "El error que venía detrás",
+  "texto": "Y revisando su código encontré algo peor, que todavía no se veía. Para los montos sin coma, como mil cincuenta escrito con punto de miles, el código usa la configuración de Estados Unidos. Ahí el punto es decimal. Lo probé: mil cincuenta se convierte en uno coma cero cinco, y dos mil trescientos en dos coma tres. Si la fecha no hubiera fallado, esas dos ventas habrían entrado con un valor mil veces menor, sin ningún error.",
+  "texto_tts": "Y revisando su código encontré algo peor, que todavía no se veía. Para los montos sin coma, como mil cincuenta escrito con punto de miles, el código usa la configuración de Estados Unidos. Ahí el punto es decimal. Lo probé: mil cincuenta se convierte en uno coma cero cinco, y dos mil trescientos en dos coma tres. Si la fecha no hubiera fallado, esas dos ventas habrían entrado con un valor mil veces menor, sin ningún error.",
+  "modelo": "eleven_v3",
+  "duracion": 35.92,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "revisando",
+      "inicio": 0.147,
+      "fin": 0.72
+    },
+    {
+      "texto": "su",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "código",
+      "inicio": 0.937,
+      "fin": 1.28
+    },
+    {
+      "texto": "encontré",
+      "inicio": 1.35,
+      "fin": 2.0
+    },
+    {
+      "texto": "algo",
+      "inicio": 2.08,
+      "fin": 2.4
+    },
+    {
+      "texto": "peor,",
+      "inicio": 2.48,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 3.24,
+      "fin": 4.08
+    },
+    {
+      "texto": "todavía",
+      "inicio": 4.12,
+      "fin": 4.48
+    },
+    {
+      "texto": "no",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "se",
+      "inicio": 4.613,
+      "fin": 4.72
+    },
+    {
+      "texto": "veía.",
+      "inicio": 4.773,
+      "fin": 5.2
+    },
+    {
+      "texto": "Para",
+      "inicio": 5.408,
+      "fin": 6.24
+    },
+    {
+      "texto": "los",
+      "inicio": 6.3,
+      "fin": 6.48
+    },
+    {
+      "texto": "montos",
+      "inicio": 6.544,
+      "fin": 6.96
+    },
+    {
+      "texto": "sin",
+      "inicio": 7.04,
+      "fin": 7.28
+    },
+    {
+      "texto": "coma,",
+      "inicio": 7.376,
+      "fin": 7.92
+    },
+    {
+      "texto": "como",
+      "inicio": 8.08,
+      "fin": 8.72
+    },
+    {
+      "texto": "mil",
+      "inicio": 8.8,
+      "fin": 9.04
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 9.12,
+      "fin": 9.68
+    },
+    {
+      "texto": "escrito",
+      "inicio": 9.74,
+      "fin": 10.08
+    },
+    {
+      "texto": "con",
+      "inicio": 10.12,
+      "fin": 10.24
+    },
+    {
+      "texto": "punto",
+      "inicio": 10.293,
+      "fin": 10.56
+    },
+    {
+      "texto": "de",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "miles,",
+      "inicio": 10.72,
+      "fin": 11.28
+    },
+    {
+      "texto": "el",
+      "inicio": 11.547,
+      "fin": 12.08
+    },
+    {
+      "texto": "código",
+      "inicio": 12.149,
+      "fin": 12.56
+    },
+    {
+      "texto": "usa",
+      "inicio": 12.62,
+      "fin": 12.8
+    },
+    {
+      "texto": "la",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "configuración",
+      "inicio": 12.933,
+      "fin": 13.6
+    },
+    {
+      "texto": "de",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "Estados",
+      "inicio": 13.74,
+      "fin": 14.16
+    },
+    {
+      "texto": "Unidos.",
+      "inicio": 14.251,
+      "fin": 14.88
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 15.2,
+      "fin": 15.92
+    },
+    {
+      "texto": "el",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.067,
+      "fin": 16.4
+    },
+    {
+      "texto": "es",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "decimal.",
+      "inicio": 16.56,
+      "fin": 17.28
+    },
+    {
+      "texto": "Lo",
+      "inicio": 17.573,
+      "fin": 18.16
+    },
+    {
+      "texto": "probé:",
+      "inicio": 18.224,
+      "fin": 18.72
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.92,
+      "fin": 19.52
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 19.6,
+      "fin": 20.16
+    },
+    {
+      "texto": "se",
+      "inicio": 20.24,
+      "fin": 20.4
+    },
+    {
+      "texto": "convierte",
+      "inicio": 20.448,
+      "fin": 21.04
+    },
+    {
+      "texto": "en",
+      "inicio": 21.147,
+      "fin": 21.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 21.44,
+      "fin": 21.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "texto": "cero",
+      "inicio": 22.24,
+      "fin": 22.48
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 22.573,
+      "fin": 23.2
+    },
+    {
+      "texto": "y",
+      "inicio": 23.6,
+      "fin": 24.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 24.4,
+      "fin": 25.28
+    },
+    {
+      "texto": "en",
+      "inicio": 25.36,
+      "fin": 25.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 25.76,
+      "fin": 26.08
+    },
+    {
+      "texto": "tres.",
+      "inicio": 26.128,
+      "fin": 26.56
+    },
+    {
+      "texto": "Si",
+      "inicio": 26.96,
+      "fin": 27.76
+    },
+    {
+      "texto": "la",
+      "inicio": 27.813,
+      "fin": 27.92
+    },
+    {
+      "texto": "fecha",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "no",
+      "inicio": 28.267,
+      "fin": 28.32
+    },
+    {
+      "texto": "hubiera",
+      "inicio": 28.34,
+      "fin": 28.56
+    },
+    {
+      "texto": "fallado,",
+      "inicio": 28.624,
+      "fin": 29.92
+    },
+    {
+      "texto": "esas",
+      "inicio": 29.984,
+      "fin": 30.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.28,
+      "fin": 30.4
+    },
+    {
+      "texto": "ventas",
+      "inicio": 30.469,
+      "fin": 30.88
+    },
+    {
+      "texto": "habrían",
+      "inicio": 30.92,
+      "fin": 31.28
+    },
+    {
+      "texto": "entrado",
+      "inicio": 31.328,
+      "fin": 31.68
+    },
+    {
+      "texto": "con",
+      "inicio": 31.72,
+      "fin": 31.84
+    },
+    {
+      "texto": "un",
+      "inicio": 31.893,
+      "fin": 32.0
+    },
+    {
+      "texto": "valor",
+      "inicio": 32.08,
+      "fin": 32.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 32.6,
+      "fin": 32.96
+    },
+    {
+      "texto": "veces",
+      "inicio": 33.027,
+      "fin": 33.36
+    },
+    {
+      "texto": "menor,",
+      "inicio": 33.44,
+      "fin": 34.24
+    },
+    {
+      "texto": "sin",
+      "inicio": 34.34,
+      "fin": 34.64
+    },
+    {
+      "texto": "ningún",
+      "inicio": 34.709,
+      "fin": 35.12
+    },
+    {
+      "texto": "error.",
+      "inicio": 35.24,
+      "fin": 35.92
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Escribe igual, ordenar, abre paréntesis, únicos, y la columna de nombres. Enter. Excel devuelve la lista sin repetidos y en orden alfabético, y se derrama hacia abajo sola. Si cambian los datos, se actualiza. Solo deja libre el espacio de abajo, o verás el error desbordamiento. Funciona en Microsoft trescientos sesenta y cinco y en Excel dos mil veintiuno.",
+  "texto_tts": "Escribe igual, ordenar, abre paréntesis, únicos, y la columna de nombres. Enter. Excel devuelve la lista sin repetidos y en orden alfabético, y se derrama hacia abajo sola. Si cambian los datos, se actualiza. Solo deja libre el espacio de abajo, o verás el error desbordamiento. Funciona en Microsoft trescientos sesenta y cinco y en Excel dos mil veintiuno.",
+  "modelo": "eleven_v3",
+  "duracion": 26.64,
+  "palabras": [
+    {
+      "texto": "Escribe",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "igual,",
+      "inicio": 0.467,
+      "fin": 0.96
+    },
+    {
+      "texto": "ordenar,",
+      "inicio": 1.04,
+      "fin": 1.68
+    },
+    {
+      "texto": "abre",
+      "inicio": 1.744,
+      "fin": 2.0
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 2.04,
+      "fin": 3.12
+    },
+    {
+      "texto": "únicos,",
+      "inicio": 3.2,
+      "fin": 3.92
+    },
+    {
+      "texto": "y",
+      "inicio": 4.2,
+      "fin": 4.48
+    },
+    {
+      "texto": "la",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "columna",
+      "inicio": 4.62,
+      "fin": 5.04
+    },
+    {
+      "texto": "de",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "nombres.",
+      "inicio": 5.19,
+      "fin": 5.76
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 5.893,
+      "fin": 6.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 6.893,
+      "fin": 8.16
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 8.213,
+      "fin": 8.64
+    },
+    {
+      "texto": "la",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "lista",
+      "inicio": 8.787,
+      "fin": 9.12
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.18,
+      "fin": 9.36
+    },
+    {
+      "texto": "repetidos",
+      "inicio": 9.427,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.24,
+      "fin": 10.32
+    },
+    {
+      "texto": "en",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "orden",
+      "inicio": 10.533,
+      "fin": 10.8
+    },
+    {
+      "texto": "alfabético,",
+      "inicio": 10.853,
+      "fin": 12.16
+    },
+    {
+      "texto": "y",
+      "inicio": 12.2,
+      "fin": 12.24
+    },
+    {
+      "texto": "se",
+      "inicio": 12.32,
+      "fin": 12.48
+    },
+    {
+      "texto": "derrama",
+      "inicio": 12.54,
+      "fin": 12.88
+    },
+    {
+      "texto": "hacia",
+      "inicio": 12.92,
+      "fin": 13.12
+    },
+    {
+      "texto": "abajo",
+      "inicio": 13.147,
+      "fin": 13.44
+    },
+    {
+      "texto": "sola.",
+      "inicio": 13.52,
+      "fin": 14.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 14.427,
+      "fin": 14.72
+    },
+    {
+      "texto": "cambian",
+      "inicio": 14.768,
+      "fin": 15.12
+    },
+    {
+      "texto": "los",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "datos,",
+      "inicio": 15.333,
+      "fin": 15.64
+    },
+    {
+      "texto": "se",
+      "inicio": 15.653,
+      "fin": 15.68
+    },
+    {
+      "texto": "actualiza.",
+      "inicio": 15.737,
+      "fin": 16.4
+    },
+    {
+      "texto": "Solo",
+      "inicio": 16.576,
+      "fin": 17.28
+    },
+    {
+      "texto": "deja",
+      "inicio": 17.328,
+      "fin": 17.52
+    },
+    {
+      "texto": "libre",
+      "inicio": 17.573,
+      "fin": 17.84
+    },
+    {
+      "texto": "el",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "espacio",
+      "inicio": 17.98,
+      "fin": 18.4
+    },
+    {
+      "texto": "de",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 18.533,
+      "fin": 19.36
+    },
+    {
+      "texto": "o",
+      "inicio": 19.44,
+      "fin": 19.52
+    },
+    {
+      "texto": "verás",
+      "inicio": 19.56,
+      "fin": 19.84
+    },
+    {
+      "texto": "el",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "error",
+      "inicio": 20.053,
+      "fin": 20.32
+    },
+    {
+      "texto": "desbordamiento.",
+      "inicio": 20.4,
+      "fin": 21.44
+    },
+    {
+      "texto": "Funciona",
+      "inicio": 21.68,
+      "fin": 22.88
+    },
+    {
+      "texto": "en",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 23.008,
+      "fin": 23.44
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 23.488,
+      "fin": 23.92
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 23.98,
+      "fin": 24.32
+    },
+    {
+      "texto": "y",
+      "inicio": 24.4,
+      "fin": 24.48
+    },
+    {
+      "texto": "cinco",
+      "inicio": 24.547,
+      "fin": 24.88
+    },
+    {
+      "texto": "y",
+      "inicio": 25.04,
+      "fin": 25.2
+    },
+    {
+      "texto": "en",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "Excel",
+      "inicio": 25.347,
+      "fin": 25.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.72,
+      "fin": 25.84
+    },
+    {
+      "texto": "mil",
+      "inicio": 25.88,
+      "fin": 26.0
+    },
+    {
+      "texto": "veintiuno.",
+      "inicio": 26.053,
+      "fin": 26.64
+    }
+  ]
+}

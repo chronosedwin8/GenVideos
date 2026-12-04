@@ -1,0 +1,300 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: el atajo del ampersand",
+  "texto": "Segundo ejemplo, un atajo que usan muchos profesionales. En lugar de la función, puedes usar el signo ampersand, que está en la tecla del seis con Mayúscula. A cuatro, ampersand, comillas espacio comillas, ampersand, B cuatro. Mismo resultado: Luis Rojas. Para unir dos o tres piezas, el ampersand es más rápido. Para muchas piezas, concat se lee mejor.",
+  "texto_tts": "Segundo ejemplo, un atajo que usan muchos profesionales. En lugar de la función, puedes usar el signo ampersand, que está en la tecla del seis con Mayúscula. A cuatro, ampersand, comillas espacio comillas, ampersand, B cuatro. Mismo resultado: Luis Rojas. Para unir dos o tres piezas, el ampersand es más rápido. Para muchas piezas, concat se lee mejor.",
+  "modelo": "eleven_v3",
+  "duracion": 29.28,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.46,
+      "fin": 1.28
+    },
+    {
+      "texto": "un",
+      "inicio": 1.333,
+      "fin": 1.44
+    },
+    {
+      "texto": "atajo",
+      "inicio": 1.52,
+      "fin": 1.84
+    },
+    {
+      "texto": "que",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "usan",
+      "inicio": 2.053,
+      "fin": 2.24
+    },
+    {
+      "texto": "muchos",
+      "inicio": 2.286,
+      "fin": 2.56
+    },
+    {
+      "texto": "profesionales.",
+      "inicio": 2.617,
+      "fin": 3.6
+    },
+    {
+      "texto": "En",
+      "inicio": 3.787,
+      "fin": 4.16
+    },
+    {
+      "texto": "lugar",
+      "inicio": 4.213,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.533,
+      "fin": 4.64
+    },
+    {
+      "texto": "la",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "función,",
+      "inicio": 4.79,
+      "fin": 5.68
+    },
+    {
+      "texto": "puedes",
+      "inicio": 5.726,
+      "fin": 6.0
+    },
+    {
+      "texto": "usar",
+      "inicio": 6.064,
+      "fin": 6.32
+    },
+    {
+      "texto": "el",
+      "inicio": 6.4,
+      "fin": 6.56
+    },
+    {
+      "texto": "signo",
+      "inicio": 6.624,
+      "fin": 6.96
+    },
+    {
+      "texto": "ampersand,",
+      "inicio": 7.06,
+      "fin": 8.4
+    },
+    {
+      "texto": "que",
+      "inicio": 8.42,
+      "fin": 8.48
+    },
+    {
+      "texto": "está",
+      "inicio": 8.528,
+      "fin": 8.72
+    },
+    {
+      "texto": "en",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "la",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "tecla",
+      "inicio": 8.933,
+      "fin": 9.28
+    },
+    {
+      "texto": "del",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "seis",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "con",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "Mayúscula.",
+      "inicio": 10.06,
+      "fin": 10.88
+    },
+    {
+      "texto": "A",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 11.12,
+      "fin": 11.76
+    },
+    {
+      "texto": "ampersand,",
+      "inicio": 11.84,
+      "fin": 12.72
+    },
+    {
+      "texto": "comillas",
+      "inicio": 12.92,
+      "fin": 14.0
+    },
+    {
+      "texto": "espacio",
+      "inicio": 14.08,
+      "fin": 14.64
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 14.7,
+      "fin": 15.44
+    },
+    {
+      "texto": "ampersand,",
+      "inicio": 15.52,
+      "fin": 16.4
+    },
+    {
+      "texto": "B",
+      "inicio": 16.56,
+      "fin": 16.72
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 16.811,
+      "fin": 17.52
+    },
+    {
+      "texto": "Mismo",
+      "inicio": 17.8,
+      "fin": 18.32
+    },
+    {
+      "texto": "resultado:",
+      "inicio": 18.392,
+      "fin": 19.2
+    },
+    {
+      "texto": "Luis",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "Rojas.",
+      "inicio": 19.733,
+      "fin": 21.04
+    },
+    {
+      "texto": "Para",
+      "inicio": 21.168,
+      "fin": 21.68
+    },
+    {
+      "texto": "unir",
+      "inicio": 21.733,
+      "fin": 22.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 22.1,
+      "fin": 22.4
+    },
+    {
+      "texto": "o",
+      "inicio": 22.52,
+      "fin": 22.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 22.688,
+      "fin": 22.88
+    },
+    {
+      "texto": "piezas,",
+      "inicio": 22.96,
+      "fin": 23.68
+    },
+    {
+      "texto": "el",
+      "inicio": 23.733,
+      "fin": 23.84
+    },
+    {
+      "texto": "ampersand",
+      "inicio": 23.9,
+      "fin": 24.56
+    },
+    {
+      "texto": "es",
+      "inicio": 24.613,
+      "fin": 24.72
+    },
+    {
+      "texto": "más",
+      "inicio": 24.76,
+      "fin": 24.88
+    },
+    {
+      "texto": "rápido.",
+      "inicio": 24.96,
+      "fin": 25.441
+    },
+    {
+      "texto": "Para",
+      "inicio": 25.632,
+      "fin": 26.4
+    },
+    {
+      "texto": "muchas",
+      "inicio": 26.446,
+      "fin": 26.72
+    },
+    {
+      "texto": "piezas,",
+      "inicio": 26.8,
+      "fin": 27.44
+    },
+    {
+      "texto": "concat",
+      "inicio": 27.554,
+      "fin": 28.24
+    },
+    {
+      "texto": "se",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "lee",
+      "inicio": 28.54,
+      "fin": 28.72
+    },
+    {
+      "texto": "mejor.",
+      "inicio": 28.8,
+      "fin": 29.28
+    }
+  ]
+}

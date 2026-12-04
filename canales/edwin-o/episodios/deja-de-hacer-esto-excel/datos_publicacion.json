@@ -1,0 +1,100 @@
+{
+ "titulo": "Deja de hacer esto en Excel: existe una forma mucho más rápida",
+ "titulos_alternativos": [
+  "Relleno rápido en Excel: 500 filas en un segundo",
+  "Ctrl+Shift+E: el atajo de Excel en español que casi nadie conoce"
+ ],
+ "intro": "Escribir datos a mano fila por fila es una de las tareas que más tiempo roba en Excel. Con un ejemplo y el Relleno rápido, Excel completa la columna entera. Ojo: en Excel en español el atajo es Ctrl+Shift+E (Ctrl+E selecciona todo); en Excel en inglés, Ctrl+E. Lo probé: con los correos acertó 5 de 5, pero con nombres de dos apellidos se equivocó en 2 de 6, sin avisar. Te muestro cuándo usarlo, cómo revisar el resultado y las fórmulas de texto que no se equivocan.",
+ "aprenderas": [
+  "Relleno rápido: Ctrl+Shift+E en español, Ctrl+E en inglés",
+  "Unir, separar y extraer números",
+  "Por qué se equivoca con dos apellidos",
+  "TEXTOANTES, TEXTODESPUES y DIVIDIRTEXTO",
+  "Qué hacer si el atajo no hace nada"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: la inteligencia que ya estaba en Excel",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "08": "El relleno rápido",
+  "09": "Prueba 1: los correos",
+  "10": "Prueba 2: los nombres",
+  "11": "Por qué se equivocó",
+  "12": "Más cosas que hace el relleno rápido",
+  "13": "Si el atajo no hace nada",
+  "14": "Resultado",
+  "15": "Valores fijos",
+  "16": "La alternativa con fórmulas",
+  "17": "Cuándo usar cada uno",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft Research: síntesis de programas (Sumit Gulwani); Relleno rápido llegó en Excel 2013",
+  "Microsoft Support: usar Relleno rápido; TEXTOANTES, TEXTODESPUES y DIVIDIRTEXTO",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#TrucosDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "relleno rapido excel",
+  "ctrl e excel",
+  "flash fill excel",
+  "separar nombres excel",
+  "textoantes excel",
+  "ctrl shift e excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-22 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Relleno rápido: 500 filas en un segundo #shorts",
+   "descripcion": "Un ejemplo y Ctrl+Shift+E (en inglés, Ctrl+E): Excel completa la columna. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "relleno rapido excel",
+    "ctrl e excel",
+    "flash fill excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-23 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "El relleno rápido se equivoca con dos apellidos #shorts",
+   "descripcion": "Revisa una muestra o usa TEXTOANTES. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "relleno rapido excel",
+    "ctrl e excel",
+    "flash fill excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-26 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

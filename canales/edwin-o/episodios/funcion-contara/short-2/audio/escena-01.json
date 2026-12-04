@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Doce personas, nueve tareas. ¿Cuántas faltan? Que lo diga Excel.",
+  "texto_tts": "[excited] Doce personas, nueve tareas. ¿Cuántas faltan? Que lo diga Excel.",
+  "modelo": "eleven_v3",
+  "duracion": 4.64,
+  "palabras": [
+    {
+      "texto": "Doce",
+      "inicio": 0.213,
+      "fin": 0.32
+    },
+    {
+      "texto": "personas,",
+      "inicio": 0.382,
+      "fin": 1.04
+    },
+    {
+      "texto": "nueve",
+      "inicio": 1.08,
+      "fin": 1.28
+    },
+    {
+      "texto": "tareas.",
+      "inicio": 1.32,
+      "fin": 1.96
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 2.02,
+      "fin": 2.4
+    },
+    {
+      "texto": "faltan?",
+      "inicio": 2.44,
+      "fin": 2.88
+    },
+    {
+      "texto": "Que",
+      "inicio": 3.02,
+      "fin": 3.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "diga",
+      "inicio": 3.58,
+      "fin": 3.84
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 3.96,
+      "fin": 4.64
+    }
+  ]
+}

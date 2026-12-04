@@ -1,0 +1,315 @@
+{
+  "num": "09",
+  "titulo": "Por qué pasa",
+  "texto": "¿Por qué? Porque el tercer argumento significa cosas distintas. En Excel es el orden: uno, ascendente; menos uno, descendente. En Google Sheets es una pregunta: ¿ascendente, sí o no? Y para Sheets, cualquier número distinto de cero es un sí. Lo comprobé al revés: con falso, Sheets dio cuatrocientos cincuenta, y Excel mostró el error valor. La misma fórmula, dos significados.",
+  "texto_tts": "¿Por qué? Porque el tercer argumento significa cosas distintas. En Excel es el orden: uno, ascendente; menos uno, descendente. En Google Sheets es una pregunta: ¿ascendente, sí o no? Y para Sheets, cualquier número distinto de cero es un sí. Lo comprobé al revés: con falso, Sheets dio cuatrocientos cincuenta, y Excel mostró el error valor. La misma fórmula, dos significados.",
+  "modelo": "eleven_v3",
+  "duracion": 31.52,
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "qué?",
+      "inicio": 0.22,
+      "fin": 0.48
+    },
+    {
+      "texto": "Porque",
+      "inicio": 0.54,
+      "fin": 0.88
+    },
+    {
+      "texto": "el",
+      "inicio": 1.013,
+      "fin": 1.28
+    },
+    {
+      "texto": "tercer",
+      "inicio": 1.326,
+      "fin": 1.6
+    },
+    {
+      "texto": "argumento",
+      "inicio": 1.653,
+      "fin": 2.36
+    },
+    {
+      "texto": "significa",
+      "inicio": 2.388,
+      "fin": 2.64
+    },
+    {
+      "texto": "cosas",
+      "inicio": 2.707,
+      "fin": 3.04
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 3.1,
+      "fin": 3.84
+    },
+    {
+      "texto": "En",
+      "inicio": 4.027,
+      "fin": 4.4
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.48,
+      "fin": 4.88
+    },
+    {
+      "texto": "es",
+      "inicio": 5.013,
+      "fin": 5.28
+    },
+    {
+      "texto": "el",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "orden:",
+      "inicio": 5.507,
+      "fin": 6.56
+    },
+    {
+      "texto": "uno,",
+      "inicio": 6.64,
+      "fin": 6.96
+    },
+    {
+      "texto": "ascendente;",
+      "inicio": 7.051,
+      "fin": 8.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 8.093,
+      "fin": 8.56
+    },
+    {
+      "texto": "uno,",
+      "inicio": 8.64,
+      "fin": 9.04
+    },
+    {
+      "texto": "descendente.",
+      "inicio": 9.09,
+      "fin": 9.92
+    },
+    {
+      "texto": "En",
+      "inicio": 10.133,
+      "fin": 10.56
+    },
+    {
+      "texto": "Google",
+      "inicio": 10.606,
+      "fin": 10.88
+    },
+    {
+      "texto": "Sheets",
+      "inicio": 10.926,
+      "fin": 11.2
+    },
+    {
+      "texto": "es",
+      "inicio": 11.28,
+      "fin": 11.44
+    },
+    {
+      "texto": "una",
+      "inicio": 11.48,
+      "fin": 11.6
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 11.671,
+      "fin": 12.32
+    },
+    {
+      "texto": "¿ascendente,",
+      "inicio": 12.6,
+      "fin": 13.68
+    },
+    {
+      "texto": "sí",
+      "inicio": 13.84,
+      "fin": 14.16
+    },
+    {
+      "texto": "o",
+      "inicio": 14.32,
+      "fin": 14.48
+    },
+    {
+      "texto": "no?",
+      "inicio": 14.587,
+      "fin": 14.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.36,
+      "fin": 15.84
+    },
+    {
+      "texto": "para",
+      "inicio": 15.888,
+      "fin": 16.08
+    },
+    {
+      "texto": "Sheets,",
+      "inicio": 16.149,
+      "fin": 16.88
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 16.936,
+      "fin": 17.44
+    },
+    {
+      "texto": "número",
+      "inicio": 17.509,
+      "fin": 17.92
+    },
+    {
+      "texto": "distinto",
+      "inicio": 17.968,
+      "fin": 18.48
+    },
+    {
+      "texto": "de",
+      "inicio": 18.507,
+      "fin": 18.56
+    },
+    {
+      "texto": "cero",
+      "inicio": 18.64,
+      "fin": 19.04
+    },
+    {
+      "texto": "es",
+      "inicio": 19.147,
+      "fin": 19.36
+    },
+    {
+      "texto": "un",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "sí.",
+      "inicio": 19.653,
+      "fin": 20.0
+    },
+    {
+      "texto": "Lo",
+      "inicio": 20.267,
+      "fin": 20.8
+    },
+    {
+      "texto": "comprobé",
+      "inicio": 20.84,
+      "fin": 21.28
+    },
+    {
+      "texto": "al",
+      "inicio": 21.307,
+      "fin": 21.36
+    },
+    {
+      "texto": "revés:",
+      "inicio": 21.42,
+      "fin": 22.08
+    },
+    {
+      "texto": "con",
+      "inicio": 22.14,
+      "fin": 22.32
+    },
+    {
+      "texto": "falso,",
+      "inicio": 22.4,
+      "fin": 23.52
+    },
+    {
+      "texto": "Sheets",
+      "inicio": 23.577,
+      "fin": 23.92
+    },
+    {
+      "texto": "dio",
+      "inicio": 23.98,
+      "fin": 24.16
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 24.24,
+      "fin": 25.04
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 25.08,
+      "fin": 25.76
+    },
+    {
+      "texto": "y",
+      "inicio": 26.04,
+      "fin": 26.32
+    },
+    {
+      "texto": "Excel",
+      "inicio": 26.387,
+      "fin": 26.72
+    },
+    {
+      "texto": "mostró",
+      "inicio": 26.787,
+      "fin": 27.12
+    },
+    {
+      "texto": "el",
+      "inicio": 27.147,
+      "fin": 27.2
+    },
+    {
+      "texto": "error",
+      "inicio": 27.253,
+      "fin": 27.52
+    },
+    {
+      "texto": "valor.",
+      "inicio": 27.6,
+      "fin": 28.08
+    },
+    {
+      "texto": "La",
+      "inicio": 28.373,
+      "fin": 28.96
+    },
+    {
+      "texto": "misma",
+      "inicio": 29.013,
+      "fin": 29.28
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 29.36,
+      "fin": 30.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "texto": "significados.",
+      "inicio": 30.533,
+      "fin": 31.52
+    }
+  ]
+}

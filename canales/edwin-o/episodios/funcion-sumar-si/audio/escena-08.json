@@ -1,0 +1,405 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: elige la región en una celda",
+  "texto": "Tercer ejemplo. Quiero un pequeño tablero donde elijo la región y veo el total. En la celda J dos escribo Sur, y la fórmula es: sumar si, la columna de regiones, punto y coma, J dos, sin comillas porque es una celda, punto y coma, la columna de montos. Sur vendió mil seiscientos veinte. Si cambio la celda a Norte, el total cambia a mil quinientos. Y con una lista desplegable en esa celda, queda un tablero muy profesional.",
+  "texto_tts": "Tercer ejemplo. Quiero un pequeño tablero donde elijo la región y veo el total. En la celda J dos escribo Sur, y la fórmula es: sumar si, la columna de regiones, punto y coma, J dos, sin comillas porque es una celda, punto y coma, la columna de montos. Sur vendió mil seiscientos veinte. Si cambio la celda a Norte, el total cambia a mil quinientos. Y con una lista desplegable en esa celda, queda un tablero muy profesional.",
+  "modelo": "eleven_v3",
+  "duracion": 38.64,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.39,
+      "fin": 0.96
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 1.253,
+      "fin": 2.0
+    },
+    {
+      "texto": "un",
+      "inicio": 2.027,
+      "fin": 2.08
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 2.133,
+      "fin": 2.48
+    },
+    {
+      "texto": "tablero",
+      "inicio": 2.56,
+      "fin": 3.12
+    },
+    {
+      "texto": "donde",
+      "inicio": 3.173,
+      "fin": 3.44
+    },
+    {
+      "texto": "elijo",
+      "inicio": 3.493,
+      "fin": 3.76
+    },
+    {
+      "texto": "la",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "región",
+      "inicio": 3.98,
+      "fin": 4.4
+    },
+    {
+      "texto": "y",
+      "inicio": 4.52,
+      "fin": 4.64
+    },
+    {
+      "texto": "veo",
+      "inicio": 4.693,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "total.",
+      "inicio": 5.04,
+      "fin": 5.6
+    },
+    {
+      "texto": "En",
+      "inicio": 5.973,
+      "fin": 6.72
+    },
+    {
+      "texto": "la",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "celda",
+      "inicio": 6.88,
+      "fin": 7.28
+    },
+    {
+      "texto": "J",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.76,
+      "fin": 8.0
+    },
+    {
+      "texto": "escribo",
+      "inicio": 8.093,
+      "fin": 8.72
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 8.88,
+      "fin": 9.44
+    },
+    {
+      "texto": "y",
+      "inicio": 9.88,
+      "fin": 10.32
+    },
+    {
+      "texto": "la",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 10.48,
+      "fin": 10.88
+    },
+    {
+      "texto": "es:",
+      "inicio": 11.013,
+      "fin": 11.44
+    },
+    {
+      "texto": "sumar",
+      "inicio": 11.68,
+      "fin": 12.56
+    },
+    {
+      "texto": "si,",
+      "inicio": 12.693,
+      "fin": 13.04
+    },
+    {
+      "texto": "la",
+      "inicio": 13.227,
+      "fin": 13.6
+    },
+    {
+      "texto": "columna",
+      "inicio": 13.65,
+      "fin": 14.0
+    },
+    {
+      "texto": "de",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "regiones,",
+      "inicio": 14.137,
+      "fin": 15.36
+    },
+    {
+      "texto": "punto",
+      "inicio": 15.413,
+      "fin": 15.68
+    },
+    {
+      "texto": "y",
+      "inicio": 15.72,
+      "fin": 15.76
+    },
+    {
+      "texto": "coma,",
+      "inicio": 15.824,
+      "fin": 16.32
+    },
+    {
+      "texto": "J",
+      "inicio": 16.68,
+      "fin": 17.04
+    },
+    {
+      "texto": "dos,",
+      "inicio": 17.14,
+      "fin": 17.76
+    },
+    {
+      "texto": "sin",
+      "inicio": 17.84,
+      "fin": 18.08
+    },
+    {
+      "texto": "comillas",
+      "inicio": 18.14,
+      "fin": 18.56
+    },
+    {
+      "texto": "porque",
+      "inicio": 18.594,
+      "fin": 18.8
+    },
+    {
+      "texto": "es",
+      "inicio": 18.853,
+      "fin": 18.96
+    },
+    {
+      "texto": "una",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "celda,",
+      "inicio": 19.16,
+      "fin": 20.24
+    },
+    {
+      "texto": "punto",
+      "inicio": 20.28,
+      "fin": 20.48
+    },
+    {
+      "texto": "y",
+      "inicio": 20.52,
+      "fin": 20.56
+    },
+    {
+      "texto": "coma,",
+      "inicio": 20.624,
+      "fin": 21.12
+    },
+    {
+      "texto": "la",
+      "inicio": 21.2,
+      "fin": 21.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 21.43,
+      "fin": 21.92
+    },
+    {
+      "texto": "de",
+      "inicio": 22.0,
+      "fin": 22.16
+    },
+    {
+      "texto": "montos.",
+      "inicio": 22.24,
+      "fin": 22.96
+    },
+    {
+      "texto": "Sur",
+      "inicio": 23.3,
+      "fin": 24.32
+    },
+    {
+      "texto": "vendió",
+      "inicio": 24.4,
+      "fin": 25.12
+    },
+    {
+      "texto": "mil",
+      "inicio": 25.22,
+      "fin": 25.52
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 25.6,
+      "fin": 26.32
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 26.347,
+      "fin": 26.88
+    },
+    {
+      "texto": "Si",
+      "inicio": 27.307,
+      "fin": 28.16
+    },
+    {
+      "texto": "cambio",
+      "inicio": 28.206,
+      "fin": 28.48
+    },
+    {
+      "texto": "la",
+      "inicio": 28.533,
+      "fin": 28.64
+    },
+    {
+      "texto": "celda",
+      "inicio": 28.72,
+      "fin": 29.12
+    },
+    {
+      "texto": "a",
+      "inicio": 29.2,
+      "fin": 29.28
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 29.373,
+      "fin": 30.24
+    },
+    {
+      "texto": "el",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "total",
+      "inicio": 30.453,
+      "fin": 30.72
+    },
+    {
+      "texto": "cambia",
+      "inicio": 30.784,
+      "fin": 31.2
+    },
+    {
+      "texto": "a",
+      "inicio": 31.28,
+      "fin": 31.36
+    },
+    {
+      "texto": "mil",
+      "inicio": 31.42,
+      "fin": 31.6
+    },
+    {
+      "texto": "quinientos.",
+      "inicio": 31.653,
+      "fin": 32.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.12,
+      "fin": 33.68
+    },
+    {
+      "texto": "con",
+      "inicio": 33.74,
+      "fin": 33.92
+    },
+    {
+      "texto": "una",
+      "inicio": 33.96,
+      "fin": 34.08
+    },
+    {
+      "texto": "lista",
+      "inicio": 34.133,
+      "fin": 34.4
+    },
+    {
+      "texto": "desplegable",
+      "inicio": 34.46,
+      "fin": 35.2
+    },
+    {
+      "texto": "en",
+      "inicio": 35.28,
+      "fin": 35.44
+    },
+    {
+      "texto": "esa",
+      "inicio": 35.48,
+      "fin": 35.6
+    },
+    {
+      "texto": "celda,",
+      "inicio": 35.68,
+      "fin": 36.48
+    },
+    {
+      "texto": "queda",
+      "inicio": 36.52,
+      "fin": 36.72
+    },
+    {
+      "texto": "un",
+      "inicio": 36.747,
+      "fin": 36.8
+    },
+    {
+      "texto": "tablero",
+      "inicio": 36.86,
+      "fin": 37.36
+    },
+    {
+      "texto": "muy",
+      "inicio": 37.46,
+      "fin": 37.76
+    },
+    {
+      "texto": "profesional.",
+      "inicio": 37.833,
+      "fin": 38.64
+    }
+  ]
+}

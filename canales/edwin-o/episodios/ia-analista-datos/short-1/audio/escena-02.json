@@ -1,0 +1,364 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "El doctor Ríos recuperó al noventa por ciento de sus pacientes, y la doctora Vega, al setenta y cinco. Respondió: Mi recomendación es darle el bono al doctor Ríos. Pero Ríos atendía sobre todo casos leves, y Vega, casos graves. Separados por gravedad, Vega gana en los dos. Cuando le di esos datos, cambió de opinión. La IA analiza lo que le das. Saber qué darle es tu trabajo.",
+  "texto_tts": "El doctor Ríos recuperó al noventa por ciento de sus pacientes, y la doctora Vega, al setenta y cinco. Respondió: {ia}Mi recomendación es darle el bono al doctor Ríos.{/ia} Pero Ríos atendía sobre todo casos leves, y Vega, casos graves. Separados por gravedad, Vega gana en los dos. Cuando le di esos datos, cambió de opinión. La IA analiza lo que le das. Saber qué darle es tu trabajo.",
+  "modelo": "eleven_v3",
+  "duracion": 29.22,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "doctor",
+      "inicio": 0.126,
+      "fin": 0.4
+    },
+    {
+      "texto": "Ríos",
+      "inicio": 0.44,
+      "fin": 0.8
+    },
+    {
+      "texto": "recuperó",
+      "inicio": 0.88,
+      "fin": 1.48
+    },
+    {
+      "texto": "al",
+      "inicio": 1.493,
+      "fin": 1.52
+    },
+    {
+      "texto": "noventa",
+      "inicio": 1.573,
+      "fin": 1.92
+    },
+    {
+      "texto": "por",
+      "inicio": 1.96,
+      "fin": 2.08
+    },
+    {
+      "texto": "ciento",
+      "inicio": 2.16,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "sus",
+      "inicio": 2.54,
+      "fin": 2.72
+    },
+    {
+      "texto": "pacientes,",
+      "inicio": 2.784,
+      "fin": 3.84
+    },
+    {
+      "texto": "y",
+      "inicio": 3.88,
+      "fin": 3.92
+    },
+    {
+      "texto": "la",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "doctora",
+      "inicio": 4.114,
+      "fin": 4.4
+    },
+    {
+      "texto": "Vega,",
+      "inicio": 4.48,
+      "fin": 4.96
+    },
+    {
+      "texto": "al",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "setenta",
+      "inicio": 5.1,
+      "fin": 5.52
+    },
+    {
+      "texto": "y",
+      "inicio": 5.56,
+      "fin": 5.6
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 5.667,
+      "fin": 6.68
+    },
+    {
+      "texto": "Respondió:",
+      "inicio": 6.765,
+      "fin": 8.4
+    },
+    {
+      "texto": "Mi",
+      "inicio": 8.65,
+      "fin": 8.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "recomendación",
+      "inicio": 8.783,
+      "fin": 9.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "es",
+      "inicio": 9.717,
+      "fin": 9.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "darle",
+      "inicio": 9.99,
+      "fin": 10.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 10.277,
+      "fin": 10.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "bono",
+      "inicio": 10.39,
+      "fin": 10.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "al",
+      "inicio": 10.677,
+      "fin": 10.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "doctor",
+      "inicio": 10.776,
+      "fin": 11.05,
+      "voz": "ia"
+    },
+    {
+      "texto": "Ríos.",
+      "inicio": 11.13,
+      "fin": 11.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "Pero",
+      "inicio": 11.94,
+      "fin": 12.1
+    },
+    {
+      "texto": "Ríos",
+      "inicio": 12.18,
+      "fin": 12.5
+    },
+    {
+      "texto": "atendía",
+      "inicio": 12.553,
+      "fin": 13.06
+    },
+    {
+      "texto": "sobre",
+      "inicio": 13.1,
+      "fin": 13.3
+    },
+    {
+      "texto": "todo",
+      "inicio": 13.364,
+      "fin": 13.62
+    },
+    {
+      "texto": "casos",
+      "inicio": 13.687,
+      "fin": 14.02
+    },
+    {
+      "texto": "leves,",
+      "inicio": 14.073,
+      "fin": 15.06
+    },
+    {
+      "texto": "y",
+      "inicio": 15.1,
+      "fin": 15.14
+    },
+    {
+      "texto": "Vega,",
+      "inicio": 15.204,
+      "fin": 15.54
+    },
+    {
+      "texto": "casos",
+      "inicio": 15.593,
+      "fin": 15.86
+    },
+    {
+      "texto": "graves.",
+      "inicio": 15.94,
+      "fin": 16.5
+    },
+    {
+      "texto": "Separados",
+      "inicio": 16.687,
+      "fin": 17.86
+    },
+    {
+      "texto": "por",
+      "inicio": 17.88,
+      "fin": 17.94
+    },
+    {
+      "texto": "gravedad,",
+      "inicio": 18.02,
+      "fin": 18.82
+    },
+    {
+      "texto": "Vega",
+      "inicio": 18.9,
+      "fin": 19.22
+    },
+    {
+      "texto": "gana",
+      "inicio": 19.26,
+      "fin": 19.46
+    },
+    {
+      "texto": "en",
+      "inicio": 19.487,
+      "fin": 19.54
+    },
+    {
+      "texto": "los",
+      "inicio": 19.58,
+      "fin": 19.7
+    },
+    {
+      "texto": "dos.",
+      "inicio": 19.8,
+      "fin": 20.18
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 20.34,
+      "fin": 21.3
+    },
+    {
+      "texto": "le",
+      "inicio": 21.353,
+      "fin": 21.46
+    },
+    {
+      "texto": "di",
+      "inicio": 21.513,
+      "fin": 21.62
+    },
+    {
+      "texto": "esos",
+      "inicio": 21.684,
+      "fin": 21.94
+    },
+    {
+      "texto": "datos,",
+      "inicio": 22.047,
+      "fin": 23.06
+    },
+    {
+      "texto": "cambió",
+      "inicio": 23.108,
+      "fin": 23.38
+    },
+    {
+      "texto": "de",
+      "inicio": 23.407,
+      "fin": 23.46
+    },
+    {
+      "texto": "opinión.",
+      "inicio": 23.508,
+      "fin": 24.1
+    },
+    {
+      "texto": "La",
+      "inicio": 24.287,
+      "fin": 24.66
+    },
+    {
+      "texto": "IA",
+      "inicio": 24.767,
+      "fin": 24.98
+    },
+    {
+      "texto": "analiza",
+      "inicio": 25.044,
+      "fin": 25.54
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.593,
+      "fin": 25.7
+    },
+    {
+      "texto": "que",
+      "inicio": 25.72,
+      "fin": 25.78
+    },
+    {
+      "texto": "le",
+      "inicio": 25.833,
+      "fin": 25.94
+    },
+    {
+      "texto": "das.",
+      "inicio": 26.04,
+      "fin": 26.5
+    },
+    {
+      "texto": "Saber",
+      "inicio": 26.66,
+      "fin": 27.22
+    },
+    {
+      "texto": "qué",
+      "inicio": 27.28,
+      "fin": 27.46
+    },
+    {
+      "texto": "darle",
+      "inicio": 27.54,
+      "fin": 28.02
+    },
+    {
+      "texto": "es",
+      "inicio": 28.127,
+      "fin": 28.34
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.393,
+      "fin": 28.5
+    },
+    {
+      "texto": "trabajo.",
+      "inicio": 28.58,
+      "fin": 29.22
+    }
+  ]
+}

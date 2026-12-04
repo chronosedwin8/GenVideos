@@ -1,0 +1,943 @@
+1
+00:00:00,142 --> 00:00:02,800
+Escribí exactamente la misma fórmula en Excel
+
+2
+00:00:02,920 --> 00:00:04,080
+y en Google Sheets.
+
+3
+00:00:04,347 --> 00:00:06,960
+En Excel dio cuatrocientos cincuenta.
+
+4
+00:00:07,253 --> 00:00:09,840
+En Google Sheets, ciento cincuenta.
+
+5
+00:00:10,064 --> 00:00:12,640
+Ninguno mostró un error.
+
+6
+00:00:12,820 --> 00:00:14,960
+Hoy pongo frente a frente a los
+
+7
+00:00:15,000 --> 00:00:17,680
+dos programas, con las mismas fórmulas y
+
+8
+00:00:17,720 --> 00:00:18,800
+los mismos datos.
+
+9
+00:00:19,160 --> 00:00:21,840
+Y te digo cuál conviene para cada
+
+10
+00:00:21,900 --> 00:00:22,400
+trabajo.
+
+11
+00:00:22,872 --> 00:00:24,960
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:25,200 --> 00:00:27,600
+Vamos en busca del poder
+
+13
+00:00:27,664 --> 00:00:28,800
+tecnológico.
+
+14
+00:00:28,880 --> 00:00:31,520
+Esto es Excel sin filtros.
+
+15
+00:00:31,560 --> 00:00:33,360
+Y quédate hasta el final, porque te
+
+16
+00:00:33,380 --> 00:00:35,600
+voy a explicar por qué esa fórmula
+
+17
+00:00:35,680 --> 00:00:38,400
+da dos resultados distintos, para que no
+
+18
+00:00:38,427 --> 00:00:40,480
+te pase al mover un archivo.
+
+19
+00:00:40,880 --> 00:00:41,680
+El contexto.
+
+20
+00:00:41,840 --> 00:00:44,400
+Google Sheets ha crecido mucho.
+
+21
+00:00:44,560 --> 00:00:46,560
+En junio de dos mil veinticinco agregó
+
+22
+00:00:46,580 --> 00:00:48,400
+una función llamada A I, que le
+
+23
+00:00:48,448 --> 00:00:50,720
+hace preguntas a Gemini desde una
+
+24
+00:00:50,800 --> 00:00:51,520
+celda.
+
+25
+00:00:51,640 --> 00:00:53,200
+Y en septiembre de dos mil veintiséis
+
+26
+00:00:53,280 --> 00:00:55,520
+subió su límite a veinte millones de
+
+27
+00:00:55,600 --> 00:00:57,240
+celdas por archivo.
+
+28
+00:00:57,340 --> 00:01:00,160
+Excel, por su parte, permite en cada
+
+29
+00:01:00,240 --> 00:01:02,320
+hoja un millón cuarenta y ocho mil
+
+30
+00:01:02,420 --> 00:01:05,200
+filas por dieciséis mil columnas.
+
+31
+00:01:05,420 --> 00:01:08,320
+Son herramientas distintas, pensadas
+
+32
+00:01:08,368 --> 00:01:09,840
+para cosas distintas.
+
+33
+00:01:10,240 --> 00:01:11,200
+¿Por qué importa?
+
+34
+00:01:11,360 --> 00:01:13,920
+Porque cada vez más empresas usan las
+
+35
+00:01:14,040 --> 00:01:14,480
+dos.
+
+36
+00:01:14,827 --> 00:01:17,280
+El área comercial trabaja en
+
+37
+00:01:17,360 --> 00:01:20,320
+Sheets, contabilidad en Excel, y
+
+38
+00:01:20,360 --> 00:01:21,760
+los archivos van y vienen.
+
+39
+00:01:21,984 --> 00:01:24,880
+Muchas fórmulas se escriben igual en los
+
+40
+00:01:24,980 --> 00:01:25,440
+dos.
+
+41
+00:01:25,648 --> 00:01:28,080
+Pero que se escriban igual no
+
+42
+00:01:28,144 --> 00:01:29,680
+significa que hagan lo mismo.
+
+43
+00:01:30,080 --> 00:01:31,520
+El escenario:
+
+44
+00:01:31,580 --> 00:01:33,920
+las mismas doce ventas en los dos
+
+45
+00:01:33,984 --> 00:01:36,720
+programas, con vendedor, zona,
+
+46
+00:01:36,773 --> 00:01:37,920
+producto y monto.
+
+47
+00:01:38,160 --> 00:01:40,880
+La suma da dos mil novecientos
+
+48
+00:01:40,920 --> 00:01:42,560
+sesenta en los dos.
+
+49
+00:01:42,840 --> 00:01:44,400
+Y el jefe dice:
+
+50
+00:01:44,650 --> 00:01:46,490
+Google Sheets es gratis y todos lo
+
+51
+00:01:46,536 --> 00:01:48,410
+pueden editar al mismo tiempo.
+
+52
+00:01:48,450 --> 00:01:50,410
+¿Para qué seguimos pagando Excel?
+
+53
+00:01:50,810 --> 00:01:51,690
+Las reglas:
+
+54
+00:01:51,877 --> 00:01:54,730
+escribí diecisiete fórmulas en
+
+55
+00:01:54,776 --> 00:01:57,450
+Google Sheets, y las mismas en
+
+56
+00:01:57,517 --> 00:01:58,010
+Excel.
+
+57
+00:01:58,270 --> 00:02:00,330
+Las comunes, las
+
+58
+00:02:00,399 --> 00:02:02,970
+modernas, y las que solo existen en
+
+59
+00:02:03,030 --> 00:02:03,930
+uno de los dos.
+
+60
+00:02:04,303 --> 00:02:06,650
+Anoté cada resultado tal
+
+61
+00:02:06,730 --> 00:02:08,970
+cual, sin complementos ni
+
+62
+00:02:09,042 --> 00:02:10,010
+extensiones.
+
+63
+00:02:10,410 --> 00:02:12,170
+Lo que funciona en los dos:
+
+64
+00:02:12,442 --> 00:02:15,130
+suma, únicos,
+
+65
+00:02:15,187 --> 00:02:17,930
+buscar equis, let, apilar
+
+66
+00:02:18,210 --> 00:02:20,970
+v y la extracción con expresiones
+
+67
+00:02:21,023 --> 00:02:21,930
+regulares.
+
+68
+00:02:22,130 --> 00:02:23,450
+Mismos resultados.
+
+69
+00:02:23,850 --> 00:02:25,850
+Un detalle curioso:
+
+70
+00:02:26,063 --> 00:02:28,810
+en Google Sheets escribí suma, en
+
+71
+00:02:28,880 --> 00:02:31,130
+español, y también funcionó.
+
+72
+00:02:31,418 --> 00:02:34,330
+Para el trabajo diario, la mayoría
+
+73
+00:02:34,383 --> 00:02:36,890
+de fórmulas se comportan igual, y si
+
+74
+00:02:36,943 --> 00:02:39,370
+vienes de Excel, en Sheets te vas
+
+75
+00:02:39,410 --> 00:02:40,570
+a sentir en casa.
+
+76
+00:02:40,970 --> 00:02:42,811
+Y ahora, la fórmula del principio.
+
+77
+00:02:42,970 --> 00:02:45,210
+Filtro las ventas de la zona Norte,
+
+78
+00:02:45,270 --> 00:02:47,770
+las ordeno por monto con menos uno,
+
+79
+00:02:48,010 --> 00:02:49,770
+y pido el primer monto.
+
+80
+00:02:50,010 --> 00:02:52,730
+En Excel, menos uno significa de mayor
+
+81
+00:02:52,830 --> 00:02:55,450
+a menor, y el primero es cuatrocientos
+
+82
+00:02:55,530 --> 00:02:56,170
+cincuenta.
+
+83
+00:02:56,410 --> 00:02:59,410
+En Google Sheets dio ciento cincuenta:
+
+84
+00:02:59,477 --> 00:03:00,410
+el más pequeño.
+
+85
+00:03:00,810 --> 00:03:01,290
+¿Por qué?
+
+86
+00:03:01,350 --> 00:03:03,850
+Porque el tercer argumento significa cosas
+
+87
+00:03:03,910 --> 00:03:04,650
+distintas.
+
+88
+00:03:04,837 --> 00:03:07,370
+En Excel es el orden:
+
+89
+00:03:07,450 --> 00:03:09,850
+uno, ascendente; menos uno,
+
+90
+00:03:09,900 --> 00:03:10,730
+descendente.
+
+91
+00:03:10,943 --> 00:03:13,130
+En Google Sheets es una pregunta:
+
+92
+00:03:13,410 --> 00:03:15,690
+¿ascendente, sí o no?
+
+93
+00:03:16,170 --> 00:03:18,730
+Y para Sheets, cualquier número
+
+94
+00:03:18,778 --> 00:03:20,810
+distinto de cero es un sí.
+
+95
+00:03:21,077 --> 00:03:22,890
+Lo comprobé al revés:
+
+96
+00:03:22,950 --> 00:03:25,850
+con falso, Sheets dio cuatrocientos
+
+97
+00:03:25,890 --> 00:03:28,890
+cincuenta, y Excel mostró el error valor.
+
+98
+00:03:29,183 --> 00:03:31,290
+La misma fórmula, dos
+
+99
+00:03:31,343 --> 00:03:32,330
+significados.
+
+100
+00:03:32,730 --> 00:03:34,010
+Lo que solo tiene Excel.
+
+101
+00:03:34,210 --> 00:03:36,730
+Tomar, agrupar por,
+
+102
+00:03:36,863 --> 00:03:39,690
+pivotar por y texto antes
+
+103
+00:03:39,750 --> 00:03:40,970
+funcionaron en Excel.
+
+104
+00:03:41,263 --> 00:03:43,770
+En Google Sheets, las cuatro
+
+105
+00:03:43,930 --> 00:03:45,370
+dieron el error de nombre:
+
+106
+00:03:45,530 --> 00:03:46,650
+no existen.
+
+107
+00:03:46,997 --> 00:03:49,690
+Si tu informe en Excel usa
+
+108
+00:03:49,810 --> 00:03:52,410
+agrupar por, y alguien lo abre en
+
+109
+00:03:52,467 --> 00:03:54,970
+Sheets, esa parte del informe se
+
+110
+00:03:55,030 --> 00:03:55,610
+rompe.
+
+111
+00:03:56,130 --> 00:03:58,970
+Y a eso súmale Power Query y
+
+112
+00:03:58,997 --> 00:04:01,210
+Power Pivot, que en Sheets no tienen
+
+113
+00:04:01,260 --> 00:04:02,410
+equivalente directo.
+
+114
+00:04:02,810 --> 00:04:04,090
+Lo que solo tiene Sheets.
+
+115
+00:04:04,290 --> 00:04:06,970
+Query, que consulta los datos con un
+
+116
+00:04:07,030 --> 00:04:09,450
+lenguaje parecido a S Q L.
+
+117
+00:04:09,633 --> 00:04:12,090
+Google translate, que
+
+118
+00:04:12,154 --> 00:04:15,050
+tradujo hoja de cálculo como spreadsheet.
+
+119
+00:04:15,176 --> 00:04:17,850
+Google finance, que trajo la
+
+120
+00:04:17,910 --> 00:04:20,010
+cotización del dólar en el momento.
+
+121
+00:04:20,410 --> 00:04:22,250
+Y la función A I, que en
+
+122
+00:04:22,298 --> 00:04:25,210
+esta cuenta clasificó una venta como alta.
+
+123
+00:04:25,690 --> 00:04:28,570
+En Excel, las cuatro dieron el
+
+124
+00:04:28,623 --> 00:04:29,450
+error de nombre.
+
+125
+00:04:29,850 --> 00:04:31,690
+¿Y Excel no tiene algo parecido a
+
+126
+00:04:31,717 --> 00:04:32,970
+la función A I?
+
+127
+00:04:33,146 --> 00:04:35,930
+Microsoft tiene una función llamada
+
+128
+00:04:36,050 --> 00:04:38,810
+copilot, pero según su página de
+
+129
+00:04:38,877 --> 00:04:41,370
+ayuda necesita una licencia que incluya
+
+130
+00:04:41,470 --> 00:04:42,410
+Copilot.
+
+131
+00:04:42,757 --> 00:04:45,050
+En el Excel de esta prueba, que
+
+132
+00:04:45,103 --> 00:04:47,050
+no la tiene, dio el error de
+
+133
+00:04:47,130 --> 00:04:47,690
+nombre.
+
+134
+00:04:47,957 --> 00:04:50,810
+En este punto, hoy, Sheets
+
+135
+00:04:50,863 --> 00:04:52,650
+lo pone más al alcance.
+
+136
+00:04:53,050 --> 00:04:55,290
+El resultado de las diecisiete fórmulas.
+
+137
+00:04:55,850 --> 00:04:58,250
+Siete funcionaron igual en los dos.
+
+138
+00:04:58,677 --> 00:05:01,210
+Cuatro, solo en Excel.
+
+139
+00:05:01,583 --> 00:05:03,930
+Cuatro, solo en Sheets.
+
+140
+00:05:04,370 --> 00:05:07,050
+Y las dos versiones de ordenar se
+
+141
+00:05:07,100 --> 00:05:08,810
+comportaron distinto:
+
+142
+00:05:08,930 --> 00:05:10,890
+una dio un error, que al menos
+
+143
+00:05:10,943 --> 00:05:12,810
+se ve, y la otra dio un
+
+144
+00:05:12,858 --> 00:05:15,050
+resultado diferente sin avisar, que es la
+
+145
+00:05:15,090 --> 00:05:16,410
+más peligrosa de todas.
+
+146
+00:05:16,666 --> 00:05:18,170
+Precisión:
+
+147
+00:05:18,330 --> 00:05:20,330
+los dos programas calculan bien.
+
+148
+00:05:20,623 --> 00:05:21,970
+Errores:
+
+149
+00:05:22,063 --> 00:05:23,930
+el riesgo está en mover archivos de
+
+150
+00:05:24,010 --> 00:05:25,850
+uno a otro sin revisar.
+
+151
+00:05:26,130 --> 00:05:27,450
+Calidad:
+
+152
+00:05:27,553 --> 00:05:29,450
+depende de la tarea, y eso es
+
+153
+00:05:29,477 --> 00:05:30,570
+lo que vamos a ver ahora.
+
+154
+00:05:30,970 --> 00:05:32,810
+Entonces, ¿cuándo usar Google Sheets?
+
+155
+00:05:32,856 --> 00:05:35,450
+Cuando muchas personas editan el mismo archivo
+
+156
+00:05:35,557 --> 00:05:38,250
+al mismo tiempo, cuando los datos vienen
+
+157
+00:05:38,277 --> 00:05:41,050
+de formularios o de internet,
+
+158
+00:05:41,084 --> 00:05:43,770
+cuando tu equipo ya trabaja con Google,
+
+159
+00:05:43,810 --> 00:05:46,090
+o cuando necesitas empezar sin costo.
+
+160
+00:05:46,346 --> 00:05:48,570
+Para colaborar, es muy
+
+161
+00:05:48,650 --> 00:05:49,450
+cómodo:
+
+162
+00:05:49,510 --> 00:05:51,690
+ves en tiempo real quién está escribiendo
+
+163
+00:05:51,810 --> 00:05:54,010
+y en qué celda, y el historial
+
+164
+00:05:54,037 --> 00:05:56,090
+de versiones guarda cada cambio.
+
+165
+00:05:56,490 --> 00:05:57,610
+¿Y cuándo Excel?
+
+166
+00:05:57,713 --> 00:06:00,410
+Cuando trabajas con muchos datos, cuando
+
+167
+00:06:00,450 --> 00:06:03,290
+necesitas Power Query o Power Pivot, cuando
+
+168
+00:06:03,343 --> 00:06:05,770
+usas funciones como agrupar por o pivotar
+
+169
+00:06:05,870 --> 00:06:08,730
+por, cuando hay macros, o cuando necesitas
+
+170
+00:06:08,774 --> 00:06:10,090
+trabajar sin conexión.
+
+171
+00:06:10,490 --> 00:06:11,690
+Y un dato justo:
+
+172
+00:06:11,810 --> 00:06:14,650
+Excel también tiene versión web gratuita
+
+173
+00:06:14,730 --> 00:06:17,050
+con una cuenta de Microsoft, y también
+
+174
+00:06:17,100 --> 00:06:19,210
+permite editar en equipo, si guardas el
+
+175
+00:06:19,260 --> 00:06:20,410
+archivo en OneDrive.
+
+176
+00:06:20,810 --> 00:06:22,650
+Y si tus archivos viajan entre los
+
+177
+00:06:22,730 --> 00:06:24,730
+dos, cuatro consejos.
+
+178
+00:06:25,103 --> 00:06:27,850
+Revisa todas las fórmulas que ordenan.
+
+179
+00:06:28,190 --> 00:06:31,130
+Busca los errores de nombre después
+
+180
+00:06:31,157 --> 00:06:32,570
+de abrir el archivo en el otro
+
+181
+00:06:32,623 --> 00:06:33,130
+programa.
+
+182
+00:06:33,530 --> 00:06:36,490
+Compara al menos dos totales
+
+183
+00:06:36,597 --> 00:06:38,010
+antes y después.
+
+184
+00:06:38,530 --> 00:06:40,730
+Y decide cuál de los dos es
+
+185
+00:06:40,757 --> 00:06:43,610
+el archivo oficial, para que no existan
+
+186
+00:06:43,650 --> 00:06:44,970
+dos versiones de la verdad.
+
+187
+00:06:45,370 --> 00:06:48,090
+Entonces, ¿estás usando la herramienta equivocada?
+
+188
+00:06:48,282 --> 00:06:50,890
+Solo si la elegiste por costumbre y
+
+189
+00:06:50,943 --> 00:06:52,330
+no por la tarea.
+
+190
+00:06:52,458 --> 00:06:55,130
+Para colaborar en algo sencillo, Sheets es
+
+191
+00:06:55,202 --> 00:06:55,930
+excelente.
+
+192
+00:06:56,042 --> 00:06:58,010
+Para analizar, limpiar y
+
+193
+00:06:58,070 --> 00:07:01,050
+automatizar, Excel sigue siendo más completo.
+
+194
+00:07:01,410 --> 00:07:04,090
+Y muchas veces, la mejor respuesta
+
+195
+00:07:04,223 --> 00:07:06,890
+es usar los dos, sabiendo en qué
+
+196
+00:07:06,943 --> 00:07:07,770
+se diferencian.
+
+197
+00:07:08,170 --> 00:07:10,970
+Con mis estudiantes uso Google Sheets
+
+198
+00:07:11,034 --> 00:07:13,930
+para las actividades en grupo, porque todos
+
+199
+00:07:13,970 --> 00:07:15,370
+ven los cambios al instante.
+
+200
+00:07:15,658 --> 00:07:18,410
+Pero cuando el trabajo es serio,
+
+201
+00:07:18,490 --> 00:07:20,250
+con muchos datos o con
+
+202
+00:07:20,310 --> 00:07:22,731
+automatización, lo paso a Excel.
+
+203
+00:07:23,131 --> 00:07:24,091
+El veredicto:
+
+204
+00:07:24,118 --> 00:07:25,531
+no hay un ganador absoluto.
+
+205
+00:07:25,718 --> 00:07:27,211
+Lo que sigue valiendo:
+
+206
+00:07:27,304 --> 00:07:30,171
+Excel para analizar y automatizar, Sheets para
+
+207
+00:07:30,221 --> 00:07:33,051
+colaborar, y revisar siempre las fórmulas cuando
+
+208
+00:07:33,078 --> 00:07:34,571
+un archivo cambia de programa.
+
+209
+00:07:34,811 --> 00:07:36,811
+Lo que deberías dejar de hacer:
+
+210
+00:07:36,939 --> 00:07:39,771
+elegir la herramienta por costumbre, y mover
+
+211
+00:07:39,824 --> 00:07:41,451
+archivos de uno a otro como si
+
+212
+00:07:41,483 --> 00:07:42,411
+fueran iguales.
+
+213
+00:07:42,811 --> 00:07:43,771
+Te dejo un reto.
+
+214
+00:07:44,211 --> 00:07:47,211
+Escribe cinco números en Excel y
+
+215
+00:07:47,238 --> 00:07:49,451
+en Google Sheets, y en los dos
+
+216
+00:07:49,611 --> 00:07:52,011
+usa ordenar con menos uno al final.
+
+217
+00:07:52,291 --> 00:07:54,331
+Compara los resultados.
+
+218
+00:07:54,651 --> 00:07:57,531
+Ahora ya sabes por qué no coinciden.
+
+219
+00:07:57,931 --> 00:07:59,691
+Cuéntame en los comentarios:
+
+220
+00:07:59,718 --> 00:08:02,491
+en tu trabajo, ¿usan Excel, Google Sheets
+
+221
+00:08:02,691 --> 00:08:03,531
+o los dos?
+
+222
+00:08:03,851 --> 00:08:06,331
+¿Y alguna vez un archivo se dañó
+
+223
+00:08:06,464 --> 00:08:07,931
+al pasar de uno a otro?
+
+224
+00:08:08,331 --> 00:08:10,171
+En el canal tienes videos de Excel
+
+225
+00:08:10,291 --> 00:08:12,891
+con pantallas reales que explican estas
+
+226
+00:08:12,939 --> 00:08:14,571
+funciones con mayor profundidad.
+
+227
+00:08:15,011 --> 00:08:17,131
+Y pásate por la tienda, en edwin
+
+228
+00:08:17,171 --> 00:08:20,011
+ortiz punto net, donde encontrarás muchas
+
+229
+00:08:20,051 --> 00:08:21,771
+soluciones hechas con Excel.
+
+230
+00:08:22,171 --> 00:08:24,091
+En el próximo video mido, con
+
+231
+00:08:24,181 --> 00:08:26,651
+números, por qué tus archivos de Excel
+
+232
+00:08:26,704 --> 00:08:29,131
+se vuelven lentos y pesados.
+
+233
+00:08:29,291 --> 00:08:31,211
+Suscríbete para no perdértelo.
+
+234
+00:08:31,411 --> 00:08:32,571
+Y recuerda:
+
+235
+00:08:32,664 --> 00:08:34,571
+vamos en busca del poder
+
+236
+00:08:34,683 --> 00:08:35,771
+tecnológico.

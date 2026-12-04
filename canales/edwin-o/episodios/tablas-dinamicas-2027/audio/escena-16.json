@@ -1,0 +1,310 @@
+{
+  "num": "16",
+  "titulo": "Resultado",
+  "texto": "El resultado en cuatro criterios. En tiempo de armado, empate: los dos se hacen en menos de un minuto. En precisión, empate: los mismos números. En errores, la tabla dinámica perdió: mostró un dato viejo sin avisar. Y en calidad, depende: la tabla dinámica es mejor para explorar e interactuar; la fórmula, para informes que deben estar siempre al día.",
+  "texto_tts": "El resultado en cuatro criterios. En tiempo de armado, empate: los dos se hacen en menos de un minuto. En precisión, empate: los mismos números. En errores, la tabla dinámica perdió: mostró un dato viejo sin avisar. Y en calidad, depende: la tabla dinámica es mejor para explorar e interactuar; la fórmula, para informes que deben estar siempre al día.",
+  "modelo": "eleven_v3",
+  "duracion": 24.96,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "resultado",
+      "inicio": 0.128,
+      "fin": 0.56
+    },
+    {
+      "texto": "en",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 0.686,
+      "fin": 0.96
+    },
+    {
+      "texto": "criterios.",
+      "inicio": 1.017,
+      "fin": 1.68
+    },
+    {
+      "texto": "En",
+      "inicio": 1.813,
+      "fin": 2.08
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 2.137,
+      "fin": 2.48
+    },
+    {
+      "texto": "de",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "armado,",
+      "inicio": 2.62,
+      "fin": 3.2
+    },
+    {
+      "texto": "empate:",
+      "inicio": 3.28,
+      "fin": 4.0
+    },
+    {
+      "texto": "los",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.22,
+      "fin": 4.4
+    },
+    {
+      "texto": "se",
+      "inicio": 4.453,
+      "fin": 4.56
+    },
+    {
+      "texto": "hacen",
+      "inicio": 4.6,
+      "fin": 4.8
+    },
+    {
+      "texto": "en",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.0,
+      "fin": 5.2
+    },
+    {
+      "texto": "de",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "un",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "minuto.",
+      "inicio": 5.42,
+      "fin": 5.92
+    },
+    {
+      "texto": "En",
+      "inicio": 6.187,
+      "fin": 6.72
+    },
+    {
+      "texto": "precisión,",
+      "inicio": 6.789,
+      "fin": 7.44
+    },
+    {
+      "texto": "empate:",
+      "inicio": 7.56,
+      "fin": 8.56
+    },
+    {
+      "texto": "los",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "mismos",
+      "inicio": 8.768,
+      "fin": 9.04
+    },
+    {
+      "texto": "números.",
+      "inicio": 9.1,
+      "fin": 9.68
+    },
+    {
+      "texto": "En",
+      "inicio": 9.92,
+      "fin": 10.4
+    },
+    {
+      "texto": "errores,",
+      "inicio": 10.47,
+      "fin": 11.2
+    },
+    {
+      "texto": "la",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "tabla",
+      "inicio": 11.347,
+      "fin": 11.68
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 11.72,
+      "fin": 12.16
+    },
+    {
+      "texto": "perdió:",
+      "inicio": 12.24,
+      "fin": 12.88
+    },
+    {
+      "texto": "mostró",
+      "inicio": 12.96,
+      "fin": 13.44
+    },
+    {
+      "texto": "un",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "dato",
+      "inicio": 13.584,
+      "fin": 13.84
+    },
+    {
+      "texto": "viejo",
+      "inicio": 13.92,
+      "fin": 14.24
+    },
+    {
+      "texto": "sin",
+      "inicio": 14.3,
+      "fin": 14.48
+    },
+    {
+      "texto": "avisar.",
+      "inicio": 14.544,
+      "fin": 15.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.36,
+      "fin": 15.68
+    },
+    {
+      "texto": "en",
+      "inicio": 15.707,
+      "fin": 15.76
+    },
+    {
+      "texto": "calidad,",
+      "inicio": 15.84,
+      "fin": 16.48
+    },
+    {
+      "texto": "depende:",
+      "inicio": 16.594,
+      "fin": 18.0
+    },
+    {
+      "texto": "la",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "tabla",
+      "inicio": 18.133,
+      "fin": 18.4
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 18.46,
+      "fin": 18.96
+    },
+    {
+      "texto": "es",
+      "inicio": 19.04,
+      "fin": 19.2
+    },
+    {
+      "texto": "mejor",
+      "inicio": 19.267,
+      "fin": 19.6
+    },
+    {
+      "texto": "para",
+      "inicio": 19.632,
+      "fin": 19.76
+    },
+    {
+      "texto": "explorar",
+      "inicio": 19.829,
+      "fin": 20.4
+    },
+    {
+      "texto": "e",
+      "inicio": 20.48,
+      "fin": 20.56
+    },
+    {
+      "texto": "interactuar;",
+      "inicio": 20.613,
+      "fin": 21.36
+    },
+    {
+      "texto": "la",
+      "inicio": 21.547,
+      "fin": 21.92
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 22.0,
+      "fin": 22.64
+    },
+    {
+      "texto": "para",
+      "inicio": 22.672,
+      "fin": 22.8
+    },
+    {
+      "texto": "informes",
+      "inicio": 22.869,
+      "fin": 23.36
+    },
+    {
+      "texto": "que",
+      "inicio": 23.38,
+      "fin": 23.44
+    },
+    {
+      "texto": "deben",
+      "inicio": 23.48,
+      "fin": 23.68
+    },
+    {
+      "texto": "estar",
+      "inicio": 23.733,
+      "fin": 24.0
+    },
+    {
+      "texto": "siempre",
+      "inicio": 24.06,
+      "fin": 24.48
+    },
+    {
+      "texto": "al",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "día.",
+      "inicio": 24.7,
+      "fin": 24.96
+    }
+  ]
+}

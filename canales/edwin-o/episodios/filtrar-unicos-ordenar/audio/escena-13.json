@@ -1,0 +1,335 @@
+{
+  "num": "13",
+  "titulo": "Trampa 1: el desbordamiento",
+  "texto": "Ahora las trampas. Trampa uno: el desbordamiento. Si en el espacio donde la fórmula necesita derramar sus resultados hay cualquier dato, aunque sea uno, la fórmula muestra el error desbordamiento. Lo probé escribiendo una palabra tres filas más abajo. La solución: deja libre el espacio debajo y a la derecha de estas fórmulas. Cuando borras el dato que estorba, la lista vuelve a aparecer sola.",
+  "texto_tts": "Ahora las trampas. Trampa uno: el desbordamiento. Si en el espacio donde la fórmula necesita derramar sus resultados hay cualquier dato, aunque sea uno, la fórmula muestra el error desbordamiento. Lo probé escribiendo una palabra tres filas más abajo. La solución: deja libre el espacio debajo y a la derecha de estas fórmulas. Cuando borras el dato que estorba, la lista vuelve a aparecer sola.",
+  "modelo": "eleven_v3",
+  "duracion": 26.64,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "las",
+      "inicio": 0.22,
+      "fin": 0.4
+    },
+    {
+      "texto": "trampas.",
+      "inicio": 0.427,
+      "fin": 1.04
+    },
+    {
+      "texto": "Trampa",
+      "inicio": 1.28,
+      "fin": 2.0
+    },
+    {
+      "texto": "uno:",
+      "inicio": 2.08,
+      "fin": 2.64
+    },
+    {
+      "texto": "el",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "desbordamiento.",
+      "inicio": 2.78,
+      "fin": 3.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 4.08,
+      "fin": 4.72
+    },
+    {
+      "texto": "en",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "el",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "espacio",
+      "inicio": 5.02,
+      "fin": 5.44
+    },
+    {
+      "texto": "donde",
+      "inicio": 5.48,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 5.84,
+      "fin": 6.24
+    },
+    {
+      "texto": "necesita",
+      "inicio": 6.302,
+      "fin": 6.8
+    },
+    {
+      "texto": "derramar",
+      "inicio": 6.84,
+      "fin": 7.28
+    },
+    {
+      "texto": "sus",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "resultados",
+      "inicio": 7.505,
+      "fin": 8.16
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.24,
+      "fin": 8.48
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 8.536,
+      "fin": 9.04
+    },
+    {
+      "texto": "dato,",
+      "inicio": 9.12,
+      "fin": 9.68
+    },
+    {
+      "texto": "aunque",
+      "inicio": 9.726,
+      "fin": 10.0
+    },
+    {
+      "texto": "sea",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "uno,",
+      "inicio": 10.32,
+      "fin": 11.2
+    },
+    {
+      "texto": "la",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 11.36,
+      "fin": 11.76
+    },
+    {
+      "texto": "muestra",
+      "inicio": 11.8,
+      "fin": 12.08
+    },
+    {
+      "texto": "el",
+      "inicio": 12.133,
+      "fin": 12.24
+    },
+    {
+      "texto": "error",
+      "inicio": 12.28,
+      "fin": 12.48
+    },
+    {
+      "texto": "desbordamiento.",
+      "inicio": 12.56,
+      "fin": 13.8
+    },
+    {
+      "texto": "Lo",
+      "inicio": 13.947,
+      "fin": 14.24
+    },
+    {
+      "texto": "probé",
+      "inicio": 14.288,
+      "fin": 14.56
+    },
+    {
+      "texto": "escribiendo",
+      "inicio": 14.587,
+      "fin": 15.04
+    },
+    {
+      "texto": "una",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "palabra",
+      "inicio": 15.25,
+      "fin": 15.6
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.664,
+      "fin": 15.92
+    },
+    {
+      "texto": "filas",
+      "inicio": 15.98,
+      "fin": 16.24
+    },
+    {
+      "texto": "más",
+      "inicio": 16.28,
+      "fin": 16.4
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 16.453,
+      "fin": 17.44
+    },
+    {
+      "texto": "La",
+      "inicio": 17.627,
+      "fin": 18.0
+    },
+    {
+      "texto": "solución:",
+      "inicio": 18.04,
+      "fin": 18.64
+    },
+    {
+      "texto": "deja",
+      "inicio": 18.816,
+      "fin": 19.52
+    },
+    {
+      "texto": "libre",
+      "inicio": 19.573,
+      "fin": 19.84
+    },
+    {
+      "texto": "el",
+      "inicio": 19.867,
+      "fin": 19.92
+    },
+    {
+      "texto": "espacio",
+      "inicio": 19.97,
+      "fin": 20.32
+    },
+    {
+      "texto": "debajo",
+      "inicio": 20.38,
+      "fin": 20.88
+    },
+    {
+      "texto": "y",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "texto": "a",
+      "inicio": 21.08,
+      "fin": 21.12
+    },
+    {
+      "texto": "la",
+      "inicio": 21.173,
+      "fin": 21.28
+    },
+    {
+      "texto": "derecha",
+      "inicio": 21.312,
+      "fin": 21.6
+    },
+    {
+      "texto": "de",
+      "inicio": 21.627,
+      "fin": 21.68
+    },
+    {
+      "texto": "estas",
+      "inicio": 21.72,
+      "fin": 21.92
+    },
+    {
+      "texto": "fórmulas.",
+      "inicio": 21.96,
+      "fin": 22.56
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 22.663,
+      "fin": 23.28
+    },
+    {
+      "texto": "borras",
+      "inicio": 23.34,
+      "fin": 23.68
+    },
+    {
+      "texto": "el",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "dato",
+      "inicio": 23.824,
+      "fin": 24.08
+    },
+    {
+      "texto": "que",
+      "inicio": 24.1,
+      "fin": 24.16
+    },
+    {
+      "texto": "estorba,",
+      "inicio": 24.22,
+      "fin": 24.88
+    },
+    {
+      "texto": "la",
+      "inicio": 24.933,
+      "fin": 25.04
+    },
+    {
+      "texto": "lista",
+      "inicio": 25.107,
+      "fin": 25.44
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 25.48,
+      "fin": 25.68
+    },
+    {
+      "texto": "a",
+      "inicio": 25.72,
+      "fin": 25.76
+    },
+    {
+      "texto": "aparecer",
+      "inicio": 25.8,
+      "fin": 26.16
+    },
+    {
+      "texto": "sola.",
+      "inicio": 26.256,
+      "fin": 26.64
+    }
+  ]
+}

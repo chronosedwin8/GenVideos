@@ -1,0 +1,486 @@
+{
+  "num": "10",
+  "titulo": "La segunda respuesta",
+  "texto": "Hice lo que haría cualquiera: le pegué el mensaje de error y le pedí el código corregido. Me respondió esto: Seis abr dos mil veintiséis se convierte en seis de abril de dos mil veintiséis. Los valores que no puedan convertirse se quedan como nulos, en lugar de generar un error que interrumpa toda la consulta. La consulta ahora carga. Los montos están bien y el total da exacto: seis mil trescientos uno con veinticinco. Pero la venta de Marta Díaz quedó sin fecha. Vacía. Sin ningún aviso.",
+  "texto_tts": "Hice lo que haría cualquiera: le pegué el mensaje de error y le pedí el código corregido. Me respondió esto: {ia}Seis abr dos mil veintiséis se convierte en seis de abril de dos mil veintiséis. Los valores que no puedan convertirse se quedan como nulos, en lugar de generar un error que interrumpa toda la consulta.{/ia} La consulta ahora carga. Los montos están bien y el total da exacto: seis mil trescientos uno con veinticinco. Pero la venta de Marta Díaz quedó sin fecha. Vacía. Sin ningún aviso.",
+  "modelo": "eleven_v3",
+  "duracion": 33.78,
+  "palabras": [
+    {
+      "texto": "Hice",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "que",
+      "inicio": 0.42,
+      "fin": 0.48
+    },
+    {
+      "texto": "haría",
+      "inicio": 0.5,
+      "fin": 0.72
+    },
+    {
+      "texto": "cualquiera:",
+      "inicio": 0.768,
+      "fin": 1.44
+    },
+    {
+      "texto": "le",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "pegué",
+      "inicio": 1.58,
+      "fin": 1.84
+    },
+    {
+      "texto": "el",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 1.97,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "error",
+      "inicio": 2.547,
+      "fin": 2.88
+    },
+    {
+      "texto": "y",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "le",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "pedí",
+      "inicio": 3.32,
+      "fin": 3.52
+    },
+    {
+      "texto": "el",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "código",
+      "inicio": 3.657,
+      "fin": 4.0
+    },
+    {
+      "texto": "corregido.",
+      "inicio": 4.04,
+      "fin": 4.64
+    },
+    {
+      "texto": "Me",
+      "inicio": 4.933,
+      "fin": 5.52
+    },
+    {
+      "texto": "respondió",
+      "inicio": 5.57,
+      "fin": 6.0
+    },
+    {
+      "texto": "esto:",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "Seis",
+      "inicio": 6.73,
+      "fin": 6.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "abr",
+      "inicio": 7.023,
+      "fin": 7.21,
+      "voz": "ia"
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.27,
+      "fin": 7.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.49,
+      "fin": 7.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 7.663,
+      "fin": 8.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "se",
+      "inicio": 8.383,
+      "fin": 8.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "convierte",
+      "inicio": 8.682,
+      "fin": 9.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "en",
+      "inicio": 9.237,
+      "fin": 9.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "seis",
+      "inicio": 9.514,
+      "fin": 9.77,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 9.823,
+      "fin": 9.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "abril",
+      "inicio": 9.997,
+      "fin": 10.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.357,
+      "fin": 10.41,
+      "voz": "ia"
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.47,
+      "fin": 10.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.69,
+      "fin": 10.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 10.837,
+      "fin": 12.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "Los",
+      "inicio": 12.05,
+      "fin": 12.17,
+      "voz": "ia"
+    },
+    {
+      "texto": "valores",
+      "inicio": 12.22,
+      "fin": 12.57,
+      "voz": "ia"
+    },
+    {
+      "texto": "que",
+      "inicio": 12.59,
+      "fin": 12.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "no",
+      "inicio": 12.677,
+      "fin": 12.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "puedan",
+      "inicio": 12.778,
+      "fin": 13.05,
+      "voz": "ia"
+    },
+    {
+      "texto": "convertirse",
+      "inicio": 13.1,
+      "fin": 13.77,
+      "voz": "ia"
+    },
+    {
+      "texto": "se",
+      "inicio": 13.85,
+      "fin": 14.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "quedan",
+      "inicio": 14.042,
+      "fin": 14.25,
+      "voz": "ia"
+    },
+    {
+      "texto": "como",
+      "inicio": 14.298,
+      "fin": 14.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "nulos,",
+      "inicio": 14.53,
+      "fin": 15.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "en",
+      "inicio": 15.157,
+      "fin": 15.21,
+      "voz": "ia"
+    },
+    {
+      "texto": "lugar",
+      "inicio": 15.263,
+      "fin": 15.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 15.583,
+      "fin": 15.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "generar",
+      "inicio": 15.74,
+      "fin": 16.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "un",
+      "inicio": 16.117,
+      "fin": 16.17,
+      "voz": "ia"
+    },
+    {
+      "texto": "error",
+      "inicio": 16.223,
+      "fin": 16.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "que",
+      "inicio": 16.53,
+      "fin": 16.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "interrumpa",
+      "inicio": 16.69,
+      "fin": 17.29,
+      "voz": "ia"
+    },
+    {
+      "texto": "toda",
+      "inicio": 17.322,
+      "fin": 17.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "la",
+      "inicio": 17.503,
+      "fin": 17.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "consulta.",
+      "inicio": 17.672,
+      "fin": 18.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "La",
+      "inicio": 18.74,
+      "fin": 18.82
+    },
+    {
+      "texto": "consulta",
+      "inicio": 18.882,
+      "fin": 19.38
+    },
+    {
+      "texto": "ahora",
+      "inicio": 19.42,
+      "fin": 19.62
+    },
+    {
+      "texto": "carga.",
+      "inicio": 19.713,
+      "fin": 20.62
+    },
+    {
+      "texto": "Los",
+      "inicio": 20.73,
+      "fin": 21.06
+    },
+    {
+      "texto": "montos",
+      "inicio": 21.108,
+      "fin": 21.38
+    },
+    {
+      "texto": "están",
+      "inicio": 21.433,
+      "fin": 21.7
+    },
+    {
+      "texto": "bien",
+      "inicio": 21.764,
+      "fin": 22.02
+    },
+    {
+      "texto": "y",
+      "inicio": 22.14,
+      "fin": 22.26
+    },
+    {
+      "texto": "el",
+      "inicio": 22.287,
+      "fin": 22.34
+    },
+    {
+      "texto": "total",
+      "inicio": 22.42,
+      "fin": 22.82
+    },
+    {
+      "texto": "da",
+      "inicio": 22.873,
+      "fin": 22.98
+    },
+    {
+      "texto": "exacto:",
+      "inicio": 23.087,
+      "fin": 23.86
+    },
+    {
+      "texto": "seis",
+      "inicio": 23.908,
+      "fin": 24.1
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.18,
+      "fin": 24.42
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 24.5,
+      "fin": 25.22
+    },
+    {
+      "texto": "uno",
+      "inicio": 25.3,
+      "fin": 25.54
+    },
+    {
+      "texto": "con",
+      "inicio": 25.66,
+      "fin": 26.02
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 26.047,
+      "fin": 27.42
+    },
+    {
+      "texto": "Pero",
+      "inicio": 27.54,
+      "fin": 28.02
+    },
+    {
+      "texto": "la",
+      "inicio": 28.073,
+      "fin": 28.18
+    },
+    {
+      "texto": "venta",
+      "inicio": 28.247,
+      "fin": 28.58
+    },
+    {
+      "texto": "de",
+      "inicio": 28.607,
+      "fin": 28.66
+    },
+    {
+      "texto": "Marta",
+      "inicio": 28.724,
+      "fin": 29.06
+    },
+    {
+      "texto": "Díaz",
+      "inicio": 29.14,
+      "fin": 29.46
+    },
+    {
+      "texto": "quedó",
+      "inicio": 29.524,
+      "fin": 29.94
+    },
+    {
+      "texto": "sin",
+      "inicio": 30.04,
+      "fin": 30.34
+    },
+    {
+      "texto": "fecha.",
+      "inicio": 30.42,
+      "fin": 30.9
+    },
+    {
+      "texto": "Vacía.",
+      "inicio": 31.12,
+      "fin": 32.18
+    },
+    {
+      "texto": "Sin",
+      "inicio": 32.36,
+      "fin": 32.9
+    },
+    {
+      "texto": "ningún",
+      "inicio": 32.957,
+      "fin": 33.3
+    },
+    {
+      "texto": "aviso.",
+      "inicio": 33.353,
+      "fin": 33.78
+    }
+  ]
+}

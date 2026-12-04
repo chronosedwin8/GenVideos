@@ -1,0 +1,60 @@
+{
+  "titulo": "ChatGPT vs Excel: ¿quién comete menos errores con 100.000 filas?",
+  "descripcion": "Le di a ChatGPT (plan gratuito) y a Excel el mismo archivo de 100.500 ventas con cinco trampas escondidas; una de ellas, un precio cien veces más alto. ChatGPT respondió rápido y seguro… y con ese dato dentro, la tienda T10 quedó segunda en lugar de octava. Cuando le pregunté por valores atípicos, lo encontró. Excel tuvo su propio problema: el CSV trajo los precios como texto. Te muestro qué falla en cada uno y cómo revisar en segundos.\n\nEn este video aprenderás:\n✅ Errores ruidosos vs. errores silenciosos\n✅ Por qué un CSV puede traer números como texto (y VALOR.NUMERO)\n✅ MAX y ordenar para encontrar valores atípicos\n✅ La pregunta que hizo que ChatGPT encontrara el error\n✅ Tiempo, precisión, errores y calidad: el veredicto\n\n📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos\n\nCapítulos\n0:00 Provocación\n0:23 Bienvenida\n0:41 Contexto\n1:05 El escenario\n1:31 Las cinco trampas\n2:04 Las reglas\n2:28 ChatGPT: la respuesta\n2:59 Lo que no vio\n3:20 El efecto del dato\n3:46 La pregunta correcta\n4:15 Excel: el primer tropiezo\n4:44 Cómo se arregla\n5:09 Excel encuentra el error en un segundo\n5:33 El resultado limpio en Excel\n5:51 Resultado\n6:22 La lección\n6:41 Cómo pedir un análisis de verdad\n7:15 El aporte de Edwin\n7:32 Veredicto\n8:05 Debate\n8:34 Cierre\n\n📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/\n🌐 Plantillas y cursos: https://www.edwinortiz.net\n\nFuentes\nOpenAI: ChatGPT para Excel (beta 5 mar 2026; disponible en todos los planes desde el 5 may 2026)\nPrueba propia del 28 nov 2026 en chatgpt.com (plan gratuito, archivo adjunto)\nPruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio\n\nImágenes e íconos\n«Small local grocery store seems unprepared for Irene. :(» de tracilawson, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/12738795@N00/6085805164\nSonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774\nSonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288\nSonido «Buzzer» de Rickplayer, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/Rickplayer/sounds/531701\nSonido «SFX-Success!.wav» de HenryRichard, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/HenryRichard/sounds/448274\nSonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107\nSonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nLas voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.\n\nVamos en busca del poder tecnológico. 🚀\n#Excel #ChatGPT #ExcelSinFiltros\n\n🛒 Tienda de plantillas y recursos: https://www.edwinortiz.net/tienda/\n\nPuedes encontrar mucha más información en mi página web https://www.edwinortiz.net/ ademas también podrás ingresar a mi plataforma online de aprendizaje donde podrás realizar cursos acordes a tus necesidades en  https://www.miaulaweb.com/\n\nTe invito a que me sigas en twitter en @chronosedwin8  y en Instagram https://www.instagram.com/edwinortizherazo/\n\n\n►MI BLOG: https://www.edwinortiz.net/\n►AULA EN LINEA: https://aula.miaulaweb.com/\n►2do CANAL: https://www.youtube.com/user/chronosedwin8\n►FANPAGE: https://www.facebook.com/EdwinOrtizHerazo\n►TWITTER:https://twitter.com/chronosedwin8\n►MI EMPRESA: https://www.miaulaweb.com/\n►¿QUIÉN SOY?: https://www.linkedin.com/in/edwin-ortiz-herazo-a3714a47?trk=nav_responsive_tab_profile",
+  "tags": [
+    "chatgpt vs excel",
+    "chatgpt analizar datos",
+    "valores atipicos excel",
+    "csv numeros como texto",
+    "chatgpt errores",
+    "excel sin filtros",
+    "excel",
+    "trucos de excel",
+    "errores de excel",
+    "excel en español",
+    "excel 2027",
+    "excel con ia",
+    "curso de excel",
+    "edwin o"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2027-03-30 07:00",
+  "playlist": "Excel sin filtros",
+  "archivo": "render/chatgpt-vs-excel-100mil.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Un dato entre 100.000 cambió el ranking #shorts",
+      "descripcion": "Un precio cien veces más alto y ChatGPT no lo notó. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/\n\nImágenes e íconos: «Small local grocery store seems unprepared for Irene. :(» de tracilawson, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/12738795@N00/6085805164 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Buzzer» de Rickplayer, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/Rickplayer/sounds/531701 · Sonido «SFX-Success!.wav» de HenryRichard, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/HenryRichard/sounds/448274 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "chatgpt vs excel",
+        "chatgpt analizar datos",
+        "valores atipicos excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-03-31 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "La pregunta que hizo que ChatGPT encontrara el error #shorts",
+      "descripcion": "Pídele siempre los valores atípicos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/\n\nImágenes e íconos: «Small local grocery store seems unprepared for Irene. :(» de tracilawson, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/12738795@N00/6085805164 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Buzzer» de Rickplayer, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/Rickplayer/sounds/531701 · Sonido «SFX-Success!.wav» de HenryRichard, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/HenryRichard/sounds/448274 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "chatgpt vs excel",
+        "chatgpt analizar datos",
+        "valores atipicos excel",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-04-03 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

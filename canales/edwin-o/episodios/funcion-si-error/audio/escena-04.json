@@ -1,0 +1,310 @@
+{
+  "num": "04",
+  "titulo": "Qué es SI.ERROR",
+  "texto": "La función si error revisa una fórmula. Si la fórmula funciona, muestra su resultado normal. Pero si da cualquier error, como división entre cero, ene de, valor, o referencia, muestra lo que tú le digas. Es como un plan B para tus fórmulas: si todo sale bien, perfecto; si algo falla, en vez del error aparece algo que tú elegiste.",
+  "texto_tts": "La función si error revisa una fórmula. Si la fórmula funciona, muestra su resultado normal. Pero si da cualquier error, como división entre cero, ene de, valor, o referencia, muestra lo que tú le digas. Es como un plan B para tus fórmulas: si todo sale bien, perfecto; si algo falla, en vez del error aparece algo que tú elegiste.",
+  "modelo": "eleven_v3",
+  "duracion": 26.56,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "si",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "error",
+      "inicio": 0.707,
+      "fin": 1.04
+    },
+    {
+      "texto": "revisa",
+      "inicio": 1.173,
+      "fin": 1.96
+    },
+    {
+      "texto": "una",
+      "inicio": 1.99,
+      "fin": 2.08
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 2.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.52,
+      "fin": 4.0
+    },
+    {
+      "texto": "la",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 4.16,
+      "fin": 4.56
+    },
+    {
+      "texto": "funciona,",
+      "inicio": 4.622,
+      "fin": 5.6
+    },
+    {
+      "texto": "muestra",
+      "inicio": 5.65,
+      "fin": 6.0
+    },
+    {
+      "texto": "su",
+      "inicio": 6.053,
+      "fin": 6.16
+    },
+    {
+      "texto": "resultado",
+      "inicio": 6.208,
+      "fin": 6.64
+    },
+    {
+      "texto": "normal.",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.52,
+      "fin": 8.48
+    },
+    {
+      "texto": "si",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "da",
+      "inicio": 8.693,
+      "fin": 8.8
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 8.848,
+      "fin": 9.28
+    },
+    {
+      "texto": "error,",
+      "inicio": 9.347,
+      "fin": 10.08
+    },
+    {
+      "texto": "como",
+      "inicio": 10.112,
+      "fin": 10.24
+    },
+    {
+      "texto": "división",
+      "inicio": 10.307,
+      "fin": 10.8
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.84,
+      "fin": 11.04
+    },
+    {
+      "texto": "cero,",
+      "inicio": 11.12,
+      "fin": 12.08
+    },
+    {
+      "texto": "ene",
+      "inicio": 12.16,
+      "fin": 12.4
+    },
+    {
+      "texto": "de,",
+      "inicio": 12.507,
+      "fin": 12.96
+    },
+    {
+      "texto": "valor,",
+      "inicio": 13.093,
+      "fin": 13.84
+    },
+    {
+      "texto": "o",
+      "inicio": 14.04,
+      "fin": 14.24
+    },
+    {
+      "texto": "referencia,",
+      "inicio": 14.313,
+      "fin": 15.12
+    },
+    {
+      "texto": "muestra",
+      "inicio": 15.22,
+      "fin": 15.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "que",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "tú",
+      "inicio": 16.24,
+      "fin": 16.4
+    },
+    {
+      "texto": "le",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "digas.",
+      "inicio": 16.56,
+      "fin": 17.12
+    },
+    {
+      "texto": "Es",
+      "inicio": 17.307,
+      "fin": 17.68
+    },
+    {
+      "texto": "como",
+      "inicio": 17.712,
+      "fin": 17.84
+    },
+    {
+      "texto": "un",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "plan",
+      "inicio": 18.064,
+      "fin": 18.32
+    },
+    {
+      "texto": "B",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "texto": "para",
+      "inicio": 18.512,
+      "fin": 18.64
+    },
+    {
+      "texto": "tus",
+      "inicio": 18.7,
+      "fin": 18.88
+    },
+    {
+      "texto": "fórmulas:",
+      "inicio": 18.92,
+      "fin": 20.0
+    },
+    {
+      "texto": "si",
+      "inicio": 20.053,
+      "fin": 20.16
+    },
+    {
+      "texto": "todo",
+      "inicio": 20.208,
+      "fin": 20.4
+    },
+    {
+      "texto": "sale",
+      "inicio": 20.464,
+      "fin": 20.72
+    },
+    {
+      "texto": "bien,",
+      "inicio": 20.768,
+      "fin": 21.2
+    },
+    {
+      "texto": "perfecto;",
+      "inicio": 21.27,
+      "fin": 22.24
+    },
+    {
+      "texto": "si",
+      "inicio": 22.293,
+      "fin": 22.4
+    },
+    {
+      "texto": "algo",
+      "inicio": 22.464,
+      "fin": 22.72
+    },
+    {
+      "texto": "falla,",
+      "inicio": 22.784,
+      "fin": 23.68
+    },
+    {
+      "texto": "en",
+      "inicio": 23.733,
+      "fin": 23.84
+    },
+    {
+      "texto": "vez",
+      "inicio": 23.88,
+      "fin": 24.0
+    },
+    {
+      "texto": "del",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "error",
+      "inicio": 24.227,
+      "fin": 24.56
+    },
+    {
+      "texto": "aparece",
+      "inicio": 24.64,
+      "fin": 25.2
+    },
+    {
+      "texto": "algo",
+      "inicio": 25.264,
+      "fin": 25.52
+    },
+    {
+      "texto": "que",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "tú",
+      "inicio": 25.733,
+      "fin": 25.84
+    },
+    {
+      "texto": "elegiste.",
+      "inicio": 25.888,
+      "fin": 26.56
+    }
+  ]
+}

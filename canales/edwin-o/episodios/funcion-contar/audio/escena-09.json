@@ -1,0 +1,420 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: el detective de números disfrazados",
+  "texto": "Cuarto ejemplo, el del principio. Mi inventario tiene cinco cantidades, pero contar dice tres, y contara dice cinco. Ya sabes qué significa: hay dos números guardados como texto. Y no es un detalle menor, porque la suma da setecientos diez, cuando el total real es novecientos ochenta y cinco. Las pistas son dos: esos números se alinean a la izquierda, y tienen un triangulito verde en la esquina. Normalmente llegan así cuando copias datos de un sistema o de una página web.",
+  "texto_tts": "Cuarto ejemplo, el del principio. Mi inventario tiene cinco cantidades, pero contar dice tres, y contara dice cinco. Ya sabes qué significa: hay dos números guardados como texto. Y no es un detalle menor, porque la suma da setecientos diez, cuando el total real es novecientos ochenta y cinco. Las pistas son dos: esos números se alinean a la izquierda, y tienen un triangulito verde en la esquina. Normalmente llegan así cuando copias datos de un sistema o de una página web.",
+  "modelo": "eleven_v3",
+  "duracion": 35.36,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.52
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.555,
+      "fin": 1.28
+    },
+    {
+      "texto": "el",
+      "inicio": 1.307,
+      "fin": 1.36
+    },
+    {
+      "texto": "del",
+      "inicio": 1.4,
+      "fin": 1.52
+    },
+    {
+      "texto": "principio.",
+      "inicio": 1.584,
+      "fin": 2.32
+    },
+    {
+      "texto": "Mi",
+      "inicio": 2.56,
+      "fin": 3.04
+    },
+    {
+      "texto": "inventario",
+      "inicio": 3.097,
+      "fin": 3.68
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.72,
+      "fin": 3.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 3.987,
+      "fin": 4.32
+    },
+    {
+      "texto": "cantidades,",
+      "inicio": 4.384,
+      "fin": 5.36
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.408,
+      "fin": 5.6
+    },
+    {
+      "texto": "contar",
+      "inicio": 5.657,
+      "fin": 6.0
+    },
+    {
+      "texto": "dice",
+      "inicio": 6.064,
+      "fin": 6.32
+    },
+    {
+      "texto": "tres,",
+      "inicio": 6.416,
+      "fin": 6.96
+    },
+    {
+      "texto": "y",
+      "inicio": 7.2,
+      "fin": 7.44
+    },
+    {
+      "texto": "contara",
+      "inicio": 7.504,
+      "fin": 8.0
+    },
+    {
+      "texto": "dice",
+      "inicio": 8.096,
+      "fin": 8.48
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 8.573,
+      "fin": 9.56
+    },
+    {
+      "texto": "Ya",
+      "inicio": 9.733,
+      "fin": 10.08
+    },
+    {
+      "texto": "sabes",
+      "inicio": 10.12,
+      "fin": 10.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 10.42,
+      "fin": 10.48
+    },
+    {
+      "texto": "significa:",
+      "inicio": 10.544,
+      "fin": 11.6
+    },
+    {
+      "texto": "hay",
+      "inicio": 11.66,
+      "fin": 11.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.9,
+      "fin": 12.08
+    },
+    {
+      "texto": "números",
+      "inicio": 12.13,
+      "fin": 12.48
+    },
+    {
+      "texto": "guardados",
+      "inicio": 12.52,
+      "fin": 12.96
+    },
+    {
+      "texto": "como",
+      "inicio": 12.992,
+      "fin": 13.12
+    },
+    {
+      "texto": "texto.",
+      "inicio": 13.2,
+      "fin": 13.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.16,
+      "fin": 14.56
+    },
+    {
+      "texto": "no",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "es",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "un",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "detalle",
+      "inicio": 15.0,
+      "fin": 15.28
+    },
+    {
+      "texto": "menor,",
+      "inicio": 15.347,
+      "fin": 16.16
+    },
+    {
+      "texto": "porque",
+      "inicio": 16.194,
+      "fin": 16.4
+    },
+    {
+      "texto": "la",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "suma",
+      "inicio": 16.544,
+      "fin": 16.8
+    },
+    {
+      "texto": "da",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 17.0,
+      "fin": 17.76
+    },
+    {
+      "texto": "diez,",
+      "inicio": 17.8,
+      "fin": 18.32
+    },
+    {
+      "texto": "cuando",
+      "inicio": 18.377,
+      "fin": 18.72
+    },
+    {
+      "texto": "el",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "total",
+      "inicio": 18.853,
+      "fin": 19.12
+    },
+    {
+      "texto": "real",
+      "inicio": 19.2,
+      "fin": 19.52
+    },
+    {
+      "texto": "es",
+      "inicio": 19.627,
+      "fin": 19.84
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 19.893,
+      "fin": 20.48
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 20.52,
+      "fin": 20.88
+    },
+    {
+      "texto": "y",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 21.107,
+      "fin": 21.52
+    },
+    {
+      "texto": "Las",
+      "inicio": 21.86,
+      "fin": 22.88
+    },
+    {
+      "texto": "pistas",
+      "inicio": 22.928,
+      "fin": 23.2
+    },
+    {
+      "texto": "son",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "dos:",
+      "inicio": 23.5,
+      "fin": 24.72
+    },
+    {
+      "texto": "esos",
+      "inicio": 24.784,
+      "fin": 25.04
+    },
+    {
+      "texto": "números",
+      "inicio": 25.09,
+      "fin": 25.44
+    },
+    {
+      "texto": "se",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "alinean",
+      "inicio": 25.547,
+      "fin": 25.92
+    },
+    {
+      "texto": "a",
+      "inicio": 26.0,
+      "fin": 26.08
+    },
+    {
+      "texto": "la",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "izquierda,",
+      "inicio": 26.24,
+      "fin": 26.88
+    },
+    {
+      "texto": "y",
+      "inicio": 27.2,
+      "fin": 27.52
+    },
+    {
+      "texto": "tienen",
+      "inicio": 27.566,
+      "fin": 27.84
+    },
+    {
+      "texto": "un",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "triangulito",
+      "inicio": 27.977,
+      "fin": 28.64
+    },
+    {
+      "texto": "verde",
+      "inicio": 28.707,
+      "fin": 29.04
+    },
+    {
+      "texto": "en",
+      "inicio": 29.12,
+      "fin": 29.28
+    },
+    {
+      "texto": "la",
+      "inicio": 29.307,
+      "fin": 29.36
+    },
+    {
+      "texto": "esquina.",
+      "inicio": 29.413,
+      "fin": 29.92
+    },
+    {
+      "texto": "Normalmente",
+      "inicio": 30.114,
+      "fin": 31.6
+    },
+    {
+      "texto": "llegan",
+      "inicio": 31.632,
+      "fin": 31.84
+    },
+    {
+      "texto": "así",
+      "inicio": 31.94,
+      "fin": 32.24
+    },
+    {
+      "texto": "cuando",
+      "inicio": 32.297,
+      "fin": 32.64
+    },
+    {
+      "texto": "copias",
+      "inicio": 32.68,
+      "fin": 32.96
+    },
+    {
+      "texto": "datos",
+      "inicio": 33.027,
+      "fin": 33.36
+    },
+    {
+      "texto": "de",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "un",
+      "inicio": 33.467,
+      "fin": 33.52
+    },
+    {
+      "texto": "sistema",
+      "inicio": 33.59,
+      "fin": 34.08
+    },
+    {
+      "texto": "o",
+      "inicio": 34.2,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "una",
+      "inicio": 34.44,
+      "fin": 34.56
+    },
+    {
+      "texto": "página",
+      "inicio": 34.617,
+      "fin": 34.96
+    },
+    {
+      "texto": "web.",
+      "inicio": 35.04,
+      "fin": 35.36
+    }
+  ]
+}

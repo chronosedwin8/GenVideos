@@ -1,0 +1,967 @@
+1
+00:00:00,140 --> 00:00:02,960
+Mismo estudiante, mismas notas, pero
+
+2
+00:00:03,093 --> 00:00:04,880
+en una hoja su promedio es setenta
+
+3
+00:00:04,960 --> 00:00:06,400
+y siete coma cinco, y en la
+
+4
+00:00:06,448 --> 00:00:07,760
+otra es sesenta y dos.
+
+5
+00:00:08,888 --> 00:00:09,968
+¿La diferencia?
+
+6
+00:00:10,038 --> 00:00:11,648
+Una celda vacía.
+
+7
+00:00:11,758 --> 00:00:13,848
+Hoy te explico por qué pasa, y
+
+8
+00:00:13,896 --> 00:00:16,328
+cómo calcular promedios en Excel sin caer
+
+9
+00:00:16,355 --> 00:00:17,208
+en esa trampa.
+
+10
+00:00:17,788 --> 00:00:19,368
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:19,448 --> 00:00:22,008
+Vamos en busca del poder tecnológico.
+
+12
+00:00:22,120 --> 00:00:24,088
+Este es el segundo video de la
+
+13
+00:00:24,168 --> 00:00:26,888
+serie de funciones esenciales de Excel, y
+
+14
+00:00:26,968 --> 00:00:29,128
+hoy le toca a promedio.
+
+15
+00:00:29,315 --> 00:00:31,608
+La usas para notas, ventas,
+
+16
+00:00:31,654 --> 00:00:34,408
+temperaturas, tiempos de entrega, y para
+
+17
+00:00:34,488 --> 00:00:37,448
+casi cualquier dato que quieras resumir en
+
+18
+00:00:37,528 --> 00:00:38,648
+un solo número.
+
+19
+00:00:38,708 --> 00:00:40,488
+Quédate hasta el final, porque te voy
+
+20
+00:00:40,628 --> 00:00:42,968
+a mostrar el error del promedio de
+
+21
+00:00:43,016 --> 00:00:45,608
+promedios, que comete hasta gente con
+
+22
+00:00:45,675 --> 00:00:46,648
+experiencia.
+
+23
+00:00:47,048 --> 00:00:47,928
+Un caso real.
+
+24
+00:00:48,088 --> 00:00:50,968
+El servicio europeo Copernicus, que mide el
+
+25
+00:00:51,048 --> 00:00:53,688
+clima del planeta, informó en enero de
+
+26
+00:00:53,728 --> 00:00:55,528
+dos mil veintiséis que el año dos
+
+27
+00:00:55,568 --> 00:00:58,408
+mil veinticinco fue el tercero más
+
+28
+00:00:58,479 --> 00:01:00,488
+caliente desde que hay registros.
+
+29
+00:01:00,708 --> 00:01:03,368
+Estuvo uno coma cuarenta y siete
+
+30
+00:01:03,448 --> 00:01:06,408
+grados por encima de la época preindustrial.
+
+31
+00:01:06,668 --> 00:01:09,288
+Dos mil veinticuatro estuvo en uno
+
+32
+00:01:09,368 --> 00:01:11,448
+coma sesenta, y dos mil
+
+33
+00:01:11,501 --> 00:01:14,248
+veintitrés, en uno coma cuarenta y ocho.
+
+34
+00:01:14,688 --> 00:01:16,888
+Y el dato que más preocupó fue
+
+35
+00:01:16,915 --> 00:01:19,288
+el promedio de esos tres años:
+
+36
+00:01:19,348 --> 00:01:21,688
+por primera vez superó el grado y
+
+37
+00:01:21,768 --> 00:01:22,728
+medio.
+
+38
+00:01:23,008 --> 00:01:25,608
+Ese cálculo lo haces en Excel con
+
+39
+00:01:25,688 --> 00:01:26,808
+una sola función.
+
+40
+00:01:27,208 --> 00:01:30,008
+La función promedio calcula
+
+41
+00:01:30,141 --> 00:01:31,928
+la media aritmética.
+
+42
+00:01:32,195 --> 00:01:35,128
+Es decir, suma todos los números
+
+43
+00:01:35,328 --> 00:01:37,688
+y divide entre cuántos números hay.
+
+44
+00:01:37,981 --> 00:01:40,728
+Si un estudiante sacó ochenta y
+
+45
+00:01:40,795 --> 00:01:42,728
+cinco, setenta y dos,
+
+46
+00:01:42,781 --> 00:01:45,768
+noventa, sesenta y cuatro y ochenta y
+
+47
+00:01:45,808 --> 00:01:47,448
+nueve, la suma da
+
+48
+00:01:47,574 --> 00:01:48,968
+cuatrocientos.
+
+49
+00:01:49,188 --> 00:01:51,688
+Hay cinco notas, así que
+
+50
+00:01:51,745 --> 00:01:53,848
+cuatrocientos entre cinco:
+
+51
+00:01:53,908 --> 00:01:54,568
+ochenta.
+
+52
+00:01:54,744 --> 00:01:57,528
+promedio hace esas dos cuentas
+
+53
+00:01:57,635 --> 00:02:00,168
+en un solo paso, y se actualiza
+
+54
+00:02:00,275 --> 00:02:01,848
+si cambias cualquier nota.
+
+55
+00:02:02,248 --> 00:02:04,248
+La sintaxis es igual a la de
+
+56
+00:02:04,344 --> 00:02:04,808
+suma.
+
+57
+00:02:05,075 --> 00:02:07,768
+Igual, promedio, abres
+
+58
+00:02:07,808 --> 00:02:10,328
+paréntesis, y le das el rango de
+
+59
+00:02:10,408 --> 00:02:11,488
+números.
+
+60
+00:02:11,553 --> 00:02:14,328
+También puedes darle varios rangos o números
+
+61
+00:02:14,381 --> 00:02:17,008
+sueltos, separados con punto y coma.
+
+62
+00:02:17,268 --> 00:02:18,488
+Y algo importante:
+
+63
+00:02:18,648 --> 00:02:21,048
+promedio solo tiene en cuenta los
+
+64
+00:02:21,118 --> 00:02:21,768
+números.
+
+65
+00:02:21,908 --> 00:02:24,568
+Las celdas vacías y los textos los
+
+66
+00:02:24,628 --> 00:02:25,208
+ignora.
+
+67
+00:02:25,728 --> 00:02:28,328
+Eso es una ventaja, pero también es
+
+68
+00:02:28,355 --> 00:02:29,688
+la trampa del principio.
+
+69
+00:02:29,848 --> 00:02:31,128
+Ya vas a ver por qué.
+
+70
+00:02:31,528 --> 00:02:32,408
+Primer ejemplo.
+
+71
+00:02:32,848 --> 00:02:35,528
+Tengo las cinco notas de un
+
+72
+00:02:35,588 --> 00:02:38,088
+estudiante en la columna B.
+
+73
+00:02:38,515 --> 00:02:41,448
+Me ubico debajo y escribo:
+
+74
+00:02:41,595 --> 00:02:44,168
+igual, promedio,
+
+75
+00:02:44,568 --> 00:02:47,128
+B tres dos puntos B
+
+76
+00:02:47,208 --> 00:02:49,848
+siete, cierro paréntesis y
+
+77
+00:02:49,941 --> 00:02:50,488
+Enter.
+
+78
+00:02:50,659 --> 00:02:52,088
+Resultado:
+
+79
+00:02:52,228 --> 00:02:55,128
+ochenta, igual que la cuenta que hicimos
+
+80
+00:02:55,168 --> 00:02:55,768
+a mano.
+
+81
+00:02:56,208 --> 00:02:58,328
+Y si el profesor corrige el segundo
+
+82
+00:02:58,408 --> 00:03:00,808
+examen y sube la nota, el
+
+83
+00:03:00,872 --> 00:03:03,128
+promedio cambia en ese mismo
+
+84
+00:03:03,176 --> 00:03:04,008
+instante.
+
+85
+00:03:04,408 --> 00:03:06,488
+Segundo ejemplo, y aquí está la trampa.
+
+86
+00:03:06,781 --> 00:03:09,128
+Si el estudiante no presentó el tercer
+
+87
+00:03:09,208 --> 00:03:11,688
+examen y dejo la celda vacía, promedio
+
+88
+00:03:11,741 --> 00:03:13,768
+la ignora y divide entre cuatro:
+
+89
+00:03:13,828 --> 00:03:15,448
+setenta y siete coma cinco.
+
+90
+00:03:15,688 --> 00:03:18,568
+Pero si escribo un cero, promedio
+
+91
+00:03:18,621 --> 00:03:21,288
+sí lo cuenta, y divide entre cinco:
+
+92
+00:03:21,348 --> 00:03:22,408
+sesenta y dos.
+
+93
+00:03:22,696 --> 00:03:25,608
+Ninguno de los dos está mal.
+
+94
+00:03:25,708 --> 00:03:27,048
+Depende de tu regla.
+
+95
+00:03:27,288 --> 00:03:29,928
+Si el examen no presentado vale cero,
+
+96
+00:03:30,035 --> 00:03:31,128
+escribe el cero.
+
+97
+00:03:31,368 --> 00:03:33,848
+Si está pendiente, déjala vacía.
+
+98
+00:03:34,115 --> 00:03:36,728
+Lo importante es que decidas tú, y
+
+99
+00:03:36,808 --> 00:03:38,728
+no que Excel decida por ti.
+
+100
+00:03:39,128 --> 00:03:41,768
+Tercer ejemplo, con los datos de Copernicus.
+
+101
+00:03:41,901 --> 00:03:44,249
+Escribo los tres años y aplico
+
+102
+00:03:44,312 --> 00:03:44,968
+promedio.
+
+103
+00:03:45,235 --> 00:03:48,168
+El resultado es uno coma cincuenta y
+
+104
+00:03:48,228 --> 00:03:51,208
+uno, seis, seis, seis… con
+
+105
+00:03:51,254 --> 00:03:52,328
+muchos decimales.
+
+106
+00:03:52,520 --> 00:03:55,048
+Para presentarlo bonito, lo envuelvo en
+
+107
+00:03:55,108 --> 00:03:57,928
+redondear, con un dos para dejar dos
+
+108
+00:03:57,968 --> 00:03:59,288
+decimales:
+
+109
+00:03:59,328 --> 00:04:01,848
+uno coma cincuenta y dos.
+
+110
+00:04:01,988 --> 00:04:03,448
+Más de un grado y medio.
+
+111
+00:04:04,168 --> 00:04:05,208
+Ojo:
+
+112
+00:04:05,348 --> 00:04:08,328
+redondear cambia el valor de verdad,
+
+113
+00:04:08,364 --> 00:04:10,568
+mientras que los botones de quitar decimales
+
+114
+00:04:10,664 --> 00:04:12,408
+solo cambian cómo se ve.
+
+115
+00:04:12,808 --> 00:04:14,728
+Cuarto ejemplo, uno de negocio.
+
+116
+00:04:15,328 --> 00:04:18,208
+Tengo las ventas de una semana,
+
+117
+00:04:18,588 --> 00:04:21,208
+y el jueves la tienda estuvo cerrada.
+
+118
+00:04:21,741 --> 00:04:24,408
+Si escribo cero ese
+
+119
+00:04:24,508 --> 00:04:26,648
+día, el promedio diario
+
+120
+00:04:26,776 --> 00:04:29,688
+baja, porque ese cero cuenta como un
+
+121
+00:04:29,768 --> 00:04:30,569
+día de venta.
+
+122
+00:04:30,915 --> 00:04:33,768
+Si la pregunta es cuánto vendo
+
+123
+00:04:33,901 --> 00:04:36,488
+en un día abierto, mejor dejo el
+
+124
+00:04:36,528 --> 00:04:37,368
+jueves vacío.
+
+125
+00:04:37,668 --> 00:04:40,168
+Con el cero, el promedio da
+
+126
+00:04:40,264 --> 00:04:41,448
+trescientos tres.
+
+127
+00:04:41,708 --> 00:04:44,408
+Sin el cero, trescientos sesenta y
+
+128
+00:04:44,454 --> 00:04:44,808
+cuatro.
+
+129
+00:04:45,248 --> 00:04:47,448
+Mismo dato, dos preguntas
+
+130
+00:04:47,518 --> 00:04:48,328
+distintas.
+
+131
+00:04:48,548 --> 00:04:50,808
+Por eso, antes de calcular un
+
+132
+00:04:50,856 --> 00:04:53,608
+promedio, pregúntate qué quieres medir.
+
+133
+00:04:54,008 --> 00:04:55,688
+¿Y si la hoja ya viene con
+
+134
+00:04:55,768 --> 00:04:58,008
+ceros, y no quieres
+
+135
+00:04:58,048 --> 00:04:58,808
+borrarlos?
+
+136
+00:04:59,080 --> 00:05:02,008
+Para eso existe una prima de
+
+137
+00:05:02,056 --> 00:05:03,528
+promedio:
+
+138
+00:05:03,592 --> 00:05:05,048
+promedio punto si.
+
+139
+00:05:05,608 --> 00:05:07,208
+Escribo:
+
+140
+00:05:07,408 --> 00:05:10,168
+igual, promedio punto si,
+
+141
+00:05:10,461 --> 00:05:13,128
+el rango de ventas, punto y
+
+142
+00:05:13,208 --> 00:05:15,528
+coma, y entre comillas:
+
+143
+00:05:15,675 --> 00:05:17,048
+mayor que cero.
+
+144
+00:05:17,355 --> 00:05:20,168
+Excel promedia solo los
+
+145
+00:05:20,232 --> 00:05:21,928
+días con ventas:
+
+146
+00:05:21,992 --> 00:05:24,968
+trescientos sesenta y cuatro, sin tocar
+
+147
+00:05:25,048 --> 00:05:26,648
+los datos originales.
+
+148
+00:05:27,028 --> 00:05:28,888
+Las funciones con
+
+149
+00:05:28,968 --> 00:05:31,928
+condición, como contar si y
+
+150
+00:05:32,028 --> 00:05:34,568
+sumar si, las vamos a ver con
+
+151
+00:05:34,648 --> 00:05:36,808
+calma más adelante en esta misma
+
+152
+00:05:36,888 --> 00:05:39,128
+serie, así que no te las
+
+153
+00:05:39,176 --> 00:05:39,928
+pierdas.
+
+154
+00:05:40,328 --> 00:05:42,968
+Como profesor, llevo más de veinte
+
+155
+00:05:43,048 --> 00:05:45,928
+años calculando notas, y este es el
+
+156
+00:05:45,995 --> 00:05:48,168
+error que más he visto en hojas
+
+157
+00:05:48,195 --> 00:05:49,288
+de calificaciones.
+
+158
+00:05:49,635 --> 00:05:52,008
+Un estudiante que no presentó un
+
+159
+00:05:52,088 --> 00:05:54,728
+examen termina con mejor promedio
+
+160
+00:05:54,848 --> 00:05:56,808
+que otro que sí lo presentó y
+
+161
+00:05:56,868 --> 00:05:58,408
+sacó una nota baja.
+
+162
+00:05:58,688 --> 00:05:59,448
+¿Por qué?
+
+163
+00:05:59,608 --> 00:06:02,328
+Porque su celda quedó vacía, y
+
+164
+00:06:02,408 --> 00:06:04,968
+Excel simplemente no la tuvo en cuenta.
+
+165
+00:06:05,368 --> 00:06:08,248
+Y ahora, la trampa que te prometí:
+
+166
+00:06:08,301 --> 00:06:10,488
+el promedio de promedios.
+
+167
+00:06:10,915 --> 00:06:13,208
+El grupo A tiene dos
+
+168
+00:06:13,281 --> 00:06:15,848
+estudiantes, con promedio de noventa.
+
+169
+00:06:16,275 --> 00:06:18,728
+El grupo B tiene ocho
+
+170
+00:06:18,795 --> 00:06:21,208
+estudiantes, con promedio de setenta.
+
+171
+00:06:21,661 --> 00:06:24,568
+Si sacas el promedio de los dos
+
+172
+00:06:24,616 --> 00:06:26,728
+promedios, te da ochenta.
+
+173
+00:06:26,984 --> 00:06:29,688
+Pero es falso, porque el
+
+174
+00:06:29,741 --> 00:06:32,488
+grupo B tiene muchos más estudiantes.
+
+175
+00:06:32,728 --> 00:06:35,448
+El promedio real del curso es
+
+176
+00:06:35,508 --> 00:06:36,568
+setenta y cuatro.
+
+177
+00:06:36,941 --> 00:06:39,528
+Se calcula con suma
+
+178
+00:06:39,590 --> 00:06:41,848
+producto de estudiantes por promedio,
+
+179
+00:06:41,995 --> 00:06:44,648
+dividido entre el total de estudiantes.
+
+180
+00:06:45,048 --> 00:06:47,768
+A eso se le llama promedio ponderado.
+
+181
+00:06:48,168 --> 00:06:49,448
+Tres errores rápidos.
+
+182
+00:06:49,508 --> 00:06:49,848
+Uno:
+
+183
+00:06:50,088 --> 00:06:52,888
+si el rango no tiene ningún número,
+
+184
+00:06:52,952 --> 00:06:55,368
+promedio devuelve el error de división entre
+
+185
+00:06:55,448 --> 00:06:55,768
+cero.
+
+186
+00:06:56,128 --> 00:06:57,688
+Dos:
+
+187
+00:06:57,741 --> 00:07:00,248
+si las notas se guardaron como texto,
+
+188
+00:07:00,312 --> 00:07:01,848
+promedio no las ve.
+
+189
+00:07:02,328 --> 00:07:04,408
+Y tres, muy común:
+
+190
+00:07:04,504 --> 00:07:07,288
+seleccionas el rango y, sin querer,
+
+191
+00:07:07,352 --> 00:07:09,048
+incluyes la celda del total.
+
+192
+00:07:09,408 --> 00:07:12,408
+Ese número gigante dispara el promedio
+
+193
+00:07:12,448 --> 00:07:13,048
+hacia arriba.
+
+194
+00:07:13,448 --> 00:07:14,568
+Un truco rápido.
+
+195
+00:07:14,835 --> 00:07:17,608
+Si solo quieres consultar un promedio, sin
+
+196
+00:07:17,661 --> 00:07:20,248
+escribir ninguna fórmula, selecciona las
+
+197
+00:07:20,328 --> 00:07:22,408
+celdas y mira la barra de estado,
+
+198
+00:07:22,461 --> 00:07:23,448
+abajo a la derecha.
+
+199
+00:07:23,648 --> 00:07:26,088
+Excel te muestra el promedio, el
+
+200
+00:07:26,168 --> 00:07:27,848
+recuento y la suma.
+
+201
+00:07:28,248 --> 00:07:30,328
+Y si haces clic derecho sobre esa
+
+202
+00:07:30,388 --> 00:07:32,888
+barra, puedes elegir que también te muestre
+
+203
+00:07:32,968 --> 00:07:34,728
+el mínimo y el máximo.
+
+204
+00:07:35,128 --> 00:07:36,328
+Tu reto.
+
+205
+00:07:36,608 --> 00:07:38,888
+Tienes los días de entrega de cinco
+
+206
+00:07:38,948 --> 00:07:39,608
+pedidos:
+
+207
+00:07:39,656 --> 00:07:42,248
+tres, cinco, cuatro, uno pendiente que todavía
+
+208
+00:07:42,275 --> 00:07:43,528
+no llega, y ocho.
+
+209
+00:07:43,848 --> 00:07:45,848
+¿Cuál es el promedio de entrega con
+
+210
+00:07:45,901 --> 00:07:47,968
+la celda pendiente vacía?
+
+211
+00:07:48,228 --> 00:07:50,488
+Y si alguien escribe cero en el
+
+212
+00:07:50,552 --> 00:07:52,408
+pendiente, ¿cuánto cambia?
+
+213
+00:07:52,755 --> 00:07:55,128
+Déjame tus dos resultados en los
+
+214
+00:07:55,188 --> 00:07:55,928
+comentarios.
+
+215
+00:07:56,328 --> 00:07:57,648
+Repasemos.
+
+216
+00:07:57,758 --> 00:07:58,808
+Uno:
+
+217
+00:07:58,856 --> 00:08:01,368
+promedio suma y divide entre la
+
+218
+00:08:01,430 --> 00:08:02,968
+cantidad de números.
+
+219
+00:08:03,168 --> 00:08:03,928
+Dos:
+
+220
+00:08:04,128 --> 00:08:06,568
+una celda vacía no es lo mismo
+
+221
+00:08:06,628 --> 00:08:08,888
+que un cero, y eso cambia el
+
+222
+00:08:08,960 --> 00:08:09,688
+resultado.
+
+223
+00:08:10,128 --> 00:08:10,968
+Tres:
+
+224
+00:08:11,128 --> 00:08:13,688
+nunca promedies promedios de grupos de
+
+225
+00:08:13,752 --> 00:08:14,888
+distinto tamaño.
+
+226
+00:08:15,088 --> 00:08:17,688
+Usa el promedio ponderado.
+
+227
+00:08:18,088 --> 00:08:20,568
+Si quieres profundizar, en el canal encontrarás
+
+228
+00:08:20,625 --> 00:08:22,488
+videos que explican estos temas con mayor
+
+229
+00:08:22,548 --> 00:08:25,208
+detalle, con pantallas reales de Excel.
+
+230
+00:08:25,488 --> 00:08:28,008
+Y pásate por la tienda, en edwinortiz
+
+231
+00:08:28,048 --> 00:08:30,248
+punto net barra tienda, donde vas a
+
+232
+00:08:30,296 --> 00:08:33,048
+encontrar muchas soluciones hechas en Excel para
+
+233
+00:08:33,075 --> 00:08:33,848
+tu trabajo.
+
+234
+00:08:34,248 --> 00:08:36,808
+En el próximo video vemos contar, y
+
+235
+00:08:36,861 --> 00:08:39,288
+te voy a enseñar a descubrir los
+
+236
+00:08:39,348 --> 00:08:41,928
+números que están escondidos como texto en
+
+237
+00:08:42,008 --> 00:08:42,728
+tu hoja.
+
+238
+00:08:42,888 --> 00:08:45,768
+Suscríbete y activa la campanita para completar
+
+239
+00:08:45,821 --> 00:08:46,568
+la serie.
+
+240
+00:08:46,748 --> 00:08:47,688
+Recuerda:
+
+241
+00:08:47,848 --> 00:08:50,088
+el poder de la tecnología te va
+
+242
+00:08:50,188 --> 00:08:51,128
+a cambiar el mundo.

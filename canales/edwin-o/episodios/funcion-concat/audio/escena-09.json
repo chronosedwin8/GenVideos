@@ -1,0 +1,325 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: correos corporativos",
+  "texto": "Cuarto ejemplo, el del principio. Para el correo, uno el nombre, un punto, el apellido, y el texto arroba empresa punto com. Y como los correos van en minúscula, envuelvo todo en la función minúsc. Resultado: ana punto torres arroba empresa punto com. Un consejo: si los nombres tienen tildes o eñes, revisa el resultado, porque muchos sistemas de correo no las aceptan.",
+  "texto_tts": "Cuarto ejemplo, el del principio. Para el correo, uno el nombre, un punto, el apellido, y el texto arroba empresa punto com. Y como los correos van en minúscula, envuelvo todo en la función minúsc. Resultado: ana punto torres arroba empresa punto com. Un consejo: si los nombres tienen tildes o eñes, revisa el resultado, porque muchos sistemas de correo no las aceptan.",
+  "modelo": "eleven_v3",
+  "duracion": 27.2,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "del",
+      "inicio": 0.9,
+      "fin": 0.96
+    },
+    {
+      "texto": "principio.",
+      "inicio": 1.024,
+      "fin": 1.68
+    },
+    {
+      "texto": "Para",
+      "inicio": 1.84,
+      "fin": 2.48
+    },
+    {
+      "texto": "el",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "correo,",
+      "inicio": 2.629,
+      "fin": 3.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "el",
+      "inicio": 3.573,
+      "fin": 3.68
+    },
+    {
+      "texto": "nombre,",
+      "inicio": 3.737,
+      "fin": 4.32
+    },
+    {
+      "texto": "un",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "punto,",
+      "inicio": 4.48,
+      "fin": 5.04
+    },
+    {
+      "texto": "el",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "apellido,",
+      "inicio": 5.182,
+      "fin": 5.92
+    },
+    {
+      "texto": "y",
+      "inicio": 5.96,
+      "fin": 6.0
+    },
+    {
+      "texto": "el",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "texto",
+      "inicio": 6.16,
+      "fin": 6.56
+    },
+    {
+      "texto": "arroba",
+      "inicio": 6.667,
+      "fin": 7.04
+    },
+    {
+      "texto": "empresa",
+      "inicio": 7.09,
+      "fin": 7.44
+    },
+    {
+      "texto": "punto",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "com.",
+      "inicio": 7.76,
+      "fin": 8.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 8.52,
+      "fin": 8.96
+    },
+    {
+      "texto": "como",
+      "inicio": 8.992,
+      "fin": 9.12
+    },
+    {
+      "texto": "los",
+      "inicio": 9.16,
+      "fin": 9.28
+    },
+    {
+      "texto": "correos",
+      "inicio": 9.333,
+      "fin": 9.68
+    },
+    {
+      "texto": "van",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "en",
+      "inicio": 9.867,
+      "fin": 9.92
+    },
+    {
+      "texto": "minúscula,",
+      "inicio": 9.96,
+      "fin": 10.64
+    },
+    {
+      "texto": "envuelvo",
+      "inicio": 10.72,
+      "fin": 11.2
+    },
+    {
+      "texto": "todo",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "texto": "en",
+      "inicio": 11.68,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "función",
+      "inicio": 11.98,
+      "fin": 12.4
+    },
+    {
+      "texto": "minúsc.",
+      "inicio": 12.5,
+      "fin": 13.28
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 13.44,
+      "fin": 14.72
+    },
+    {
+      "texto": "ana",
+      "inicio": 14.94,
+      "fin": 15.6
+    },
+    {
+      "texto": "punto",
+      "inicio": 15.667,
+      "fin": 16.0
+    },
+    {
+      "texto": "torres",
+      "inicio": 16.08,
+      "fin": 16.56
+    },
+    {
+      "texto": "arroba",
+      "inicio": 16.64,
+      "fin": 16.96
+    },
+    {
+      "texto": "empresa",
+      "inicio": 17.02,
+      "fin": 17.44
+    },
+    {
+      "texto": "punto",
+      "inicio": 17.467,
+      "fin": 17.6
+    },
+    {
+      "texto": "com.",
+      "inicio": 17.7,
+      "fin": 18.001
+    },
+    {
+      "texto": "Un",
+      "inicio": 18.32,
+      "fin": 18.96
+    },
+    {
+      "texto": "consejo:",
+      "inicio": 19.027,
+      "fin": 19.6
+    },
+    {
+      "texto": "si",
+      "inicio": 19.867,
+      "fin": 20.4
+    },
+    {
+      "texto": "los",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "nombres",
+      "inicio": 20.6,
+      "fin": 20.88
+    },
+    {
+      "texto": "tienen",
+      "inicio": 20.914,
+      "fin": 21.12
+    },
+    {
+      "texto": "tildes",
+      "inicio": 21.24,
+      "fin": 21.76
+    },
+    {
+      "texto": "o",
+      "inicio": 21.84,
+      "fin": 21.92
+    },
+    {
+      "texto": "eñes,",
+      "inicio": 22.04,
+      "fin": 22.56
+    },
+    {
+      "texto": "revisa",
+      "inicio": 22.693,
+      "fin": 23.4
+    },
+    {
+      "texto": "el",
+      "inicio": 23.413,
+      "fin": 23.44
+    },
+    {
+      "texto": "resultado,",
+      "inicio": 23.504,
+      "fin": 24.32
+    },
+    {
+      "texto": "porque",
+      "inicio": 24.366,
+      "fin": 24.64
+    },
+    {
+      "texto": "muchos",
+      "inicio": 24.697,
+      "fin": 25.04
+    },
+    {
+      "texto": "sistemas",
+      "inicio": 25.084,
+      "fin": 25.44
+    },
+    {
+      "texto": "de",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "correo",
+      "inicio": 25.589,
+      "fin": 26.0
+    },
+    {
+      "texto": "no",
+      "inicio": 26.133,
+      "fin": 26.4
+    },
+    {
+      "texto": "las",
+      "inicio": 26.46,
+      "fin": 26.64
+    },
+    {
+      "texto": "aceptan.",
+      "inicio": 26.707,
+      "fin": 27.2
+    }
+  ]
+}

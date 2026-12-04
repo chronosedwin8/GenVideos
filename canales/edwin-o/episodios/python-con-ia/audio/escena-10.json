@@ -1,0 +1,327 @@
+{
+  "num": "10",
+  "titulo": "Le muestro el error",
+  "texto": "Hice lo que haría cualquiera: le pegué el error a ChatGPT. Y el diagnóstico fue correcto: Ese error ocurre porque pandas no logra identificar el formato de alguno de los archivos. La causa más común: hay archivos temporales de Excel que comienzan con virgulilla y signo de dólar. Me dio una versión corregida que ignora esos archivos.",
+  "texto_tts": "Hice lo que haría cualquiera: le pegué el error a ChatGPT. Y el diagnóstico fue correcto: {ia}Ese error ocurre porque pandas no logra identificar el formato de alguno de los archivos. La causa más común: hay archivos temporales de Excel que comienzan con virgulilla y signo de dólar.{/ia} Me dio una versión corregida que ignora esos archivos.",
+  "modelo": "eleven_v3",
+  "duracion": 23.38,
+  "palabras": [
+    {
+      "texto": "Hice",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "que",
+      "inicio": 0.42,
+      "fin": 0.48
+    },
+    {
+      "texto": "haría",
+      "inicio": 0.5,
+      "fin": 0.72
+    },
+    {
+      "texto": "cualquiera:",
+      "inicio": 0.768,
+      "fin": 2.08
+    },
+    {
+      "texto": "le",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "pegué",
+      "inicio": 2.28,
+      "fin": 2.48
+    },
+    {
+      "texto": "el",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "error",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "a",
+      "inicio": 2.92,
+      "fin": 2.96
+    },
+    {
+      "texto": "ChatGPT.",
+      "inicio": 3.008,
+      "fin": 3.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.36,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "diagnóstico",
+      "inicio": 5.013,
+      "fin": 5.6
+    },
+    {
+      "texto": "fue",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "correcto:",
+      "inicio": 5.81,
+      "fin": 6.4
+    },
+    {
+      "texto": "Ese",
+      "inicio": 7.53,
+      "fin": 7.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "error",
+      "inicio": 7.757,
+      "fin": 8.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "ocurre",
+      "inicio": 8.143,
+      "fin": 8.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "porque",
+      "inicio": 8.536,
+      "fin": 8.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "pandas",
+      "inicio": 8.879,
+      "fin": 9.29,
+      "voz": "ia"
+    },
+    {
+      "texto": "no",
+      "inicio": 9.37,
+      "fin": 9.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "logra",
+      "inicio": 9.59,
+      "fin": 9.85,
+      "voz": "ia"
+    },
+    {
+      "texto": "identificar",
+      "inicio": 9.89,
+      "fin": 10.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 10.517,
+      "fin": 10.57,
+      "voz": "ia"
+    },
+    {
+      "texto": "formato",
+      "inicio": 10.63,
+      "fin": 11.05,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 11.077,
+      "fin": 11.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "alguno",
+      "inicio": 11.17,
+      "fin": 11.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 11.477,
+      "fin": 11.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "los",
+      "inicio": 11.55,
+      "fin": 11.61,
+      "voz": "ia"
+    },
+    {
+      "texto": "archivos.",
+      "inicio": 11.681,
+      "fin": 12.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "La",
+      "inicio": 12.597,
+      "fin": 12.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "causa",
+      "inicio": 12.863,
+      "fin": 13.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "más",
+      "inicio": 13.17,
+      "fin": 13.29,
+      "voz": "ia"
+    },
+    {
+      "texto": "común:",
+      "inicio": 13.35,
+      "fin": 13.77,
+      "voz": "ia"
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.91,
+      "fin": 14.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "archivos",
+      "inicio": 14.374,
+      "fin": 14.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "temporales",
+      "inicio": 14.787,
+      "fin": 15.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 15.397,
+      "fin": 15.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.517,
+      "fin": 15.85,
+      "voz": "ia"
+    },
+    {
+      "texto": "que",
+      "inicio": 15.89,
+      "fin": 16.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "comienzan",
+      "inicio": 16.07,
+      "fin": 16.57,
+      "voz": "ia"
+    },
+    {
+      "texto": "con",
+      "inicio": 16.63,
+      "fin": 16.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "virgulilla",
+      "inicio": 16.87,
+      "fin": 17.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "y",
+      "inicio": 17.61,
+      "fin": 17.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "signo",
+      "inicio": 17.738,
+      "fin": 18.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 18.037,
+      "fin": 18.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "dólar.",
+      "inicio": 18.17,
+      "fin": 18.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "Me",
+      "inicio": 18.98,
+      "fin": 19.06
+    },
+    {
+      "texto": "dio",
+      "inicio": 19.1,
+      "fin": 19.22
+    },
+    {
+      "texto": "una",
+      "inicio": 19.26,
+      "fin": 19.38
+    },
+    {
+      "texto": "versión",
+      "inicio": 19.44,
+      "fin": 19.86
+    },
+    {
+      "texto": "corregida",
+      "inicio": 19.98,
+      "fin": 20.9
+    },
+    {
+      "texto": "que",
+      "inicio": 21.14,
+      "fin": 21.86
+    },
+    {
+      "texto": "ignora",
+      "inicio": 21.94,
+      "fin": 22.34
+    },
+    {
+      "texto": "esos",
+      "inicio": 22.404,
+      "fin": 22.66
+    },
+    {
+      "texto": "archivos.",
+      "inicio": 22.731,
+      "fin": 23.38
+    }
+  ]
+}

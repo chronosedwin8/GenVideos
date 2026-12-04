@@ -1,0 +1,330 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: frases automáticas",
+  "texto": "Tercer ejemplo, con los goleadores. Escribo: concat, la celda del jugador, punto y coma, entre comillas espacio anotó espacio, punto y coma, la celda de los goles, punto y coma, entre comillas espacio goles. Resultado: Kylian Mbappé anotó diez goles. Arrastro, y Excel escribe todas las frases. Fíjate en los espacios dentro de las comillas: sin ellos, las palabras quedan pegadas a los números.",
+  "texto_tts": "Tercer ejemplo, con los goleadores. Escribo: concat, la celda del jugador, punto y coma, entre comillas espacio anotó espacio, punto y coma, la celda de los goles, punto y coma, entre comillas espacio goles. Resultado: Kylian Mbappé anotó diez goles. Arrastro, y Excel escribe todas las frases. Fíjate en los espacios dentro de las comillas: sin ellos, las palabras quedan pegadas a los números.",
+  "modelo": "eleven_v3",
+  "duracion": 37.6,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "con",
+      "inicio": 0.92,
+      "fin": 1.28
+    },
+    {
+      "texto": "los",
+      "inicio": 1.3,
+      "fin": 1.36
+    },
+    {
+      "texto": "goleadores.",
+      "inicio": 1.413,
+      "fin": 2.24
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 2.427,
+      "fin": 3.56
+    },
+    {
+      "texto": "concat,",
+      "inicio": 3.623,
+      "fin": 4.36
+    },
+    {
+      "texto": "la",
+      "inicio": 4.48,
+      "fin": 4.72
+    },
+    {
+      "texto": "celda",
+      "inicio": 4.76,
+      "fin": 5.04
+    },
+    {
+      "texto": "del",
+      "inicio": 5.06,
+      "fin": 5.12
+    },
+    {
+      "texto": "jugador,",
+      "inicio": 5.19,
+      "fin": 5.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 5.88,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.58,
+      "fin": 6.68
+    },
+    {
+      "texto": "coma,",
+      "inicio": 6.72,
+      "fin": 6.96
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.147,
+      "fin": 8.08
+    },
+    {
+      "texto": "comillas",
+      "inicio": 8.12,
+      "fin": 8.56
+    },
+    {
+      "texto": "espacio",
+      "inicio": 8.67,
+      "fin": 9.44
+    },
+    {
+      "texto": "anotó",
+      "inicio": 9.573,
+      "fin": 10.16
+    },
+    {
+      "texto": "espacio,",
+      "inicio": 10.28,
+      "fin": 11.2
+    },
+    {
+      "texto": "punto",
+      "inicio": 11.293,
+      "fin": 11.76
+    },
+    {
+      "texto": "y",
+      "inicio": 11.8,
+      "fin": 11.84
+    },
+    {
+      "texto": "coma,",
+      "inicio": 11.888,
+      "fin": 12.24
+    },
+    {
+      "texto": "la",
+      "inicio": 12.507,
+      "fin": 13.04
+    },
+    {
+      "texto": "celda",
+      "inicio": 13.12,
+      "fin": 13.44
+    },
+    {
+      "texto": "de",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "los",
+      "inicio": 13.54,
+      "fin": 13.6
+    },
+    {
+      "texto": "goles,",
+      "inicio": 13.68,
+      "fin": 14.16
+    },
+    {
+      "texto": "punto",
+      "inicio": 14.253,
+      "fin": 14.72
+    },
+    {
+      "texto": "y",
+      "inicio": 14.82,
+      "fin": 14.92
+    },
+    {
+      "texto": "coma,",
+      "inicio": 14.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.4,
+      "fin": 16.0
+    },
+    {
+      "texto": "comillas",
+      "inicio": 16.06,
+      "fin": 16.64
+    },
+    {
+      "texto": "espacio",
+      "inicio": 16.74,
+      "fin": 17.44
+    },
+    {
+      "texto": "goles.",
+      "inicio": 17.627,
+      "fin": 18.56
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 18.754,
+      "fin": 20.32
+    },
+    {
+      "texto": "Kylian",
+      "inicio": 20.693,
+      "fin": 21.68
+    },
+    {
+      "texto": "Mbappé",
+      "inicio": 21.813,
+      "fin": 22.4
+    },
+    {
+      "texto": "anotó",
+      "inicio": 22.56,
+      "fin": 23.2
+    },
+    {
+      "texto": "diez",
+      "inicio": 23.32,
+      "fin": 23.76
+    },
+    {
+      "texto": "goles.",
+      "inicio": 23.84,
+      "fin": 24.48
+    },
+    {
+      "texto": "Arrastro,",
+      "inicio": 24.76,
+      "fin": 26.16
+    },
+    {
+      "texto": "y",
+      "inicio": 26.44,
+      "fin": 26.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 26.773,
+      "fin": 27.04
+    },
+    {
+      "texto": "escribe",
+      "inicio": 27.093,
+      "fin": 27.44
+    },
+    {
+      "texto": "todas",
+      "inicio": 27.507,
+      "fin": 27.84
+    },
+    {
+      "texto": "las",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "frases.",
+      "inicio": 28.053,
+      "fin": 28.8
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 29.52,
+      "fin": 30.48
+    },
+    {
+      "texto": "en",
+      "inicio": 30.507,
+      "fin": 30.56
+    },
+    {
+      "texto": "los",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "texto": "espacios",
+      "inicio": 30.78,
+      "fin": 31.36
+    },
+    {
+      "texto": "dentro",
+      "inicio": 31.44,
+      "fin": 31.92
+    },
+    {
+      "texto": "de",
+      "inicio": 31.947,
+      "fin": 32.0
+    },
+    {
+      "texto": "las",
+      "inicio": 32.04,
+      "fin": 32.16
+    },
+    {
+      "texto": "comillas:",
+      "inicio": 32.22,
+      "fin": 32.96
+    },
+    {
+      "texto": "sin",
+      "inicio": 33.2,
+      "fin": 33.92
+    },
+    {
+      "texto": "ellos,",
+      "inicio": 34.0,
+      "fin": 34.88
+    },
+    {
+      "texto": "las",
+      "inicio": 34.92,
+      "fin": 35.04
+    },
+    {
+      "texto": "palabras",
+      "inicio": 35.093,
+      "fin": 35.52
+    },
+    {
+      "texto": "quedan",
+      "inicio": 35.552,
+      "fin": 35.84
+    },
+    {
+      "texto": "pegadas",
+      "inicio": 35.92,
+      "fin": 36.48
+    },
+    {
+      "texto": "a",
+      "inicio": 36.56,
+      "fin": 36.64
+    },
+    {
+      "texto": "los",
+      "inicio": 36.68,
+      "fin": 36.8
+    },
+    {
+      "texto": "números.",
+      "inicio": 36.89,
+      "fin": 37.6
+    }
+  ]
+}

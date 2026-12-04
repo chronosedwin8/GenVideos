@@ -1,0 +1,19 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (COM).
+Fórmula =APILARV(Ene!A2:C4;Feb!A2:C4;Mar!A2:C4) → filas de marzo: [['Té', '45717', '150'], ['Café', '45724', '270'], ['Pan', '45731', '60']]
+SUMAR.SI Café sobre lo apilado =SUMAR.SI(B1:B9;"Café";C1:C9): 500 (real: 300+200+270 = 770)
+SUMA de Monto (columna C) =SUMA(C1:C9): 1970 (real: 1.970)
+Power Query: actualización en 7.2 s
+Power Query (Table.Combine por nombre de columna) → resultado: [['Fecha', 'Producto', 'Monto'], ['1/01/2025', 'Café', '300'], ['8/01/2025', 'Té', '120'], ['15/01/2025', 'Pan', '450'], ['1/02/2025', 'Café', '200'], ['8/02/2025', 'Pan', '90'], ['15/02/2025', 'Té', '330'], ['1/03/2025', 'Té', '150'], ['8/03/2025', 'Café', '270'], ['15/03/2025', 'Pan', '60']]
+SUMAR.SI Café sobre Power Query: 770 · SUMA: 1970
+Llega abril · la fórmula APILARV sigue con 9 filas (hay que editarla a mano)
+Llega abril · Power Query antes de Actualizar: 9 filas
+Llega abril · Power Query después de Actualizar: 11 filas · SUMA: 2510
+Código M de la consulta:
+let
+    Origen = Excel.CurrentWorkbook(),
+    Meses = Table.SelectRows(Origen, each Text.StartsWith([Name], "Mes_")),
+    Combinado = Table.Combine(Meses[Content]),
+    Tipos = Table.TransformColumnTypes(Combinado, {{"Fecha", type date}, {"Producto", type text}, {"Monto", Int64.Type}})
+in
+    Tipos
+Arreglo con fórmulas: =ELEGIRCOLS(Mar!A2:C4;2;1;3) reordena marzo (prueba en una hoja: [['45717', 'Té', '150'], ['45724', 'Café', '270']])

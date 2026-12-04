@@ -1,0 +1,16 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (COM).
+Datos: 20000 ventas (Venta, Zona, Producto, Monto).
+Archivo base: 535 KB
+1a · 20000 fórmulas de acumulado =SUMA($D$2:D2) (no volátil) · escribir en una celda ajena → recálculo 6 ms
+1b · Mismo acumulado con INDIRECTO (volátil) · escribir en una celda ajena → recálculo 4438 ms (×801)
+1c · 20000 fórmulas con DESREF (volátil) · escribir en una celda ajena → recálculo 21 ms
+1d · 20000 fórmulas con HOY() (volátil) · escribir en una celda ajena → recálculo 14 ms
+2a · Relleno a las columnas A:Z completas (selección de columnas) → 544 KB (base 535 KB)
+2b · Relleno y bordes a A2:Z100001 (un bloque de celdas, no columnas) → 6950 KB
+2c · Bandas de colores pintadas a mano (copiar formato) en 40.000 filas × 26 columnas → 6950 KB
+3 · Ctrl+Fin en el archivo base → $D$20001
+   Escribo «prueba» en H1048000 y la borro → Ctrl+Fin lleva a $H$1048000 · barra de desplazamiento casi inútil
+   Si además esa celda quedó con relleno blanco → rango usado $A$1:$H$1048000
+   Arreglo: eliminar filas y columnas sobrantes (no solo borrar) y guardar → rango usado $A$1:$D$20001
+4 · 25 hojas auxiliares con un nombre cada una; se borran las hojas → nombres rotos que siguen en el libro: 25 (p. ej. Tasa_0 = =#REF!$A$1)
+   Una fórmula que usa uno de esos nombres → #¡REF!

@@ -1,0 +1,300 @@
+{
+  "num": "04",
+  "titulo": "Qué es SI",
+  "texto": "La función si hace una pregunta, y según la respuesta, devuelve una cosa u otra. Es como cuando dices: si llueve, llevo paraguas; si no, llevo gafas de sol. En Excel, la pregunta es una comparación, como si la nota es mayor o igual a sesenta. Si es verdad, Excel muestra un resultado. Si es falso, muestra otro.",
+  "texto_tts": "La función si hace una pregunta, y según la respuesta, devuelve una cosa u otra. Es como cuando dices: si llueve, llevo paraguas; si no, llevo gafas de sol. En Excel, la pregunta es una comparación, como si la nota es mayor o igual a sesenta. Si es verdad, Excel muestra un resultado. Si es falso, muestra otro.",
+  "modelo": "eleven_v3",
+  "duracion": 22.16,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.14,
+      "fin": 0.56
+    },
+    {
+      "texto": "si",
+      "inicio": 0.64,
+      "fin": 0.8
+    },
+    {
+      "texto": "hace",
+      "inicio": 0.832,
+      "fin": 0.96
+    },
+    {
+      "texto": "una",
+      "inicio": 1.0,
+      "fin": 1.12
+    },
+    {
+      "texto": "pregunta,",
+      "inicio": 1.191,
+      "fin": 2.08
+    },
+    {
+      "texto": "y",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "texto": "según",
+      "inicio": 2.213,
+      "fin": 2.48
+    },
+    {
+      "texto": "la",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "respuesta,",
+      "inicio": 2.712,
+      "fin": 3.52
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 3.582,
+      "fin": 4.08
+    },
+    {
+      "texto": "una",
+      "inicio": 4.16,
+      "fin": 4.4
+    },
+    {
+      "texto": "cosa",
+      "inicio": 4.464,
+      "fin": 4.72
+    },
+    {
+      "texto": "u",
+      "inicio": 4.8,
+      "fin": 4.88
+    },
+    {
+      "texto": "otra.",
+      "inicio": 4.944,
+      "fin": 5.28
+    },
+    {
+      "texto": "Es",
+      "inicio": 5.387,
+      "fin": 5.6
+    },
+    {
+      "texto": "como",
+      "inicio": 5.648,
+      "fin": 5.84
+    },
+    {
+      "texto": "cuando",
+      "inicio": 5.886,
+      "fin": 6.16
+    },
+    {
+      "texto": "dices:",
+      "inicio": 6.2,
+      "fin": 6.96
+    },
+    {
+      "texto": "si",
+      "inicio": 7.093,
+      "fin": 7.36
+    },
+    {
+      "texto": "llueve,",
+      "inicio": 7.413,
+      "fin": 7.84
+    },
+    {
+      "texto": "llevo",
+      "inicio": 7.88,
+      "fin": 8.08
+    },
+    {
+      "texto": "paraguas;",
+      "inicio": 8.12,
+      "fin": 8.8
+    },
+    {
+      "texto": "si",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "no,",
+      "inicio": 9.04,
+      "fin": 9.28
+    },
+    {
+      "texto": "llevo",
+      "inicio": 9.34,
+      "fin": 9.6
+    },
+    {
+      "texto": "gafas",
+      "inicio": 9.64,
+      "fin": 9.84
+    },
+    {
+      "texto": "de",
+      "inicio": 9.893,
+      "fin": 10.0
+    },
+    {
+      "texto": "sol.",
+      "inicio": 10.08,
+      "fin": 10.4
+    },
+    {
+      "texto": "En",
+      "inicio": 10.773,
+      "fin": 11.52
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 11.587,
+      "fin": 12.08
+    },
+    {
+      "texto": "la",
+      "inicio": 12.133,
+      "fin": 12.24
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 12.284,
+      "fin": 12.64
+    },
+    {
+      "texto": "es",
+      "inicio": 12.693,
+      "fin": 12.8
+    },
+    {
+      "texto": "una",
+      "inicio": 12.84,
+      "fin": 12.96
+    },
+    {
+      "texto": "comparación,",
+      "inicio": 13.017,
+      "fin": 14.08
+    },
+    {
+      "texto": "como",
+      "inicio": 14.128,
+      "fin": 14.32
+    },
+    {
+      "texto": "si",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "la",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "nota",
+      "inicio": 14.624,
+      "fin": 14.88
+    },
+    {
+      "texto": "es",
+      "inicio": 14.96,
+      "fin": 15.12
+    },
+    {
+      "texto": "mayor",
+      "inicio": 15.213,
+      "fin": 15.68
+    },
+    {
+      "texto": "o",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 15.973,
+      "fin": 16.24
+    },
+    {
+      "texto": "a",
+      "inicio": 16.32,
+      "fin": 16.4
+    },
+    {
+      "texto": "sesenta.",
+      "inicio": 16.44,
+      "fin": 17.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 17.307,
+      "fin": 17.84
+    },
+    {
+      "texto": "es",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "verdad,",
+      "inicio": 18.057,
+      "fin": 18.56
+    },
+    {
+      "texto": "Excel",
+      "inicio": 18.627,
+      "fin": 18.96
+    },
+    {
+      "texto": "muestra",
+      "inicio": 19.0,
+      "fin": 19.28
+    },
+    {
+      "texto": "un",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "resultado.",
+      "inicio": 19.432,
+      "fin": 20.081
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.213,
+      "fin": 20.48
+    },
+    {
+      "texto": "es",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "falso,",
+      "inicio": 20.64,
+      "fin": 21.44
+    },
+    {
+      "texto": "muestra",
+      "inicio": 21.48,
+      "fin": 21.76
+    },
+    {
+      "texto": "otro.",
+      "inicio": 21.84,
+      "fin": 22.16
+    }
+  ]
+}

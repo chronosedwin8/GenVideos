@@ -1,0 +1,335 @@
+{
+  "num": "08",
+  "titulo": "La solución",
+  "texto": "En el libro B, todos los meses están en una sola tabla, con una columna que dice el mes. Una sola fórmula: mil seiscientos cincuenta. Y para la segunda pregunta, la función pivotar por arma en un segundo la tabla de cada vendedor por mes: Ana, setecientos en enero, trescientos cincuenta en febrero y seiscientos en marzo. Dos fórmulas, y el jefe tiene su respuesta.",
+  "texto_tts": "En el libro B, todos los meses están en una sola tabla, con una columna que dice el mes. Una sola fórmula: mil seiscientos cincuenta. Y para la segunda pregunta, la función pivotar por arma en un segundo la tabla de cada vendedor por mes: Ana, setecientos en enero, trescientos cincuenta en febrero y seiscientos en marzo. Dos fórmulas, y el jefe tiene su respuesta.",
+  "modelo": "eleven_v3",
+  "duracion": 26.96,
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "el",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "libro",
+      "inicio": 0.293,
+      "fin": 0.56
+    },
+    {
+      "texto": "B,",
+      "inicio": 0.72,
+      "fin": 1.2
+    },
+    {
+      "texto": "todos",
+      "inicio": 1.253,
+      "fin": 1.52
+    },
+    {
+      "texto": "los",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "meses",
+      "inicio": 1.787,
+      "fin": 2.32
+    },
+    {
+      "texto": "están",
+      "inicio": 2.427,
+      "fin": 2.96
+    },
+    {
+      "texto": "en",
+      "inicio": 3.013,
+      "fin": 3.12
+    },
+    {
+      "texto": "una",
+      "inicio": 3.18,
+      "fin": 3.36
+    },
+    {
+      "texto": "sola",
+      "inicio": 3.408,
+      "fin": 3.6
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 3.68,
+      "fin": 4.64
+    },
+    {
+      "texto": "con",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "una",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "columna",
+      "inicio": 5.02,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "dice",
+      "inicio": 5.648,
+      "fin": 5.84
+    },
+    {
+      "texto": "el",
+      "inicio": 5.893,
+      "fin": 6.0
+    },
+    {
+      "texto": "mes.",
+      "inicio": 6.1,
+      "fin": 6.56
+    },
+    {
+      "texto": "Una",
+      "inicio": 6.74,
+      "fin": 7.28
+    },
+    {
+      "texto": "sola",
+      "inicio": 7.328,
+      "fin": 7.52
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 7.6,
+      "fin": 8.24
+    },
+    {
+      "texto": "mil",
+      "inicio": 8.3,
+      "fin": 8.48
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 8.56,
+      "fin": 9.28
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 9.32,
+      "fin": 10.48
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.8,
+      "fin": 11.12
+    },
+    {
+      "texto": "para",
+      "inicio": 11.168,
+      "fin": 11.36
+    },
+    {
+      "texto": "la",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "segunda",
+      "inicio": 11.5,
+      "fin": 11.92
+    },
+    {
+      "texto": "pregunta,",
+      "inicio": 11.973,
+      "fin": 12.48
+    },
+    {
+      "texto": "la",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "función",
+      "inicio": 12.62,
+      "fin": 13.04
+    },
+    {
+      "texto": "pivotar",
+      "inicio": 13.107,
+      "fin": 13.52
+    },
+    {
+      "texto": "por",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "texto": "arma",
+      "inicio": 13.92,
+      "fin": 14.24
+    },
+    {
+      "texto": "en",
+      "inicio": 14.347,
+      "fin": 14.56
+    },
+    {
+      "texto": "un",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "segundo",
+      "inicio": 14.71,
+      "fin": 15.2
+    },
+    {
+      "texto": "la",
+      "inicio": 15.307,
+      "fin": 15.52
+    },
+    {
+      "texto": "tabla",
+      "inicio": 15.587,
+      "fin": 15.92
+    },
+    {
+      "texto": "de",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "cada",
+      "inicio": 16.064,
+      "fin": 16.32
+    },
+    {
+      "texto": "vendedor",
+      "inicio": 16.36,
+      "fin": 16.8
+    },
+    {
+      "texto": "por",
+      "inicio": 16.86,
+      "fin": 17.04
+    },
+    {
+      "texto": "mes:",
+      "inicio": 17.14,
+      "fin": 18.08
+    },
+    {
+      "texto": "Ana,",
+      "inicio": 18.16,
+      "fin": 18.48
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 18.54,
+      "fin": 19.2
+    },
+    {
+      "texto": "en",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "enero,",
+      "inicio": 19.387,
+      "fin": 19.84
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 19.888,
+      "fin": 20.32
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 20.36,
+      "fin": 20.8
+    },
+    {
+      "texto": "en",
+      "inicio": 20.827,
+      "fin": 20.88
+    },
+    {
+      "texto": "febrero",
+      "inicio": 20.933,
+      "fin": 21.68
+    },
+    {
+      "texto": "y",
+      "inicio": 21.84,
+      "fin": 22.0
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 22.027,
+      "fin": 22.64
+    },
+    {
+      "texto": "en",
+      "inicio": 22.693,
+      "fin": 22.8
+    },
+    {
+      "texto": "marzo.",
+      "inicio": 22.88,
+      "fin": 23.6
+    },
+    {
+      "texto": "Dos",
+      "inicio": 23.68,
+      "fin": 23.92
+    },
+    {
+      "texto": "fórmulas,",
+      "inicio": 24.0,
+      "fin": 25.12
+    },
+    {
+      "texto": "y",
+      "inicio": 25.16,
+      "fin": 25.2
+    },
+    {
+      "texto": "el",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "jefe",
+      "inicio": 25.36,
+      "fin": 25.76
+    },
+    {
+      "texto": "tiene",
+      "inicio": 25.827,
+      "fin": 26.16
+    },
+    {
+      "texto": "su",
+      "inicio": 26.213,
+      "fin": 26.32
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 26.384,
+      "fin": 26.96
+    }
+  ]
+}

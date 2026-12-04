@@ -1,0 +1,927 @@
+1
+00:00:00,256 --> 00:00:02,800
+Imagina presentar un informe de ventas que
+
+2
+00:00:02,832 --> 00:00:05,520
+está inflado casi al doble, y que
+
+3
+00:00:05,580 --> 00:00:08,080
+nadie lo note, porque cada número, por
+
+4
+00:00:08,133 --> 00:00:10,000
+separado, se ve perfecto.
+
+5
+00:00:10,293 --> 00:00:12,480
+El culpable son los datos
+
+6
+00:00:12,537 --> 00:00:13,360
+duplicados.
+
+7
+00:00:13,640 --> 00:00:14,400
+Y lo peor:
+
+8
+00:00:14,587 --> 00:00:16,800
+la herramienta de Excel para quitar
+
+9
+00:00:16,857 --> 00:00:19,440
+duplicados no siempre los quita todos.
+
+10
+00:00:19,640 --> 00:00:21,280
+Hoy te muestro por qué.
+
+11
+00:00:21,860 --> 00:00:23,440
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:23,640 --> 00:00:25,840
+Vamos en busca del poder
+
+13
+00:00:25,920 --> 00:00:26,880
+tecnológico.
+
+14
+00:00:26,992 --> 00:00:29,360
+Esto es Excel sin filtros.
+
+15
+00:00:29,520 --> 00:00:31,440
+Quédate hasta el final, porque te voy
+
+16
+00:00:31,480 --> 00:00:33,440
+a dar el orden correcto para limpiar
+
+17
+00:00:33,497 --> 00:00:35,600
+duplicados sin que se te escape
+
+18
+00:00:35,712 --> 00:00:36,560
+ninguno.
+
+19
+00:00:36,960 --> 00:00:39,360
+Hace unos videos le di a ChatGPT
+
+20
+00:00:39,640 --> 00:00:42,000
+y a Excel un archivo de cien
+
+21
+00:00:42,060 --> 00:00:43,520
+mil quinientas ventas.
+
+22
+00:00:43,740 --> 00:00:46,720
+Tenía quinientas filas duplicadas, que
+
+23
+00:00:46,784 --> 00:00:49,560
+inflaban las ventas en casi quince mil.
+
+24
+00:00:49,820 --> 00:00:51,520
+Y es muy común:
+
+25
+00:00:51,560 --> 00:00:54,480
+los duplicados aparecen cuando unes archivos de
+
+26
+00:00:54,526 --> 00:00:57,440
+varias personas, cuando alguien pega dos
+
+27
+00:00:57,520 --> 00:01:00,080
+veces el mismo reporte, o cuando un
+
+28
+00:01:00,150 --> 00:01:02,800
+sistema exporta los mismos datos en dos
+
+29
+00:01:02,864 --> 00:01:04,000
+días distintos.
+
+30
+00:01:04,400 --> 00:01:05,360
+¿Por qué importa?
+
+31
+00:01:05,500 --> 00:01:08,240
+Porque un duplicado no solo infla una
+
+32
+00:01:08,320 --> 00:01:08,800
+suma.
+
+33
+00:01:09,120 --> 00:01:12,000
+Cuenta dos veces al mismo cliente,
+
+34
+00:01:12,080 --> 00:01:14,880
+duplica una comisión, o hace que le
+
+35
+00:01:14,940 --> 00:01:16,800
+envíes dos veces el mismo correo a
+
+36
+00:01:16,820 --> 00:01:17,600
+una persona.
+
+37
+00:01:17,960 --> 00:01:20,000
+Y como los números duplicados se ven
+
+38
+00:01:20,080 --> 00:01:22,160
+normales, nadie los busca.
+
+39
+00:01:22,560 --> 00:01:23,440
+El escenario:
+
+40
+00:01:23,560 --> 00:01:25,760
+una lista de compras de clientes que
+
+41
+00:01:25,813 --> 00:01:28,400
+se armó copiando datos de tres personas
+
+42
+00:01:28,470 --> 00:01:29,280
+distintas.
+
+43
+00:01:29,640 --> 00:01:31,920
+Cada una escribió los nombres a su
+
+44
+00:01:31,989 --> 00:01:32,480
+manera.
+
+45
+00:01:32,780 --> 00:01:35,680
+Ana Ruiz aparece normal, en
+
+46
+00:01:35,740 --> 00:01:38,640
+minúsculas, en mayúsculas, y una
+
+47
+00:01:38,700 --> 00:01:40,240
+vez con un espacio al final que
+
+48
+00:01:40,267 --> 00:01:40,800
+no se ve.
+
+49
+00:01:41,056 --> 00:01:43,840
+Luis Peña aparece dos veces
+
+50
+00:01:43,933 --> 00:01:44,401
+igual.
+
+51
+00:01:44,920 --> 00:01:46,800
+Y la gerente quiere esto:
+
+52
+00:01:47,050 --> 00:01:49,050
+¿Cuánto nos compraron en total y cuántos
+
+53
+00:01:49,094 --> 00:01:50,890
+clientes distintos tenemos?
+
+54
+00:01:51,290 --> 00:01:52,370
+Las reglas:
+
+55
+00:01:52,490 --> 00:01:54,570
+la respuesta correcta es tres
+
+56
+00:01:54,650 --> 00:01:57,130
+clientes, Ana, Luis y
+
+57
+00:01:57,210 --> 00:01:59,930
+Marta, con seiscientos en compras.
+
+58
+00:02:00,250 --> 00:02:02,490
+Y voy a probar cuatro herramientas de
+
+59
+00:02:02,557 --> 00:02:05,210
+Excel, para ver cuál llega a ese
+
+60
+00:02:05,274 --> 00:02:05,930
+resultado.
+
+61
+00:02:06,330 --> 00:02:08,410
+Prueba uno, lo que haría alguien con
+
+62
+00:02:08,490 --> 00:02:09,370
+prisa:
+
+63
+00:02:09,410 --> 00:02:10,410
+sumar la columna.
+
+64
+00:02:10,513 --> 00:02:11,450
+Resultado:
+
+65
+00:02:11,530 --> 00:02:12,250
+mil cien.
+
+66
+00:02:12,610 --> 00:02:14,490
+Casi el doble de la realidad.
+
+67
+00:02:14,810 --> 00:02:17,290
+Y en un informe, mil cien se
+
+68
+00:02:17,317 --> 00:02:19,530
+ve tan razonable como seiscientos.
+
+69
+00:02:19,850 --> 00:02:22,090
+Si ese número se usa para calcular
+
+70
+00:02:22,170 --> 00:02:24,490
+comisiones o para comparar con el mes
+
+71
+00:02:24,543 --> 00:02:27,370
+anterior, el error se multiplica en
+
+72
+00:02:27,450 --> 00:02:29,530
+cada decisión que se tome con él.
+
+73
+00:02:29,930 --> 00:02:30,570
+Prueba dos:
+
+74
+00:02:30,684 --> 00:02:33,050
+contar clientes distintos con la función
+
+75
+00:02:33,170 --> 00:02:33,770
+únicos.
+
+76
+00:02:33,861 --> 00:02:34,730
+Resultado:
+
+77
+00:02:34,844 --> 00:02:35,690
+cuatro.
+
+78
+00:02:35,863 --> 00:02:38,490
+Excel trató como iguales a ana
+
+79
+00:02:38,543 --> 00:02:41,530
+ruiz en minúsculas y en mayúsculas,
+
+80
+00:02:41,576 --> 00:02:44,090
+porque únicos no distingue mayúsculas.
+
+81
+00:02:44,234 --> 00:02:46,250
+Pero la Ana Ruiz con el espacio
+
+82
+00:02:46,277 --> 00:02:48,890
+al final la contó como otra persona.
+
+83
+00:02:49,034 --> 00:02:51,690
+Para Excel, ese espacio invisible
+
+84
+00:02:51,850 --> 00:02:53,770
+la convierte en un cliente nuevo.
+
+85
+00:02:54,170 --> 00:02:54,970
+Prueba tres:
+
+86
+00:02:55,130 --> 00:02:58,010
+contar cuántas veces aparece Ana
+
+87
+00:02:58,090 --> 00:03:00,810
+Ruiz con contar punto si.
+
+88
+00:03:00,970 --> 00:03:02,250
+Resultado:
+
+89
+00:03:02,378 --> 00:03:03,050
+tres.
+
+90
+00:03:03,330 --> 00:03:06,330
+Encuentra las versiones en minúsculas y en
+
+91
+00:03:06,410 --> 00:03:09,050
+mayúsculas, pero no la del espacio.
+
+92
+00:03:09,310 --> 00:03:12,090
+Hay cuatro compras de Ana, y la
+
+93
+00:03:12,130 --> 00:03:13,690
+fórmula ve tres.
+
+94
+00:03:14,090 --> 00:03:16,650
+Prueba cuatro, la herramienta oficial:
+
+95
+00:03:16,730 --> 00:03:18,650
+datos, quitar duplicados.
+
+96
+00:03:18,863 --> 00:03:21,450
+Excel eliminó la segunda compra de
+
+97
+00:03:21,514 --> 00:03:23,930
+Luis, y las versiones en minúsculas y
+
+98
+00:03:23,990 --> 00:03:25,050
+mayúsculas de Ana.
+
+99
+00:03:25,258 --> 00:03:28,250
+Pero quedaron cuatro filas, porque la
+
+100
+00:03:28,310 --> 00:03:30,250
+Ana Ruiz con el espacio al final
+
+101
+00:03:30,350 --> 00:03:31,130
+sobrevivió.
+
+102
+00:03:31,423 --> 00:03:33,370
+Si sumas ahora, da
+
+103
+00:03:33,430 --> 00:03:36,170
+setecientos, todavía cien de más.
+
+104
+00:03:36,570 --> 00:03:37,370
+El resultado:
+
+105
+00:03:37,461 --> 00:03:39,850
+cuatro herramientas y ninguna llegó a la
+
+106
+00:03:39,890 --> 00:03:41,370
+respuesta correcta sin ayuda.
+
+107
+00:03:41,570 --> 00:03:44,330
+Todas fueron rápidas, pero todas fallaron por
+
+108
+00:03:44,357 --> 00:03:45,530
+el mismo motivo:
+
+109
+00:03:45,583 --> 00:03:47,130
+un espacio que nadie ve.
+
+110
+00:03:47,530 --> 00:03:50,010
+Y fíjate que ninguna mostró un error.
+
+111
+00:03:50,170 --> 00:03:52,730
+Todas dieron un número que parecía razonable.
+
+112
+00:03:53,090 --> 00:03:54,730
+Esa es la parte peligrosa de los
+
+113
+00:03:54,787 --> 00:03:55,930
+duplicados:
+
+114
+00:03:55,983 --> 00:03:57,090
+no se anuncian.
+
+115
+00:03:57,160 --> 00:03:59,290
+Hay que salir a buscarlos, con una
+
+116
+00:03:59,350 --> 00:04:01,610
+sospecha y con el orden correcto.
+
+117
+00:04:02,010 --> 00:04:04,170
+La solución está en el orden.
+
+118
+00:04:04,234 --> 00:04:06,570
+Primero se limpia, después se quitan
+
+119
+00:04:06,639 --> 00:04:07,450
+duplicados.
+
+120
+00:04:07,610 --> 00:04:09,610
+En una columna auxiliar uso
+
+121
+00:04:09,670 --> 00:04:11,930
+espacios, que borra los espacios
+
+122
+00:04:11,990 --> 00:04:14,730
+sobrantes, y nombre propio, que deja la
+
+123
+00:04:14,780 --> 00:04:16,250
+primera letra en mayúscula.
+
+124
+00:04:16,463 --> 00:04:18,970
+Ahora las cuatro versiones de Ana dicen
+
+125
+00:04:19,063 --> 00:04:20,570
+exactamente lo mismo.
+
+126
+00:04:20,970 --> 00:04:23,610
+Y únicos, aplicado sobre los nombres
+
+127
+00:04:23,670 --> 00:04:25,370
+limpios, da tres.
+
+128
+00:04:25,650 --> 00:04:28,010
+Tres clientes, como debía ser.
+
+129
+00:04:28,410 --> 00:04:31,210
+Después de limpiar, pego la columna
+
+130
+00:04:31,258 --> 00:04:33,530
+como valores y ahora sí uso quitar
+
+131
+00:04:33,576 --> 00:04:34,490
+duplicados.
+
+132
+00:04:34,650 --> 00:04:37,370
+Quedan Ana, Luis y Marta.
+
+133
+00:04:37,610 --> 00:04:39,610
+Y la suma da seiscientos.
+
+134
+00:04:39,877 --> 00:04:42,410
+El mismo botón que antes falló, ahora
+
+135
+00:04:42,463 --> 00:04:44,730
+funciona, porque los datos están
+
+136
+00:04:44,790 --> 00:04:45,530
+limpios.
+
+137
+00:04:45,930 --> 00:04:47,450
+Pero cuidado con el otro extremo.
+
+138
+00:04:47,583 --> 00:04:49,850
+No todo lo repetido es un error.
+
+139
+00:04:50,223 --> 00:04:52,730
+Si Ana compró dos veces lo mismo
+
+140
+00:04:52,783 --> 00:04:55,130
+el mismo día, son dos ventas
+
+141
+00:04:55,210 --> 00:04:55,930
+reales.
+
+142
+00:04:56,110 --> 00:04:58,810
+Por eso, antes de borrar, busca un
+
+143
+00:04:58,874 --> 00:05:01,210
+dato que identifique cada registro, como el
+
+144
+00:05:01,256 --> 00:05:02,330
+número de factura.
+
+145
+00:05:02,597 --> 00:05:04,890
+Si la factura se repite, es un
+
+146
+00:05:04,947 --> 00:05:05,690
+duplicado.
+
+147
+00:05:05,930 --> 00:05:08,570
+Si la factura es distinta, es otra
+
+148
+00:05:08,637 --> 00:05:09,050
+venta.
+
+149
+00:05:09,450 --> 00:05:11,370
+Y un truco para ver los duplicados
+
+150
+00:05:11,437 --> 00:05:12,810
+antes de borrarlos.
+
+151
+00:05:12,970 --> 00:05:15,530
+En inicio, formato condicional,
+
+152
+00:05:15,690 --> 00:05:18,170
+reglas para resaltar celdas, valores
+
+153
+00:05:18,227 --> 00:05:19,130
+duplicados.
+
+154
+00:05:19,277 --> 00:05:21,450
+Excel los pinta de color y tú
+
+155
+00:05:21,530 --> 00:05:22,330
+decides.
+
+156
+00:05:22,650 --> 00:05:24,970
+O agrega una columna de control con
+
+157
+00:05:25,039 --> 00:05:27,370
+contar punto si sobre el número de
+
+158
+00:05:27,440 --> 00:05:28,570
+factura:
+
+159
+00:05:28,597 --> 00:05:30,490
+si es mayor que uno, esa factura
+
+160
+00:05:30,538 --> 00:05:31,450
+está repetida.
+
+161
+00:05:31,850 --> 00:05:34,490
+Un detalle del cuadro de quitar duplicados
+
+162
+00:05:34,610 --> 00:05:37,530
+que mucha gente pasa por alto:
+
+163
+00:05:37,583 --> 00:05:40,010
+tiene una casilla por cada columna.
+
+164
+00:05:40,117 --> 00:05:42,970
+Si las dejas todas marcadas, Excel
+
+165
+00:05:43,050 --> 00:05:45,530
+solo borra las filas idénticas en todo.
+
+166
+00:05:45,797 --> 00:05:48,330
+Si marcas solo la columna del número
+
+167
+00:05:48,357 --> 00:05:50,970
+de factura, borra las filas que repiten
+
+168
+00:05:51,050 --> 00:05:53,370
+factura, aunque cambie otro dato.
+
+169
+00:05:53,850 --> 00:05:56,490
+Elegir bien esa columna clave es la
+
+170
+00:05:56,530 --> 00:05:57,370
+mitad del trabajo.
+
+171
+00:05:57,770 --> 00:05:59,610
+Y un bonus de la función únicos.
+
+172
+00:05:59,877 --> 00:06:02,570
+Su tercer argumento, si escribes
+
+173
+00:06:02,634 --> 00:06:05,450
+verdadero, devuelve solo los valores que
+
+174
+00:06:05,490 --> 00:06:08,090
+aparecen exactamente una vez.
+
+175
+00:06:08,463 --> 00:06:11,290
+En mi lista limpia, el resultado es
+
+176
+00:06:11,370 --> 00:06:14,010
+Marta Díaz, la única clienta que
+
+177
+00:06:14,077 --> 00:06:15,850
+compró una sola vez.
+
+178
+00:06:16,170 --> 00:06:18,890
+Es perfecto para encontrar clientes nuevos,
+
+179
+00:06:19,170 --> 00:06:21,770
+o productos que se vendieron una única
+
+180
+00:06:21,870 --> 00:06:22,250
+vez.
+
+181
+00:06:22,650 --> 00:06:24,810
+Y si limpias con Power Query, ten
+
+182
+00:06:24,837 --> 00:06:26,170
+en cuenta una diferencia.
+
+183
+00:06:26,310 --> 00:06:29,050
+Allí quitar duplicados sí distingue
+
+184
+00:06:29,130 --> 00:06:30,810
+mayúsculas y minúsculas:
+
+185
+00:06:31,023 --> 00:06:33,690
+ANA RUIZ en mayúsculas y Ana Ruiz
+
+186
+00:06:33,754 --> 00:06:35,610
+quedan como dos clientes.
+
+187
+00:06:35,750 --> 00:06:38,570
+Por eso, en Power Query también conviene
+
+188
+00:06:38,770 --> 00:06:41,530
+limpiar primero, recortando espacios y
+
+189
+00:06:41,557 --> 00:06:44,090
+unificando mayúsculas, antes de quitar
+
+190
+00:06:44,147 --> 00:06:45,050
+duplicados.
+
+191
+00:06:45,450 --> 00:06:46,970
+Mi orden de limpieza siempre es el
+
+192
+00:06:47,037 --> 00:06:47,610
+mismo:
+
+193
+00:06:47,690 --> 00:06:50,170
+espacios, mayúsculas, y solo al
+
+194
+00:06:50,237 --> 00:06:52,090
+final, quitar duplicados.
+
+195
+00:06:52,277 --> 00:06:54,410
+Si lo haces al revés, te quedan
+
+196
+00:06:54,456 --> 00:06:55,930
+duplicados escondidos.
+
+197
+00:06:56,330 --> 00:06:57,570
+El veredicto:
+
+198
+00:06:57,717 --> 00:06:59,690
+quitar duplicados es una gran
+
+199
+00:06:59,741 --> 00:07:01,770
+herramienta, pero no es mágica.
+
+200
+00:07:02,037 --> 00:07:03,690
+Lo que sigue valiendo:
+
+201
+00:07:03,890 --> 00:07:06,650
+limpiar primero con espacios y nombre propio,
+
+202
+00:07:06,970 --> 00:07:09,930
+y tener un identificador único para
+
+203
+00:07:09,978 --> 00:07:10,890
+cada registro.
+
+204
+00:07:11,237 --> 00:07:14,170
+Lo que deberías dejar de hacer:
+
+205
+00:07:14,218 --> 00:07:17,130
+presionar quitar duplicados sobre datos sucios y
+
+206
+00:07:17,194 --> 00:07:19,210
+confiar en que ya está todo bien.
+
+207
+00:07:19,610 --> 00:07:20,570
+Te dejo un reto.
+
+208
+00:07:20,757 --> 00:07:22,490
+En cualquier lista de clientes que
+
+209
+00:07:22,554 --> 00:07:25,370
+tengas, calcula filas de únicos
+
+210
+00:07:25,470 --> 00:07:28,010
+con la columna tal cual, y después
+
+211
+00:07:28,050 --> 00:07:28,970
+con espacios.
+
+212
+00:07:29,290 --> 00:07:32,090
+Si los dos números son distintos,
+
+213
+00:07:32,124 --> 00:07:33,850
+tienes duplicados escondidos.
+
+214
+00:07:34,250 --> 00:07:35,770
+Haz la prueba y cuéntame en los
+
+215
+00:07:35,830 --> 00:07:36,730
+comentarios:
+
+216
+00:07:36,930 --> 00:07:38,810
+¿cuántos duplicados escondidos
+
+217
+00:07:38,880 --> 00:07:40,010
+encontraste?
+
+218
+00:07:40,410 --> 00:07:42,250
+En el canal tienes videos de limpieza
+
+219
+00:07:42,303 --> 00:07:44,890
+de datos, de Power Query y de
+
+220
+00:07:44,943 --> 00:07:47,690
+la función únicos que explican estos temas
+
+221
+00:07:47,730 --> 00:07:50,250
+con mayor profundidad, con pantallas
+
+222
+00:07:50,357 --> 00:07:51,370
+reales de Excel.
+
+223
+00:07:51,730 --> 00:07:53,930
+Y pásate por la tienda, en edwin
+
+224
+00:07:53,970 --> 00:07:56,890
+ortiz punto net, donde encontrarás muchas
+
+225
+00:07:56,950 --> 00:07:58,810
+soluciones hechas con Excel.
+
+226
+00:07:59,210 --> 00:08:01,530
+En el próximo video le pido a
+
+227
+00:08:01,594 --> 00:08:04,490
+ChatGPT un programa de Python,
+
+228
+00:08:04,543 --> 00:08:07,210
+lo ejecuto con datos reales, y te
+
+229
+00:08:07,250 --> 00:08:08,810
+muestro lo que encontré.
+
+230
+00:08:08,930 --> 00:08:11,130
+Suscríbete para no perdértelo.
+
+231
+00:08:11,170 --> 00:08:12,330
+Y recuerda:
+
+232
+00:08:12,383 --> 00:08:15,130
+vamos en busca del poder tecnológico.

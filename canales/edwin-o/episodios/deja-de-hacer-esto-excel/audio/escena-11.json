@@ -1,0 +1,515 @@
+{
+  "num": "11",
+  "titulo": "Por qué se equivocó",
+  "texto": "¿Por qué? Porque relleno rápido dedujo una regla: quitar la última palabra. Con nombres de un solo apellido funciona. Pero en Latinoamérica es común tener dos apellidos, y ahí la regla falla. Excel no sabe qué es un nombre y qué es un apellido. Solo ve patrones de texto. Y no te avisa cuando duda. Es exactamente lo mismo que vimos con la inteligencia artificial en otros videos de esta serie: herramientas muy rápidas, que dan resultados con mucha seguridad, y que necesitan a alguien que conozca los datos para revisarlos. La diferencia es que aquí la revisión toma diez segundos.",
+  "texto_tts": "¿Por qué? Porque relleno rápido dedujo una regla: quitar la última palabra. Con nombres de un solo apellido funciona. Pero en Latinoamérica es común tener dos apellidos, y ahí la regla falla. Excel no sabe qué es un nombre y qué es un apellido. Solo ve patrones de texto. Y no te avisa cuando duda. Es exactamente lo mismo que vimos con la inteligencia artificial en otros videos de esta serie: herramientas muy rápidas, que dan resultados con mucha seguridad, y que necesitan a alguien que conozca los datos para revisarlos. La diferencia es que aquí la revisión toma diez segundos.",
+  "modelo": "eleven_v3",
+  "duracion": 42.24,
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "qué?",
+      "inicio": 0.2,
+      "fin": 0.4
+    },
+    {
+      "texto": "Porque",
+      "inicio": 0.44,
+      "fin": 0.72
+    },
+    {
+      "texto": "relleno",
+      "inicio": 0.827,
+      "fin": 1.28
+    },
+    {
+      "texto": "rápido",
+      "inicio": 1.383,
+      "fin": 2.0
+    },
+    {
+      "texto": "dedujo",
+      "inicio": 2.1,
+      "fin": 2.56
+    },
+    {
+      "texto": "una",
+      "inicio": 2.62,
+      "fin": 2.8
+    },
+    {
+      "texto": "regla:",
+      "inicio": 2.86,
+      "fin": 3.36
+    },
+    {
+      "texto": "quitar",
+      "inicio": 3.6,
+      "fin": 4.4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.507,
+      "fin": 4.72
+    },
+    {
+      "texto": "última",
+      "inicio": 4.777,
+      "fin": 5.12
+    },
+    {
+      "texto": "palabra.",
+      "inicio": 5.19,
+      "fin": 5.76
+    },
+    {
+      "texto": "Con",
+      "inicio": 5.96,
+      "fin": 6.56
+    },
+    {
+      "texto": "nombres",
+      "inicio": 6.61,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "un",
+      "inicio": 7.093,
+      "fin": 7.2
+    },
+    {
+      "texto": "solo",
+      "inicio": 7.248,
+      "fin": 7.44
+    },
+    {
+      "texto": "apellido",
+      "inicio": 7.502,
+      "fin": 8.0
+    },
+    {
+      "texto": "funciona.",
+      "inicio": 8.08,
+      "fin": 8.8
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.992,
+      "fin": 9.76
+    },
+    {
+      "texto": "en",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "Latinoamérica",
+      "inicio": 9.886,
+      "fin": 10.48
+    },
+    {
+      "texto": "es",
+      "inicio": 10.507,
+      "fin": 10.56
+    },
+    {
+      "texto": "común",
+      "inicio": 10.62,
+      "fin": 10.88
+    },
+    {
+      "texto": "tener",
+      "inicio": 10.947,
+      "fin": 11.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.38,
+      "fin": 11.68
+    },
+    {
+      "texto": "apellidos,",
+      "inicio": 11.76,
+      "fin": 12.96
+    },
+    {
+      "texto": "y",
+      "inicio": 13.0,
+      "fin": 13.04
+    },
+    {
+      "texto": "ahí",
+      "inicio": 13.093,
+      "fin": 13.28
+    },
+    {
+      "texto": "la",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "regla",
+      "inicio": 13.42,
+      "fin": 13.68
+    },
+    {
+      "texto": "falla.",
+      "inicio": 13.76,
+      "fin": 14.24
+    },
+    {
+      "texto": "Excel",
+      "inicio": 14.4,
+      "fin": 15.2
+    },
+    {
+      "texto": "no",
+      "inicio": 15.227,
+      "fin": 15.28
+    },
+    {
+      "texto": "sabe",
+      "inicio": 15.36,
+      "fin": 15.68
+    },
+    {
+      "texto": "qué",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "es",
+      "inicio": 15.893,
+      "fin": 16.0
+    },
+    {
+      "texto": "un",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "nombre",
+      "inicio": 16.229,
+      "fin": 16.64
+    },
+    {
+      "texto": "y",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "qué",
+      "inicio": 16.92,
+      "fin": 17.04
+    },
+    {
+      "texto": "es",
+      "inicio": 17.093,
+      "fin": 17.2
+    },
+    {
+      "texto": "un",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "apellido.",
+      "inicio": 17.351,
+      "fin": 18.0
+    },
+    {
+      "texto": "Solo",
+      "inicio": 18.176,
+      "fin": 18.88
+    },
+    {
+      "texto": "ve",
+      "inicio": 18.96,
+      "fin": 19.12
+    },
+    {
+      "texto": "patrones",
+      "inicio": 19.22,
+      "fin": 19.76
+    },
+    {
+      "texto": "de",
+      "inicio": 19.813,
+      "fin": 19.92
+    },
+    {
+      "texto": "texto.",
+      "inicio": 20.013,
+      "fin": 20.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.14,
+      "fin": 21.36
+    },
+    {
+      "texto": "no",
+      "inicio": 21.413,
+      "fin": 21.52
+    },
+    {
+      "texto": "te",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "avisa",
+      "inicio": 21.653,
+      "fin": 22.0
+    },
+    {
+      "texto": "cuando",
+      "inicio": 22.046,
+      "fin": 22.32
+    },
+    {
+      "texto": "duda.",
+      "inicio": 22.36,
+      "fin": 22.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 23.067,
+      "fin": 23.6
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 23.667,
+      "fin": 24.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.373,
+      "fin": 24.48
+    },
+    {
+      "texto": "mismo",
+      "inicio": 24.547,
+      "fin": 24.88
+    },
+    {
+      "texto": "que",
+      "inicio": 24.96,
+      "fin": 25.2
+    },
+    {
+      "texto": "vimos",
+      "inicio": 25.24,
+      "fin": 25.52
+    },
+    {
+      "texto": "con",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "la",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 25.81,
+      "fin": 26.32
+    },
+    {
+      "texto": "artificial",
+      "inicio": 26.378,
+      "fin": 26.96
+    },
+    {
+      "texto": "en",
+      "inicio": 27.067,
+      "fin": 27.28
+    },
+    {
+      "texto": "otros",
+      "inicio": 27.333,
+      "fin": 27.6
+    },
+    {
+      "texto": "videos",
+      "inicio": 27.646,
+      "fin": 27.92
+    },
+    {
+      "texto": "de",
+      "inicio": 27.947,
+      "fin": 28.0
+    },
+    {
+      "texto": "esta",
+      "inicio": 28.048,
+      "fin": 28.24
+    },
+    {
+      "texto": "serie:",
+      "inicio": 28.293,
+      "fin": 29.44
+    },
+    {
+      "texto": "herramientas",
+      "inicio": 29.484,
+      "fin": 30.0
+    },
+    {
+      "texto": "muy",
+      "inicio": 30.06,
+      "fin": 30.24
+    },
+    {
+      "texto": "rápidas,",
+      "inicio": 30.32,
+      "fin": 31.28
+    },
+    {
+      "texto": "que",
+      "inicio": 31.3,
+      "fin": 31.36
+    },
+    {
+      "texto": "dan",
+      "inicio": 31.4,
+      "fin": 31.52
+    },
+    {
+      "texto": "resultados",
+      "inicio": 31.578,
+      "fin": 32.16
+    },
+    {
+      "texto": "con",
+      "inicio": 32.22,
+      "fin": 32.4
+    },
+    {
+      "texto": "mucha",
+      "inicio": 32.464,
+      "fin": 33.04
+    },
+    {
+      "texto": "seguridad,",
+      "inicio": 33.072,
+      "fin": 33.84
+    },
+    {
+      "texto": "y",
+      "inicio": 33.88,
+      "fin": 33.92
+    },
+    {
+      "texto": "que",
+      "inicio": 33.96,
+      "fin": 34.08
+    },
+    {
+      "texto": "necesitan",
+      "inicio": 34.133,
+      "fin": 34.64
+    },
+    {
+      "texto": "a",
+      "inicio": 34.68,
+      "fin": 34.72
+    },
+    {
+      "texto": "alguien",
+      "inicio": 34.78,
+      "fin": 35.2
+    },
+    {
+      "texto": "que",
+      "inicio": 35.26,
+      "fin": 35.44
+    },
+    {
+      "texto": "conozca",
+      "inicio": 35.5,
+      "fin": 35.92
+    },
+    {
+      "texto": "los",
+      "inicio": 35.94,
+      "fin": 36.0
+    },
+    {
+      "texto": "datos",
+      "inicio": 36.08,
+      "fin": 36.48
+    },
+    {
+      "texto": "para",
+      "inicio": 36.544,
+      "fin": 36.8
+    },
+    {
+      "texto": "revisarlos.",
+      "inicio": 36.867,
+      "fin": 37.76
+    },
+    {
+      "texto": "La",
+      "inicio": 38.053,
+      "fin": 38.64
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 38.691,
+      "fin": 39.2
+    },
+    {
+      "texto": "es",
+      "inicio": 39.227,
+      "fin": 39.28
+    },
+    {
+      "texto": "que",
+      "inicio": 39.3,
+      "fin": 39.36
+    },
+    {
+      "texto": "aquí",
+      "inicio": 39.424,
+      "fin": 39.68
+    },
+    {
+      "texto": "la",
+      "inicio": 39.76,
+      "fin": 39.92
+    },
+    {
+      "texto": "revisión",
+      "inicio": 39.987,
+      "fin": 40.48
+    },
+    {
+      "texto": "toma",
+      "inicio": 40.56,
+      "fin": 40.88
+    },
+    {
+      "texto": "diez",
+      "inicio": 40.98,
+      "fin": 41.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 41.724,
+      "fin": 42.24
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: comodines",
+  "texto": "Cuarto ejemplo. Tengo una lista de productos y quiero saber cuántos son de café, sin importar el tipo. Uso el asterisco, que significa cualquier texto. Café asterisco cuenta todo lo que empieza por café: tres. Y si pongo un asterisco antes y otro después, cuenta todo lo que contiene la palabra café en cualquier parte. Hay otro comodín, el signo de interrogación, que reemplaza un solo carácter.",
+  "texto_tts": "Cuarto ejemplo. Tengo una lista de productos y quiero saber cuántos son de café, sin importar el tipo. Uso el asterisco, que significa cualquier texto. Café asterisco cuenta todo lo que empieza por café: tres. Y si pongo un asterisco antes y otro después, cuenta todo lo que contiene la palabra café en cualquier parte. Hay otro comodín, el signo de interrogación, que reemplaza un solo carácter.",
+  "modelo": "eleven_v3",
+  "duracion": 30.4,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.51,
+      "fin": 0.8
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 0.92,
+      "fin": 1.2
+    },
+    {
+      "texto": "una",
+      "inicio": 1.24,
+      "fin": 1.36
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.4,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "productos",
+      "inicio": 1.76,
+      "fin": 2.48
+    },
+    {
+      "texto": "y",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "quiero",
+      "inicio": 2.754,
+      "fin": 2.96
+    },
+    {
+      "texto": "saber",
+      "inicio": 3.027,
+      "fin": 3.36
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 3.44,
+      "fin": 3.84
+    },
+    {
+      "texto": "son",
+      "inicio": 3.88,
+      "fin": 4.0
+    },
+    {
+      "texto": "de",
+      "inicio": 4.053,
+      "fin": 4.16
+    },
+    {
+      "texto": "café,",
+      "inicio": 4.24,
+      "fin": 4.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 4.78,
+      "fin": 4.96
+    },
+    {
+      "texto": "importar",
+      "inicio": 5.006,
+      "fin": 5.44
+    },
+    {
+      "texto": "el",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "tipo.",
+      "inicio": 5.6,
+      "fin": 6.0
+    },
+    {
+      "texto": "Uso",
+      "inicio": 6.44,
+      "fin": 7.04
+    },
+    {
+      "texto": "el",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "asterisco,",
+      "inicio": 7.16,
+      "fin": 7.92
+    },
+    {
+      "texto": "que",
+      "inicio": 7.94,
+      "fin": 8.0
+    },
+    {
+      "texto": "significa",
+      "inicio": 8.072,
+      "fin": 8.72
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 8.784,
+      "fin": 9.36
+    },
+    {
+      "texto": "texto.",
+      "inicio": 9.453,
+      "fin": 10.0
+    },
+    {
+      "texto": "Café",
+      "inicio": 10.288,
+      "fin": 11.44
+    },
+    {
+      "texto": "asterisco",
+      "inicio": 11.52,
+      "fin": 12.32
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 12.446,
+      "fin": 13.2
+    },
+    {
+      "texto": "todo",
+      "inicio": 13.264,
+      "fin": 13.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "que",
+      "inicio": 13.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "empieza",
+      "inicio": 13.8,
+      "fin": 14.08
+    },
+    {
+      "texto": "por",
+      "inicio": 14.14,
+      "fin": 14.32
+    },
+    {
+      "texto": "café:",
+      "inicio": 14.4,
+      "fin": 15.28
+    },
+    {
+      "texto": "tres.",
+      "inicio": 15.36,
+      "fin": 15.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.2,
+      "fin": 16.56
+    },
+    {
+      "texto": "si",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "pongo",
+      "inicio": 16.72,
+      "fin": 16.96
+    },
+    {
+      "texto": "un",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "asterisco",
+      "inicio": 17.093,
+      "fin": 17.68
+    },
+    {
+      "texto": "antes",
+      "inicio": 17.773,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.36,
+      "fin": 18.48
+    },
+    {
+      "texto": "otro",
+      "inicio": 18.544,
+      "fin": 18.8
+    },
+    {
+      "texto": "después,",
+      "inicio": 18.86,
+      "fin": 19.92
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 19.977,
+      "fin": 20.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 20.368,
+      "fin": 20.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.613,
+      "fin": 20.72
+    },
+    {
+      "texto": "que",
+      "inicio": 20.74,
+      "fin": 20.8
+    },
+    {
+      "texto": "contiene",
+      "inicio": 20.862,
+      "fin": 21.36
+    },
+    {
+      "texto": "la",
+      "inicio": 21.387,
+      "fin": 21.44
+    },
+    {
+      "texto": "palabra",
+      "inicio": 21.49,
+      "fin": 21.84
+    },
+    {
+      "texto": "café",
+      "inicio": 21.952,
+      "fin": 22.4
+    },
+    {
+      "texto": "en",
+      "inicio": 22.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 22.68,
+      "fin": 23.04
+    },
+    {
+      "texto": "parte.",
+      "inicio": 23.133,
+      "fin": 23.68
+    },
+    {
+      "texto": "Hay",
+      "inicio": 24.04,
+      "fin": 25.12
+    },
+    {
+      "texto": "otro",
+      "inicio": 25.152,
+      "fin": 25.28
+    },
+    {
+      "texto": "comodín,",
+      "inicio": 25.34,
+      "fin": 26.32
+    },
+    {
+      "texto": "el",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "signo",
+      "inicio": 26.464,
+      "fin": 26.8
+    },
+    {
+      "texto": "de",
+      "inicio": 26.867,
+      "fin": 27.0
+    },
+    {
+      "texto": "interrogación,",
+      "inicio": 27.022,
+      "fin": 27.68
+    },
+    {
+      "texto": "que",
+      "inicio": 27.84,
+      "fin": 28.32
+    },
+    {
+      "texto": "reemplaza",
+      "inicio": 28.373,
+      "fin": 29.04
+    },
+    {
+      "texto": "un",
+      "inicio": 29.173,
+      "fin": 29.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 29.504,
+      "fin": 29.76
+    },
+    {
+      "texto": "carácter.",
+      "inicio": 29.8,
+      "fin": 30.4
+    }
+  ]
+}

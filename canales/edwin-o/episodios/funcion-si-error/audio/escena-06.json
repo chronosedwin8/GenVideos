@@ -1,0 +1,365 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: la división entre cero",
+  "texto": "Primer ejemplo. Tengo tres tiendas con sus ventas y su número de clientes, y quiero la venta por cliente. Divido ventas entre clientes. El centro da cuarenta, y el sur, cincuenta. Pero la tienda norte no tuvo clientes registrados, y dividir entre cero da error. Envuelvo la división: igual, si punto error, B cuatro entre C cuatro, punto y coma, cero. Ahora la tienda norte muestra cero en lugar del error.",
+  "texto_tts": "Primer ejemplo. Tengo tres tiendas con sus ventas y su número de clientes, y quiero la venta por cliente. Divido ventas entre clientes. El centro da cuarenta, y el sur, cincuenta. Pero la tienda norte no tuvo clientes registrados, y dividir entre cero da error. Envuelvo la división: igual, si punto error, B cuatro entre C cuatro, punto y coma, cero. Ahora la tienda norte muestra cero en lugar del error.",
+  "modelo": "eleven_v3",
+  "duracion": 36.16,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.31,
+      "fin": 0.96
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.984,
+      "fin": 2.24
+    },
+    {
+      "texto": "tiendas",
+      "inicio": 2.293,
+      "fin": 2.88
+    },
+    {
+      "texto": "con",
+      "inicio": 3.0,
+      "fin": 3.36
+    },
+    {
+      "texto": "sus",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "ventas",
+      "inicio": 3.6,
+      "fin": 4.08
+    },
+    {
+      "texto": "y",
+      "inicio": 4.16,
+      "fin": 4.24
+    },
+    {
+      "texto": "su",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "número",
+      "inicio": 4.446,
+      "fin": 4.72
+    },
+    {
+      "texto": "de",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "clientes,",
+      "inicio": 4.88,
+      "fin": 6.32
+    },
+    {
+      "texto": "y",
+      "inicio": 6.4,
+      "fin": 6.48
+    },
+    {
+      "texto": "quiero",
+      "inicio": 6.526,
+      "fin": 6.8
+    },
+    {
+      "texto": "la",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "venta",
+      "inicio": 7.027,
+      "fin": 7.36
+    },
+    {
+      "texto": "por",
+      "inicio": 7.44,
+      "fin": 7.68
+    },
+    {
+      "texto": "cliente.",
+      "inicio": 7.76,
+      "fin": 8.48
+    },
+    {
+      "texto": "Divido",
+      "inicio": 8.62,
+      "fin": 9.28
+    },
+    {
+      "texto": "ventas",
+      "inicio": 9.383,
+      "fin": 10.0
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.04,
+      "fin": 10.24
+    },
+    {
+      "texto": "clientes.",
+      "inicio": 10.32,
+      "fin": 11.28
+    },
+    {
+      "texto": "El",
+      "inicio": 11.493,
+      "fin": 11.92
+    },
+    {
+      "texto": "centro",
+      "inicio": 11.989,
+      "fin": 12.4
+    },
+    {
+      "texto": "da",
+      "inicio": 12.453,
+      "fin": 12.56
+    },
+    {
+      "texto": "cuarenta,",
+      "inicio": 12.613,
+      "fin": 13.36
+    },
+    {
+      "texto": "y",
+      "inicio": 13.56,
+      "fin": 13.76
+    },
+    {
+      "texto": "el",
+      "inicio": 13.813,
+      "fin": 13.92
+    },
+    {
+      "texto": "sur,",
+      "inicio": 13.98,
+      "fin": 14.24
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 14.28,
+      "fin": 15.2
+    },
+    {
+      "texto": "Pero",
+      "inicio": 15.424,
+      "fin": 16.32
+    },
+    {
+      "texto": "la",
+      "inicio": 16.347,
+      "fin": 16.4
+    },
+    {
+      "texto": "tienda",
+      "inicio": 16.453,
+      "fin": 16.8
+    },
+    {
+      "texto": "norte",
+      "inicio": 16.84,
+      "fin": 17.28
+    },
+    {
+      "texto": "no",
+      "inicio": 17.387,
+      "fin": 17.6
+    },
+    {
+      "texto": "tuvo",
+      "inicio": 17.68,
+      "fin": 17.92
+    },
+    {
+      "texto": "clientes",
+      "inicio": 17.982,
+      "fin": 18.48
+    },
+    {
+      "texto": "registrados,",
+      "inicio": 18.53,
+      "fin": 19.68
+    },
+    {
+      "texto": "y",
+      "inicio": 19.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "dividir",
+      "inicio": 19.827,
+      "fin": 20.24
+    },
+    {
+      "texto": "entre",
+      "inicio": 20.293,
+      "fin": 20.56
+    },
+    {
+      "texto": "cero",
+      "inicio": 20.64,
+      "fin": 20.96
+    },
+    {
+      "texto": "da",
+      "inicio": 21.067,
+      "fin": 21.28
+    },
+    {
+      "texto": "error.",
+      "inicio": 21.36,
+      "fin": 22.08
+    },
+    {
+      "texto": "Envuelvo",
+      "inicio": 22.34,
+      "fin": 23.36
+    },
+    {
+      "texto": "la",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "división:",
+      "inicio": 23.507,
+      "fin": 24.16
+    },
+    {
+      "texto": "igual,",
+      "inicio": 24.307,
+      "fin": 25.44
+    },
+    {
+      "texto": "si",
+      "inicio": 25.547,
+      "fin": 25.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 25.827,
+      "fin": 26.16
+    },
+    {
+      "texto": "error,",
+      "inicio": 26.227,
+      "fin": 26.88
+    },
+    {
+      "texto": "B",
+      "inicio": 27.24,
+      "fin": 27.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 27.669,
+      "fin": 28.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 28.16,
+      "fin": 28.56
+    },
+    {
+      "texto": "C",
+      "inicio": 28.72,
+      "fin": 28.88
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 28.937,
+      "fin": 29.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 29.813,
+      "fin": 30.08
+    },
+    {
+      "texto": "y",
+      "inicio": 30.12,
+      "fin": 30.16
+    },
+    {
+      "texto": "coma,",
+      "inicio": 30.224,
+      "fin": 30.88
+    },
+    {
+      "texto": "cero.",
+      "inicio": 30.92,
+      "fin": 31.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 31.893,
+      "fin": 32.8
+    },
+    {
+      "texto": "la",
+      "inicio": 32.827,
+      "fin": 32.88
+    },
+    {
+      "texto": "tienda",
+      "inicio": 32.933,
+      "fin": 33.28
+    },
+    {
+      "texto": "norte",
+      "inicio": 33.32,
+      "fin": 33.68
+    },
+    {
+      "texto": "muestra",
+      "inicio": 33.73,
+      "fin": 34.08
+    },
+    {
+      "texto": "cero",
+      "inicio": 34.2,
+      "fin": 34.56
+    },
+    {
+      "texto": "en",
+      "inicio": 34.693,
+      "fin": 34.96
+    },
+    {
+      "texto": "lugar",
+      "inicio": 35.013,
+      "fin": 35.28
+    },
+    {
+      "texto": "del",
+      "inicio": 35.32,
+      "fin": 35.44
+    },
+    {
+      "texto": "error.",
+      "inicio": 35.507,
+      "fin": 36.16
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Pintas de amarillo las facturas pagadas? Excel no puede sumarlas.",
+  "texto_tts": "[curious] ¿Pintas de amarillo las facturas pagadas? Excel no puede sumarlas.",
+  "modelo": "eleven_v3",
+  "duracion": 4.64,
+  "palabras": [
+    {
+      "texto": "¿Pintas",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "de",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "amarillo",
+      "inicio": 0.613,
+      "fin": 1.04
+    },
+    {
+      "texto": "las",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "facturas",
+      "inicio": 1.264,
+      "fin": 1.76
+    },
+    {
+      "texto": "pagadas?",
+      "inicio": 1.82,
+      "fin": 2.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "no",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "puede",
+      "inicio": 3.28,
+      "fin": 3.68
+    },
+    {
+      "texto": "sumarlas.",
+      "inicio": 3.74,
+      "fin": 4.64
+    }
+  ]
+}

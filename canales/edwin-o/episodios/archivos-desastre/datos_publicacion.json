@@ -1,0 +1,99 @@
+{
+ "titulo": "¿Por qué tus archivos de Excel terminan siendo un desastre? Lo medí",
+ "titulos_alternativos": [
+  "Esta fórmula hizo mi Excel 800 veces más lento",
+  "Por qué tu Excel pesa tanto: 4 hábitos medidos"
+ ],
+ "intro": "Apliqué cuatro hábitos comunes a un archivo limpio de 20.000 ventas y medí el resultado. Una columna con INDIRECTO hizo que escribir en cualquier celda tardara 4,4 segundos (6 milésimas sin ella). Un bloque de celdas vacías con formato hizo el archivo 13 veces más pesado. Una celda olvidada llevó Ctrl+Fin a la fila 1.048.000, y 25 nombres quedaron rotos. Te muestro cómo limpiarlo, incluido el botón Control de rendimiento.",
+ "aprenderas": [
+  "Funciones volátiles: INDIRECTO, DESREF, HOY",
+  "Formato por columnas vs por bloques",
+  "Cómo arreglar el rango usado (Ctrl+Fin)",
+  "Nombres con errores en el Administrador de nombres",
+  "Revisar › Control de rendimiento"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Hábito 1: las funciones volátiles",
+  "08": "Por qué pasa",
+  "09": "Hábito 2: formato por todas partes",
+  "10": "La diferencia",
+  "11": "Hábito 3: la celda olvidada",
+  "12": "El arreglo",
+  "13": "Hábito 4: los nombres rotos",
+  "14": "Resultado",
+  "15": "El botón para limpiar",
+  "16": "Limpiar nombres y volátiles",
+  "17": "Prevenir es más fácil",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Raymond Panko (Universidad de Hawái): recopilación de auditorías de hojas de cálculo 1995–2007",
+  "Microsoft: «Check Performance» (Control de rendimiento) en Excel para Windows (2024)",
+  "Mediciones propias en Excel para Microsoft 365 en español (28 nov 2026)"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#TrucosDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "excel lento",
+  "archivo de excel pesado",
+  "funciones volatiles excel",
+  "reducir tamaño archivo excel",
+  "control de rendimiento excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-05-18 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Esta fórmula hizo mi Excel 800 veces más lento #shorts",
+   "descripcion": "INDIRECTO se recalcula con cualquier cambio. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel lento",
+    "archivo de excel pesado",
+    "funciones volatiles excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-19 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tu archivo pesa 13 veces más por un formato #shorts",
+   "descripcion": "Formato en bloques vacíos vs. columnas completas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel lento",
+    "archivo de excel pesado",
+    "funciones volatiles excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-22 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

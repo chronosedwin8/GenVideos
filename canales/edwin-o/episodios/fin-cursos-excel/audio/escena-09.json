@@ -1,0 +1,406 @@
+{
+  "num": "09",
+  "titulo": "Lo que falló",
+  "texto": "Y lo que falló. Esto fue lo que respondió: Relleno rápido: control E. Seleccionar solo celdas visibles: alt punto y coma. Insertar la fecha de hoy: control punto y coma. Los tres son los atajos de Excel en inglés. En Excel en español, control E selecciona todo. Y con teclado latinoamericano, alt punto y coma y control punto y coma no hacen nada. Los que funcionan son control shift E, alt coma y control coma.",
+  "texto_tts": "Y lo que falló. Esto fue lo que respondió: {ia}Relleno rápido: control E. Seleccionar solo celdas visibles: alt punto y coma. Insertar la fecha de hoy: control punto y coma.{/ia} Los tres son los atajos de Excel en inglés. En Excel en español, control E selecciona todo. Y con teclado latinoamericano, alt punto y coma y control punto y coma no hacen nada. Los que funcionan son control shift E, alt coma y control coma.",
+  "modelo": "eleven_v3",
+  "duracion": 31.14,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.107,
+      "fin": 0.16
+    },
+    {
+      "texto": "que",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "falló.",
+      "inicio": 0.368,
+      "fin": 0.88
+    },
+    {
+      "texto": "Esto",
+      "inicio": 1.104,
+      "fin": 2.0
+    },
+    {
+      "texto": "fue",
+      "inicio": 2.06,
+      "fin": 2.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "que",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "respondió:",
+      "inicio": 2.54,
+      "fin": 3.28
+    },
+    {
+      "texto": "Relleno",
+      "inicio": 3.53,
+      "fin": 3.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "rápido:",
+      "inicio": 3.999,
+      "fin": 4.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "control",
+      "inicio": 4.78,
+      "fin": 5.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "E.",
+      "inicio": 5.25,
+      "fin": 5.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "Seleccionar",
+      "inicio": 5.69,
+      "fin": 6.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "solo",
+      "inicio": 6.714,
+      "fin": 6.97,
+      "voz": "ia"
+    },
+    {
+      "texto": "celdas",
+      "inicio": 7.01,
+      "fin": 7.29,
+      "voz": "ia"
+    },
+    {
+      "texto": "visibles:",
+      "inicio": 7.35,
+      "fin": 8.21,
+      "voz": "ia"
+    },
+    {
+      "texto": "alt",
+      "inicio": 8.28,
+      "fin": 8.49,
+      "voz": "ia"
+    },
+    {
+      "texto": "punto",
+      "inicio": 8.543,
+      "fin": 8.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "y",
+      "inicio": 8.85,
+      "fin": 8.89,
+      "voz": "ia"
+    },
+    {
+      "texto": "coma.",
+      "inicio": 8.954,
+      "fin": 9.29,
+      "voz": "ia"
+    },
+    {
+      "texto": "Insertar",
+      "inicio": 9.404,
+      "fin": 10.17,
+      "voz": "ia"
+    },
+    {
+      "texto": "la",
+      "inicio": 10.223,
+      "fin": 10.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "fecha",
+      "inicio": 10.383,
+      "fin": 10.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 10.703,
+      "fin": 10.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "hoy:",
+      "inicio": 10.87,
+      "fin": 11.37,
+      "voz": "ia"
+    },
+    {
+      "texto": "control",
+      "inicio": 11.41,
+      "fin": 11.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "punto",
+      "inicio": 11.73,
+      "fin": 11.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "y",
+      "inicio": 11.97,
+      "fin": 12.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "coma.",
+      "inicio": 12.09,
+      "fin": 12.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "Los",
+      "inicio": 12.9,
+      "fin": 12.98
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.044,
+      "fin": 13.3
+    },
+    {
+      "texto": "son",
+      "inicio": 13.34,
+      "fin": 13.46
+    },
+    {
+      "texto": "los",
+      "inicio": 13.5,
+      "fin": 13.62
+    },
+    {
+      "texto": "atajos",
+      "inicio": 13.673,
+      "fin": 14.02
+    },
+    {
+      "texto": "de",
+      "inicio": 14.047,
+      "fin": 14.1
+    },
+    {
+      "texto": "Excel",
+      "inicio": 14.153,
+      "fin": 14.42
+    },
+    {
+      "texto": "en",
+      "inicio": 14.473,
+      "fin": 14.58
+    },
+    {
+      "texto": "inglés.",
+      "inicio": 14.628,
+      "fin": 15.14
+    },
+    {
+      "texto": "En",
+      "inicio": 15.327,
+      "fin": 15.7
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.767,
+      "fin": 16.1
+    },
+    {
+      "texto": "en",
+      "inicio": 16.18,
+      "fin": 16.34
+    },
+    {
+      "texto": "español,",
+      "inicio": 16.4,
+      "fin": 16.98
+    },
+    {
+      "texto": "control",
+      "inicio": 17.04,
+      "fin": 17.46
+    },
+    {
+      "texto": "E",
+      "inicio": 17.62,
+      "fin": 17.78
+    },
+    {
+      "texto": "selecciona",
+      "inicio": 17.844,
+      "fin": 18.5
+    },
+    {
+      "texto": "todo.",
+      "inicio": 18.564,
+      "fin": 18.9
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.18,
+      "fin": 19.46
+    },
+    {
+      "texto": "con",
+      "inicio": 19.54,
+      "fin": 19.78
+    },
+    {
+      "texto": "teclado",
+      "inicio": 19.86,
+      "fin": 20.34
+    },
+    {
+      "texto": "latinoamericano,",
+      "inicio": 20.397,
+      "fin": 21.38
+    },
+    {
+      "texto": "alt",
+      "inicio": 21.52,
+      "fin": 21.94
+    },
+    {
+      "texto": "punto",
+      "inicio": 22.007,
+      "fin": 22.34
+    },
+    {
+      "texto": "y",
+      "inicio": 22.38,
+      "fin": 22.42
+    },
+    {
+      "texto": "coma",
+      "inicio": 22.5,
+      "fin": 22.82
+    },
+    {
+      "texto": "y",
+      "inicio": 22.94,
+      "fin": 23.06
+    },
+    {
+      "texto": "control",
+      "inicio": 23.13,
+      "fin": 23.62
+    },
+    {
+      "texto": "punto",
+      "inicio": 23.673,
+      "fin": 23.94
+    },
+    {
+      "texto": "y",
+      "inicio": 23.98,
+      "fin": 24.02
+    },
+    {
+      "texto": "coma",
+      "inicio": 24.084,
+      "fin": 24.34
+    },
+    {
+      "texto": "no",
+      "inicio": 24.447,
+      "fin": 24.66
+    },
+    {
+      "texto": "hacen",
+      "inicio": 24.7,
+      "fin": 24.9
+    },
+    {
+      "texto": "nada.",
+      "inicio": 24.98,
+      "fin": 25.7
+    },
+    {
+      "texto": "Los",
+      "inicio": 25.8,
+      "fin": 26.1
+    },
+    {
+      "texto": "que",
+      "inicio": 26.14,
+      "fin": 26.26
+    },
+    {
+      "texto": "funcionan",
+      "inicio": 26.31,
+      "fin": 26.82
+    },
+    {
+      "texto": "son",
+      "inicio": 26.88,
+      "fin": 27.06
+    },
+    {
+      "texto": "control",
+      "inicio": 27.13,
+      "fin": 27.62
+    },
+    {
+      "texto": "shift",
+      "inicio": 27.673,
+      "fin": 27.94
+    },
+    {
+      "texto": "E,",
+      "inicio": 28.06,
+      "fin": 28.34
+    },
+    {
+      "texto": "alt",
+      "inicio": 28.54,
+      "fin": 29.14
+    },
+    {
+      "texto": "coma",
+      "inicio": 29.236,
+      "fin": 29.62
+    },
+    {
+      "texto": "y",
+      "inicio": 29.82,
+      "fin": 30.02
+    },
+    {
+      "texto": "control",
+      "inicio": 30.1,
+      "fin": 30.66
+    },
+    {
+      "texto": "coma.",
+      "inicio": 30.756,
+      "fin": 31.14
+    }
+  ]
+}

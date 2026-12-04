@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Aquí hay cinco cantidades, pero Excel dice que hay tres.",
+  "texto_tts": "[curious] Aquí hay cinco cantidades, pero Excel dice que hay tres.",
+  "modelo": "eleven_v3",
+  "duracion": 3.52,
+  "palabras": [
+    {
+      "texto": "Aquí",
+      "inicio": 0.13,
+      "fin": 0.24
+    },
+    {
+      "texto": "hay",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 0.48,
+      "fin": 0.88
+    },
+    {
+      "texto": "cantidades,",
+      "inicio": 0.944,
+      "fin": 1.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 1.872,
+      "fin": 2.0
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.053,
+      "fin": 2.32
+    },
+    {
+      "texto": "dice",
+      "inicio": 2.384,
+      "fin": 2.64
+    },
+    {
+      "texto": "que",
+      "inicio": 2.66,
+      "fin": 2.72
+    },
+    {
+      "texto": "hay",
+      "inicio": 2.78,
+      "fin": 2.96
+    },
+    {
+      "texto": "tres.",
+      "inicio": 3.04,
+      "fin": 3.52
+    }
+  ]
+}

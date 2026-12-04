@@ -1,0 +1,362 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: veinte mil ventas con producto y cantidad, y una hoja de tarifas con el precio de cada producto. La regla: precio por cantidad, más el diecinueve por ciento de IVA. Y si el total pasa de cinco mil, un diez por ciento de descuento. Y el jefe, que acaba de heredar el archivo, dice: No entiendo nada de esta columna. ¿Qué pasa si el IVA cambia?",
+  "texto_tts": "El escenario: veinte mil ventas con producto y cantidad, y una hoja de tarifas con el precio de cada producto. La regla: precio por cantidad, más el diecinueve por ciento de IVA. Y si el total pasa de cinco mil, un diez por ciento de descuento. Y el jefe, que acaba de heredar el archivo, dice: {jefe}No entiendo nada de esta columna. ¿Qué pasa si el IVA cambia?{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 25.13,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.12,
+      "fin": 0.88
+    },
+    {
+      "texto": "veinte",
+      "inicio": 0.907,
+      "fin": 1.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.26,
+      "fin": 1.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 1.52,
+      "fin": 2.0
+    },
+    {
+      "texto": "con",
+      "inicio": 2.08,
+      "fin": 2.32
+    },
+    {
+      "texto": "producto",
+      "inicio": 2.373,
+      "fin": 2.8
+    },
+    {
+      "texto": "y",
+      "inicio": 2.84,
+      "fin": 2.88
+    },
+    {
+      "texto": "cantidad,",
+      "inicio": 2.951,
+      "fin": 4.08
+    },
+    {
+      "texto": "y",
+      "inicio": 4.12,
+      "fin": 4.16
+    },
+    {
+      "texto": "una",
+      "inicio": 4.22,
+      "fin": 4.4
+    },
+    {
+      "texto": "hoja",
+      "inicio": 4.453,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "tarifas",
+      "inicio": 4.853,
+      "fin": 5.28
+    },
+    {
+      "texto": "con",
+      "inicio": 5.32,
+      "fin": 5.44
+    },
+    {
+      "texto": "el",
+      "inicio": 5.493,
+      "fin": 5.6
+    },
+    {
+      "texto": "precio",
+      "inicio": 5.657,
+      "fin": 6.0
+    },
+    {
+      "texto": "de",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "cada",
+      "inicio": 6.128,
+      "fin": 6.32
+    },
+    {
+      "texto": "producto.",
+      "inicio": 6.391,
+      "fin": 7.04
+    },
+    {
+      "texto": "La",
+      "inicio": 7.36,
+      "fin": 8.0
+    },
+    {
+      "texto": "regla:",
+      "inicio": 8.08,
+      "fin": 8.64
+    },
+    {
+      "texto": "precio",
+      "inicio": 8.777,
+      "fin": 9.6
+    },
+    {
+      "texto": "por",
+      "inicio": 9.62,
+      "fin": 9.68
+    },
+    {
+      "texto": "cantidad,",
+      "inicio": 9.751,
+      "fin": 10.4
+    },
+    {
+      "texto": "más",
+      "inicio": 10.5,
+      "fin": 10.8
+    },
+    {
+      "texto": "el",
+      "inicio": 10.853,
+      "fin": 10.96
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 11.0,
+      "fin": 11.48
+    },
+    {
+      "texto": "por",
+      "inicio": 11.51,
+      "fin": 11.6
+    },
+    {
+      "texto": "ciento",
+      "inicio": 11.68,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "IVA.",
+      "inicio": 12.2,
+      "fin": 12.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.84,
+      "fin": 13.12
+    },
+    {
+      "texto": "si",
+      "inicio": 13.173,
+      "fin": 13.28
+    },
+    {
+      "texto": "el",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "total",
+      "inicio": 13.427,
+      "fin": 13.76
+    },
+    {
+      "texto": "pasa",
+      "inicio": 13.824,
+      "fin": 14.08
+    },
+    {
+      "texto": "de",
+      "inicio": 14.133,
+      "fin": 14.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 14.293,
+      "fin": 14.56
+    },
+    {
+      "texto": "mil,",
+      "inicio": 14.62,
+      "fin": 14.88
+    },
+    {
+      "texto": "un",
+      "inicio": 15.013,
+      "fin": 15.28
+    },
+    {
+      "texto": "diez",
+      "inicio": 15.32,
+      "fin": 15.52
+    },
+    {
+      "texto": "por",
+      "inicio": 15.54,
+      "fin": 15.6
+    },
+    {
+      "texto": "ciento",
+      "inicio": 15.68,
+      "fin": 16.0
+    },
+    {
+      "texto": "de",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "descuento.",
+      "inicio": 16.208,
+      "fin": 16.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.44,
+      "fin": 18.08
+    },
+    {
+      "texto": "el",
+      "inicio": 18.107,
+      "fin": 18.16
+    },
+    {
+      "texto": "jefe,",
+      "inicio": 18.24,
+      "fin": 18.72
+    },
+    {
+      "texto": "que",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "acaba",
+      "inicio": 18.933,
+      "fin": 19.2
+    },
+    {
+      "texto": "de",
+      "inicio": 19.227,
+      "fin": 19.28
+    },
+    {
+      "texto": "heredar",
+      "inicio": 19.32,
+      "fin": 19.68
+    },
+    {
+      "texto": "el",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 19.83,
+      "fin": 20.56
+    },
+    {
+      "texto": "dice:",
+      "inicio": 20.64,
+      "fin": 21.04
+    },
+    {
+      "texto": "No",
+      "inicio": 21.29,
+      "fin": 21.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "entiendo",
+      "inicio": 21.41,
+      "fin": 21.85,
+      "voz": "jefe"
+    },
+    {
+      "texto": "nada",
+      "inicio": 21.914,
+      "fin": 22.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 22.197,
+      "fin": 22.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "esta",
+      "inicio": 22.282,
+      "fin": 22.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "columna.",
+      "inicio": 22.47,
+      "fin": 22.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 23.21,
+      "fin": 23.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "pasa",
+      "inicio": 23.61,
+      "fin": 23.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "si",
+      "inicio": 24.037,
+      "fin": 24.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 24.277,
+      "fin": 24.33,
+      "voz": "jefe"
+    },
+    {
+      "texto": "IVA",
+      "inicio": 24.37,
+      "fin": 24.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cambia?",
+      "inicio": 24.618,
+      "fin": 25.13,
+      "voz": "jefe"
+    }
+  ]
+}

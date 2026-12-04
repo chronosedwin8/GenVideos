@@ -1,0 +1,435 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: sumar varias hojas a la vez",
+  "texto": "Y ahora el cuarto ejemplo, el que te prometí. Tienes una hoja por cada mes, y en todas, el total está en la misma celda, B dos. En vez de sumar hoja por hoja, escribes: igual, suma, Enero, dos puntos, Marzo, signo de admiración, B dos. Eso se llama una suma tridimensional. Excel suma la celda B dos de todas las hojas que están entre enero y marzo. Resultado: tres mil seiscientos cincuenta. Si tienes doce meses, es la misma fórmula: de enero a diciembre.",
+  "texto_tts": "Y ahora el cuarto ejemplo, el que te prometí. Tienes una hoja por cada mes, y en todas, el total está en la misma celda, B dos. En vez de sumar hoja por hoja, escribes: igual, suma, Enero, dos puntos, Marzo, signo de admiración, B dos. Eso se llama una suma tridimensional. Excel suma la celda B dos de todas las hojas que están entre enero y marzo. Resultado: tres mil seiscientos cincuenta. Si tienes doce meses, es la misma fórmula: de enero a diciembre.",
+  "modelo": "eleven_v3",
+  "duracion": 51.12,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "ahora",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.507,
+      "fin": 0.72
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 0.773,
+      "fin": 1.12
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 1.18,
+      "fin": 1.68
+    },
+    {
+      "texto": "el",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "que",
+      "inicio": 1.86,
+      "fin": 1.92
+    },
+    {
+      "texto": "te",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 2.128,
+      "fin": 2.72
+    },
+    {
+      "texto": "Tienes",
+      "inicio": 3.6,
+      "fin": 4.8
+    },
+    {
+      "texto": "una",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "hoja",
+      "inicio": 5.2,
+      "fin": 5.44
+    },
+    {
+      "texto": "por",
+      "inicio": 5.5,
+      "fin": 5.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.728,
+      "fin": 5.92
+    },
+    {
+      "texto": "mes,",
+      "inicio": 6.04,
+      "fin": 7.0
+    },
+    {
+      "texto": "y",
+      "inicio": 7.3,
+      "fin": 7.6
+    },
+    {
+      "texto": "en",
+      "inicio": 7.653,
+      "fin": 7.76
+    },
+    {
+      "texto": "todas,",
+      "inicio": 7.867,
+      "fin": 8.56
+    },
+    {
+      "texto": "el",
+      "inicio": 8.693,
+      "fin": 8.96
+    },
+    {
+      "texto": "total",
+      "inicio": 9.067,
+      "fin": 9.6
+    },
+    {
+      "texto": "está",
+      "inicio": 9.648,
+      "fin": 9.84
+    },
+    {
+      "texto": "en",
+      "inicio": 9.893,
+      "fin": 10.0
+    },
+    {
+      "texto": "la",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "misma",
+      "inicio": 10.147,
+      "fin": 10.48
+    },
+    {
+      "texto": "celda,",
+      "inicio": 10.56,
+      "fin": 11.04
+    },
+    {
+      "texto": "B",
+      "inicio": 11.44,
+      "fin": 11.84
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.02,
+      "fin": 12.64
+    },
+    {
+      "texto": "En",
+      "inicio": 13.147,
+      "fin": 14.16
+    },
+    {
+      "texto": "vez",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "de",
+      "inicio": 14.347,
+      "fin": 14.4
+    },
+    {
+      "texto": "sumar",
+      "inicio": 14.46,
+      "fin": 14.8
+    },
+    {
+      "texto": "hoja",
+      "inicio": 14.88,
+      "fin": 15.12
+    },
+    {
+      "texto": "por",
+      "inicio": 15.18,
+      "fin": 15.36
+    },
+    {
+      "texto": "hoja,",
+      "inicio": 15.413,
+      "fin": 15.92
+    },
+    {
+      "texto": "escribes:",
+      "inicio": 15.973,
+      "fin": 16.8
+    },
+    {
+      "texto": "igual,",
+      "inicio": 16.987,
+      "fin": 18.0
+    },
+    {
+      "texto": "suma,",
+      "inicio": 18.208,
+      "fin": 19.12
+    },
+    {
+      "texto": "Enero,",
+      "inicio": 19.6,
+      "fin": 20.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.78,
+      "fin": 21.2
+    },
+    {
+      "texto": "puntos,",
+      "inicio": 21.314,
+      "fin": 22.08
+    },
+    {
+      "texto": "Marzo,",
+      "inicio": 22.28,
+      "fin": 23.28
+    },
+    {
+      "texto": "signo",
+      "inicio": 23.424,
+      "fin": 24.08
+    },
+    {
+      "texto": "de",
+      "inicio": 24.133,
+      "fin": 24.24
+    },
+    {
+      "texto": "admiración,",
+      "inicio": 24.267,
+      "fin": 25.4
+    },
+    {
+      "texto": "B",
+      "inicio": 25.66,
+      "fin": 25.92
+    },
+    {
+      "texto": "dos.",
+      "inicio": 26.08,
+      "fin": 26.64
+    },
+    {
+      "texto": "Eso",
+      "inicio": 27.32,
+      "fin": 28.16
+    },
+    {
+      "texto": "se",
+      "inicio": 28.213,
+      "fin": 28.32
+    },
+    {
+      "texto": "llama",
+      "inicio": 28.387,
+      "fin": 28.72
+    },
+    {
+      "texto": "una",
+      "inicio": 28.8,
+      "fin": 29.04
+    },
+    {
+      "texto": "suma",
+      "inicio": 29.12,
+      "fin": 29.44
+    },
+    {
+      "texto": "tridimensional.",
+      "inicio": 29.52,
+      "fin": 30.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 31.0,
+      "fin": 32.4
+    },
+    {
+      "texto": "suma",
+      "inicio": 32.464,
+      "fin": 32.72
+    },
+    {
+      "texto": "la",
+      "inicio": 32.773,
+      "fin": 32.88
+    },
+    {
+      "texto": "celda",
+      "inicio": 32.92,
+      "fin": 33.28
+    },
+    {
+      "texto": "B",
+      "inicio": 33.44,
+      "fin": 33.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.68,
+      "fin": 33.92
+    },
+    {
+      "texto": "de",
+      "inicio": 34.133,
+      "fin": 34.56
+    },
+    {
+      "texto": "todas",
+      "inicio": 34.64,
+      "fin": 35.04
+    },
+    {
+      "texto": "las",
+      "inicio": 35.08,
+      "fin": 35.2
+    },
+    {
+      "texto": "hojas",
+      "inicio": 35.28,
+      "fin": 35.6
+    },
+    {
+      "texto": "que",
+      "inicio": 35.64,
+      "fin": 35.76
+    },
+    {
+      "texto": "están",
+      "inicio": 35.813,
+      "fin": 36.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 36.16,
+      "fin": 36.56
+    },
+    {
+      "texto": "enero",
+      "inicio": 36.613,
+      "fin": 37.04
+    },
+    {
+      "texto": "y",
+      "inicio": 37.12,
+      "fin": 37.2
+    },
+    {
+      "texto": "marzo.",
+      "inicio": 37.293,
+      "fin": 38.52
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 38.629,
+      "fin": 39.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 39.84,
+      "fin": 40.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 40.54,
+      "fin": 40.72
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 40.8,
+      "fin": 41.44
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 41.48,
+      "fin": 42.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 43.013,
+      "fin": 43.52
+    },
+    {
+      "texto": "tienes",
+      "inicio": 43.577,
+      "fin": 43.92
+    },
+    {
+      "texto": "doce",
+      "inicio": 44.0,
+      "fin": 44.24
+    },
+    {
+      "texto": "meses,",
+      "inicio": 44.32,
+      "fin": 44.8
+    },
+    {
+      "texto": "es",
+      "inicio": 44.907,
+      "fin": 45.12
+    },
+    {
+      "texto": "la",
+      "inicio": 45.147,
+      "fin": 45.2
+    },
+    {
+      "texto": "misma",
+      "inicio": 45.267,
+      "fin": 45.6
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 45.68,
+      "fin": 46.96
+    },
+    {
+      "texto": "de",
+      "inicio": 47.013,
+      "fin": 47.12
+    },
+    {
+      "texto": "enero",
+      "inicio": 47.173,
+      "fin": 47.68
+    },
+    {
+      "texto": "a",
+      "inicio": 47.88,
+      "fin": 48.08
+    },
+    {
+      "texto": "diciembre.",
+      "inicio": 48.224,
+      "fin": 51.12
+    }
+  ]
+}

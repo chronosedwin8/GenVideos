@@ -1,0 +1,244 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: dos personas aplican al mismo cargo de asistente administrativo. Una escribió: Excel básico. La otra escribió: Excel, tablas dinámicas, buscar equis y Power Query. Y el reclutador pregunta: ¿Qué significa para ti Excel básico? ¿Podrías armarme un resumen de ventas ahora mismo?",
+  "texto_tts": "El escenario: dos personas aplican al mismo cargo de asistente administrativo. Una escribió: Excel básico. La otra escribió: Excel, tablas dinámicas, buscar equis y Power Query. Y el reclutador pregunta: {jefe}¿Qué significa para ti Excel básico? ¿Podrías armarme un resumen de ventas ahora mismo?{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 22.73,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.2,
+      "fin": 0.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.16,
+      "fin": 1.76
+    },
+    {
+      "texto": "personas",
+      "inicio": 1.822,
+      "fin": 2.32
+    },
+    {
+      "texto": "aplican",
+      "inicio": 2.373,
+      "fin": 2.8
+    },
+    {
+      "texto": "al",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "mismo",
+      "inicio": 2.933,
+      "fin": 3.2
+    },
+    {
+      "texto": "cargo",
+      "inicio": 3.267,
+      "fin": 3.6
+    },
+    {
+      "texto": "de",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "asistente",
+      "inicio": 3.733,
+      "fin": 4.24
+    },
+    {
+      "texto": "administrativo.",
+      "inicio": 4.288,
+      "fin": 5.68
+    },
+    {
+      "texto": "Una",
+      "inicio": 5.82,
+      "fin": 6.24
+    },
+    {
+      "texto": "escribió:",
+      "inicio": 6.28,
+      "fin": 6.88
+    },
+    {
+      "texto": "Excel",
+      "inicio": 6.987,
+      "fin": 7.52
+    },
+    {
+      "texto": "básico.",
+      "inicio": 7.6,
+      "fin": 8.16
+    },
+    {
+      "texto": "La",
+      "inicio": 8.347,
+      "fin": 8.72
+    },
+    {
+      "texto": "otra",
+      "inicio": 8.768,
+      "fin": 8.96
+    },
+    {
+      "texto": "escribió:",
+      "inicio": 9.0,
+      "fin": 9.6
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 9.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "tablas",
+      "inicio": 10.92,
+      "fin": 11.2
+    },
+    {
+      "texto": "dinámicas,",
+      "inicio": 11.26,
+      "fin": 12.0
+    },
+    {
+      "texto": "buscar",
+      "inicio": 12.057,
+      "fin": 12.4
+    },
+    {
+      "texto": "equis",
+      "inicio": 12.46,
+      "fin": 12.8
+    },
+    {
+      "texto": "y",
+      "inicio": 12.92,
+      "fin": 13.04
+    },
+    {
+      "texto": "Power",
+      "inicio": 13.107,
+      "fin": 13.44
+    },
+    {
+      "texto": "Query.",
+      "inicio": 13.507,
+      "fin": 14.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.52,
+      "fin": 15.04
+    },
+    {
+      "texto": "el",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "reclutador",
+      "inicio": 15.168,
+      "fin": 15.76
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 15.849,
+      "fin": 16.64
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 16.89,
+      "fin": 17.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "significa",
+      "inicio": 17.234,
+      "fin": 17.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 17.498,
+      "fin": 17.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ti",
+      "inicio": 17.77,
+      "fin": 17.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Excel",
+      "inicio": 18.037,
+      "fin": 18.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "básico?",
+      "inicio": 18.63,
+      "fin": 19.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "¿Podrías",
+      "inicio": 19.57,
+      "fin": 20.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "armarme",
+      "inicio": 20.21,
+      "fin": 20.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "un",
+      "inicio": 20.623,
+      "fin": 20.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "resumen",
+      "inicio": 20.79,
+      "fin": 21.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 21.157,
+      "fin": 21.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ventas",
+      "inicio": 21.279,
+      "fin": 21.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ahora",
+      "inicio": 21.743,
+      "fin": 22.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mismo?",
+      "inicio": 22.077,
+      "fin": 22.73,
+      "voz": "jefe"
+    }
+  ]
+}

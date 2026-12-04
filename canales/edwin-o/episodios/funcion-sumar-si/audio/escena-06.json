@@ -1,0 +1,315 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: las ventas de Juan",
+  "texto": "Primer ejemplo, el clásico. Tengo diez ventas con el vendedor, la región y el monto. Escribo: igual, sumar punto si, la columna de vendedores, punto y coma, entre comillas Juan, punto y coma, la columna de montos. Enter. Juan vendió mil seiscientos sesenta. Excel encontró sus cuatro ventas, cuatrocientos cincuenta, seiscientos veinte, trescientos treinta y doscientos sesenta, y solo sumó esas.",
+  "texto_tts": "Primer ejemplo, el clásico. Tengo diez ventas con el vendedor, la región y el monto. Escribo: igual, sumar punto si, la columna de vendedores, punto y coma, entre comillas Juan, punto y coma, la columna de montos. Enter. Juan vendió mil seiscientos sesenta. Excel encontró sus cuatro ventas, cuatrocientos cincuenta, seiscientos veinte, trescientos treinta y doscientos sesenta, y solo sumó esas.",
+  "modelo": "eleven_v3",
+  "duracion": 35.44,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "clásico.",
+      "inicio": 0.853,
+      "fin": 1.44
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.68,
+      "fin": 2.4
+    },
+    {
+      "texto": "diez",
+      "inicio": 2.5,
+      "fin": 2.88
+    },
+    {
+      "texto": "ventas",
+      "inicio": 2.983,
+      "fin": 3.6
+    },
+    {
+      "texto": "con",
+      "inicio": 3.84,
+      "fin": 4.56
+    },
+    {
+      "texto": "el",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "vendedor,",
+      "inicio": 4.68,
+      "fin": 5.52
+    },
+    {
+      "texto": "la",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "región",
+      "inicio": 5.68,
+      "fin": 6.16
+    },
+    {
+      "texto": "y",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "el",
+      "inicio": 6.453,
+      "fin": 6.56
+    },
+    {
+      "texto": "monto.",
+      "inicio": 6.64,
+      "fin": 7.2
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 7.387,
+      "fin": 8.24
+    },
+    {
+      "texto": "igual,",
+      "inicio": 8.36,
+      "fin": 8.961
+    },
+    {
+      "texto": "sumar",
+      "inicio": 9.1,
+      "fin": 9.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 9.88,
+      "fin": 10.48
+    },
+    {
+      "texto": "si,",
+      "inicio": 10.693,
+      "fin": 11.2
+    },
+    {
+      "texto": "la",
+      "inicio": 11.387,
+      "fin": 11.76
+    },
+    {
+      "texto": "columna",
+      "inicio": 11.81,
+      "fin": 12.16
+    },
+    {
+      "texto": "de",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "vendedores,",
+      "inicio": 12.28,
+      "fin": 13.12
+    },
+    {
+      "texto": "punto",
+      "inicio": 13.173,
+      "fin": 13.44
+    },
+    {
+      "texto": "y",
+      "inicio": 13.48,
+      "fin": 13.52
+    },
+    {
+      "texto": "coma,",
+      "inicio": 13.6,
+      "fin": 14.0
+    },
+    {
+      "texto": "entre",
+      "inicio": 14.107,
+      "fin": 14.64
+    },
+    {
+      "texto": "comillas",
+      "inicio": 14.7,
+      "fin": 15.28
+    },
+    {
+      "texto": "Juan,",
+      "inicio": 15.44,
+      "fin": 16.48
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.533,
+      "fin": 16.8
+    },
+    {
+      "texto": "y",
+      "inicio": 16.84,
+      "fin": 16.88
+    },
+    {
+      "texto": "coma,",
+      "inicio": 16.96,
+      "fin": 17.36
+    },
+    {
+      "texto": "la",
+      "inicio": 17.44,
+      "fin": 17.6
+    },
+    {
+      "texto": "columna",
+      "inicio": 17.65,
+      "fin": 18.0
+    },
+    {
+      "texto": "de",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "montos.",
+      "inicio": 18.176,
+      "fin": 18.96
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 19.12,
+      "fin": 20.0
+    },
+    {
+      "texto": "Juan",
+      "inicio": 20.192,
+      "fin": 20.96
+    },
+    {
+      "texto": "vendió",
+      "inicio": 21.072,
+      "fin": 21.76
+    },
+    {
+      "texto": "mil",
+      "inicio": 21.86,
+      "fin": 22.16
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 22.213,
+      "fin": 22.88
+    },
+    {
+      "texto": "sesenta.",
+      "inicio": 22.94,
+      "fin": 23.6
+    },
+    {
+      "texto": "Excel",
+      "inicio": 23.747,
+      "fin": 24.48
+    },
+    {
+      "texto": "encontró",
+      "inicio": 24.54,
+      "fin": 25.04
+    },
+    {
+      "texto": "sus",
+      "inicio": 25.12,
+      "fin": 25.36
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 25.417,
+      "fin": 25.76
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 25.851,
+      "fin": 26.56
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 26.617,
+      "fin": 27.2
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 27.24,
+      "fin": 28.32
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 28.373,
+      "fin": 28.88
+    },
+    {
+      "texto": "veinte,",
+      "inicio": 28.96,
+      "fin": 29.84
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 29.888,
+      "fin": 30.48
+    },
+    {
+      "texto": "treinta",
+      "inicio": 30.52,
+      "fin": 30.96
+    },
+    {
+      "texto": "y",
+      "inicio": 31.16,
+      "fin": 31.36
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 31.4,
+      "fin": 31.84
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 31.9,
+      "fin": 32.8
+    },
+    {
+      "texto": "y",
+      "inicio": 33.0,
+      "fin": 33.2
+    },
+    {
+      "texto": "solo",
+      "inicio": 33.312,
+      "fin": 33.76
+    },
+    {
+      "texto": "sumó",
+      "inicio": 33.88,
+      "fin": 34.4
+    },
+    {
+      "texto": "esas.",
+      "inicio": 34.576,
+      "fin": 35.44
+    }
+  ]
+}

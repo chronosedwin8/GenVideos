@@ -1,0 +1,385 @@
+{
+  "num": "07",
+  "titulo": "Camino 1: sin IA",
+  "texto": "Camino uno, sin inteligencia artificial. En el editor de Power Query uso los botones de siempre: recortar los espacios, poner en mayúsculas cada palabra, reemplazar el signo de pesos y el N A, cambiar el tipo usando la configuración regional de español, y quitar duplicados. Seis de las siete filas quedan perfectas. Pero la fecha escrita con letras, seis abr dos mil veintiséis, aparece como error, en rojo. Es un problema, sí, pero se ve.",
+  "texto_tts": "Camino uno, sin inteligencia artificial. En el editor de Power Query uso los botones de siempre: recortar los espacios, poner en mayúsculas cada palabra, reemplazar el signo de pesos y el N A, cambiar el tipo usando la configuración regional de español, y quitar duplicados. Seis de las siete filas quedan perfectas. Pero la fecha escrita con letras, seis abr dos mil veintiséis, aparece como error, en rojo. Es un problema, sí, pero se ve.",
+  "modelo": "eleven_v3",
+  "duracion": 34.08,
+  "palabras": [
+    {
+      "texto": "Camino",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "uno,",
+      "inicio": 0.4,
+      "fin": 0.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 0.88,
+      "fin": 1.36
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 1.42,
+      "fin": 2.08
+    },
+    {
+      "texto": "artificial.",
+      "inicio": 2.153,
+      "fin": 2.96
+    },
+    {
+      "texto": "En",
+      "inicio": 3.333,
+      "fin": 4.08
+    },
+    {
+      "texto": "el",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "editor",
+      "inicio": 4.217,
+      "fin": 4.56
+    },
+    {
+      "texto": "de",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "Power",
+      "inicio": 4.693,
+      "fin": 4.96
+    },
+    {
+      "texto": "Query",
+      "inicio": 5.04,
+      "fin": 5.44
+    },
+    {
+      "texto": "uso",
+      "inicio": 5.58,
+      "fin": 6.0
+    },
+    {
+      "texto": "los",
+      "inicio": 6.02,
+      "fin": 6.08
+    },
+    {
+      "texto": "botones",
+      "inicio": 6.12,
+      "fin": 6.48
+    },
+    {
+      "texto": "de",
+      "inicio": 6.507,
+      "fin": 6.56
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 6.62,
+      "fin": 7.68
+    },
+    {
+      "texto": "recortar",
+      "inicio": 7.74,
+      "fin": 8.16
+    },
+    {
+      "texto": "los",
+      "inicio": 8.2,
+      "fin": 8.32
+    },
+    {
+      "texto": "espacios,",
+      "inicio": 8.38,
+      "fin": 9.2
+    },
+    {
+      "texto": "poner",
+      "inicio": 9.267,
+      "fin": 9.6
+    },
+    {
+      "texto": "en",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "mayúsculas",
+      "inicio": 9.74,
+      "fin": 10.24
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.288,
+      "fin": 10.48
+    },
+    {
+      "texto": "palabra,",
+      "inicio": 10.55,
+      "fin": 11.2
+    },
+    {
+      "texto": "reemplazar",
+      "inicio": 11.387,
+      "fin": 12.16
+    },
+    {
+      "texto": "el",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "signo",
+      "inicio": 12.304,
+      "fin": 12.64
+    },
+    {
+      "texto": "de",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "pesos",
+      "inicio": 12.813,
+      "fin": 13.28
+    },
+    {
+      "texto": "y",
+      "inicio": 13.4,
+      "fin": 13.52
+    },
+    {
+      "texto": "el",
+      "inicio": 13.573,
+      "fin": 13.68
+    },
+    {
+      "texto": "N",
+      "inicio": 13.88,
+      "fin": 14.08
+    },
+    {
+      "texto": "A,",
+      "inicio": 14.2,
+      "fin": 14.48
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 14.61,
+      "fin": 15.52
+    },
+    {
+      "texto": "el",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "tipo",
+      "inicio": 15.712,
+      "fin": 16.16
+    },
+    {
+      "texto": "usando",
+      "inicio": 16.229,
+      "fin": 16.64
+    },
+    {
+      "texto": "la",
+      "inicio": 16.667,
+      "fin": 16.72
+    },
+    {
+      "texto": "configuración",
+      "inicio": 16.764,
+      "fin": 17.44
+    },
+    {
+      "texto": "regional",
+      "inicio": 17.484,
+      "fin": 17.84
+    },
+    {
+      "texto": "de",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "español,",
+      "inicio": 17.99,
+      "fin": 18.56
+    },
+    {
+      "texto": "y",
+      "inicio": 18.84,
+      "fin": 19.12
+    },
+    {
+      "texto": "quitar",
+      "inicio": 19.173,
+      "fin": 19.44
+    },
+    {
+      "texto": "duplicados.",
+      "inicio": 19.486,
+      "fin": 20.32
+    },
+    {
+      "texto": "Seis",
+      "inicio": 20.72,
+      "fin": 21.6
+    },
+    {
+      "texto": "de",
+      "inicio": 21.653,
+      "fin": 21.76
+    },
+    {
+      "texto": "las",
+      "inicio": 21.8,
+      "fin": 21.92
+    },
+    {
+      "texto": "siete",
+      "inicio": 21.96,
+      "fin": 22.16
+    },
+    {
+      "texto": "filas",
+      "inicio": 22.22,
+      "fin": 22.48
+    },
+    {
+      "texto": "quedan",
+      "inicio": 22.512,
+      "fin": 22.8
+    },
+    {
+      "texto": "perfectas.",
+      "inicio": 22.86,
+      "fin": 23.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 23.856,
+      "fin": 24.56
+    },
+    {
+      "texto": "la",
+      "inicio": 24.613,
+      "fin": 24.72
+    },
+    {
+      "texto": "fecha",
+      "inicio": 24.76,
+      "fin": 24.96
+    },
+    {
+      "texto": "escrita",
+      "inicio": 25.006,
+      "fin": 25.36
+    },
+    {
+      "texto": "con",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "letras,",
+      "inicio": 25.589,
+      "fin": 26.32
+    },
+    {
+      "texto": "seis",
+      "inicio": 26.368,
+      "fin": 26.56
+    },
+    {
+      "texto": "abr",
+      "inicio": 26.72,
+      "fin": 27.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.18,
+      "fin": 27.36
+    },
+    {
+      "texto": "mil",
+      "inicio": 27.4,
+      "fin": 27.52
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 27.547,
+      "fin": 28.32
+    },
+    {
+      "texto": "aparece",
+      "inicio": 28.44,
+      "fin": 29.2
+    },
+    {
+      "texto": "como",
+      "inicio": 29.232,
+      "fin": 29.36
+    },
+    {
+      "texto": "error,",
+      "inicio": 29.427,
+      "fin": 30.04
+    },
+    {
+      "texto": "en",
+      "inicio": 30.133,
+      "fin": 30.32
+    },
+    {
+      "texto": "rojo.",
+      "inicio": 30.4,
+      "fin": 30.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 31.173,
+      "fin": 31.92
+    },
+    {
+      "texto": "un",
+      "inicio": 31.947,
+      "fin": 32.0
+    },
+    {
+      "texto": "problema,",
+      "inicio": 32.053,
+      "fin": 32.56
+    },
+    {
+      "texto": "sí,",
+      "inicio": 32.64,
+      "fin": 32.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 33.008,
+      "fin": 33.52
+    },
+    {
+      "texto": "se",
+      "inicio": 33.573,
+      "fin": 33.68
+    },
+    {
+      "texto": "ve.",
+      "inicio": 33.76,
+      "fin": 34.08
+    }
+  ]
+}

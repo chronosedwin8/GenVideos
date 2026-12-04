@@ -1,0 +1,1003 @@
+1
+00:00:00,176 --> 00:00:02,720
+Para sacar una lista sin repetidos, antes
+
+2
+00:00:02,780 --> 00:00:05,760
+copiabas una fórmula larguísima fila por fila.
+
+3
+00:00:05,940 --> 00:00:08,160
+Hoy lo hace una sola fórmula de
+
+4
+00:00:08,220 --> 00:00:08,960
+una palabra.
+
+5
+00:00:09,136 --> 00:00:12,000
+Pero estas funciones nuevas tienen trampas que
+
+6
+00:00:12,048 --> 00:00:13,200
+casi nadie explica.
+
+7
+00:00:13,380 --> 00:00:15,280
+Hoy las pongo a prueba:
+
+8
+00:00:15,333 --> 00:00:16,800
+lo bueno, y lo que te puede
+
+9
+00:00:16,864 --> 00:00:17,360
+fallar.
+
+10
+00:00:17,940 --> 00:00:19,760
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:20,160 --> 00:00:22,560
+Vamos en busca del poder
+
+12
+00:00:22,656 --> 00:00:23,760
+tecnológico.
+
+13
+00:00:23,920 --> 00:00:26,480
+Esto es Excel sin filtros.
+
+14
+00:00:26,640 --> 00:00:28,400
+Y quédate hasta el final, porque te
+
+15
+00:00:28,440 --> 00:00:30,560
+voy a mostrar por qué tus fórmulas
+
+16
+00:00:30,640 --> 00:00:33,040
+nuevas a veces no ven los datos
+
+17
+00:00:33,080 --> 00:00:34,080
+que agregas.
+
+18
+00:00:34,480 --> 00:00:35,680
+Un poco de contexto.
+
+19
+00:00:35,880 --> 00:00:38,480
+Estas funciones llegaron con algo que
+
+20
+00:00:38,544 --> 00:00:40,960
+Microsoft llamó matrices dinámicas.
+
+21
+00:00:41,200 --> 00:00:43,840
+Se presentaron en dos mil dieciocho, llegaron
+
+22
+00:00:43,880 --> 00:00:45,760
+a Microsoft trescientos sesenta y cinco en
+
+23
+00:00:45,780 --> 00:00:47,840
+dos mil veinte, y están en Excel
+
+24
+00:00:47,880 --> 00:00:50,000
+dos mil veintiuno y en las versiones
+
+25
+00:00:50,034 --> 00:00:50,720
+posteriores.
+
+26
+00:00:50,933 --> 00:00:53,120
+Si usas Excel dos mil diecinueve o
+
+27
+00:00:53,173 --> 00:00:54,640
+anterior, no las tienes.
+
+28
+00:00:54,960 --> 00:00:57,360
+Y eso importa si compartes archivos con
+
+29
+00:00:57,400 --> 00:00:59,440
+alguien que usa una versión antigua.
+
+30
+00:00:59,840 --> 00:01:00,720
+¿Qué cambió?
+
+31
+00:01:00,920 --> 00:01:03,680
+Antes, una fórmula devolvía
+
+32
+00:01:03,813 --> 00:01:06,320
+un solo resultado en una sola celda.
+
+33
+00:01:06,693 --> 00:01:09,520
+Ahora, una fórmula puede devolver una
+
+34
+00:01:09,573 --> 00:01:12,160
+lista completa, que se derrama hacia abajo
+
+35
+00:01:12,280 --> 00:01:13,520
+y hacia los lados.
+
+36
+00:01:13,960 --> 00:01:15,680
+Eso cambia la forma de hacer
+
+37
+00:01:15,771 --> 00:01:18,560
+reportes, porque una sola fórmula
+
+38
+00:01:18,667 --> 00:01:21,520
+reemplaza columnas enteras de fórmulas
+
+39
+00:01:21,580 --> 00:01:22,400
+copiadas.
+
+40
+00:01:22,960 --> 00:01:24,560
+Y un detalle útil:
+
+41
+00:01:24,674 --> 00:01:26,720
+cuando seleccionas una celda del
+
+42
+00:01:26,784 --> 00:01:29,600
+resultado, Excel dibuja un borde azul
+
+43
+00:01:29,733 --> 00:01:31,440
+alrededor de toda la lista.
+
+44
+00:01:31,880 --> 00:01:34,080
+Ese borde te dice que todo el
+
+45
+00:01:34,149 --> 00:01:37,120
+bloque sale de una sola fórmula, la
+
+46
+00:01:37,140 --> 00:01:38,960
+que está en la primera celda.
+
+47
+00:01:39,360 --> 00:01:40,160
+El escenario:
+
+48
+00:01:40,373 --> 00:01:43,280
+doce ventas con vendedor, zona,
+
+49
+00:01:43,351 --> 00:01:44,800
+producto y monto.
+
+50
+00:01:45,013 --> 00:01:47,520
+Seis vendedores y tres zonas.
+
+51
+00:01:47,800 --> 00:01:50,160
+Y el jefe pide tres reportes:
+
+52
+00:01:50,410 --> 00:01:52,650
+Quiero la lista de vendedores sin repetidos
+
+53
+00:01:52,770 --> 00:01:53,450
+y en orden.
+
+54
+00:01:53,650 --> 00:01:55,690
+Las ventas de la zona Norte, de
+
+55
+00:01:55,757 --> 00:01:56,730
+mayor a menor.
+
+56
+00:01:57,010 --> 00:01:58,490
+Y el top tres de todo el
+
+57
+00:01:58,550 --> 00:01:58,970
+mes.
+
+58
+00:01:59,370 --> 00:02:00,090
+Las reglas:
+
+59
+00:02:00,186 --> 00:02:02,170
+cada reporte lo hago de dos formas.
+
+60
+00:02:02,330 --> 00:02:04,570
+Con las fórmulas de antes, y con
+
+61
+00:02:04,590 --> 00:02:05,770
+las funciones nuevas.
+
+62
+00:02:06,130 --> 00:02:08,410
+Cuento cuántas fórmulas necesita cada
+
+63
+00:02:08,490 --> 00:02:09,170
+forma.
+
+64
+00:02:09,310 --> 00:02:11,370
+Y al final pongo a prueba cuatro
+
+65
+00:02:11,423 --> 00:02:13,130
+trampas que te pueden pasar en el
+
+66
+00:02:13,180 --> 00:02:14,010
+trabajo real.
+
+67
+00:02:14,410 --> 00:02:16,330
+Primero, la forma antigua.
+
+68
+00:02:16,490 --> 00:02:19,290
+Para la lista sin repetidos, se usaba
+
+69
+00:02:19,370 --> 00:02:21,210
+esta fórmula:
+
+70
+00:02:21,343 --> 00:02:24,250
+si error, índice,
+
+71
+00:02:24,317 --> 00:02:27,290
+coincidir y contar si, con
+
+72
+00:02:27,343 --> 00:02:28,810
+referencias mixtas.
+
+73
+00:02:29,030 --> 00:02:31,770
+Hay que copiarla hacia abajo en tantas
+
+74
+00:02:31,850 --> 00:02:34,530
+filas como nombres creas que habrá.
+
+75
+00:02:34,677 --> 00:02:36,010
+La probé:
+
+76
+00:02:36,081 --> 00:02:36,730
+funciona.
+
+77
+00:02:36,906 --> 00:02:39,850
+Pero son siete fórmulas, una muy
+
+78
+00:02:39,910 --> 00:02:42,090
+difícil de leer, y si llegan más
+
+79
+00:02:42,130 --> 00:02:44,890
+vendedores, tienes que acordarte de copiarla
+
+80
+00:02:44,970 --> 00:02:45,690
+más abajo.
+
+81
+00:02:46,090 --> 00:02:46,970
+Ahora la nueva.
+
+82
+00:02:47,330 --> 00:02:49,690
+Únicos, abro paréntesis, la
+
+83
+00:02:49,810 --> 00:02:51,850
+columna de vendedores.
+
+84
+00:02:51,997 --> 00:02:52,810
+Enter.
+
+85
+00:02:53,210 --> 00:02:55,690
+Y aparecen los seis nombres,
+
+86
+00:02:55,850 --> 00:02:57,290
+sin repetidos.
+
+87
+00:02:57,610 --> 00:02:59,930
+Una sola fórmula.
+
+88
+00:03:00,070 --> 00:03:02,970
+Los resultados se derraman hacia abajo solos,
+
+89
+00:03:03,010 --> 00:03:04,890
+y si cambian los datos, la lista
+
+90
+00:03:04,917 --> 00:03:05,690
+se actualiza.
+
+91
+00:03:06,090 --> 00:03:07,450
+¿Y en orden alfabético?
+
+92
+00:03:07,550 --> 00:03:09,530
+Envuelvo la fórmula en ordenar.
+
+93
+00:03:09,637 --> 00:03:12,250
+Ordenar, únicos, la columna.
+
+94
+00:03:12,530 --> 00:03:14,970
+Ana, Juan, Luis,
+
+95
+00:03:15,050 --> 00:03:17,210
+Marta, Pedro y Sofía.
+
+96
+00:03:17,370 --> 00:03:19,770
+Primer reporte listo, con una
+
+97
+00:03:19,810 --> 00:03:20,410
+fórmula.
+
+98
+00:03:20,770 --> 00:03:22,890
+Y si lo quisieras al revés, de
+
+99
+00:03:22,917 --> 00:03:25,450
+la zeta a la a, agregas
+
+100
+00:03:25,590 --> 00:03:28,170
+uno y menos uno al final.
+
+101
+00:03:28,570 --> 00:03:29,690
+Segundo reporte:
+
+102
+00:03:29,810 --> 00:03:32,010
+las ventas de la zona Norte, de
+
+103
+00:03:32,077 --> 00:03:33,130
+mayor a menor.
+
+104
+00:03:33,310 --> 00:03:36,010
+Filtrar devuelve las filas que cumplen una
+
+105
+00:03:36,074 --> 00:03:37,210
+condición:
+
+106
+00:03:37,237 --> 00:03:39,770
+la tabla, y la condición, zona
+
+107
+00:03:39,863 --> 00:03:41,210
+igual a Norte.
+
+108
+00:03:41,410 --> 00:03:43,290
+Y lo envuelvo en ordenar, por la
+
+109
+00:03:43,350 --> 00:03:46,170
+columna cuatro, la del monto, con menos
+
+110
+00:03:46,230 --> 00:03:48,090
+uno para que sea de mayor a
+
+111
+00:03:48,170 --> 00:03:48,650
+menor.
+
+112
+00:03:48,943 --> 00:03:50,570
+Cuatro ventas:
+
+113
+00:03:50,634 --> 00:03:53,610
+Marta con cuatrocientos cincuenta, Ana con
+
+114
+00:03:53,674 --> 00:03:56,570
+trescientos, Ana con doscientos y
+
+115
+00:03:56,650 --> 00:03:58,410
+Marta con ciento cincuenta.
+
+116
+00:03:58,670 --> 00:04:01,290
+Antes, esto era filtrar a mano,
+
+117
+00:04:01,350 --> 00:04:03,290
+copiar y pegar cada vez.
+
+118
+00:04:03,690 --> 00:04:04,730
+Tercer reporte:
+
+119
+00:04:04,783 --> 00:04:05,770
+el top tres.
+
+120
+00:04:05,970 --> 00:04:08,730
+Ordeno toda la tabla por monto, de
+
+121
+00:04:08,797 --> 00:04:11,370
+mayor a menor, y con tomar me
+
+122
+00:04:11,418 --> 00:04:13,210
+quedo con las tres primeras filas.
+
+123
+00:04:13,410 --> 00:04:16,330
+Sofía con quinientos diez, Marta
+
+124
+00:04:16,370 --> 00:04:18,810
+con cuatrocientos cincuenta y Juan con
+
+125
+00:04:18,856 --> 00:04:19,850
+cuatrocientos.
+
+126
+00:04:20,210 --> 00:04:22,330
+Y si mañana cambia una venta, el
+
+127
+00:04:22,410 --> 00:04:24,570
+top se actualiza solo, sin que toques
+
+128
+00:04:24,634 --> 00:04:24,970
+nada.
+
+129
+00:04:25,370 --> 00:04:26,170
+Y un bonus.
+
+130
+00:04:26,437 --> 00:04:28,570
+Si le das a sumar si la
+
+131
+00:04:28,623 --> 00:04:31,450
+lista de únicos como criterio, te devuelve
+
+132
+00:04:31,477 --> 00:04:33,450
+el total de cada vendedor, de una
+
+133
+00:04:33,510 --> 00:04:33,930
+vez.
+
+134
+00:04:34,010 --> 00:04:35,610
+Juan es el que más vendió, con
+
+135
+00:04:35,650 --> 00:04:36,730
+setecientos treinta.
+
+136
+00:04:37,170 --> 00:04:40,010
+Tres funciones, combinadas,
+
+137
+00:04:40,250 --> 00:04:42,890
+reemplazan lo que antes eran columnas
+
+138
+00:04:42,970 --> 00:04:44,410
+enteras de fórmulas.
+
+139
+00:04:44,810 --> 00:04:45,850
+Ahora las trampas.
+
+140
+00:04:46,090 --> 00:04:47,450
+Trampa uno:
+
+141
+00:04:47,477 --> 00:04:48,570
+el desbordamiento.
+
+142
+00:04:48,890 --> 00:04:51,050
+Si en el espacio donde la fórmula
+
+143
+00:04:51,112 --> 00:04:53,850
+necesita derramar sus resultados hay cualquier
+
+144
+00:04:53,930 --> 00:04:56,890
+dato, aunque sea uno, la fórmula muestra
+
+145
+00:04:56,943 --> 00:04:58,610
+el error desbordamiento.
+
+146
+00:04:58,757 --> 00:05:01,050
+Lo probé escribiendo una palabra tres filas
+
+147
+00:05:01,090 --> 00:05:02,250
+más abajo.
+
+148
+00:05:02,437 --> 00:05:03,450
+La solución:
+
+149
+00:05:03,626 --> 00:05:05,930
+deja libre el espacio debajo y a
+
+150
+00:05:05,983 --> 00:05:07,370
+la derecha de estas fórmulas.
+
+151
+00:05:07,473 --> 00:05:09,850
+Cuando borras el dato que estorba, la
+
+152
+00:05:09,917 --> 00:05:11,450
+lista vuelve a aparecer sola.
+
+153
+00:05:11,850 --> 00:05:13,050
+Trampa dos:
+
+154
+00:05:13,107 --> 00:05:15,410
+cuando no hay nada que filtrar.
+
+155
+00:05:15,583 --> 00:05:17,530
+Si pido la zona Oeste, que no
+
+156
+00:05:17,610 --> 00:05:20,570
+existe, filtrar devuelve el error calc.
+
+157
+00:05:20,810 --> 00:05:23,050
+En un reporte, eso se ve feo
+
+158
+00:05:23,130 --> 00:05:23,850
+y asusta.
+
+159
+00:05:24,143 --> 00:05:26,850
+La solución está en el tercer argumento
+
+160
+00:05:26,863 --> 00:05:27,610
+de filtrar:
+
+161
+00:05:27,877 --> 00:05:30,330
+escribe lo que quieres mostrar si no
+
+162
+00:05:30,370 --> 00:05:32,730
+hay resultados, por ejemplo, sin
+
+163
+00:05:32,821 --> 00:05:33,530
+ventas.
+
+164
+00:05:33,930 --> 00:05:34,810
+Trampa tres:
+
+165
+00:05:34,890 --> 00:05:36,650
+las mayúsculas.
+
+166
+00:05:36,837 --> 00:05:39,610
+Agregué una venta con el nombre ANA,
+
+167
+00:05:39,658 --> 00:05:41,130
+todo en mayúsculas.
+
+168
+00:05:41,490 --> 00:05:44,010
+Únicos la tomó como la misma Ana,
+
+169
+00:05:44,056 --> 00:05:46,810
+porque no distingue mayúsculas de minúsculas.
+
+170
+00:05:46,970 --> 00:05:49,210
+Casi siempre eso es lo que quieres.
+
+171
+00:05:49,322 --> 00:05:52,090
+Pero si para ti son códigos distintos,
+
+172
+00:05:52,154 --> 00:05:55,050
+como A B C uno y a
+
+173
+00:05:55,250 --> 00:05:57,930
+b c uno, únicos los va a
+
+174
+00:05:57,970 --> 00:05:58,730
+juntar.
+
+175
+00:05:59,130 --> 00:06:00,490
+Y la trampa cuatro, la que te
+
+176
+00:06:00,538 --> 00:06:01,210
+prometí.
+
+177
+00:06:01,557 --> 00:06:03,930
+Si escribes la fórmula con un rango
+
+178
+00:06:04,010 --> 00:06:06,090
+fijo, de la fila dos a la
+
+179
+00:06:06,150 --> 00:06:09,130
+trece, y agregas una venta en la
+
+180
+00:06:09,194 --> 00:06:11,930
+fila catorce, la fórmula no la
+
+181
+00:06:12,010 --> 00:06:12,330
+ve.
+
+182
+00:06:12,570 --> 00:06:13,770
+Lo comprobé.
+
+183
+00:06:14,143 --> 00:06:15,530
+La solución:
+
+184
+00:06:15,722 --> 00:06:18,330
+convierte los datos en tabla con
+
+185
+00:06:18,390 --> 00:06:20,810
+control T, y usa el nombre de
+
+186
+00:06:20,837 --> 00:06:21,610
+la columna.
+
+187
+00:06:21,903 --> 00:06:24,490
+Agregué a Valeria al final de la
+
+188
+00:06:24,557 --> 00:06:27,210
+tabla, y apareció sola en la
+
+189
+00:06:27,277 --> 00:06:27,770
+lista.
+
+190
+00:06:28,063 --> 00:06:30,730
+Así, la referencia crece con la tabla,
+
+191
+00:06:31,010 --> 00:06:32,730
+y nunca más tienes que corregir los
+
+192
+00:06:32,810 --> 00:06:33,450
+rangos.
+
+193
+00:06:33,850 --> 00:06:34,650
+El resultado.
+
+194
+00:06:34,783 --> 00:06:35,530
+Tiempo:
+
+195
+00:06:35,743 --> 00:06:38,650
+la lista sin repetidos pasó de siete
+
+196
+00:06:38,690 --> 00:06:40,410
+fórmulas copiadas a una.
+
+197
+00:06:40,634 --> 00:06:42,010
+Precisión:
+
+198
+00:06:42,150 --> 00:06:44,650
+las dos formas dieron los mismos nombres.
+
+199
+00:06:44,863 --> 00:06:45,850
+Errores:
+
+200
+00:06:45,970 --> 00:06:48,890
+las funciones nuevas tienen trampas, pero todas
+
+201
+00:06:48,917 --> 00:06:51,210
+se ven, y todas tienen solución.
+
+202
+00:06:51,490 --> 00:06:52,810
+Calidad:
+
+203
+00:06:52,970 --> 00:06:55,930
+una fórmula corta se entiende, se revisa
+
+204
+00:06:56,010 --> 00:06:58,330
+y se mantiene mucho mejor que una
+
+205
+00:06:58,390 --> 00:07:00,170
+columna de fórmulas largas.
+
+206
+00:07:00,570 --> 00:07:03,050
+En mis archivos, estas tres funciones reemplazaron
+
+207
+00:07:03,107 --> 00:07:05,930
+muchas tablas dinámicas pequeñas que solo usaba
+
+208
+00:07:05,962 --> 00:07:06,970
+para sacar listas.
+
+209
+00:07:07,250 --> 00:07:09,050
+Y lo que más agradezco es que
+
+210
+00:07:09,114 --> 00:07:11,370
+cualquiera puede leer la fórmula y entender
+
+211
+00:07:11,430 --> 00:07:12,010
+qué hace.
+
+212
+00:07:12,410 --> 00:07:13,210
+El veredicto:
+
+213
+00:07:13,423 --> 00:07:16,170
+si tienes Microsoft trescientos sesenta y cinco
+
+214
+00:07:16,370 --> 00:07:19,290
+o Excel dos mil veintiuno, filtrar,
+
+215
+00:07:19,490 --> 00:07:22,410
+únicos y ordenar deberían ser parte de
+
+216
+00:07:22,463 --> 00:07:23,810
+tu día a día.
+
+217
+00:07:24,037 --> 00:07:25,530
+Lo que sigue valiendo:
+
+218
+00:07:25,654 --> 00:07:28,490
+trabajar con tablas, y dejar
+
+219
+00:07:28,540 --> 00:07:30,490
+espacio libre para que las fórmulas se
+
+220
+00:07:30,530 --> 00:07:31,730
+derramen.
+
+221
+00:07:31,957 --> 00:07:33,930
+Lo que deberías dejar de hacer:
+
+222
+00:07:34,190 --> 00:07:36,970
+copiar fórmulas larguísimas fila por
+
+223
+00:07:37,050 --> 00:07:39,930
+fila, y usar rangos fijos que no
+
+224
+00:07:39,990 --> 00:07:40,490
+crecen.
+
+225
+00:07:40,890 --> 00:07:41,930
+Te dejo un reto.
+
+226
+00:07:42,070 --> 00:07:44,890
+Con tus propios datos, saca la
+
+227
+00:07:44,957 --> 00:07:47,530
+lista de productos sin repetidos y en
+
+228
+00:07:47,597 --> 00:07:50,170
+orden, y al lado, el total de
+
+229
+00:07:50,234 --> 00:07:51,130
+cada producto.
+
+230
+00:07:51,386 --> 00:07:53,930
+Solo con dos fórmulas.
+
+231
+00:07:54,090 --> 00:07:56,650
+Si lo logras, cuéntame qué
+
+232
+00:07:56,690 --> 00:07:57,930
+fórmulas usaste.
+
+233
+00:07:58,330 --> 00:07:59,770
+Cuéntame en los comentarios:
+
+234
+00:08:00,050 --> 00:08:02,970
+¿todavía usas índice y coincidir
+
+235
+00:08:03,002 --> 00:08:04,250
+para estas tareas?
+
+236
+00:08:04,410 --> 00:08:06,170
+¿O ya te pasaste a las funciones
+
+237
+00:08:06,239 --> 00:08:06,970
+nuevas?
+
+238
+00:08:07,370 --> 00:08:09,610
+En el canal tienes videos de filtrar,
+
+239
+00:08:09,810 --> 00:08:12,410
+únicos y ordenar que explican estas funciones
+
+240
+00:08:12,450 --> 00:08:15,290
+con mayor profundidad, con pantallas reales de
+
+241
+00:08:15,370 --> 00:08:15,850
+Excel.
+
+242
+00:08:16,250 --> 00:08:18,730
+Y pásate por la tienda, en edwin
+
+243
+00:08:18,790 --> 00:08:21,370
+ortiz punto net, donde encontrarás
+
+244
+00:08:21,473 --> 00:08:24,090
+muchas soluciones hechas con Excel.
+
+245
+00:08:24,490 --> 00:08:26,410
+En el próximo video pongo frente a
+
+246
+00:08:26,444 --> 00:08:28,090
+frente a Power Query y a las
+
+247
+00:08:28,130 --> 00:08:30,490
+fórmulas, con un archivo que llega con
+
+248
+00:08:30,530 --> 00:08:32,730
+las columnas en otro orden.
+
+249
+00:08:32,770 --> 00:08:34,570
+Suscríbete para no perdértelo.
+
+250
+00:08:34,610 --> 00:08:35,530
+Y recuerda:
+
+251
+00:08:35,583 --> 00:08:37,930
+vamos en busca del poder tecnológico.

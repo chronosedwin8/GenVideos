@@ -1,0 +1,470 @@
+{
+  "num": "03",
+  "titulo": "El caso: el Mundial de los goles",
+  "texto": "Un dato para empezar. El Mundial de dos mil veintiséis fue el más goleador de la historia: trescientos ocho goles en ciento cuatro partidos. El récord anterior era de Catar dos mil veintidós, con ciento setenta y dos goles. Claro, ahora jugaron cuarenta y ocho selecciones y hubo muchos más partidos. Ahora imagina que llevas el registro de cada partido en una hoja de Excel. ¿Cómo sacas ese total sin equivocarte? No hace falta sumar uno por uno: lo haces con una sola función. Y esa función es la protagonista de hoy.",
+  "texto_tts": "Un dato para empezar. El Mundial de dos mil veintiséis fue el más goleador de la historia: trescientos ocho goles en ciento cuatro partidos. El récord anterior era de Catar dos mil veintidós, con ciento setenta y dos goles. Claro, ahora jugaron cuarenta y ocho selecciones y hubo muchos más partidos. Ahora imagina que llevas el registro de cada partido en una hoja de Excel. ¿Cómo sacas ese total sin equivocarte? No hace falta sumar uno por uno: lo haces con una sola función. Y esa función es la protagonista de hoy.",
+  "modelo": "eleven_v3",
+  "duracion": 37.36,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "dato",
+      "inicio": 0.224,
+      "fin": 0.48
+    },
+    {
+      "texto": "para",
+      "inicio": 0.528,
+      "fin": 0.72
+    },
+    {
+      "texto": "empezar.",
+      "inicio": 0.773,
+      "fin": 1.36
+    },
+    {
+      "texto": "El",
+      "inicio": 1.573,
+      "fin": 2.0
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 2.048,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.453,
+      "fin": 2.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.58,
+      "fin": 2.64
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.7,
+      "fin": 2.88
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 2.933,
+      "fin": 3.52
+    },
+    {
+      "texto": "fue",
+      "inicio": 3.64,
+      "fin": 4.0
+    },
+    {
+      "texto": "el",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "más",
+      "inicio": 4.12,
+      "fin": 4.24
+    },
+    {
+      "texto": "goleador",
+      "inicio": 4.293,
+      "fin": 4.72
+    },
+    {
+      "texto": "de",
+      "inicio": 4.773,
+      "fin": 4.88
+    },
+    {
+      "texto": "la",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "historia:",
+      "inicio": 5.013,
+      "fin": 6.08
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 6.144,
+      "fin": 6.72
+    },
+    {
+      "texto": "ocho",
+      "inicio": 6.88,
+      "fin": 7.12
+    },
+    {
+      "texto": "goles",
+      "inicio": 7.227,
+      "fin": 7.68
+    },
+    {
+      "texto": "en",
+      "inicio": 7.787,
+      "fin": 8.0
+    },
+    {
+      "texto": "ciento",
+      "inicio": 8.04,
+      "fin": 8.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 8.297,
+      "fin": 8.64
+    },
+    {
+      "texto": "partidos.",
+      "inicio": 8.72,
+      "fin": 9.44
+    },
+    {
+      "texto": "El",
+      "inicio": 9.653,
+      "fin": 10.08
+    },
+    {
+      "texto": "récord",
+      "inicio": 10.133,
+      "fin": 10.48
+    },
+    {
+      "texto": "anterior",
+      "inicio": 10.542,
+      "fin": 11.04
+    },
+    {
+      "texto": "era",
+      "inicio": 11.18,
+      "fin": 11.6
+    },
+    {
+      "texto": "de",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "Catar",
+      "inicio": 11.88,
+      "fin": 12.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.36,
+      "fin": 12.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "veintidós,",
+      "inicio": 12.693,
+      "fin": 13.44
+    },
+    {
+      "texto": "con",
+      "inicio": 13.56,
+      "fin": 13.92
+    },
+    {
+      "texto": "ciento",
+      "inicio": 14.04,
+      "fin": 14.4
+    },
+    {
+      "texto": "setenta",
+      "inicio": 14.48,
+      "fin": 14.96
+    },
+    {
+      "texto": "y",
+      "inicio": 15.0,
+      "fin": 15.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.06,
+      "fin": 15.12
+    },
+    {
+      "texto": "goles.",
+      "inicio": 15.2,
+      "fin": 16.08
+    },
+    {
+      "texto": "Claro,",
+      "inicio": 16.107,
+      "fin": 16.56
+    },
+    {
+      "texto": "ahora",
+      "inicio": 16.613,
+      "fin": 16.88
+    },
+    {
+      "texto": "jugaron",
+      "inicio": 16.92,
+      "fin": 17.28
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 17.307,
+      "fin": 17.72
+    },
+    {
+      "texto": "y",
+      "inicio": 17.74,
+      "fin": 17.76
+    },
+    {
+      "texto": "ocho",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "selecciones",
+      "inicio": 17.984,
+      "fin": 18.96
+    },
+    {
+      "texto": "y",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "hubo",
+      "inicio": 19.22,
+      "fin": 19.36
+    },
+    {
+      "texto": "muchos",
+      "inicio": 19.406,
+      "fin": 19.68
+    },
+    {
+      "texto": "más",
+      "inicio": 19.72,
+      "fin": 19.84
+    },
+    {
+      "texto": "partidos.",
+      "inicio": 19.904,
+      "fin": 21.12
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 21.173,
+      "fin": 21.36
+    },
+    {
+      "texto": "imagina",
+      "inicio": 21.408,
+      "fin": 21.84
+    },
+    {
+      "texto": "que",
+      "inicio": 21.88,
+      "fin": 22.0
+    },
+    {
+      "texto": "llevas",
+      "inicio": 22.048,
+      "fin": 22.4
+    },
+    {
+      "texto": "el",
+      "inicio": 22.453,
+      "fin": 22.56
+    },
+    {
+      "texto": "registro",
+      "inicio": 22.622,
+      "fin": 23.12
+    },
+    {
+      "texto": "de",
+      "inicio": 23.2,
+      "fin": 23.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 23.408,
+      "fin": 23.6
+    },
+    {
+      "texto": "partido",
+      "inicio": 23.71,
+      "fin": 24.48
+    },
+    {
+      "texto": "en",
+      "inicio": 24.613,
+      "fin": 24.88
+    },
+    {
+      "texto": "una",
+      "inicio": 24.94,
+      "fin": 25.12
+    },
+    {
+      "texto": "hoja",
+      "inicio": 25.173,
+      "fin": 25.36
+    },
+    {
+      "texto": "de",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 25.52,
+      "fin": 26.8
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 26.84,
+      "fin": 27.04
+    },
+    {
+      "texto": "sacas",
+      "inicio": 27.1,
+      "fin": 27.44
+    },
+    {
+      "texto": "ese",
+      "inicio": 27.48,
+      "fin": 27.6
+    },
+    {
+      "texto": "total",
+      "inicio": 27.667,
+      "fin": 28.0
+    },
+    {
+      "texto": "sin",
+      "inicio": 28.06,
+      "fin": 28.24
+    },
+    {
+      "texto": "equivocarte?",
+      "inicio": 28.293,
+      "fin": 29.2
+    },
+    {
+      "texto": "No",
+      "inicio": 29.52,
+      "fin": 30.16
+    },
+    {
+      "texto": "hace",
+      "inicio": 30.208,
+      "fin": 30.4
+    },
+    {
+      "texto": "falta",
+      "inicio": 30.453,
+      "fin": 30.72
+    },
+    {
+      "texto": "sumar",
+      "inicio": 30.76,
+      "fin": 31.04
+    },
+    {
+      "texto": "uno",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "texto": "por",
+      "inicio": 31.26,
+      "fin": 31.44
+    },
+    {
+      "texto": "uno:",
+      "inicio": 31.5,
+      "fin": 32.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.347,
+      "fin": 32.4
+    },
+    {
+      "texto": "haces",
+      "inicio": 32.44,
+      "fin": 32.72
+    },
+    {
+      "texto": "con",
+      "inicio": 32.78,
+      "fin": 32.96
+    },
+    {
+      "texto": "una",
+      "inicio": 33.02,
+      "fin": 33.2
+    },
+    {
+      "texto": "sola",
+      "inicio": 33.264,
+      "fin": 33.52
+    },
+    {
+      "texto": "función.",
+      "inicio": 33.6,
+      "fin": 34.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 34.92,
+      "fin": 34.96
+    },
+    {
+      "texto": "esa",
+      "inicio": 35.02,
+      "fin": 35.2
+    },
+    {
+      "texto": "función",
+      "inicio": 35.26,
+      "fin": 35.68
+    },
+    {
+      "texto": "es",
+      "inicio": 35.787,
+      "fin": 36.0
+    },
+    {
+      "texto": "la",
+      "inicio": 36.053,
+      "fin": 36.16
+    },
+    {
+      "texto": "protagonista",
+      "inicio": 36.213,
+      "fin": 36.88
+    },
+    {
+      "texto": "de",
+      "inicio": 36.933,
+      "fin": 37.04
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 37.08,
+      "fin": 37.36
+    }
+  ]
+}

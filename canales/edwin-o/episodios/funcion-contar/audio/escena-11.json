@@ -1,0 +1,335 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: el porcentaje de avance",
+  "texto": "Sexto ejemplo, uno muy práctico. Quiero saber qué porcentaje de los pedidos ya tiene precio. Divido contar de la columna de valores, entre filas del mismo rango. La función filas me dice cuántas filas tiene el rango: diez. Seis entre diez: sesenta por ciento. Le doy formato de porcentaje, y tengo un indicador de avance que sube solo cada vez que alguien llena un precio.",
+  "texto_tts": "Sexto ejemplo, uno muy práctico. Quiero saber qué porcentaje de los pedidos ya tiene precio. Divido contar de la columna de valores, entre filas del mismo rango. La función filas me dice cuántas filas tiene el rango: diez. Seis entre diez: sesenta por ciento. Le doy formato de porcentaje, y tengo un indicador de avance que sube solo cada vez que alguien llena un precio.",
+  "modelo": "eleven_v3",
+  "duracion": 28.48,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.42,
+      "fin": 0.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "muy",
+      "inicio": 0.86,
+      "fin": 1.04
+    },
+    {
+      "texto": "práctico.",
+      "inicio": 1.08,
+      "fin": 1.84
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 2.107,
+      "fin": 2.8
+    },
+    {
+      "texto": "saber",
+      "inicio": 2.853,
+      "fin": 3.12
+    },
+    {
+      "texto": "qué",
+      "inicio": 3.18,
+      "fin": 3.36
+    },
+    {
+      "texto": "porcentaje",
+      "inicio": 3.44,
+      "fin": 4.16
+    },
+    {
+      "texto": "de",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "los",
+      "inicio": 4.26,
+      "fin": 4.32
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 4.4,
+      "fin": 4.88
+    },
+    {
+      "texto": "ya",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.093,
+      "fin": 5.36
+    },
+    {
+      "texto": "precio.",
+      "inicio": 5.429,
+      "fin": 5.92
+    },
+    {
+      "texto": "Divido",
+      "inicio": 6.26,
+      "fin": 7.44
+    },
+    {
+      "texto": "contar",
+      "inicio": 7.543,
+      "fin": 8.16
+    },
+    {
+      "texto": "de",
+      "inicio": 8.267,
+      "fin": 8.48
+    },
+    {
+      "texto": "la",
+      "inicio": 8.507,
+      "fin": 8.56
+    },
+    {
+      "texto": "columna",
+      "inicio": 8.61,
+      "fin": 8.96
+    },
+    {
+      "texto": "de",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "valores,",
+      "inicio": 9.11,
+      "fin": 9.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 9.773,
+      "fin": 10.24
+    },
+    {
+      "texto": "filas",
+      "inicio": 10.32,
+      "fin": 10.8
+    },
+    {
+      "texto": "del",
+      "inicio": 10.88,
+      "fin": 11.12
+    },
+    {
+      "texto": "mismo",
+      "inicio": 11.173,
+      "fin": 11.44
+    },
+    {
+      "texto": "rango.",
+      "inicio": 11.48,
+      "fin": 11.92
+    },
+    {
+      "texto": "La",
+      "inicio": 12.213,
+      "fin": 12.8
+    },
+    {
+      "texto": "función",
+      "inicio": 12.86,
+      "fin": 13.28
+    },
+    {
+      "texto": "filas",
+      "inicio": 13.42,
+      "fin": 14.08
+    },
+    {
+      "texto": "me",
+      "inicio": 14.187,
+      "fin": 14.4
+    },
+    {
+      "texto": "dice",
+      "inicio": 14.448,
+      "fin": 14.64
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 14.773,
+      "fin": 15.36
+    },
+    {
+      "texto": "filas",
+      "inicio": 15.42,
+      "fin": 15.68
+    },
+    {
+      "texto": "tiene",
+      "inicio": 15.72,
+      "fin": 15.92
+    },
+    {
+      "texto": "el",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "rango:",
+      "inicio": 16.08,
+      "fin": 16.72
+    },
+    {
+      "texto": "diez.",
+      "inicio": 16.78,
+      "fin": 17.36
+    },
+    {
+      "texto": "Seis",
+      "inicio": 17.653,
+      "fin": 18.32
+    },
+    {
+      "texto": "entre",
+      "inicio": 18.4,
+      "fin": 18.8
+    },
+    {
+      "texto": "diez:",
+      "inicio": 18.86,
+      "fin": 19.68
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 19.72,
+      "fin": 20.08
+    },
+    {
+      "texto": "por",
+      "inicio": 20.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 20.32,
+      "fin": 20.8
+    },
+    {
+      "texto": "Le",
+      "inicio": 21.04,
+      "fin": 21.52
+    },
+    {
+      "texto": "doy",
+      "inicio": 21.547,
+      "fin": 21.84
+    },
+    {
+      "texto": "formato",
+      "inicio": 21.87,
+      "fin": 22.08
+    },
+    {
+      "texto": "de",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "porcentaje,",
+      "inicio": 22.2,
+      "fin": 22.96
+    },
+    {
+      "texto": "y",
+      "inicio": 23.36,
+      "fin": 23.76
+    },
+    {
+      "texto": "tengo",
+      "inicio": 23.827,
+      "fin": 24.16
+    },
+    {
+      "texto": "un",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "indicador",
+      "inicio": 24.293,
+      "fin": 24.8
+    },
+    {
+      "texto": "de",
+      "inicio": 24.827,
+      "fin": 24.88
+    },
+    {
+      "texto": "avance",
+      "inicio": 24.907,
+      "fin": 25.36
+    },
+    {
+      "texto": "que",
+      "inicio": 25.42,
+      "fin": 25.6
+    },
+    {
+      "texto": "sube",
+      "inicio": 25.66,
+      "fin": 25.92
+    },
+    {
+      "texto": "solo",
+      "inicio": 26.016,
+      "fin": 26.4
+    },
+    {
+      "texto": "cada",
+      "inicio": 26.48,
+      "fin": 26.8
+    },
+    {
+      "texto": "vez",
+      "inicio": 26.84,
+      "fin": 26.96
+    },
+    {
+      "texto": "que",
+      "inicio": 27.0,
+      "fin": 27.12
+    },
+    {
+      "texto": "alguien",
+      "inicio": 27.16,
+      "fin": 27.44
+    },
+    {
+      "texto": "llena",
+      "inicio": 27.56,
+      "fin": 27.84
+    },
+    {
+      "texto": "un",
+      "inicio": 27.893,
+      "fin": 28.0
+    },
+    {
+      "texto": "precio.",
+      "inicio": 28.057,
+      "fin": 28.48
+    }
+  ]
+}

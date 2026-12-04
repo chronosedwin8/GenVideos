@@ -1,0 +1,405 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: la columna completa con el punto",
+  "texto": "Quinto ejemplo, con la novedad del principio. Si tu lista crece cada semana, puedes contar la columna completa: contara de K dos puntos K, y le restas uno por el encabezado. Funciona, pero Excel revisa la columna entera. En Excel trescientos sesenta y cinco, escribe un punto justo después de los dos puntos: K, dos puntos, punto, K. Ahora Excel solo mira hasta la última fila con datos. Ojo: la fórmula solo funciona en Excel trescientos sesenta y cinco.",
+  "texto_tts": "Quinto ejemplo, con la novedad del principio. Si tu lista crece cada semana, puedes contar la columna completa: contara de K dos puntos K, y le restas uno por el encabezado. Funciona, pero Excel revisa la columna entera. En Excel trescientos sesenta y cinco, escribe un punto justo después de los dos puntos: K, dos puntos, punto, K. Ahora Excel solo mira hasta la última fila con datos. Ojo: la fórmula solo funciona en Excel trescientos sesenta y cinco.",
+  "modelo": "eleven_v3",
+  "duracion": 31.2,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "con",
+      "inicio": 0.74,
+      "fin": 0.8
+    },
+    {
+      "texto": "la",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "novedad",
+      "inicio": 1.0,
+      "fin": 1.36
+    },
+    {
+      "texto": "del",
+      "inicio": 1.38,
+      "fin": 1.44
+    },
+    {
+      "texto": "principio.",
+      "inicio": 1.496,
+      "fin": 2.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.347,
+      "fin": 2.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "lista",
+      "inicio": 3.093,
+      "fin": 3.36
+    },
+    {
+      "texto": "crece",
+      "inicio": 3.4,
+      "fin": 3.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 3.728,
+      "fin": 3.92
+    },
+    {
+      "texto": "semana,",
+      "inicio": 3.989,
+      "fin": 4.56
+    },
+    {
+      "texto": "puedes",
+      "inicio": 4.606,
+      "fin": 4.88
+    },
+    {
+      "texto": "contar",
+      "inicio": 4.926,
+      "fin": 5.2
+    },
+    {
+      "texto": "la",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "columna",
+      "inicio": 5.33,
+      "fin": 5.68
+    },
+    {
+      "texto": "completa:",
+      "inicio": 5.742,
+      "fin": 6.56
+    },
+    {
+      "texto": "contara",
+      "inicio": 6.624,
+      "fin": 7.12
+    },
+    {
+      "texto": "de",
+      "inicio": 7.147,
+      "fin": 7.2
+    },
+    {
+      "texto": "K",
+      "inicio": 7.48,
+      "fin": 7.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.84,
+      "fin": 8.08
+    },
+    {
+      "texto": "puntos",
+      "inicio": 8.137,
+      "fin": 8.48
+    },
+    {
+      "texto": "K,",
+      "inicio": 8.6,
+      "fin": 8.88
+    },
+    {
+      "texto": "y",
+      "inicio": 9.16,
+      "fin": 9.44
+    },
+    {
+      "texto": "le",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "restas",
+      "inicio": 9.584,
+      "fin": 10.0
+    },
+    {
+      "texto": "uno",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "por",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "el",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "encabezado.",
+      "inicio": 10.54,
+      "fin": 11.28
+    },
+    {
+      "texto": "Funciona,",
+      "inicio": 11.44,
+      "fin": 12.48
+    },
+    {
+      "texto": "pero",
+      "inicio": 12.512,
+      "fin": 12.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 12.693,
+      "fin": 12.96
+    },
+    {
+      "texto": "revisa",
+      "inicio": 13.013,
+      "fin": 13.36
+    },
+    {
+      "texto": "la",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "columna",
+      "inicio": 13.48,
+      "fin": 13.76
+    },
+    {
+      "texto": "entera.",
+      "inicio": 13.82,
+      "fin": 14.32
+    },
+    {
+      "texto": "En",
+      "inicio": 14.533,
+      "fin": 14.96
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.0,
+      "fin": 15.2
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 15.248,
+      "fin": 15.68
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 15.72,
+      "fin": 16.08
+    },
+    {
+      "texto": "y",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 16.213,
+      "fin": 16.64
+    },
+    {
+      "texto": "escribe",
+      "inicio": 16.693,
+      "fin": 17.04
+    },
+    {
+      "texto": "un",
+      "inicio": 17.12,
+      "fin": 17.28
+    },
+    {
+      "texto": "punto",
+      "inicio": 17.373,
+      "fin": 17.84
+    },
+    {
+      "texto": "justo",
+      "inicio": 17.92,
+      "fin": 18.32
+    },
+    {
+      "texto": "después",
+      "inicio": 18.37,
+      "fin": 18.72
+    },
+    {
+      "texto": "de",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "los",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "puntos:",
+      "inicio": 19.2,
+      "fin": 20.08
+    },
+    {
+      "texto": "K,",
+      "inicio": 20.24,
+      "fin": 20.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.76,
+      "fin": 20.88
+    },
+    {
+      "texto": "puntos,",
+      "inicio": 20.971,
+      "fin": 21.84
+    },
+    {
+      "texto": "punto,",
+      "inicio": 21.907,
+      "fin": 22.48
+    },
+    {
+      "texto": "K.",
+      "inicio": 22.6,
+      "fin": 22.88
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 23.173,
+      "fin": 23.84
+    },
+    {
+      "texto": "Excel",
+      "inicio": 23.907,
+      "fin": 24.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 24.288,
+      "fin": 24.48
+    },
+    {
+      "texto": "mira",
+      "inicio": 24.52,
+      "fin": 24.72
+    },
+    {
+      "texto": "hasta",
+      "inicio": 24.747,
+      "fin": 24.88
+    },
+    {
+      "texto": "la",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "última",
+      "inicio": 25.017,
+      "fin": 25.36
+    },
+    {
+      "texto": "fila",
+      "inicio": 25.408,
+      "fin": 25.6
+    },
+    {
+      "texto": "con",
+      "inicio": 25.64,
+      "fin": 25.76
+    },
+    {
+      "texto": "datos.",
+      "inicio": 25.84,
+      "fin": 26.4
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 26.72,
+      "fin": 27.36
+    },
+    {
+      "texto": "la",
+      "inicio": 27.493,
+      "fin": 27.76
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 27.84,
+      "fin": 28.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 28.32,
+      "fin": 28.64
+    },
+    {
+      "texto": "funciona",
+      "inicio": 28.693,
+      "fin": 29.12
+    },
+    {
+      "texto": "en",
+      "inicio": 29.147,
+      "fin": 29.2
+    },
+    {
+      "texto": "Excel",
+      "inicio": 29.267,
+      "fin": 29.6
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 29.648,
+      "fin": 30.2
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 30.23,
+      "fin": 30.56
+    },
+    {
+      "texto": "y",
+      "inicio": 30.6,
+      "fin": 30.64
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 30.707,
+      "fin": 31.2
+    }
+  ]
+}

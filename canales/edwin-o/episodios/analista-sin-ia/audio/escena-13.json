@@ -1,0 +1,335 @@
+{
+  "num": "13",
+  "titulo": "El detalle que nadie conocía",
+  "texto": "Entonces investigué por mi cuenta. Probé esa fecha con la configuración de España, de Colombia y de México, y las tres fallaron. Hasta que encontré la causa: Power Query, en español, espera la abreviatura del mes con punto. Seis, abr punto, dos mil veintiséis, sí se convierte. Agregué una línea al código para ponerle el punto, y con ese arreglo, las siete filas quedaron perfectas.",
+  "texto_tts": "Entonces investigué por mi cuenta. Probé esa fecha con la configuración de España, de Colombia y de México, y las tres fallaron. Hasta que encontré la causa: Power Query, en español, espera la abreviatura del mes con punto. Seis, abr punto, dos mil veintiséis, sí se convierte. Agregué una línea al código para ponerle el punto, y con ese arreglo, las siete filas quedaron perfectas.",
+  "modelo": "eleven_v3",
+  "duracion": 28.24,
+  "palabras": [
+    {
+      "texto": "Entonces",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "investigué",
+      "inicio": 0.444,
+      "fin": 0.88
+    },
+    {
+      "texto": "por",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "mi",
+      "inicio": 1.093,
+      "fin": 1.2
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 1.257,
+      "fin": 1.68
+    },
+    {
+      "texto": "Probé",
+      "inicio": 1.808,
+      "fin": 2.4
+    },
+    {
+      "texto": "esa",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "fecha",
+      "inicio": 2.627,
+      "fin": 2.96
+    },
+    {
+      "texto": "con",
+      "inicio": 3.02,
+      "fin": 3.2
+    },
+    {
+      "texto": "la",
+      "inicio": 3.227,
+      "fin": 3.28
+    },
+    {
+      "texto": "configuración",
+      "inicio": 3.324,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "España,",
+      "inicio": 4.069,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 4.773,
+      "fin": 5.2
+    },
+    {
+      "texto": "y",
+      "inicio": 5.28,
+      "fin": 5.36
+    },
+    {
+      "texto": "de",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "México,",
+      "inicio": 5.577,
+      "fin": 6.4
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "las",
+      "inicio": 6.54,
+      "fin": 6.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.752,
+      "fin": 6.88
+    },
+    {
+      "texto": "fallaron.",
+      "inicio": 6.928,
+      "fin": 7.96
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 8.22,
+      "fin": 8.56
+    },
+    {
+      "texto": "que",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "encontré",
+      "inicio": 8.76,
+      "fin": 9.12
+    },
+    {
+      "texto": "la",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "causa:",
+      "inicio": 9.28,
+      "fin": 9.76
+    },
+    {
+      "texto": "Power",
+      "inicio": 9.96,
+      "fin": 10.96
+    },
+    {
+      "texto": "Query,",
+      "inicio": 11.04,
+      "fin": 11.6
+    },
+    {
+      "texto": "en",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "español,",
+      "inicio": 11.83,
+      "fin": 12.4
+    },
+    {
+      "texto": "espera",
+      "inicio": 12.491,
+      "fin": 13.04
+    },
+    {
+      "texto": "la",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "abreviatura",
+      "inicio": 13.147,
+      "fin": 13.76
+    },
+    {
+      "texto": "del",
+      "inicio": 13.82,
+      "fin": 14.0
+    },
+    {
+      "texto": "mes",
+      "inicio": 14.08,
+      "fin": 14.32
+    },
+    {
+      "texto": "con",
+      "inicio": 14.4,
+      "fin": 14.64
+    },
+    {
+      "texto": "punto.",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "Seis,",
+      "inicio": 15.467,
+      "fin": 16.24
+    },
+    {
+      "texto": "abr",
+      "inicio": 16.4,
+      "fin": 16.96
+    },
+    {
+      "texto": "punto,",
+      "inicio": 17.067,
+      "fin": 17.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "mil",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 18.133,
+      "fin": 19.12
+    },
+    {
+      "texto": "sí",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "se",
+      "inicio": 19.653,
+      "fin": 19.76
+    },
+    {
+      "texto": "convierte.",
+      "inicio": 19.808,
+      "fin": 20.48
+    },
+    {
+      "texto": "Agregué",
+      "inicio": 20.88,
+      "fin": 21.92
+    },
+    {
+      "texto": "una",
+      "inicio": 21.96,
+      "fin": 22.08
+    },
+    {
+      "texto": "línea",
+      "inicio": 22.12,
+      "fin": 22.32
+    },
+    {
+      "texto": "al",
+      "inicio": 22.347,
+      "fin": 22.4
+    },
+    {
+      "texto": "código",
+      "inicio": 22.48,
+      "fin": 22.96
+    },
+    {
+      "texto": "para",
+      "inicio": 23.008,
+      "fin": 23.2
+    },
+    {
+      "texto": "ponerle",
+      "inicio": 23.253,
+      "fin": 23.6
+    },
+    {
+      "texto": "el",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "punto,",
+      "inicio": 23.76,
+      "fin": 24.56
+    },
+    {
+      "texto": "y",
+      "inicio": 24.6,
+      "fin": 24.64
+    },
+    {
+      "texto": "con",
+      "inicio": 24.68,
+      "fin": 24.8
+    },
+    {
+      "texto": "ese",
+      "inicio": 24.84,
+      "fin": 24.96
+    },
+    {
+      "texto": "arreglo,",
+      "inicio": 25.02,
+      "fin": 25.68
+    },
+    {
+      "texto": "las",
+      "inicio": 25.7,
+      "fin": 25.76
+    },
+    {
+      "texto": "siete",
+      "inicio": 25.84,
+      "fin": 26.16
+    },
+    {
+      "texto": "filas",
+      "inicio": 26.22,
+      "fin": 26.56
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 26.624,
+      "fin": 27.12
+    },
+    {
+      "texto": "perfectas.",
+      "inicio": 27.21,
+      "fin": 28.24
+    }
+  ]
+}

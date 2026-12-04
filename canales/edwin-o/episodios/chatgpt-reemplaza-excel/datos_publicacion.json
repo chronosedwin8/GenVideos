@@ -1,0 +1,100 @@
+{
+ "titulo": "¿ChatGPT puede reemplazar a Excel? Le di el mismo trabajo a los dos (prueba real)",
+ "titulos_alternativos": [
+  "ChatGPT vs Excel: prueba real con un archivo de ventas",
+  "¿Excel está acabado? Lo puse a prueba contra ChatGPT"
+ ],
+ "intro": "Le di a ChatGPT (plan gratuito) y a Excel el mismo archivo de ventas, con cuatro trampas escondidas. ChatGPT analizó rápido y encontró las cuatro… pero cuando le pedí un informe que se actualice solo, me dio fórmulas de Excel con dos errores: una que Excel rechaza y otra que devuelve ceros sin avisar. Todas las respuestas son reales y cada fórmula se probó en Excel.",
+ "aprenderas": [
+  "Qué hace bien ChatGPT con datos (y qué no)",
+  "Por qué Excel sigue siendo el sistema",
+  "El error silencioso de FECHA.MES con rangos derramados",
+  "Cómo armar un informe que se actualiza solo con Tablas",
+  "Tiempo, precisión, errores y calidad: el veredicto"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: por qué importa",
+  "04": "La paradoja",
+  "05": "El escenario",
+  "06": "Las trampas y las reglas",
+  "07": "Ronda 1: la pregunta",
+  "08": "Ronda 1: la respuesta",
+  "09": "Ronda 1: el marcador",
+  "10": "Ronda 2: llegan datos nuevos",
+  "11": "El accidente que se volvió prueba",
+  "12": "Ronda 3: la pregunta clave",
+  "13": "Lo que propuso",
+  "14": "Error 1: la fórmula que Excel rechaza",
+  "15": "Error 2: el error silencioso",
+  "16": "Resultado en cuatro criterios",
+  "17": "Quién gana",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Debate",
+  "21": "Canal y tienda",
+  "22": "Cierre"
+ },
+ "fuentes": [
+  "OpenAI: ChatGPT para Excel (beta 5 mar 2026; disponible en todos los planes desde el 5 may 2026)",
+  "Microsoft: modo agente de Copilot en Excel, disponible en ene 2026",
+  "Prueba propia del 28 nov 2026 en chatgpt.com (plan gratuito); fórmulas verificadas en Excel 365"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#ChatGPT",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "chatgpt vs excel",
+  "chatgpt excel",
+  "chatgpt reemplaza excel",
+  "ia en excel",
+  "excel esta muerto",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-03-02 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "ChatGPT me dio una fórmula que da puros ceros #shorts",
+   "descripcion": "FECHA.MES con un rango derramado: cero errores visibles y doce ceros. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "chatgpt vs excel",
+    "chatgpt excel",
+    "chatgpt reemplaza excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-03 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Le mandé los mismos datos 2 veces a ChatGPT #shorts",
+   "descripcion": "Mira cómo detectó las facturas repetidas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "chatgpt vs excel",
+    "chatgpt excel",
+    "chatgpt reemplaza excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-03-06 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

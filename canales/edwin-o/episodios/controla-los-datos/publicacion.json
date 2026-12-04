@@ -1,0 +1,60 @@
+{
+  "titulo": "Cómo impedir que alguien escriba información incorrecta en Excel (y cómo se la saltan)",
+  "descripcion": "Probé la validación de datos de cinco formas: escribiendo, copiando y pegando, pegando solo valores, en una hoja protegida y con datos que ya estaban. Solo detuvo el dato malo cuando se escribió con el teclado. Al pegar con Ctrl+V, el dato entró y la regla desapareció. Te muestro el caso de Samsung Securities (2018), cómo encontrar en dos clics los datos inválidos y tres formas de controlar mejor lo que se escribe.\n\nEn este video aprenderás:\n✅ Lo que la validación sí detiene\n✅ Por qué pegar se salta la validación\n✅ Rodear con un círculo datos no válidos\n✅ Listas que salen de una Tabla\n✅ Una columna de control\n✅ Formularios para capturar datos\n\n📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos\n\nCapítulos\n0:00 Provocación\n0:18 Bienvenida\n0:33 Contexto: el caso\n1:07 Por qué importa\n1:33 El escenario\n2:02 Las reglas del experimento\n2:18 Prueba 1: escribir\n2:43 Prueba 2: copiar y pegar\n3:14 Prueba 3: pegar solo valores\n3:37 Prueba 4: la hoja protegida\n4:02 Prueba 5: lo que ya estaba\n4:23 El truco: rodear con un círculo\n4:49 Resultado\n5:14 Solución 1: listas que crecen\n5:37 Solución 2: una columna de control\n6:00 Solución 3: otra forma de capturar\n6:26 La revisión semanal\n6:45 El aporte de Edwin\n6:59 Veredicto\n7:19 Tu reto\n7:38 Debate\n8:02 Cierre\n\n📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/\n🌐 Plantillas y cursos: https://www.edwinortiz.net\n\nFuentes\nBloomberg (12 abr 2018) y Korea Times: error de Samsung Securities con 2.800 millones de acciones\nPruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nLas voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.\n\nVamos en busca del poder tecnológico. 🚀\n#Excel #ValidacionDeDatos #ExcelSinFiltros\n\n🛒 Tienda de plantillas y recursos: https://www.edwinortiz.net/tienda/\n\nPuedes encontrar mucha más información en mi página web https://www.edwinortiz.net/ ademas también podrás ingresar a mi plataforma online de aprendizaje donde podrás realizar cursos acordes a tus necesidades en  https://www.miaulaweb.com/\n\nTe invito a que me sigas en twitter en @chronosedwin8  y en Instagram https://www.instagram.com/edwinortizherazo/\n\n\n►MI BLOG: https://www.edwinortiz.net/\n►AULA EN LINEA: https://aula.miaulaweb.com/\n►2do CANAL: https://www.youtube.com/user/chronosedwin8\n►FANPAGE: https://www.facebook.com/EdwinOrtizHerazo\n►TWITTER:https://twitter.com/chronosedwin8\n►MI EMPRESA: https://www.miaulaweb.com/\n►¿QUIÉN SOY?: https://www.linkedin.com/in/edwin-ortiz-herazo-a3714a47?trk=nav_responsive_tab_profile",
+  "tags": [
+    "validacion de datos excel",
+    "lista desplegable excel",
+    "rodear con un circulo datos no validos",
+    "evitar errores en excel",
+    "samsung fat finger",
+    "excel sin filtros",
+    "excel",
+    "trucos de excel",
+    "errores de excel",
+    "excel en español",
+    "excel 2027",
+    "excel con ia",
+    "curso de excel",
+    "edwin o"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2027-05-11 07:00",
+  "playlist": "Excel sin filtros",
+  "archivo": "render/controla-los-datos.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Copiar y pegar se salta tu validación de datos #shorts",
+      "descripcion": "El dato entra y la regla desaparece. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "validacion de datos excel",
+        "lista desplegable excel",
+        "rodear con un circulo datos no validos",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-12 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Encuentra los datos mal escritos en dos clics #shorts",
+      "descripcion": "Rodear con un círculo datos no válidos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+      "tags": [
+        "validacion de datos excel",
+        "lista desplegable excel",
+        "rodear con un circulo datos no validos",
+        "excel sin filtros",
+        "shorts"
+      ],
+      "programar": "2027-05-15 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

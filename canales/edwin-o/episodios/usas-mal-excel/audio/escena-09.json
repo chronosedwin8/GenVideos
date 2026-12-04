@@ -1,0 +1,530 @@
+{
+  "num": "09",
+  "titulo": "Error 2: no usar tablas",
+  "texto": "Error dos: trabajar con rangos sueltos en lugar de tablas. Con un rango, cada fila nueva queda por fuera de tus fórmulas, de tus gráficos y de tus tablas dinámicas, hasta que alguien se acuerde de ampliarlos. Con control T conviertes los datos en una tabla, y todo crece solo. Además, las fórmulas se leen mejor: ventas, columna monto, en lugar de B dos dos puntos B mil. Y la tabla trae regalos: los filtros ya vienen puestos, el formato se aplica solo a cada fila nueva, y en la pestaña de diseño de tabla activas una fila de totales con una sola casilla.",
+  "texto_tts": "Error dos: trabajar con rangos sueltos en lugar de tablas. Con un rango, cada fila nueva queda por fuera de tus fórmulas, de tus gráficos y de tus tablas dinámicas, hasta que alguien se acuerde de ampliarlos. Con control T conviertes los datos en una tabla, y todo crece solo. Además, las fórmulas se leen mejor: ventas, columna monto, en lugar de B dos dos puntos B mil. Y la tabla trae regalos: los filtros ya vienen puestos, el formato se aplica solo a cada fila nueva, y en la pestaña de diseño de tabla activas una fila de totales con una sola casilla.",
+  "modelo": "eleven_v3",
+  "duracion": 42.96,
+  "palabras": [
+    {
+      "texto": "Error",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.5,
+      "fin": 0.88
+    },
+    {
+      "texto": "trabajar",
+      "inicio": 0.978,
+      "fin": 1.76
+    },
+    {
+      "texto": "con",
+      "inicio": 1.82,
+      "fin": 2.0
+    },
+    {
+      "texto": "rangos",
+      "inicio": 2.064,
+      "fin": 2.4
+    },
+    {
+      "texto": "sueltos",
+      "inicio": 2.48,
+      "fin": 3.04
+    },
+    {
+      "texto": "en",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "lugar",
+      "inicio": 3.333,
+      "fin": 3.6
+    },
+    {
+      "texto": "de",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "tablas.",
+      "inicio": 3.84,
+      "fin": 4.48
+    },
+    {
+      "texto": "Con",
+      "inicio": 4.68,
+      "fin": 5.28
+    },
+    {
+      "texto": "un",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "rango,",
+      "inicio": 5.52,
+      "fin": 6.16
+    },
+    {
+      "texto": "cada",
+      "inicio": 6.208,
+      "fin": 6.4
+    },
+    {
+      "texto": "fila",
+      "inicio": 6.464,
+      "fin": 6.72
+    },
+    {
+      "texto": "nueva",
+      "inicio": 6.787,
+      "fin": 7.12
+    },
+    {
+      "texto": "queda",
+      "inicio": 7.187,
+      "fin": 7.52
+    },
+    {
+      "texto": "por",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "fuera",
+      "inicio": 7.733,
+      "fin": 8.0
+    },
+    {
+      "texto": "de",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "tus",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "fórmulas,",
+      "inicio": 8.32,
+      "fin": 8.96
+    },
+    {
+      "texto": "de",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "tus",
+      "inicio": 9.1,
+      "fin": 9.28
+    },
+    {
+      "texto": "gráficos",
+      "inicio": 9.333,
+      "fin": 9.92
+    },
+    {
+      "texto": "y",
+      "inicio": 10.04,
+      "fin": 10.16
+    },
+    {
+      "texto": "de",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "tus",
+      "inicio": 10.3,
+      "fin": 10.48
+    },
+    {
+      "texto": "tablas",
+      "inicio": 10.52,
+      "fin": 10.8
+    },
+    {
+      "texto": "dinámicas,",
+      "inicio": 10.84,
+      "fin": 11.92
+    },
+    {
+      "texto": "hasta",
+      "inicio": 11.973,
+      "fin": 12.24
+    },
+    {
+      "texto": "que",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "alguien",
+      "inicio": 12.44,
+      "fin": 12.72
+    },
+    {
+      "texto": "se",
+      "inicio": 12.773,
+      "fin": 12.88
+    },
+    {
+      "texto": "acuerde",
+      "inicio": 12.933,
+      "fin": 13.28
+    },
+    {
+      "texto": "de",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "ampliarlos.",
+      "inicio": 13.408,
+      "fin": 14.24
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.46,
+      "fin": 15.12
+    },
+    {
+      "texto": "control",
+      "inicio": 15.19,
+      "fin": 15.68
+    },
+    {
+      "texto": "T",
+      "inicio": 15.88,
+      "fin": 16.08
+    },
+    {
+      "texto": "conviertes",
+      "inicio": 16.16,
+      "fin": 16.72
+    },
+    {
+      "texto": "los",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "datos",
+      "inicio": 16.947,
+      "fin": 17.28
+    },
+    {
+      "texto": "en",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "una",
+      "inicio": 17.42,
+      "fin": 17.6
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 17.667,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 18.4,
+      "fin": 18.72
+    },
+    {
+      "texto": "crece",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "texto": "solo.",
+      "inicio": 19.28,
+      "fin": 19.68
+    },
+    {
+      "texto": "Además,",
+      "inicio": 19.851,
+      "fin": 21.12
+    },
+    {
+      "texto": "las",
+      "inicio": 21.14,
+      "fin": 21.2
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 21.28,
+      "fin": 21.76
+    },
+    {
+      "texto": "se",
+      "inicio": 21.787,
+      "fin": 21.84
+    },
+    {
+      "texto": "leen",
+      "inicio": 21.893,
+      "fin": 22.08
+    },
+    {
+      "texto": "mejor:",
+      "inicio": 22.147,
+      "fin": 23.2
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 23.28,
+      "fin": 24.04
+    },
+    {
+      "texto": "columna",
+      "inicio": 24.075,
+      "fin": 24.32
+    },
+    {
+      "texto": "monto,",
+      "inicio": 24.36,
+      "fin": 25.28
+    },
+    {
+      "texto": "en",
+      "inicio": 25.307,
+      "fin": 25.36
+    },
+    {
+      "texto": "lugar",
+      "inicio": 25.427,
+      "fin": 25.76
+    },
+    {
+      "texto": "de",
+      "inicio": 25.947,
+      "fin": 26.32
+    },
+    {
+      "texto": "B",
+      "inicio": 26.52,
+      "fin": 26.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 26.82,
+      "fin": 27.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.22,
+      "fin": 27.52
+    },
+    {
+      "texto": "puntos",
+      "inicio": 27.611,
+      "fin": 28.16
+    },
+    {
+      "texto": "B",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "mil.",
+      "inicio": 28.58,
+      "fin": 29.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.6,
+      "fin": 29.84
+    },
+    {
+      "texto": "la",
+      "inicio": 29.867,
+      "fin": 29.92
+    },
+    {
+      "texto": "tabla",
+      "inicio": 30.013,
+      "fin": 30.48
+    },
+    {
+      "texto": "trae",
+      "inicio": 30.56,
+      "fin": 30.88
+    },
+    {
+      "texto": "regalos:",
+      "inicio": 30.94,
+      "fin": 31.92
+    },
+    {
+      "texto": "los",
+      "inicio": 31.96,
+      "fin": 32.08
+    },
+    {
+      "texto": "filtros",
+      "inicio": 32.16,
+      "fin": 32.64
+    },
+    {
+      "texto": "ya",
+      "inicio": 32.72,
+      "fin": 32.88
+    },
+    {
+      "texto": "vienen",
+      "inicio": 32.907,
+      "fin": 33.12
+    },
+    {
+      "texto": "puestos,",
+      "inicio": 33.2,
+      "fin": 33.84
+    },
+    {
+      "texto": "el",
+      "inicio": 33.893,
+      "fin": 34.0
+    },
+    {
+      "texto": "formato",
+      "inicio": 34.08,
+      "fin": 34.64
+    },
+    {
+      "texto": "se",
+      "inicio": 34.693,
+      "fin": 34.8
+    },
+    {
+      "texto": "aplica",
+      "inicio": 34.827,
+      "fin": 35.12
+    },
+    {
+      "texto": "solo",
+      "inicio": 35.216,
+      "fin": 35.6
+    },
+    {
+      "texto": "a",
+      "inicio": 35.68,
+      "fin": 35.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 35.824,
+      "fin": 36.08
+    },
+    {
+      "texto": "fila",
+      "inicio": 36.128,
+      "fin": 36.32
+    },
+    {
+      "texto": "nueva,",
+      "inicio": 36.4,
+      "fin": 37.36
+    },
+    {
+      "texto": "y",
+      "inicio": 37.4,
+      "fin": 37.44
+    },
+    {
+      "texto": "en",
+      "inicio": 37.467,
+      "fin": 37.52
+    },
+    {
+      "texto": "la",
+      "inicio": 37.573,
+      "fin": 37.68
+    },
+    {
+      "texto": "pestaña",
+      "inicio": 37.72,
+      "fin": 38.16
+    },
+    {
+      "texto": "de",
+      "inicio": 38.187,
+      "fin": 38.24
+    },
+    {
+      "texto": "diseño",
+      "inicio": 38.309,
+      "fin": 38.72
+    },
+    {
+      "texto": "de",
+      "inicio": 38.747,
+      "fin": 38.8
+    },
+    {
+      "texto": "tabla",
+      "inicio": 38.88,
+      "fin": 39.28
+    },
+    {
+      "texto": "activas",
+      "inicio": 39.373,
+      "fin": 40.0
+    },
+    {
+      "texto": "una",
+      "inicio": 40.1,
+      "fin": 40.4
+    },
+    {
+      "texto": "fila",
+      "inicio": 40.464,
+      "fin": 40.72
+    },
+    {
+      "texto": "de",
+      "inicio": 40.747,
+      "fin": 40.8
+    },
+    {
+      "texto": "totales",
+      "inicio": 40.86,
+      "fin": 41.44
+    },
+    {
+      "texto": "con",
+      "inicio": 41.52,
+      "fin": 41.76
+    },
+    {
+      "texto": "una",
+      "inicio": 41.82,
+      "fin": 42.0
+    },
+    {
+      "texto": "sola",
+      "inicio": 42.064,
+      "fin": 42.32
+    },
+    {
+      "texto": "casilla.",
+      "inicio": 42.38,
+      "fin": 42.96
+    }
+  ]
+}

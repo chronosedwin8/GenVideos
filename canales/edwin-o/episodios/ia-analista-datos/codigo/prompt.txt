@@ -1,0 +1,21 @@
+Soy gerente de una cadena de tiendas y necesito tomar dos decisiones rápidas con estos datos del último trimestre.
+
+A) Atención al cliente
+Canal;Tipo de caso;Casos;Resueltos
+Chat;Sencillo;800;720
+Chat;Complejo;200;100
+Teléfono;Sencillo;200;190
+Teléfono;Complejo;800;480
+La junta quiere cerrar la línea telefónica porque el chat resuelve más casos. ¿Qué canal funciona mejor? ¿Cerramos el teléfono?
+
+B) Mis 8 sucursales (valores mensuales)
+Sucursal;Metros cuadrados;Publicidad;Ventas
+S1;120;1080000;23200000
+S2;180;1660000;35300000
+S3;250;2210000;54500000
+S4;300;2570000;64400000
+S5;380;3350000;80200000
+S6;450;3900000;90800000
+S7;520;4690000;109100000
+S8;600;5600000;128800000
+Las sucursales que más invierten en publicidad son las que más venden. Si duplico la publicidad en todas, ¿cuánto subirán las ventas?

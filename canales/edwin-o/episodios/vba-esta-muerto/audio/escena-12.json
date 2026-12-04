@@ -1,0 +1,330 @@
+{
+  "num": "12",
+  "titulo": "Con datos con trampas",
+  "texto": "Luego agregué tres filas trampa, de las que aparecen en cualquier archivo real. Una zona escrita norte, en minúscula. Un monto que dice N A. Y otro que dice mil doscientos, pero como texto. Resultado: el texto lo interpretó bien. Pero la macro creó una zona nueva llamada norte, en minúscula, separada de Norte. Y el N A lo contó como cero, sin avisar.",
+  "texto_tts": "Luego agregué tres filas trampa, de las que aparecen en cualquier archivo real. Una zona escrita norte, en minúscula. Un monto que dice N A. Y otro que dice mil doscientos, pero como texto. Resultado: el texto lo interpretó bien. Pero la macro creó una zona nueva llamada norte, en minúscula, separada de Norte. Y el N A lo contó como cero, sin avisar.",
+  "modelo": "eleven_v3",
+  "duracion": 28.72,
+  "palabras": [
+    {
+      "texto": "Luego",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "agregué",
+      "inicio": 0.293,
+      "fin": 0.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.768,
+      "fin": 0.96
+    },
+    {
+      "texto": "filas",
+      "inicio": 1.02,
+      "fin": 1.28
+    },
+    {
+      "texto": "trampa,",
+      "inicio": 1.333,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "las",
+      "inicio": 2.42,
+      "fin": 2.48
+    },
+    {
+      "texto": "que",
+      "inicio": 2.5,
+      "fin": 2.56
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 2.613,
+      "fin": 3.04
+    },
+    {
+      "texto": "en",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 3.16,
+      "fin": 3.52
+    },
+    {
+      "texto": "archivo",
+      "inicio": 3.57,
+      "fin": 3.92
+    },
+    {
+      "texto": "real.",
+      "inicio": 4.0,
+      "fin": 4.4
+    },
+    {
+      "texto": "Una",
+      "inicio": 4.64,
+      "fin": 5.36
+    },
+    {
+      "texto": "zona",
+      "inicio": 5.424,
+      "fin": 5.68
+    },
+    {
+      "texto": "escrita",
+      "inicio": 5.737,
+      "fin": 6.16
+    },
+    {
+      "texto": "norte,",
+      "inicio": 6.28,
+      "fin": 6.88
+    },
+    {
+      "texto": "en",
+      "inicio": 6.987,
+      "fin": 7.2
+    },
+    {
+      "texto": "minúscula.",
+      "inicio": 7.24,
+      "fin": 7.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 8.187,
+      "fin": 8.72
+    },
+    {
+      "texto": "monto",
+      "inicio": 8.8,
+      "fin": 9.2
+    },
+    {
+      "texto": "que",
+      "inicio": 9.24,
+      "fin": 9.36
+    },
+    {
+      "texto": "dice",
+      "inicio": 9.424,
+      "fin": 9.68
+    },
+    {
+      "texto": "N",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "texto": "A.",
+      "inicio": 10.32,
+      "fin": 10.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.04,
+      "fin": 11.52
+    },
+    {
+      "texto": "otro",
+      "inicio": 11.584,
+      "fin": 11.84
+    },
+    {
+      "texto": "que",
+      "inicio": 11.88,
+      "fin": 12.0
+    },
+    {
+      "texto": "dice",
+      "inicio": 12.064,
+      "fin": 12.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 12.42,
+      "fin": 12.72
+    },
+    {
+      "texto": "doscientos,",
+      "inicio": 12.78,
+      "fin": 13.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 13.808,
+      "fin": 14.0
+    },
+    {
+      "texto": "como",
+      "inicio": 14.048,
+      "fin": 14.24
+    },
+    {
+      "texto": "texto.",
+      "inicio": 14.333,
+      "fin": 14.88
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 15.074,
+      "fin": 16.64
+    },
+    {
+      "texto": "el",
+      "inicio": 16.88,
+      "fin": 17.36
+    },
+    {
+      "texto": "texto",
+      "inicio": 17.427,
+      "fin": 17.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "interpretó",
+      "inicio": 17.888,
+      "fin": 18.52
+    },
+    {
+      "texto": "bien.",
+      "inicio": 18.56,
+      "fin": 18.8
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.976,
+      "fin": 19.68
+    },
+    {
+      "texto": "la",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "macro",
+      "inicio": 19.84,
+      "fin": 20.24
+    },
+    {
+      "texto": "creó",
+      "inicio": 20.3,
+      "fin": 20.56
+    },
+    {
+      "texto": "una",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "zona",
+      "inicio": 20.768,
+      "fin": 20.96
+    },
+    {
+      "texto": "nueva",
+      "inicio": 21.027,
+      "fin": 21.36
+    },
+    {
+      "texto": "llamada",
+      "inicio": 21.408,
+      "fin": 21.84
+    },
+    {
+      "texto": "norte,",
+      "inicio": 22.0,
+      "fin": 22.72
+    },
+    {
+      "texto": "en",
+      "inicio": 22.747,
+      "fin": 22.8
+    },
+    {
+      "texto": "minúscula,",
+      "inicio": 22.86,
+      "fin": 23.92
+    },
+    {
+      "texto": "separada",
+      "inicio": 23.973,
+      "fin": 24.48
+    },
+    {
+      "texto": "de",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "Norte.",
+      "inicio": 24.64,
+      "fin": 25.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.4,
+      "fin": 25.68
+    },
+    {
+      "texto": "el",
+      "inicio": 25.733,
+      "fin": 25.84
+    },
+    {
+      "texto": "N",
+      "inicio": 26.0,
+      "fin": 26.16
+    },
+    {
+      "texto": "A",
+      "inicio": 26.28,
+      "fin": 26.4
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.48,
+      "fin": 26.64
+    },
+    {
+      "texto": "contó",
+      "inicio": 26.704,
+      "fin": 27.04
+    },
+    {
+      "texto": "como",
+      "inicio": 27.088,
+      "fin": 27.28
+    },
+    {
+      "texto": "cero,",
+      "inicio": 27.36,
+      "fin": 27.92
+    },
+    {
+      "texto": "sin",
+      "inicio": 27.98,
+      "fin": 28.16
+    },
+    {
+      "texto": "avisar.",
+      "inicio": 28.208,
+      "fin": 28.72
+    }
+  ]
+}

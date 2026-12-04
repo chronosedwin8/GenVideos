@@ -1,0 +1,410 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: el criterio en una celda",
+  "texto": "Tercer ejemplo, el de los profesionales. En vez de escribir el criterio dentro de la fórmula, lo pongo en una celda. Para el texto es fácil: el criterio es J dos. Para la comparación, se escribe así: entre comillas el mayor o igual, luego el signo ampersand, y luego la celda J tres. El ampersand une el operador con el número. Ahora, si cambio el ochenta por un sesenta en la celda, el conteo cambia solo, sin tocar la fórmula.",
+  "texto_tts": "Tercer ejemplo, el de los profesionales. En vez de escribir el criterio dentro de la fórmula, lo pongo en una celda. Para el texto es fácil: el criterio es J dos. Para la comparación, se escribe así: entre comillas el mayor o igual, luego el signo ampersand, y luego la celda J tres. El ampersand une el operador con el número. Ahora, si cambio el ochenta por un sesenta en la celda, el conteo cambia solo, sin tocar la fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 30.8,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "de",
+      "inicio": 0.827,
+      "fin": 0.88
+    },
+    {
+      "texto": "los",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "profesionales.",
+      "inicio": 1.097,
+      "fin": 2.0
+    },
+    {
+      "texto": "En",
+      "inicio": 2.293,
+      "fin": 2.88
+    },
+    {
+      "texto": "vez",
+      "inicio": 2.9,
+      "fin": 2.96
+    },
+    {
+      "texto": "de",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "escribir",
+      "inicio": 3.08,
+      "fin": 3.44
+    },
+    {
+      "texto": "el",
+      "inicio": 3.493,
+      "fin": 3.6
+    },
+    {
+      "texto": "criterio",
+      "inicio": 3.669,
+      "fin": 4.16
+    },
+    {
+      "texto": "dentro",
+      "inicio": 4.206,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "la",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 4.68,
+      "fin": 5.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.253,
+      "fin": 5.36
+    },
+    {
+      "texto": "pongo",
+      "inicio": 5.4,
+      "fin": 5.6
+    },
+    {
+      "texto": "en",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "una",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "celda.",
+      "inicio": 5.88,
+      "fin": 6.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 7.008,
+      "fin": 7.52
+    },
+    {
+      "texto": "el",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "texto",
+      "inicio": 7.653,
+      "fin": 7.92
+    },
+    {
+      "texto": "es",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "fácil:",
+      "inicio": 8.067,
+      "fin": 8.56
+    },
+    {
+      "texto": "el",
+      "inicio": 8.587,
+      "fin": 8.64
+    },
+    {
+      "texto": "criterio",
+      "inicio": 8.697,
+      "fin": 9.12
+    },
+    {
+      "texto": "es",
+      "inicio": 9.2,
+      "fin": 9.36
+    },
+    {
+      "texto": "J",
+      "inicio": 9.64,
+      "fin": 9.92
+    },
+    {
+      "texto": "dos.",
+      "inicio": 10.0,
+      "fin": 10.32
+    },
+    {
+      "texto": "Para",
+      "inicio": 10.528,
+      "fin": 11.36
+    },
+    {
+      "texto": "la",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "comparación,",
+      "inicio": 11.497,
+      "fin": 12.16
+    },
+    {
+      "texto": "se",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "escribe",
+      "inicio": 12.267,
+      "fin": 12.56
+    },
+    {
+      "texto": "así:",
+      "inicio": 12.62,
+      "fin": 12.88
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.0,
+      "fin": 13.6
+    },
+    {
+      "texto": "comillas",
+      "inicio": 13.66,
+      "fin": 14.16
+    },
+    {
+      "texto": "el",
+      "inicio": 14.267,
+      "fin": 14.48
+    },
+    {
+      "texto": "mayor",
+      "inicio": 14.547,
+      "fin": 14.88
+    },
+    {
+      "texto": "o",
+      "inicio": 14.92,
+      "fin": 14.96
+    },
+    {
+      "texto": "igual,",
+      "inicio": 15.013,
+      "fin": 15.52
+    },
+    {
+      "texto": "luego",
+      "inicio": 15.653,
+      "fin": 16.32
+    },
+    {
+      "texto": "el",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "texto": "signo",
+      "inicio": 16.624,
+      "fin": 16.96
+    },
+    {
+      "texto": "ampersand,",
+      "inicio": 17.0,
+      "fin": 17.6
+    },
+    {
+      "texto": "y",
+      "inicio": 17.84,
+      "fin": 18.08
+    },
+    {
+      "texto": "luego",
+      "inicio": 18.147,
+      "fin": 18.48
+    },
+    {
+      "texto": "la",
+      "inicio": 18.56,
+      "fin": 18.72
+    },
+    {
+      "texto": "celda",
+      "inicio": 18.8,
+      "fin": 19.12
+    },
+    {
+      "texto": "J",
+      "inicio": 19.36,
+      "fin": 19.6
+    },
+    {
+      "texto": "tres.",
+      "inicio": 19.664,
+      "fin": 20.08
+    },
+    {
+      "texto": "El",
+      "inicio": 20.4,
+      "fin": 21.04
+    },
+    {
+      "texto": "ampersand",
+      "inicio": 21.08,
+      "fin": 21.6
+    },
+    {
+      "texto": "une",
+      "inicio": 21.7,
+      "fin": 22.0
+    },
+    {
+      "texto": "el",
+      "inicio": 22.08,
+      "fin": 22.24
+    },
+    {
+      "texto": "operador",
+      "inicio": 22.288,
+      "fin": 22.72
+    },
+    {
+      "texto": "con",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "número.",
+      "inicio": 23.017,
+      "fin": 24.08
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 24.32,
+      "fin": 25.12
+    },
+    {
+      "texto": "si",
+      "inicio": 25.173,
+      "fin": 25.28
+    },
+    {
+      "texto": "cambio",
+      "inicio": 25.326,
+      "fin": 25.6
+    },
+    {
+      "texto": "el",
+      "inicio": 25.627,
+      "fin": 25.68
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 25.72,
+      "fin": 26.08
+    },
+    {
+      "texto": "por",
+      "inicio": 26.14,
+      "fin": 26.32
+    },
+    {
+      "texto": "un",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 26.48,
+      "fin": 26.96
+    },
+    {
+      "texto": "en",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "la",
+      "inicio": 27.093,
+      "fin": 27.2
+    },
+    {
+      "texto": "celda,",
+      "inicio": 27.24,
+      "fin": 28.08
+    },
+    {
+      "texto": "el",
+      "inicio": 28.107,
+      "fin": 28.16
+    },
+    {
+      "texto": "conteo",
+      "inicio": 28.227,
+      "fin": 28.64
+    },
+    {
+      "texto": "cambia",
+      "inicio": 28.688,
+      "fin": 29.04
+    },
+    {
+      "texto": "solo,",
+      "inicio": 29.12,
+      "fin": 29.68
+    },
+    {
+      "texto": "sin",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "texto": "tocar",
+      "inicio": 29.893,
+      "fin": 30.16
+    },
+    {
+      "texto": "la",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 30.36,
+      "fin": 30.8
+    }
+  ]
+}

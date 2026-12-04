@@ -1,0 +1,440 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: envío gratis con O",
+  "texto": "Sexto ejemplo, con la función O. Una tienda da envío gratis si la compra pasa de cien, o si el cliente es VIP. Basta con que se cumpla una de las dos. Escribo: si, O, B tres mayor que cien, punto y coma, C tres igual a VIP, cierro la O, y luego: gratis, o un costo de diez. Una compra de ciento veinte: gratis. Un cliente VIP que compró ochenta: también gratis. Y una compra de sesenta, de un cliente normal: paga diez de envío.",
+  "texto_tts": "Sexto ejemplo, con la función O. Una tienda da envío gratis si la compra pasa de cien, o si el cliente es VIP. Basta con que se cumpla una de las dos. Escribo: si, O, B tres mayor que cien, punto y coma, C tres igual a VIP, cierro la O, y luego: gratis, o un costo de diez. Una compra de ciento veinte: gratis. Un cliente VIP que compró ochenta: también gratis. Y una compra de sesenta, de un cliente normal: paga diez de envío.",
+  "modelo": "eleven_v3",
+  "duracion": 36.4,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.51,
+      "fin": 0.8
+    },
+    {
+      "texto": "con",
+      "inicio": 0.86,
+      "fin": 1.04
+    },
+    {
+      "texto": "la",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "función",
+      "inicio": 1.18,
+      "fin": 1.6
+    },
+    {
+      "texto": "O.",
+      "inicio": 1.8,
+      "fin": 2.16
+    },
+    {
+      "texto": "Una",
+      "inicio": 2.32,
+      "fin": 2.8
+    },
+    {
+      "texto": "tienda",
+      "inicio": 2.853,
+      "fin": 3.28
+    },
+    {
+      "texto": "da",
+      "inicio": 3.36,
+      "fin": 3.52
+    },
+    {
+      "texto": "envío",
+      "inicio": 3.58,
+      "fin": 3.92
+    },
+    {
+      "texto": "gratis",
+      "inicio": 3.989,
+      "fin": 4.4
+    },
+    {
+      "texto": "si",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "texto": "la",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "compra",
+      "inicio": 4.857,
+      "fin": 5.2
+    },
+    {
+      "texto": "pasa",
+      "inicio": 5.264,
+      "fin": 5.52
+    },
+    {
+      "texto": "de",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "cien,",
+      "inicio": 5.72,
+      "fin": 6.4
+    },
+    {
+      "texto": "o",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "si",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "el",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "cliente",
+      "inicio": 6.77,
+      "fin": 7.12
+    },
+    {
+      "texto": "es",
+      "inicio": 7.147,
+      "fin": 7.2
+    },
+    {
+      "texto": "VIP.",
+      "inicio": 7.3,
+      "fin": 7.68
+    },
+    {
+      "texto": "Basta",
+      "inicio": 7.96,
+      "fin": 8.48
+    },
+    {
+      "texto": "con",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "que",
+      "inicio": 8.66,
+      "fin": 8.72
+    },
+    {
+      "texto": "se",
+      "inicio": 8.773,
+      "fin": 8.88
+    },
+    {
+      "texto": "cumpla",
+      "inicio": 8.94,
+      "fin": 9.28
+    },
+    {
+      "texto": "una",
+      "inicio": 9.36,
+      "fin": 9.6
+    },
+    {
+      "texto": "de",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "las",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "dos.",
+      "inicio": 9.94,
+      "fin": 10.4
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 10.56,
+      "fin": 11.36
+    },
+    {
+      "texto": "si,",
+      "inicio": 11.573,
+      "fin": 12.48
+    },
+    {
+      "texto": "O,",
+      "inicio": 12.72,
+      "fin": 13.04
+    },
+    {
+      "texto": "B",
+      "inicio": 13.36,
+      "fin": 13.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.776,
+      "fin": 14.16
+    },
+    {
+      "texto": "mayor",
+      "inicio": 14.253,
+      "fin": 14.72
+    },
+    {
+      "texto": "que",
+      "inicio": 14.76,
+      "fin": 14.88
+    },
+    {
+      "texto": "cien,",
+      "inicio": 14.96,
+      "fin": 15.36
+    },
+    {
+      "texto": "punto",
+      "inicio": 15.48,
+      "fin": 16.08
+    },
+    {
+      "texto": "y",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "texto": "coma,",
+      "inicio": 16.24,
+      "fin": 16.72
+    },
+    {
+      "texto": "C",
+      "inicio": 17.12,
+      "fin": 17.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.6,
+      "fin": 17.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 18.04,
+      "fin": 18.64
+    },
+    {
+      "texto": "a",
+      "inicio": 18.8,
+      "fin": 18.96
+    },
+    {
+      "texto": "VIP,",
+      "inicio": 19.04,
+      "fin": 19.36
+    },
+    {
+      "texto": "cierro",
+      "inicio": 19.68,
+      "fin": 20.16
+    },
+    {
+      "texto": "la",
+      "inicio": 20.213,
+      "fin": 20.32
+    },
+    {
+      "texto": "O,",
+      "inicio": 20.44,
+      "fin": 20.64
+    },
+    {
+      "texto": "y",
+      "inicio": 20.88,
+      "fin": 21.12
+    },
+    {
+      "texto": "luego:",
+      "inicio": 21.2,
+      "fin": 22.2
+    },
+    {
+      "texto": "gratis,",
+      "inicio": 22.286,
+      "fin": 23.04
+    },
+    {
+      "texto": "o",
+      "inicio": 23.16,
+      "fin": 23.28
+    },
+    {
+      "texto": "un",
+      "inicio": 23.36,
+      "fin": 23.52
+    },
+    {
+      "texto": "costo",
+      "inicio": 23.6,
+      "fin": 24.0
+    },
+    {
+      "texto": "de",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "diez.",
+      "inicio": 24.16,
+      "fin": 24.72
+    },
+    {
+      "texto": "Una",
+      "inicio": 24.88,
+      "fin": 25.36
+    },
+    {
+      "texto": "compra",
+      "inicio": 25.417,
+      "fin": 25.76
+    },
+    {
+      "texto": "de",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "ciento",
+      "inicio": 25.92,
+      "fin": 26.16
+    },
+    {
+      "texto": "veinte:",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "texto": "gratis.",
+      "inicio": 26.937,
+      "fin": 27.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 28.053,
+      "fin": 28.32
+    },
+    {
+      "texto": "cliente",
+      "inicio": 28.38,
+      "fin": 28.8
+    },
+    {
+      "texto": "VIP",
+      "inicio": 28.88,
+      "fin": 29.12
+    },
+    {
+      "texto": "que",
+      "inicio": 29.14,
+      "fin": 29.2
+    },
+    {
+      "texto": "compró",
+      "inicio": 29.267,
+      "fin": 29.72
+    },
+    {
+      "texto": "ochenta:",
+      "inicio": 29.75,
+      "fin": 30.4
+    },
+    {
+      "texto": "también",
+      "inicio": 30.47,
+      "fin": 30.96
+    },
+    {
+      "texto": "gratis.",
+      "inicio": 31.04,
+      "fin": 31.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.94,
+      "fin": 32.08
+    },
+    {
+      "texto": "una",
+      "inicio": 32.12,
+      "fin": 32.24
+    },
+    {
+      "texto": "compra",
+      "inicio": 32.297,
+      "fin": 32.64
+    },
+    {
+      "texto": "de",
+      "inicio": 32.667,
+      "fin": 32.72
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 32.78,
+      "fin": 33.52
+    },
+    {
+      "texto": "de",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "un",
+      "inicio": 33.627,
+      "fin": 33.68
+    },
+    {
+      "texto": "cliente",
+      "inicio": 33.73,
+      "fin": 34.08
+    },
+    {
+      "texto": "normal:",
+      "inicio": 34.149,
+      "fin": 35.04
+    },
+    {
+      "texto": "paga",
+      "inicio": 35.08,
+      "fin": 35.36
+    },
+    {
+      "texto": "diez",
+      "inicio": 35.48,
+      "fin": 35.88
+    },
+    {
+      "texto": "de",
+      "inicio": 35.893,
+      "fin": 35.92
+    },
+    {
+      "texto": "envío.",
+      "inicio": 35.98,
+      "fin": 36.4
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "num": "16",
+  "titulo": "Elegir la columna clave",
+  "texto": "Un detalle del cuadro de quitar duplicados que mucha gente pasa por alto: tiene una casilla por cada columna. Si las dejas todas marcadas, Excel solo borra las filas idénticas en todo. Si marcas solo la columna del número de factura, borra las filas que repiten factura, aunque cambie otro dato. Elegir bien esa columna clave es la mitad del trabajo.",
+  "texto_tts": "Un detalle del cuadro de quitar duplicados que mucha gente pasa por alto: tiene una casilla por cada columna. Si las dejas todas marcadas, Excel solo borra las filas idénticas en todo. Si marcas solo la columna del número de factura, borra las filas que repiten factura, aunque cambie otro dato. Elegir bien esa columna clave es la mitad del trabajo.",
+  "modelo": "eleven_v3",
+  "duracion": 25.52,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "detalle",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "cuadro",
+      "inicio": 0.693,
+      "fin": 1.12
+    },
+    {
+      "texto": "de",
+      "inicio": 1.253,
+      "fin": 1.52
+    },
+    {
+      "texto": "quitar",
+      "inicio": 1.547,
+      "fin": 1.84
+    },
+    {
+      "texto": "duplicados",
+      "inicio": 1.897,
+      "fin": 2.64
+    },
+    {
+      "texto": "que",
+      "inicio": 2.76,
+      "fin": 3.12
+    },
+    {
+      "texto": "mucha",
+      "inicio": 3.2,
+      "fin": 3.72
+    },
+    {
+      "texto": "gente",
+      "inicio": 3.753,
+      "fin": 3.92
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "por",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "alto:",
+      "inicio": 4.56,
+      "fin": 5.68
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.733,
+      "fin": 6.0
+    },
+    {
+      "texto": "una",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "texto": "casilla",
+      "inicio": 6.4,
+      "fin": 6.96
+    },
+    {
+      "texto": "por",
+      "inicio": 7.0,
+      "fin": 7.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 7.184,
+      "fin": 7.44
+    },
+    {
+      "texto": "columna.",
+      "inicio": 7.51,
+      "fin": 8.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 8.267,
+      "fin": 8.48
+    },
+    {
+      "texto": "las",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "dejas",
+      "inicio": 8.693,
+      "fin": 9.04
+    },
+    {
+      "texto": "todas",
+      "inicio": 9.093,
+      "fin": 9.36
+    },
+    {
+      "texto": "marcadas,",
+      "inicio": 9.424,
+      "fin": 10.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 10.787,
+      "fin": 11.12
+    },
+    {
+      "texto": "solo",
+      "inicio": 11.2,
+      "fin": 11.52
+    },
+    {
+      "texto": "borra",
+      "inicio": 11.58,
+      "fin": 11.84
+    },
+    {
+      "texto": "las",
+      "inicio": 11.88,
+      "fin": 12.0
+    },
+    {
+      "texto": "filas",
+      "inicio": 12.06,
+      "fin": 12.32
+    },
+    {
+      "texto": "idénticas",
+      "inicio": 12.373,
+      "fin": 12.88
+    },
+    {
+      "texto": "en",
+      "inicio": 12.933,
+      "fin": 13.04
+    },
+    {
+      "texto": "todo.",
+      "inicio": 13.136,
+      "fin": 13.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 13.947,
+      "fin": 14.48
+    },
+    {
+      "texto": "marcas",
+      "inicio": 14.56,
+      "fin": 14.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.024,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 15.44,
+      "fin": 16.0
+    },
+    {
+      "texto": "del",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "número",
+      "inicio": 16.206,
+      "fin": 16.48
+    },
+    {
+      "texto": "de",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "factura,",
+      "inicio": 16.63,
+      "fin": 17.76
+    },
+    {
+      "texto": "borra",
+      "inicio": 17.8,
+      "fin": 18.0
+    },
+    {
+      "texto": "las",
+      "inicio": 18.04,
+      "fin": 18.16
+    },
+    {
+      "texto": "filas",
+      "inicio": 18.22,
+      "fin": 18.48
+    },
+    {
+      "texto": "que",
+      "inicio": 18.52,
+      "fin": 18.64
+    },
+    {
+      "texto": "repiten",
+      "inicio": 18.7,
+      "fin": 19.12
+    },
+    {
+      "texto": "factura,",
+      "inicio": 19.2,
+      "fin": 19.92
+    },
+    {
+      "texto": "aunque",
+      "inicio": 19.966,
+      "fin": 20.24
+    },
+    {
+      "texto": "cambie",
+      "inicio": 20.304,
+      "fin": 20.64
+    },
+    {
+      "texto": "otro",
+      "inicio": 20.736,
+      "fin": 21.12
+    },
+    {
+      "texto": "dato.",
+      "inicio": 21.184,
+      "fin": 21.52
+    },
+    {
+      "texto": "Elegir",
+      "inicio": 22.0,
+      "fin": 22.8
+    },
+    {
+      "texto": "bien",
+      "inicio": 22.848,
+      "fin": 23.04
+    },
+    {
+      "texto": "esa",
+      "inicio": 23.08,
+      "fin": 23.2
+    },
+    {
+      "texto": "columna",
+      "inicio": 23.26,
+      "fin": 23.68
+    },
+    {
+      "texto": "clave",
+      "inicio": 23.747,
+      "fin": 24.08
+    },
+    {
+      "texto": "es",
+      "inicio": 24.213,
+      "fin": 24.48
+    },
+    {
+      "texto": "la",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "mitad",
+      "inicio": 24.68,
+      "fin": 24.88
+    },
+    {
+      "texto": "del",
+      "inicio": 24.92,
+      "fin": 25.04
+    },
+    {
+      "texto": "trabajo.",
+      "inicio": 25.09,
+      "fin": 25.52
+    }
+  ]
+}

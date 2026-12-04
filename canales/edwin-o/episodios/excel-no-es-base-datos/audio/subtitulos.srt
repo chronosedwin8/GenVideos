@@ -1,0 +1,951 @@
+1
+00:00:00,133 --> 00:00:02,373
+Abrí en Excel un archivo con un
+
+2
+00:00:02,427 --> 00:00:03,760
+millón cien mil ventas.
+
+3
+00:00:03,840 --> 00:00:06,400
+Excel lo abrió, se veía normal…
+
+4
+00:00:06,680 --> 00:00:09,120
+y cincuenta y un mil cuatrocientas
+
+5
+00:00:09,147 --> 00:00:11,920
+veinticinco ventas se quedaron por fuera.
+
+6
+00:00:12,160 --> 00:00:14,960
+Hoy te muestro, con pruebas, por
+
+7
+00:00:15,020 --> 00:00:17,120
+qué Excel no es una base de
+
+8
+00:00:17,200 --> 00:00:19,520
+datos, y cuándo es hora de dar
+
+9
+00:00:19,547 --> 00:00:20,160
+el salto.
+
+10
+00:00:20,632 --> 00:00:22,400
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:22,440 --> 00:00:24,960
+Vamos en busca del poder tecnológico.
+
+12
+00:00:25,040 --> 00:00:27,600
+Esto es Excel sin filtros.
+
+13
+00:00:27,660 --> 00:00:29,040
+Y quédate hasta el final, porque te
+
+14
+00:00:29,080 --> 00:00:30,720
+voy a mostrar una base de datos
+
+15
+00:00:30,827 --> 00:00:33,440
+gratuita que cargó todo el archivo
+
+16
+00:00:33,573 --> 00:00:35,280
+en seis segundos.
+
+17
+00:00:35,680 --> 00:00:37,480
+Octubre de dos mil veinte.
+
+18
+00:00:37,590 --> 00:00:40,320
+Salud Pública de Inglaterra informa que
+
+19
+00:00:40,347 --> 00:00:42,400
+quince mil ochocientos cuarenta y un casos
+
+20
+00:00:42,453 --> 00:00:45,360
+positivos de covid, registrados entre el veinticinco
+
+21
+00:00:45,413 --> 00:00:47,600
+de septiembre y el dos de octubre,
+
+22
+00:00:47,653 --> 00:00:49,840
+no se incluyeron en los reportes diarios.
+
+23
+00:00:50,053 --> 00:00:50,960
+La causa:
+
+24
+00:00:51,140 --> 00:00:53,200
+los datos se pasaban por archivos de
+
+25
+00:00:53,267 --> 00:00:55,600
+Excel en un formato antiguo, con un
+
+26
+00:00:55,653 --> 00:00:57,200
+límite de unas sesenta y cinco mil
+
+27
+00:00:57,280 --> 00:00:57,760
+filas.
+
+28
+00:00:58,010 --> 00:00:59,290
+Y lo que más me llama la
+
+29
+00:00:59,343 --> 00:00:59,850
+atención:
+
+30
+00:00:59,930 --> 00:01:02,250
+el problema no fue un error de
+
+31
+00:01:02,290 --> 00:01:02,890
+fórmula.
+
+32
+00:01:03,450 --> 00:01:06,410
+Fue usar Excel para algo
+
+33
+00:01:06,470 --> 00:01:08,090
+que le quedaba grande.
+
+34
+00:01:08,490 --> 00:01:09,450
+¿Por qué importa?
+
+35
+00:01:09,570 --> 00:01:12,410
+Porque muchos procesos empiezan en Excel y
+
+36
+00:01:12,470 --> 00:01:13,930
+van creciendo:
+
+37
+00:01:13,978 --> 00:01:16,650
+cada mes más filas, más personas
+
+38
+00:01:16,703 --> 00:01:19,130
+escribiendo en el mismo archivo, más
+
+39
+00:01:19,230 --> 00:01:22,010
+copias con nombres como final versión
+
+40
+00:01:22,154 --> 00:01:22,890
+tres.
+
+41
+00:01:23,082 --> 00:01:25,930
+Funciona, hasta que un día deja de
+
+42
+00:01:25,980 --> 00:01:28,730
+funcionar, y casi nunca avisa.
+
+43
+00:01:29,130 --> 00:01:30,570
+El escenario:
+
+44
+00:01:30,597 --> 00:01:32,970
+el registro de ventas de una empresa,
+
+45
+00:01:33,039 --> 00:01:35,210
+exportado a un archivo de un millón
+
+46
+00:01:35,290 --> 00:01:38,170
+cien mil filas, con venta, zona
+
+47
+00:01:38,290 --> 00:01:38,970
+y monto.
+
+48
+00:01:39,330 --> 00:01:40,650
+Y el jefe dice:
+
+49
+00:01:41,140 --> 00:01:43,140
+Ábrelo en Excel y dime cuánto vendimos
+
+50
+00:01:43,180 --> 00:01:44,100
+por zona.
+
+51
+00:01:44,212 --> 00:01:45,460
+Como siempre.
+
+52
+00:01:45,860 --> 00:01:46,980
+Las reglas:
+
+53
+00:01:47,012 --> 00:01:47,780
+tres pruebas.
+
+54
+00:01:47,920 --> 00:01:49,060
+Uno:
+
+55
+00:01:49,113 --> 00:01:51,060
+abrir el archivo completo en Excel.
+
+56
+00:01:51,260 --> 00:01:52,020
+Dos:
+
+57
+00:01:52,130 --> 00:01:54,980
+guardar setenta mil ventas en el formato
+
+58
+00:01:55,033 --> 00:01:57,460
+antiguo de Excel, el punto x l
+
+59
+00:01:57,660 --> 00:01:59,700
+s, como en el caso de Inglaterra.
+
+60
+00:01:59,980 --> 00:02:00,820
+Y tres:
+
+61
+00:02:00,927 --> 00:02:02,660
+hacer lo mismo en una base de
+
+62
+00:02:02,687 --> 00:02:04,980
+datos gratuita, SQLite, y
+
+63
+00:02:05,037 --> 00:02:05,700
+comparar.
+
+64
+00:02:06,100 --> 00:02:06,820
+Prueba uno.
+
+65
+00:02:07,260 --> 00:02:10,260
+Cada hoja de Excel tiene un límite:
+
+66
+00:02:10,287 --> 00:02:12,420
+un millón cuarenta y ocho mil quinientas
+
+67
+00:02:12,460 --> 00:02:13,860
+setenta y seis filas.
+
+68
+00:02:14,060 --> 00:02:16,660
+Abrí el archivo, y Excel cargó
+
+69
+00:02:16,753 --> 00:02:19,180
+exactamente hasta ese límite.
+
+70
+00:02:19,290 --> 00:02:21,860
+Las cincuenta y un mil cuatrocientas veinticinco
+
+71
+00:02:21,917 --> 00:02:24,100
+ventas restantes no estaban.
+
+72
+00:02:24,460 --> 00:02:26,020
+Y si hubiera sumado las ventas por
+
+73
+00:02:26,100 --> 00:02:28,580
+zona, el total habría salido incompleto.
+
+74
+00:02:28,751 --> 00:02:31,300
+Además, tardó más de tres
+
+75
+00:02:31,360 --> 00:02:32,340
+minutos en abrir.
+
+76
+00:02:32,740 --> 00:02:33,540
+Prueba dos.
+
+77
+00:02:33,780 --> 00:02:36,180
+Guardé setenta mil
+
+78
+00:02:36,283 --> 00:02:38,900
+ventas en el formato antiguo, el que
+
+79
+00:02:38,953 --> 00:02:41,540
+se llama libro de Excel noventa y
+
+80
+00:02:41,620 --> 00:02:43,460
+siete a dos mil tres.
+
+81
+00:02:43,760 --> 00:02:46,500
+Volví a abrir el archivo,
+
+82
+00:02:46,780 --> 00:02:49,220
+y solo había sesenta y cinco mil
+
+83
+00:02:49,300 --> 00:02:51,940
+quinientas treinta y cinco ventas.
+
+84
+00:02:52,260 --> 00:02:55,140
+Cuatro mil cuatrocientas sesenta y
+
+85
+00:02:55,207 --> 00:02:57,460
+cinco desaparecieron.
+
+86
+00:02:57,780 --> 00:03:00,660
+Ese formato tiene un límite de sesenta
+
+87
+00:03:00,700 --> 00:03:03,300
+y cinco mil quinientas treinta y seis
+
+88
+00:03:03,400 --> 00:03:05,620
+filas, contando el encabezado.
+
+89
+00:03:05,967 --> 00:03:08,580
+Es el mismo tipo de límite del
+
+90
+00:03:08,660 --> 00:03:09,700
+caso de Inglaterra.
+
+91
+00:03:10,100 --> 00:03:10,820
+Prueba tres.
+
+92
+00:03:10,980 --> 00:03:13,700
+Cargué el mismo archivo en SQLite, una
+
+93
+00:03:13,748 --> 00:03:15,540
+base de datos gratuita que viene incluida
+
+94
+00:03:15,567 --> 00:03:16,660
+en muchos programas.
+
+95
+00:03:16,847 --> 00:03:19,460
+Seis segundos para cargar el millón cien
+
+96
+00:03:19,520 --> 00:03:21,700
+mil ventas, sin perder ninguna.
+
+97
+00:03:21,980 --> 00:03:24,100
+Y la consulta del jefe, ventas por
+
+98
+00:03:24,164 --> 00:03:26,020
+zona, tardó un segundo.
+
+99
+00:03:26,240 --> 00:03:28,740
+Todas las filas, todas las zonas.
+
+100
+00:03:29,140 --> 00:03:30,260
+Y hay algo que una base de
+
+101
+00:03:30,340 --> 00:03:31,940
+datos hace y Excel no.
+
+102
+00:03:32,127 --> 00:03:33,780
+Le dije que el código de venta
+
+103
+00:03:33,820 --> 00:03:36,660
+era una clave única, e intenté agregar
+
+104
+00:03:36,708 --> 00:03:38,420
+otra vez la misma venta.
+
+105
+00:03:38,687 --> 00:03:40,900
+La base de datos la rechazó con
+
+106
+00:03:40,953 --> 00:03:42,020
+un mensaje de error.
+
+107
+00:03:42,367 --> 00:03:44,980
+En Excel, esa venta repetida
+
+108
+00:03:45,060 --> 00:03:48,020
+habría entrado sin aviso, y habría inflado
+
+109
+00:03:48,047 --> 00:03:48,580
+el total.
+
+110
+00:03:48,980 --> 00:03:49,380
+Ojo:
+
+111
+00:03:49,428 --> 00:03:51,380
+esto no significa que Excel sea malo.
+
+112
+00:03:51,572 --> 00:03:53,940
+Significa que cada herramienta tiene su
+
+113
+00:03:54,010 --> 00:03:55,220
+trabajo.
+
+114
+00:03:55,340 --> 00:03:57,780
+Excel es excelente para analizar,
+
+115
+00:03:57,849 --> 00:04:00,100
+explorar, calcular y presentar.
+
+116
+00:04:00,400 --> 00:04:02,740
+Una base de datos es mejor para
+
+117
+00:04:02,790 --> 00:04:05,380
+guardar mucha información, protegerla de
+
+118
+00:04:05,437 --> 00:04:08,100
+duplicados y errores, y permitir que muchas
+
+119
+00:04:08,162 --> 00:04:10,660
+personas escriban al mismo tiempo sin dañarla.
+
+120
+00:04:11,060 --> 00:04:11,940
+El resultado.
+
+121
+00:04:12,260 --> 00:04:13,380
+Tiempo:
+
+122
+00:04:13,527 --> 00:04:16,340
+Excel tardó más de tres minutos en
+
+123
+00:04:16,407 --> 00:04:19,140
+abrir el archivo; SQLite,
+
+124
+00:04:19,284 --> 00:04:20,900
+seis segundos en
+
+125
+00:04:20,969 --> 00:04:22,300
+cargarlo.
+
+126
+00:04:22,452 --> 00:04:23,620
+Precisión:
+
+127
+00:04:23,820 --> 00:04:26,660
+Excel dejó por fuera cincuenta y un
+
+128
+00:04:26,740 --> 00:04:29,620
+mil ventas, y el formato antiguo
+
+129
+00:04:29,700 --> 00:04:31,300
+perdió más de cuatro mil.
+
+130
+00:04:31,807 --> 00:04:33,380
+Errores:
+
+131
+00:04:33,647 --> 00:04:36,180
+la base de datos rechazó un
+
+132
+00:04:36,237 --> 00:04:38,420
+duplicado que Excel habría
+
+133
+00:04:38,513 --> 00:04:39,300
+aceptado.
+
+134
+00:04:39,700 --> 00:04:41,380
+Calidad:
+
+135
+00:04:41,572 --> 00:04:44,420
+para este volumen, Excel ya
+
+136
+00:04:44,473 --> 00:04:46,580
+no era la herramienta correcta.
+
+137
+00:04:46,980 --> 00:04:48,660
+Entonces, ¿cuándo dar el salto?
+
+138
+00:04:48,740 --> 00:04:50,340
+Te dejo cinco señales.
+
+139
+00:04:50,420 --> 00:04:51,140
+La primera:
+
+140
+00:04:51,247 --> 00:04:52,020
+el tamaño.
+
+141
+00:04:52,287 --> 00:04:54,820
+Si tus datos se acercan a cientos
+
+142
+00:04:54,847 --> 00:04:56,980
+de miles de filas, si el archivo
+
+143
+00:04:57,044 --> 00:04:59,460
+tarda minutos en abrir o Excel se
+
+144
+00:04:59,500 --> 00:05:02,020
+queda sin responder, es hora de buscar
+
+145
+00:05:02,132 --> 00:05:03,860
+otra forma de guardarlos.
+
+146
+00:05:04,260 --> 00:05:05,540
+Las otras señales.
+
+147
+00:05:05,700 --> 00:05:06,980
+Dos:
+
+148
+00:05:07,037 --> 00:05:09,380
+varias personas tienen que escribir al mismo
+
+149
+00:05:09,460 --> 00:05:10,020
+tiempo.
+
+150
+00:05:10,180 --> 00:05:10,900
+Tres:
+
+151
+00:05:11,073 --> 00:05:13,860
+necesitas saber quién cambió qué
+
+152
+00:05:14,020 --> 00:05:14,820
+y cuándo.
+
+153
+00:05:14,927 --> 00:05:15,620
+Cuatro:
+
+154
+00:05:15,780 --> 00:05:18,580
+los datos alimentan otros sistemas
+
+155
+00:05:18,700 --> 00:05:20,260
+o informes automáticos.
+
+156
+00:05:20,380 --> 00:05:21,540
+Y cinco:
+
+157
+00:05:21,640 --> 00:05:24,100
+hay varias copias del archivo y ya
+
+158
+00:05:24,153 --> 00:05:25,940
+no sabes cuál es la buena.
+
+159
+00:05:26,340 --> 00:05:28,020
+¿Y si todavía no estás listo para
+
+160
+00:05:28,060 --> 00:05:29,140
+una base de datos?
+
+161
+00:05:29,280 --> 00:05:31,620
+Hay un paso intermedio dentro del mismo
+
+162
+00:05:31,687 --> 00:05:32,660
+Excel:
+
+163
+00:05:32,713 --> 00:05:34,820
+Power Query con el modelo de datos.
+
+164
+00:05:35,007 --> 00:05:36,900
+En lugar de cargar los datos en
+
+165
+00:05:36,960 --> 00:05:39,940
+una hoja, los cargas solo como conexión
+
+166
+00:05:40,060 --> 00:05:42,180
+y los agregas al modelo de datos.
+
+167
+00:05:42,393 --> 00:05:45,380
+Así puedes hacer tablas dinámicas sobre millones
+
+168
+00:05:45,407 --> 00:05:47,460
+de filas, sin el límite de la
+
+169
+00:05:47,540 --> 00:05:47,860
+hoja.
+
+170
+00:05:48,260 --> 00:05:50,820
+¿Y qué aprender, SQL o Power BI?
+
+171
+00:05:50,980 --> 00:05:52,020
+No compiten:
+
+172
+00:05:52,087 --> 00:05:53,540
+hacen cosas distintas.
+
+173
+00:05:53,780 --> 00:05:56,260
+SQL sirve para guardar y consultar los
+
+174
+00:05:56,327 --> 00:05:57,940
+datos en una base de datos.
+
+175
+00:05:58,047 --> 00:06:00,500
+Power BI sirve para analizarlos y
+
+176
+00:06:00,560 --> 00:06:03,460
+presentarlos en tableros, incluso con millones de
+
+177
+00:06:03,540 --> 00:06:04,100
+filas.
+
+178
+00:06:04,340 --> 00:06:06,820
+Y para empezar sin pagar, SQLite es
+
+179
+00:06:06,882 --> 00:06:09,780
+gratuita, y Power BI Desktop también.
+
+180
+00:06:10,180 --> 00:06:10,900
+Y lo mejor:
+
+181
+00:06:11,060 --> 00:06:13,220
+casi nada de lo que aprendiste en
+
+182
+00:06:13,287 --> 00:06:14,500
+Excel se pierde.
+
+183
+00:06:14,580 --> 00:06:16,900
+Power Query es el mismo en Power
+
+184
+00:06:17,007 --> 00:06:17,300
+BI.
+
+185
+00:06:17,487 --> 00:06:19,940
+La lógica de las tablas dinámicas es
+
+186
+00:06:19,993 --> 00:06:21,700
+la misma de los tableros.
+
+187
+00:06:21,940 --> 00:06:24,900
+Y la regla más importante, una fila
+
+188
+00:06:24,940 --> 00:06:27,620
+por registro y una columna por dato,
+
+189
+00:06:27,673 --> 00:06:29,700
+es exactamente lo que necesita una base
+
+190
+00:06:29,727 --> 00:06:30,420
+de datos.
+
+191
+00:06:30,700 --> 00:06:32,660
+Y tus archivos de Excel no se
+
+192
+00:06:32,724 --> 00:06:33,780
+pierden:
+
+193
+00:06:33,833 --> 00:06:35,700
+Power BI y las bases de datos
+
+194
+00:06:35,757 --> 00:06:38,740
+pueden leerlos directamente, así que el salto
+
+195
+00:06:38,793 --> 00:06:40,260
+se puede dar paso a paso.
+
+196
+00:06:40,660 --> 00:06:42,420
+Cuando un cliente me pide arreglar un
+
+197
+00:06:42,487 --> 00:06:44,660
+Excel que ya no abre, a veces
+
+198
+00:06:44,687 --> 00:06:47,460
+la mejor solución no es arreglarlo, sino
+
+199
+00:06:47,508 --> 00:06:49,140
+ayudarle a pasar los datos a una
+
+200
+00:06:49,204 --> 00:06:51,220
+base de datos y dejar Excel para
+
+201
+00:06:51,247 --> 00:06:52,100
+el análisis.
+
+202
+00:06:52,500 --> 00:06:53,740
+El veredicto:
+
+203
+00:06:53,827 --> 00:06:56,020
+Excel no es una base de datos,
+
+204
+00:06:56,060 --> 00:06:57,220
+y no tiene por qué serlo.
+
+205
+00:06:57,433 --> 00:06:59,100
+Lo que sigue valiendo:
+
+206
+00:06:59,160 --> 00:07:01,860
+Excel para analizar, Power Query y el
+
+207
+00:07:01,906 --> 00:07:04,580
+modelo de datos para volúmenes grandes, y
+
+208
+00:07:04,683 --> 00:07:06,500
+pensar siempre en tablas.
+
+209
+00:07:06,713 --> 00:07:08,500
+Lo que deberías dejar de hacer:
+
+210
+00:07:08,676 --> 00:07:10,660
+usar una hoja como base de datos
+
+211
+00:07:10,720 --> 00:07:13,620
+gigante, y guardar en el formato antiguo
+
+212
+00:07:13,713 --> 00:07:15,460
+punto x l s.
+
+213
+00:07:15,860 --> 00:07:16,660
+Te dejo un reto.
+
+214
+00:07:16,980 --> 00:07:18,980
+Revisa el archivo más grande de tu
+
+215
+00:07:19,040 --> 00:07:21,700
+trabajo y responde tres preguntas:
+
+216
+00:07:21,753 --> 00:07:24,740
+cuántas filas tiene, cuántas personas lo editan
+
+217
+00:07:24,900 --> 00:07:26,500
+y cuántas copias existen.
+
+218
+00:07:26,793 --> 00:07:29,780
+Si alguna respuesta te asusta, ya sabes
+
+219
+00:07:29,800 --> 00:07:30,260
+qué hacer.
+
+220
+00:07:30,660 --> 00:07:32,020
+Cuéntame en los comentarios:
+
+221
+00:07:32,340 --> 00:07:34,580
+¿cuántas filas tiene el archivo de Excel
+
+222
+00:07:34,620 --> 00:07:35,780
+más grande que manejas?
+
+223
+00:07:35,860 --> 00:07:37,140
+¿Y ya te pasó que Excel no
+
+224
+00:07:37,188 --> 00:07:37,860
+pudo con él?
+
+225
+00:07:38,260 --> 00:07:40,500
+En el canal tienes videos de Power
+
+226
+00:07:40,580 --> 00:07:42,580
+Query y del modelo de datos, con
+
+227
+00:07:42,628 --> 00:07:45,140
+pantallas reales de Excel, que explican estos
+
+228
+00:07:45,193 --> 00:07:46,660
+temas con mayor profundidad.
+
+229
+00:07:47,060 --> 00:07:49,380
+Y pásate por la tienda, en edwin
+
+230
+00:07:49,440 --> 00:07:52,420
+ortiz punto net, donde encontrarás muchas
+
+231
+00:07:52,460 --> 00:07:54,420
+soluciones hechas con Excel.
+
+232
+00:07:54,820 --> 00:07:56,980
+En el próximo video te muestro por
+
+233
+00:07:57,000 --> 00:07:59,140
+qué las empresas siguen haciendo a mano
+
+234
+00:07:59,247 --> 00:08:02,100
+lo que debería estar automatizado, y cuánto
+
+235
+00:08:02,140 --> 00:08:02,740
+cuesta.
+
+236
+00:08:02,960 --> 00:08:05,300
+Suscríbete para no perdértelo.
+
+237
+00:08:05,380 --> 00:08:06,340
+Y recuerda:
+
+238
+00:08:06,393 --> 00:08:08,660
+vamos en busca del poder tecnológico.

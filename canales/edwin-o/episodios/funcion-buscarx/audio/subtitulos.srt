@@ -1,0 +1,983 @@
+1
+00:00:00,142 --> 00:00:02,800
+Escribes un código, y Excel te trae
+
+2
+00:00:02,912 --> 00:00:05,440
+solo el nombre del producto, el precio
+
+3
+00:00:05,560 --> 00:00:07,320
+y cuántas unidades quedan.
+
+4
+00:00:07,806 --> 00:00:10,406
+Eso es buscar equis, la función que
+
+5
+00:00:10,433 --> 00:00:12,886
+reemplazó a buscar uve, y hoy la
+
+6
+00:00:12,926 --> 00:00:14,326
+vas a usar como un profesional.
+
+7
+00:00:14,966 --> 00:00:16,646
+¡Bienvenidos, amigos del canal!
+
+8
+00:00:16,746 --> 00:00:19,286
+Vamos en busca del poder tecnológico.
+
+9
+00:00:19,398 --> 00:00:21,366
+Este es el octavo video de la
+
+10
+00:00:21,419 --> 00:00:24,246
+serie de funciones esenciales de Excel, y
+
+11
+00:00:24,306 --> 00:00:27,206
+hoy llega la reina de las búsquedas.
+
+12
+00:00:27,259 --> 00:00:29,526
+Si alguna vez sufriste con buscar uve,
+
+13
+00:00:29,566 --> 00:00:31,366
+con el número de columna o con
+
+14
+00:00:31,406 --> 00:00:33,686
+que no podía buscar hacia la izquierda,
+
+15
+00:00:33,734 --> 00:00:35,046
+este video es para ti.
+
+16
+00:00:35,146 --> 00:00:36,886
+Quédate hasta el final, porque te voy
+
+17
+00:00:36,926 --> 00:00:39,046
+a mostrar cómo armar una tabla de
+
+18
+00:00:39,094 --> 00:00:41,766
+descuentos por cantidad con una sola
+
+19
+00:00:41,846 --> 00:00:42,566
+fórmula.
+
+20
+00:00:42,966 --> 00:00:44,486
+Un caso reciente.
+
+21
+00:00:44,542 --> 00:00:47,286
+Microsoft le agregó a buscar equis un
+
+22
+00:00:47,353 --> 00:00:49,766
+nuevo modo de búsqueda, el modo tres,
+
+23
+00:00:49,926 --> 00:00:52,486
+que entiende expresiones regulares.
+
+24
+00:00:52,753 --> 00:00:54,326
+En palabras simples:
+
+25
+00:00:54,513 --> 00:00:57,046
+ya no solo buscas un código exacto,
+
+26
+00:00:57,110 --> 00:00:58,086
+sino un patrón.
+
+27
+00:00:58,266 --> 00:01:00,806
+Por ejemplo, el primer código que
+
+28
+00:01:00,854 --> 00:01:03,206
+termine en cuatro o en cinco.
+
+29
+00:01:03,446 --> 00:01:06,246
+Está disponible en Excel trescientos sesenta y
+
+30
+00:01:06,299 --> 00:01:08,166
+cinco, y lo vamos a probar al
+
+31
+00:01:08,233 --> 00:01:08,646
+final.
+
+32
+00:01:08,822 --> 00:01:11,526
+Pero primero, lo básico, que es lo
+
+33
+00:01:11,566 --> 00:01:13,446
+que vas a usar todos los días.
+
+34
+00:01:13,846 --> 00:01:16,246
+La función buscar equis busca un valor
+
+35
+00:01:16,326 --> 00:01:19,206
+en una columna, y te devuelve
+
+36
+00:01:19,286 --> 00:01:20,486
+el dato que está en la misma
+
+37
+00:01:20,550 --> 00:01:21,846
+fila de otra columna.
+
+38
+00:01:21,910 --> 00:01:23,686
+Como cuando buscas el nombre de alguien
+
+39
+00:01:23,739 --> 00:01:26,046
+en una lista para encontrar su teléfono.
+
+40
+00:01:26,193 --> 00:01:28,726
+La gran diferencia con buscar uve es
+
+41
+00:01:28,746 --> 00:01:30,806
+que no tienes que contar columnas:
+
+42
+00:01:30,859 --> 00:01:33,846
+le dices directamente dónde buscar y qué
+
+43
+00:01:33,886 --> 00:01:34,806
+devolver.
+
+44
+00:01:35,006 --> 00:01:37,286
+Y puede buscar en cualquier dirección.
+
+45
+00:01:37,412 --> 00:01:40,326
+Además, si mañana alguien inserta una
+
+46
+00:01:40,376 --> 00:01:42,726
+columna nueva en medio de la tabla,
+
+47
+00:01:42,783 --> 00:01:45,366
+buscar equis sigue funcionando, porque no
+
+48
+00:01:45,423 --> 00:01:47,566
+depende de un número de columna.
+
+49
+00:01:47,696 --> 00:01:50,326
+Con buscar uve, ese simple cambio
+
+50
+00:01:50,406 --> 00:01:52,646
+hacía que la fórmula devolviera el dato
+
+51
+00:01:52,686 --> 00:01:53,206
+equivocado.
+
+52
+00:01:53,606 --> 00:01:56,006
+Tiene tres partes obligatorias.
+
+53
+00:01:56,102 --> 00:01:58,006
+Primero, qué buscas:
+
+54
+00:01:58,166 --> 00:02:00,726
+por ejemplo, el código que está en
+
+55
+00:02:00,753 --> 00:02:03,126
+la celda F dos.
+
+56
+00:02:03,266 --> 00:02:05,526
+Segundo, dónde lo buscas:
+
+57
+00:02:05,553 --> 00:02:06,966
+la columna de códigos.
+
+58
+00:02:07,286 --> 00:02:09,926
+Tercero, qué quieres que te devuelva:
+
+59
+00:02:09,953 --> 00:02:11,686
+la columna de precios.
+
+60
+00:02:11,846 --> 00:02:14,406
+Además, tiene partes opcionales.
+
+61
+00:02:14,486 --> 00:02:17,046
+La cuarta es qué mostrar si no
+
+62
+00:02:17,073 --> 00:02:19,926
+lo encuentra, y la quinta, el modo
+
+63
+00:02:19,953 --> 00:02:20,966
+de coincidencia.
+
+64
+00:02:21,126 --> 00:02:23,126
+Las vamos a usar todas.
+
+65
+00:02:23,526 --> 00:02:24,326
+Primer ejemplo.
+
+66
+00:02:24,646 --> 00:02:27,606
+Tengo un catálogo con código, producto,
+
+67
+00:02:27,675 --> 00:02:28,886
+precio y stock.
+
+68
+00:02:29,259 --> 00:02:32,006
+En F dos escribo el código
+
+69
+00:02:32,246 --> 00:02:33,606
+P ciento tres.
+
+70
+00:02:33,899 --> 00:02:35,366
+Al lado escribo:
+
+71
+00:02:35,486 --> 00:02:38,006
+igual, buscar equis,
+
+72
+00:02:38,406 --> 00:02:41,366
+F dos, punto y coma, la columna
+
+73
+00:02:41,419 --> 00:02:44,326
+de códigos, punto y coma, la columna
+
+74
+00:02:44,379 --> 00:02:45,206
+de precios.
+
+75
+00:02:45,419 --> 00:02:46,926
+Enter:
+
+76
+00:02:47,014 --> 00:02:49,446
+trescientos diez, el precio del
+
+77
+00:02:49,506 --> 00:02:50,086
+monitor.
+
+78
+00:02:50,566 --> 00:02:52,726
+Y si cambio el código a P
+
+79
+00:02:52,966 --> 00:02:55,926
+ciento uno, el precio cambia a mil
+
+80
+00:02:56,006 --> 00:02:56,886
+doscientos.
+
+81
+00:02:57,146 --> 00:02:59,766
+Sin contar columnas, y sin
+
+82
+00:02:59,819 --> 00:03:01,206
+escribir falso al final.
+
+83
+00:03:01,606 --> 00:03:02,486
+Segundo ejemplo.
+
+84
+00:03:02,766 --> 00:03:04,566
+¿Qué pasa si busco un código que
+
+85
+00:03:04,593 --> 00:03:06,886
+no existe, como el P novecientos noventa
+
+86
+00:03:06,966 --> 00:03:07,526
+y nueve?
+
+87
+00:03:07,726 --> 00:03:10,646
+Excel devuelve el error ene de,
+
+88
+00:03:10,726 --> 00:03:11,766
+de no disponible.
+
+89
+00:03:11,958 --> 00:03:14,646
+Para que se vea mejor, uso el
+
+90
+00:03:14,699 --> 00:03:16,086
+cuarto argumento:
+
+91
+00:03:16,219 --> 00:03:18,326
+agrego un punto y coma, y entre
+
+92
+00:03:18,366 --> 00:03:20,166
+comillas, no existe.
+
+93
+00:03:20,539 --> 00:03:23,126
+Ahora, en lugar del error, aparece un
+
+94
+00:03:23,186 --> 00:03:24,086
+mensaje claro.
+
+95
+00:03:24,366 --> 00:03:27,286
+Con buscar uve necesitabas otra
+
+96
+00:03:27,336 --> 00:03:28,646
+función para eso.
+
+97
+00:03:28,746 --> 00:03:31,126
+Con buscar equis, ya viene incluido.
+
+98
+00:03:31,526 --> 00:03:34,086
+Tercer ejemplo, el que buscar
+
+99
+00:03:34,206 --> 00:03:36,486
+uve nunca pudo hacer.
+
+100
+00:03:36,673 --> 00:03:39,046
+Ahora tengo el nombre del producto,
+
+101
+00:03:39,099 --> 00:03:41,527
+teclado, y quiero su código.
+
+102
+00:03:41,750 --> 00:03:44,246
+Pero el código está a la
+
+103
+00:03:44,353 --> 00:03:45,926
+izquierda del nombre.
+
+104
+00:03:46,206 --> 00:03:49,126
+Con buscar equis no importa:
+
+105
+00:03:49,166 --> 00:03:51,046
+busco el teclado en la columna de
+
+106
+00:03:51,118 --> 00:03:53,686
+productos, y devuelvo la columna de
+
+107
+00:03:53,766 --> 00:03:54,406
+códigos.
+
+108
+00:03:54,497 --> 00:03:55,446
+Resultado:
+
+109
+00:03:55,806 --> 00:03:57,206
+P ciento cuatro.
+
+110
+00:03:57,486 --> 00:04:00,486
+Las columnas pueden estar en cualquier
+
+111
+00:04:00,606 --> 00:04:01,286
+orden.
+
+112
+00:04:01,686 --> 00:04:03,846
+Cuarto ejemplo, y es el del principio.
+
+113
+00:04:04,113 --> 00:04:06,966
+En vez de devolver una sola columna,
+
+114
+00:04:06,993 --> 00:04:08,006
+le doy tres:
+
+115
+00:04:08,099 --> 00:04:10,486
+desde el producto hasta el stock.
+
+116
+00:04:10,859 --> 00:04:13,686
+Escribo la fórmula una sola vez,
+
+117
+00:04:13,966 --> 00:04:16,486
+y el resultado se desborda hacia la
+
+118
+00:04:16,534 --> 00:04:17,526
+derecha:
+
+119
+00:04:17,596 --> 00:04:20,486
+monitor, trescientos diez, y veinticinco
+
+120
+00:04:20,557 --> 00:04:21,206
+unidades.
+
+121
+00:04:21,426 --> 00:04:23,846
+Una fórmula, tres datos.
+
+122
+00:04:24,139 --> 00:04:27,046
+Si te aparece el error de desbordamiento,
+
+123
+00:04:27,099 --> 00:04:28,486
+es porque hay algo escrito en las
+
+124
+00:04:28,566 --> 00:04:30,166
+celdas de al lado:
+
+125
+00:04:30,206 --> 00:04:30,646
+bórralo.
+
+126
+00:04:31,046 --> 00:04:33,046
+Quinto ejemplo, el que te prometí.
+
+127
+00:04:33,446 --> 00:04:35,846
+Tengo una tabla de descuentos:
+
+128
+00:04:35,913 --> 00:04:38,406
+desde una unidad, cero por ciento;
+
+129
+00:04:38,566 --> 00:04:41,526
+desde diez, cinco; desde
+
+130
+00:04:41,566 --> 00:04:43,926
+cincuenta, diez; y desde
+
+131
+00:04:44,046 --> 00:04:45,446
+cien, quince.
+
+132
+00:04:45,739 --> 00:04:48,086
+Un cliente compra treinta y siete
+
+133
+00:04:48,166 --> 00:04:48,966
+unidades.
+
+134
+00:04:49,286 --> 00:04:51,606
+Ese número no está en la tabla,
+
+135
+00:04:51,666 --> 00:04:53,846
+así que una búsqueda exacta da error.
+
+136
+00:04:54,026 --> 00:04:56,726
+Por eso uso el quinto argumento:
+
+137
+00:04:56,779 --> 00:04:59,286
+dejo el cuarto vacío con dos punto
+
+138
+00:04:59,326 --> 00:05:01,926
+y coma seguidos, y escribo menos
+
+139
+00:05:02,066 --> 00:05:02,566
+uno.
+
+140
+00:05:03,046 --> 00:05:04,566
+Eso le dice a Excel:
+
+141
+00:05:04,726 --> 00:05:07,046
+si no lo encuentras exacto, usa el
+
+142
+00:05:07,094 --> 00:05:08,326
+siguiente valor menor.
+
+143
+00:05:08,546 --> 00:05:11,286
+Treinta y siete cae en el rango
+
+144
+00:05:11,379 --> 00:05:12,726
+desde diez:
+
+145
+00:05:12,779 --> 00:05:13,766
+cinco por ciento.
+
+146
+00:05:14,166 --> 00:05:15,446
+Sexto ejemplo.
+
+147
+00:05:15,646 --> 00:05:17,686
+Tengo un historial de precios, y el
+
+148
+00:05:17,726 --> 00:05:20,086
+mismo producto aparece varias veces.
+
+149
+00:05:20,223 --> 00:05:23,206
+buscar equis normalmente devuelve el primero que
+
+150
+00:05:23,270 --> 00:05:25,366
+encuentra, de arriba hacia abajo:
+
+151
+00:05:25,386 --> 00:05:26,326
+treinta y cinco.
+
+152
+00:05:26,502 --> 00:05:28,486
+Pero yo quiero el último precio.
+
+153
+00:05:28,630 --> 00:05:31,446
+Para eso existe el sexto argumento, el
+
+154
+00:05:31,526 --> 00:05:32,646
+modo de búsqueda.
+
+155
+00:05:32,966 --> 00:05:35,526
+Dejo el cuarto vacío, en el
+
+156
+00:05:35,579 --> 00:05:38,166
+quinto pongo cero, para coincidencia
+
+157
+00:05:38,246 --> 00:05:40,966
+exacta, y en el sexto, menos
+
+158
+00:05:41,026 --> 00:05:41,926
+uno:
+
+159
+00:05:41,983 --> 00:05:43,686
+buscar de abajo hacia arriba.
+
+160
+00:05:43,857 --> 00:05:45,286
+Resultado:
+
+161
+00:05:45,366 --> 00:05:48,246
+treinta y ocho, el precio más reciente.
+
+162
+00:05:48,646 --> 00:05:50,166
+Una pregunta frecuente:
+
+163
+00:05:50,566 --> 00:05:53,446
+¿buscar equis distingue mayúsculas de
+
+164
+00:05:53,486 --> 00:05:54,406
+minúsculas?
+
+165
+00:05:54,726 --> 00:05:55,766
+No.
+
+166
+00:05:55,899 --> 00:05:58,726
+Si escribo el código con p minúscula,
+
+167
+00:05:58,779 --> 00:06:01,366
+igual encuentra el monitor y devuelve trescientos
+
+168
+00:06:01,446 --> 00:06:02,006
+diez.
+
+169
+00:06:02,299 --> 00:06:04,486
+Lo que sí lo afecta son los
+
+170
+00:06:04,546 --> 00:06:07,126
+espacios de más, y los números guardados
+
+171
+00:06:07,190 --> 00:06:08,086
+como texto.
+
+172
+00:06:08,486 --> 00:06:11,126
+Cuando desarrollé un sistema de matrículas, la
+
+173
+00:06:11,174 --> 00:06:13,446
+operación que más se repetía era
+
+174
+00:06:13,510 --> 00:06:14,486
+esta:
+
+175
+00:06:14,553 --> 00:06:17,046
+escribir el documento de un estudiante y
+
+176
+00:06:17,086 --> 00:06:18,166
+traer sus datos.
+
+177
+00:06:18,513 --> 00:06:20,886
+En una base de datos se hace
+
+178
+00:06:20,926 --> 00:06:21,926
+con una consulta.
+
+179
+00:06:22,219 --> 00:06:25,126
+En Excel, se hace con buscar
+
+180
+00:06:25,206 --> 00:06:25,846
+equis.
+
+181
+00:06:26,066 --> 00:06:27,846
+Por eso siempre les digo a mis
+
+182
+00:06:27,906 --> 00:06:28,806
+estudiantes:
+
+183
+00:06:28,859 --> 00:06:31,446
+si entiendes buscar equis, entiendes cómo
+
+184
+00:06:31,506 --> 00:06:34,406
+funcionan las búsquedas en casi cualquier sistema.
+
+185
+00:06:34,806 --> 00:06:36,166
+Tres errores comunes.
+
+186
+00:06:36,246 --> 00:06:36,646
+Uno:
+
+187
+00:06:36,870 --> 00:06:39,286
+rangos de distinto tamaño.
+
+188
+00:06:39,579 --> 00:06:42,486
+Si la columna donde buscas tiene cinco
+
+189
+00:06:42,566 --> 00:06:44,726
+filas y la que devuelves tiene
+
+190
+00:06:44,795 --> 00:06:47,286
+cuatro, Excel muestra el error
+
+191
+00:06:47,379 --> 00:06:48,006
+valor.
+
+192
+00:06:48,206 --> 00:06:48,886
+Dos:
+
+193
+00:06:49,066 --> 00:06:51,606
+espacios de más, o códigos
+
+194
+00:06:51,659 --> 00:06:53,926
+guardados como texto en una tabla y
+
+195
+00:06:53,990 --> 00:06:55,446
+como número en la otra.
+
+196
+00:06:55,846 --> 00:06:58,646
+Eso produce ene de aunque el
+
+197
+00:06:58,726 --> 00:07:00,326
+código parezca igual.
+
+198
+00:07:00,486 --> 00:07:01,206
+Y tres:
+
+199
+00:07:01,446 --> 00:07:04,086
+si ves el error nombre, tu
+
+200
+00:07:04,146 --> 00:07:06,566
+versión de Excel no tiene buscar
+
+201
+00:07:06,666 --> 00:07:07,366
+equis.
+
+202
+00:07:07,506 --> 00:07:09,526
+Necesitas Excel dos mil
+
+203
+00:07:09,606 --> 00:07:12,486
+veintiuno, dos mil veinticuatro o
+
+204
+00:07:12,534 --> 00:07:14,006
+trescientos sesenta y cinco.
+
+205
+00:07:14,406 --> 00:07:16,166
+Y el truco, con la novedad del
+
+206
+00:07:16,222 --> 00:07:16,886
+principio.
+
+207
+00:07:17,073 --> 00:07:19,606
+En F seis escribo un patrón:
+
+208
+00:07:20,326 --> 00:07:22,886
+P guion uno cero,
+
+209
+00:07:23,166 --> 00:07:25,526
+y entre corchetes cuatro
+
+210
+00:07:25,633 --> 00:07:26,246
+cinco.
+
+211
+00:07:26,466 --> 00:07:28,486
+Los corchetes significan:
+
+212
+00:07:28,593 --> 00:07:30,726
+un cuatro o un cinco.
+
+213
+00:07:31,326 --> 00:07:33,766
+Uso buscar equis con el modo
+
+214
+00:07:33,862 --> 00:07:36,566
+tres, y Excel devuelve el
+
+215
+00:07:36,623 --> 00:07:39,206
+primer producto que coincide con el patrón:
+
+216
+00:07:39,499 --> 00:07:40,886
+el teclado.
+
+217
+00:07:41,313 --> 00:07:44,166
+Es una herramienta avanzada, pero muy
+
+218
+00:07:44,233 --> 00:07:46,726
+poderosa para códigos con formato.
+
+219
+00:07:47,126 --> 00:07:48,046
+Repasemos.
+
+220
+00:07:48,076 --> 00:07:48,966
+Uno:
+
+221
+00:07:49,023 --> 00:07:51,926
+buscar equis necesita qué buscar,
+
+222
+00:07:51,979 --> 00:07:53,846
+dónde buscar y qué devolver.
+
+223
+00:07:54,186 --> 00:07:56,006
+Dos:
+
+224
+00:07:56,059 --> 00:07:58,726
+el cuarto argumento reemplaza el error por
+
+225
+00:07:58,779 --> 00:08:01,606
+un mensaje, y el quinto controla el
+
+226
+00:08:01,670 --> 00:08:04,086
+tipo de coincidencia, como el menos uno
+
+227
+00:08:04,166 --> 00:08:05,606
+para tablas de rangos.
+
+228
+00:08:06,046 --> 00:08:06,806
+Tres:
+
+229
+00:08:06,993 --> 00:08:09,446
+busca en cualquier dirección, y
+
+230
+00:08:09,508 --> 00:08:11,926
+devuelve varias columnas de una vez.
+
+231
+00:08:12,326 --> 00:08:14,486
+En el canal encontrarás videos que explican
+
+232
+00:08:14,526 --> 00:08:17,446
+las búsquedas en Excel con mayor profundidad,
+
+233
+00:08:17,486 --> 00:08:19,286
+con pantallas reales de Excel.
+
+234
+00:08:19,646 --> 00:08:22,486
+Y pásate por la tienda, en edwinortiz
+
+235
+00:08:22,526 --> 00:08:25,446
+punto net barra tienda, donde encontrarás
+
+236
+00:08:25,492 --> 00:08:28,406
+muchas soluciones hechas en Excel, listas para
+
+237
+00:08:28,459 --> 00:08:29,206
+tu trabajo.
+
+238
+00:08:29,606 --> 00:08:32,406
+En el próximo video vemos si punto
+
+239
+00:08:32,513 --> 00:08:35,046
+error, para que tus hojas nunca
+
+240
+00:08:35,086 --> 00:08:37,926
+muestren errores feos, y un caso
+
+241
+00:08:38,019 --> 00:08:40,406
+donde esconder el error es la peor
+
+242
+00:08:40,502 --> 00:08:41,046
+idea.
+
+243
+00:08:41,326 --> 00:08:44,166
+Suscríbete y activa la campanita.
+
+244
+00:08:44,366 --> 00:08:45,366
+Recuerda:
+
+245
+00:08:45,579 --> 00:08:48,006
+el poder de la tecnología te va
+
+246
+00:08:48,046 --> 00:08:49,366
+a cambiar el mundo.

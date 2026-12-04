@@ -1,0 +1,415 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: los gastos de la semana",
+  "texto": "Primer ejemplo: los gastos de una semana. Tengo los días en la columna A y lo que gasté en la columna B. Me ubico debajo, en B nueve, y escribo: igual, suma, B dos dos puntos B ocho, cierro paréntesis y Enter. Total de la semana: ochenta. Ahora mira la magia. Si el sábado en realidad gasté treinta y no veinte, cambio ese número, y el total pasa a noventa al instante. Con la calculadora, tendrías que volver a sumar todo.",
+  "texto_tts": "Primer ejemplo: los gastos de una semana. Tengo los días en la columna A y lo que gasté en la columna B. Me ubico debajo, en B nueve, y escribo: igual, suma, B dos dos puntos B ocho, cierro paréntesis y Enter. Total de la semana: ochenta. Ahora mira la magia. Si el sábado en realidad gasté treinta y no veinte, cambio ese número, y el total pasa a noventa al instante. Con la calculadora, tendrías que volver a sumar todo.",
+  "modelo": "eleven_v3",
+  "duracion": 38.32,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "los",
+      "inicio": 0.92,
+      "fin": 1.28
+    },
+    {
+      "texto": "gastos",
+      "inicio": 1.36,
+      "fin": 1.68
+    },
+    {
+      "texto": "de",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "una",
+      "inicio": 1.8,
+      "fin": 1.92
+    },
+    {
+      "texto": "semana.",
+      "inicio": 1.989,
+      "fin": 2.48
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 2.96,
+      "fin": 3.6
+    },
+    {
+      "texto": "los",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "días",
+      "inicio": 3.824,
+      "fin": 4.08
+    },
+    {
+      "texto": "en",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "la",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "columna",
+      "inicio": 4.37,
+      "fin": 4.72
+    },
+    {
+      "texto": "A",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "gasté",
+      "inicio": 5.664,
+      "fin": 6.08
+    },
+    {
+      "texto": "en",
+      "inicio": 6.16,
+      "fin": 6.32
+    },
+    {
+      "texto": "la",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "columna",
+      "inicio": 6.46,
+      "fin": 6.88
+    },
+    {
+      "texto": "B.",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "Me",
+      "inicio": 7.6,
+      "fin": 8.4
+    },
+    {
+      "texto": "ubico",
+      "inicio": 8.453,
+      "fin": 8.8
+    },
+    {
+      "texto": "debajo,",
+      "inicio": 8.84,
+      "fin": 9.36
+    },
+    {
+      "texto": "en",
+      "inicio": 9.467,
+      "fin": 9.68
+    },
+    {
+      "texto": "B",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 9.9,
+      "fin": 10.48
+    },
+    {
+      "texto": "y",
+      "inicio": 10.52,
+      "fin": 10.56
+    },
+    {
+      "texto": "escribo:",
+      "inicio": 10.613,
+      "fin": 11.2
+    },
+    {
+      "texto": "igual,",
+      "inicio": 11.32,
+      "fin": 12.0
+    },
+    {
+      "texto": "suma,",
+      "inicio": 12.192,
+      "fin": 13.04
+    },
+    {
+      "texto": "B",
+      "inicio": 13.6,
+      "fin": 14.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.34,
+      "fin": 14.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.02,
+      "fin": 15.44
+    },
+    {
+      "texto": "puntos",
+      "inicio": 15.52,
+      "fin": 16.0
+    },
+    {
+      "texto": "B",
+      "inicio": 16.28,
+      "fin": 16.56
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 16.64,
+      "fin": 17.12
+    },
+    {
+      "texto": "cierro",
+      "inicio": 17.44,
+      "fin": 18.0
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 18.04,
+      "fin": 18.8
+    },
+    {
+      "texto": "y",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 19.28,
+      "fin": 19.76
+    },
+    {
+      "texto": "Total",
+      "inicio": 19.987,
+      "fin": 21.12
+    },
+    {
+      "texto": "de",
+      "inicio": 21.147,
+      "fin": 21.2
+    },
+    {
+      "texto": "la",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "semana:",
+      "inicio": 21.349,
+      "fin": 21.84
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 22.02,
+      "fin": 23.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 23.707,
+      "fin": 24.24
+    },
+    {
+      "texto": "mira",
+      "inicio": 24.28,
+      "fin": 24.48
+    },
+    {
+      "texto": "la",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "magia.",
+      "inicio": 24.64,
+      "fin": 25.48
+    },
+    {
+      "texto": "Si",
+      "inicio": 25.627,
+      "fin": 25.92
+    },
+    {
+      "texto": "el",
+      "inicio": 25.973,
+      "fin": 26.08
+    },
+    {
+      "texto": "sábado",
+      "inicio": 26.149,
+      "fin": 26.56
+    },
+    {
+      "texto": "en",
+      "inicio": 26.64,
+      "fin": 26.8
+    },
+    {
+      "texto": "realidad",
+      "inicio": 26.853,
+      "fin": 27.28
+    },
+    {
+      "texto": "gasté",
+      "inicio": 27.344,
+      "fin": 27.68
+    },
+    {
+      "texto": "treinta",
+      "inicio": 27.74,
+      "fin": 28.24
+    },
+    {
+      "texto": "y",
+      "inicio": 28.44,
+      "fin": 28.64
+    },
+    {
+      "texto": "no",
+      "inicio": 28.693,
+      "fin": 28.8
+    },
+    {
+      "texto": "veinte,",
+      "inicio": 28.853,
+      "fin": 30.08
+    },
+    {
+      "texto": "cambio",
+      "inicio": 30.126,
+      "fin": 30.4
+    },
+    {
+      "texto": "ese",
+      "inicio": 30.44,
+      "fin": 30.56
+    },
+    {
+      "texto": "número,",
+      "inicio": 30.617,
+      "fin": 31.2
+    },
+    {
+      "texto": "y",
+      "inicio": 31.24,
+      "fin": 31.28
+    },
+    {
+      "texto": "el",
+      "inicio": 31.307,
+      "fin": 31.36
+    },
+    {
+      "texto": "total",
+      "inicio": 31.427,
+      "fin": 31.76
+    },
+    {
+      "texto": "pasa",
+      "inicio": 31.84,
+      "fin": 32.16
+    },
+    {
+      "texto": "a",
+      "inicio": 32.24,
+      "fin": 32.32
+    },
+    {
+      "texto": "noventa",
+      "inicio": 32.373,
+      "fin": 32.88
+    },
+    {
+      "texto": "al",
+      "inicio": 33.067,
+      "fin": 33.44
+    },
+    {
+      "texto": "instante.",
+      "inicio": 33.504,
+      "fin": 34.32
+    },
+    {
+      "texto": "Con",
+      "inicio": 34.58,
+      "fin": 35.36
+    },
+    {
+      "texto": "la",
+      "inicio": 35.413,
+      "fin": 35.52
+    },
+    {
+      "texto": "calculadora,",
+      "inicio": 35.566,
+      "fin": 36.32
+    },
+    {
+      "texto": "tendrías",
+      "inicio": 36.36,
+      "fin": 36.8
+    },
+    {
+      "texto": "que",
+      "inicio": 36.82,
+      "fin": 36.88
+    },
+    {
+      "texto": "volver",
+      "inicio": 36.937,
+      "fin": 37.279
+    },
+    {
+      "texto": "a",
+      "inicio": 37.28,
+      "fin": 37.281
+    },
+    {
+      "texto": "sumar",
+      "inicio": 37.34,
+      "fin": 37.68
+    },
+    {
+      "texto": "todo.",
+      "inicio": 37.776,
+      "fin": 38.32
+    }
+  ]
+}

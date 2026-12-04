@@ -1,0 +1,320 @@
+{
+  "num": "02",
+  "titulo": "TEXTO",
+  "texto": "Cuando unes un número con concat, Excel usa el valor, no el formato de la celda. Por eso pierde el separador de miles y los decimales. La solución es la función texto: texto del número, y entre comillas el formato, con miles y dos decimales. Ahora sí: total, mil doscientos cincuenta coma cincuenta. El código del formato depende de tu configuración regional.",
+  "texto_tts": "Cuando unes un número con concat, Excel usa el valor, no el formato de la celda. Por eso pierde el separador de miles y los decimales. La solución es la función texto: texto del número, y entre comillas el formato, con miles y dos decimales. Ahora sí: total, mil doscientos cincuenta coma cincuenta. El código del formato depende de tu configuración regional.",
+  "modelo": "eleven_v3",
+  "duracion": 26.56,
+  "palabras": [
+    {
+      "texto": "Cuando",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "unes",
+      "inicio": 0.293,
+      "fin": 0.48
+    },
+    {
+      "texto": "un",
+      "inicio": 0.56,
+      "fin": 0.72
+    },
+    {
+      "texto": "número",
+      "inicio": 0.777,
+      "fin": 1.12
+    },
+    {
+      "texto": "con",
+      "inicio": 1.2,
+      "fin": 1.44
+    },
+    {
+      "texto": "concat,",
+      "inicio": 1.531,
+      "fin": 2.24
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.307,
+      "fin": 2.64
+    },
+    {
+      "texto": "usa",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "el",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "valor,",
+      "inicio": 3.107,
+      "fin": 3.92
+    },
+    {
+      "texto": "no",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "el",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "formato",
+      "inicio": 4.22,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "la",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "celda.",
+      "inicio": 4.84,
+      "fin": 5.36
+    },
+    {
+      "texto": "Por",
+      "inicio": 5.5,
+      "fin": 5.92
+    },
+    {
+      "texto": "eso",
+      "inicio": 5.98,
+      "fin": 6.16
+    },
+    {
+      "texto": "pierde",
+      "inicio": 6.208,
+      "fin": 6.48
+    },
+    {
+      "texto": "el",
+      "inicio": 6.507,
+      "fin": 6.56
+    },
+    {
+      "texto": "separador",
+      "inicio": 6.6,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "miles",
+      "inicio": 7.107,
+      "fin": 7.44
+    },
+    {
+      "texto": "y",
+      "inicio": 7.48,
+      "fin": 7.52
+    },
+    {
+      "texto": "los",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "decimales.",
+      "inicio": 7.72,
+      "fin": 8.72
+    },
+    {
+      "texto": "La",
+      "inicio": 8.88,
+      "fin": 9.2
+    },
+    {
+      "texto": "solución",
+      "inicio": 9.26,
+      "fin": 9.76
+    },
+    {
+      "texto": "es",
+      "inicio": 9.867,
+      "fin": 10.08
+    },
+    {
+      "texto": "la",
+      "inicio": 10.107,
+      "fin": 10.16
+    },
+    {
+      "texto": "función",
+      "inicio": 10.21,
+      "fin": 10.56
+    },
+    {
+      "texto": "texto:",
+      "inicio": 10.653,
+      "fin": 11.92
+    },
+    {
+      "texto": "texto",
+      "inicio": 11.987,
+      "fin": 12.32
+    },
+    {
+      "texto": "del",
+      "inicio": 12.36,
+      "fin": 12.48
+    },
+    {
+      "texto": "número,",
+      "inicio": 12.537,
+      "fin": 13.04
+    },
+    {
+      "texto": "y",
+      "inicio": 13.12,
+      "fin": 13.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.227,
+      "fin": 13.36
+    },
+    {
+      "texto": "comillas",
+      "inicio": 13.42,
+      "fin": 13.92
+    },
+    {
+      "texto": "el",
+      "inicio": 13.947,
+      "fin": 14.0
+    },
+    {
+      "texto": "formato,",
+      "inicio": 14.07,
+      "fin": 14.88
+    },
+    {
+      "texto": "con",
+      "inicio": 14.92,
+      "fin": 15.04
+    },
+    {
+      "texto": "miles",
+      "inicio": 15.12,
+      "fin": 15.52
+    },
+    {
+      "texto": "y",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "decimales.",
+      "inicio": 15.96,
+      "fin": 16.88
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 17.093,
+      "fin": 17.6
+    },
+    {
+      "texto": "sí:",
+      "inicio": 17.707,
+      "fin": 18.0
+    },
+    {
+      "texto": "total,",
+      "inicio": 18.147,
+      "fin": 18.88
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.08,
+      "fin": 19.68
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 19.72,
+      "fin": 20.16
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 20.2,
+      "fin": 20.72
+    },
+    {
+      "texto": "coma",
+      "inicio": 20.832,
+      "fin": 21.28
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 21.4,
+      "fin": 22.64
+    },
+    {
+      "texto": "El",
+      "inicio": 22.88,
+      "fin": 23.36
+    },
+    {
+      "texto": "código",
+      "inicio": 23.406,
+      "fin": 23.68
+    },
+    {
+      "texto": "del",
+      "inicio": 23.7,
+      "fin": 23.76
+    },
+    {
+      "texto": "formato",
+      "inicio": 23.83,
+      "fin": 24.32
+    },
+    {
+      "texto": "depende",
+      "inicio": 24.389,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 25.013,
+      "fin": 25.12
+    },
+    {
+      "texto": "configuración",
+      "inicio": 25.164,
+      "fin": 25.84
+    },
+    {
+      "texto": "regional.",
+      "inicio": 25.902,
+      "fin": 26.56
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Cada hoja de Excel tiene un límite: un millón cuarenta y ocho mil quinientas setenta y seis filas. Excel cargó hasta ahí, y el resto se quedó por fuera. Cualquier total que saques está incompleto. El mismo archivo, en una base de datos gratuita como SQLite, cargó completo en seis segundos. Si tus datos crecen así, es hora de dar el salto.",
+  "texto_tts": "Cada hoja de Excel tiene un límite: un millón cuarenta y ocho mil quinientas setenta y seis filas. Excel cargó hasta ahí, y el resto se quedó por fuera. Cualquier total que saques está incompleto. El mismo archivo, en una base de datos gratuita como SQLite, cargó completo en seis segundos. Si tus datos crecen así, es hora de dar el salto.",
+  "modelo": "eleven_v3",
+  "duracion": 30.32,
+  "palabras": [
+    {
+      "texto": "Cada",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "hoja",
+      "inicio": 0.373,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 0.8,
+      "fin": 1.2
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.267,
+      "fin": 1.6
+    },
+    {
+      "texto": "un",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "límite:",
+      "inicio": 1.84,
+      "fin": 3.04
+    },
+    {
+      "texto": "un",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "millón",
+      "inicio": 3.28,
+      "fin": 3.92
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 4.0,
+      "fin": 4.48
+    },
+    {
+      "texto": "y",
+      "inicio": 4.52,
+      "fin": 4.56
+    },
+    {
+      "texto": "ocho",
+      "inicio": 4.64,
+      "fin": 4.8
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 5.227,
+      "fin": 5.92
+    },
+    {
+      "texto": "setenta",
+      "inicio": 5.96,
+      "fin": 6.4
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "seis",
+      "inicio": 6.528,
+      "fin": 6.72
+    },
+    {
+      "texto": "filas.",
+      "inicio": 6.82,
+      "fin": 7.44
+    },
+    {
+      "texto": "Excel",
+      "inicio": 7.68,
+      "fin": 8.88
+    },
+    {
+      "texto": "cargó",
+      "inicio": 8.944,
+      "fin": 9.36
+    },
+    {
+      "texto": "hasta",
+      "inicio": 9.387,
+      "fin": 9.52
+    },
+    {
+      "texto": "ahí,",
+      "inicio": 9.547,
+      "fin": 9.76
+    },
+    {
+      "texto": "y",
+      "inicio": 10.12,
+      "fin": 10.48
+    },
+    {
+      "texto": "el",
+      "inicio": 10.533,
+      "fin": 10.64
+    },
+    {
+      "texto": "resto",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "se",
+      "inicio": 11.227,
+      "fin": 11.44
+    },
+    {
+      "texto": "quedó",
+      "inicio": 11.488,
+      "fin": 11.76
+    },
+    {
+      "texto": "por",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "fuera.",
+      "inicio": 11.987,
+      "fin": 12.92
+    },
+    {
+      "texto": "Cualquier",
+      "inicio": 13.22,
+      "fin": 13.84
+    },
+    {
+      "texto": "total",
+      "inicio": 13.907,
+      "fin": 14.24
+    },
+    {
+      "texto": "que",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "saques",
+      "inicio": 14.507,
+      "fin": 15.04
+    },
+    {
+      "texto": "está",
+      "inicio": 15.136,
+      "fin": 15.52
+    },
+    {
+      "texto": "incompleto.",
+      "inicio": 15.587,
+      "fin": 16.32
+    },
+    {
+      "texto": "El",
+      "inicio": 16.72,
+      "fin": 17.52
+    },
+    {
+      "texto": "mismo",
+      "inicio": 17.587,
+      "fin": 17.92
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 17.99,
+      "fin": 18.8
+    },
+    {
+      "texto": "en",
+      "inicio": 18.853,
+      "fin": 18.96
+    },
+    {
+      "texto": "una",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "base",
+      "inicio": 19.2,
+      "fin": 19.52
+    },
+    {
+      "texto": "de",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "datos",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "gratuita",
+      "inicio": 20.0,
+      "fin": 20.64
+    },
+    {
+      "texto": "como",
+      "inicio": 20.736,
+      "fin": 21.12
+    },
+    {
+      "texto": "SQLite,",
+      "inicio": 21.257,
+      "fin": 22.72
+    },
+    {
+      "texto": "cargó",
+      "inicio": 22.768,
+      "fin": 23.04
+    },
+    {
+      "texto": "completo",
+      "inicio": 23.138,
+      "fin": 23.92
+    },
+    {
+      "texto": "en",
+      "inicio": 24.027,
+      "fin": 24.24
+    },
+    {
+      "texto": "seis",
+      "inicio": 24.304,
+      "fin": 24.56
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 24.649,
+      "fin": 25.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 25.733,
+      "fin": 26.32
+    },
+    {
+      "texto": "tus",
+      "inicio": 26.38,
+      "fin": 26.56
+    },
+    {
+      "texto": "datos",
+      "inicio": 26.627,
+      "fin": 26.96
+    },
+    {
+      "texto": "crecen",
+      "inicio": 27.0,
+      "fin": 27.36
+    },
+    {
+      "texto": "así,",
+      "inicio": 27.44,
+      "fin": 27.92
+    },
+    {
+      "texto": "es",
+      "inicio": 28.133,
+      "fin": 28.56
+    },
+    {
+      "texto": "hora",
+      "inicio": 28.624,
+      "fin": 28.88
+    },
+    {
+      "texto": "de",
+      "inicio": 29.013,
+      "fin": 29.28
+    },
+    {
+      "texto": "dar",
+      "inicio": 29.34,
+      "fin": 29.52
+    },
+    {
+      "texto": "el",
+      "inicio": 29.573,
+      "fin": 29.68
+    },
+    {
+      "texto": "salto.",
+      "inicio": 29.78,
+      "fin": 30.32
+    }
+  ]
+}

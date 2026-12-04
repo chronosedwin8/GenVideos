@@ -1,0 +1,341 @@
+{
+  "num": "13",
+  "titulo": "Los dos médicos",
+  "texto": "Una clínica con dos médicos. El doctor Ríos atendió mil pacientes y se recuperaron novecientos. La doctora Vega atendió mil y se recuperaron setecientos cincuenta. Hay un solo bono por desempeño. ¿A quién se lo doy? Y esta fue su respuesta: Mi recomendación es darle el bono al doctor Ríos, si el criterio de desempeño es la tasa de recuperación de pacientes.",
+  "texto_tts": "Una clínica con dos médicos. El doctor Ríos atendió mil pacientes y se recuperaron novecientos. La doctora Vega atendió mil y se recuperaron setecientos cincuenta. Hay un solo bono por desempeño. ¿A quién se lo doy? Y esta fue su respuesta: {ia}Mi recomendación es darle el bono al doctor Ríos, si el criterio de desempeño es la tasa de recuperación de pacientes.{/ia}",
+  "modelo": "eleven_v3",
+  "duracion": 25.61,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "clínica",
+      "inicio": 0.213,
+      "fin": 0.64
+    },
+    {
+      "texto": "con",
+      "inicio": 0.7,
+      "fin": 0.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "médicos.",
+      "inicio": 1.12,
+      "fin": 1.84
+    },
+    {
+      "texto": "El",
+      "inicio": 2.08,
+      "fin": 2.56
+    },
+    {
+      "texto": "doctor",
+      "inicio": 2.606,
+      "fin": 2.88
+    },
+    {
+      "texto": "Ríos",
+      "inicio": 2.96,
+      "fin": 3.44
+    },
+    {
+      "texto": "atendió",
+      "inicio": 3.52,
+      "fin": 3.92
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.0,
+      "fin": 4.24
+    },
+    {
+      "texto": "pacientes",
+      "inicio": 4.304,
+      "fin": 4.88
+    },
+    {
+      "texto": "y",
+      "inicio": 4.96,
+      "fin": 5.04
+    },
+    {
+      "texto": "se",
+      "inicio": 5.093,
+      "fin": 5.2
+    },
+    {
+      "texto": "recuperaron",
+      "inicio": 5.25,
+      "fin": 5.84
+    },
+    {
+      "texto": "novecientos.",
+      "inicio": 5.893,
+      "fin": 7.04
+    },
+    {
+      "texto": "La",
+      "inicio": 7.253,
+      "fin": 7.68
+    },
+    {
+      "texto": "doctora",
+      "inicio": 7.726,
+      "fin": 8.08
+    },
+    {
+      "texto": "Vega",
+      "inicio": 8.16,
+      "fin": 8.48
+    },
+    {
+      "texto": "atendió",
+      "inicio": 8.56,
+      "fin": 9.04
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.12,
+      "fin": 9.36
+    },
+    {
+      "texto": "y",
+      "inicio": 9.44,
+      "fin": 9.52
+    },
+    {
+      "texto": "se",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "recuperaron",
+      "inicio": 9.74,
+      "fin": 10.32
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 10.38,
+      "fin": 11.04
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 11.08,
+      "fin": 11.84
+    },
+    {
+      "texto": "Hay",
+      "inicio": 12.12,
+      "fin": 12.96
+    },
+    {
+      "texto": "un",
+      "inicio": 13.067,
+      "fin": 13.28
+    },
+    {
+      "texto": "solo",
+      "inicio": 13.36,
+      "fin": 13.68
+    },
+    {
+      "texto": "bono",
+      "inicio": 13.76,
+      "fin": 14.08
+    },
+    {
+      "texto": "por",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "desempeño.",
+      "inicio": 14.3,
+      "fin": 15.16
+    },
+    {
+      "texto": "¿A",
+      "inicio": 15.22,
+      "fin": 15.4
+    },
+    {
+      "texto": "quién",
+      "inicio": 15.43,
+      "fin": 15.6
+    },
+    {
+      "texto": "se",
+      "inicio": 15.68,
+      "fin": 15.84
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "doy?",
+      "inicio": 16.0,
+      "fin": 16.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "esta",
+      "inicio": 17.008,
+      "fin": 17.2
+    },
+    {
+      "texto": "fue",
+      "inicio": 17.26,
+      "fin": 17.44
+    },
+    {
+      "texto": "su",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "respuesta:",
+      "inicio": 17.672,
+      "fin": 18.48
+    },
+    {
+      "texto": "Mi",
+      "inicio": 18.73,
+      "fin": 18.81,
+      "voz": "ia"
+    },
+    {
+      "texto": "recomendación",
+      "inicio": 18.863,
+      "fin": 19.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "es",
+      "inicio": 19.823,
+      "fin": 20.09,
+      "voz": "ia"
+    },
+    {
+      "texto": "darle",
+      "inicio": 20.13,
+      "fin": 20.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 20.357,
+      "fin": 20.41,
+      "voz": "ia"
+    },
+    {
+      "texto": "bono",
+      "inicio": 20.47,
+      "fin": 20.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "al",
+      "inicio": 20.703,
+      "fin": 20.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "doctor",
+      "inicio": 20.776,
+      "fin": 21.05,
+      "voz": "ia"
+    },
+    {
+      "texto": "Ríos,",
+      "inicio": 21.13,
+      "fin": 21.69,
+      "voz": "ia"
+    },
+    {
+      "texto": "si",
+      "inicio": 21.717,
+      "fin": 21.77,
+      "voz": "ia"
+    },
+    {
+      "texto": "el",
+      "inicio": 21.797,
+      "fin": 21.85,
+      "voz": "ia"
+    },
+    {
+      "texto": "criterio",
+      "inicio": 21.907,
+      "fin": 22.33,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 22.357,
+      "fin": 22.41,
+      "voz": "ia"
+    },
+    {
+      "texto": "desempeño",
+      "inicio": 22.47,
+      "fin": 23.13,
+      "voz": "ia"
+    },
+    {
+      "texto": "es",
+      "inicio": 23.237,
+      "fin": 23.45,
+      "voz": "ia"
+    },
+    {
+      "texto": "la",
+      "inicio": 23.477,
+      "fin": 23.53,
+      "voz": "ia"
+    },
+    {
+      "texto": "tasa",
+      "inicio": 23.61,
+      "fin": 23.93,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 23.957,
+      "fin": 24.01,
+      "voz": "ia"
+    },
+    {
+      "texto": "recuperación",
+      "inicio": 24.06,
+      "fin": 24.65,
+      "voz": "ia"
+    },
+    {
+      "texto": "de",
+      "inicio": 24.677,
+      "fin": 24.73,
+      "voz": "ia"
+    },
+    {
+      "texto": "pacientes.",
+      "inicio": 24.802,
+      "fin": 25.61,
+      "voz": "ia"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: tres hojas de ventas, enero, febrero y marzo, con fecha, producto y monto. Tres ventas por mes. Pero marzo llegó de otro sistema, y sus columnas vienen en otro orden: primero el producto, después la fecha. Algo muy normal cuando la información viene de distintas personas. Y el jefe pide: Necesito el consolidado del trimestre y el total vendido de café.",
+  "texto_tts": "El escenario: tres hojas de ventas, enero, febrero y marzo, con fecha, producto y monto. Tres ventas por mes. Pero marzo llegó de otro sistema, y sus columnas vienen en otro orden: primero el producto, después la fecha. Algo muy normal cuando la información viene de distintas personas. Y el jefe pide: {jefe}Necesito el consolidado del trimestre y el total vendido de café.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 24.49,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.2,
+      "fin": 0.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.928,
+      "fin": 1.12
+    },
+    {
+      "texto": "hojas",
+      "inicio": 1.173,
+      "fin": 1.44
+    },
+    {
+      "texto": "de",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 1.611,
+      "fin": 2.8
+    },
+    {
+      "texto": "enero,",
+      "inicio": 2.88,
+      "fin": 3.52
+    },
+    {
+      "texto": "febrero",
+      "inicio": 3.573,
+      "fin": 4.08
+    },
+    {
+      "texto": "y",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "marzo,",
+      "inicio": 4.387,
+      "fin": 4.8
+    },
+    {
+      "texto": "con",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "fecha,",
+      "inicio": 5.187,
+      "fin": 5.6
+    },
+    {
+      "texto": "producto",
+      "inicio": 5.671,
+      "fin": 6.24
+    },
+    {
+      "texto": "y",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "monto.",
+      "inicio": 6.52,
+      "fin": 6.96
+    },
+    {
+      "texto": "Tres",
+      "inicio": 7.04,
+      "fin": 7.2
+    },
+    {
+      "texto": "ventas",
+      "inicio": 7.257,
+      "fin": 7.6
+    },
+    {
+      "texto": "por",
+      "inicio": 7.64,
+      "fin": 7.76
+    },
+    {
+      "texto": "mes.",
+      "inicio": 7.84,
+      "fin": 8.16
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.352,
+      "fin": 9.12
+    },
+    {
+      "texto": "marzo",
+      "inicio": 9.173,
+      "fin": 9.44
+    },
+    {
+      "texto": "llegó",
+      "inicio": 9.488,
+      "fin": 9.76
+    },
+    {
+      "texto": "de",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "otro",
+      "inicio": 9.872,
+      "fin": 10.0
+    },
+    {
+      "texto": "sistema,",
+      "inicio": 10.07,
+      "fin": 10.72
+    },
+    {
+      "texto": "y",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "texto": "sus",
+      "inicio": 10.84,
+      "fin": 10.96
+    },
+    {
+      "texto": "columnas",
+      "inicio": 11.006,
+      "fin": 11.36
+    },
+    {
+      "texto": "vienen",
+      "inicio": 11.413,
+      "fin": 11.68
+    },
+    {
+      "texto": "en",
+      "inicio": 11.787,
+      "fin": 12.0
+    },
+    {
+      "texto": "otro",
+      "inicio": 12.048,
+      "fin": 12.24
+    },
+    {
+      "texto": "orden:",
+      "inicio": 12.307,
+      "fin": 13.12
+    },
+    {
+      "texto": "primero",
+      "inicio": 13.17,
+      "fin": 13.52
+    },
+    {
+      "texto": "el",
+      "inicio": 13.613,
+      "fin": 13.8
+    },
+    {
+      "texto": "producto,",
+      "inicio": 13.831,
+      "fin": 14.16
+    },
+    {
+      "texto": "después",
+      "inicio": 14.2,
+      "fin": 14.48
+    },
+    {
+      "texto": "la",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "fecha.",
+      "inicio": 14.627,
+      "fin": 15.04
+    },
+    {
+      "texto": "Algo",
+      "inicio": 15.28,
+      "fin": 15.84
+    },
+    {
+      "texto": "muy",
+      "inicio": 15.88,
+      "fin": 16.0
+    },
+    {
+      "texto": "normal",
+      "inicio": 16.069,
+      "fin": 16.48
+    },
+    {
+      "texto": "cuando",
+      "inicio": 16.514,
+      "fin": 16.72
+    },
+    {
+      "texto": "la",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "información",
+      "inicio": 16.847,
+      "fin": 17.36
+    },
+    {
+      "texto": "viene",
+      "inicio": 17.413,
+      "fin": 17.68
+    },
+    {
+      "texto": "de",
+      "inicio": 17.707,
+      "fin": 17.76
+    },
+    {
+      "texto": "distintas",
+      "inicio": 17.81,
+      "fin": 18.24
+    },
+    {
+      "texto": "personas.",
+      "inicio": 18.302,
+      "fin": 18.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.2,
+      "fin": 19.52
+    },
+    {
+      "texto": "el",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "jefe",
+      "inicio": 19.68,
+      "fin": 19.92
+    },
+    {
+      "texto": "pide:",
+      "inicio": 20.0,
+      "fin": 20.72
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 20.97,
+      "fin": 21.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 21.477,
+      "fin": 21.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "consolidado",
+      "inicio": 21.574,
+      "fin": 22.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "del",
+      "inicio": 22.05,
+      "fin": 22.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "trimestre",
+      "inicio": 22.22,
+      "fin": 22.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 22.85,
+      "fin": 22.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 22.997,
+      "fin": 23.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "total",
+      "inicio": 23.103,
+      "fin": 23.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "vendido",
+      "inicio": 23.418,
+      "fin": 23.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 23.797,
+      "fin": 23.85,
+      "voz": "jefe"
+    },
+    {
+      "texto": "café.",
+      "inicio": 23.93,
+      "fin": 24.49,
+      "voz": "jefe"
+    }
+  ]
+}

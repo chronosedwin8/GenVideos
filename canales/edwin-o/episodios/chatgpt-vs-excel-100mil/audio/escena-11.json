@@ -1,0 +1,285 @@
+{
+  "num": "11",
+  "titulo": "Excel: el primer tropiezo",
+  "texto": "Ronda dos, Excel. Y aquí viene el tropiezo que te prometí. Abrí el archivo en Excel en español, y todo quedó en una sola columna, porque el archivo usaba comas como separador. Separé las columnas y calculé el total: cero. ¿Cero? Los precios venían con punto decimal, y Excel en español los guardó como texto.",
+  "texto_tts": "Ronda dos, Excel. Y aquí viene el tropiezo que te prometí. Abrí el archivo en Excel en español, y todo quedó en una sola columna, porque el archivo usaba comas como separador. Separé las columnas y calculé el total: cero. ¿Cero? Los precios venían con punto decimal, y Excel en español los guardó como texto.",
+  "modelo": "eleven_v3",
+  "duracion": 27.76,
+  "palabras": [
+    {
+      "texto": "Ronda",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "dos,",
+      "inicio": 0.4,
+      "fin": 0.72
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 0.813,
+      "fin": 1.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 1.84,
+      "fin": 2.24
+    },
+    {
+      "texto": "aquí",
+      "inicio": 2.304,
+      "fin": 2.56
+    },
+    {
+      "texto": "viene",
+      "inicio": 2.6,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.907,
+      "fin": 3.12
+    },
+    {
+      "texto": "tropiezo",
+      "inicio": 3.184,
+      "fin": 3.68
+    },
+    {
+      "texto": "que",
+      "inicio": 3.72,
+      "fin": 3.84
+    },
+    {
+      "texto": "te",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 3.968,
+      "fin": 4.64
+    },
+    {
+      "texto": "Abrí",
+      "inicio": 4.92,
+      "fin": 5.92
+    },
+    {
+      "texto": "el",
+      "inicio": 6.0,
+      "fin": 6.16
+    },
+    {
+      "texto": "archivo",
+      "inicio": 6.21,
+      "fin": 6.56
+    },
+    {
+      "texto": "en",
+      "inicio": 6.587,
+      "fin": 6.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 6.707,
+      "fin": 7.04
+    },
+    {
+      "texto": "en",
+      "inicio": 7.12,
+      "fin": 7.28
+    },
+    {
+      "texto": "español,",
+      "inicio": 7.36,
+      "fin": 8.0
+    },
+    {
+      "texto": "y",
+      "inicio": 8.48,
+      "fin": 8.96
+    },
+    {
+      "texto": "todo",
+      "inicio": 9.008,
+      "fin": 9.2
+    },
+    {
+      "texto": "quedó",
+      "inicio": 9.248,
+      "fin": 9.48
+    },
+    {
+      "texto": "en",
+      "inicio": 9.493,
+      "fin": 9.52
+    },
+    {
+      "texto": "una",
+      "inicio": 9.56,
+      "fin": 9.68
+    },
+    {
+      "texto": "sola",
+      "inicio": 9.728,
+      "fin": 9.92
+    },
+    {
+      "texto": "columna,",
+      "inicio": 9.98,
+      "fin": 10.48
+    },
+    {
+      "texto": "porque",
+      "inicio": 10.663,
+      "fin": 11.76
+    },
+    {
+      "texto": "el",
+      "inicio": 11.867,
+      "fin": 12.08
+    },
+    {
+      "texto": "archivo",
+      "inicio": 12.15,
+      "fin": 12.64
+    },
+    {
+      "texto": "usaba",
+      "inicio": 12.747,
+      "fin": 13.2
+    },
+    {
+      "texto": "comas",
+      "inicio": 13.28,
+      "fin": 13.76
+    },
+    {
+      "texto": "como",
+      "inicio": 13.824,
+      "fin": 14.08
+    },
+    {
+      "texto": "separador.",
+      "inicio": 14.133,
+      "fin": 15.56
+    },
+    {
+      "texto": "Separé",
+      "inicio": 15.7,
+      "fin": 16.48
+    },
+    {
+      "texto": "las",
+      "inicio": 16.5,
+      "fin": 16.56
+    },
+    {
+      "texto": "columnas",
+      "inicio": 16.629,
+      "fin": 17.2
+    },
+    {
+      "texto": "y",
+      "inicio": 17.28,
+      "fin": 17.36
+    },
+    {
+      "texto": "calculé",
+      "inicio": 17.417,
+      "fin": 17.84
+    },
+    {
+      "texto": "el",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "total:",
+      "inicio": 17.987,
+      "fin": 18.48
+    },
+    {
+      "texto": "cero.",
+      "inicio": 19.04,
+      "fin": 20.0
+    },
+    {
+      "texto": "¿Cero?",
+      "inicio": 20.72,
+      "fin": 21.92
+    },
+    {
+      "texto": "Los",
+      "inicio": 22.18,
+      "fin": 22.96
+    },
+    {
+      "texto": "precios",
+      "inicio": 23.0,
+      "fin": 23.28
+    },
+    {
+      "texto": "venían",
+      "inicio": 23.32,
+      "fin": 23.6
+    },
+    {
+      "texto": "con",
+      "inicio": 23.64,
+      "fin": 23.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 23.827,
+      "fin": 24.16
+    },
+    {
+      "texto": "decimal,",
+      "inicio": 24.23,
+      "fin": 25.2
+    },
+    {
+      "texto": "y",
+      "inicio": 25.24,
+      "fin": 25.28
+    },
+    {
+      "texto": "Excel",
+      "inicio": 25.347,
+      "fin": 25.68
+    },
+    {
+      "texto": "en",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "español",
+      "inicio": 25.84,
+      "fin": 26.4
+    },
+    {
+      "texto": "los",
+      "inicio": 26.48,
+      "fin": 26.72
+    },
+    {
+      "texto": "guardó",
+      "inicio": 26.76,
+      "fin": 27.04
+    },
+    {
+      "texto": "como",
+      "inicio": 27.072,
+      "fin": 27.2
+    },
+    {
+      "texto": "texto.",
+      "inicio": 27.28,
+      "fin": 27.76
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "La validación de datos solo revisa lo que se escribe con el teclado. Si pegas con control V, el dato entra y, además, la regla de la celda desaparece. Y con pegado especial, solo valores, la regla se queda, pero el dato malo entra igual. Para encontrarlos, ve a datos, validación de datos, rodear con un círculo datos no válidos.",
+  "texto_tts": "La validación de datos solo revisa lo que se escribe con el teclado. Si pegas con control V, el dato entra y, además, la regla de la celda desaparece. Y con pegado especial, solo valores, la regla se queda, pero el dato malo entra igual. Para encontrarlos, ve a datos, validación de datos, rodear con un círculo datos no válidos.",
+  "modelo": "eleven_v3",
+  "duracion": 24.0,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "validación",
+      "inicio": 0.12,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "datos",
+      "inicio": 0.707,
+      "fin": 1.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 1.136,
+      "fin": 1.52
+    },
+    {
+      "texto": "revisa",
+      "inicio": 1.587,
+      "fin": 2.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "que",
+      "inicio": 2.18,
+      "fin": 2.24
+    },
+    {
+      "texto": "se",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "escribe",
+      "inicio": 2.373,
+      "fin": 2.72
+    },
+    {
+      "texto": "con",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "el",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "teclado.",
+      "inicio": 3.013,
+      "fin": 3.52
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.787,
+      "fin": 4.32
+    },
+    {
+      "texto": "pegas",
+      "inicio": 4.4,
+      "fin": 4.8
+    },
+    {
+      "texto": "con",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "control",
+      "inicio": 5.2,
+      "fin": 5.76
+    },
+    {
+      "texto": "V,",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "el",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "dato",
+      "inicio": 6.544,
+      "fin": 6.8
+    },
+    {
+      "texto": "entra",
+      "inicio": 6.867,
+      "fin": 7.2
+    },
+    {
+      "texto": "y,",
+      "inicio": 7.32,
+      "fin": 7.68
+    },
+    {
+      "texto": "además,",
+      "inicio": 7.714,
+      "fin": 8.08
+    },
+    {
+      "texto": "la",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "regla",
+      "inicio": 8.3,
+      "fin": 8.64
+    },
+    {
+      "texto": "de",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "la",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "celda",
+      "inicio": 8.88,
+      "fin": 9.2
+    },
+    {
+      "texto": "desaparece.",
+      "inicio": 9.24,
+      "fin": 9.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.32,
+      "fin": 10.72
+    },
+    {
+      "texto": "con",
+      "inicio": 10.78,
+      "fin": 10.96
+    },
+    {
+      "texto": "pegado",
+      "inicio": 11.02,
+      "fin": 11.36
+    },
+    {
+      "texto": "especial,",
+      "inicio": 11.422,
+      "fin": 12.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.288,
+      "fin": 12.48
+    },
+    {
+      "texto": "valores,",
+      "inicio": 12.54,
+      "fin": 13.12
+    },
+    {
+      "texto": "la",
+      "inicio": 13.173,
+      "fin": 13.28
+    },
+    {
+      "texto": "regla",
+      "inicio": 13.32,
+      "fin": 13.6
+    },
+    {
+      "texto": "se",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "queda,",
+      "inicio": 13.827,
+      "fin": 14.32
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.352,
+      "fin": 14.48
+    },
+    {
+      "texto": "el",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "dato",
+      "inicio": 14.608,
+      "fin": 14.8
+    },
+    {
+      "texto": "malo",
+      "inicio": 14.88,
+      "fin": 15.2
+    },
+    {
+      "texto": "entra",
+      "inicio": 15.267,
+      "fin": 15.6
+    },
+    {
+      "texto": "igual.",
+      "inicio": 15.653,
+      "fin": 16.0
+    },
+    {
+      "texto": "Para",
+      "inicio": 16.176,
+      "fin": 16.88
+    },
+    {
+      "texto": "encontrarlos,",
+      "inicio": 16.936,
+      "fin": 17.84
+    },
+    {
+      "texto": "ve",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "a",
+      "inicio": 18.04,
+      "fin": 18.08
+    },
+    {
+      "texto": "datos,",
+      "inicio": 18.173,
+      "fin": 19.12
+    },
+    {
+      "texto": "validación",
+      "inicio": 19.173,
+      "fin": 19.76
+    },
+    {
+      "texto": "de",
+      "inicio": 19.787,
+      "fin": 19.84
+    },
+    {
+      "texto": "datos,",
+      "inicio": 19.92,
+      "fin": 20.48
+    },
+    {
+      "texto": "rodear",
+      "inicio": 20.64,
+      "fin": 21.36
+    },
+    {
+      "texto": "con",
+      "inicio": 21.42,
+      "fin": 21.6
+    },
+    {
+      "texto": "un",
+      "inicio": 21.653,
+      "fin": 21.76
+    },
+    {
+      "texto": "círculo",
+      "inicio": 21.813,
+      "fin": 22.32
+    },
+    {
+      "texto": "datos",
+      "inicio": 22.427,
+      "fin": 22.96
+    },
+    {
+      "texto": "no",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "texto": "válidos.",
+      "inicio": 23.26,
+      "fin": 24.0
+    }
+  ]
+}

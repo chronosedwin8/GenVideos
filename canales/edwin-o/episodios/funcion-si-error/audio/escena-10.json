@@ -1,0 +1,430 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: el error escondido",
+  "texto": "Quinto ejemplo, el que te prometí. Busco un código que sí existe, pero me equivoqué al escribir la fórmula: pedí la columna tres, y la tabla solo tiene dos. Eso da error de referencia. Si lo envolví en si error, la hoja me dice no encontrado. ¡Mentira! El código sí existe, la fórmula es la que está mal. La solución es si punto ene de. Solo atrapa el error ene de, de no encontrado. Cualquier otro error lo deja ver, para que lo corrijas.",
+  "texto_tts": "Quinto ejemplo, el que te prometí. Busco un código que sí existe, pero me equivoqué al escribir la fórmula: pedí la columna tres, y la tabla solo tiene dos. Eso da error de referencia. Si lo envolví en si error, la hoja me dice no encontrado. ¡Mentira! El código sí existe, la fórmula es la que está mal. La solución es si punto ene de. Solo atrapa el error ene de, de no encontrado. Cualquier otro error lo deja ver, para que lo corrijas.",
+  "modelo": "eleven_v3",
+  "duracion": 33.76,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.29,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "que",
+      "inicio": 0.82,
+      "fin": 0.88
+    },
+    {
+      "texto": "te",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 1.072,
+      "fin": 1.76
+    },
+    {
+      "texto": "Busco",
+      "inicio": 1.98,
+      "fin": 2.72
+    },
+    {
+      "texto": "un",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "código",
+      "inicio": 2.857,
+      "fin": 3.2
+    },
+    {
+      "texto": "que",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "sí",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "existe,",
+      "inicio": 3.6,
+      "fin": 4.48
+    },
+    {
+      "texto": "pero",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "me",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "equivoqué",
+      "inicio": 4.84,
+      "fin": 5.28
+    },
+    {
+      "texto": "al",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "escribir",
+      "inicio": 5.48,
+      "fin": 5.84
+    },
+    {
+      "texto": "la",
+      "inicio": 5.893,
+      "fin": 6.0
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 6.04,
+      "fin": 6.72
+    },
+    {
+      "texto": "pedí",
+      "inicio": 6.78,
+      "fin": 7.04
+    },
+    {
+      "texto": "la",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "columna",
+      "inicio": 7.18,
+      "fin": 7.6
+    },
+    {
+      "texto": "tres,",
+      "inicio": 7.696,
+      "fin": 8.32
+    },
+    {
+      "texto": "y",
+      "inicio": 8.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "la",
+      "inicio": 8.613,
+      "fin": 8.72
+    },
+    {
+      "texto": "tabla",
+      "inicio": 8.787,
+      "fin": 9.12
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.184,
+      "fin": 9.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 9.493,
+      "fin": 9.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 9.86,
+      "fin": 10.24
+    },
+    {
+      "texto": "Eso",
+      "inicio": 10.72,
+      "fin": 11.36
+    },
+    {
+      "texto": "da",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "error",
+      "inicio": 11.627,
+      "fin": 12.16
+    },
+    {
+      "texto": "de",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "referencia.",
+      "inicio": 12.305,
+      "fin": 13.2
+    },
+    {
+      "texto": "Si",
+      "inicio": 13.493,
+      "fin": 14.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.133,
+      "fin": 14.24
+    },
+    {
+      "texto": "envolví",
+      "inicio": 14.28,
+      "fin": 14.64
+    },
+    {
+      "texto": "en",
+      "inicio": 14.667,
+      "fin": 14.72
+    },
+    {
+      "texto": "si",
+      "inicio": 14.8,
+      "fin": 14.96
+    },
+    {
+      "texto": "error,",
+      "inicio": 15.027,
+      "fin": 15.6
+    },
+    {
+      "texto": "la",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "hoja",
+      "inicio": 15.733,
+      "fin": 16.0
+    },
+    {
+      "texto": "me",
+      "inicio": 16.027,
+      "fin": 16.08
+    },
+    {
+      "texto": "dice",
+      "inicio": 16.144,
+      "fin": 16.4
+    },
+    {
+      "texto": "no",
+      "inicio": 16.56,
+      "fin": 16.88
+    },
+    {
+      "texto": "encontrado.",
+      "inicio": 16.945,
+      "fin": 17.76
+    },
+    {
+      "texto": "¡Mentira!",
+      "inicio": 18.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "El",
+      "inicio": 19.44,
+      "fin": 19.76
+    },
+    {
+      "texto": "código",
+      "inicio": 19.817,
+      "fin": 20.16
+    },
+    {
+      "texto": "sí",
+      "inicio": 20.24,
+      "fin": 20.4
+    },
+    {
+      "texto": "existe,",
+      "inicio": 20.48,
+      "fin": 21.2
+    },
+    {
+      "texto": "la",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 21.44,
+      "fin": 21.84
+    },
+    {
+      "texto": "es",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "la",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "que",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "está",
+      "inicio": 22.192,
+      "fin": 22.32
+    },
+    {
+      "texto": "mal.",
+      "inicio": 22.4,
+      "fin": 22.88
+    },
+    {
+      "texto": "La",
+      "inicio": 23.067,
+      "fin": 23.44
+    },
+    {
+      "texto": "solución",
+      "inicio": 23.5,
+      "fin": 24.0
+    },
+    {
+      "texto": "es",
+      "inicio": 24.053,
+      "fin": 24.16
+    },
+    {
+      "texto": "si",
+      "inicio": 24.32,
+      "fin": 24.64
+    },
+    {
+      "texto": "punto",
+      "inicio": 24.733,
+      "fin": 25.2
+    },
+    {
+      "texto": "ene",
+      "inicio": 25.333,
+      "fin": 25.68
+    },
+    {
+      "texto": "de.",
+      "inicio": 25.84,
+      "fin": 26.4
+    },
+    {
+      "texto": "Solo",
+      "inicio": 26.592,
+      "fin": 27.36
+    },
+    {
+      "texto": "atrapa",
+      "inicio": 27.42,
+      "fin": 27.76
+    },
+    {
+      "texto": "el",
+      "inicio": 27.787,
+      "fin": 27.84
+    },
+    {
+      "texto": "error",
+      "inicio": 27.893,
+      "fin": 28.16
+    },
+    {
+      "texto": "ene",
+      "inicio": 28.293,
+      "fin": 28.64
+    },
+    {
+      "texto": "de,",
+      "inicio": 28.72,
+      "fin": 29.12
+    },
+    {
+      "texto": "de",
+      "inicio": 29.147,
+      "fin": 29.2
+    },
+    {
+      "texto": "no",
+      "inicio": 29.253,
+      "fin": 29.36
+    },
+    {
+      "texto": "encontrado.",
+      "inicio": 29.425,
+      "fin": 30.16
+    },
+    {
+      "texto": "Cualquier",
+      "inicio": 30.28,
+      "fin": 30.72
+    },
+    {
+      "texto": "otro",
+      "inicio": 30.768,
+      "fin": 30.96
+    },
+    {
+      "texto": "error",
+      "inicio": 31.013,
+      "fin": 31.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.36,
+      "fin": 31.52
+    },
+    {
+      "texto": "deja",
+      "inicio": 31.584,
+      "fin": 31.84
+    },
+    {
+      "texto": "ver,",
+      "inicio": 31.9,
+      "fin": 32.56
+    },
+    {
+      "texto": "para",
+      "inicio": 32.592,
+      "fin": 32.72
+    },
+    {
+      "texto": "que",
+      "inicio": 32.76,
+      "fin": 32.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.907,
+      "fin": 32.96
+    },
+    {
+      "texto": "corrijas.",
+      "inicio": 33.0,
+      "fin": 33.76
+    }
+  ]
+}

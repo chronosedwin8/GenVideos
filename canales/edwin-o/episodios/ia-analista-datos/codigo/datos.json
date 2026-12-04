@@ -1,0 +1,78 @@
+{
+ "atencion": [
+  [
+   "Chat",
+   "Sencillo",
+   800,
+   720
+  ],
+  [
+   "Chat",
+   "Complejo",
+   200,
+   100
+  ],
+  [
+   "Teléfono",
+   "Sencillo",
+   200,
+   190
+  ],
+  [
+   "Teléfono",
+   "Complejo",
+   800,
+   480
+  ]
+ ],
+ "sucursales": [
+  {
+   "Sucursal": "S1",
+   "m2": 120,
+   "Publicidad": 1080000,
+   "Ventas": 23200000
+  },
+  {
+   "Sucursal": "S2",
+   "m2": 180,
+   "Publicidad": 1660000,
+   "Ventas": 35300000
+  },
+  {
+   "Sucursal": "S3",
+   "m2": 250,
+   "Publicidad": 2210000,
+   "Ventas": 54500000
+  },
+  {
+   "Sucursal": "S4",
+   "m2": 300,
+   "Publicidad": 2570000,
+   "Ventas": 64400000
+  },
+  {
+   "Sucursal": "S5",
+   "m2": 380,
+   "Publicidad": 3350000,
+   "Ventas": 80200000
+  },
+  {
+   "Sucursal": "S6",
+   "m2": 450,
+   "Publicidad": 3900000,
+   "Ventas": 90800000
+  },
+  {
+   "Sucursal": "S7",
+   "m2": 520,
+   "Publicidad": 4690000,
+   "Ventas": 109100000
+  },
+  {
+   "Sucursal": "S8",
+   "m2": 600,
+   "Publicidad": 5600000,
+   "Ventas": 128800000
+  }
+ ]
+}

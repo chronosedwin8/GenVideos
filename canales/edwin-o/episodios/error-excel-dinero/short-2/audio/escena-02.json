@@ -1,0 +1,305 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Tengo productos y precios. Si selecciono solo la columna de precios y la ordeno, los precios se mueven pero los productos no. Ahora el cable cuesta cuatrocientos cincuenta y el motor, doce. Excel te advierte y ofrece ampliar la selección. Acepta siempre. O mejor, convierte los datos en tabla con control T, y se ordenan todas las columnas juntas.",
+  "texto_tts": "Tengo productos y precios. Si selecciono solo la columna de precios y la ordeno, los precios se mueven pero los productos no. Ahora el cable cuesta cuatrocientos cincuenta y el motor, doce. Excel te advierte y ofrece ampliar la selección. Acepta siempre. O mejor, convierte los datos en tabla con control T, y se ordenan todas las columnas juntas.",
+  "modelo": "eleven_v3",
+  "duracion": 28.96,
+  "palabras": [
+    {
+      "texto": "Tengo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "productos",
+      "inicio": 0.384,
+      "fin": 0.96
+    },
+    {
+      "texto": "y",
+      "inicio": 1.04,
+      "fin": 1.12
+    },
+    {
+      "texto": "precios.",
+      "inicio": 1.21,
+      "fin": 2.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.533,
+      "fin": 2.88
+    },
+    {
+      "texto": "selecciono",
+      "inicio": 2.944,
+      "fin": 3.6
+    },
+    {
+      "texto": "solo",
+      "inicio": 3.68,
+      "fin": 4.0
+    },
+    {
+      "texto": "la",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "columna",
+      "inicio": 4.13,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "precios",
+      "inicio": 4.66,
+      "fin": 5.36
+    },
+    {
+      "texto": "y",
+      "inicio": 5.52,
+      "fin": 5.68
+    },
+    {
+      "texto": "la",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "ordeno,",
+      "inicio": 5.84,
+      "fin": 7.2
+    },
+    {
+      "texto": "los",
+      "inicio": 7.22,
+      "fin": 7.28
+    },
+    {
+      "texto": "precios",
+      "inicio": 7.33,
+      "fin": 7.68
+    },
+    {
+      "texto": "se",
+      "inicio": 7.733,
+      "fin": 7.84
+    },
+    {
+      "texto": "mueven",
+      "inicio": 7.9,
+      "fin": 8.4
+    },
+    {
+      "texto": "pero",
+      "inicio": 8.48,
+      "fin": 8.8
+    },
+    {
+      "texto": "los",
+      "inicio": 8.84,
+      "fin": 8.96
+    },
+    {
+      "texto": "productos",
+      "inicio": 9.008,
+      "fin": 9.44
+    },
+    {
+      "texto": "no.",
+      "inicio": 9.52,
+      "fin": 9.76
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 10.187,
+      "fin": 11.12
+    },
+    {
+      "texto": "el",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "cable",
+      "inicio": 11.267,
+      "fin": 11.6
+    },
+    {
+      "texto": "cuesta",
+      "inicio": 11.68,
+      "fin": 12.0
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 12.046,
+      "fin": 12.64
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 12.68,
+      "fin": 13.2
+    },
+    {
+      "texto": "y",
+      "inicio": 13.4,
+      "fin": 13.6
+    },
+    {
+      "texto": "el",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "motor,",
+      "inicio": 13.76,
+      "fin": 14.48
+    },
+    {
+      "texto": "doce.",
+      "inicio": 14.56,
+      "fin": 15.04
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.24,
+      "fin": 16.24
+    },
+    {
+      "texto": "te",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "advierte",
+      "inicio": 16.44,
+      "fin": 16.96
+    },
+    {
+      "texto": "y",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "ofrece",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "ampliar",
+      "inicio": 17.856,
+      "fin": 18.4
+    },
+    {
+      "texto": "la",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "selección.",
+      "inicio": 18.544,
+      "fin": 19.28
+    },
+    {
+      "texto": "Acepta",
+      "inicio": 19.64,
+      "fin": 20.32
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 20.38,
+      "fin": 20.96
+    },
+    {
+      "texto": "O",
+      "inicio": 21.36,
+      "fin": 21.76
+    },
+    {
+      "texto": "mejor,",
+      "inicio": 21.84,
+      "fin": 22.32
+    },
+    {
+      "texto": "convierte",
+      "inicio": 22.496,
+      "fin": 23.44
+    },
+    {
+      "texto": "los",
+      "inicio": 23.48,
+      "fin": 23.6
+    },
+    {
+      "texto": "datos",
+      "inicio": 23.653,
+      "fin": 23.92
+    },
+    {
+      "texto": "en",
+      "inicio": 23.947,
+      "fin": 24.0
+    },
+    {
+      "texto": "tabla",
+      "inicio": 24.08,
+      "fin": 24.48
+    },
+    {
+      "texto": "con",
+      "inicio": 24.58,
+      "fin": 24.88
+    },
+    {
+      "texto": "control",
+      "inicio": 24.94,
+      "fin": 25.36
+    },
+    {
+      "texto": "T,",
+      "inicio": 25.52,
+      "fin": 25.76
+    },
+    {
+      "texto": "y",
+      "inicio": 26.2,
+      "fin": 26.64
+    },
+    {
+      "texto": "se",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "ordenan",
+      "inicio": 26.787,
+      "fin": 27.2
+    },
+    {
+      "texto": "todas",
+      "inicio": 27.267,
+      "fin": 27.6
+    },
+    {
+      "texto": "las",
+      "inicio": 27.64,
+      "fin": 27.76
+    },
+    {
+      "texto": "columnas",
+      "inicio": 27.806,
+      "fin": 28.16
+    },
+    {
+      "texto": "juntas.",
+      "inicio": 28.24,
+      "fin": 28.96
+    }
+  ]
+}

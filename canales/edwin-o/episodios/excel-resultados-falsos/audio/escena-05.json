@@ -1,0 +1,260 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "Así que armé un archivo trampa. Un informe de ventas del mes, con veinticuatro ventas, la zona, el monto y la comisión de cada vendedor. Y el jefe lo pide con prisa: Necesito el total de ventas y las comisiones antes de la reunión. Están bien, ¿verdad?",
+  "texto_tts": "Así que armé un archivo trampa. Un informe de ventas del mes, con veinticuatro ventas, la zona, el monto y la comisión de cada vendedor. Y el jefe lo pide con prisa: {jefe}Necesito el total de ventas y las comisiones antes de la reunión. Están bien, ¿verdad?{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 20.49,
+  "palabras": [
+    {
+      "texto": "Así",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "que",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "armé",
+      "inicio": 0.42,
+      "fin": 0.8
+    },
+    {
+      "texto": "un",
+      "inicio": 0.827,
+      "fin": 0.88
+    },
+    {
+      "texto": "archivo",
+      "inicio": 0.93,
+      "fin": 1.28
+    },
+    {
+      "texto": "trampa.",
+      "inicio": 1.333,
+      "fin": 2.0
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.4,
+      "fin": 3.2
+    },
+    {
+      "texto": "informe",
+      "inicio": 3.257,
+      "fin": 3.68
+    },
+    {
+      "texto": "de",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "ventas",
+      "inicio": 3.851,
+      "fin": 4.4
+    },
+    {
+      "texto": "del",
+      "inicio": 4.52,
+      "fin": 4.88
+    },
+    {
+      "texto": "mes,",
+      "inicio": 4.98,
+      "fin": 5.36
+    },
+    {
+      "texto": "con",
+      "inicio": 5.64,
+      "fin": 6.48
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 6.533,
+      "fin": 7.12
+    },
+    {
+      "texto": "ventas,",
+      "inicio": 7.2,
+      "fin": 8.0
+    },
+    {
+      "texto": "la",
+      "inicio": 8.187,
+      "fin": 8.56
+    },
+    {
+      "texto": "zona,",
+      "inicio": 8.64,
+      "fin": 9.04
+    },
+    {
+      "texto": "el",
+      "inicio": 9.253,
+      "fin": 9.68
+    },
+    {
+      "texto": "monto",
+      "inicio": 9.76,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.32,
+      "fin": 10.48
+    },
+    {
+      "texto": "la",
+      "inicio": 10.507,
+      "fin": 10.56
+    },
+    {
+      "texto": "comisión",
+      "inicio": 10.62,
+      "fin": 11.04
+    },
+    {
+      "texto": "de",
+      "inicio": 11.067,
+      "fin": 11.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 11.168,
+      "fin": 11.36
+    },
+    {
+      "texto": "vendedor.",
+      "inicio": 11.4,
+      "fin": 12.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.96,
+      "fin": 13.28
+    },
+    {
+      "texto": "el",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "jefe",
+      "inicio": 13.4,
+      "fin": 13.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "pide",
+      "inicio": 13.8,
+      "fin": 14.0
+    },
+    {
+      "texto": "con",
+      "inicio": 14.04,
+      "fin": 14.16
+    },
+    {
+      "texto": "prisa:",
+      "inicio": 14.213,
+      "fin": 14.64
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 14.89,
+      "fin": 15.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 15.53,
+      "fin": 15.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "total",
+      "inicio": 15.743,
+      "fin": 16.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 16.037,
+      "fin": 16.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ventas",
+      "inicio": 16.159,
+      "fin": 16.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 16.65,
+      "fin": 16.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 16.77,
+      "fin": 16.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "comisiones",
+      "inicio": 16.93,
+      "fin": 17.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "antes",
+      "inicio": 17.623,
+      "fin": 18.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 18.117,
+      "fin": 18.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 18.197,
+      "fin": 18.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "reunión.",
+      "inicio": 18.298,
+      "fin": 18.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Están",
+      "inicio": 18.99,
+      "fin": 19.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "bien,",
+      "inicio": 19.658,
+      "fin": 20.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "¿verdad?",
+      "inicio": 20.05,
+      "fin": 20.49,
+      "voz": "jefe"
+    }
+  ]
+}

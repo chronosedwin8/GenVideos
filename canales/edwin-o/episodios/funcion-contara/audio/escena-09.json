@@ -1,0 +1,365 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: el espacio invisible",
+  "texto": "Cuarto ejemplo, y es una trampa clásica. Aquí veo dos nombres y una celda vacía, pero contara me dice tres. ¿Qué pasó? La celda del medio no está vacía: tiene un espacio. No se ve, pero existe, y contara lo cuenta. Lo mismo pasa con una fórmula que devuelve comillas vacías: parece vacía, pero tiene algo. La solución: selecciona esas celdas y presiona la tecla Suprimir, para dejarlas vacías de verdad.",
+  "texto_tts": "Cuarto ejemplo, y es una trampa clásica. Aquí veo dos nombres y una celda vacía, pero contara me dice tres. ¿Qué pasó? La celda del medio no está vacía: tiene un espacio. No se ve, pero existe, y contara lo cuenta. Lo mismo pasa con una fórmula que devuelve comillas vacías: parece vacía, pero tiene algo. La solución: selecciona esas celdas y presiona la tecla Suprimir, para dejarlas vacías de verdad.",
+  "modelo": "eleven_v3",
+  "duracion": 33.36,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.52
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.555,
+      "fin": 1.2
+    },
+    {
+      "texto": "y",
+      "inicio": 1.24,
+      "fin": 1.28
+    },
+    {
+      "texto": "es",
+      "inicio": 1.333,
+      "fin": 1.44
+    },
+    {
+      "texto": "una",
+      "inicio": 1.5,
+      "fin": 1.68
+    },
+    {
+      "texto": "trampa",
+      "inicio": 1.733,
+      "fin": 2.16
+    },
+    {
+      "texto": "clásica.",
+      "inicio": 2.24,
+      "fin": 3.56
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 3.73,
+      "fin": 4.32
+    },
+    {
+      "texto": "veo",
+      "inicio": 4.4,
+      "fin": 4.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.74,
+      "fin": 5.04
+    },
+    {
+      "texto": "nombres",
+      "inicio": 5.1,
+      "fin": 5.52
+    },
+    {
+      "texto": "y",
+      "inicio": 5.6,
+      "fin": 5.68
+    },
+    {
+      "texto": "una",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "celda",
+      "inicio": 5.92,
+      "fin": 6.24
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 6.3,
+      "fin": 6.96
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.008,
+      "fin": 7.2
+    },
+    {
+      "texto": "contara",
+      "inicio": 7.264,
+      "fin": 7.68
+    },
+    {
+      "texto": "me",
+      "inicio": 7.733,
+      "fin": 7.84
+    },
+    {
+      "texto": "dice",
+      "inicio": 7.904,
+      "fin": 8.16
+    },
+    {
+      "texto": "tres.",
+      "inicio": 8.272,
+      "fin": 8.88
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 9.28,
+      "fin": 9.76
+    },
+    {
+      "texto": "pasó?",
+      "inicio": 9.82,
+      "fin": 10.32
+    },
+    {
+      "texto": "La",
+      "inicio": 10.72,
+      "fin": 11.52
+    },
+    {
+      "texto": "celda",
+      "inicio": 11.6,
+      "fin": 11.92
+    },
+    {
+      "texto": "del",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "medio",
+      "inicio": 12.133,
+      "fin": 12.4
+    },
+    {
+      "texto": "no",
+      "inicio": 12.533,
+      "fin": 12.8
+    },
+    {
+      "texto": "está",
+      "inicio": 12.848,
+      "fin": 13.04
+    },
+    {
+      "texto": "vacía:",
+      "inicio": 13.1,
+      "fin": 14.0
+    },
+    {
+      "texto": "tiene",
+      "inicio": 14.04,
+      "fin": 14.24
+    },
+    {
+      "texto": "un",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 14.38,
+      "fin": 14.88
+    },
+    {
+      "texto": "No",
+      "inicio": 15.173,
+      "fin": 15.76
+    },
+    {
+      "texto": "se",
+      "inicio": 15.84,
+      "fin": 16.0
+    },
+    {
+      "texto": "ve,",
+      "inicio": 16.08,
+      "fin": 16.32
+    },
+    {
+      "texto": "pero",
+      "inicio": 16.4,
+      "fin": 16.72
+    },
+    {
+      "texto": "existe,",
+      "inicio": 16.8,
+      "fin": 17.44
+    },
+    {
+      "texto": "y",
+      "inicio": 17.48,
+      "fin": 17.52
+    },
+    {
+      "texto": "contara",
+      "inicio": 17.584,
+      "fin": 18.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.053,
+      "fin": 18.16
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 18.229,
+      "fin": 18.72
+    },
+    {
+      "texto": "Lo",
+      "inicio": 19.067,
+      "fin": 19.76
+    },
+    {
+      "texto": "mismo",
+      "inicio": 19.8,
+      "fin": 20.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 20.064,
+      "fin": 20.32
+    },
+    {
+      "texto": "con",
+      "inicio": 20.36,
+      "fin": 20.48
+    },
+    {
+      "texto": "una",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 20.72,
+      "fin": 21.12
+    },
+    {
+      "texto": "que",
+      "inicio": 21.16,
+      "fin": 21.28
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 21.324,
+      "fin": 21.68
+    },
+    {
+      "texto": "comillas",
+      "inicio": 21.72,
+      "fin": 22.08
+    },
+    {
+      "texto": "vacías:",
+      "inicio": 22.14,
+      "fin": 23.2
+    },
+    {
+      "texto": "parece",
+      "inicio": 23.257,
+      "fin": 23.6
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 23.68,
+      "fin": 24.32
+    },
+    {
+      "texto": "pero",
+      "inicio": 24.352,
+      "fin": 24.48
+    },
+    {
+      "texto": "tiene",
+      "inicio": 24.533,
+      "fin": 24.8
+    },
+    {
+      "texto": "algo.",
+      "inicio": 24.88,
+      "fin": 25.8
+    },
+    {
+      "texto": "La",
+      "inicio": 26.0,
+      "fin": 26.4
+    },
+    {
+      "texto": "solución:",
+      "inicio": 26.46,
+      "fin": 27.12
+    },
+    {
+      "texto": "selecciona",
+      "inicio": 27.264,
+      "fin": 28.68
+    },
+    {
+      "texto": "esas",
+      "inicio": 28.704,
+      "fin": 28.8
+    },
+    {
+      "texto": "celdas",
+      "inicio": 28.88,
+      "fin": 29.36
+    },
+    {
+      "texto": "y",
+      "inicio": 29.48,
+      "fin": 29.6
+    },
+    {
+      "texto": "presiona",
+      "inicio": 29.648,
+      "fin": 30.08
+    },
+    {
+      "texto": "la",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "tecla",
+      "inicio": 30.213,
+      "fin": 30.56
+    },
+    {
+      "texto": "Suprimir,",
+      "inicio": 30.66,
+      "fin": 31.76
+    },
+    {
+      "texto": "para",
+      "inicio": 31.792,
+      "fin": 31.92
+    },
+    {
+      "texto": "dejarlas",
+      "inicio": 31.973,
+      "fin": 32.32
+    },
+    {
+      "texto": "vacías",
+      "inicio": 32.4,
+      "fin": 32.8
+    },
+    {
+      "texto": "de",
+      "inicio": 32.853,
+      "fin": 32.96
+    },
+    {
+      "texto": "verdad.",
+      "inicio": 33.017,
+      "fin": 33.36
+    }
+  ]
+}

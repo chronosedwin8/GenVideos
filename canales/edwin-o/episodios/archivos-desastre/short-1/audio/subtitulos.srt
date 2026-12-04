@@ -1,0 +1,67 @@
+1
+00:00:00,219 --> 00:00:02,560
+Escribí un número en una celda vacía…
+
+2
+00:00:03,080 --> 00:00:05,520
+y Excel se congeló más de cuatro
+
+3
+00:00:05,627 --> 00:00:06,640
+segundos.
+
+4
+00:00:07,040 --> 00:00:09,520
+La culpable era una columna con
+
+5
+00:00:09,591 --> 00:00:11,760
+indirecto, en veinte mil filas.
+
+6
+00:00:11,940 --> 00:00:14,160
+Indirecto es una función volátil:
+
+7
+00:00:14,240 --> 00:00:16,880
+Excel la recalcula con cualquier cambio, aunque
+
+8
+00:00:16,907 --> 00:00:18,240
+no tenga relación.
+
+9
+00:00:18,320 --> 00:00:20,720
+Con una suma normal, el mismo cálculo
+
+10
+00:00:20,784 --> 00:00:22,480
+tardó seis milésimas.
+
+11
+00:00:22,720 --> 00:00:24,480
+Ochocientas veces menos.
+
+12
+00:00:24,693 --> 00:00:27,520
+Si tu archivo se congela al escribir,
+
+13
+00:00:27,600 --> 00:00:30,320
+busca indirecto y desref en tus
+
+14
+00:00:30,400 --> 00:00:31,200
+fórmulas.
+
+15
+00:00:31,600 --> 00:00:33,920
+Las cuatro mediciones completas están en el
+
+16
+00:00:34,000 --> 00:00:34,640
+canal.
+
+17
+00:00:34,760 --> 00:00:37,600
+¡Sígueme para más de Excel sin filtros!

@@ -1,0 +1,300 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: contar lo que NO es",
+  "texto": "Sexto ejemplo. ¿Y si quiero contar todo lo que no es aprobado? Uso el operador distinto, que se escribe con el signo menor que seguido del mayor que. Entre comillas: distinto de aprobado. Resultado: cuatro. Ese operador es muy útil para contar lo que falta, lo que no está pagado, o lo que no es de cierta región.",
+  "texto_tts": "Sexto ejemplo. ¿Y si quiero contar todo lo que no es aprobado? Uso el operador distinto, que se escribe con el signo menor que seguido del mayor que. Entre comillas: distinto de aprobado. Resultado: cuatro. Ese operador es muy útil para contar lo que falta, lo que no está pagado, o lo que no es de cierta región.",
+  "modelo": "eleven_v3",
+  "duracion": 24.64,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.38,
+      "fin": 0.96
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 1.52,
+      "fin": 2.16
+    },
+    {
+      "texto": "si",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "quiero",
+      "inicio": 2.286,
+      "fin": 2.56
+    },
+    {
+      "texto": "contar",
+      "inicio": 2.617,
+      "fin": 2.96
+    },
+    {
+      "texto": "todo",
+      "inicio": 3.008,
+      "fin": 3.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "que",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "no",
+      "inicio": 3.6,
+      "fin": 3.76
+    },
+    {
+      "texto": "es",
+      "inicio": 3.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "aprobado?",
+      "inicio": 4.04,
+      "fin": 4.8
+    },
+    {
+      "texto": "Uso",
+      "inicio": 5.36,
+      "fin": 6.0
+    },
+    {
+      "texto": "el",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "operador",
+      "inicio": 6.128,
+      "fin": 6.48
+    },
+    {
+      "texto": "distinto,",
+      "inicio": 6.544,
+      "fin": 7.68
+    },
+    {
+      "texto": "que",
+      "inicio": 7.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "se",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "escribe",
+      "inicio": 7.973,
+      "fin": 8.32
+    },
+    {
+      "texto": "con",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "el",
+      "inicio": 8.507,
+      "fin": 8.56
+    },
+    {
+      "texto": "signo",
+      "inicio": 8.624,
+      "fin": 9.08
+    },
+    {
+      "texto": "menor",
+      "inicio": 9.113,
+      "fin": 9.28
+    },
+    {
+      "texto": "que",
+      "inicio": 9.34,
+      "fin": 9.52
+    },
+    {
+      "texto": "seguido",
+      "inicio": 9.64,
+      "fin": 10.16
+    },
+    {
+      "texto": "del",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "mayor",
+      "inicio": 10.373,
+      "fin": 10.64
+    },
+    {
+      "texto": "que.",
+      "inicio": 10.74,
+      "fin": 11.12
+    },
+    {
+      "texto": "Entre",
+      "inicio": 11.253,
+      "fin": 11.92
+    },
+    {
+      "texto": "comillas:",
+      "inicio": 11.98,
+      "fin": 12.64
+    },
+    {
+      "texto": "distinto",
+      "inicio": 12.816,
+      "fin": 13.92
+    },
+    {
+      "texto": "de",
+      "inicio": 14.0,
+      "fin": 14.16
+    },
+    {
+      "texto": "aprobado.",
+      "inicio": 14.32,
+      "fin": 15.68
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 15.771,
+      "fin": 16.72
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 16.823,
+      "fin": 18.0
+    },
+    {
+      "texto": "Ese",
+      "inicio": 18.28,
+      "fin": 18.64
+    },
+    {
+      "texto": "operador",
+      "inicio": 18.688,
+      "fin": 19.04
+    },
+    {
+      "texto": "es",
+      "inicio": 19.067,
+      "fin": 19.12
+    },
+    {
+      "texto": "muy",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "útil",
+      "inicio": 19.4,
+      "fin": 19.68
+    },
+    {
+      "texto": "para",
+      "inicio": 19.712,
+      "fin": 19.84
+    },
+    {
+      "texto": "contar",
+      "inicio": 19.897,
+      "fin": 20.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "que",
+      "inicio": 20.38,
+      "fin": 20.56
+    },
+    {
+      "texto": "falta,",
+      "inicio": 20.64,
+      "fin": 21.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "que",
+      "inicio": 21.32,
+      "fin": 21.44
+    },
+    {
+      "texto": "no",
+      "inicio": 21.467,
+      "fin": 21.52
+    },
+    {
+      "texto": "está",
+      "inicio": 21.584,
+      "fin": 21.84
+    },
+    {
+      "texto": "pagado,",
+      "inicio": 21.88,
+      "fin": 22.4
+    },
+    {
+      "texto": "o",
+      "inicio": 22.6,
+      "fin": 22.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.853,
+      "fin": 22.96
+    },
+    {
+      "texto": "que",
+      "inicio": 23.0,
+      "fin": 23.12
+    },
+    {
+      "texto": "no",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "es",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.493,
+      "fin": 23.6
+    },
+    {
+      "texto": "cierta",
+      "inicio": 23.653,
+      "fin": 24.0
+    },
+    {
+      "texto": "región.",
+      "inicio": 24.06,
+      "fin": 24.64
+    }
+  ]
+}

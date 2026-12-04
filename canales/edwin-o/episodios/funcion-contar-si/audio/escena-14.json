@@ -1,0 +1,325 @@
+{
+  "num": "14",
+  "titulo": "Errores comunes",
+  "texto": "Tres errores comunes. Uno: olvidar las comillas en criterios como mayor que ochenta. Dos: esperar que distinga mayúsculas. Para contar si, aprobado, Aprobado y aprobado son exactamente lo mismo, así que no sirve para separar códigos que solo cambian en eso. Y tres: los espacios de más. Si una celda dice aprobado con un espacio al final, ya no coincide con el criterio.",
+  "texto_tts": "Tres errores comunes. Uno: olvidar las comillas en criterios como mayor que ochenta. Dos: esperar que distinga mayúsculas. Para contar si, aprobado, Aprobado y aprobado son exactamente lo mismo, así que no sirve para separar códigos que solo cambian en eso. Y tres: los espacios de más. Si una celda dice aprobado con un espacio al final, ya no coincide con el criterio.",
+  "modelo": "eleven_v3",
+  "duracion": 27.76,
+  "palabras": [
+    {
+      "texto": "Tres",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.3,
+      "fin": 0.72
+    },
+    {
+      "texto": "comunes.",
+      "inicio": 0.76,
+      "fin": 1.36
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.52,
+      "fin": 2.24
+    },
+    {
+      "texto": "olvidar",
+      "inicio": 2.293,
+      "fin": 2.64
+    },
+    {
+      "texto": "las",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "comillas",
+      "inicio": 2.86,
+      "fin": 3.36
+    },
+    {
+      "texto": "en",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "criterios",
+      "inicio": 3.577,
+      "fin": 4.0
+    },
+    {
+      "texto": "como",
+      "inicio": 4.064,
+      "fin": 4.32
+    },
+    {
+      "texto": "mayor",
+      "inicio": 4.427,
+      "fin": 4.96
+    },
+    {
+      "texto": "que",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 5.18,
+      "fin": 5.92
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 6.22,
+      "fin": 7.2
+    },
+    {
+      "texto": "esperar",
+      "inicio": 7.32,
+      "fin": 8.08
+    },
+    {
+      "texto": "que",
+      "inicio": 8.1,
+      "fin": 8.16
+    },
+    {
+      "texto": "distinga",
+      "inicio": 8.224,
+      "fin": 8.8
+    },
+    {
+      "texto": "mayúsculas.",
+      "inicio": 8.9,
+      "fin": 10.16
+    },
+    {
+      "texto": "Para",
+      "inicio": 10.256,
+      "fin": 10.64
+    },
+    {
+      "texto": "contar",
+      "inicio": 10.697,
+      "fin": 11.04
+    },
+    {
+      "texto": "si,",
+      "inicio": 11.173,
+      "fin": 11.52
+    },
+    {
+      "texto": "aprobado,",
+      "inicio": 11.64,
+      "fin": 12.48
+    },
+    {
+      "texto": "Aprobado",
+      "inicio": 12.56,
+      "fin": 13.12
+    },
+    {
+      "texto": "y",
+      "inicio": 13.2,
+      "fin": 13.28
+    },
+    {
+      "texto": "aprobado",
+      "inicio": 13.36,
+      "fin": 13.92
+    },
+    {
+      "texto": "son",
+      "inicio": 14.0,
+      "fin": 14.24
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 14.307,
+      "fin": 14.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 15.173,
+      "fin": 15.92
+    },
+    {
+      "texto": "así",
+      "inicio": 15.98,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.18,
+      "fin": 16.24
+    },
+    {
+      "texto": "no",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "sirve",
+      "inicio": 16.44,
+      "fin": 16.72
+    },
+    {
+      "texto": "para",
+      "inicio": 16.752,
+      "fin": 16.88
+    },
+    {
+      "texto": "separar",
+      "inicio": 16.92,
+      "fin": 17.28
+    },
+    {
+      "texto": "códigos",
+      "inicio": 17.32,
+      "fin": 17.76
+    },
+    {
+      "texto": "que",
+      "inicio": 17.78,
+      "fin": 17.84
+    },
+    {
+      "texto": "solo",
+      "inicio": 17.904,
+      "fin": 18.16
+    },
+    {
+      "texto": "cambian",
+      "inicio": 18.208,
+      "fin": 18.48
+    },
+    {
+      "texto": "en",
+      "inicio": 18.533,
+      "fin": 18.64
+    },
+    {
+      "texto": "eso.",
+      "inicio": 18.72,
+      "fin": 19.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.56,
+      "fin": 20.0
+    },
+    {
+      "texto": "tres:",
+      "inicio": 20.064,
+      "fin": 20.48
+    },
+    {
+      "texto": "los",
+      "inicio": 20.62,
+      "fin": 21.04
+    },
+    {
+      "texto": "espacios",
+      "inicio": 21.1,
+      "fin": 21.52
+    },
+    {
+      "texto": "de",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "más.",
+      "inicio": 21.68,
+      "fin": 22.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.267,
+      "fin": 22.64
+    },
+    {
+      "texto": "una",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "celda",
+      "inicio": 22.88,
+      "fin": 23.2
+    },
+    {
+      "texto": "dice",
+      "inicio": 23.264,
+      "fin": 23.52
+    },
+    {
+      "texto": "aprobado",
+      "inicio": 23.68,
+      "fin": 24.4
+    },
+    {
+      "texto": "con",
+      "inicio": 24.46,
+      "fin": 24.64
+    },
+    {
+      "texto": "un",
+      "inicio": 24.667,
+      "fin": 24.72
+    },
+    {
+      "texto": "espacio",
+      "inicio": 24.77,
+      "fin": 25.12
+    },
+    {
+      "texto": "al",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "final,",
+      "inicio": 25.267,
+      "fin": 26.0
+    },
+    {
+      "texto": "ya",
+      "inicio": 26.053,
+      "fin": 26.16
+    },
+    {
+      "texto": "no",
+      "inicio": 26.187,
+      "fin": 26.24
+    },
+    {
+      "texto": "coincide",
+      "inicio": 26.302,
+      "fin": 26.8
+    },
+    {
+      "texto": "con",
+      "inicio": 26.84,
+      "fin": 26.96
+    },
+    {
+      "texto": "el",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "criterio.",
+      "inicio": 27.097,
+      "fin": 27.76
+    }
+  ]
+}

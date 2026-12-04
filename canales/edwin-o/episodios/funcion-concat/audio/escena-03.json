@@ -1,0 +1,480 @@
+{
+  "num": "03",
+  "titulo": "El caso: los goleadores del Mundial",
+  "texto": "Un caso para arrancar. En el Mundial de dos mil veintiséis, Kylian Mbappé fue el goleador del torneo con diez goles, y con eso llegó a veintidós en toda la historia de los mundiales, uno más que Lionel Messi. Detrás, en esa edición, quedaron Messi con ocho, y Jude Bellingham y Erling Haaland con siete. Ahora imagina que tienes esa tabla y quieres que Excel escriba solo las frases para un informe o una publicación. Kylian Mbappé anotó diez goles. Eso se hace uniendo textos y números, y es justo lo que hace concat.",
+  "texto_tts": "Un caso para arrancar. En el Mundial de dos mil veintiséis, Kylian Mbappé fue el goleador del torneo con diez goles, y con eso llegó a veintidós en toda la historia de los mundiales, uno más que Lionel Messi. Detrás, en esa edición, quedaron Messi con ocho, y Jude Bellingham y Erling Haaland con siete. Ahora imagina que tienes esa tabla y quieres que Excel escriba solo las frases para un informe o una publicación. Kylian Mbappé anotó diez goles. Eso se hace uniendo textos y números, y es justo lo que hace concat.",
+  "modelo": "eleven_v3",
+  "duracion": 39.76,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "caso",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "para",
+      "inicio": 0.368,
+      "fin": 0.56
+    },
+    {
+      "texto": "arrancar.",
+      "inicio": 0.6,
+      "fin": 1.2
+    },
+    {
+      "texto": "En",
+      "inicio": 1.44,
+      "fin": 1.92
+    },
+    {
+      "texto": "el",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 2.128,
+      "fin": 2.48
+    },
+    {
+      "texto": "de",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.66,
+      "fin": 2.72
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 2.933,
+      "fin": 3.92
+    },
+    {
+      "texto": "Kylian",
+      "inicio": 3.973,
+      "fin": 4.24
+    },
+    {
+      "texto": "Mbappé",
+      "inicio": 4.32,
+      "fin": 4.72
+    },
+    {
+      "texto": "fue",
+      "inicio": 4.76,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "goleador",
+      "inicio": 5.013,
+      "fin": 5.44
+    },
+    {
+      "texto": "del",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "torneo",
+      "inicio": 5.68,
+      "fin": 6.32
+    },
+    {
+      "texto": "con",
+      "inicio": 6.42,
+      "fin": 6.72
+    },
+    {
+      "texto": "diez",
+      "inicio": 6.76,
+      "fin": 6.96
+    },
+    {
+      "texto": "goles,",
+      "inicio": 6.987,
+      "fin": 8.0
+    },
+    {
+      "texto": "y",
+      "inicio": 8.04,
+      "fin": 8.08
+    },
+    {
+      "texto": "con",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "eso",
+      "inicio": 8.3,
+      "fin": 8.48
+    },
+    {
+      "texto": "llegó",
+      "inicio": 8.528,
+      "fin": 8.76
+    },
+    {
+      "texto": "a",
+      "inicio": 8.78,
+      "fin": 8.8
+    },
+    {
+      "texto": "veintidós",
+      "inicio": 8.853,
+      "fin": 9.68
+    },
+    {
+      "texto": "en",
+      "inicio": 9.787,
+      "fin": 10.0
+    },
+    {
+      "texto": "toda",
+      "inicio": 10.064,
+      "fin": 10.32
+    },
+    {
+      "texto": "la",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "historia",
+      "inicio": 10.444,
+      "fin": 10.8
+    },
+    {
+      "texto": "de",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "los",
+      "inicio": 10.9,
+      "fin": 10.96
+    },
+    {
+      "texto": "mundiales,",
+      "inicio": 11.008,
+      "fin": 12.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 12.3,
+      "fin": 12.48
+    },
+    {
+      "texto": "más",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "que",
+      "inicio": 12.74,
+      "fin": 12.8
+    },
+    {
+      "texto": "Lionel",
+      "inicio": 12.857,
+      "fin": 13.2
+    },
+    {
+      "texto": "Messi.",
+      "inicio": 13.267,
+      "fin": 13.68
+    },
+    {
+      "texto": "Detrás,",
+      "inicio": 13.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "en",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "esa",
+      "inicio": 15.42,
+      "fin": 15.6
+    },
+    {
+      "texto": "edición,",
+      "inicio": 15.627,
+      "fin": 16.32
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 16.352,
+      "fin": 16.72
+    },
+    {
+      "texto": "Messi",
+      "inicio": 16.787,
+      "fin": 17.12
+    },
+    {
+      "texto": "con",
+      "inicio": 17.18,
+      "fin": 17.36
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 17.48,
+      "fin": 18.32
+    },
+    {
+      "texto": "y",
+      "inicio": 18.36,
+      "fin": 18.4
+    },
+    {
+      "texto": "Jude",
+      "inicio": 18.464,
+      "fin": 18.72
+    },
+    {
+      "texto": "Bellingham",
+      "inicio": 18.76,
+      "fin": 19.44
+    },
+    {
+      "texto": "y",
+      "inicio": 19.56,
+      "fin": 19.68
+    },
+    {
+      "texto": "Erling",
+      "inicio": 19.74,
+      "fin": 20.08
+    },
+    {
+      "texto": "Haaland",
+      "inicio": 20.107,
+      "fin": 20.48
+    },
+    {
+      "texto": "con",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "texto": "siete.",
+      "inicio": 20.88,
+      "fin": 21.36
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 21.813,
+      "fin": 22.8
+    },
+    {
+      "texto": "imagina",
+      "inicio": 22.864,
+      "fin": 23.28
+    },
+    {
+      "texto": "que",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "texto": "tienes",
+      "inicio": 23.509,
+      "fin": 23.92
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.04,
+      "fin": 24.4
+    },
+    {
+      "texto": "tabla",
+      "inicio": 24.507,
+      "fin": 25.04
+    },
+    {
+      "texto": "y",
+      "inicio": 25.36,
+      "fin": 25.68
+    },
+    {
+      "texto": "quieres",
+      "inicio": 25.73,
+      "fin": 26.08
+    },
+    {
+      "texto": "que",
+      "inicio": 26.1,
+      "fin": 26.16
+    },
+    {
+      "texto": "Excel",
+      "inicio": 26.227,
+      "fin": 26.56
+    },
+    {
+      "texto": "escriba",
+      "inicio": 26.613,
+      "fin": 27.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 27.104,
+      "fin": 27.36
+    },
+    {
+      "texto": "las",
+      "inicio": 27.42,
+      "fin": 27.6
+    },
+    {
+      "texto": "frases",
+      "inicio": 27.653,
+      "fin": 28.32
+    },
+    {
+      "texto": "para",
+      "inicio": 28.416,
+      "fin": 28.8
+    },
+    {
+      "texto": "un",
+      "inicio": 28.827,
+      "fin": 28.88
+    },
+    {
+      "texto": "informe",
+      "inicio": 28.949,
+      "fin": 29.44
+    },
+    {
+      "texto": "o",
+      "inicio": 29.48,
+      "fin": 29.52
+    },
+    {
+      "texto": "una",
+      "inicio": 29.56,
+      "fin": 29.68
+    },
+    {
+      "texto": "publicación.",
+      "inicio": 29.749,
+      "fin": 31.24
+    },
+    {
+      "texto": "Kylian",
+      "inicio": 31.467,
+      "fin": 32.08
+    },
+    {
+      "texto": "Mbappé",
+      "inicio": 32.16,
+      "fin": 32.56
+    },
+    {
+      "texto": "anotó",
+      "inicio": 32.613,
+      "fin": 32.96
+    },
+    {
+      "texto": "diez",
+      "inicio": 33.0,
+      "fin": 33.2
+    },
+    {
+      "texto": "goles.",
+      "inicio": 33.253,
+      "fin": 33.76
+    },
+    {
+      "texto": "Eso",
+      "inicio": 34.16,
+      "fin": 34.72
+    },
+    {
+      "texto": "se",
+      "inicio": 34.773,
+      "fin": 34.88
+    },
+    {
+      "texto": "hace",
+      "inicio": 34.96,
+      "fin": 35.28
+    },
+    {
+      "texto": "uniendo",
+      "inicio": 35.413,
+      "fin": 35.92
+    },
+    {
+      "texto": "textos",
+      "inicio": 36.016,
+      "fin": 36.56
+    },
+    {
+      "texto": "y",
+      "inicio": 36.68,
+      "fin": 36.8
+    },
+    {
+      "texto": "números,",
+      "inicio": 36.87,
+      "fin": 37.92
+    },
+    {
+      "texto": "y",
+      "inicio": 37.96,
+      "fin": 38.0
+    },
+    {
+      "texto": "es",
+      "inicio": 38.053,
+      "fin": 38.16
+    },
+    {
+      "texto": "justo",
+      "inicio": 38.227,
+      "fin": 38.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 38.587,
+      "fin": 38.64
+    },
+    {
+      "texto": "que",
+      "inicio": 38.68,
+      "fin": 38.8
+    },
+    {
+      "texto": "hace",
+      "inicio": 38.848,
+      "fin": 39.04
+    },
+    {
+      "texto": "concat.",
+      "inicio": 39.131,
+      "fin": 39.76
+    }
+  ]
+}

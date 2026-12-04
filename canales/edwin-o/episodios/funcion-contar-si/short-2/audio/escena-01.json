@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Hay nombres repetidos en tu lista? Encuéntralos en segundos.",
+  "texto_tts": "[curious] ¿Hay nombres repetidos en tu lista? Encuéntralos en segundos.",
+  "modelo": "eleven_v3",
+  "duracion": 4.96,
+  "palabras": [
+    {
+      "texto": "¿Hay",
+      "inicio": 0.07,
+      "fin": 0.16
+    },
+    {
+      "texto": "nombres",
+      "inicio": 0.22,
+      "fin": 0.64
+    },
+    {
+      "texto": "repetidos",
+      "inicio": 0.693,
+      "fin": 1.28
+    },
+    {
+      "texto": "en",
+      "inicio": 1.307,
+      "fin": 1.36
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.413,
+      "fin": 1.52
+    },
+    {
+      "texto": "lista?",
+      "inicio": 1.6,
+      "fin": 2.08
+    },
+    {
+      "texto": "Encuéntralos",
+      "inicio": 2.32,
+      "fin": 3.68
+    },
+    {
+      "texto": "en",
+      "inicio": 3.787,
+      "fin": 4.0
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 4.089,
+      "fin": 4.96
+    }
+  ]
+}

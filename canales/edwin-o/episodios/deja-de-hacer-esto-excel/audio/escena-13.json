@@ -1,0 +1,455 @@
+{
+  "num": "13",
+  "titulo": "Si el atajo no hace nada",
+  "texto": "¿Y si presionas el atajo y no pasa nada? Primero, revisa el idioma: en Excel en inglés es control E, y en español, control, shift y E. Después revisa tres cosas. El ejemplo tiene que estar en una columna pegada a los datos. No puede haber filas vacías en medio, porque Excel se detiene en la primera. Y la opción de relleno rápido automático debe estar activada, en archivo, opciones, avanzadas. Si nada de eso funciona, escribe un segundo ejemplo: a veces Excel necesita dos para entender el patrón.",
+  "texto_tts": "¿Y si presionas el atajo y no pasa nada? Primero, revisa el idioma: en Excel en inglés es control E, y en español, control, shift y E. Después revisa tres cosas. El ejemplo tiene que estar en una columna pegada a los datos. No puede haber filas vacías en medio, porque Excel se detiene en la primera. Y la opción de relleno rápido automático debe estar activada, en archivo, opciones, avanzadas. Si nada de eso funciona, escribe un segundo ejemplo: a veces Excel necesita dos para entender el patrón.",
+  "modelo": "eleven_v3",
+  "duracion": 39.76,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "si",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "presionas",
+      "inicio": 0.288,
+      "fin": 0.72
+    },
+    {
+      "texto": "el",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "atajo",
+      "inicio": 0.853,
+      "fin": 1.2
+    },
+    {
+      "texto": "y",
+      "inicio": 1.24,
+      "fin": 1.28
+    },
+    {
+      "texto": "no",
+      "inicio": 1.333,
+      "fin": 1.44
+    },
+    {
+      "texto": "pasa",
+      "inicio": 1.504,
+      "fin": 1.76
+    },
+    {
+      "texto": "nada?",
+      "inicio": 1.824,
+      "fin": 2.24
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 2.4,
+      "fin": 3.2
+    },
+    {
+      "texto": "revisa",
+      "inicio": 3.253,
+      "fin": 3.56
+    },
+    {
+      "texto": "el",
+      "inicio": 3.573,
+      "fin": 3.6
+    },
+    {
+      "texto": "idioma:",
+      "inicio": 3.66,
+      "fin": 4.48
+    },
+    {
+      "texto": "en",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "Excel",
+      "inicio": 4.64,
+      "fin": 5.04
+    },
+    {
+      "texto": "en",
+      "inicio": 5.12,
+      "fin": 5.28
+    },
+    {
+      "texto": "inglés",
+      "inicio": 5.344,
+      "fin": 5.84
+    },
+    {
+      "texto": "es",
+      "inicio": 5.947,
+      "fin": 6.16
+    },
+    {
+      "texto": "control",
+      "inicio": 6.22,
+      "fin": 6.64
+    },
+    {
+      "texto": "E,",
+      "inicio": 6.8,
+      "fin": 7.12
+    },
+    {
+      "texto": "y",
+      "inicio": 7.44,
+      "fin": 7.76
+    },
+    {
+      "texto": "en",
+      "inicio": 7.787,
+      "fin": 7.84
+    },
+    {
+      "texto": "español,",
+      "inicio": 7.91,
+      "fin": 8.48
+    },
+    {
+      "texto": "control,",
+      "inicio": 8.59,
+      "fin": 9.6
+    },
+    {
+      "texto": "shift",
+      "inicio": 9.693,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "E.",
+      "inicio": 10.64,
+      "fin": 10.96
+    },
+    {
+      "texto": "Después",
+      "inicio": 11.22,
+      "fin": 12.08
+    },
+    {
+      "texto": "revisa",
+      "inicio": 12.133,
+      "fin": 12.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.528,
+      "fin": 12.72
+    },
+    {
+      "texto": "cosas.",
+      "inicio": 12.813,
+      "fin": 13.36
+    },
+    {
+      "texto": "El",
+      "inicio": 13.653,
+      "fin": 14.24
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 14.31,
+      "fin": 14.8
+    },
+    {
+      "texto": "tiene",
+      "inicio": 14.827,
+      "fin": 14.96
+    },
+    {
+      "texto": "que",
+      "inicio": 15.0,
+      "fin": 15.12
+    },
+    {
+      "texto": "estar",
+      "inicio": 15.16,
+      "fin": 15.36
+    },
+    {
+      "texto": "en",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "una",
+      "inicio": 15.56,
+      "fin": 15.68
+    },
+    {
+      "texto": "columna",
+      "inicio": 15.75,
+      "fin": 16.24
+    },
+    {
+      "texto": "pegada",
+      "inicio": 16.34,
+      "fin": 16.8
+    },
+    {
+      "texto": "a",
+      "inicio": 16.84,
+      "fin": 16.88
+    },
+    {
+      "texto": "los",
+      "inicio": 16.92,
+      "fin": 17.04
+    },
+    {
+      "texto": "datos.",
+      "inicio": 17.12,
+      "fin": 17.68
+    },
+    {
+      "texto": "No",
+      "inicio": 17.973,
+      "fin": 18.56
+    },
+    {
+      "texto": "puede",
+      "inicio": 18.587,
+      "fin": 18.72
+    },
+    {
+      "texto": "haber",
+      "inicio": 18.76,
+      "fin": 18.96
+    },
+    {
+      "texto": "filas",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "vacías",
+      "inicio": 19.26,
+      "fin": 19.68
+    },
+    {
+      "texto": "en",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "medio,",
+      "inicio": 19.84,
+      "fin": 20.72
+    },
+    {
+      "texto": "porque",
+      "inicio": 20.754,
+      "fin": 20.96
+    },
+    {
+      "texto": "Excel",
+      "inicio": 21.013,
+      "fin": 21.28
+    },
+    {
+      "texto": "se",
+      "inicio": 21.333,
+      "fin": 21.44
+    },
+    {
+      "texto": "detiene",
+      "inicio": 21.5,
+      "fin": 21.84
+    },
+    {
+      "texto": "en",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "la",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "primera.",
+      "inicio": 22.06,
+      "fin": 23.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.32,
+      "fin": 23.6
+    },
+    {
+      "texto": "la",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "opción",
+      "inicio": 23.737,
+      "fin": 24.08
+    },
+    {
+      "texto": "de",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "relleno",
+      "inicio": 24.24,
+      "fin": 24.64
+    },
+    {
+      "texto": "rápido",
+      "inicio": 24.697,
+      "fin": 25.04
+    },
+    {
+      "texto": "automático",
+      "inicio": 25.093,
+      "fin": 26.0
+    },
+    {
+      "texto": "debe",
+      "inicio": 26.08,
+      "fin": 26.4
+    },
+    {
+      "texto": "estar",
+      "inicio": 26.453,
+      "fin": 26.72
+    },
+    {
+      "texto": "activada,",
+      "inicio": 26.787,
+      "fin": 27.84
+    },
+    {
+      "texto": "en",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 28.0,
+      "fin": 28.88
+    },
+    {
+      "texto": "opciones,",
+      "inicio": 28.969,
+      "fin": 30.0
+    },
+    {
+      "texto": "avanzadas.",
+      "inicio": 30.053,
+      "fin": 30.88
+    },
+    {
+      "texto": "Si",
+      "inicio": 31.2,
+      "fin": 31.84
+    },
+    {
+      "texto": "nada",
+      "inicio": 31.904,
+      "fin": 32.16
+    },
+    {
+      "texto": "de",
+      "inicio": 32.187,
+      "fin": 32.24
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.28,
+      "fin": 32.4
+    },
+    {
+      "texto": "funciona,",
+      "inicio": 32.471,
+      "fin": 33.6
+    },
+    {
+      "texto": "escribe",
+      "inicio": 33.68,
+      "fin": 34.08
+    },
+    {
+      "texto": "un",
+      "inicio": 34.107,
+      "fin": 34.16
+    },
+    {
+      "texto": "segundo",
+      "inicio": 34.21,
+      "fin": 34.56
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 34.64,
+      "fin": 36.0
+    },
+    {
+      "texto": "a",
+      "inicio": 36.08,
+      "fin": 36.16
+    },
+    {
+      "texto": "veces",
+      "inicio": 36.24,
+      "fin": 36.64
+    },
+    {
+      "texto": "Excel",
+      "inicio": 36.747,
+      "fin": 37.28
+    },
+    {
+      "texto": "necesita",
+      "inicio": 37.342,
+      "fin": 37.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 37.96,
+      "fin": 38.32
+    },
+    {
+      "texto": "para",
+      "inicio": 38.416,
+      "fin": 38.8
+    },
+    {
+      "texto": "entender",
+      "inicio": 38.844,
+      "fin": 39.2
+    },
+    {
+      "texto": "el",
+      "inicio": 39.227,
+      "fin": 39.28
+    },
+    {
+      "texto": "patrón.",
+      "inicio": 39.34,
+      "fin": 39.76
+    }
+  ]
+}

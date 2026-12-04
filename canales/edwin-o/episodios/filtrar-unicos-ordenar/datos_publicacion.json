@@ -1,0 +1,99 @@
+{
+ "titulo": "3 funciones de Excel que reemplazan decenas de fórmulas (FILTRAR, UNICOS, ORDENAR)",
+ "titulos_alternativos": [
+  "UNICOS, FILTRAR y ORDENAR: una fórmula en vez de siete",
+  "Las 4 trampas de las funciones nuevas de Excel"
+ ],
+ "intro": "Hice los mismos tres reportes con las fórmulas de antes y con FILTRAR, UNICOS y ORDENAR. Una lista sin repetidos pasó de siete fórmulas larguísimas a una sola. Y probé las cuatro trampas que nadie te cuenta: el error de desbordamiento, el #¡CALC! cuando no hay resultados, las mayúsculas y la fila nueva que la fórmula no ve.",
+ "aprenderas": [
+  "UNICOS y ORDENAR en una sola fórmula",
+  "FILTRAR con condición y orden descendente",
+  "TOMAR para el top 3",
+  "SUMAR.SI con UNICOS",
+  "#¡DESBORDAMIENTO! y #¡CALC!: cómo evitarlos",
+  "Por qué usar Tablas (Ctrl+T)"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "La forma antigua",
+  "08": "UNICOS",
+  "09": "ORDENAR",
+  "10": "FILTRAR",
+  "11": "El top tres",
+  "12": "Un bonus",
+  "13": "Trampa 1: el desbordamiento",
+  "14": "Trampa 2: cuando no hay resultados",
+  "15": "Trampa 3: mayúsculas",
+  "16": "Trampa 4: la fila que no entra",
+  "17": "Resultado",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft: matrices dinámicas en Microsoft 365 (2020) y Excel 2021",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FuncionesDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "funcion unicos excel",
+  "funcion filtrar excel",
+  "funcion ordenar excel",
+  "matrices dinamicas excel",
+  "lista sin repetidos excel",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-29 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Lista sin repetidos y en orden con UNA fórmula #shorts",
+   "descripcion": "ORDENAR(UNICOS()) reemplaza siete fórmulas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "funcion unicos excel",
+    "funcion filtrar excel",
+    "funcion ordenar excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-30 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Tu fórmula no ve la fila que agregaste #shorts",
+   "descripcion": "Rango fijo vs. Tabla: la solución es Ctrl+T. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "funcion unicos excel",
+    "funcion filtrar excel",
+    "funcion ordenar excel",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-03 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

@@ -1,0 +1,995 @@
+1
+00:00:00,130 --> 00:00:02,640
+Diez ventas, tres vendedores, todo
+
+2
+00:00:02,700 --> 00:00:03,280
+mezclado.
+
+3
+00:00:03,360 --> 00:00:04,800
+¿Cuánto vendió cada uno?
+
+4
+00:00:05,730 --> 00:00:08,400
+Sin filtros, sin calculadora y sin
+
+5
+00:00:08,480 --> 00:00:09,600
+tablas dinámicas:
+
+6
+00:00:09,660 --> 00:00:12,080
+una fórmula, la arrastras, y listo.
+
+7
+00:00:12,280 --> 00:00:14,320
+Hoy aprendes sumar si.
+
+8
+00:00:14,792 --> 00:00:16,880
+¡Bienvenidos, amigos del canal!
+
+9
+00:00:17,120 --> 00:00:19,280
+Vamos en busca del poder
+
+10
+00:00:19,408 --> 00:00:20,960
+tecnológico.
+
+11
+00:00:21,104 --> 00:00:23,360
+Este es el séptimo video de la
+
+12
+00:00:23,440 --> 00:00:25,760
+serie de funciones esenciales de
+
+13
+00:00:25,880 --> 00:00:26,640
+Excel.
+
+14
+00:00:26,933 --> 00:00:29,680
+En el anterior aprendiste a contar
+
+15
+00:00:29,787 --> 00:00:32,080
+lo que cumple una condición.
+
+16
+00:00:32,300 --> 00:00:34,800
+Hoy vas a sumar lo que cumple
+
+17
+00:00:34,840 --> 00:00:35,920
+una condición.
+
+18
+00:00:36,120 --> 00:00:38,240
+Quédate hasta el final, porque te voy
+
+19
+00:00:38,280 --> 00:00:40,080
+a mostrar el error de los signos
+
+20
+00:00:40,133 --> 00:00:42,160
+de dólar que hace que tu tabla
+
+21
+00:00:42,213 --> 00:00:44,400
+de totales se desordene al
+
+22
+00:00:44,440 --> 00:00:45,280
+arrastrar.
+
+23
+00:00:45,680 --> 00:00:46,720
+Un caso actual.
+
+24
+00:00:47,200 --> 00:00:50,080
+En septiembre de dos mil veinticinco,
+
+25
+00:00:50,160 --> 00:00:52,640
+Microsoft presentó el modo agente de
+
+26
+00:00:52,720 --> 00:00:55,200
+Copilot en Excel, que arma hojas
+
+27
+00:00:55,260 --> 00:00:57,360
+completas a partir de una instrucción.
+
+28
+00:00:57,880 --> 00:00:59,920
+Y algo que me gustó es que
+
+29
+00:00:59,976 --> 00:01:02,800
+Microsoft publicó su calificación en una
+
+30
+00:01:02,846 --> 00:01:04,480
+prueba de hojas de cálculo llamada
+
+31
+00:01:04,553 --> 00:01:06,560
+SpreadsheetBench:
+
+32
+00:01:06,613 --> 00:01:09,120
+el agente resolvió el cincuenta y siete
+
+33
+00:01:09,184 --> 00:01:11,600
+coma dos por ciento de las tareas,
+
+34
+00:01:11,644 --> 00:01:14,240
+mientras que las personas resolvieron el setenta
+
+35
+00:01:14,320 --> 00:01:15,520
+y uno coma tres.
+
+36
+00:01:15,787 --> 00:01:18,080
+Es decir, la IA ayuda
+
+37
+00:01:18,128 --> 00:01:20,000
+muchísimo, pero se equivoca.
+
+38
+00:01:20,320 --> 00:01:22,480
+Y si no entiendes fórmulas como sumar
+
+39
+00:01:22,587 --> 00:01:24,800
+si, no vas a saber cuándo se
+
+40
+00:01:24,840 --> 00:01:25,440
+equivocó.
+
+41
+00:01:25,840 --> 00:01:28,480
+La función sumar si suma
+
+42
+00:01:28,580 --> 00:01:31,520
+los valores de un rango, pero solo
+
+43
+00:01:31,600 --> 00:01:33,600
+los que cumplen una condición.
+
+44
+00:01:33,780 --> 00:01:36,720
+Por ejemplo, solo las ventas
+
+45
+00:01:36,747 --> 00:01:39,520
+de Juan, solo las de la región
+
+46
+00:01:39,620 --> 00:01:42,480
+Sur, o solo las mayores
+
+47
+00:01:42,600 --> 00:01:43,680
+a quinientos.
+
+48
+00:01:44,160 --> 00:01:47,120
+Es la prima de contar si.
+
+49
+00:01:47,467 --> 00:01:50,160
+La diferencia es que contar si
+
+50
+00:01:50,267 --> 00:01:53,200
+te dice cuántas filas cumplen,
+
+51
+00:01:53,240 --> 00:01:56,000
+y sumar si te dice cuánto suman.
+
+52
+00:01:56,507 --> 00:01:59,440
+Piensa en todas las preguntas de
+
+53
+00:01:59,480 --> 00:02:01,360
+una oficina que empiezan con
+
+54
+00:02:01,440 --> 00:02:03,040
+cuánto:
+
+55
+00:02:03,093 --> 00:02:05,760
+cuánto vendió cada vendedor, cuánto
+
+56
+00:02:05,824 --> 00:02:08,800
+gastamos en transporte, cuánto nos deben
+
+57
+00:02:08,860 --> 00:02:11,120
+los clientes con facturas vencidas.
+
+58
+00:02:11,360 --> 00:02:14,320
+Todas se responden con esta función.
+
+59
+00:02:14,720 --> 00:02:16,560
+Tiene tres partes.
+
+60
+00:02:16,640 --> 00:02:19,440
+Primero, el rango donde Excel revisa la
+
+61
+00:02:19,504 --> 00:02:22,320
+condición, por ejemplo, la columna de vendedores.
+
+62
+00:02:22,580 --> 00:02:24,720
+Segundo, el criterio:
+
+63
+00:02:24,780 --> 00:02:26,640
+qué estás buscando, como Juan.
+
+64
+00:02:27,040 --> 00:02:29,760
+Y tercero, el rango que se suma:
+
+65
+00:02:29,787 --> 00:02:31,200
+la columna de montos.
+
+66
+00:02:31,424 --> 00:02:33,680
+Este tercer argumento es
+
+67
+00:02:33,760 --> 00:02:34,480
+opcional.
+
+68
+00:02:34,667 --> 00:02:36,960
+Si no lo pones, Excel suma el
+
+69
+00:02:37,040 --> 00:02:39,360
+mismo rango donde revisó la condición.
+
+70
+00:02:39,573 --> 00:02:41,760
+Ya vas a ver cuándo sirve eso.
+
+71
+00:02:42,160 --> 00:02:43,600
+Primer ejemplo, el clásico.
+
+72
+00:02:43,840 --> 00:02:46,800
+Tengo diez ventas con el
+
+73
+00:02:46,840 --> 00:02:49,360
+vendedor, la región y el monto.
+
+74
+00:02:49,547 --> 00:02:50,400
+Escribo:
+
+75
+00:02:50,520 --> 00:02:53,360
+igual, sumar punto si,
+
+76
+00:02:53,547 --> 00:02:56,160
+la columna de vendedores, punto y coma,
+
+77
+00:02:56,267 --> 00:02:59,040
+entre comillas Juan, punto y
+
+78
+00:02:59,120 --> 00:03:01,120
+coma, la columna de montos.
+
+79
+00:03:01,280 --> 00:03:02,160
+Enter.
+
+80
+00:03:02,352 --> 00:03:05,040
+Juan vendió mil seiscientos
+
+81
+00:03:05,100 --> 00:03:05,760
+sesenta.
+
+82
+00:03:05,907 --> 00:03:08,720
+Excel encontró sus cuatro ventas,
+
+83
+00:03:08,777 --> 00:03:11,040
+cuatrocientos cincuenta, seiscientos
+
+84
+00:03:11,120 --> 00:03:14,000
+veinte, trescientos treinta y doscientos
+
+85
+00:03:14,060 --> 00:03:16,560
+sesenta, y solo sumó
+
+86
+00:03:16,736 --> 00:03:17,600
+esas.
+
+87
+00:03:18,000 --> 00:03:19,520
+Segundo ejemplo.
+
+88
+00:03:19,800 --> 00:03:21,920
+¿Cuánto suman las ventas mayores a
+
+89
+00:03:21,973 --> 00:03:22,960
+quinientos?
+
+90
+00:03:23,000 --> 00:03:24,720
+Aquí la condición y la suma están
+
+91
+00:03:24,773 --> 00:03:26,960
+en la misma columna, así que uso
+
+92
+00:03:27,040 --> 00:03:28,880
+solo dos argumentos:
+
+93
+00:03:28,907 --> 00:03:31,680
+la columna de montos, y entre comillas,
+
+94
+00:03:31,760 --> 00:03:33,600
+mayor que quinientos.
+
+95
+00:03:33,691 --> 00:03:34,640
+Resultado:
+
+96
+00:03:34,740 --> 00:03:36,320
+mil ochocientos treinta.
+
+97
+00:03:36,500 --> 00:03:38,160
+Son tres ventas:
+
+98
+00:03:38,187 --> 00:03:40,960
+seiscientos veinte, quinientos diez y
+
+99
+00:03:41,000 --> 00:03:41,840
+setecientos.
+
+100
+00:03:42,240 --> 00:03:44,640
+Y las ventas pequeñas, menores a
+
+101
+00:03:44,672 --> 00:03:47,120
+trescientos, suman setecientos
+
+102
+00:03:47,180 --> 00:03:47,760
+treinta.
+
+103
+00:03:48,160 --> 00:03:49,120
+Tercer ejemplo.
+
+104
+00:03:49,413 --> 00:03:52,080
+Quiero un pequeño tablero donde elijo la
+
+105
+00:03:52,140 --> 00:03:53,760
+región y veo el total.
+
+106
+00:03:54,133 --> 00:03:56,880
+En la celda J dos escribo
+
+107
+00:03:57,040 --> 00:03:59,600
+Sur, y la fórmula es:
+
+108
+00:03:59,840 --> 00:04:02,240
+sumar si, la columna de
+
+109
+00:04:02,297 --> 00:04:05,200
+regiones, punto y coma, J
+
+110
+00:04:05,300 --> 00:04:07,280
+dos, sin comillas porque es una
+
+111
+00:04:07,320 --> 00:04:10,320
+celda, punto y coma, la columna de
+
+112
+00:04:10,400 --> 00:04:11,120
+montos.
+
+113
+00:04:11,460 --> 00:04:13,680
+Sur vendió mil
+
+114
+00:04:13,760 --> 00:04:15,040
+seiscientos veinte.
+
+115
+00:04:15,467 --> 00:04:18,400
+Si cambio la celda a Norte,
+
+116
+00:04:18,453 --> 00:04:20,720
+el total cambia a mil quinientos.
+
+117
+00:04:21,280 --> 00:04:23,760
+Y con una lista desplegable en esa
+
+118
+00:04:23,840 --> 00:04:26,800
+celda, queda un tablero muy profesional.
+
+119
+00:04:27,200 --> 00:04:29,600
+Cuarto ejemplo, el del principio.
+
+120
+00:04:29,920 --> 00:04:32,640
+Escribo los nombres de los tres vendedores
+
+121
+00:04:32,720 --> 00:04:34,080
+en una columna aparte.
+
+122
+00:04:34,453 --> 00:04:37,040
+En la primera fila escribo
+
+123
+00:04:37,200 --> 00:04:40,000
+sumar si, pero
+
+124
+00:04:40,067 --> 00:04:42,320
+ahora el criterio es la celda con
+
+125
+00:04:42,373 --> 00:04:43,040
+el nombre.
+
+126
+00:04:43,600 --> 00:04:46,400
+Y antes de arrastrar, fijo los dos
+
+127
+00:04:46,480 --> 00:04:47,840
+rangos con F cuatro.
+
+128
+00:04:48,220 --> 00:04:49,840
+Arrastro:
+
+129
+00:04:50,064 --> 00:04:52,880
+Juan, mil seiscientos sesenta.
+
+130
+00:04:53,160 --> 00:04:54,880
+Ana, mil.
+
+131
+00:04:55,136 --> 00:04:58,080
+Luis, mil trescientos noventa.
+
+132
+00:04:58,600 --> 00:05:01,040
+Y para comprobar, sumo los
+
+133
+00:05:01,120 --> 00:05:02,560
+tres:
+
+134
+00:05:02,606 --> 00:05:04,160
+cuatro mil cincuenta,
+
+135
+00:05:04,373 --> 00:05:07,120
+exactamente igual al total de la
+
+136
+00:05:07,180 --> 00:05:07,760
+columna.
+
+137
+00:05:07,936 --> 00:05:10,560
+Ninguna venta se quedó por fuera.
+
+138
+00:05:10,960 --> 00:05:11,840
+Quinto ejemplo.
+
+139
+00:05:12,240 --> 00:05:15,040
+Igual que en contar si, puedes
+
+140
+00:05:15,120 --> 00:05:16,320
+usar comodines.
+
+141
+00:05:16,613 --> 00:05:18,400
+Si escribo jota
+
+142
+00:05:18,507 --> 00:05:21,440
+asterisco, Excel suma todas las
+
+143
+00:05:21,497 --> 00:05:24,320
+ventas de vendedores cuyo nombre empieza con
+
+144
+00:05:24,400 --> 00:05:24,800
+jota.
+
+145
+00:05:25,020 --> 00:05:27,280
+Aquí solo está Juan, así que da
+
+146
+00:05:27,333 --> 00:05:28,240
+lo mismo:
+
+147
+00:05:28,300 --> 00:05:30,240
+mil seiscientos sesenta.
+
+148
+00:05:30,368 --> 00:05:33,280
+Pero imagina una lista de productos:
+
+149
+00:05:33,320 --> 00:05:35,840
+con asterisco café asterisco
+
+150
+00:05:36,040 --> 00:05:38,320
+sumas todo lo que tenga la palabra
+
+151
+00:05:38,416 --> 00:05:40,480
+café, sin importar si es
+
+152
+00:05:40,520 --> 00:05:43,280
+molido, en grano o descafeinado.
+
+153
+00:05:43,680 --> 00:05:44,480
+Sexto ejemplo.
+
+154
+00:05:44,720 --> 00:05:47,520
+¿Cuánto vendieron todos, menos Juan?
+
+155
+00:05:47,680 --> 00:05:50,400
+Uso el operador distinto, que se escribe
+
+156
+00:05:50,480 --> 00:05:53,440
+con menor que y mayor que, entre
+
+157
+00:05:53,500 --> 00:05:55,280
+comillas junto al nombre.
+
+158
+00:05:55,394 --> 00:05:56,480
+Resultado:
+
+159
+00:05:56,560 --> 00:05:58,680
+dos mil trescientos noventa.
+
+160
+00:05:58,900 --> 00:06:00,000
+Y para comprobar:
+
+161
+00:06:00,160 --> 00:06:02,080
+el total era cuatro mil
+
+162
+00:06:02,160 --> 00:06:04,560
+cincuenta, menos los mil
+
+163
+00:06:04,613 --> 00:06:06,880
+seiscientos sesenta de Juan, da
+
+164
+00:06:06,947 --> 00:06:09,920
+exactamente dos mil trescientos noventa.
+
+165
+00:06:10,320 --> 00:06:11,280
+Séptimo ejemplo.
+
+166
+00:06:11,653 --> 00:06:14,000
+Ya tengo el total de cada vendedor.
+
+167
+00:06:14,200 --> 00:06:17,120
+¿Qué parte del total representa cada uno?
+
+168
+00:06:17,300 --> 00:06:19,760
+Divido el total de Juan entre la
+
+169
+00:06:19,824 --> 00:06:21,360
+suma de todas las ventas, con el
+
+170
+00:06:21,440 --> 00:06:22,160
+rango fijo.
+
+171
+00:06:22,368 --> 00:06:23,280
+Juan:
+
+172
+00:06:23,360 --> 00:06:24,640
+cuarenta y uno por ciento.
+
+173
+00:06:24,920 --> 00:06:25,920
+Ana:
+
+174
+00:06:25,947 --> 00:06:26,720
+veinticinco.
+
+175
+00:06:26,928 --> 00:06:27,920
+Luis:
+
+176
+00:06:27,940 --> 00:06:28,800
+treinta y cuatro.
+
+177
+00:06:29,080 --> 00:06:32,080
+Con esos porcentajes, un gráfico circular
+
+178
+00:06:32,120 --> 00:06:34,000
+queda listo en dos clics.
+
+179
+00:06:34,400 --> 00:06:35,520
+Te cuento un secreto.
+
+180
+00:06:35,627 --> 00:06:37,840
+En muchas de las plantillas que desarrollo,
+
+181
+00:06:37,888 --> 00:06:40,720
+como inventarios o controles de ventas, los
+
+182
+00:06:40,780 --> 00:06:43,200
+resúmenes por categoría están hechos con sumar
+
+183
+00:06:43,307 --> 00:06:43,600
+si.
+
+184
+00:06:43,920 --> 00:06:46,720
+No hay programación complicada detrás.
+
+185
+00:06:46,960 --> 00:06:49,920
+Es esta misma función, bien organizada,
+
+186
+00:06:50,040 --> 00:06:51,520
+y con los rangos fijados.
+
+187
+00:06:51,623 --> 00:06:54,560
+Cuando la dominas, puedes construir tus
+
+188
+00:06:54,624 --> 00:06:55,760
+propios tableros.
+
+189
+00:06:56,160 --> 00:06:58,120
+Ahora, el error que te prometí.
+
+190
+00:06:58,267 --> 00:07:00,480
+Si no fijas los rangos con signos
+
+191
+00:07:00,507 --> 00:07:03,280
+de dólar, al arrastrar la fórmula hacia
+
+192
+00:07:03,333 --> 00:07:06,080
+abajo los rangos también bajan una fila
+
+193
+00:07:06,128 --> 00:07:06,880
+cada vez.
+
+194
+00:07:07,120 --> 00:07:09,680
+La primera fila sale bien, pero las
+
+195
+00:07:09,731 --> 00:07:12,320
+siguientes van dejando ventas por fuera, y
+
+196
+00:07:12,380 --> 00:07:13,640
+nadie lo nota.
+
+197
+00:07:13,750 --> 00:07:15,920
+Por eso, cada vez que vayas a
+
+198
+00:07:15,940 --> 00:07:18,720
+arrastrar un sumar si, fija los rangos
+
+199
+00:07:18,780 --> 00:07:19,680
+con F cuatro.
+
+200
+00:07:20,080 --> 00:07:21,040
+Otros tres errores.
+
+201
+00:07:21,100 --> 00:07:21,520
+Uno:
+
+202
+00:07:21,680 --> 00:07:24,240
+rangos de distinto tamaño.
+
+203
+00:07:24,360 --> 00:07:26,160
+Excel no siempre te avisa:
+
+204
+00:07:26,213 --> 00:07:28,480
+toma el primer rango como guía, y
+
+205
+00:07:28,520 --> 00:07:30,160
+puede sumar celdas que no son.
+
+206
+00:07:30,380 --> 00:07:33,040
+Usa siempre rangos del mismo tamaño.
+
+207
+00:07:33,380 --> 00:07:35,120
+Dos:
+
+208
+00:07:35,184 --> 00:07:38,080
+montos guardados como texto, que sumar si
+
+209
+00:07:38,131 --> 00:07:39,280
+simplemente ignora.
+
+210
+00:07:39,720 --> 00:07:40,640
+Y tres:
+
+211
+00:07:40,820 --> 00:07:42,800
+espacios de más en los nombres.
+
+212
+00:07:42,992 --> 00:07:45,600
+Juan con un espacio al final ya
+
+213
+00:07:45,627 --> 00:07:46,240
+no es Juan.
+
+214
+00:07:46,640 --> 00:07:47,680
+Y el truco final:
+
+215
+00:07:47,840 --> 00:07:50,400
+¿cuánto vendió Juan, pero solo en la
+
+216
+00:07:50,460 --> 00:07:51,440
+región Norte?
+
+217
+00:07:51,620 --> 00:07:54,240
+Son dos condiciones, así que usas sumar
+
+218
+00:07:54,373 --> 00:07:55,760
+si punto conjunto.
+
+219
+00:07:56,000 --> 00:07:58,320
+Atención, que aquí el orden cambia:
+
+220
+00:07:58,370 --> 00:08:00,400
+primero va el rango que se suma,
+
+221
+00:08:00,440 --> 00:08:01,920
+y luego las parejas de rango y
+
+222
+00:08:01,977 --> 00:08:02,480
+criterio.
+
+223
+00:08:02,606 --> 00:08:03,680
+Resultado:
+
+224
+00:08:03,800 --> 00:08:05,040
+setecientos diez.
+
+225
+00:08:05,440 --> 00:08:06,240
+Repasemos.
+
+226
+00:08:06,360 --> 00:08:06,800
+Uno:
+
+227
+00:08:07,000 --> 00:08:10,000
+sumar si necesita dónde mirar, qué
+
+228
+00:08:10,103 --> 00:08:11,760
+buscar y qué sumar.
+
+229
+00:08:12,060 --> 00:08:13,120
+Dos:
+
+230
+00:08:13,333 --> 00:08:15,440
+si la condición y la suma están
+
+231
+00:08:15,493 --> 00:08:18,320
+en la misma columna, bastan dos argumentos.
+
+232
+00:08:18,840 --> 00:08:19,760
+Tres:
+
+233
+00:08:19,907 --> 00:08:22,720
+antes de arrastrar, fija los rangos con
+
+234
+00:08:22,920 --> 00:08:23,680
+F cuatro.
+
+235
+00:08:24,080 --> 00:08:26,240
+En el canal encontrarás videos que explican
+
+236
+00:08:26,293 --> 00:08:29,200
+estos temas con mayor profundidad, con pantallas
+
+237
+00:08:29,253 --> 00:08:30,440
+reales de Excel.
+
+238
+00:08:30,580 --> 00:08:33,040
+Y pásate por la tienda, en edwinortiz
+
+239
+00:08:33,080 --> 00:08:35,840
+punto net barra tienda, donde encontrarás muchas
+
+240
+00:08:35,900 --> 00:08:37,520
+soluciones hechas en Excel.
+
+241
+00:08:37,920 --> 00:08:40,160
+En el próximo video llega la reina
+
+242
+00:08:40,187 --> 00:08:41,520
+de las búsquedas:
+
+243
+00:08:41,589 --> 00:08:44,400
+buscar equis, la que reemplaza a
+
+244
+00:08:44,457 --> 00:08:47,200
+buscar uve y busca hasta hacia la
+
+245
+00:08:47,280 --> 00:08:48,080
+izquierda.
+
+246
+00:08:48,280 --> 00:08:51,120
+Suscríbete y activa la campanita.
+
+247
+00:08:51,240 --> 00:08:52,000
+Recuerda:
+
+248
+00:08:52,133 --> 00:08:54,560
+el poder de la tecnología te va
+
+249
+00:08:54,600 --> 00:08:55,760
+a cambiar el mundo.

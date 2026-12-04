@@ -1,0 +1,285 @@
+{
+  "num": "08",
+  "titulo": "Prueba 1: la quincena de Ana",
+  "texto": "Prueba uno. Con fechas normales funciona perfecto. Pero en muchos sistemas la fecha trae la hora. Agregué una venta de Ana del quince de marzo a las tres de la tarde, por mil. Y la fórmula dio mil cincuenta, cuando el total real es dos mil cincuenta. La venta quedó por fuera, sin ningún aviso.",
+  "texto_tts": "Prueba uno. Con fechas normales funciona perfecto. Pero en muchos sistemas la fecha trae la hora. Agregué una venta de Ana del quince de marzo a las tres de la tarde, por mil. Y la fórmula dio mil cincuenta, cuando el total real es dos mil cincuenta. La venta quedó por fuera, sin ningún aviso.",
+  "modelo": "eleven_v3",
+  "duracion": 23.44,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.32,
+      "fin": 0.64
+    },
+    {
+      "texto": "Con",
+      "inicio": 0.78,
+      "fin": 1.2
+    },
+    {
+      "texto": "fechas",
+      "inicio": 1.28,
+      "fin": 1.84
+    },
+    {
+      "texto": "normales",
+      "inicio": 1.92,
+      "fin": 2.72
+    },
+    {
+      "texto": "funciona",
+      "inicio": 2.791,
+      "fin": 3.36
+    },
+    {
+      "texto": "perfecto.",
+      "inicio": 3.44,
+      "fin": 4.16
+    },
+    {
+      "texto": "Pero",
+      "inicio": 4.368,
+      "fin": 5.2
+    },
+    {
+      "texto": "en",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "muchos",
+      "inicio": 5.326,
+      "fin": 5.6
+    },
+    {
+      "texto": "sistemas",
+      "inicio": 5.671,
+      "fin": 6.24
+    },
+    {
+      "texto": "la",
+      "inicio": 6.347,
+      "fin": 6.56
+    },
+    {
+      "texto": "fecha",
+      "inicio": 6.627,
+      "fin": 6.96
+    },
+    {
+      "texto": "trae",
+      "inicio": 7.013,
+      "fin": 7.2
+    },
+    {
+      "texto": "la",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "hora.",
+      "inicio": 7.424,
+      "fin": 7.76
+    },
+    {
+      "texto": "Agregué",
+      "inicio": 8.107,
+      "fin": 9.04
+    },
+    {
+      "texto": "una",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "venta",
+      "inicio": 9.267,
+      "fin": 9.6
+    },
+    {
+      "texto": "de",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "Ana",
+      "inicio": 9.76,
+      "fin": 10.0
+    },
+    {
+      "texto": "del",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "texto": "quince",
+      "inicio": 10.4,
+      "fin": 10.72
+    },
+    {
+      "texto": "de",
+      "inicio": 10.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "marzo",
+      "inicio": 10.973,
+      "fin": 11.44
+    },
+    {
+      "texto": "a",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "las",
+      "inicio": 11.74,
+      "fin": 11.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.952,
+      "fin": 12.08
+    },
+    {
+      "texto": "de",
+      "inicio": 12.133,
+      "fin": 12.24
+    },
+    {
+      "texto": "la",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "tarde,",
+      "inicio": 12.4,
+      "fin": 13.12
+    },
+    {
+      "texto": "por",
+      "inicio": 13.16,
+      "fin": 13.28
+    },
+    {
+      "texto": "mil.",
+      "inicio": 13.36,
+      "fin": 13.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.12,
+      "fin": 14.56
+    },
+    {
+      "texto": "la",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "dio",
+      "inicio": 15.28,
+      "fin": 15.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.64,
+      "fin": 16.0
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 16.08,
+      "fin": 16.8
+    },
+    {
+      "texto": "cuando",
+      "inicio": 16.903,
+      "fin": 17.52
+    },
+    {
+      "texto": "el",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "total",
+      "inicio": 17.667,
+      "fin": 18.0
+    },
+    {
+      "texto": "real",
+      "inicio": 18.08,
+      "fin": 18.4
+    },
+    {
+      "texto": "es",
+      "inicio": 18.533,
+      "fin": 18.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.02,
+      "fin": 19.2
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 19.28,
+      "fin": 19.92
+    },
+    {
+      "texto": "La",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "texto": "venta",
+      "inicio": 20.933,
+      "fin": 21.2
+    },
+    {
+      "texto": "quedó",
+      "inicio": 21.248,
+      "fin": 21.56
+    },
+    {
+      "texto": "por",
+      "inicio": 21.59,
+      "fin": 21.68
+    },
+    {
+      "texto": "fuera,",
+      "inicio": 21.733,
+      "fin": 22.4
+    },
+    {
+      "texto": "sin",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "ningún",
+      "inicio": 22.606,
+      "fin": 22.88
+    },
+    {
+      "texto": "aviso.",
+      "inicio": 22.933,
+      "fin": 23.44
+    }
+  ]
+}

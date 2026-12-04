@@ -1,0 +1,99 @@
+{
+ "titulo": "Excel no es una base de datos: cuándo dar el salto (prueba con 1,1 millones de filas)",
+ "titulos_alternativos": [
+  "Excel dejó por fuera 51.425 ventas",
+  "Guardar en .xls borró 4.465 ventas"
+ ],
+ "intro": "Abrí en Excel un archivo de 1,1 millones de ventas: cargó hasta la fila 1.048.576 y dejó por fuera 51.425. Guardé 70.000 ventas en el formato antiguo .xls y se perdieron 4.465, el mismo tipo de límite que en 2020 dejó 15.841 casos de covid sin reportar en Inglaterra. La base de datos gratuita SQLite cargó todo en 6 segundos y rechazó un duplicado. Te doy 5 señales para saber cuándo dar el salto.",
+ "aprenderas": [
+  "El límite de filas de Excel",
+  "El riesgo del formato .xls",
+  "Qué hace una base de datos que Excel no",
+  "Power Query y el modelo de datos",
+  "¿SQL o Power BI?"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: el caso",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Prueba 1: el límite de filas",
+  "08": "Prueba 2: el formato antiguo",
+  "09": "Prueba 3: una base de datos",
+  "10": "Lo que una base de datos sí hace",
+  "11": "Excel no es el problema",
+  "12": "Resultado",
+  "13": "Señal 1: el tamaño",
+  "14": "Señales 2 a 5",
+  "15": "El paso intermedio: Power Query y el modelo de datos",
+  "16": "¿SQL o Power BI?",
+  "17": "Lo que se lleva de Excel",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Public Health England, comunicado de oct 2020, y The Register (5 oct 2020): 15.841 casos no incluidos",
+  "Microsoft Support: especificaciones y límites de Excel",
+  "Pruebas propias en Excel para Microsoft 365 en español (30 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#BaseDeDatos",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "excel no es una base de datos",
+  "limite de filas excel",
+  "excel vs sql",
+  "excel a power bi",
+  "sqlite",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-06-08 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Excel dejó por fuera 51.425 ventas #shorts",
+   "descripcion": "El límite de 1.048.576 filas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel no es una base de datos",
+    "limite de filas excel",
+    "excel vs sql",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-09 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Guardar en .xls borró 4.465 ventas #shorts",
+   "descripcion": "El formato antiguo tiene 65.536 filas. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "excel no es una base de datos",
+    "limite de filas excel",
+    "excel vs sql",
+    "excel sin filtros"
+   ],
+   "programar": "2027-06-12 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

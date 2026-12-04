@@ -1,0 +1,445 @@
+{
+  "num": "13",
+  "titulo": "Resultado",
+  "texto": "El resultado de las diecisiete fórmulas. Siete funcionaron igual en los dos. Cuatro, solo en Excel. Cuatro, solo en Sheets. Y las dos versiones de ordenar se comportaron distinto: una dio un error, que al menos se ve, y la otra dio un resultado diferente sin avisar, que es la más peligrosa de todas. Precisión: los dos programas calculan bien. Errores: el riesgo está en mover archivos de uno a otro sin revisar. Calidad: depende de la tarea, y eso es lo que vamos a ver ahora.",
+  "texto_tts": "El resultado de las diecisiete fórmulas. Siete funcionaron igual en los dos. Cuatro, solo en Excel. Cuatro, solo en Sheets. Y las dos versiones de ordenar se comportaron distinto: una dio un error, que al menos se ve, y la otra dio un resultado diferente sin avisar, que es la más peligrosa de todas. Precisión: los dos programas calculan bien. Errores: el riesgo está en mover archivos de uno a otro sin revisar. Calidad: depende de la tarea, y eso es lo que vamos a ver ahora.",
+  "modelo": "eleven_v3",
+  "duracion": 37.52,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "resultado",
+      "inicio": 0.136,
+      "fin": 0.64
+    },
+    {
+      "texto": "de",
+      "inicio": 0.667,
+      "fin": 0.72
+    },
+    {
+      "texto": "las",
+      "inicio": 0.76,
+      "fin": 0.88
+    },
+    {
+      "texto": "diecisiete",
+      "inicio": 0.92,
+      "fin": 1.36
+    },
+    {
+      "texto": "fórmulas.",
+      "inicio": 1.44,
+      "fin": 2.24
+    },
+    {
+      "texto": "Siete",
+      "inicio": 2.8,
+      "fin": 3.6
+    },
+    {
+      "texto": "funcionaron",
+      "inicio": 3.65,
+      "fin": 4.16
+    },
+    {
+      "texto": "igual",
+      "inicio": 4.213,
+      "fin": 4.48
+    },
+    {
+      "texto": "en",
+      "inicio": 4.533,
+      "fin": 4.64
+    },
+    {
+      "texto": "los",
+      "inicio": 4.66,
+      "fin": 4.72
+    },
+    {
+      "texto": "dos.",
+      "inicio": 4.82,
+      "fin": 5.2
+    },
+    {
+      "texto": "Cuatro,",
+      "inicio": 5.627,
+      "fin": 7.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 7.136,
+      "fin": 7.52
+    },
+    {
+      "texto": "en",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 7.68,
+      "fin": 8.16
+    },
+    {
+      "texto": "Cuatro,",
+      "inicio": 8.533,
+      "fin": 9.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.792,
+      "fin": 10.24
+    },
+    {
+      "texto": "en",
+      "inicio": 10.267,
+      "fin": 10.32
+    },
+    {
+      "texto": "Sheets.",
+      "inicio": 10.389,
+      "fin": 10.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.32,
+      "fin": 11.76
+    },
+    {
+      "texto": "las",
+      "inicio": 11.82,
+      "fin": 12.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.08,
+      "fin": 12.32
+    },
+    {
+      "texto": "versiones",
+      "inicio": 12.38,
+      "fin": 12.88
+    },
+    {
+      "texto": "de",
+      "inicio": 12.933,
+      "fin": 13.04
+    },
+    {
+      "texto": "ordenar",
+      "inicio": 13.093,
+      "fin": 13.68
+    },
+    {
+      "texto": "se",
+      "inicio": 13.787,
+      "fin": 14.0
+    },
+    {
+      "texto": "comportaron",
+      "inicio": 14.05,
+      "fin": 14.64
+    },
+    {
+      "texto": "distinto:",
+      "inicio": 14.688,
+      "fin": 15.76
+    },
+    {
+      "texto": "una",
+      "inicio": 15.88,
+      "fin": 16.24
+    },
+    {
+      "texto": "dio",
+      "inicio": 16.34,
+      "fin": 16.64
+    },
+    {
+      "texto": "un",
+      "inicio": 16.667,
+      "fin": 16.72
+    },
+    {
+      "texto": "error,",
+      "inicio": 16.773,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "texto": "al",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.64,
+      "fin": 17.84
+    },
+    {
+      "texto": "se",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "ve,",
+      "inicio": 18.08,
+      "fin": 18.32
+    },
+    {
+      "texto": "y",
+      "inicio": 18.72,
+      "fin": 19.12
+    },
+    {
+      "texto": "la",
+      "inicio": 19.173,
+      "fin": 19.28
+    },
+    {
+      "texto": "otra",
+      "inicio": 19.328,
+      "fin": 19.52
+    },
+    {
+      "texto": "dio",
+      "inicio": 19.56,
+      "fin": 19.68
+    },
+    {
+      "texto": "un",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "resultado",
+      "inicio": 19.808,
+      "fin": 20.24
+    },
+    {
+      "texto": "diferente",
+      "inicio": 20.296,
+      "fin": 20.8
+    },
+    {
+      "texto": "sin",
+      "inicio": 20.86,
+      "fin": 21.04
+    },
+    {
+      "texto": "avisar,",
+      "inicio": 21.104,
+      "fin": 21.76
+    },
+    {
+      "texto": "que",
+      "inicio": 21.78,
+      "fin": 21.84
+    },
+    {
+      "texto": "es",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "la",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "más",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "peligrosa",
+      "inicio": 22.22,
+      "fin": 22.72
+    },
+    {
+      "texto": "de",
+      "inicio": 22.747,
+      "fin": 22.8
+    },
+    {
+      "texto": "todas.",
+      "inicio": 22.867,
+      "fin": 23.36
+    },
+    {
+      "texto": "Precisión:",
+      "inicio": 23.616,
+      "fin": 25.12
+    },
+    {
+      "texto": "los",
+      "inicio": 25.28,
+      "fin": 25.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.8,
+      "fin": 25.92
+    },
+    {
+      "texto": "programas",
+      "inicio": 25.968,
+      "fin": 26.4
+    },
+    {
+      "texto": "calculan",
+      "inicio": 26.446,
+      "fin": 26.88
+    },
+    {
+      "texto": "bien.",
+      "inicio": 26.944,
+      "fin": 27.28
+    },
+    {
+      "texto": "Errores:",
+      "inicio": 27.573,
+      "fin": 28.92
+    },
+    {
+      "texto": "el",
+      "inicio": 29.013,
+      "fin": 29.2
+    },
+    {
+      "texto": "riesgo",
+      "inicio": 29.28,
+      "fin": 29.68
+    },
+    {
+      "texto": "está",
+      "inicio": 29.712,
+      "fin": 29.84
+    },
+    {
+      "texto": "en",
+      "inicio": 29.893,
+      "fin": 30.0
+    },
+    {
+      "texto": "mover",
+      "inicio": 30.04,
+      "fin": 30.24
+    },
+    {
+      "texto": "archivos",
+      "inicio": 30.293,
+      "fin": 30.72
+    },
+    {
+      "texto": "de",
+      "inicio": 30.773,
+      "fin": 30.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "texto": "a",
+      "inicio": 31.4,
+      "fin": 31.6
+    },
+    {
+      "texto": "otro",
+      "inicio": 31.664,
+      "fin": 31.92
+    },
+    {
+      "texto": "sin",
+      "inicio": 31.98,
+      "fin": 32.16
+    },
+    {
+      "texto": "revisar.",
+      "inicio": 32.213,
+      "fin": 32.8
+    },
+    {
+      "texto": "Calidad:",
+      "inicio": 33.08,
+      "fin": 34.4
+    },
+    {
+      "texto": "depende",
+      "inicio": 34.503,
+      "fin": 35.2
+    },
+    {
+      "texto": "de",
+      "inicio": 35.227,
+      "fin": 35.28
+    },
+    {
+      "texto": "la",
+      "inicio": 35.307,
+      "fin": 35.36
+    },
+    {
+      "texto": "tarea,",
+      "inicio": 35.427,
+      "fin": 36.0
+    },
+    {
+      "texto": "y",
+      "inicio": 36.04,
+      "fin": 36.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 36.14,
+      "fin": 36.32
+    },
+    {
+      "texto": "es",
+      "inicio": 36.347,
+      "fin": 36.4
+    },
+    {
+      "texto": "lo",
+      "inicio": 36.427,
+      "fin": 36.48
+    },
+    {
+      "texto": "que",
+      "inicio": 36.5,
+      "fin": 36.56
+    },
+    {
+      "texto": "vamos",
+      "inicio": 36.6,
+      "fin": 36.8
+    },
+    {
+      "texto": "a",
+      "inicio": 36.88,
+      "fin": 36.96
+    },
+    {
+      "texto": "ver",
+      "inicio": 36.98,
+      "fin": 37.04
+    },
+    {
+      "texto": "ahora.",
+      "inicio": 37.107,
+      "fin": 37.52
+    }
+  ]
+}

@@ -1,0 +1,931 @@
+1
+00:00:00,180 --> 00:00:02,560
+Cada mes, en miles de oficinas, alguien
+
+2
+00:00:02,608 --> 00:00:05,360
+abre doce archivos, copia, pega,
+
+3
+00:00:05,413 --> 00:00:06,720
+cierra, y repite.
+
+4
+00:00:06,987 --> 00:00:08,000
+Lo conté:
+
+5
+00:00:08,120 --> 00:00:10,480
+son noventa y seis acciones.
+
+6
+00:00:10,680 --> 00:00:12,880
+Hice lo mismo con un solo clic,
+
+7
+00:00:12,920 --> 00:00:15,440
+y además el total salió exacto.
+
+8
+00:00:15,680 --> 00:00:17,840
+Hoy te muestro la prueba, y por
+
+9
+00:00:17,900 --> 00:00:20,480
+qué tantas empresas siguen haciéndolo a mano.
+
+10
+00:00:20,952 --> 00:00:22,800
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:22,920 --> 00:00:24,880
+Vamos en busca del poder
+
+12
+00:00:24,960 --> 00:00:26,400
+tecnológico.
+
+13
+00:00:26,480 --> 00:00:28,720
+Esto es Excel sin filtros.
+
+14
+00:00:28,920 --> 00:00:30,960
+Y quédate hasta el final, porque te
+
+15
+00:00:31,000 --> 00:00:33,680
+voy a dar una fórmula sencilla para
+
+16
+00:00:33,747 --> 00:00:36,720
+decidir qué automatizar primero.
+
+17
+00:00:37,120 --> 00:00:38,080
+El contexto.
+
+18
+00:00:38,267 --> 00:00:41,200
+En dos mil diecisiete, el McKinsey Global
+
+19
+00:00:41,264 --> 00:00:43,920
+Institute analizó más de dos mil actividades
+
+20
+00:00:43,947 --> 00:00:46,480
+de trabajo en unas ochocientas
+
+21
+00:00:46,544 --> 00:00:47,520
+ocupaciones.
+
+22
+00:00:47,787 --> 00:00:49,120
+Su conclusión:
+
+23
+00:00:49,387 --> 00:00:51,760
+en cerca del sesenta por ciento de
+
+24
+00:00:51,780 --> 00:00:54,560
+las ocupaciones, al menos el treinta por
+
+25
+00:00:54,640 --> 00:00:57,520
+ciento de las actividades se podría automatizar
+
+26
+00:00:57,580 --> 00:01:00,200
+con la tecnología que ya existía.
+
+27
+00:01:00,336 --> 00:01:02,880
+Pero menos del cinco por ciento se
+
+28
+00:01:02,926 --> 00:01:04,880
+podría automatizar por completo.
+
+29
+00:01:05,280 --> 00:01:08,160
+No se trata de reemplazar personas,
+
+30
+00:01:08,208 --> 00:01:09,120
+sino tareas.
+
+31
+00:01:09,520 --> 00:01:10,400
+¿Por qué importa?
+
+32
+00:01:10,440 --> 00:01:12,240
+Porque las tareas que se repiten igual
+
+33
+00:01:12,304 --> 00:01:14,480
+cada semana o cada mes son las
+
+34
+00:01:14,520 --> 00:01:16,880
+que más tiempo roban, y también donde
+
+35
+00:01:16,920 --> 00:01:18,080
+más nos equivocamos.
+
+36
+00:01:18,206 --> 00:01:20,560
+Cuando una persona copia y pega por
+
+37
+00:01:20,624 --> 00:01:23,360
+centésima vez, es muy fácil saltarse un
+
+38
+00:01:23,420 --> 00:01:25,280
+archivo o pegarlo dos veces.
+
+39
+00:01:25,680 --> 00:01:26,560
+El escenario:
+
+40
+00:01:26,620 --> 00:01:28,960
+una carpeta con doce archivos de ventas,
+
+41
+00:01:29,020 --> 00:01:30,960
+uno por mes, de mil quinientas ventas
+
+42
+00:01:31,008 --> 00:01:31,600
+cada uno.
+
+43
+00:01:31,760 --> 00:01:33,680
+Dieciocho mil ventas en total.
+
+44
+00:01:33,960 --> 00:01:36,160
+Y el jefe dice, como cada mes:
+
+45
+00:01:36,410 --> 00:01:38,650
+Necesito el consolidado del año para mañana
+
+46
+00:01:38,690 --> 00:01:39,370
+temprano.
+
+47
+00:01:39,770 --> 00:01:41,050
+Las reglas:
+
+48
+00:01:41,090 --> 00:01:42,410
+dos caminos.
+
+49
+00:01:42,543 --> 00:01:45,290
+El manual, contando cada acción.
+
+50
+00:01:45,610 --> 00:01:48,170
+Y el automático, con Power Query
+
+51
+00:01:48,270 --> 00:01:50,010
+leyendo la carpeta completa.
+
+52
+00:01:50,216 --> 00:01:52,810
+Comparo el total con el valor
+
+53
+00:01:52,906 --> 00:01:53,370
+real.
+
+54
+00:01:53,810 --> 00:01:56,810
+Y al final llega un archivo nuevo,
+
+55
+00:01:56,842 --> 00:01:58,570
+como pasa en la vida real.
+
+56
+00:01:58,970 --> 00:02:00,010
+El camino manual.
+
+57
+00:02:00,290 --> 00:02:02,010
+Por cada archivo:
+
+58
+00:02:02,090 --> 00:02:04,970
+abrirlo, ir a la hoja, seleccionar
+
+59
+00:02:05,010 --> 00:02:07,450
+los datos, copiar, cambiar al
+
+60
+00:02:07,512 --> 00:02:10,330
+consolidado, ir al final, pegar y
+
+61
+00:02:10,378 --> 00:02:11,210
+cerrar.
+
+62
+00:02:11,410 --> 00:02:12,410
+Ocho acciones.
+
+63
+00:02:12,690 --> 00:02:15,370
+Por doce archivos, noventa y
+
+64
+00:02:15,450 --> 00:02:17,770
+seis acciones, cada mes.
+
+65
+00:02:18,210 --> 00:02:19,930
+Y en cada una de ellas puedes
+
+66
+00:02:19,970 --> 00:02:21,290
+equivocarte:
+
+67
+00:02:21,350 --> 00:02:24,170
+copiar sin el último renglón, pegar encima
+
+68
+00:02:24,197 --> 00:02:26,490
+de otro mes, o saltarte un archivo.
+
+69
+00:02:26,890 --> 00:02:28,970
+¿Y cuánto cuesta un error así?
+
+70
+00:02:29,317 --> 00:02:31,850
+En mi prueba, cada mes suma
+
+71
+00:02:31,903 --> 00:02:34,610
+alrededor de seiscientos ochenta mil.
+
+72
+00:02:34,810 --> 00:02:37,770
+Si te saltas un archivo, el total
+
+73
+00:02:37,810 --> 00:02:40,250
+del año queda corto en esa cifra,
+
+74
+00:02:40,290 --> 00:02:41,690
+y nada te avisa.
+
+75
+00:02:41,850 --> 00:02:44,730
+El informe se ve igual de profesional.
+
+76
+00:02:44,826 --> 00:02:45,930
+Solo que está mal.
+
+77
+00:02:46,330 --> 00:02:47,690
+El camino automático.
+
+78
+00:02:48,063 --> 00:02:50,650
+En Power Query, en lugar de abrir
+
+79
+00:02:50,714 --> 00:02:52,490
+cada archivo, le digo:
+
+80
+00:02:52,590 --> 00:02:53,770
+lee esta carpeta.
+
+81
+00:02:54,210 --> 00:02:56,810
+Filtro solo los archivos de Excel,
+
+82
+00:02:57,030 --> 00:02:59,050
+saco la hoja de ventas de cada
+
+83
+00:02:59,130 --> 00:03:01,530
+uno, los combino y le pongo el
+
+84
+00:03:01,610 --> 00:03:03,370
+tipo de dato a cada columna.
+
+85
+00:03:03,594 --> 00:03:05,930
+Esta consulta la armas una sola
+
+86
+00:03:06,030 --> 00:03:08,730
+vez, en pocos minutos, con los botones
+
+87
+00:03:08,770 --> 00:03:09,370
+del editor.
+
+88
+00:03:09,890 --> 00:03:11,610
+Y si un archivo llega con las
+
+89
+00:03:11,656 --> 00:03:14,490
+columnas en otro orden, Power Query combina
+
+90
+00:03:14,530 --> 00:03:16,570
+por el nombre de la columna, como
+
+91
+00:03:16,610 --> 00:03:18,330
+vimos en el video de Power Query
+
+92
+00:03:18,376 --> 00:03:19,370
+contra fórmulas.
+
+93
+00:03:19,770 --> 00:03:20,730
+Y el resultado.
+
+94
+00:03:20,842 --> 00:03:23,610
+Presioné actualizar, y en
+
+95
+00:03:23,690 --> 00:03:26,570
+tres coma siete segundos Power Query leyó
+
+96
+00:03:26,630 --> 00:03:28,730
+los doce archivos:
+
+97
+00:03:28,770 --> 00:03:30,250
+dieciocho mil ventas.
+
+98
+00:03:30,437 --> 00:03:33,290
+La suma, ocho millones ciento
+
+99
+00:03:33,330 --> 00:03:35,290
+ochenta y tres mil ciento cuarenta y
+
+100
+00:03:35,322 --> 00:03:38,170
+tres, coincidió exactamente
+
+101
+00:03:38,210 --> 00:03:39,850
+con el total real.
+
+102
+00:03:39,970 --> 00:03:42,570
+Sin abrir ningún archivo, y sin
+
+103
+00:03:42,630 --> 00:03:44,010
+copiar ni pegar.
+
+104
+00:03:44,410 --> 00:03:46,730
+Ahora llega el archivo del mes siguiente.
+
+105
+00:03:46,890 --> 00:03:49,290
+Lo guardé en la misma carpeta, presioné
+
+106
+00:03:49,319 --> 00:03:51,930
+actualizar, y en dos coma cuatro segundos
+
+107
+00:03:52,037 --> 00:03:54,890
+el consolidado pasó a diecinueve mil quinientas
+
+108
+00:03:54,959 --> 00:03:57,050
+ventas, con la suma correcta.
+
+109
+00:03:57,317 --> 00:03:59,450
+No tuve que tocar la consulta.
+
+110
+00:03:59,717 --> 00:04:01,770
+El mes que viene, el trabajo será
+
+111
+00:04:01,850 --> 00:04:02,730
+el mismo:
+
+112
+00:04:02,780 --> 00:04:04,970
+guardar el archivo y presionar un botón.
+
+113
+00:04:05,370 --> 00:04:06,250
+El resultado.
+
+114
+00:04:06,357 --> 00:04:07,130
+Tiempo:
+
+115
+00:04:07,157 --> 00:04:08,810
+de noventa y seis acciones a un
+
+116
+00:04:08,906 --> 00:04:09,370
+clic.
+
+117
+00:04:09,482 --> 00:04:10,810
+Precisión:
+
+118
+00:04:10,863 --> 00:04:13,290
+el total automático coincidió con el real,
+
+119
+00:04:13,397 --> 00:04:14,330
+al peso.
+
+120
+00:04:14,597 --> 00:04:15,770
+Errores:
+
+121
+00:04:15,797 --> 00:04:18,330
+en el camino manual, un solo descuido
+
+122
+00:04:18,357 --> 00:04:20,250
+le quita al total un mes entero
+
+123
+00:04:20,310 --> 00:04:21,050
+sin avisar.
+
+124
+00:04:21,270 --> 00:04:22,890
+Calidad:
+
+125
+00:04:22,917 --> 00:04:25,610
+la consulta deja cada paso documentado, y
+
+126
+00:04:25,674 --> 00:04:27,210
+cualquiera puede revisarla.
+
+127
+00:04:27,610 --> 00:04:30,090
+Entonces, ¿por qué tantas empresas lo siguen
+
+128
+00:04:30,134 --> 00:04:31,050
+haciendo a mano?
+
+129
+00:04:31,290 --> 00:04:33,210
+No tengo una encuesta para darte
+
+130
+00:04:33,270 --> 00:04:36,250
+porcentajes, pero hay razones que se
+
+131
+00:04:36,290 --> 00:04:37,210
+repiten:
+
+132
+00:04:37,244 --> 00:04:40,010
+porque siempre se ha hecho así, porque
+
+133
+00:04:40,110 --> 00:04:42,810
+nadie mide cuánto tiempo se va en
+
+134
+00:04:42,890 --> 00:04:45,770
+eso, porque no saben
+
+135
+00:04:45,810 --> 00:04:48,730
+que existe una alternativa, por
+
+136
+00:04:48,850 --> 00:04:51,130
+miedo a dañar algo que funciona,
+
+137
+00:04:51,650 --> 00:04:54,650
+o porque quien sabe automatizar no
+
+138
+00:04:54,690 --> 00:04:56,810
+tiene tiempo de enseñar.
+
+139
+00:04:57,250 --> 00:04:59,770
+Y a veces hay miedo de que,
+
+140
+00:04:59,797 --> 00:05:02,570
+si la tarea se automatiza, el trabajo
+
+141
+00:05:02,597 --> 00:05:04,330
+de alguien deje de ser necesario.
+
+142
+00:05:04,650 --> 00:05:06,890
+Pero automatizar lo
+
+143
+00:05:06,943 --> 00:05:09,850
+repetitivo libera tiempo para lo que
+
+144
+00:05:09,957 --> 00:05:11,370
+sí necesita criterio.
+
+145
+00:05:11,770 --> 00:05:14,090
+Y la fórmula que te prometí, para
+
+146
+00:05:14,143 --> 00:05:16,250
+decidir qué automatizar primero.
+
+147
+00:05:16,433 --> 00:05:19,210
+Multiplica los minutos que te toma una
+
+148
+00:05:19,317 --> 00:05:21,770
+tarea por las veces que la haces
+
+149
+00:05:21,797 --> 00:05:22,250
+al año.
+
+150
+00:05:22,510 --> 00:05:25,050
+Por ejemplo, una tarea de cuarenta y
+
+151
+00:05:25,090 --> 00:05:27,770
+cinco minutos que haces cada mes son
+
+152
+00:05:27,823 --> 00:05:30,250
+quinientos cuarenta minutos al año:
+
+153
+00:05:30,290 --> 00:05:31,130
+nueve horas.
+
+154
+00:05:31,390 --> 00:05:33,290
+Haz la lista de tus tareas
+
+155
+00:05:33,343 --> 00:05:35,770
+repetidas, calcula ese número,
+
+156
+00:05:36,130 --> 00:05:38,570
+y empieza por la más grande.
+
+157
+00:05:38,970 --> 00:05:40,250
+¿Con qué automatizar?
+
+158
+00:05:40,346 --> 00:05:42,810
+Para unir y limpiar archivos, Power
+
+159
+00:05:42,877 --> 00:05:44,970
+Query, sin escribir código.
+
+160
+00:05:45,130 --> 00:05:47,610
+Para cálculos que se actualizan solos,
+
+161
+00:05:47,710 --> 00:05:49,690
+tablas y fórmulas modernas.
+
+162
+00:05:49,834 --> 00:05:52,810
+Para acciones dentro de Excel de escritorio,
+
+163
+00:05:52,901 --> 00:05:53,610
+macros.
+
+164
+00:05:53,930 --> 00:05:55,690
+Y para mover información entre
+
+165
+00:05:55,730 --> 00:05:58,330
+aplicaciones, como guardar adjuntos de
+
+166
+00:05:58,399 --> 00:06:01,370
+correo en una carpeta, Microsoft tiene
+
+167
+00:06:01,463 --> 00:06:02,970
+Power Automate.
+
+168
+00:06:03,290 --> 00:06:05,850
+Y para cosas sencillas, a veces basta
+
+169
+00:06:05,910 --> 00:06:08,410
+con una tabla y una tabla dinámica
+
+170
+00:06:08,522 --> 00:06:09,770
+bien hechas.
+
+171
+00:06:10,170 --> 00:06:12,970
+Un consejo para empezar sin miedo:
+
+172
+00:06:13,050 --> 00:06:15,130
+elige una sola tarea.
+
+173
+00:06:15,370 --> 00:06:17,770
+Durante un mes, hazla de las dos
+
+174
+00:06:17,839 --> 00:06:20,650
+formas, manual y automática, y
+
+175
+00:06:20,714 --> 00:06:22,010
+compara los totales.
+
+176
+00:06:22,147 --> 00:06:24,890
+Cuando coincidan, documenta
+
+177
+00:06:24,954 --> 00:06:27,930
+cómo funciona, y entonces sí, deja
+
+178
+00:06:27,957 --> 00:06:28,890
+la forma manual.
+
+179
+00:06:29,130 --> 00:06:31,610
+Así nadie corre riesgos.
+
+180
+00:06:31,930 --> 00:06:34,650
+Y antes de cambiar cualquier proceso,
+
+181
+00:06:34,707 --> 00:06:37,450
+guarda una copia de los archivos originales.
+
+182
+00:06:37,850 --> 00:06:38,250
+Ojo:
+
+183
+00:06:38,357 --> 00:06:40,330
+no todo se debe automatizar.
+
+184
+00:06:40,597 --> 00:06:42,970
+Si una tarea cambia cada vez, si
+
+185
+00:06:43,032 --> 00:06:45,450
+necesita criterio humano, o si se hace
+
+186
+00:06:45,510 --> 00:06:46,970
+una vez al año y toma cinco
+
+187
+00:06:47,040 --> 00:06:50,010
+minutos, automatizarla puede costar más
+
+188
+00:06:50,063 --> 00:06:50,810
+de lo que ahorra.
+
+189
+00:06:51,183 --> 00:06:53,770
+Lo ideal es lo repetitivo,
+
+190
+00:06:53,834 --> 00:06:56,090
+frecuente y con reglas claras.
+
+191
+00:06:56,490 --> 00:06:59,290
+Cuando visito una empresa, le pregunto a
+
+192
+00:06:59,322 --> 00:07:01,930
+cada persona qué hace todos los meses
+
+193
+00:07:01,983 --> 00:07:03,050
+de la misma forma.
+
+194
+00:07:03,770 --> 00:07:06,250
+Casi siempre, la primera
+
+195
+00:07:06,314 --> 00:07:08,090
+respuesta ya es algo que se puede
+
+196
+00:07:08,150 --> 00:07:09,050
+automatizar.
+
+197
+00:07:09,450 --> 00:07:10,570
+El veredicto:
+
+198
+00:07:10,707 --> 00:07:13,530
+muchas tareas se siguen haciendo a mano
+
+199
+00:07:13,570 --> 00:07:16,010
+por costumbre, no por necesidad.
+
+200
+00:07:16,410 --> 00:07:18,330
+Lo que sigue valiendo:
+
+201
+00:07:18,517 --> 00:07:21,050
+Power Query para lo repetitivo,
+
+202
+00:07:21,150 --> 00:07:23,850
+medir minutos por veces al año, y
+
+203
+00:07:23,903 --> 00:07:25,530
+empezar por una sola tarea.
+
+204
+00:07:25,930 --> 00:07:28,330
+Lo que deberías dejar de hacer:
+
+205
+00:07:28,550 --> 00:07:31,290
+copiar y pegar archivos cada mes, y
+
+206
+00:07:31,354 --> 00:07:32,890
+confiar en que nadie se va a
+
+207
+00:07:32,954 --> 00:07:33,610
+saltar uno.
+
+208
+00:07:34,010 --> 00:07:34,810
+Te dejo un reto.
+
+209
+00:07:35,370 --> 00:07:38,250
+Escribe tres tareas que repites
+
+210
+00:07:38,298 --> 00:07:40,010
+cada semana o cada mes.
+
+211
+00:07:40,227 --> 00:07:43,130
+Calcula los minutos por las veces al
+
+212
+00:07:43,190 --> 00:07:45,530
+año de cada una, y elige la
+
+213
+00:07:45,570 --> 00:07:46,250
+más grande.
+
+214
+00:07:46,730 --> 00:07:49,130
+Esa es tu primera automatización.
+
+215
+00:07:49,530 --> 00:07:51,050
+Cuéntame en los comentarios:
+
+216
+00:07:51,290 --> 00:07:53,530
+¿qué tarea haces a mano cada mes
+
+217
+00:07:53,610 --> 00:07:56,170
+que sabes que debería estar automatizada?
+
+218
+00:07:56,346 --> 00:07:59,050
+Quizás la próxima prueba sea con tu
+
+219
+00:07:59,130 --> 00:07:59,610
+idea.
+
+220
+00:08:00,010 --> 00:08:02,170
+En el canal tienes videos de Power
+
+221
+00:08:02,277 --> 00:08:05,130
+Query y de macros, con pantallas
+
+222
+00:08:05,183 --> 00:08:07,770
+reales de Excel, que explican estos temas
+
+223
+00:08:07,910 --> 00:08:09,610
+con mayor profundidad.
+
+224
+00:08:10,130 --> 00:08:12,810
+Y pásate por la tienda, en edwin
+
+225
+00:08:12,850 --> 00:08:15,290
+ortiz punto net, donde encontrarás
+
+226
+00:08:15,393 --> 00:08:18,010
+muchas soluciones hechas con Excel.
+
+227
+00:08:18,410 --> 00:08:20,730
+En el próximo video respondo una pregunta
+
+228
+00:08:20,790 --> 00:08:21,690
+polémica:
+
+229
+00:08:21,877 --> 00:08:24,170
+si la inteligencia artificial te contesta
+
+230
+00:08:24,250 --> 00:08:27,050
+todo, ¿se acabaron los cursos de Excel?
+
+231
+00:08:27,230 --> 00:08:29,650
+Suscríbete para no perdértelo.
+
+232
+00:08:29,790 --> 00:08:30,810
+Y recuerda:
+
+233
+00:08:30,917 --> 00:08:33,770
+vamos en busca del poder tecnológico.

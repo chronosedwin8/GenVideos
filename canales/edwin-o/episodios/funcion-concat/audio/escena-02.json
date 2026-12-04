@@ -1,0 +1,310 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Bienvenidos, amigos del canal! Vamos en busca del poder tecnológico. Llegamos al décimo y último video de la serie de funciones esenciales de Excel. Hoy vemos concat, para unir nombres, armar frases automáticas, crear códigos y correos. Quédate hasta el final, porque te voy a mostrar por qué tus números salen feos cuando los unes con texto, y cómo arreglarlo.",
+  "texto_tts": "[excited] ¡Bienvenidos, amigos del canal! Vamos en busca del poder tecnológico. Llegamos al décimo y último video de la serie de funciones esenciales de Excel. Hoy vemos concat, para unir nombres, armar frases automáticas, crear códigos y correos. Quédate hasta el final, porque te voy a mostrar por qué tus números salen feos cuando los unes con texto, y cómo arreglarlo.",
+  "modelo": "eleven_v3",
+  "duracion": 30.88,
+  "palabras": [
+    {
+      "texto": "¡Bienvenidos,",
+      "inicio": 0.072,
+      "fin": 0.96
+    },
+    {
+      "texto": "amigos",
+      "inicio": 1.017,
+      "fin": 1.36
+    },
+    {
+      "texto": "del",
+      "inicio": 1.42,
+      "fin": 1.6
+    },
+    {
+      "texto": "canal!",
+      "inicio": 1.693,
+      "fin": 2.24
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 2.48,
+      "fin": 3.12
+    },
+    {
+      "texto": "en",
+      "inicio": 3.2,
+      "fin": 3.36
+    },
+    {
+      "texto": "busca",
+      "inicio": 3.453,
+      "fin": 3.92
+    },
+    {
+      "texto": "del",
+      "inicio": 4.02,
+      "fin": 4.32
+    },
+    {
+      "texto": "poder",
+      "inicio": 4.4,
+      "fin": 4.8
+    },
+    {
+      "texto": "tecnológico.",
+      "inicio": 4.88,
+      "fin": 6.16
+    },
+    {
+      "texto": "Llegamos",
+      "inicio": 6.36,
+      "fin": 7.12
+    },
+    {
+      "texto": "al",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "décimo",
+      "inicio": 7.38,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 8.04,
+      "fin": 8.16
+    },
+    {
+      "texto": "último",
+      "inicio": 8.229,
+      "fin": 8.64
+    },
+    {
+      "texto": "video",
+      "inicio": 8.733,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.28,
+      "fin": 9.44
+    },
+    {
+      "texto": "la",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "serie",
+      "inicio": 9.587,
+      "fin": 9.92
+    },
+    {
+      "texto": "de",
+      "inicio": 9.947,
+      "fin": 10.0
+    },
+    {
+      "texto": "funciones",
+      "inicio": 10.056,
+      "fin": 10.56
+    },
+    {
+      "texto": "esenciales",
+      "inicio": 10.667,
+      "fin": 11.52
+    },
+    {
+      "texto": "de",
+      "inicio": 11.6,
+      "fin": 11.76
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 11.853,
+      "fin": 12.56
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 12.78,
+      "fin": 13.44
+    },
+    {
+      "texto": "vemos",
+      "inicio": 13.52,
+      "fin": 14.0
+    },
+    {
+      "texto": "concat,",
+      "inicio": 14.126,
+      "fin": 14.96
+    },
+    {
+      "texto": "para",
+      "inicio": 15.136,
+      "fin": 15.84
+    },
+    {
+      "texto": "unir",
+      "inicio": 15.893,
+      "fin": 16.16
+    },
+    {
+      "texto": "nombres,",
+      "inicio": 16.24,
+      "fin": 16.96
+    },
+    {
+      "texto": "armar",
+      "inicio": 17.013,
+      "fin": 17.28
+    },
+    {
+      "texto": "frases",
+      "inicio": 17.333,
+      "fin": 17.76
+    },
+    {
+      "texto": "automáticas,",
+      "inicio": 17.83,
+      "fin": 18.8
+    },
+    {
+      "texto": "crear",
+      "inicio": 18.907,
+      "fin": 19.44
+    },
+    {
+      "texto": "códigos",
+      "inicio": 19.52,
+      "fin": 20.16
+    },
+    {
+      "texto": "y",
+      "inicio": 20.28,
+      "fin": 20.4
+    },
+    {
+      "texto": "correos.",
+      "inicio": 20.48,
+      "fin": 21.36
+    },
+    {
+      "texto": "Quédate",
+      "inicio": 21.54,
+      "fin": 22.32
+    },
+    {
+      "texto": "hasta",
+      "inicio": 22.347,
+      "fin": 22.48
+    },
+    {
+      "texto": "el",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "final,",
+      "inicio": 22.627,
+      "fin": 23.36
+    },
+    {
+      "texto": "porque",
+      "inicio": 23.406,
+      "fin": 23.68
+    },
+    {
+      "texto": "te",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "voy",
+      "inicio": 23.8,
+      "fin": 23.92
+    },
+    {
+      "texto": "a",
+      "inicio": 23.96,
+      "fin": 24.0
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 24.06,
+      "fin": 24.48
+    },
+    {
+      "texto": "por",
+      "inicio": 24.6,
+      "fin": 24.96
+    },
+    {
+      "texto": "qué",
+      "inicio": 25.06,
+      "fin": 25.36
+    },
+    {
+      "texto": "tus",
+      "inicio": 25.42,
+      "fin": 25.6
+    },
+    {
+      "texto": "números",
+      "inicio": 25.67,
+      "fin": 26.16
+    },
+    {
+      "texto": "salen",
+      "inicio": 26.22,
+      "fin": 26.48
+    },
+    {
+      "texto": "feos",
+      "inicio": 26.613,
+      "fin": 27.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 27.246,
+      "fin": 27.52
+    },
+    {
+      "texto": "los",
+      "inicio": 27.58,
+      "fin": 27.76
+    },
+    {
+      "texto": "unes",
+      "inicio": 27.84,
+      "fin": 28.08
+    },
+    {
+      "texto": "con",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "texto,",
+      "inicio": 28.427,
+      "fin": 29.52
+    },
+    {
+      "texto": "y",
+      "inicio": 29.56,
+      "fin": 29.6
+    },
+    {
+      "texto": "cómo",
+      "inicio": 29.664,
+      "fin": 29.92
+    },
+    {
+      "texto": "arreglarlo.",
+      "inicio": 29.973,
+      "fin": 30.88
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Pruebas del 28 nov 2026 en Excel para Microsoft 365 en español (COM).
+Regla «Saldo > 1000 → rojo» sobre B2:B7:
+   Ana: '1500' (número) → ROJO
+   Luis: '300' (número) → sin color
+   Marta: '500' (texto) → ROJO
+   Pedro: '2200' (número) → ROJO
+   Sofía: '800' (número) → sin color
+   Juan: '1200' (texto) → ROJO
+SUMA(B2:B7) = 4800 (los textos no se suman) · CONTAR.SI(B2:B7;">1000") = 2
+Regla con fórmula =B2>1000 (sin $) aplicada a A2:B7 (quiero pintar la fila completa):
+   Ana (1500): Cliente amarillo · Saldo —
+   Luis (300): Cliente — · Saldo —
+   Marta (500): Cliente — · Saldo —
+   Pedro (2200): Cliente amarillo · Saldo —
+   Sofía (800): Cliente — · Saldo —
+   Juan (1200): Cliente amarillo · Saldo —
+Con =$B2>1000: [('Ana', 'fila amarilla'), ('Luis', '—'), ('Marta', '—'), ('Pedro', 'fila amarilla'), ('Sofía', '—'), ('Juan', 'fila amarilla')]
+Dos reglas: 1.ª «>500 amarillo», 2.ª «>1000 verde» → [('1500', 'amarillo'), ('300', 'sin color'), ('500', 'sin color'), ('2200', 'amarillo'), ('800', 'amarillo'), ('1200', 'amarillo')]
+Mismas reglas con «>1000 verde» primero → [('1500', 'verde'), ('300', 'sin color'), ('500', 'sin color'), ('2200', 'verde'), ('800', 'amarillo'), ('1200', 'verde')]
+Escala de 3 colores con un atípico (120…240 y 9000) → colores BGR: ['0x6b69f8', '0x759dfa', '0x7fd1fd', '0x84ebff', '0x84ebff', '0x7bbe63'] · distintos entre los 5 normales: 4
+Escala de 2 colores (mín→máx) con el mismo atípico → colores BGR: ['0x2871ff', '0x2871ff', '0x2871ff', '0x2972ff', '0x2972ff', '0x9cefff']
+Reglas en la hoja: antes 1 · después de 10 copiar/pegar e insertar filas: 1
+Comprobación: =ESNUMERO(B4) con «500» como texto → FALSO · indicador «número almacenado como texto»: True · =SI(B4>1000;"Llamar";"Al día") con el texto → Llamar

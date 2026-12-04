@@ -1,0 +1,99 @@
+{
+ "titulo": "El truco que hace tus fórmulas de Excel más fáciles de entender (nombres y LET)",
+ "titulos_alternativos": [
+  "De 181 caracteres a 93: así funciona LET en Excel",
+  "Cambia el IVA en 20.000 fórmulas tocando una celda"
+ ],
+ "intro": "Escribí la misma fórmula de tres formas en 20.000 filas: la tradicional (181 caracteres, con BUSCARX repetido tres veces), con LET (112) y con LET y nombres (93). Las tres dieron los mismos resultados y la velocidad fue prácticamente igual. La diferencia de verdad: con un nombre, cambiar el IVA es tocar una celda en lugar de 60.000 números escondidos en las fórmulas.",
+ "aprenderas": [
+  "Cómo funciona LET paso a paso",
+  "Cómo crear nombres en el cuadro de nombres",
+  "Por qué no te prometo más velocidad",
+  "Alt+Enter para ordenar fórmulas largas",
+  "Buenas prácticas para nombrar"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Versión 1: la tradicional",
+  "08": "Versión 2: con LET",
+  "09": "Versión 3: LET y nombres",
+  "10": "¿Dan lo mismo?",
+  "11": "¿Y la velocidad?",
+  "12": "La prueba del IVA",
+  "13": "Resultado",
+  "14": "Cómo crear un nombre",
+  "15": "Cómo escribir un LET",
+  "16": "Buenas prácticas",
+  "17": "¿Cuándo no hace falta?",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft Tech Community: LET disponible para todos (16 nov 2020)",
+  "Pruebas propias en Excel para Microsoft 365 en español (30 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#FormulasExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "funcion let excel",
+  "nombres definidos excel",
+  "administrador de nombres",
+  "formulas faciles excel",
+  "buscarx let",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-05-27 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "De 181 caracteres a 93: el truco de LET #shorts",
+   "descripcion": "La búsqueda se escribe una sola vez. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "funcion let excel",
+    "nombres definidos excel",
+    "administrador de nombres",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-28 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Cambia el IVA en 20.000 fórmulas tocando 1 celda #shorts",
+   "descripcion": "Un nombre en el cuadro de nombres. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "funcion let excel",
+    "nombres definidos excel",
+    "administrador de nombres",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-31 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

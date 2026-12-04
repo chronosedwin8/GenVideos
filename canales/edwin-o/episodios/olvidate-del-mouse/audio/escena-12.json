@@ -1,0 +1,390 @@
+{
+  "num": "12",
+  "titulo": "Los que cambian: la fecha y rellenar",
+  "texto": "La fecha de hoy. El atajo famoso es control punto y coma. Con mi teclado, no hizo nada. El que funcionó fue control coma. Y el más engañoso: en Excel en inglés, control D rellena hacia abajo. En español, control D rellena hacia la derecha, y control J es el que rellena hacia abajo. Incluso la página oficial de Microsoft en español dice que control D rellena hacia abajo, y en mi prueba no fue así.",
+  "texto_tts": "La fecha de hoy. El atajo famoso es control punto y coma. Con mi teclado, no hizo nada. El que funcionó fue control coma. Y el más engañoso: en Excel en inglés, control D rellena hacia abajo. En español, control D rellena hacia la derecha, y control J es el que rellena hacia abajo. Incluso la página oficial de Microsoft en español dice que control D rellena hacia abajo, y en mi prueba no fue así.",
+  "modelo": "eleven_v3",
+  "duracion": 39.12,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "fecha",
+      "inicio": 0.147,
+      "fin": 0.48
+    },
+    {
+      "texto": "de",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 0.62,
+      "fin": 0.88
+    },
+    {
+      "texto": "El",
+      "inicio": 1.147,
+      "fin": 1.68
+    },
+    {
+      "texto": "atajo",
+      "inicio": 1.733,
+      "fin": 2.08
+    },
+    {
+      "texto": "famoso",
+      "inicio": 2.16,
+      "fin": 2.64
+    },
+    {
+      "texto": "es",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "control",
+      "inicio": 3.15,
+      "fin": 3.92
+    },
+    {
+      "texto": "punto",
+      "inicio": 4.04,
+      "fin": 4.64
+    },
+    {
+      "texto": "y",
+      "inicio": 4.92,
+      "fin": 5.2
+    },
+    {
+      "texto": "coma.",
+      "inicio": 5.296,
+      "fin": 6.28
+    },
+    {
+      "texto": "Con",
+      "inicio": 6.43,
+      "fin": 6.88
+    },
+    {
+      "texto": "mi",
+      "inicio": 6.933,
+      "fin": 7.04
+    },
+    {
+      "texto": "teclado,",
+      "inicio": 7.093,
+      "fin": 7.84
+    },
+    {
+      "texto": "no",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "hizo",
+      "inicio": 7.984,
+      "fin": 8.24
+    },
+    {
+      "texto": "nada.",
+      "inicio": 8.304,
+      "fin": 8.64
+    },
+    {
+      "texto": "El",
+      "inicio": 8.773,
+      "fin": 9.04
+    },
+    {
+      "texto": "que",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "funcionó",
+      "inicio": 9.25,
+      "fin": 9.68
+    },
+    {
+      "texto": "fue",
+      "inicio": 9.8,
+      "fin": 10.16
+    },
+    {
+      "texto": "control",
+      "inicio": 10.25,
+      "fin": 10.88
+    },
+    {
+      "texto": "coma.",
+      "inicio": 11.008,
+      "fin": 11.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.12,
+      "fin": 12.64
+    },
+    {
+      "texto": "el",
+      "inicio": 12.693,
+      "fin": 12.8
+    },
+    {
+      "texto": "más",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "texto": "engañoso:",
+      "inicio": 13.18,
+      "fin": 14.0
+    },
+    {
+      "texto": "en",
+      "inicio": 14.32,
+      "fin": 14.96
+    },
+    {
+      "texto": "Excel",
+      "inicio": 15.04,
+      "fin": 15.44
+    },
+    {
+      "texto": "en",
+      "inicio": 15.467,
+      "fin": 15.52
+    },
+    {
+      "texto": "inglés,",
+      "inicio": 15.6,
+      "fin": 16.72
+    },
+    {
+      "texto": "control",
+      "inicio": 16.79,
+      "fin": 17.28
+    },
+    {
+      "texto": "D",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "rellena",
+      "inicio": 17.84,
+      "fin": 18.48
+    },
+    {
+      "texto": "hacia",
+      "inicio": 18.547,
+      "fin": 18.88
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 18.933,
+      "fin": 19.44
+    },
+    {
+      "texto": "En",
+      "inicio": 19.76,
+      "fin": 20.4
+    },
+    {
+      "texto": "español,",
+      "inicio": 20.49,
+      "fin": 21.68
+    },
+    {
+      "texto": "control",
+      "inicio": 21.75,
+      "fin": 22.24
+    },
+    {
+      "texto": "D",
+      "inicio": 22.52,
+      "fin": 22.8
+    },
+    {
+      "texto": "rellena",
+      "inicio": 22.933,
+      "fin": 23.52
+    },
+    {
+      "texto": "hacia",
+      "inicio": 23.587,
+      "fin": 23.92
+    },
+    {
+      "texto": "la",
+      "inicio": 23.947,
+      "fin": 24.0
+    },
+    {
+      "texto": "derecha,",
+      "inicio": 24.064,
+      "fin": 24.72
+    },
+    {
+      "texto": "y",
+      "inicio": 25.04,
+      "fin": 25.36
+    },
+    {
+      "texto": "control",
+      "inicio": 25.45,
+      "fin": 26.08
+    },
+    {
+      "texto": "J",
+      "inicio": 26.52,
+      "fin": 26.96
+    },
+    {
+      "texto": "es",
+      "inicio": 27.013,
+      "fin": 27.12
+    },
+    {
+      "texto": "el",
+      "inicio": 27.173,
+      "fin": 27.28
+    },
+    {
+      "texto": "que",
+      "inicio": 27.3,
+      "fin": 27.36
+    },
+    {
+      "texto": "rellena",
+      "inicio": 27.44,
+      "fin": 27.92
+    },
+    {
+      "texto": "hacia",
+      "inicio": 27.987,
+      "fin": 28.32
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 28.373,
+      "fin": 28.88
+    },
+    {
+      "texto": "Incluso",
+      "inicio": 29.227,
+      "fin": 30.4
+    },
+    {
+      "texto": "la",
+      "inicio": 30.507,
+      "fin": 30.72
+    },
+    {
+      "texto": "página",
+      "inicio": 30.789,
+      "fin": 31.2
+    },
+    {
+      "texto": "oficial",
+      "inicio": 31.27,
+      "fin": 31.76
+    },
+    {
+      "texto": "de",
+      "inicio": 31.787,
+      "fin": 31.84
+    },
+    {
+      "texto": "Microsoft",
+      "inicio": 31.904,
+      "fin": 32.48
+    },
+    {
+      "texto": "en",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "español",
+      "inicio": 32.72,
+      "fin": 33.28
+    },
+    {
+      "texto": "dice",
+      "inicio": 33.44,
+      "fin": 34.08
+    },
+    {
+      "texto": "que",
+      "inicio": 34.12,
+      "fin": 34.24
+    },
+    {
+      "texto": "control",
+      "inicio": 34.31,
+      "fin": 34.8
+    },
+    {
+      "texto": "D",
+      "inicio": 34.96,
+      "fin": 35.12
+    },
+    {
+      "texto": "rellena",
+      "inicio": 35.253,
+      "fin": 35.76
+    },
+    {
+      "texto": "hacia",
+      "inicio": 35.8,
+      "fin": 36.0
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 36.053,
+      "fin": 37.12
+    },
+    {
+      "texto": "y",
+      "inicio": 37.16,
+      "fin": 37.2
+    },
+    {
+      "texto": "en",
+      "inicio": 37.253,
+      "fin": 37.36
+    },
+    {
+      "texto": "mi",
+      "inicio": 37.44,
+      "fin": 37.6
+    },
+    {
+      "texto": "prueba",
+      "inicio": 37.669,
+      "fin": 38.08
+    },
+    {
+      "texto": "no",
+      "inicio": 38.213,
+      "fin": 38.48
+    },
+    {
+      "texto": "fue",
+      "inicio": 38.54,
+      "fin": 38.72
+    },
+    {
+      "texto": "así.",
+      "inicio": 38.8,
+      "fin": 39.12
+    }
+  ]
+}

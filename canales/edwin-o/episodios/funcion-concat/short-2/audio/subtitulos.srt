@@ -1,0 +1,71 @@
+1
+00:00:00,204 --> 00:00:02,960
+Escribí mil doscientos cincuenta con
+
+2
+00:00:03,000 --> 00:00:05,760
+cincuenta, y Excel puso esto.
+
+3
+00:00:06,160 --> 00:00:08,800
+Cuando unes un número con concat, Excel
+
+4
+00:00:08,880 --> 00:00:10,880
+usa el valor, no el formato de
+
+5
+00:00:10,907 --> 00:00:11,520
+la celda.
+
+6
+00:00:11,660 --> 00:00:13,600
+Por eso pierde el separador de miles
+
+7
+00:00:13,640 --> 00:00:14,880
+y los decimales.
+
+8
+00:00:15,040 --> 00:00:16,720
+La solución es la función
+
+9
+00:00:16,813 --> 00:00:18,080
+texto:
+
+10
+00:00:18,147 --> 00:00:20,160
+texto del número, y entre comillas el
+
+11
+00:00:20,230 --> 00:00:23,040
+formato, con miles y dos decimales.
+
+12
+00:00:23,253 --> 00:00:24,160
+Ahora sí:
+
+13
+00:00:24,307 --> 00:00:26,880
+total, mil doscientos cincuenta
+
+14
+00:00:26,992 --> 00:00:28,800
+coma cincuenta.
+
+15
+00:00:29,040 --> 00:00:31,280
+El código del formato depende de tu
+
+16
+00:00:31,324 --> 00:00:32,720
+configuración regional.
+
+17
+00:00:33,120 --> 00:00:35,200
+Mira el video completo en el canal,
+
+18
+00:00:35,240 --> 00:00:37,680
+y sígueme para no perderte la serie.

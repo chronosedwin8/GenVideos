@@ -1,0 +1,440 @@
+{
+  "num": "04",
+  "titulo": "Qué es CONTARA",
+  "texto": "La función contara cuenta cuántas celdas de un rango no están vacías. La A del final viene de la palabra en inglés all, todo. A contara no le importa qué hay en la celda: un nombre, un número, una fecha, un error, o un sí. Si la celda tiene algo, cuenta. Solo deja por fuera las celdas que están realmente vacías. Por eso es la función ideal para responder preguntas como: cuántos clientes tengo registrados, cuántas personas llenaron el formulario, o cuántos productos tiene mi inventario.",
+  "texto_tts": "La función contara cuenta cuántas celdas de un rango no están vacías. La A del final viene de la palabra en inglés all, todo. A contara no le importa qué hay en la celda: un nombre, un número, una fecha, un error, o un sí. Si la celda tiene algo, cuenta. Solo deja por fuera las celdas que están realmente vacías. Por eso es la función ideal para responder preguntas como: cuántos clientes tengo registrados, cuántas personas llenaron el formulario, o cuántos productos tiene mi inventario.",
+  "modelo": "eleven_v3",
+  "duracion": 38.4,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.13,
+      "fin": 0.48
+    },
+    {
+      "texto": "contara",
+      "inicio": 0.528,
+      "fin": 0.96
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 1.029,
+      "fin": 1.44
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 1.707,
+      "fin": 2.56
+    },
+    {
+      "texto": "celdas",
+      "inicio": 2.6,
+      "fin": 3.04
+    },
+    {
+      "texto": "de",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "un",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "rango",
+      "inicio": 3.36,
+      "fin": 3.92
+    },
+    {
+      "texto": "no",
+      "inicio": 4.053,
+      "fin": 4.32
+    },
+    {
+      "texto": "están",
+      "inicio": 4.387,
+      "fin": 4.72
+    },
+    {
+      "texto": "vacías.",
+      "inicio": 4.78,
+      "fin": 5.361
+    },
+    {
+      "texto": "La",
+      "inicio": 5.707,
+      "fin": 6.4
+    },
+    {
+      "texto": "A",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "del",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "final",
+      "inicio": 6.733,
+      "fin": 7.2
+    },
+    {
+      "texto": "viene",
+      "inicio": 7.24,
+      "fin": 7.44
+    },
+    {
+      "texto": "de",
+      "inicio": 7.493,
+      "fin": 7.6
+    },
+    {
+      "texto": "la",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "palabra",
+      "inicio": 7.73,
+      "fin": 8.08
+    },
+    {
+      "texto": "en",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "inglés",
+      "inicio": 8.208,
+      "fin": 8.56
+    },
+    {
+      "texto": "all,",
+      "inicio": 8.7,
+      "fin": 9.2
+    },
+    {
+      "texto": "todo.",
+      "inicio": 9.328,
+      "fin": 9.92
+    },
+    {
+      "texto": "A",
+      "inicio": 10.36,
+      "fin": 10.8
+    },
+    {
+      "texto": "contara",
+      "inicio": 10.88,
+      "fin": 11.44
+    },
+    {
+      "texto": "no",
+      "inicio": 11.547,
+      "fin": 11.76
+    },
+    {
+      "texto": "le",
+      "inicio": 11.787,
+      "fin": 11.84
+    },
+    {
+      "texto": "importa",
+      "inicio": 11.909,
+      "fin": 12.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 12.44,
+      "fin": 12.56
+    },
+    {
+      "texto": "hay",
+      "inicio": 12.62,
+      "fin": 12.8
+    },
+    {
+      "texto": "en",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "la",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "celda:",
+      "inicio": 13.04,
+      "fin": 13.92
+    },
+    {
+      "texto": "un",
+      "inicio": 13.973,
+      "fin": 14.08
+    },
+    {
+      "texto": "nombre,",
+      "inicio": 14.16,
+      "fin": 14.88
+    },
+    {
+      "texto": "un",
+      "inicio": 14.933,
+      "fin": 15.04
+    },
+    {
+      "texto": "número,",
+      "inicio": 15.12,
+      "fin": 15.84
+    },
+    {
+      "texto": "una",
+      "inicio": 15.9,
+      "fin": 16.08
+    },
+    {
+      "texto": "fecha,",
+      "inicio": 16.16,
+      "fin": 16.8
+    },
+    {
+      "texto": "un",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "error,",
+      "inicio": 17.04,
+      "fin": 17.68
+    },
+    {
+      "texto": "o",
+      "inicio": 17.72,
+      "fin": 17.76
+    },
+    {
+      "texto": "un",
+      "inicio": 17.84,
+      "fin": 18.0
+    },
+    {
+      "texto": "sí.",
+      "inicio": 18.133,
+      "fin": 18.48
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.773,
+      "fin": 19.36
+    },
+    {
+      "texto": "la",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "celda",
+      "inicio": 19.6,
+      "fin": 19.92
+    },
+    {
+      "texto": "tiene",
+      "inicio": 19.96,
+      "fin": 20.16
+    },
+    {
+      "texto": "algo,",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 20.96,
+      "fin": 21.92
+    },
+    {
+      "texto": "Solo",
+      "inicio": 22.016,
+      "fin": 22.4
+    },
+    {
+      "texto": "deja",
+      "inicio": 22.448,
+      "fin": 22.64
+    },
+    {
+      "texto": "por",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "fuera",
+      "inicio": 22.867,
+      "fin": 23.2
+    },
+    {
+      "texto": "las",
+      "inicio": 23.3,
+      "fin": 23.6
+    },
+    {
+      "texto": "celdas",
+      "inicio": 23.64,
+      "fin": 23.92
+    },
+    {
+      "texto": "que",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "están",
+      "inicio": 24.147,
+      "fin": 24.48
+    },
+    {
+      "texto": "realmente",
+      "inicio": 24.552,
+      "fin": 25.2
+    },
+    {
+      "texto": "vacías.",
+      "inicio": 25.28,
+      "fin": 25.92
+    },
+    {
+      "texto": "Por",
+      "inicio": 26.16,
+      "fin": 26.88
+    },
+    {
+      "texto": "eso",
+      "inicio": 26.96,
+      "fin": 27.2
+    },
+    {
+      "texto": "es",
+      "inicio": 27.28,
+      "fin": 27.44
+    },
+    {
+      "texto": "la",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "función",
+      "inicio": 27.65,
+      "fin": 28.0
+    },
+    {
+      "texto": "ideal",
+      "inicio": 28.08,
+      "fin": 28.48
+    },
+    {
+      "texto": "para",
+      "inicio": 28.544,
+      "fin": 28.8
+    },
+    {
+      "texto": "responder",
+      "inicio": 28.848,
+      "fin": 29.28
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 29.328,
+      "fin": 29.84
+    },
+    {
+      "texto": "como:",
+      "inicio": 29.92,
+      "fin": 30.48
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 30.613,
+      "fin": 31.12
+    },
+    {
+      "texto": "clientes",
+      "inicio": 31.173,
+      "fin": 31.6
+    },
+    {
+      "texto": "tengo",
+      "inicio": 31.653,
+      "fin": 31.92
+    },
+    {
+      "texto": "registrados,",
+      "inicio": 31.97,
+      "fin": 32.96
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 33.12,
+      "fin": 33.68
+    },
+    {
+      "texto": "personas",
+      "inicio": 33.733,
+      "fin": 34.16
+    },
+    {
+      "texto": "llenaron",
+      "inicio": 34.208,
+      "fin": 34.56
+    },
+    {
+      "texto": "el",
+      "inicio": 34.587,
+      "fin": 34.64
+    },
+    {
+      "texto": "formulario,",
+      "inicio": 34.713,
+      "fin": 35.92
+    },
+    {
+      "texto": "o",
+      "inicio": 35.96,
+      "fin": 36.0
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 36.08,
+      "fin": 36.48
+    },
+    {
+      "texto": "productos",
+      "inicio": 36.552,
+      "fin": 37.2
+    },
+    {
+      "texto": "tiene",
+      "inicio": 37.253,
+      "fin": 37.52
+    },
+    {
+      "texto": "mi",
+      "inicio": 37.547,
+      "fin": 37.6
+    },
+    {
+      "texto": "inventario.",
+      "inicio": 37.669,
+      "fin": 38.4
+    }
+  ]
+}

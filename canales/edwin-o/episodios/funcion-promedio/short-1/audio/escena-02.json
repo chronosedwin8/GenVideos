@@ -1,0 +1,325 @@
+{
+  "num": "02",
+  "titulo": "La trampa",
+  "texto": "Un estudiante no presentó el tercer examen. Si dejas la celda vacía, promedio la ignora y divide entre cuatro: setenta y siete coma cinco. Si escribes un cero, promedio lo cuenta y divide entre cinco: sesenta y dos. Ninguno es un error de Excel. Si el examen no presentado vale cero, escribe el cero. Si está pendiente, déjalo vacío. Decide tú, no Excel.",
+  "texto_tts": "Un estudiante no presentó el tercer examen. Si dejas la celda vacía, promedio la ignora y divide entre cuatro: setenta y siete coma cinco. Si escribes un cero, promedio lo cuenta y divide entre cinco: sesenta y dos. Ninguno es un error de Excel. Si el examen no presentado vale cero, escribe el cero. Si está pendiente, déjalo vacío. Decide tú, no Excel.",
+  "modelo": "eleven_v3",
+  "duracion": 22.88,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 0.12,
+      "fin": 0.56
+    },
+    {
+      "texto": "no",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "presentó",
+      "inicio": 0.77,
+      "fin": 1.16
+    },
+    {
+      "texto": "el",
+      "inicio": 1.173,
+      "fin": 1.2
+    },
+    {
+      "texto": "tercer",
+      "inicio": 1.246,
+      "fin": 1.52
+    },
+    {
+      "texto": "examen.",
+      "inicio": 1.6,
+      "fin": 2.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.347,
+      "fin": 2.72
+    },
+    {
+      "texto": "dejas",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "la",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "celda",
+      "inicio": 3.2,
+      "fin": 3.44
+    },
+    {
+      "texto": "vacía,",
+      "inicio": 3.52,
+      "fin": 4.16
+    },
+    {
+      "texto": "promedio",
+      "inicio": 4.208,
+      "fin": 4.56
+    },
+    {
+      "texto": "la",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "ignora",
+      "inicio": 4.7,
+      "fin": 5.12
+    },
+    {
+      "texto": "y",
+      "inicio": 5.2,
+      "fin": 5.28
+    },
+    {
+      "texto": "divide",
+      "inicio": 5.326,
+      "fin": 5.6
+    },
+    {
+      "texto": "entre",
+      "inicio": 5.627,
+      "fin": 5.76
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 5.817,
+      "fin": 6.48
+    },
+    {
+      "texto": "setenta",
+      "inicio": 6.52,
+      "fin": 6.88
+    },
+    {
+      "texto": "y",
+      "inicio": 6.92,
+      "fin": 6.96
+    },
+    {
+      "texto": "siete",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "coma",
+      "inicio": 7.264,
+      "fin": 7.52
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 7.573,
+      "fin": 7.92
+    },
+    {
+      "texto": "Si",
+      "inicio": 8.187,
+      "fin": 8.72
+    },
+    {
+      "texto": "escribes",
+      "inicio": 8.747,
+      "fin": 9.12
+    },
+    {
+      "texto": "un",
+      "inicio": 9.173,
+      "fin": 9.28
+    },
+    {
+      "texto": "cero,",
+      "inicio": 9.36,
+      "fin": 9.76
+    },
+    {
+      "texto": "promedio",
+      "inicio": 9.84,
+      "fin": 10.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 10.526,
+      "fin": 10.8
+    },
+    {
+      "texto": "y",
+      "inicio": 10.84,
+      "fin": 10.88
+    },
+    {
+      "texto": "divide",
+      "inicio": 10.914,
+      "fin": 11.12
+    },
+    {
+      "texto": "entre",
+      "inicio": 11.147,
+      "fin": 11.28
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 11.36,
+      "fin": 12.0
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 12.06,
+      "fin": 12.4
+    },
+    {
+      "texto": "y",
+      "inicio": 12.48,
+      "fin": 12.56
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.64,
+      "fin": 13.04
+    },
+    {
+      "texto": "Ninguno",
+      "inicio": 13.2,
+      "fin": 14.0
+    },
+    {
+      "texto": "es",
+      "inicio": 14.053,
+      "fin": 14.16
+    },
+    {
+      "texto": "un",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "error",
+      "inicio": 14.28,
+      "fin": 14.48
+    },
+    {
+      "texto": "de",
+      "inicio": 14.533,
+      "fin": 14.64
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 14.707,
+      "fin": 15.2
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.387,
+      "fin": 15.76
+    },
+    {
+      "texto": "el",
+      "inicio": 15.787,
+      "fin": 15.84
+    },
+    {
+      "texto": "examen",
+      "inicio": 15.904,
+      "fin": 16.24
+    },
+    {
+      "texto": "no",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "presentado",
+      "inicio": 16.38,
+      "fin": 16.96
+    },
+    {
+      "texto": "vale",
+      "inicio": 17.008,
+      "fin": 17.2
+    },
+    {
+      "texto": "cero,",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "escribe",
+      "inicio": 17.813,
+      "fin": 18.08
+    },
+    {
+      "texto": "el",
+      "inicio": 18.107,
+      "fin": 18.16
+    },
+    {
+      "texto": "cero.",
+      "inicio": 18.24,
+      "fin": 18.56
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.667,
+      "fin": 18.88
+    },
+    {
+      "texto": "está",
+      "inicio": 18.928,
+      "fin": 19.12
+    },
+    {
+      "texto": "pendiente,",
+      "inicio": 19.168,
+      "fin": 19.92
+    },
+    {
+      "texto": "déjalo",
+      "inicio": 19.973,
+      "fin": 20.24
+    },
+    {
+      "texto": "vacío.",
+      "inicio": 20.3,
+      "fin": 20.8
+    },
+    {
+      "texto": "Decide",
+      "inicio": 20.914,
+      "fin": 21.6
+    },
+    {
+      "texto": "tú,",
+      "inicio": 21.68,
+      "fin": 21.92
+    },
+    {
+      "texto": "no",
+      "inicio": 22.053,
+      "fin": 22.32
+    },
+    {
+      "texto": "Excel.",
+      "inicio": 22.4,
+      "fin": 22.88
+    }
+  ]
+}

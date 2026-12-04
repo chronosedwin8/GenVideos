@@ -1,0 +1,310 @@
+{
+  "num": "14",
+  "titulo": "Cuidado: no todo lo repetido es error",
+  "texto": "Pero cuidado con el otro extremo. No todo lo repetido es un error. Si Ana compró dos veces lo mismo el mismo día, son dos ventas reales. Por eso, antes de borrar, busca un dato que identifique cada registro, como el número de factura. Si la factura se repite, es un duplicado. Si la factura es distinta, es otra venta.",
+  "texto_tts": "Pero cuidado con el otro extremo. No todo lo repetido es un error. Si Ana compró dos veces lo mismo el mismo día, son dos ventas reales. Por eso, antes de borrar, busca un dato que identifique cada registro, como el número de factura. Si la factura se repite, es un duplicado. Si la factura es distinta, es otra venta.",
+  "modelo": "eleven_v3",
+  "duracion": 23.12,
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "cuidado",
+      "inicio": 0.192,
+      "fin": 0.48
+    },
+    {
+      "texto": "con",
+      "inicio": 0.5,
+      "fin": 0.56
+    },
+    {
+      "texto": "el",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "otro",
+      "inicio": 0.752,
+      "fin": 0.88
+    },
+    {
+      "texto": "extremo.",
+      "inicio": 0.949,
+      "fin": 1.52
+    },
+    {
+      "texto": "No",
+      "inicio": 1.653,
+      "fin": 1.92
+    },
+    {
+      "texto": "todo",
+      "inicio": 1.968,
+      "fin": 2.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "repetido",
+      "inicio": 2.387,
+      "fin": 2.96
+    },
+    {
+      "texto": "es",
+      "inicio": 3.093,
+      "fin": 3.36
+    },
+    {
+      "texto": "un",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "error.",
+      "inicio": 3.507,
+      "fin": 3.92
+    },
+    {
+      "texto": "Si",
+      "inicio": 4.293,
+      "fin": 5.04
+    },
+    {
+      "texto": "Ana",
+      "inicio": 5.12,
+      "fin": 5.36
+    },
+    {
+      "texto": "compró",
+      "inicio": 5.413,
+      "fin": 5.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "veces",
+      "inicio": 5.987,
+      "fin": 6.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "mismo",
+      "inicio": 6.533,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "mismo",
+      "inicio": 7.013,
+      "fin": 7.28
+    },
+    {
+      "texto": "día,",
+      "inicio": 7.36,
+      "fin": 8.4
+    },
+    {
+      "texto": "son",
+      "inicio": 8.46,
+      "fin": 8.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.68,
+      "fin": 8.8
+    },
+    {
+      "texto": "ventas",
+      "inicio": 8.857,
+      "fin": 9.2
+    },
+    {
+      "texto": "reales.",
+      "inicio": 9.28,
+      "fin": 10.0
+    },
+    {
+      "texto": "Por",
+      "inicio": 10.18,
+      "fin": 10.72
+    },
+    {
+      "texto": "eso,",
+      "inicio": 10.78,
+      "fin": 11.04
+    },
+    {
+      "texto": "antes",
+      "inicio": 11.093,
+      "fin": 11.36
+    },
+    {
+      "texto": "de",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "borrar,",
+      "inicio": 11.48,
+      "fin": 12.48
+    },
+    {
+      "texto": "busca",
+      "inicio": 12.533,
+      "fin": 12.8
+    },
+    {
+      "texto": "un",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "dato",
+      "inicio": 12.944,
+      "fin": 13.2
+    },
+    {
+      "texto": "que",
+      "inicio": 13.22,
+      "fin": 13.28
+    },
+    {
+      "texto": "identifique",
+      "inicio": 13.333,
+      "fin": 13.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 13.984,
+      "fin": 14.24
+    },
+    {
+      "texto": "registro,",
+      "inicio": 14.302,
+      "fin": 15.04
+    },
+    {
+      "texto": "como",
+      "inicio": 15.072,
+      "fin": 15.2
+    },
+    {
+      "texto": "el",
+      "inicio": 15.227,
+      "fin": 15.28
+    },
+    {
+      "texto": "número",
+      "inicio": 15.326,
+      "fin": 15.6
+    },
+    {
+      "texto": "de",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "factura.",
+      "inicio": 15.75,
+      "fin": 16.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.667,
+      "fin": 17.2
+    },
+    {
+      "texto": "la",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "factura",
+      "inicio": 17.34,
+      "fin": 17.76
+    },
+    {
+      "texto": "se",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "repite,",
+      "inicio": 17.9,
+      "fin": 18.72
+    },
+    {
+      "texto": "es",
+      "inicio": 18.773,
+      "fin": 18.88
+    },
+    {
+      "texto": "un",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "duplicado.",
+      "inicio": 19.017,
+      "fin": 19.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.0,
+      "fin": 20.48
+    },
+    {
+      "texto": "la",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "factura",
+      "inicio": 20.61,
+      "fin": 20.96
+    },
+    {
+      "texto": "es",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "distinta,",
+      "inicio": 21.104,
+      "fin": 22.16
+    },
+    {
+      "texto": "es",
+      "inicio": 22.213,
+      "fin": 22.32
+    },
+    {
+      "texto": "otra",
+      "inicio": 22.384,
+      "fin": 22.64
+    },
+    {
+      "texto": "venta.",
+      "inicio": 22.707,
+      "fin": 23.12
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "num": "09",
+  "titulo": "Ejemplo 4: varias columnas de una vez",
+  "texto": "Cuarto ejemplo, y es el del principio. En vez de devolver una sola columna, le doy tres: desde el producto hasta el stock. Escribo la fórmula una sola vez, y el resultado se desborda hacia la derecha: monitor, trescientos diez, y veinticinco unidades. Una fórmula, tres datos. Si te aparece el error de desbordamiento, es porque hay algo escrito en las celdas de al lado: bórralo.",
+  "texto_tts": "Cuarto ejemplo, y es el del principio. En vez de devolver una sola columna, le doy tres: desde el producto hasta el stock. Escribo la fórmula una sola vez, y el resultado se desborda hacia la derecha: monitor, trescientos diez, y veinticinco unidades. Una fórmula, tres datos. Si te aparece el error de desbordamiento, es porque hay algo escrito en las celdas de al lado: bórralo.",
+  "modelo": "eleven_v3",
+  "duracion": 28.96,
+  "palabras": [
+    {
+      "texto": "Cuarto",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.51,
+      "fin": 0.88
+    },
+    {
+      "texto": "y",
+      "inicio": 0.92,
+      "fin": 0.96
+    },
+    {
+      "texto": "es",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "el",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "del",
+      "inicio": 1.26,
+      "fin": 1.44
+    },
+    {
+      "texto": "principio.",
+      "inicio": 1.496,
+      "fin": 2.16
+    },
+    {
+      "texto": "En",
+      "inicio": 2.427,
+      "fin": 2.96
+    },
+    {
+      "texto": "vez",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "de",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "devolver",
+      "inicio": 3.32,
+      "fin": 3.68
+    },
+    {
+      "texto": "una",
+      "inicio": 3.76,
+      "fin": 4.0
+    },
+    {
+      "texto": "sola",
+      "inicio": 4.064,
+      "fin": 4.32
+    },
+    {
+      "texto": "columna,",
+      "inicio": 4.38,
+      "fin": 5.28
+    },
+    {
+      "texto": "le",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "doy",
+      "inicio": 5.413,
+      "fin": 5.6
+    },
+    {
+      "texto": "tres:",
+      "inicio": 5.696,
+      "fin": 6.32
+    },
+    {
+      "texto": "desde",
+      "inicio": 6.413,
+      "fin": 6.88
+    },
+    {
+      "texto": "el",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "producto",
+      "inicio": 7.04,
+      "fin": 7.68
+    },
+    {
+      "texto": "hasta",
+      "inicio": 7.76,
+      "fin": 8.16
+    },
+    {
+      "texto": "el",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "stock.",
+      "inicio": 8.32,
+      "fin": 8.8
+    },
+    {
+      "texto": "Escribo",
+      "inicio": 9.173,
+      "fin": 10.16
+    },
+    {
+      "texto": "la",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 10.32,
+      "fin": 10.8
+    },
+    {
+      "texto": "una",
+      "inicio": 10.92,
+      "fin": 11.28
+    },
+    {
+      "texto": "sola",
+      "inicio": 11.328,
+      "fin": 11.52
+    },
+    {
+      "texto": "vez,",
+      "inicio": 11.6,
+      "fin": 12.0
+    },
+    {
+      "texto": "y",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "resultado",
+      "inicio": 12.712,
+      "fin": 13.36
+    },
+    {
+      "texto": "se",
+      "inicio": 13.493,
+      "fin": 13.76
+    },
+    {
+      "texto": "desborda",
+      "inicio": 13.82,
+      "fin": 14.32
+    },
+    {
+      "texto": "hacia",
+      "inicio": 14.387,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "derecha:",
+      "inicio": 14.848,
+      "fin": 15.84
+    },
+    {
+      "texto": "monitor,",
+      "inicio": 15.91,
+      "fin": 16.64
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 16.688,
+      "fin": 17.2
+    },
+    {
+      "texto": "diez,",
+      "inicio": 17.28,
+      "fin": 17.84
+    },
+    {
+      "texto": "y",
+      "inicio": 18.0,
+      "fin": 18.16
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 18.213,
+      "fin": 18.8
+    },
+    {
+      "texto": "unidades.",
+      "inicio": 18.871,
+      "fin": 19.52
+    },
+    {
+      "texto": "Una",
+      "inicio": 19.74,
+      "fin": 20.4
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 20.44,
+      "fin": 21.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 21.216,
+      "fin": 21.6
+    },
+    {
+      "texto": "datos.",
+      "inicio": 21.68,
+      "fin": 22.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.453,
+      "fin": 23.04
+    },
+    {
+      "texto": "te",
+      "inicio": 23.067,
+      "fin": 23.12
+    },
+    {
+      "texto": "aparece",
+      "inicio": 23.173,
+      "fin": 23.52
+    },
+    {
+      "texto": "el",
+      "inicio": 23.547,
+      "fin": 23.6
+    },
+    {
+      "texto": "error",
+      "inicio": 23.653,
+      "fin": 23.92
+    },
+    {
+      "texto": "de",
+      "inicio": 23.947,
+      "fin": 24.0
+    },
+    {
+      "texto": "desbordamiento,",
+      "inicio": 24.06,
+      "fin": 25.36
+    },
+    {
+      "texto": "es",
+      "inicio": 25.413,
+      "fin": 25.52
+    },
+    {
+      "texto": "porque",
+      "inicio": 25.566,
+      "fin": 25.84
+    },
+    {
+      "texto": "hay",
+      "inicio": 25.88,
+      "fin": 26.0
+    },
+    {
+      "texto": "algo",
+      "inicio": 26.048,
+      "fin": 26.24
+    },
+    {
+      "texto": "escrito",
+      "inicio": 26.28,
+      "fin": 26.64
+    },
+    {
+      "texto": "en",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "las",
+      "inicio": 26.74,
+      "fin": 26.8
+    },
+    {
+      "texto": "celdas",
+      "inicio": 26.88,
+      "fin": 27.2
+    },
+    {
+      "texto": "de",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "al",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "lado:",
+      "inicio": 27.44,
+      "fin": 28.48
+    },
+    {
+      "texto": "bórralo.",
+      "inicio": 28.52,
+      "fin": 28.96
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+ "titulo": "Cómo impedir que alguien escriba información incorrecta en Excel (y cómo se la saltan)",
+ "titulos_alternativos": [
+  "Copiar y pegar se salta tu validación de datos",
+  "Validación de datos en Excel: 5 pruebas reales"
+ ],
+ "intro": "Probé la validación de datos de cinco formas: escribiendo, copiando y pegando, pegando solo valores, en una hoja protegida y con datos que ya estaban. Solo detuvo el dato malo cuando se escribió con el teclado. Al pegar con Ctrl+V, el dato entró y la regla desapareció. Te muestro el caso de Samsung Securities (2018), cómo encontrar en dos clics los datos inválidos y tres formas de controlar mejor lo que se escribe.",
+ "aprenderas": [
+  "Lo que la validación sí detiene",
+  "Por qué pegar se salta la validación",
+  "Rodear con un círculo datos no válidos",
+  "Listas que salen de una Tabla",
+  "Una columna de control",
+  "Formularios para capturar datos"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto: el caso",
+  "04": "Por qué importa",
+  "05": "El escenario",
+  "06": "Las reglas del experimento",
+  "07": "Prueba 1: escribir",
+  "08": "Prueba 2: copiar y pegar",
+  "09": "Prueba 3: pegar solo valores",
+  "10": "Prueba 4: la hoja protegida",
+  "11": "Prueba 5: lo que ya estaba",
+  "12": "El truco: rodear con un círculo",
+  "13": "Resultado",
+  "14": "Solución 1: listas que crecen",
+  "15": "Solución 2: una columna de control",
+  "16": "Solución 3: otra forma de capturar",
+  "17": "La revisión semanal",
+  "18": "El aporte de Edwin",
+  "19": "Veredicto",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Bloomberg (12 abr 2018) y Korea Times: error de Samsung Securities con 2.800 millones de acciones",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#ValidacionDeDatos",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "validacion de datos excel",
+  "lista desplegable excel",
+  "rodear con un circulo datos no validos",
+  "evitar errores en excel",
+  "samsung fat finger",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-05-11 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Copiar y pegar se salta tu validación de datos #shorts",
+   "descripcion": "El dato entra y la regla desaparece. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "validacion de datos excel",
+    "lista desplegable excel",
+    "rodear con un circulo datos no validos",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-12 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Encuentra los datos mal escritos en dos clics #shorts",
+   "descripcion": "Rodear con un círculo datos no válidos. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "validacion de datos excel",
+    "lista desplegable excel",
+    "rodear con un circulo datos no validos",
+    "excel sin filtros"
+   ],
+   "programar": "2027-05-15 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

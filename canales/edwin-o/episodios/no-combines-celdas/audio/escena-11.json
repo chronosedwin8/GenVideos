@@ -1,0 +1,335 @@
+{
+  "num": "11",
+  "titulo": "Prueba extra: la tabla dinámica",
+  "texto": "Hice una prueba extra, porque muchos piensan que una tabla dinámica lo arregla todo. Con los mismos datos combinados, la tabla dinámica mostró Norte, trescientos. Sur, quinientos. Y una tercera zona llamada en blanco, con mil ciento cincuenta. El total general sí da mil novecientos cincuenta, así que el informe parece cuadrar. Pero cuatro de las seis ventas quedaron en una zona que no existe.",
+  "texto_tts": "Hice una prueba extra, porque muchos piensan que una tabla dinámica lo arregla todo. Con los mismos datos combinados, la tabla dinámica mostró Norte, trescientos. Sur, quinientos. Y una tercera zona llamada en blanco, con mil ciento cincuenta. El total general sí da mil novecientos cincuenta, así que el informe parece cuadrar. Pero cuatro de las seis ventas quedaron en una zona que no existe.",
+  "modelo": "eleven_v3",
+  "duracion": 28.4,
+  "palabras": [
+    {
+      "texto": "Hice",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "una",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "prueba",
+      "inicio": 0.457,
+      "fin": 0.8
+    },
+    {
+      "texto": "extra,",
+      "inicio": 0.893,
+      "fin": 2.08
+    },
+    {
+      "texto": "porque",
+      "inicio": 2.114,
+      "fin": 2.32
+    },
+    {
+      "texto": "muchos",
+      "inicio": 2.366,
+      "fin": 2.64
+    },
+    {
+      "texto": "piensan",
+      "inicio": 2.693,
+      "fin": 3.04
+    },
+    {
+      "texto": "que",
+      "inicio": 3.06,
+      "fin": 3.12
+    },
+    {
+      "texto": "una",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "tabla",
+      "inicio": 3.347,
+      "fin": 3.68
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 3.72,
+      "fin": 4.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "arregla",
+      "inicio": 4.347,
+      "fin": 4.64
+    },
+    {
+      "texto": "todo.",
+      "inicio": 4.704,
+      "fin": 5.12
+    },
+    {
+      "texto": "Con",
+      "inicio": 5.32,
+      "fin": 5.92
+    },
+    {
+      "texto": "los",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "mismos",
+      "inicio": 6.128,
+      "fin": 6.4
+    },
+    {
+      "texto": "datos",
+      "inicio": 6.467,
+      "fin": 6.8
+    },
+    {
+      "texto": "combinados,",
+      "inicio": 6.857,
+      "fin": 7.6
+    },
+    {
+      "texto": "la",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "tabla",
+      "inicio": 7.733,
+      "fin": 8.0
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 8.04,
+      "fin": 8.48
+    },
+    {
+      "texto": "mostró",
+      "inicio": 8.547,
+      "fin": 9.2
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 9.32,
+      "fin": 10.16
+    },
+    {
+      "texto": "trescientos.",
+      "inicio": 10.208,
+      "fin": 11.04
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 11.26,
+      "fin": 12.08
+    },
+    {
+      "texto": "quinientos.",
+      "inicio": 12.213,
+      "fin": 13.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.48,
+      "fin": 13.68
+    },
+    {
+      "texto": "una",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "tercera",
+      "inicio": 13.9,
+      "fin": 14.24
+    },
+    {
+      "texto": "zona",
+      "inicio": 14.304,
+      "fin": 14.56
+    },
+    {
+      "texto": "llamada",
+      "inicio": 14.608,
+      "fin": 14.88
+    },
+    {
+      "texto": "en",
+      "inicio": 14.933,
+      "fin": 15.04
+    },
+    {
+      "texto": "blanco,",
+      "inicio": 15.12,
+      "fin": 15.76
+    },
+    {
+      "texto": "con",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.98,
+      "fin": 16.16
+    },
+    {
+      "texto": "ciento",
+      "inicio": 16.24,
+      "fin": 16.56
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 16.64,
+      "fin": 17.28
+    },
+    {
+      "texto": "El",
+      "inicio": 17.547,
+      "fin": 18.08
+    },
+    {
+      "texto": "total",
+      "inicio": 18.133,
+      "fin": 18.4
+    },
+    {
+      "texto": "general",
+      "inicio": 18.46,
+      "fin": 18.88
+    },
+    {
+      "texto": "sí",
+      "inicio": 19.067,
+      "fin": 19.44
+    },
+    {
+      "texto": "da",
+      "inicio": 19.52,
+      "fin": 19.68
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.78,
+      "fin": 20.08
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 20.133,
+      "fin": 20.72
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 20.76,
+      "fin": 21.44
+    },
+    {
+      "texto": "así",
+      "inicio": 21.5,
+      "fin": 21.68
+    },
+    {
+      "texto": "que",
+      "inicio": 21.7,
+      "fin": 21.76
+    },
+    {
+      "texto": "el",
+      "inicio": 21.787,
+      "fin": 21.84
+    },
+    {
+      "texto": "informe",
+      "inicio": 21.909,
+      "fin": 22.4
+    },
+    {
+      "texto": "parece",
+      "inicio": 22.469,
+      "fin": 22.88
+    },
+    {
+      "texto": "cuadrar.",
+      "inicio": 22.933,
+      "fin": 23.52
+    },
+    {
+      "texto": "Pero",
+      "inicio": 23.696,
+      "fin": 24.4
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 24.469,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 24.933,
+      "fin": 25.04
+    },
+    {
+      "texto": "las",
+      "inicio": 25.08,
+      "fin": 25.2
+    },
+    {
+      "texto": "seis",
+      "inicio": 25.264,
+      "fin": 25.52
+    },
+    {
+      "texto": "ventas",
+      "inicio": 25.6,
+      "fin": 26.08
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 26.144,
+      "fin": 26.72
+    },
+    {
+      "texto": "en",
+      "inicio": 26.773,
+      "fin": 26.88
+    },
+    {
+      "texto": "una",
+      "inicio": 26.92,
+      "fin": 27.04
+    },
+    {
+      "texto": "zona",
+      "inicio": 27.12,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "no",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "existe.",
+      "inicio": 27.771,
+      "fin": 28.4
+    }
+  ]
+}

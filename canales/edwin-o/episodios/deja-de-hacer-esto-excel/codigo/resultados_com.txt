@@ -1,0 +1,15 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+Relleno rápido (ejemplo «Ana María» de «Ana María Ruiz») → ['Ana María', 'Luis', 'Marta Lucía', 'Pedro', 'Sofía Torres']
+Relleno rápido usuario del correo → ['ana.ruiz', 'luis.pena', 'marta', 'pedro.gomez', 'sofia']
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+    h.Range('B2').Value='Ana María'; h.Range('B6').Value='Sofía'; h.Range('B2:B7').FlashFill()
+                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<COMObject Range>", line 2, in FlashFill
+pywintypes.com_error: (-2147352567, 'Ocurrió una excepción.', (0, None, None, None, 0, -2146827284), None)
+Ejemplos Ana María + Luis: ['Ana María', 'Luis', 'Marta Lucía', 'Pedro', 'Sofía Torres', 'Juan Carlos Pérez']
+TEXTOANTES(A6;" "): Sofía · TEXTODESPUES(A6;" ";-1): Vega
+DIVIDIRTEXTO(A7;" "): ['Juan', 'Carlos', 'Pérez', 'Mora']
+Cambio A3 a Luis Alberto Peña → relleno rápido B3 sigue: Luis · una fórmula se actualizaría
+Unir y poner mayúscula inicial: ['Ana Ruiz', 'Luis Peña', 'Marta Díaz', 'Pedro Gómez']
+Número del código: [('P-205', '205', 'float'), ('P-1018', '1018', 'float'), ('PX-33', '33', 'float'), ('P-7', '7', 'float')]

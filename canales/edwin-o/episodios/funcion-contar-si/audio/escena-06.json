@@ -1,0 +1,390 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: cuántos aprobaron",
+  "texto": "Primer ejemplo. Tengo un curso de diez estudiantes con su nota y su estado. Escribo: igual, contar punto si, abro paréntesis, D tres dos puntos D doce, punto y coma, y entre comillas: aprobado. Enter. Seis estudiantes aprobaron. Y un detalle: contar si no distingue mayúsculas de minúsculas, así que aprobado con minúscula también cuenta. Si mañana un estudiante recupera y su estado cambia a aprobado, el conteo sube a siete sin que toques la fórmula.",
+  "texto_tts": "Primer ejemplo. Tengo un curso de diez estudiantes con su nota y su estado. Escribo: igual, contar punto si, abro paréntesis, D tres dos puntos D doce, punto y coma, y entre comillas: aprobado. Enter. Seis estudiantes aprobaron. Y un detalle: contar si no distingue mayúsculas de minúsculas, así que aprobado con minúscula también cuenta. Si mañana un estudiante recupera y su estado cambia a aprobado, el conteo sube a siete sin que toques la fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 37.2,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.2,
+      "fin": 1.76
+    },
+    {
+      "texto": "un",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "curso",
+      "inicio": 2.04,
+      "fin": 2.64
+    },
+    {
+      "texto": "de",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "diez",
+      "inicio": 2.94,
+      "fin": 3.2
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 3.267,
+      "fin": 4.0
+    },
+    {
+      "texto": "con",
+      "inicio": 4.06,
+      "fin": 4.24
+    },
+    {
+      "texto": "su",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "nota",
+      "inicio": 4.48,
+      "fin": 4.8
+    },
+    {
+      "texto": "y",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "su",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "estado.",
+      "inicio": 5.189,
+      "fin": 5.76
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 5.84,
+      "fin": 6.4
+    },
+    {
+      "texto": "igual,",
+      "inicio": 6.56,
+      "fin": 7.44
+    },
+    {
+      "texto": "contar",
+      "inicio": 7.531,
+      "fin": 8.08
+    },
+    {
+      "texto": "punto",
+      "inicio": 8.16,
+      "fin": 8.56
+    },
+    {
+      "texto": "si,",
+      "inicio": 8.667,
+      "fin": 8.96
+    },
+    {
+      "texto": "abro",
+      "inicio": 9.067,
+      "fin": 9.36
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 9.4,
+      "fin": 10.64
+    },
+    {
+      "texto": "D",
+      "inicio": 10.8,
+      "fin": 10.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.008,
+      "fin": 11.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.28,
+      "fin": 11.52
+    },
+    {
+      "texto": "puntos",
+      "inicio": 11.6,
+      "fin": 12.08
+    },
+    {
+      "texto": "D",
+      "inicio": 12.16,
+      "fin": 12.24
+    },
+    {
+      "texto": "doce,",
+      "inicio": 12.293,
+      "fin": 12.72
+    },
+    {
+      "texto": "punto",
+      "inicio": 12.8,
+      "fin": 13.2
+    },
+    {
+      "texto": "y",
+      "inicio": 13.28,
+      "fin": 13.36
+    },
+    {
+      "texto": "coma,",
+      "inicio": 13.424,
+      "fin": 14.16
+    },
+    {
+      "texto": "y",
+      "inicio": 14.24,
+      "fin": 14.32
+    },
+    {
+      "texto": "entre",
+      "inicio": 14.347,
+      "fin": 14.48
+    },
+    {
+      "texto": "comillas:",
+      "inicio": 14.52,
+      "fin": 15.28
+    },
+    {
+      "texto": "aprobado.",
+      "inicio": 15.48,
+      "fin": 16.32
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 16.48,
+      "fin": 17.36
+    },
+    {
+      "texto": "Seis",
+      "inicio": 17.68,
+      "fin": 18.4
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 18.46,
+      "fin": 19.12
+    },
+    {
+      "texto": "aprobaron.",
+      "inicio": 19.168,
+      "fin": 20.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 20.36,
+      "fin": 20.56
+    },
+    {
+      "texto": "un",
+      "inicio": 20.587,
+      "fin": 20.64
+    },
+    {
+      "texto": "detalle:",
+      "inicio": 20.71,
+      "fin": 21.36
+    },
+    {
+      "texto": "contar",
+      "inicio": 21.486,
+      "fin": 22.24
+    },
+    {
+      "texto": "si",
+      "inicio": 22.4,
+      "fin": 22.72
+    },
+    {
+      "texto": "no",
+      "inicio": 22.827,
+      "fin": 23.04
+    },
+    {
+      "texto": "distingue",
+      "inicio": 23.104,
+      "fin": 23.6
+    },
+    {
+      "texto": "mayúsculas",
+      "inicio": 23.66,
+      "fin": 24.16
+    },
+    {
+      "texto": "de",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "minúsculas,",
+      "inicio": 24.36,
+      "fin": 25.04
+    },
+    {
+      "texto": "así",
+      "inicio": 25.12,
+      "fin": 25.36
+    },
+    {
+      "texto": "que",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "aprobado",
+      "inicio": 25.72,
+      "fin": 26.32
+    },
+    {
+      "texto": "con",
+      "inicio": 26.36,
+      "fin": 26.48
+    },
+    {
+      "texto": "minúscula",
+      "inicio": 26.54,
+      "fin": 27.28
+    },
+    {
+      "texto": "también",
+      "inicio": 27.36,
+      "fin": 27.92
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 28.0,
+      "fin": 28.56
+    },
+    {
+      "texto": "Si",
+      "inicio": 28.853,
+      "fin": 29.44
+    },
+    {
+      "texto": "mañana",
+      "inicio": 29.497,
+      "fin": 29.84
+    },
+    {
+      "texto": "un",
+      "inicio": 29.867,
+      "fin": 29.92
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 29.96,
+      "fin": 30.48
+    },
+    {
+      "texto": "recupera",
+      "inicio": 30.54,
+      "fin": 31.28
+    },
+    {
+      "texto": "y",
+      "inicio": 31.4,
+      "fin": 31.52
+    },
+    {
+      "texto": "su",
+      "inicio": 31.573,
+      "fin": 31.68
+    },
+    {
+      "texto": "estado",
+      "inicio": 31.737,
+      "fin": 32.08
+    },
+    {
+      "texto": "cambia",
+      "inicio": 32.144,
+      "fin": 32.56
+    },
+    {
+      "texto": "a",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "aprobado,",
+      "inicio": 32.88,
+      "fin": 34.08
+    },
+    {
+      "texto": "el",
+      "inicio": 34.107,
+      "fin": 34.16
+    },
+    {
+      "texto": "conteo",
+      "inicio": 34.24,
+      "fin": 34.72
+    },
+    {
+      "texto": "sube",
+      "inicio": 34.78,
+      "fin": 35.04
+    },
+    {
+      "texto": "a",
+      "inicio": 35.08,
+      "fin": 35.12
+    },
+    {
+      "texto": "siete",
+      "inicio": 35.2,
+      "fin": 35.6
+    },
+    {
+      "texto": "sin",
+      "inicio": 35.7,
+      "fin": 36.0
+    },
+    {
+      "texto": "que",
+      "inicio": 36.04,
+      "fin": 36.16
+    },
+    {
+      "texto": "toques",
+      "inicio": 36.213,
+      "fin": 36.48
+    },
+    {
+      "texto": "la",
+      "inicio": 36.507,
+      "fin": 36.56
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 36.64,
+      "fin": 37.2
+    }
+  ]
+}

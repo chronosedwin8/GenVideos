@@ -1,0 +1,305 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: buscar hacia la izquierda",
+  "texto": "Tercer ejemplo, el que buscar uve nunca pudo hacer. Ahora tengo el nombre del producto, teclado, y quiero su código. Pero el código está a la izquierda del nombre. Con buscar equis no importa: busco el teclado en la columna de productos, y devuelvo la columna de códigos. Resultado: P ciento cuatro. Las columnas pueden estar en cualquier orden.",
+  "texto_tts": "Tercer ejemplo, el que buscar uve nunca pudo hacer. Ahora tengo el nombre del producto, teclado, y quiero su código. Pero el código está a la izquierda del nombre. Con buscar equis no importa: busco el teclado en la columna de productos, y devuelvo la columna de códigos. Resultado: P ciento cuatro. Las columnas pueden estar en cualquier orden.",
+  "modelo": "eleven_v3",
+  "duracion": 29.76,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.39,
+      "fin": 1.6
+    },
+    {
+      "texto": "el",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "que",
+      "inicio": 1.82,
+      "fin": 2.0
+    },
+    {
+      "texto": "buscar",
+      "inicio": 2.08,
+      "fin": 2.56
+    },
+    {
+      "texto": "uve",
+      "inicio": 2.68,
+      "fin": 3.2
+    },
+    {
+      "texto": "nunca",
+      "inicio": 3.333,
+      "fin": 4.0
+    },
+    {
+      "texto": "pudo",
+      "inicio": 4.096,
+      "fin": 4.48
+    },
+    {
+      "texto": "hacer.",
+      "inicio": 4.547,
+      "fin": 4.96
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 5.147,
+      "fin": 5.68
+    },
+    {
+      "texto": "tengo",
+      "inicio": 5.733,
+      "fin": 6.0
+    },
+    {
+      "texto": "el",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "nombre",
+      "inicio": 6.126,
+      "fin": 6.4
+    },
+    {
+      "texto": "del",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "producto,",
+      "inicio": 6.622,
+      "fin": 7.52
+    },
+    {
+      "texto": "teclado,",
+      "inicio": 7.573,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.52,
+      "fin": 8.88
+    },
+    {
+      "texto": "quiero",
+      "inicio": 8.926,
+      "fin": 9.2
+    },
+    {
+      "texto": "su",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "código.",
+      "inicio": 9.451,
+      "fin": 10.001
+    },
+    {
+      "texto": "Pero",
+      "inicio": 10.224,
+      "fin": 11.12
+    },
+    {
+      "texto": "el",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "código",
+      "inicio": 11.291,
+      "fin": 11.84
+    },
+    {
+      "texto": "está",
+      "inicio": 11.952,
+      "fin": 12.4
+    },
+    {
+      "texto": "a",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "la",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 12.827,
+      "fin": 13.44
+    },
+    {
+      "texto": "del",
+      "inicio": 13.52,
+      "fin": 13.76
+    },
+    {
+      "texto": "nombre.",
+      "inicio": 13.84,
+      "fin": 14.4
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.68,
+      "fin": 15.52
+    },
+    {
+      "texto": "buscar",
+      "inicio": 15.577,
+      "fin": 15.92
+    },
+    {
+      "texto": "equis",
+      "inicio": 15.98,
+      "fin": 16.4
+    },
+    {
+      "texto": "no",
+      "inicio": 16.453,
+      "fin": 16.56
+    },
+    {
+      "texto": "importa:",
+      "inicio": 16.64,
+      "fin": 17.6
+    },
+    {
+      "texto": "busco",
+      "inicio": 17.64,
+      "fin": 17.92
+    },
+    {
+      "texto": "el",
+      "inicio": 17.947,
+      "fin": 18.0
+    },
+    {
+      "texto": "teclado",
+      "inicio": 18.053,
+      "fin": 18.56
+    },
+    {
+      "texto": "en",
+      "inicio": 18.667,
+      "fin": 18.88
+    },
+    {
+      "texto": "la",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "columna",
+      "inicio": 19.02,
+      "fin": 19.44
+    },
+    {
+      "texto": "de",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "productos,",
+      "inicio": 19.592,
+      "fin": 20.4
+    },
+    {
+      "texto": "y",
+      "inicio": 20.68,
+      "fin": 20.96
+    },
+    {
+      "texto": "devuelvo",
+      "inicio": 21.02,
+      "fin": 21.44
+    },
+    {
+      "texto": "la",
+      "inicio": 21.493,
+      "fin": 21.6
+    },
+    {
+      "texto": "columna",
+      "inicio": 21.66,
+      "fin": 22.08
+    },
+    {
+      "texto": "de",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "códigos.",
+      "inicio": 22.24,
+      "fin": 22.88
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 22.971,
+      "fin": 23.92
+    },
+    {
+      "texto": "P",
+      "inicio": 24.28,
+      "fin": 24.64
+    },
+    {
+      "texto": "ciento",
+      "inicio": 24.8,
+      "fin": 25.2
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 25.257,
+      "fin": 25.68
+    },
+    {
+      "texto": "Las",
+      "inicio": 25.96,
+      "fin": 26.8
+    },
+    {
+      "texto": "columnas",
+      "inicio": 26.846,
+      "fin": 27.28
+    },
+    {
+      "texto": "pueden",
+      "inicio": 27.326,
+      "fin": 27.6
+    },
+    {
+      "texto": "estar",
+      "inicio": 27.667,
+      "fin": 28.0
+    },
+    {
+      "texto": "en",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 28.312,
+      "fin": 28.96
+    },
+    {
+      "texto": "orden.",
+      "inicio": 29.08,
+      "fin": 29.76
+    }
+  ]
+}

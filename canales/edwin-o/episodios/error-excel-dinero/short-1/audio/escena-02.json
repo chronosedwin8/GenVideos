@@ -1,0 +1,335 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Mil novecientos noventa y cuatro. Un contador del fondo Magellan, de Fidelity, registró una pérdida de mil trescientos millones sin el signo menos. La pérdida se volvió ganancia, y la estimación del dividendo quedó mal por dos mil seiscientos millones. El fondo no pagó el dividendo que había estimado. Por eso, en archivos de dinero, define reglas de signo y haz que otra persona revise.",
+  "texto_tts": "Mil novecientos noventa y cuatro. Un contador del fondo Magellan, de Fidelity, registró una pérdida de mil trescientos millones sin el signo menos. La pérdida se volvió ganancia, y la estimación del dividendo quedó mal por dos mil seiscientos millones. El fondo no pagó el dividendo que había estimado. Por eso, en archivos de dinero, define reglas de signo y haz que otra persona revise.",
+  "modelo": "eleven_v3",
+  "duracion": 29.2,
+  "palabras": [
+    {
+      "texto": "Mil",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 0.213,
+      "fin": 0.8
+    },
+    {
+      "texto": "noventa",
+      "inicio": 0.853,
+      "fin": 1.12
+    },
+    {
+      "texto": "y",
+      "inicio": 1.2,
+      "fin": 1.28
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 1.326,
+      "fin": 1.76
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.053,
+      "fin": 2.64
+    },
+    {
+      "texto": "contador",
+      "inicio": 2.693,
+      "fin": 3.12
+    },
+    {
+      "texto": "del",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "fondo",
+      "inicio": 3.347,
+      "fin": 3.68
+    },
+    {
+      "texto": "Magellan,",
+      "inicio": 3.78,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "Fidelity,",
+      "inicio": 4.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "registró",
+      "inicio": 5.97,
+      "fin": 6.4
+    },
+    {
+      "texto": "una",
+      "inicio": 6.42,
+      "fin": 6.48
+    },
+    {
+      "texto": "pérdida",
+      "inicio": 6.533,
+      "fin": 6.88
+    },
+    {
+      "texto": "de",
+      "inicio": 6.933,
+      "fin": 7.04
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.1,
+      "fin": 7.28
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 7.36,
+      "fin": 8.08
+    },
+    {
+      "texto": "millones",
+      "inicio": 8.178,
+      "fin": 8.96
+    },
+    {
+      "texto": "sin",
+      "inicio": 9.08,
+      "fin": 9.44
+    },
+    {
+      "texto": "el",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "signo",
+      "inicio": 9.648,
+      "fin": 9.92
+    },
+    {
+      "texto": "menos.",
+      "inicio": 10.0,
+      "fin": 10.48
+    },
+    {
+      "texto": "La",
+      "inicio": 10.88,
+      "fin": 11.68
+    },
+    {
+      "texto": "pérdida",
+      "inicio": 11.733,
+      "fin": 12.16
+    },
+    {
+      "texto": "se",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "volvió",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "ganancia,",
+      "inicio": 12.62,
+      "fin": 13.28
+    },
+    {
+      "texto": "y",
+      "inicio": 13.6,
+      "fin": 13.92
+    },
+    {
+      "texto": "la",
+      "inicio": 13.947,
+      "fin": 14.0
+    },
+    {
+      "texto": "estimación",
+      "inicio": 14.053,
+      "fin": 14.56
+    },
+    {
+      "texto": "del",
+      "inicio": 14.6,
+      "fin": 14.72
+    },
+    {
+      "texto": "dividendo",
+      "inicio": 14.773,
+      "fin": 15.36
+    },
+    {
+      "texto": "quedó",
+      "inicio": 15.408,
+      "fin": 15.68
+    },
+    {
+      "texto": "mal",
+      "inicio": 15.78,
+      "fin": 16.08
+    },
+    {
+      "texto": "por",
+      "inicio": 16.18,
+      "fin": 16.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.54,
+      "fin": 16.72
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.78,
+      "fin": 16.96
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 17.04,
+      "fin": 17.76
+    },
+    {
+      "texto": "millones.",
+      "inicio": 17.831,
+      "fin": 18.48
+    },
+    {
+      "texto": "El",
+      "inicio": 18.773,
+      "fin": 19.36
+    },
+    {
+      "texto": "fondo",
+      "inicio": 19.427,
+      "fin": 19.76
+    },
+    {
+      "texto": "no",
+      "inicio": 19.813,
+      "fin": 19.92
+    },
+    {
+      "texto": "pagó",
+      "inicio": 19.98,
+      "fin": 20.24
+    },
+    {
+      "texto": "el",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "dividendo",
+      "inicio": 20.373,
+      "fin": 20.96
+    },
+    {
+      "texto": "que",
+      "inicio": 20.98,
+      "fin": 21.04
+    },
+    {
+      "texto": "había",
+      "inicio": 21.08,
+      "fin": 21.28
+    },
+    {
+      "texto": "estimado.",
+      "inicio": 21.333,
+      "fin": 21.92
+    },
+    {
+      "texto": "Por",
+      "inicio": 22.06,
+      "fin": 22.48
+    },
+    {
+      "texto": "eso,",
+      "inicio": 22.54,
+      "fin": 22.76
+    },
+    {
+      "texto": "en",
+      "inicio": 22.773,
+      "fin": 22.8
+    },
+    {
+      "texto": "archivos",
+      "inicio": 22.862,
+      "fin": 23.36
+    },
+    {
+      "texto": "de",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "dinero,",
+      "inicio": 23.497,
+      "fin": 24.32
+    },
+    {
+      "texto": "define",
+      "inicio": 24.389,
+      "fin": 24.8
+    },
+    {
+      "texto": "reglas",
+      "inicio": 24.88,
+      "fin": 25.28
+    },
+    {
+      "texto": "de",
+      "inicio": 25.307,
+      "fin": 25.36
+    },
+    {
+      "texto": "signo",
+      "inicio": 25.456,
+      "fin": 26.08
+    },
+    {
+      "texto": "y",
+      "inicio": 26.32,
+      "fin": 26.56
+    },
+    {
+      "texto": "haz",
+      "inicio": 26.64,
+      "fin": 26.88
+    },
+    {
+      "texto": "que",
+      "inicio": 26.98,
+      "fin": 27.28
+    },
+    {
+      "texto": "otra",
+      "inicio": 27.344,
+      "fin": 27.6
+    },
+    {
+      "texto": "persona",
+      "inicio": 27.68,
+      "fin": 28.24
+    },
+    {
+      "texto": "revise.",
+      "inicio": 28.377,
+      "fin": 29.2
+    }
+  ]
+}

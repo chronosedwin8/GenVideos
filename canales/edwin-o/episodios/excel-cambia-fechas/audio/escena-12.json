@@ -1,0 +1,312 @@
+{
+  "num": "12",
+  "titulo": "El caso del archivo CSV",
+  "texto": "Ahora la prueba más común en una empresa. Un compañero te escribe: Te mando el archivo de pedidos que exporté del sistema. Ábrelo y saca los pedidos por mes. El sistema está configurado en inglés, así que escribe las fechas como mes, día y año. Y tu Excel, en español, las lee como día, mes y año.",
+  "texto_tts": "Ahora la prueba más común en una empresa. Un compañero te escribe: {jefe}Te mando el archivo de pedidos que exporté del sistema. Ábrelo y saca los pedidos por mes.{/jefe} El sistema está configurado en inglés, así que escribe las fechas como mes, día y año. Y tu Excel, en español, las lee como día, mes y año.",
+  "modelo": "eleven_v3",
+  "duracion": 20.34,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "la",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "prueba",
+      "inicio": 0.286,
+      "fin": 0.56
+    },
+    {
+      "texto": "más",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "común",
+      "inicio": 0.78,
+      "fin": 1.12
+    },
+    {
+      "texto": "en",
+      "inicio": 1.2,
+      "fin": 1.36
+    },
+    {
+      "texto": "una",
+      "inicio": 1.4,
+      "fin": 1.52
+    },
+    {
+      "texto": "empresa.",
+      "inicio": 1.58,
+      "fin": 2.16
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.347,
+      "fin": 2.72
+    },
+    {
+      "texto": "compañero",
+      "inicio": 2.777,
+      "fin": 3.36
+    },
+    {
+      "texto": "te",
+      "inicio": 3.467,
+      "fin": 3.68
+    },
+    {
+      "texto": "escribe:",
+      "inicio": 3.76,
+      "fin": 4.4
+    },
+    {
+      "texto": "Te",
+      "inicio": 4.65,
+      "fin": 4.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mando",
+      "inicio": 4.77,
+      "fin": 4.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 5.037,
+      "fin": 5.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "archivo",
+      "inicio": 5.195,
+      "fin": 5.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.397,
+      "fin": 5.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 5.49,
+      "fin": 5.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 5.97,
+      "fin": 6.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "exporté",
+      "inicio": 6.147,
+      "fin": 6.491,
+      "voz": "jefe"
+    },
+    {
+      "texto": "del",
+      "inicio": 6.53,
+      "fin": 6.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "sistema.",
+      "inicio": 6.71,
+      "fin": 7.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Ábrelo",
+      "inicio": 7.69,
+      "fin": 8.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 8.21,
+      "fin": 8.33,
+      "voz": "jefe"
+    },
+    {
+      "texto": "saca",
+      "inicio": 8.37,
+      "fin": 8.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "los",
+      "inicio": 8.61,
+      "fin": 8.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 8.77,
+      "fin": 9.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 9.15,
+      "fin": 9.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mes.",
+      "inicio": 9.31,
+      "fin": 9.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "El",
+      "inicio": 10.02,
+      "fin": 10.1
+    },
+    {
+      "texto": "sistema",
+      "inicio": 10.15,
+      "fin": 10.5
+    },
+    {
+      "texto": "está",
+      "inicio": 10.548,
+      "fin": 10.74
+    },
+    {
+      "texto": "configurado",
+      "inicio": 10.793,
+      "fin": 11.38
+    },
+    {
+      "texto": "en",
+      "inicio": 11.407,
+      "fin": 11.46
+    },
+    {
+      "texto": "inglés,",
+      "inicio": 11.524,
+      "fin": 12.18
+    },
+    {
+      "texto": "así",
+      "inicio": 12.24,
+      "fin": 12.42
+    },
+    {
+      "texto": "que",
+      "inicio": 12.44,
+      "fin": 12.5
+    },
+    {
+      "texto": "escribe",
+      "inicio": 12.553,
+      "fin": 12.9
+    },
+    {
+      "texto": "las",
+      "inicio": 12.92,
+      "fin": 12.98
+    },
+    {
+      "texto": "fechas",
+      "inicio": 13.06,
+      "fin": 13.46
+    },
+    {
+      "texto": "como",
+      "inicio": 13.508,
+      "fin": 13.7
+    },
+    {
+      "texto": "mes,",
+      "inicio": 13.8,
+      "fin": 14.34
+    },
+    {
+      "texto": "día",
+      "inicio": 14.42,
+      "fin": 14.66
+    },
+    {
+      "texto": "y",
+      "inicio": 14.78,
+      "fin": 14.9
+    },
+    {
+      "texto": "año.",
+      "inicio": 15.0,
+      "fin": 15.38
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.74,
+      "fin": 16.1
+    },
+    {
+      "texto": "tu",
+      "inicio": 16.18,
+      "fin": 16.34
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 16.42,
+      "fin": 17.14
+    },
+    {
+      "texto": "en",
+      "inicio": 17.193,
+      "fin": 17.3
+    },
+    {
+      "texto": "español,",
+      "inicio": 17.37,
+      "fin": 17.94
+    },
+    {
+      "texto": "las",
+      "inicio": 18.0,
+      "fin": 18.18
+    },
+    {
+      "texto": "lee",
+      "inicio": 18.24,
+      "fin": 18.42
+    },
+    {
+      "texto": "como",
+      "inicio": 18.484,
+      "fin": 18.74
+    },
+    {
+      "texto": "día,",
+      "inicio": 18.84,
+      "fin": 19.3
+    },
+    {
+      "texto": "mes",
+      "inicio": 19.4,
+      "fin": 19.7
+    },
+    {
+      "texto": "y",
+      "inicio": 19.82,
+      "fin": 19.94
+    },
+    {
+      "texto": "año.",
+      "inicio": 20.04,
+      "fin": 20.34
+    }
+  ]
+}

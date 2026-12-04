@@ -1,0 +1,430 @@
+{
+  "num": "12",
+  "titulo": "La trampa del promedio de promedios",
+  "texto": "Y ahora, la trampa que te prometí: el promedio de promedios. El grupo A tiene dos estudiantes, con promedio de noventa. El grupo B tiene ocho estudiantes, con promedio de setenta. Si sacas el promedio de los dos promedios, te da ochenta. Pero es falso, porque el grupo B tiene muchos más estudiantes. El promedio real del curso es setenta y cuatro. Se calcula con suma producto de estudiantes por promedio, dividido entre el total de estudiantes. A eso se le llama promedio ponderado.",
+  "texto_tts": "Y ahora, la trampa que te prometí: el promedio de promedios. El grupo A tiene dos estudiantes, con promedio de noventa. El grupo B tiene ocho estudiantes, con promedio de setenta. Si sacas el promedio de los dos promedios, te da ochenta. Pero es falso, porque el grupo B tiene muchos más estudiantes. El promedio real del curso es setenta y cuatro. Se calcula con suma producto de estudiantes por promedio, dividido entre el total de estudiantes. A eso se le llama promedio ponderado.",
+  "modelo": "eleven_v3",
+  "duracion": 42.4,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "ahora,",
+      "inicio": 0.133,
+      "fin": 0.48
+    },
+    {
+      "texto": "la",
+      "inicio": 0.64,
+      "fin": 0.96
+    },
+    {
+      "texto": "trampa",
+      "inicio": 1.013,
+      "fin": 1.44
+    },
+    {
+      "texto": "que",
+      "inicio": 1.46,
+      "fin": 1.52
+    },
+    {
+      "texto": "te",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "prometí:",
+      "inicio": 1.728,
+      "fin": 2.88
+    },
+    {
+      "texto": "el",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "promedio",
+      "inicio": 3.104,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.867,
+      "fin": 4.08
+    },
+    {
+      "texto": "promedios.",
+      "inicio": 4.144,
+      "fin": 5.12
+    },
+    {
+      "texto": "El",
+      "inicio": 5.547,
+      "fin": 6.4
+    },
+    {
+      "texto": "grupo",
+      "inicio": 6.467,
+      "fin": 6.8
+    },
+    {
+      "texto": "A",
+      "inicio": 6.92,
+      "fin": 7.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 7.133,
+      "fin": 7.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.66,
+      "fin": 7.84
+    },
+    {
+      "texto": "estudiantes,",
+      "inicio": 7.913,
+      "fin": 8.88
+    },
+    {
+      "texto": "con",
+      "inicio": 8.98,
+      "fin": 9.28
+    },
+    {
+      "texto": "promedio",
+      "inicio": 9.328,
+      "fin": 9.76
+    },
+    {
+      "texto": "de",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "noventa.",
+      "inicio": 9.893,
+      "fin": 10.48
+    },
+    {
+      "texto": "El",
+      "inicio": 10.907,
+      "fin": 11.76
+    },
+    {
+      "texto": "grupo",
+      "inicio": 11.813,
+      "fin": 12.08
+    },
+    {
+      "texto": "B",
+      "inicio": 12.24,
+      "fin": 12.4
+    },
+    {
+      "texto": "tiene",
+      "inicio": 12.493,
+      "fin": 12.96
+    },
+    {
+      "texto": "ocho",
+      "inicio": 13.08,
+      "fin": 13.36
+    },
+    {
+      "texto": "estudiantes,",
+      "inicio": 13.427,
+      "fin": 14.32
+    },
+    {
+      "texto": "con",
+      "inicio": 14.36,
+      "fin": 14.48
+    },
+    {
+      "texto": "promedio",
+      "inicio": 14.544,
+      "fin": 14.96
+    },
+    {
+      "texto": "de",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 15.12,
+      "fin": 15.84
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.293,
+      "fin": 17.2
+    },
+    {
+      "texto": "sacas",
+      "inicio": 17.26,
+      "fin": 17.6
+    },
+    {
+      "texto": "el",
+      "inicio": 17.653,
+      "fin": 17.76
+    },
+    {
+      "texto": "promedio",
+      "inicio": 17.824,
+      "fin": 18.4
+    },
+    {
+      "texto": "de",
+      "inicio": 18.533,
+      "fin": 18.8
+    },
+    {
+      "texto": "los",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.02,
+      "fin": 19.2
+    },
+    {
+      "texto": "promedios,",
+      "inicio": 19.248,
+      "fin": 20.4
+    },
+    {
+      "texto": "te",
+      "inicio": 20.427,
+      "fin": 20.48
+    },
+    {
+      "texto": "da",
+      "inicio": 20.533,
+      "fin": 20.64
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 20.7,
+      "fin": 21.36
+    },
+    {
+      "texto": "Pero",
+      "inicio": 21.616,
+      "fin": 22.64
+    },
+    {
+      "texto": "es",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "falso,",
+      "inicio": 22.76,
+      "fin": 24.0
+    },
+    {
+      "texto": "porque",
+      "inicio": 24.034,
+      "fin": 24.24
+    },
+    {
+      "texto": "el",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "grupo",
+      "inicio": 24.373,
+      "fin": 24.64
+    },
+    {
+      "texto": "B",
+      "inicio": 24.8,
+      "fin": 24.96
+    },
+    {
+      "texto": "tiene",
+      "inicio": 25.04,
+      "fin": 25.44
+    },
+    {
+      "texto": "muchos",
+      "inicio": 25.497,
+      "fin": 25.84
+    },
+    {
+      "texto": "más",
+      "inicio": 25.9,
+      "fin": 26.08
+    },
+    {
+      "texto": "estudiantes.",
+      "inicio": 26.153,
+      "fin": 27.12
+    },
+    {
+      "texto": "El",
+      "inicio": 27.36,
+      "fin": 27.84
+    },
+    {
+      "texto": "promedio",
+      "inicio": 27.904,
+      "fin": 28.4
+    },
+    {
+      "texto": "real",
+      "inicio": 28.48,
+      "fin": 28.8
+    },
+    {
+      "texto": "del",
+      "inicio": 28.86,
+      "fin": 29.04
+    },
+    {
+      "texto": "curso",
+      "inicio": 29.133,
+      "fin": 29.6
+    },
+    {
+      "texto": "es",
+      "inicio": 29.76,
+      "fin": 30.08
+    },
+    {
+      "texto": "setenta",
+      "inicio": 30.14,
+      "fin": 30.56
+    },
+    {
+      "texto": "y",
+      "inicio": 30.6,
+      "fin": 30.64
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 30.709,
+      "fin": 31.2
+    },
+    {
+      "texto": "Se",
+      "inicio": 31.573,
+      "fin": 32.32
+    },
+    {
+      "texto": "calcula",
+      "inicio": 32.389,
+      "fin": 32.88
+    },
+    {
+      "texto": "con",
+      "inicio": 32.98,
+      "fin": 33.28
+    },
+    {
+      "texto": "suma",
+      "inicio": 33.456,
+      "fin": 34.16
+    },
+    {
+      "texto": "producto",
+      "inicio": 34.222,
+      "fin": 34.72
+    },
+    {
+      "texto": "de",
+      "inicio": 34.747,
+      "fin": 34.8
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 34.86,
+      "fin": 35.52
+    },
+    {
+      "texto": "por",
+      "inicio": 35.56,
+      "fin": 35.68
+    },
+    {
+      "texto": "promedio,",
+      "inicio": 35.76,
+      "fin": 36.48
+    },
+    {
+      "texto": "dividido",
+      "inicio": 36.627,
+      "fin": 37.52
+    },
+    {
+      "texto": "entre",
+      "inicio": 37.56,
+      "fin": 37.76
+    },
+    {
+      "texto": "el",
+      "inicio": 37.787,
+      "fin": 37.84
+    },
+    {
+      "texto": "total",
+      "inicio": 37.907,
+      "fin": 38.24
+    },
+    {
+      "texto": "de",
+      "inicio": 38.267,
+      "fin": 38.32
+    },
+    {
+      "texto": "estudiantes.",
+      "inicio": 38.393,
+      "fin": 39.28
+    },
+    {
+      "texto": "A",
+      "inicio": 39.68,
+      "fin": 40.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 40.14,
+      "fin": 40.32
+    },
+    {
+      "texto": "se",
+      "inicio": 40.347,
+      "fin": 40.4
+    },
+    {
+      "texto": "le",
+      "inicio": 40.453,
+      "fin": 40.56
+    },
+    {
+      "texto": "llama",
+      "inicio": 40.613,
+      "fin": 40.88
+    },
+    {
+      "texto": "promedio",
+      "inicio": 40.992,
+      "fin": 41.68
+    },
+    {
+      "texto": "ponderado.",
+      "inicio": 41.737,
+      "fin": 42.4
+    }
+  ]
+}

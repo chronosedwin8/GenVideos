@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Este resumen se actualiza solo, sin presionar ningún botón.",
+  "texto_tts": "[excited] Este resumen se actualiza solo, sin presionar ningún botón.",
+  "modelo": "eleven_v3",
+  "duracion": 4.8,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.269,
+      "fin": 0.32
+    },
+    {
+      "texto": "resumen",
+      "inicio": 0.38,
+      "fin": 0.8
+    },
+    {
+      "texto": "se",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "actualiza",
+      "inicio": 1.017,
+      "fin": 1.6
+    },
+    {
+      "texto": "solo,",
+      "inicio": 1.696,
+      "fin": 2.16
+    },
+    {
+      "texto": "sin",
+      "inicio": 2.32,
+      "fin": 2.8
+    },
+    {
+      "texto": "presionar",
+      "inicio": 2.864,
+      "fin": 3.52
+    },
+    {
+      "texto": "ningún",
+      "inicio": 3.611,
+      "fin": 4.16
+    },
+    {
+      "texto": "botón.",
+      "inicio": 4.24,
+      "fin": 4.8
+    }
+  ]
+}

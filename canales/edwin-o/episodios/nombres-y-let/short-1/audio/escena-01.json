@@ -1,0 +1,70 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Esta fórmula repite la misma búsqueda tres veces. Mira cómo se arregla.",
+  "texto_tts": "[curious] Esta fórmula repite la misma búsqueda tres veces. Mira cómo se arregla.",
+  "modelo": "eleven_v3",
+  "duracion": 4.56,
+  "palabras": [
+    {
+      "texto": "Esta",
+      "inicio": 0.192,
+      "fin": 0.24
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "texto": "repite",
+      "inicio": 0.9,
+      "fin": 1.44
+    },
+    {
+      "texto": "la",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "misma",
+      "inicio": 1.573,
+      "fin": 1.84
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 1.902,
+      "fin": 2.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.464,
+      "fin": 2.72
+    },
+    {
+      "texto": "veces.",
+      "inicio": 2.8,
+      "fin": 3.28
+    },
+    {
+      "texto": "Mira",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "texto": "cómo",
+      "inicio": 3.792,
+      "fin": 3.92
+    },
+    {
+      "texto": "se",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "arregla.",
+      "inicio": 4.107,
+      "fin": 4.56
+    }
+  ]
+}

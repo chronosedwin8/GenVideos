@@ -1,0 +1,298 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: un informe de ventas por zona. En la zona Norte venden Ana, Luis y Marta. En la zona Sur, Pedro, Sofía y Juan. Para que se vea bonito, alguien combinó las tres celdas de cada zona. Y el jefe pregunta: ¿Cuánto vendió la zona Norte? Y ordénamelo de mayor a menor, por favor.",
+  "texto_tts": "El escenario: un informe de ventas por zona. En la zona Norte venden Ana, Luis y Marta. En la zona Sur, Pedro, Sofía y Juan. Para que se vea bonito, alguien combinó las tres celdas de cada zona. Y el jefe pregunta: {jefe}¿Cuánto vendió la zona Norte? Y ordénamelo de mayor a menor, por favor.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 22.49,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.12,
+      "fin": 1.08
+    },
+    {
+      "texto": "un",
+      "inicio": 1.2,
+      "fin": 1.44
+    },
+    {
+      "texto": "informe",
+      "inicio": 1.497,
+      "fin": 1.92
+    },
+    {
+      "texto": "de",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "ventas",
+      "inicio": 2.069,
+      "fin": 2.48
+    },
+    {
+      "texto": "por",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "zona.",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "En",
+      "inicio": 3.44,
+      "fin": 4.08
+    },
+    {
+      "texto": "la",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "zona",
+      "inicio": 4.208,
+      "fin": 4.4
+    },
+    {
+      "texto": "Norte",
+      "inicio": 4.48,
+      "fin": 4.88
+    },
+    {
+      "texto": "venden",
+      "inicio": 4.976,
+      "fin": 5.44
+    },
+    {
+      "texto": "Ana,",
+      "inicio": 5.56,
+      "fin": 6.16
+    },
+    {
+      "texto": "Luis",
+      "inicio": 6.24,
+      "fin": 6.56
+    },
+    {
+      "texto": "y",
+      "inicio": 6.64,
+      "fin": 6.72
+    },
+    {
+      "texto": "Marta.",
+      "inicio": 6.8,
+      "fin": 7.28
+    },
+    {
+      "texto": "En",
+      "inicio": 7.573,
+      "fin": 8.16
+    },
+    {
+      "texto": "la",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "zona",
+      "inicio": 8.304,
+      "fin": 8.56
+    },
+    {
+      "texto": "Sur,",
+      "inicio": 8.64,
+      "fin": 8.96
+    },
+    {
+      "texto": "Pedro,",
+      "inicio": 9.093,
+      "fin": 9.84
+    },
+    {
+      "texto": "Sofía",
+      "inicio": 9.9,
+      "fin": 10.4
+    },
+    {
+      "texto": "y",
+      "inicio": 10.48,
+      "fin": 10.56
+    },
+    {
+      "texto": "Juan.",
+      "inicio": 10.64,
+      "fin": 11.56
+    },
+    {
+      "texto": "Para",
+      "inicio": 11.68,
+      "fin": 12.16
+    },
+    {
+      "texto": "que",
+      "inicio": 12.2,
+      "fin": 12.32
+    },
+    {
+      "texto": "se",
+      "inicio": 12.373,
+      "fin": 12.48
+    },
+    {
+      "texto": "vea",
+      "inicio": 12.507,
+      "fin": 12.64
+    },
+    {
+      "texto": "bonito,",
+      "inicio": 12.68,
+      "fin": 13.52
+    },
+    {
+      "texto": "alguien",
+      "inicio": 13.56,
+      "fin": 13.84
+    },
+    {
+      "texto": "combinó",
+      "inicio": 13.897,
+      "fin": 14.32
+    },
+    {
+      "texto": "las",
+      "inicio": 14.34,
+      "fin": 14.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.464,
+      "fin": 14.72
+    },
+    {
+      "texto": "celdas",
+      "inicio": 14.76,
+      "fin": 15.12
+    },
+    {
+      "texto": "de",
+      "inicio": 15.147,
+      "fin": 15.2
+    },
+    {
+      "texto": "cada",
+      "inicio": 15.248,
+      "fin": 15.44
+    },
+    {
+      "texto": "zona.",
+      "inicio": 15.52,
+      "fin": 16.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.5,
+      "fin": 16.72
+    },
+    {
+      "texto": "el",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "jefe",
+      "inicio": 16.84,
+      "fin": 17.12
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 17.182,
+      "fin": 17.84
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 18.09,
+      "fin": 18.41,
+      "voz": "jefe"
+    },
+    {
+      "texto": "vendió",
+      "inicio": 18.442,
+      "fin": 18.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 18.677,
+      "fin": 18.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "zona",
+      "inicio": 18.778,
+      "fin": 18.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Norte?",
+      "inicio": 19.037,
+      "fin": 19.85,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.89,
+      "fin": 19.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ordénamelo",
+      "inicio": 19.97,
+      "fin": 20.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 20.65,
+      "fin": 20.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mayor",
+      "inicio": 20.877,
+      "fin": 21.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "a",
+      "inicio": 21.29,
+      "fin": 21.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "menor,",
+      "inicio": 21.437,
+      "fin": 21.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 21.97,
+      "fin": 22.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "favor.",
+      "inicio": 22.143,
+      "fin": 22.49,
+      "voz": "jefe"
+    }
+  ]
+}

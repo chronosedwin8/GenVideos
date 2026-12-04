@@ -1,0 +1,585 @@
+{
+  "num": "04",
+  "titulo": "Qué es CONTAR.SI",
+  "texto": "La función contar si cuenta cuántas celdas de un rango cumplen una condición. No todas las celdas, como contara, sino solo las que pasan el filtro. Por ejemplo, cuántas dicen aprobado, cuántas notas son mayores a ochenta, o cuántos productos tienen la palabra café. Es como hacer un filtro y contar, pero en una sola fórmula que se actualiza sola. Y aquí está su verdadero poder: con un filtro, el resultado se queda congelado hasta que vuelvas a filtrar. Con contar si, el número cambia en el mismo instante en que alguien cambia un dato. Por eso es la base de cualquier tablero de seguimiento, desde notas de un curso hasta pedidos de una tienda.",
+  "texto_tts": "La función contar si cuenta cuántas celdas de un rango cumplen una condición. No todas las celdas, como contara, sino solo las que pasan el filtro. Por ejemplo, cuántas dicen aprobado, cuántas notas son mayores a ochenta, o cuántos productos tienen la palabra café. Es como hacer un filtro y contar, pero en una sola fórmula que se actualiza sola. Y aquí está su verdadero poder: con un filtro, el resultado se queda congelado hasta que vuelvas a filtrar. Con contar si, el número cambia en el mismo instante en que alguien cambia un dato. Por eso es la base de cualquier tablero de seguimiento, desde notas de un curso hasta pedidos de una tienda.",
+  "modelo": "eleven_v3",
+  "duracion": 49.361,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.14,
+      "fin": 0.56
+    },
+    {
+      "texto": "contar",
+      "inicio": 0.651,
+      "fin": 1.2
+    },
+    {
+      "texto": "si",
+      "inicio": 1.36,
+      "fin": 1.68
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 1.737,
+      "fin": 2.08
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 2.16,
+      "fin": 2.72
+    },
+    {
+      "texto": "celdas",
+      "inicio": 2.76,
+      "fin": 3.2
+    },
+    {
+      "texto": "de",
+      "inicio": 3.227,
+      "fin": 3.28
+    },
+    {
+      "texto": "un",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "rango",
+      "inicio": 3.44,
+      "fin": 4.08
+    },
+    {
+      "texto": "cumplen",
+      "inicio": 4.173,
+      "fin": 4.72
+    },
+    {
+      "texto": "una",
+      "inicio": 4.78,
+      "fin": 4.96
+    },
+    {
+      "texto": "condición.",
+      "inicio": 5.008,
+      "fin": 5.68
+    },
+    {
+      "texto": "No",
+      "inicio": 6.053,
+      "fin": 6.8
+    },
+    {
+      "texto": "todas",
+      "inicio": 6.88,
+      "fin": 7.28
+    },
+    {
+      "texto": "las",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "celdas,",
+      "inicio": 7.48,
+      "fin": 8.08
+    },
+    {
+      "texto": "como",
+      "inicio": 8.128,
+      "fin": 8.32
+    },
+    {
+      "texto": "contara,",
+      "inicio": 8.384,
+      "fin": 9.44
+    },
+    {
+      "texto": "sino",
+      "inicio": 9.504,
+      "fin": 9.76
+    },
+    {
+      "texto": "solo",
+      "inicio": 9.84,
+      "fin": 10.16
+    },
+    {
+      "texto": "las",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "que",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "pasan",
+      "inicio": 10.52,
+      "fin": 10.8
+    },
+    {
+      "texto": "el",
+      "inicio": 10.853,
+      "fin": 10.96
+    },
+    {
+      "texto": "filtro.",
+      "inicio": 11.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "Por",
+      "inicio": 12.18,
+      "fin": 12.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 12.32,
+      "fin": 13.36
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 13.413,
+      "fin": 13.76
+    },
+    {
+      "texto": "dicen",
+      "inicio": 13.82,
+      "fin": 14.08
+    },
+    {
+      "texto": "aprobado,",
+      "inicio": 14.16,
+      "fin": 15.44
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 15.467,
+      "fin": 15.84
+    },
+    {
+      "texto": "notas",
+      "inicio": 15.907,
+      "fin": 16.24
+    },
+    {
+      "texto": "son",
+      "inicio": 16.3,
+      "fin": 16.48
+    },
+    {
+      "texto": "mayores",
+      "inicio": 16.53,
+      "fin": 16.88
+    },
+    {
+      "texto": "a",
+      "inicio": 16.881,
+      "fin": 16.882
+    },
+    {
+      "texto": "ochenta,",
+      "inicio": 16.961,
+      "fin": 18.081
+    },
+    {
+      "texto": "o",
+      "inicio": 18.121,
+      "fin": 18.161
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 18.241,
+      "fin": 18.641
+    },
+    {
+      "texto": "productos",
+      "inicio": 18.705,
+      "fin": 19.281
+    },
+    {
+      "texto": "tienen",
+      "inicio": 19.327,
+      "fin": 19.601
+    },
+    {
+      "texto": "la",
+      "inicio": 19.628,
+      "fin": 19.681
+    },
+    {
+      "texto": "palabra",
+      "inicio": 19.741,
+      "fin": 20.161
+    },
+    {
+      "texto": "café.",
+      "inicio": 20.273,
+      "fin": 20.801
+    },
+    {
+      "texto": "Es",
+      "inicio": 21.174,
+      "fin": 21.921
+    },
+    {
+      "texto": "como",
+      "inicio": 21.953,
+      "fin": 22.081
+    },
+    {
+      "texto": "hacer",
+      "inicio": 22.121,
+      "fin": 22.321
+    },
+    {
+      "texto": "un",
+      "inicio": 22.401,
+      "fin": 22.561
+    },
+    {
+      "texto": "filtro",
+      "inicio": 22.618,
+      "fin": 22.961
+    },
+    {
+      "texto": "y",
+      "inicio": 23.001,
+      "fin": 23.041
+    },
+    {
+      "texto": "contar,",
+      "inicio": 23.121,
+      "fin": 24.081
+    },
+    {
+      "texto": "pero",
+      "inicio": 24.129,
+      "fin": 24.321
+    },
+    {
+      "texto": "en",
+      "inicio": 24.348,
+      "fin": 24.401
+    },
+    {
+      "texto": "una",
+      "inicio": 24.461,
+      "fin": 24.641
+    },
+    {
+      "texto": "sola",
+      "inicio": 24.721,
+      "fin": 25.041
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 25.081,
+      "fin": 25.521
+    },
+    {
+      "texto": "que",
+      "inicio": 25.601,
+      "fin": 25.841
+    },
+    {
+      "texto": "se",
+      "inicio": 25.868,
+      "fin": 25.921
+    },
+    {
+      "texto": "actualiza",
+      "inicio": 25.978,
+      "fin": 26.481
+    },
+    {
+      "texto": "sola.",
+      "inicio": 26.609,
+      "fin": 27.681
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.961,
+      "fin": 28.241
+    },
+    {
+      "texto": "aquí",
+      "inicio": 28.289,
+      "fin": 28.481
+    },
+    {
+      "texto": "está",
+      "inicio": 28.561,
+      "fin": 28.881
+    },
+    {
+      "texto": "su",
+      "inicio": 28.908,
+      "fin": 28.961
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 29.009,
+      "fin": 29.441
+    },
+    {
+      "texto": "poder:",
+      "inicio": 29.521,
+      "fin": 30.481
+    },
+    {
+      "texto": "con",
+      "inicio": 30.521,
+      "fin": 30.641
+    },
+    {
+      "texto": "un",
+      "inicio": 30.694,
+      "fin": 30.801
+    },
+    {
+      "texto": "filtro,",
+      "inicio": 30.881,
+      "fin": 31.521
+    },
+    {
+      "texto": "el",
+      "inicio": 31.574,
+      "fin": 31.681
+    },
+    {
+      "texto": "resultado",
+      "inicio": 31.753,
+      "fin": 32.401
+    },
+    {
+      "texto": "se",
+      "inicio": 32.454,
+      "fin": 32.561
+    },
+    {
+      "texto": "queda",
+      "inicio": 32.601,
+      "fin": 32.801
+    },
+    {
+      "texto": "congelado",
+      "inicio": 32.881,
+      "fin": 33.601
+    },
+    {
+      "texto": "hasta",
+      "inicio": 33.668,
+      "fin": 34.001
+    },
+    {
+      "texto": "que",
+      "inicio": 34.041,
+      "fin": 34.161
+    },
+    {
+      "texto": "vuelvas",
+      "inicio": 34.209,
+      "fin": 34.561
+    },
+    {
+      "texto": "a",
+      "inicio": 34.601,
+      "fin": 34.641
+    },
+    {
+      "texto": "filtrar.",
+      "inicio": 34.694,
+      "fin": 35.281
+    },
+    {
+      "texto": "Con",
+      "inicio": 35.521,
+      "fin": 36.241
+    },
+    {
+      "texto": "contar",
+      "inicio": 36.31,
+      "fin": 36.721
+    },
+    {
+      "texto": "si,",
+      "inicio": 36.854,
+      "fin": 37.201
+    },
+    {
+      "texto": "el",
+      "inicio": 37.388,
+      "fin": 37.761
+    },
+    {
+      "texto": "número",
+      "inicio": 37.818,
+      "fin": 38.161
+    },
+    {
+      "texto": "cambia",
+      "inicio": 38.225,
+      "fin": 38.641
+    },
+    {
+      "texto": "en",
+      "inicio": 38.721,
+      "fin": 38.881
+    },
+    {
+      "texto": "el",
+      "inicio": 38.934,
+      "fin": 39.041
+    },
+    {
+      "texto": "mismo",
+      "inicio": 39.094,
+      "fin": 39.361
+    },
+    {
+      "texto": "instante",
+      "inicio": 39.441,
+      "fin": 40.081
+    },
+    {
+      "texto": "en",
+      "inicio": 40.161,
+      "fin": 40.321
+    },
+    {
+      "texto": "que",
+      "inicio": 40.381,
+      "fin": 40.561
+    },
+    {
+      "texto": "alguien",
+      "inicio": 40.611,
+      "fin": 40.961
+    },
+    {
+      "texto": "cambia",
+      "inicio": 41.025,
+      "fin": 41.361
+    },
+    {
+      "texto": "un",
+      "inicio": 41.388,
+      "fin": 41.441
+    },
+    {
+      "texto": "dato.",
+      "inicio": 41.537,
+      "fin": 42.481
+    },
+    {
+      "texto": "Por",
+      "inicio": 42.621,
+      "fin": 43.041
+    },
+    {
+      "texto": "eso",
+      "inicio": 43.101,
+      "fin": 43.281
+    },
+    {
+      "texto": "es",
+      "inicio": 43.361,
+      "fin": 43.521
+    },
+    {
+      "texto": "la",
+      "inicio": 43.574,
+      "fin": 43.681
+    },
+    {
+      "texto": "base",
+      "inicio": 43.745,
+      "fin": 44.001
+    },
+    {
+      "texto": "de",
+      "inicio": 44.028,
+      "fin": 44.081
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 44.129,
+      "fin": 44.561
+    },
+    {
+      "texto": "tablero",
+      "inicio": 44.621,
+      "fin": 45.041
+    },
+    {
+      "texto": "de",
+      "inicio": 45.068,
+      "fin": 45.121
+    },
+    {
+      "texto": "seguimiento,",
+      "inicio": 45.169,
+      "fin": 46.321
+    },
+    {
+      "texto": "desde",
+      "inicio": 46.361,
+      "fin": 46.561
+    },
+    {
+      "texto": "notas",
+      "inicio": 46.628,
+      "fin": 46.961
+    },
+    {
+      "texto": "de",
+      "inicio": 46.988,
+      "fin": 47.041
+    },
+    {
+      "texto": "un",
+      "inicio": 47.094,
+      "fin": 47.201
+    },
+    {
+      "texto": "curso",
+      "inicio": 47.294,
+      "fin": 47.761
+    },
+    {
+      "texto": "hasta",
+      "inicio": 47.828,
+      "fin": 48.161
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 48.221,
+      "fin": 48.641
+    },
+    {
+      "texto": "de",
+      "inicio": 48.668,
+      "fin": 48.721
+    },
+    {
+      "texto": "una",
+      "inicio": 48.761,
+      "fin": 48.881
+    },
+    {
+      "texto": "tienda.",
+      "inicio": 48.934,
+      "fin": 49.361
+    }
+  ]
+}

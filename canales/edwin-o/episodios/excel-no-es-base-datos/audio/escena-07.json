@@ -1,0 +1,320 @@
+{
+  "num": "07",
+  "titulo": "Prueba 1: el límite de filas",
+  "texto": "Prueba uno. Cada hoja de Excel tiene un límite: un millón cuarenta y ocho mil quinientas setenta y seis filas. Abrí el archivo, y Excel cargó exactamente hasta ese límite. Las cincuenta y un mil cuatrocientas veinticinco ventas restantes no estaban. Y si hubiera sumado las ventas por zona, el total habría salido incompleto. Además, tardó más de tres minutos en abrir.",
+  "texto_tts": "Prueba uno. Cada hoja de Excel tiene un límite: un millón cuarenta y ocho mil quinientas setenta y seis filas. Abrí el archivo, y Excel cargó exactamente hasta ese límite. Las cincuenta y un mil cuatrocientas veinticinco ventas restantes no estaban. Y si hubiera sumado las ventas por zona, el total habría salido incompleto. Además, tardó más de tres minutos en abrir.",
+  "modelo": "eleven_v3",
+  "duracion": 26.24,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.34,
+      "fin": 0.72
+    },
+    {
+      "texto": "Cada",
+      "inicio": 1.16,
+      "fin": 1.76
+    },
+    {
+      "texto": "hoja",
+      "inicio": 1.813,
+      "fin": 2.0
+    },
+    {
+      "texto": "de",
+      "inicio": 2.027,
+      "fin": 2.08
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "tiene",
+      "inicio": 2.6,
+      "fin": 2.8
+    },
+    {
+      "texto": "un",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "límite:",
+      "inicio": 2.933,
+      "fin": 4.16
+    },
+    {
+      "texto": "un",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "millón",
+      "inicio": 4.304,
+      "fin": 4.72
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 4.747,
+      "fin": 5.12
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.2
+    },
+    {
+      "texto": "ocho",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.44,
+      "fin": 5.68
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 5.76,
+      "fin": 6.32
+    },
+    {
+      "texto": "setenta",
+      "inicio": 6.36,
+      "fin": 6.72
+    },
+    {
+      "texto": "y",
+      "inicio": 6.76,
+      "fin": 6.8
+    },
+    {
+      "texto": "seis",
+      "inicio": 6.848,
+      "fin": 7.04
+    },
+    {
+      "texto": "filas.",
+      "inicio": 7.12,
+      "fin": 7.76
+    },
+    {
+      "texto": "Abrí",
+      "inicio": 7.96,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 8.78,
+      "fin": 9.28
+    },
+    {
+      "texto": "y",
+      "inicio": 9.6,
+      "fin": 9.92
+    },
+    {
+      "texto": "Excel",
+      "inicio": 9.973,
+      "fin": 10.24
+    },
+    {
+      "texto": "cargó",
+      "inicio": 10.288,
+      "fin": 10.56
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 10.653,
+      "fin": 11.6
+    },
+    {
+      "texto": "hasta",
+      "inicio": 11.667,
+      "fin": 12.0
+    },
+    {
+      "texto": "ese",
+      "inicio": 12.06,
+      "fin": 12.24
+    },
+    {
+      "texto": "límite.",
+      "inicio": 12.267,
+      "fin": 13.08
+    },
+    {
+      "texto": "Las",
+      "inicio": 13.19,
+      "fin": 13.52
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 13.56,
+      "fin": 14.0
+    },
+    {
+      "texto": "y",
+      "inicio": 14.04,
+      "fin": 14.08
+    },
+    {
+      "texto": "un",
+      "inicio": 14.107,
+      "fin": 14.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 14.22,
+      "fin": 14.4
+    },
+    {
+      "texto": "cuatrocientas",
+      "inicio": 14.457,
+      "fin": 15.12
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 15.147,
+      "fin": 15.76
+    },
+    {
+      "texto": "ventas",
+      "inicio": 15.817,
+      "fin": 16.16
+    },
+    {
+      "texto": "restantes",
+      "inicio": 16.208,
+      "fin": 16.96
+    },
+    {
+      "texto": "no",
+      "inicio": 17.093,
+      "fin": 17.36
+    },
+    {
+      "texto": "estaban.",
+      "inicio": 17.4,
+      "fin": 18.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.36,
+      "fin": 18.72
+    },
+    {
+      "texto": "si",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "hubiera",
+      "inicio": 18.82,
+      "fin": 19.04
+    },
+    {
+      "texto": "sumado",
+      "inicio": 19.08,
+      "fin": 19.36
+    },
+    {
+      "texto": "las",
+      "inicio": 19.38,
+      "fin": 19.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 19.497,
+      "fin": 19.84
+    },
+    {
+      "texto": "por",
+      "inicio": 19.86,
+      "fin": 19.92
+    },
+    {
+      "texto": "zona,",
+      "inicio": 20.0,
+      "fin": 20.8
+    },
+    {
+      "texto": "el",
+      "inicio": 20.827,
+      "fin": 20.88
+    },
+    {
+      "texto": "total",
+      "inicio": 20.933,
+      "fin": 21.2
+    },
+    {
+      "texto": "habría",
+      "inicio": 21.24,
+      "fin": 21.52
+    },
+    {
+      "texto": "salido",
+      "inicio": 21.56,
+      "fin": 21.84
+    },
+    {
+      "texto": "incompleto.",
+      "inicio": 21.893,
+      "fin": 22.48
+    },
+    {
+      "texto": "Además,",
+      "inicio": 22.651,
+      "fin": 24.08
+    },
+    {
+      "texto": "tardó",
+      "inicio": 24.128,
+      "fin": 24.4
+    },
+    {
+      "texto": "más",
+      "inicio": 24.48,
+      "fin": 24.72
+    },
+    {
+      "texto": "de",
+      "inicio": 24.773,
+      "fin": 24.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 24.944,
+      "fin": 25.2
+    },
+    {
+      "texto": "minutos",
+      "inicio": 25.26,
+      "fin": 25.68
+    },
+    {
+      "texto": "en",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "abrir.",
+      "inicio": 25.827,
+      "fin": 26.24
+    }
+  ]
+}

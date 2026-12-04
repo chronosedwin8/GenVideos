@@ -1,0 +1,951 @@
+1
+00:00:00,280 --> 00:00:01,760
+Tienes una hoja con los salarios de
+
+2
+00:00:01,808 --> 00:00:02,640
+todo el equipo.
+
+3
+00:00:02,940 --> 00:00:05,680
+Antes de enviarla, ocultas las
+
+4
+00:00:05,740 --> 00:00:08,240
+filas de los gerentes, y listo, nadie
+
+5
+00:00:08,280 --> 00:00:08,880
+las ve.
+
+6
+00:00:09,240 --> 00:00:10,160
+¿Seguro?
+
+7
+00:00:10,480 --> 00:00:13,360
+Hoy te muestro cuatro formas en
+
+8
+00:00:13,400 --> 00:00:15,520
+que cualquiera puede ver lo que creías
+
+9
+00:00:15,600 --> 00:00:18,240
+oculto, y cómo proteger tus datos de
+
+10
+00:00:18,297 --> 00:00:18,880
+verdad.
+
+11
+00:00:19,580 --> 00:00:21,600
+¡Bienvenidos, amigos del canal!
+
+12
+00:00:21,760 --> 00:00:24,160
+Vamos en busca del poder
+
+13
+00:00:24,240 --> 00:00:25,200
+tecnológico.
+
+14
+00:00:25,360 --> 00:00:27,520
+Esto es Excel sin
+
+15
+00:00:27,600 --> 00:00:28,560
+filtros.
+
+16
+00:00:28,680 --> 00:00:30,960
+Y quédate hasta el final, porque la
+
+17
+00:00:31,013 --> 00:00:33,920
+hoja protegida con contraseña tampoco
+
+18
+00:00:33,973 --> 00:00:34,800
+se salva.
+
+19
+00:00:35,200 --> 00:00:36,160
+Un caso real.
+
+20
+00:00:36,410 --> 00:00:37,690
+Octubre de dos mil ocho.
+
+21
+00:00:37,823 --> 00:00:40,090
+Barclays pide a un tribunal de Nueva
+
+22
+00:00:40,154 --> 00:00:42,890
+York excluir ciento setenta y nueve contratos
+
+23
+00:00:42,910 --> 00:00:44,650
+que entraron por error en su compra
+
+24
+00:00:44,703 --> 00:00:46,170
+de activos de Lehman Brothers.
+
+25
+00:00:46,420 --> 00:00:47,140
+¿El origen?
+
+26
+00:00:47,260 --> 00:00:49,540
+Una hoja de cálculo con filas ocultas.
+
+27
+00:00:49,940 --> 00:00:51,060
+Según lo que se informó en el
+
+28
+00:00:51,122 --> 00:00:53,300
+tribunal, la lista de contratos venía en
+
+29
+00:00:53,360 --> 00:00:56,340
+una hoja de Excel con filas ocultas,
+
+30
+00:00:56,404 --> 00:00:58,100
+marcadas para no incluirse.
+
+31
+00:00:58,340 --> 00:01:00,500
+Esa noche, al reformatear la hoja para
+
+32
+00:01:00,550 --> 00:01:03,300
+convertirla en PDF, se ajustó el alto
+
+33
+00:01:03,353 --> 00:01:04,500
+de todas las filas.
+
+34
+00:01:04,620 --> 00:01:07,300
+Las filas ocultas volvieron a aparecer, sin
+
+35
+00:01:07,353 --> 00:01:08,020
+su marca.
+
+36
+00:01:08,220 --> 00:01:10,820
+Y el PDF final incluyó contratos que
+
+37
+00:01:10,887 --> 00:01:12,340
+nunca debieron estar ahí.
+
+38
+00:01:12,607 --> 00:01:14,580
+La venta se cerró el veintidós de
+
+39
+00:01:14,644 --> 00:01:17,220
+septiembre, y el error se descubrió el
+
+40
+00:01:17,270 --> 00:01:19,540
+primero de octubre, cuando ya era tarde
+
+41
+00:01:19,588 --> 00:01:21,860
+para corregirlo sin ir al tribunal.
+
+42
+00:01:22,047 --> 00:01:24,580
+Ocultar no es lo mismo que
+
+43
+00:01:24,633 --> 00:01:25,140
+quitar.
+
+44
+00:01:25,540 --> 00:01:26,820
+El experimento:
+
+45
+00:01:26,860 --> 00:01:28,740
+una nómina con cinco personas.
+
+46
+00:01:29,100 --> 00:01:32,020
+Antes de compartirla, oculto las
+
+47
+00:01:32,080 --> 00:01:34,420
+filas del gerente y de la directora.
+
+48
+00:01:34,847 --> 00:01:37,780
+En pantalla se ven Ana, Luis
+
+49
+00:01:37,940 --> 00:01:38,660
+y Pedro.
+
+50
+00:01:39,060 --> 00:01:41,620
+Y el jefe pregunta:
+
+51
+00:01:41,870 --> 00:01:44,110
+Envíame la nómina del equipo, pero sin
+
+52
+00:01:44,150 --> 00:01:45,950
+los salarios de dirección, por favor.
+
+53
+00:01:46,350 --> 00:01:47,070
+Las reglas:
+
+54
+00:01:47,150 --> 00:01:49,710
+voy a intentar ver los datos ocultos
+
+55
+00:01:49,790 --> 00:01:52,670
+de cuatro formas distintas, sin descifrar
+
+56
+00:01:52,710 --> 00:01:55,390
+contraseñas ni usar programas especiales.
+
+57
+00:01:55,566 --> 00:01:57,870
+Solo con lo que cualquier persona tiene
+
+58
+00:01:57,897 --> 00:01:58,670
+en su Excel.
+
+59
+00:01:59,070 --> 00:02:00,110
+Intento uno:
+
+60
+00:02:00,310 --> 00:02:01,950
+una simple suma.
+
+61
+00:02:02,377 --> 00:02:05,230
+En pantalla se ven tres salarios que
+
+62
+00:02:05,290 --> 00:02:07,310
+suman ocho mil ochocientos.
+
+63
+00:02:07,534 --> 00:02:10,110
+Pero si alguien escribe suma
+
+64
+00:02:10,270 --> 00:02:12,830
+de toda la columna, aparecen
+
+65
+00:02:12,910 --> 00:02:14,590
+treinta mil trescientos.
+
+66
+00:02:14,930 --> 00:02:17,870
+Con una resta, ya sabe que los
+
+67
+00:02:17,950 --> 00:02:20,750
+ocultos ganan veintiún mil quinientos
+
+68
+00:02:20,830 --> 00:02:22,030
+entre los dos.
+
+69
+00:02:22,430 --> 00:02:23,470
+Intento dos:
+
+70
+00:02:23,610 --> 00:02:24,830
+copiar y pegar.
+
+71
+00:02:25,150 --> 00:02:27,630
+Selecciono la tabla, la
+
+72
+00:02:27,750 --> 00:02:30,590
+copio y la pego en otra hoja.
+
+73
+00:02:31,230 --> 00:02:34,030
+Y aparecen las cinco filas,
+
+74
+00:02:34,130 --> 00:02:36,110
+con el gerente y la directora
+
+75
+00:02:36,174 --> 00:02:37,150
+incluidos.
+
+76
+00:02:37,430 --> 00:02:40,430
+Por defecto, Excel copia también
+
+77
+00:02:40,483 --> 00:02:41,630
+lo que está oculto.
+
+78
+00:02:41,897 --> 00:02:44,030
+Si alguien pega tu tabla en otro
+
+79
+00:02:44,100 --> 00:02:46,830
+archivo, tus filas ocultas viajan con
+
+80
+00:02:46,894 --> 00:02:47,470
+ella.
+
+81
+00:02:47,870 --> 00:02:49,630
+Y aquí hay un detalle curioso que
+
+82
+00:02:49,694 --> 00:02:50,270
+probé.
+
+83
+00:02:50,563 --> 00:02:52,750
+Si en lugar de ocultar las filas
+
+84
+00:02:52,830 --> 00:02:55,790
+a mano usas un filtro, por ejemplo
+
+85
+00:02:55,860 --> 00:02:58,830
+mostrar solo el área Equipo, al copiar
+
+86
+00:02:58,890 --> 00:03:00,830
+y pegar Excel copia solo las filas
+
+87
+00:03:00,890 --> 00:03:01,550
+visibles.
+
+88
+00:03:01,730 --> 00:03:04,430
+Son dos comportamientos distintos para algo que
+
+89
+00:03:04,483 --> 00:03:05,950
+en pantalla se ve igual.
+
+90
+00:03:06,243 --> 00:03:09,230
+Si ocultaste a mano, selecciona y
+
+91
+00:03:09,310 --> 00:03:12,190
+usa ir a especial, solo celdas visibles,
+
+92
+00:03:12,390 --> 00:03:14,670
+o el atajo alt punto y coma,
+
+93
+00:03:14,723 --> 00:03:15,630
+antes de copiar.
+
+94
+00:03:16,030 --> 00:03:18,270
+Intento tres, el más obvio.
+
+95
+00:03:18,490 --> 00:03:20,830
+Los números de fila saltan del tres
+
+96
+00:03:20,910 --> 00:03:22,670
+al seis, y eso ya delata que
+
+97
+00:03:22,718 --> 00:03:24,230
+algo está oculto.
+
+98
+00:03:24,490 --> 00:03:26,990
+Basta con seleccionar las filas de alrededor,
+
+99
+00:03:27,038 --> 00:03:28,510
+clic derecho y mostrar.
+
+100
+00:03:28,670 --> 00:03:29,710
+Dos clics.
+
+101
+00:03:29,977 --> 00:03:32,670
+Lo mismo pasa con las columnas ocultas.
+
+102
+00:03:33,070 --> 00:03:33,950
+Y un bonus:
+
+103
+00:03:34,110 --> 00:03:36,430
+con las columnas pasa lo mismo.
+
+104
+00:03:36,803 --> 00:03:39,150
+Oculté toda la columna de
+
+105
+00:03:39,190 --> 00:03:42,190
+salarios y, desde otra hoja,
+
+106
+00:03:42,257 --> 00:03:45,230
+escribí buscar equis con
+
+107
+00:03:45,257 --> 00:03:48,030
+el nombre de la directora, la columna
+
+108
+00:03:48,057 --> 00:03:50,590
+de nombres y la columna de salarios
+
+109
+00:03:50,697 --> 00:03:51,390
+oculta.
+
+110
+00:03:51,561 --> 00:03:52,990
+Resultado:
+
+111
+00:03:53,203 --> 00:03:54,110
+doce mil.
+
+112
+00:03:54,334 --> 00:03:57,070
+Para una fórmula, una columna
+
+113
+00:03:57,150 --> 00:04:00,030
+oculta es exactamente igual que
+
+114
+00:04:00,090 --> 00:04:00,990
+una visible.
+
+115
+00:04:01,430 --> 00:04:04,430
+Cualquiera que sepa escribir una búsqueda puede
+
+116
+00:04:04,526 --> 00:04:06,350
+leerla sin mostrarla.
+
+117
+00:04:06,750 --> 00:04:09,230
+Intento cuatro, el que te prometí.
+
+118
+00:04:09,657 --> 00:04:12,270
+Oculto la hoja completa y además la
+
+119
+00:04:12,323 --> 00:04:13,790
+protejo con contraseña.
+
+120
+00:04:14,003 --> 00:04:16,590
+Desde otra hoja escribo igual,
+
+121
+00:04:16,777 --> 00:04:18,430
+nómina, B cinco.
+
+122
+00:04:18,590 --> 00:04:19,950
+Resultado:
+
+123
+00:04:20,137 --> 00:04:22,750
+doce mil, el salario de la directora.
+
+124
+00:04:23,097 --> 00:04:25,550
+La hoja estaba oculta y protegida,
+
+125
+00:04:25,870 --> 00:04:28,270
+y una fórmula la leyó sin problema.
+
+126
+00:04:28,497 --> 00:04:31,070
+Proteger una hoja evita que la
+
+127
+00:04:31,110 --> 00:04:32,990
+modifiquen, no que la lean.
+
+128
+00:04:33,390 --> 00:04:34,270
+El resultado:
+
+129
+00:04:34,396 --> 00:04:37,310
+cuatro intentos y cuatro veces vi
+
+130
+00:04:37,350 --> 00:04:39,150
+los datos ocultos.
+
+131
+00:04:39,262 --> 00:04:41,550
+Ninguno tomó más de unos segundos, y
+
+132
+00:04:41,598 --> 00:04:43,630
+ninguno necesitó una contraseña.
+
+133
+00:04:43,950 --> 00:04:46,510
+Ocultar filas, columnas u
+
+134
+00:04:46,590 --> 00:04:49,390
+hojas sirve para ordenar la vista,
+
+135
+00:04:49,470 --> 00:04:51,150
+no para proteger información.
+
+136
+00:04:51,470 --> 00:04:52,830
+Piénsalo así:
+
+137
+00:04:53,123 --> 00:04:55,150
+ocultar es como cerrar una
+
+138
+00:04:55,214 --> 00:04:56,270
+cortina.
+
+139
+00:04:56,350 --> 00:04:58,670
+Desde afuera parece que no hay nada,
+
+140
+00:04:58,702 --> 00:05:00,350
+pero cualquiera que entre a la casa
+
+141
+00:05:00,417 --> 00:05:01,390
+puede abrirla.
+
+142
+00:05:01,830 --> 00:05:04,830
+Y cuando envías un archivo, estás dejando
+
+143
+00:05:04,876 --> 00:05:06,430
+entrar a la casa a quien lo
+
+144
+00:05:06,490 --> 00:05:06,990
+recibe.
+
+145
+00:05:07,390 --> 00:05:09,550
+Entonces, ¿cómo se protege de verdad?
+
+146
+00:05:09,603 --> 00:05:12,190
+La primera regla es la más simple:
+
+147
+00:05:12,243 --> 00:05:14,350
+si alguien no debe ver un dato,
+
+148
+00:05:14,403 --> 00:05:15,470
+no se lo envíes.
+
+149
+00:05:15,630 --> 00:05:18,510
+Haz una copia del archivo, elimina las
+
+150
+00:05:18,550 --> 00:05:21,070
+filas sensibles en lugar de ocultarlas, y
+
+151
+00:05:21,097 --> 00:05:22,670
+si hay fórmulas que apuntan a otros
+
+152
+00:05:22,737 --> 00:05:24,830
+datos, pega todo como valores.
+
+153
+00:05:25,230 --> 00:05:26,030
+La segunda:
+
+154
+00:05:26,163 --> 00:05:28,830
+antes de compartir, usa el inspector de
+
+155
+00:05:28,903 --> 00:05:29,710
+documentos.
+
+156
+00:05:29,817 --> 00:05:32,270
+En archivo, información,
+
+157
+00:05:32,470 --> 00:05:35,150
+comprobar si hay problemas, inspeccionar
+
+158
+00:05:35,222 --> 00:05:35,950
+documento.
+
+159
+00:05:36,150 --> 00:05:38,990
+Excel revisa el libro y te avisa
+
+160
+00:05:39,043 --> 00:05:41,230
+si hay filas, columnas u hojas
+
+161
+00:05:41,283 --> 00:05:43,630
+ocultas, comentarios o datos
+
+162
+00:05:43,687 --> 00:05:44,670
+personales.
+
+163
+00:05:44,870 --> 00:05:46,750
+Y te deja quitarlos.
+
+164
+00:05:47,150 --> 00:05:49,230
+¿Y la opción proteger libro, en la
+
+165
+00:05:49,270 --> 00:05:50,670
+pestaña revisar?
+
+166
+00:05:51,070 --> 00:05:53,070
+Esa protege la estructura:
+
+167
+00:05:53,150 --> 00:05:56,030
+impide que alguien muestre, oculte, mueva
+
+168
+00:05:56,150 --> 00:05:57,390
+o elimine hojas.
+
+169
+00:05:57,630 --> 00:05:59,870
+Es útil para que nadie desarme tu
+
+170
+00:05:59,920 --> 00:06:01,230
+archivo por accidente.
+
+171
+00:06:01,406 --> 00:06:03,870
+Pero no cifra el contenido, así que
+
+172
+00:06:03,934 --> 00:06:05,470
+tampoco es una caja fuerte.
+
+173
+00:06:05,630 --> 00:06:07,870
+Para eso está el cifrado con
+
+174
+00:06:07,943 --> 00:06:08,670
+contraseña.
+
+175
+00:06:09,070 --> 00:06:09,950
+La tercera:
+
+176
+00:06:10,003 --> 00:06:12,430
+si el archivo completo es confidencial,
+
+177
+00:06:12,483 --> 00:06:13,150
+cífralo.
+
+178
+00:06:13,443 --> 00:06:15,950
+En archivo, información,
+
+179
+00:06:16,043 --> 00:06:18,270
+proteger libro, cifrar con
+
+180
+00:06:18,343 --> 00:06:19,150
+contraseña.
+
+181
+00:06:19,443 --> 00:06:22,270
+Así, nadie puede abrirlo sin la contraseña.
+
+182
+00:06:22,710 --> 00:06:25,150
+Esa sí es una protección real, porque
+
+183
+00:06:25,177 --> 00:06:26,591
+el contenido queda cifrado.
+
+184
+00:06:26,750 --> 00:06:28,830
+Pero no la olvides, porque no hay
+
+185
+00:06:28,883 --> 00:06:30,830
+forma sencilla de recuperarla.
+
+186
+00:06:31,230 --> 00:06:32,750
+Resumamos en una tabla.
+
+187
+00:06:32,937 --> 00:06:34,030
+Ocultar:
+
+188
+00:06:34,206 --> 00:06:36,110
+solo cambia lo que se ve.
+
+189
+00:06:36,403 --> 00:06:38,830
+Proteger la hoja:
+
+190
+00:06:38,910 --> 00:06:40,910
+evita que la modifiquen, pero no que
+
+191
+00:06:40,937 --> 00:06:41,550
+la lean.
+
+192
+00:06:42,270 --> 00:06:44,030
+Cifrar el libro:
+
+193
+00:06:44,163 --> 00:06:46,910
+evita que lo abran sin contraseña.
+
+194
+00:06:47,190 --> 00:06:49,390
+Y eliminar antes de enviar:
+
+195
+00:06:49,417 --> 00:06:50,910
+el dato ni siquiera viaja.
+
+196
+00:06:51,470 --> 00:06:54,350
+Cada una sirve para algo distinto.
+
+197
+00:06:54,750 --> 00:06:56,590
+Mi regla en cualquier empresa:
+
+198
+00:06:56,643 --> 00:06:58,750
+si un archivo sale de tus manos,
+
+199
+00:06:58,830 --> 00:07:01,070
+asume que todo lo que contiene, oculto
+
+200
+00:07:01,110 --> 00:07:02,750
+o no, lo va a ver alguien.
+
+201
+00:07:02,930 --> 00:07:04,990
+Envía solo lo que estás dispuesto a
+
+202
+00:07:05,050 --> 00:07:05,550
+mostrar.
+
+203
+00:07:05,950 --> 00:07:06,910
+El veredicto:
+
+204
+00:07:07,123 --> 00:07:10,030
+ocultar filas sigue siendo útil
+
+205
+00:07:10,110 --> 00:07:12,190
+para ordenar lo que ves en pantalla.
+
+206
+00:07:12,483 --> 00:07:14,350
+Lo que sigue valiendo:
+
+207
+00:07:14,510 --> 00:07:17,390
+inspeccionar el documento, cifrar lo
+
+208
+00:07:17,438 --> 00:07:19,390
+confidencial y enviar copias
+
+209
+00:07:19,470 --> 00:07:20,590
+limpias.
+
+210
+00:07:20,750 --> 00:07:22,670
+Lo que deberías dejar de hacer:
+
+211
+00:07:22,963 --> 00:07:25,870
+ocultar datos sensibles y creer que con
+
+212
+00:07:25,930 --> 00:07:27,310
+eso están protegidos.
+
+213
+00:07:27,710 --> 00:07:28,990
+Te dejo un reto rápido.
+
+214
+00:07:29,070 --> 00:07:30,990
+Abre el último archivo de Excel que
+
+215
+00:07:31,022 --> 00:07:33,710
+enviaste por correo y pásale el inspector
+
+216
+00:07:33,737 --> 00:07:34,590
+de documentos.
+
+217
+00:07:34,870 --> 00:07:37,470
+Mira si tenía filas, columnas u hojas
+
+218
+00:07:37,523 --> 00:07:40,510
+ocultas, comentarios o datos personales.
+
+219
+00:07:40,654 --> 00:07:43,150
+Muchas personas se llevan una sorpresa la
+
+220
+00:07:43,200 --> 00:07:44,430
+primera vez que lo hacen.
+
+221
+00:07:44,830 --> 00:07:46,190
+Cuéntame en los comentarios:
+
+222
+00:07:46,310 --> 00:07:48,750
+¿alguna vez descubriste datos ocultos en un
+
+223
+00:07:48,800 --> 00:07:49,950
+archivo que te enviaron?
+
+224
+00:07:50,190 --> 00:07:52,110
+Sin nombres, por favor.
+
+225
+00:07:52,510 --> 00:07:54,190
+En el canal tienes videos de protección
+
+226
+00:07:54,243 --> 00:07:55,790
+de hojas y de libros que explican
+
+227
+00:07:55,843 --> 00:07:58,750
+estos temas con mayor profundidad, con pantallas
+
+228
+00:07:58,803 --> 00:07:59,790
+reales de Excel.
+
+229
+00:08:00,150 --> 00:08:02,510
+Y pásate por la tienda, en edwin
+
+230
+00:08:02,570 --> 00:08:05,150
+ortiz punto net, donde encontrarás muchas
+
+231
+00:08:05,210 --> 00:08:06,990
+soluciones hechas con Excel.
+
+232
+00:08:07,390 --> 00:08:09,230
+En el próximo video te muestro el
+
+233
+00:08:09,283 --> 00:08:11,790
+problema de buscar uve que casi nadie
+
+234
+00:08:11,870 --> 00:08:14,350
+nota, y por qué buscar equis lo
+
+235
+00:08:14,390 --> 00:08:15,230
+resuelve.
+
+236
+00:08:15,330 --> 00:08:17,230
+Suscríbete para no perdértelo.
+
+237
+00:08:17,270 --> 00:08:18,190
+Y recuerda:
+
+238
+00:08:18,283 --> 00:08:20,990
+vamos en busca del poder tecnológico.

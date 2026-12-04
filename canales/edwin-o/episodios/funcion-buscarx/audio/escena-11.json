@@ -1,0 +1,390 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: el último precio registrado",
+  "texto": "Sexto ejemplo. Tengo un historial de precios, y el mismo producto aparece varias veces. buscar equis normalmente devuelve el primero que encuentra, de arriba hacia abajo: treinta y cinco. Pero yo quiero el último precio. Para eso existe el sexto argumento, el modo de búsqueda. Dejo el cuarto vacío, en el quinto pongo cero, para coincidencia exacta, y en el sexto, menos uno: buscar de abajo hacia arriba. Resultado: treinta y ocho, el precio más reciente.",
+  "texto_tts": "Sexto ejemplo. Tengo un historial de precios, y el mismo producto aparece varias veces. buscar equis normalmente devuelve el primero que encuentra, de arriba hacia abajo: treinta y cinco. Pero yo quiero el último precio. Para eso existe el sexto argumento, el modo de búsqueda. Dejo el cuarto vacío, en el quinto pongo cero, para coincidencia exacta, y en el sexto, menos uno: buscar de abajo hacia arriba. Resultado: treinta y ocho, el precio más reciente.",
+  "modelo": "eleven_v3",
+  "duracion": 34.08,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.39,
+      "fin": 1.28
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.48,
+      "fin": 1.84
+    },
+    {
+      "texto": "un",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "historial",
+      "inicio": 1.954,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "precios,",
+      "inicio": 2.55,
+      "fin": 3.28
+    },
+    {
+      "texto": "y",
+      "inicio": 3.32,
+      "fin": 3.36
+    },
+    {
+      "texto": "el",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "mismo",
+      "inicio": 3.56,
+      "fin": 3.76
+    },
+    {
+      "texto": "producto",
+      "inicio": 3.831,
+      "fin": 4.4
+    },
+    {
+      "texto": "aparece",
+      "inicio": 4.467,
+      "fin": 4.96
+    },
+    {
+      "texto": "varias",
+      "inicio": 5.006,
+      "fin": 5.28
+    },
+    {
+      "texto": "veces.",
+      "inicio": 5.36,
+      "fin": 5.92
+    },
+    {
+      "texto": "buscar",
+      "inicio": 6.057,
+      "fin": 6.88
+    },
+    {
+      "texto": "equis",
+      "inicio": 6.94,
+      "fin": 7.28
+    },
+    {
+      "texto": "normalmente",
+      "inicio": 7.349,
+      "fin": 8.08
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 8.124,
+      "fin": 8.48
+    },
+    {
+      "texto": "el",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "primero",
+      "inicio": 8.68,
+      "fin": 8.96
+    },
+    {
+      "texto": "que",
+      "inicio": 8.98,
+      "fin": 9.04
+    },
+    {
+      "texto": "encuentra,",
+      "inicio": 9.104,
+      "fin": 10.0
+    },
+    {
+      "texto": "de",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "arriba",
+      "inicio": 10.133,
+      "fin": 10.32
+    },
+    {
+      "texto": "hacia",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "abajo:",
+      "inicio": 10.587,
+      "fin": 11.2
+    },
+    {
+      "texto": "treinta",
+      "inicio": 11.22,
+      "fin": 11.52
+    },
+    {
+      "texto": "y",
+      "inicio": 11.6,
+      "fin": 11.68
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 11.733,
+      "fin": 12.16
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.336,
+      "fin": 13.04
+    },
+    {
+      "texto": "yo",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "quiero",
+      "inicio": 13.154,
+      "fin": 13.36
+    },
+    {
+      "texto": "el",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "último",
+      "inicio": 13.486,
+      "fin": 13.76
+    },
+    {
+      "texto": "precio.",
+      "inicio": 13.829,
+      "fin": 14.32
+    },
+    {
+      "texto": "Para",
+      "inicio": 14.464,
+      "fin": 15.04
+    },
+    {
+      "texto": "eso",
+      "inicio": 15.1,
+      "fin": 15.28
+    },
+    {
+      "texto": "existe",
+      "inicio": 15.337,
+      "fin": 15.68
+    },
+    {
+      "texto": "el",
+      "inicio": 15.76,
+      "fin": 15.92
+    },
+    {
+      "texto": "sexto",
+      "inicio": 16.0,
+      "fin": 16.56
+    },
+    {
+      "texto": "argumento,",
+      "inicio": 16.587,
+      "fin": 17.12
+    },
+    {
+      "texto": "el",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "modo",
+      "inicio": 17.36,
+      "fin": 17.68
+    },
+    {
+      "texto": "de",
+      "inicio": 17.733,
+      "fin": 17.84
+    },
+    {
+      "texto": "búsqueda.",
+      "inicio": 17.902,
+      "fin": 18.48
+    },
+    {
+      "texto": "Dejo",
+      "inicio": 18.8,
+      "fin": 19.6
+    },
+    {
+      "texto": "el",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 19.733,
+      "fin": 20.08
+    },
+    {
+      "texto": "vacío,",
+      "inicio": 20.14,
+      "fin": 21.12
+    },
+    {
+      "texto": "en",
+      "inicio": 21.147,
+      "fin": 21.2
+    },
+    {
+      "texto": "el",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "quinto",
+      "inicio": 21.413,
+      "fin": 21.92
+    },
+    {
+      "texto": "pongo",
+      "inicio": 22.04,
+      "fin": 22.4
+    },
+    {
+      "texto": "cero,",
+      "inicio": 22.48,
+      "fin": 22.88
+    },
+    {
+      "texto": "para",
+      "inicio": 22.976,
+      "fin": 23.36
+    },
+    {
+      "texto": "coincidencia",
+      "inicio": 23.413,
+      "fin": 24.0
+    },
+    {
+      "texto": "exacta,",
+      "inicio": 24.08,
+      "fin": 25.28
+    },
+    {
+      "texto": "y",
+      "inicio": 25.32,
+      "fin": 25.36
+    },
+    {
+      "texto": "en",
+      "inicio": 25.413,
+      "fin": 25.52
+    },
+    {
+      "texto": "el",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "sexto,",
+      "inicio": 25.696,
+      "fin": 26.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 26.4,
+      "fin": 26.8
+    },
+    {
+      "texto": "uno:",
+      "inicio": 26.86,
+      "fin": 27.76
+    },
+    {
+      "texto": "buscar",
+      "inicio": 27.817,
+      "fin": 28.16
+    },
+    {
+      "texto": "de",
+      "inicio": 28.187,
+      "fin": 28.24
+    },
+    {
+      "texto": "abajo",
+      "inicio": 28.293,
+      "fin": 28.72
+    },
+    {
+      "texto": "hacia",
+      "inicio": 28.773,
+      "fin": 29.04
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 29.093,
+      "fin": 29.52
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 29.691,
+      "fin": 31.12
+    },
+    {
+      "texto": "treinta",
+      "inicio": 31.2,
+      "fin": 31.6
+    },
+    {
+      "texto": "y",
+      "inicio": 31.64,
+      "fin": 31.68
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 31.76,
+      "fin": 32.28
+    },
+    {
+      "texto": "el",
+      "inicio": 32.373,
+      "fin": 32.56
+    },
+    {
+      "texto": "precio",
+      "inicio": 32.629,
+      "fin": 33.04
+    },
+    {
+      "texto": "más",
+      "inicio": 33.12,
+      "fin": 33.36
+    },
+    {
+      "texto": "reciente.",
+      "inicio": 33.42,
+      "fin": 34.08
+    }
+  ]
+}

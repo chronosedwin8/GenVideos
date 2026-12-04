@@ -1,0 +1,375 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: el bono de ventas",
+  "texto": "Segundo ejemplo, ahora con números. La empresa paga un bono del cinco por ciento a quien venda mil o más. Escribo: si, F tres mayor o igual a mil, punto y coma, F tres por cinco por ciento, punto y coma, cero. Ana vendió mil doscientos: bono de sesenta. Luis vendió ochocientos: cero. Y Marta, con mil exactos, recibe cincuenta. Fíjate que aquí los resultados no llevan comillas, porque son cálculos, no textos.",
+  "texto_tts": "Segundo ejemplo, ahora con números. La empresa paga un bono del cinco por ciento a quien venda mil o más. Escribo: si, F tres mayor o igual a mil, punto y coma, F tres por cinco por ciento, punto y coma, cero. Ana vendió mil doscientos: bono de sesenta. Luis vendió ochocientos: cero. Y Marta, con mil exactos, recibe cincuenta. Fíjate que aquí los resultados no llevan comillas, porque son cálculos, no textos.",
+  "modelo": "eleven_v3",
+  "duracion": 40.48,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.39,
+      "fin": 1.12
+    },
+    {
+      "texto": "ahora",
+      "inicio": 1.16,
+      "fin": 1.36
+    },
+    {
+      "texto": "con",
+      "inicio": 1.4,
+      "fin": 1.52
+    },
+    {
+      "texto": "números.",
+      "inicio": 1.59,
+      "fin": 2.24
+    },
+    {
+      "texto": "La",
+      "inicio": 2.48,
+      "fin": 2.96
+    },
+    {
+      "texto": "empresa",
+      "inicio": 3.03,
+      "fin": 3.52
+    },
+    {
+      "texto": "paga",
+      "inicio": 3.56,
+      "fin": 3.76
+    },
+    {
+      "texto": "un",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "bono",
+      "inicio": 3.98,
+      "fin": 4.24
+    },
+    {
+      "texto": "del",
+      "inicio": 4.28,
+      "fin": 4.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 4.467,
+      "fin": 4.8
+    },
+    {
+      "texto": "por",
+      "inicio": 4.86,
+      "fin": 5.04
+    },
+    {
+      "texto": "ciento",
+      "inicio": 5.12,
+      "fin": 5.52
+    },
+    {
+      "texto": "a",
+      "inicio": 5.68,
+      "fin": 5.84
+    },
+    {
+      "texto": "quien",
+      "inicio": 5.893,
+      "fin": 6.16
+    },
+    {
+      "texto": "venda",
+      "inicio": 6.227,
+      "fin": 6.56
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.7,
+      "fin": 7.12
+    },
+    {
+      "texto": "o",
+      "inicio": 7.28,
+      "fin": 7.44
+    },
+    {
+      "texto": "más.",
+      "inicio": 7.56,
+      "fin": 8.08
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 8.507,
+      "fin": 10.32
+    },
+    {
+      "texto": "si,",
+      "inicio": 10.4,
+      "fin": 10.8
+    },
+    {
+      "texto": "F",
+      "inicio": 11.04,
+      "fin": 11.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.344,
+      "fin": 11.6
+    },
+    {
+      "texto": "mayor",
+      "inicio": 11.707,
+      "fin": 12.24
+    },
+    {
+      "texto": "o",
+      "inicio": 12.28,
+      "fin": 12.32
+    },
+    {
+      "texto": "igual",
+      "inicio": 12.373,
+      "fin": 12.64
+    },
+    {
+      "texto": "a",
+      "inicio": 12.68,
+      "fin": 12.72
+    },
+    {
+      "texto": "mil,",
+      "inicio": 12.8,
+      "fin": 13.68
+    },
+    {
+      "texto": "punto",
+      "inicio": 13.72,
+      "fin": 13.92
+    },
+    {
+      "texto": "y",
+      "inicio": 14.0,
+      "fin": 14.08
+    },
+    {
+      "texto": "coma,",
+      "inicio": 14.144,
+      "fin": 14.64
+    },
+    {
+      "texto": "F",
+      "inicio": 14.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.328,
+      "fin": 15.52
+    },
+    {
+      "texto": "por",
+      "inicio": 15.62,
+      "fin": 15.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 16.0,
+      "fin": 16.4
+    },
+    {
+      "texto": "por",
+      "inicio": 16.44,
+      "fin": 16.56
+    },
+    {
+      "texto": "ciento,",
+      "inicio": 16.64,
+      "fin": 17.76
+    },
+    {
+      "texto": "punto",
+      "inicio": 17.8,
+      "fin": 18.0
+    },
+    {
+      "texto": "y",
+      "inicio": 18.04,
+      "fin": 18.08
+    },
+    {
+      "texto": "coma,",
+      "inicio": 18.16,
+      "fin": 18.64
+    },
+    {
+      "texto": "cero.",
+      "inicio": 18.84,
+      "fin": 19.36
+    },
+    {
+      "texto": "Ana",
+      "inicio": 19.74,
+      "fin": 20.88
+    },
+    {
+      "texto": "vendió",
+      "inicio": 20.96,
+      "fin": 21.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 21.54,
+      "fin": 21.84
+    },
+    {
+      "texto": "doscientos:",
+      "inicio": 21.92,
+      "fin": 23.2
+    },
+    {
+      "texto": "bono",
+      "inicio": 23.26,
+      "fin": 23.52
+    },
+    {
+      "texto": "de",
+      "inicio": 23.573,
+      "fin": 23.68
+    },
+    {
+      "texto": "sesenta.",
+      "inicio": 23.74,
+      "fin": 24.4
+    },
+    {
+      "texto": "Luis",
+      "inicio": 24.64,
+      "fin": 25.6
+    },
+    {
+      "texto": "vendió",
+      "inicio": 25.664,
+      "fin": 26.16
+    },
+    {
+      "texto": "ochocientos:",
+      "inicio": 26.24,
+      "fin": 27.68
+    },
+    {
+      "texto": "cero.",
+      "inicio": 27.72,
+      "fin": 28.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.6,
+      "fin": 28.96
+    },
+    {
+      "texto": "Marta,",
+      "inicio": 29.04,
+      "fin": 29.76
+    },
+    {
+      "texto": "con",
+      "inicio": 29.8,
+      "fin": 29.92
+    },
+    {
+      "texto": "mil",
+      "inicio": 29.98,
+      "fin": 30.16
+    },
+    {
+      "texto": "exactos,",
+      "inicio": 30.253,
+      "fin": 31.12
+    },
+    {
+      "texto": "recibe",
+      "inicio": 31.2,
+      "fin": 31.68
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 31.84,
+      "fin": 32.88
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 33.48,
+      "fin": 34.4
+    },
+    {
+      "texto": "que",
+      "inicio": 34.42,
+      "fin": 34.48
+    },
+    {
+      "texto": "aquí",
+      "inicio": 34.56,
+      "fin": 34.88
+    },
+    {
+      "texto": "los",
+      "inicio": 34.96,
+      "fin": 35.2
+    },
+    {
+      "texto": "resultados",
+      "inicio": 35.258,
+      "fin": 35.84
+    },
+    {
+      "texto": "no",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "llevan",
+      "inicio": 36.032,
+      "fin": 36.32
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 36.38,
+      "fin": 37.6
+    },
+    {
+      "texto": "porque",
+      "inicio": 37.634,
+      "fin": 37.84
+    },
+    {
+      "texto": "son",
+      "inicio": 37.92,
+      "fin": 38.16
+    },
+    {
+      "texto": "cálculos,",
+      "inicio": 38.32,
+      "fin": 39.44
+    },
+    {
+      "texto": "no",
+      "inicio": 39.52,
+      "fin": 39.68
+    },
+    {
+      "texto": "textos.",
+      "inicio": 39.76,
+      "fin": 40.48
+    }
+  ]
+}

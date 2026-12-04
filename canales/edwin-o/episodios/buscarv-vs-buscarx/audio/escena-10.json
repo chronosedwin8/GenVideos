@@ -1,0 +1,325 @@
+{
+  "num": "10",
+  "titulo": "Prueba 4: buscar hacia la izquierda",
+  "texto": "Prueba cuatro. Ahora quiero lo contrario: tengo el nombre del producto, batería, y necesito su código, que está a la izquierda. Buscar uve no puede, porque siempre busca en la primera columna de la tabla y solo devuelve hacia la derecha. Buscar equis lo hace sin problema: busco batería en la columna de productos y devuelvo la columna de códigos. P trescientos diez.",
+  "texto_tts": "Prueba cuatro. Ahora quiero lo contrario: tengo el nombre del producto, batería, y necesito su código, que está a la izquierda. Buscar uve no puede, porque siempre busca en la primera columna de la tabla y solo devuelve hacia la derecha. Buscar equis lo hace sin problema: busco batería en la columna de productos y devuelvo la columna de códigos. P trescientos diez.",
+  "modelo": "eleven_v3",
+  "duracion": 27.44,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 0.32,
+      "fin": 0.88
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 1.173,
+      "fin": 1.84
+    },
+    {
+      "texto": "quiero",
+      "inicio": 1.886,
+      "fin": 2.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "contrario:",
+      "inicio": 2.304,
+      "fin": 3.36
+    },
+    {
+      "texto": "tengo",
+      "inicio": 3.4,
+      "fin": 3.6
+    },
+    {
+      "texto": "el",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "nombre",
+      "inicio": 3.817,
+      "fin": 4.16
+    },
+    {
+      "texto": "del",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "producto,",
+      "inicio": 4.391,
+      "fin": 5.2
+    },
+    {
+      "texto": "batería,",
+      "inicio": 5.28,
+      "fin": 6.0
+    },
+    {
+      "texto": "y",
+      "inicio": 6.4,
+      "fin": 6.8
+    },
+    {
+      "texto": "necesito",
+      "inicio": 6.853,
+      "fin": 7.36
+    },
+    {
+      "texto": "su",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "código,",
+      "inicio": 7.6,
+      "fin": 8.24
+    },
+    {
+      "texto": "que",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "está",
+      "inicio": 8.432,
+      "fin": 8.56
+    },
+    {
+      "texto": "a",
+      "inicio": 8.58,
+      "fin": 8.6
+    },
+    {
+      "texto": "la",
+      "inicio": 8.613,
+      "fin": 8.64
+    },
+    {
+      "texto": "izquierda.",
+      "inicio": 8.693,
+      "fin": 9.88
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 10.03,
+      "fin": 10.64
+    },
+    {
+      "texto": "uve",
+      "inicio": 10.72,
+      "fin": 11.04
+    },
+    {
+      "texto": "no",
+      "inicio": 11.147,
+      "fin": 11.36
+    },
+    {
+      "texto": "puede,",
+      "inicio": 11.427,
+      "fin": 11.84
+    },
+    {
+      "texto": "porque",
+      "inicio": 11.897,
+      "fin": 12.24
+    },
+    {
+      "texto": "siempre",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "busca",
+      "inicio": 12.613,
+      "fin": 12.88
+    },
+    {
+      "texto": "en",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "la",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "primera",
+      "inicio": 13.16,
+      "fin": 13.44
+    },
+    {
+      "texto": "columna",
+      "inicio": 13.49,
+      "fin": 13.84
+    },
+    {
+      "texto": "de",
+      "inicio": 13.893,
+      "fin": 14.0
+    },
+    {
+      "texto": "la",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "tabla",
+      "inicio": 14.187,
+      "fin": 14.72
+    },
+    {
+      "texto": "y",
+      "inicio": 14.84,
+      "fin": 14.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.04,
+      "fin": 15.36
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 15.413,
+      "fin": 15.84
+    },
+    {
+      "texto": "hacia",
+      "inicio": 15.88,
+      "fin": 16.08
+    },
+    {
+      "texto": "la",
+      "inicio": 16.107,
+      "fin": 16.16
+    },
+    {
+      "texto": "derecha.",
+      "inicio": 16.208,
+      "fin": 17.2
+    },
+    {
+      "texto": "Buscar",
+      "inicio": 17.34,
+      "fin": 17.92
+    },
+    {
+      "texto": "equis",
+      "inicio": 17.96,
+      "fin": 18.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.293,
+      "fin": 18.4
+    },
+    {
+      "texto": "hace",
+      "inicio": 18.432,
+      "fin": 18.56
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.6,
+      "fin": 18.72
+    },
+    {
+      "texto": "problema:",
+      "inicio": 18.782,
+      "fin": 19.36
+    },
+    {
+      "texto": "busco",
+      "inicio": 19.56,
+      "fin": 20.24
+    },
+    {
+      "texto": "batería",
+      "inicio": 20.28,
+      "fin": 20.72
+    },
+    {
+      "texto": "en",
+      "inicio": 20.773,
+      "fin": 20.88
+    },
+    {
+      "texto": "la",
+      "inicio": 20.907,
+      "fin": 20.96
+    },
+    {
+      "texto": "columna",
+      "inicio": 21.01,
+      "fin": 21.36
+    },
+    {
+      "texto": "de",
+      "inicio": 21.387,
+      "fin": 21.44
+    },
+    {
+      "texto": "productos",
+      "inicio": 21.52,
+      "fin": 22.24
+    },
+    {
+      "texto": "y",
+      "inicio": 22.36,
+      "fin": 22.48
+    },
+    {
+      "texto": "devuelvo",
+      "inicio": 22.54,
+      "fin": 22.96
+    },
+    {
+      "texto": "la",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "columna",
+      "inicio": 23.1,
+      "fin": 23.52
+    },
+    {
+      "texto": "de",
+      "inicio": 23.547,
+      "fin": 23.6
+    },
+    {
+      "texto": "códigos.",
+      "inicio": 23.68,
+      "fin": 25.0
+    },
+    {
+      "texto": "P",
+      "inicio": 25.34,
+      "fin": 25.68
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 25.76,
+      "fin": 26.64
+    },
+    {
+      "texto": "diez.",
+      "inicio": 26.74,
+      "fin": 27.44
+    }
+  ]
+}

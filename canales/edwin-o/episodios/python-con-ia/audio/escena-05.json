@@ -1,0 +1,291 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una carpeta con tres libros de Excel, uno por mes, con las ventas de una tienda. Y el pedido de siempre: Une las ventas de los tres meses y sácame el total por producto. Y que sirva para los próximos meses también. Un trabajo perfecto para un programa de Python.",
+  "texto_tts": "El escenario: una carpeta con tres libros de Excel, uno por mes, con las ventas de una tienda. Y el pedido de siempre: {jefe}Une las ventas de los tres meses y sácame el total por producto. Y que sirva para los próximos meses también.{/jefe} Un trabajo perfecto para un programa de Python.",
+  "modelo": "eleven_v3",
+  "duracion": 17.3,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.12,
+      "fin": 1.36
+    },
+    {
+      "texto": "una",
+      "inicio": 1.42,
+      "fin": 1.6
+    },
+    {
+      "texto": "carpeta",
+      "inicio": 1.664,
+      "fin": 2.16
+    },
+    {
+      "texto": "con",
+      "inicio": 2.2,
+      "fin": 2.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.368,
+      "fin": 2.56
+    },
+    {
+      "texto": "libros",
+      "inicio": 2.617,
+      "fin": 2.96
+    },
+    {
+      "texto": "de",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 3.12,
+      "fin": 3.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 3.88,
+      "fin": 4.0
+    },
+    {
+      "texto": "por",
+      "inicio": 4.06,
+      "fin": 4.24
+    },
+    {
+      "texto": "mes,",
+      "inicio": 4.34,
+      "fin": 4.72
+    },
+    {
+      "texto": "con",
+      "inicio": 4.76,
+      "fin": 4.88
+    },
+    {
+      "texto": "las",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "ventas",
+      "inicio": 5.097,
+      "fin": 5.44
+    },
+    {
+      "texto": "de",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "una",
+      "inicio": 5.56,
+      "fin": 5.68
+    },
+    {
+      "texto": "tienda.",
+      "inicio": 5.733,
+      "fin": 6.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.6,
+      "fin": 6.96
+    },
+    {
+      "texto": "el",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "pedido",
+      "inicio": 7.109,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 7.68,
+      "fin": 8.4
+    },
+    {
+      "texto": "Une",
+      "inicio": 8.65,
+      "fin": 8.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 8.85,
+      "fin": 8.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ventas",
+      "inicio": 9.027,
+      "fin": 9.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 9.397,
+      "fin": 9.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "los",
+      "inicio": 9.47,
+      "fin": 9.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.578,
+      "fin": 9.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "meses",
+      "inicio": 9.85,
+      "fin": 10.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 10.37,
+      "fin": 10.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "sácame",
+      "inicio": 10.53,
+      "fin": 10.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 10.943,
+      "fin": 11.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "total",
+      "inicio": 11.077,
+      "fin": 11.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 11.25,
+      "fin": 11.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "producto.",
+      "inicio": 11.432,
+      "fin": 12.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.29,
+      "fin": 12.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 12.59,
+      "fin": 12.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "sirva",
+      "inicio": 12.69,
+      "fin": 12.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 12.922,
+      "fin": 13.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "los",
+      "inicio": 13.09,
+      "fin": 13.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "próximos",
+      "inicio": 13.25,
+      "fin": 13.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "meses",
+      "inicio": 13.743,
+      "fin": 14.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "también.",
+      "inicio": 14.07,
+      "fin": 14.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Un",
+      "inicio": 14.82,
+      "fin": 14.9
+    },
+    {
+      "texto": "trabajo",
+      "inicio": 14.96,
+      "fin": 15.38
+    },
+    {
+      "texto": "perfecto",
+      "inicio": 15.44,
+      "fin": 15.98
+    },
+    {
+      "texto": "para",
+      "inicio": 16.004,
+      "fin": 16.1
+    },
+    {
+      "texto": "un",
+      "inicio": 16.127,
+      "fin": 16.18
+    },
+    {
+      "texto": "programa",
+      "inicio": 16.233,
+      "fin": 16.66
+    },
+    {
+      "texto": "de",
+      "inicio": 16.687,
+      "fin": 16.74
+    },
+    {
+      "texto": "Python.",
+      "inicio": 16.809,
+      "fin": 17.3
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Veo dos nombres. Excel dice que hay tres. ¿Quién miente?",
+  "texto_tts": "[curious] Veo dos nombres. Excel dice que hay tres. ¿Quién miente?",
+  "modelo": "eleven_v3",
+  "duracion": 3.84,
+  "palabras": [
+    {
+      "texto": "Veo",
+      "inicio": 0.24,
+      "fin": 0.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.47,
+      "fin": 0.56
+    },
+    {
+      "texto": "nombres.",
+      "inicio": 0.61,
+      "fin": 1.16
+    },
+    {
+      "texto": "Excel",
+      "inicio": 1.193,
+      "fin": 1.36
+    },
+    {
+      "texto": "dice",
+      "inicio": 1.408,
+      "fin": 1.6
+    },
+    {
+      "texto": "que",
+      "inicio": 1.62,
+      "fin": 1.68
+    },
+    {
+      "texto": "hay",
+      "inicio": 1.72,
+      "fin": 1.84
+    },
+    {
+      "texto": "tres.",
+      "inicio": 1.952,
+      "fin": 2.48
+    },
+    {
+      "texto": "¿Quién",
+      "inicio": 2.8,
+      "fin": 3.28
+    },
+    {
+      "texto": "miente?",
+      "inicio": 3.32,
+      "fin": 3.84
+    }
+  ]
+}

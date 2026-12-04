@@ -1,0 +1,300 @@
+{
+  "num": "14",
+  "titulo": "La versión revisada",
+  "texto": "Entonces escribí una versión revisada, de diecinueve líneas. La diferencia está en tres líneas: convierte el precio a número y, si alguna venta no tiene un precio válido, avisa cuál es, en qué archivo y cuántas unidades. Al ejecutarla, mostró la venta de los trece cafés. Ahora el total viene con una advertencia, en lugar de una mentira.",
+  "texto_tts": "Entonces escribí una versión revisada, de diecinueve líneas. La diferencia está en tres líneas: convierte el precio a número y, si alguna venta no tiene un precio válido, avisa cuál es, en qué archivo y cuántas unidades. Al ejecutarla, mostró la venta de los trece cafés. Ahora el total viene con una advertencia, en lugar de una mentira.",
+  "modelo": "eleven_v3",
+  "duracion": 23.2,
+  "palabras": [
+    {
+      "texto": "Entonces",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "escribí",
+      "inicio": 0.293,
+      "fin": 0.64
+    },
+    {
+      "texto": "una",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "versión",
+      "inicio": 0.84,
+      "fin": 1.12
+    },
+    {
+      "texto": "revisada,",
+      "inicio": 1.187,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.92,
+      "fin": 2.08
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 2.12,
+      "fin": 2.56
+    },
+    {
+      "texto": "líneas.",
+      "inicio": 2.64,
+      "fin": 3.28
+    },
+    {
+      "texto": "La",
+      "inicio": 3.573,
+      "fin": 4.16
+    },
+    {
+      "texto": "diferencia",
+      "inicio": 4.204,
+      "fin": 4.64
+    },
+    {
+      "texto": "está",
+      "inicio": 4.672,
+      "fin": 4.8
+    },
+    {
+      "texto": "en",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.992,
+      "fin": 5.12
+    },
+    {
+      "texto": "líneas:",
+      "inicio": 5.2,
+      "fin": 6.48
+    },
+    {
+      "texto": "convierte",
+      "inicio": 6.512,
+      "fin": 6.96
+    },
+    {
+      "texto": "el",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "precio",
+      "inicio": 7.097,
+      "fin": 7.44
+    },
+    {
+      "texto": "a",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "número",
+      "inicio": 7.771,
+      "fin": 8.32
+    },
+    {
+      "texto": "y,",
+      "inicio": 8.6,
+      "fin": 8.96
+    },
+    {
+      "texto": "si",
+      "inicio": 9.2,
+      "fin": 9.68
+    },
+    {
+      "texto": "alguna",
+      "inicio": 9.726,
+      "fin": 10.0
+    },
+    {
+      "texto": "venta",
+      "inicio": 10.067,
+      "fin": 10.4
+    },
+    {
+      "texto": "no",
+      "inicio": 10.453,
+      "fin": 10.56
+    },
+    {
+      "texto": "tiene",
+      "inicio": 10.587,
+      "fin": 10.72
+    },
+    {
+      "texto": "un",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "precio",
+      "inicio": 10.857,
+      "fin": 11.2
+    },
+    {
+      "texto": "válido,",
+      "inicio": 11.257,
+      "fin": 11.76
+    },
+    {
+      "texto": "avisa",
+      "inicio": 11.813,
+      "fin": 12.16
+    },
+    {
+      "texto": "cuál",
+      "inicio": 12.24,
+      "fin": 12.48
+    },
+    {
+      "texto": "es,",
+      "inicio": 12.587,
+      "fin": 12.96
+    },
+    {
+      "texto": "en",
+      "inicio": 13.227,
+      "fin": 13.76
+    },
+    {
+      "texto": "qué",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "archivo",
+      "inicio": 13.98,
+      "fin": 14.4
+    },
+    {
+      "texto": "y",
+      "inicio": 14.48,
+      "fin": 14.56
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 14.64,
+      "fin": 14.96
+    },
+    {
+      "texto": "unidades.",
+      "inicio": 15.031,
+      "fin": 15.76
+    },
+    {
+      "texto": "Al",
+      "inicio": 16.027,
+      "fin": 16.56
+    },
+    {
+      "texto": "ejecutarla,",
+      "inicio": 16.608,
+      "fin": 17.44
+    },
+    {
+      "texto": "mostró",
+      "inicio": 17.48,
+      "fin": 17.76
+    },
+    {
+      "texto": "la",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "venta",
+      "inicio": 17.88,
+      "fin": 18.08
+    },
+    {
+      "texto": "de",
+      "inicio": 18.107,
+      "fin": 18.16
+    },
+    {
+      "texto": "los",
+      "inicio": 18.18,
+      "fin": 18.24
+    },
+    {
+      "texto": "trece",
+      "inicio": 18.3,
+      "fin": 18.64
+    },
+    {
+      "texto": "cafés.",
+      "inicio": 18.72,
+      "fin": 19.36
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 19.6,
+      "fin": 20.16
+    },
+    {
+      "texto": "el",
+      "inicio": 20.187,
+      "fin": 20.24
+    },
+    {
+      "texto": "total",
+      "inicio": 20.293,
+      "fin": 20.56
+    },
+    {
+      "texto": "viene",
+      "inicio": 20.6,
+      "fin": 20.8
+    },
+    {
+      "texto": "con",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "una",
+      "inicio": 21.0,
+      "fin": 21.12
+    },
+    {
+      "texto": "advertencia,",
+      "inicio": 21.177,
+      "fin": 22.08
+    },
+    {
+      "texto": "en",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "lugar",
+      "inicio": 22.2,
+      "fin": 22.4
+    },
+    {
+      "texto": "de",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "una",
+      "inicio": 22.52,
+      "fin": 22.64
+    },
+    {
+      "texto": "mentira.",
+      "inicio": 22.688,
+      "fin": 23.2
+    }
+  ]
+}

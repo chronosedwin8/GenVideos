@@ -1,0 +1,255 @@
+{
+  "num": "08",
+  "titulo": "La fórmula que cambia de resultado",
+  "texto": "Y ahora, la fórmula del principio. Filtro las ventas de la zona Norte, las ordeno por monto con menos uno, y pido el primer monto. En Excel, menos uno significa de mayor a menor, y el primero es cuatrocientos cincuenta. En Google Sheets dio ciento cincuenta: el más pequeño.",
+  "texto_tts": "Y ahora, la fórmula del principio. Filtro las ventas de la zona Norte, las ordeno por monto con menos uno, y pido el primer monto. En Excel, menos uno significa de mayor a menor, y el primero es cuatrocientos cincuenta. En Google Sheets dio ciento cincuenta: el más pequeño.",
+  "modelo": "eleven_v3",
+  "duracion": 19.44,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "ahora,",
+      "inicio": 0.133,
+      "fin": 0.48
+    },
+    {
+      "texto": "la",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 0.68,
+      "fin": 1.04
+    },
+    {
+      "texto": "del",
+      "inicio": 1.06,
+      "fin": 1.12
+    },
+    {
+      "texto": "principio.",
+      "inicio": 1.192,
+      "fin": 1.841
+    },
+    {
+      "texto": "Filtro",
+      "inicio": 2.0,
+      "fin": 2.48
+    },
+    {
+      "texto": "las",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "ventas",
+      "inicio": 2.709,
+      "fin": 3.12
+    },
+    {
+      "texto": "de",
+      "inicio": 3.147,
+      "fin": 3.2
+    },
+    {
+      "texto": "la",
+      "inicio": 3.227,
+      "fin": 3.28
+    },
+    {
+      "texto": "zona",
+      "inicio": 3.344,
+      "fin": 3.6
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 3.68,
+      "fin": 4.24
+    },
+    {
+      "texto": "las",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "ordeno",
+      "inicio": 4.547,
+      "fin": 4.96
+    },
+    {
+      "texto": "por",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "monto",
+      "inicio": 5.2,
+      "fin": 5.68
+    },
+    {
+      "texto": "con",
+      "inicio": 5.74,
+      "fin": 5.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.973,
+      "fin": 6.24
+    },
+    {
+      "texto": "uno,",
+      "inicio": 6.32,
+      "fin": 6.8
+    },
+    {
+      "texto": "y",
+      "inicio": 7.04,
+      "fin": 7.28
+    },
+    {
+      "texto": "pido",
+      "inicio": 7.36,
+      "fin": 7.68
+    },
+    {
+      "texto": "el",
+      "inicio": 7.76,
+      "fin": 7.92
+    },
+    {
+      "texto": "primer",
+      "inicio": 7.966,
+      "fin": 8.24
+    },
+    {
+      "texto": "monto.",
+      "inicio": 8.32,
+      "fin": 8.8
+    },
+    {
+      "texto": "En",
+      "inicio": 9.04,
+      "fin": 9.52
+    },
+    {
+      "texto": "Excel,",
+      "inicio": 9.587,
+      "fin": 10.08
+    },
+    {
+      "texto": "menos",
+      "inicio": 10.12,
+      "fin": 10.32
+    },
+    {
+      "texto": "uno",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "significa",
+      "inicio": 10.624,
+      "fin": 11.2
+    },
+    {
+      "texto": "de",
+      "inicio": 11.28,
+      "fin": 11.44
+    },
+    {
+      "texto": "mayor",
+      "inicio": 11.493,
+      "fin": 11.76
+    },
+    {
+      "texto": "a",
+      "inicio": 11.86,
+      "fin": 11.96
+    },
+    {
+      "texto": "menor,",
+      "inicio": 11.993,
+      "fin": 12.64
+    },
+    {
+      "texto": "y",
+      "inicio": 12.68,
+      "fin": 12.72
+    },
+    {
+      "texto": "el",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "primero",
+      "inicio": 12.87,
+      "fin": 13.36
+    },
+    {
+      "texto": "es",
+      "inicio": 13.467,
+      "fin": 13.68
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 13.76,
+      "fin": 14.48
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 14.56,
+      "fin": 15.2
+    },
+    {
+      "texto": "En",
+      "inicio": 15.44,
+      "fin": 15.92
+    },
+    {
+      "texto": "Google",
+      "inicio": 15.966,
+      "fin": 16.24
+    },
+    {
+      "texto": "Sheets",
+      "inicio": 16.297,
+      "fin": 16.64
+    },
+    {
+      "texto": "dio",
+      "inicio": 16.74,
+      "fin": 17.04
+    },
+    {
+      "texto": "ciento",
+      "inicio": 17.2,
+      "fin": 17.6
+    },
+    {
+      "texto": "cincuenta:",
+      "inicio": 17.68,
+      "fin": 18.44
+    },
+    {
+      "texto": "el",
+      "inicio": 18.507,
+      "fin": 18.64
+    },
+    {
+      "texto": "más",
+      "inicio": 18.68,
+      "fin": 18.8
+    },
+    {
+      "texto": "pequeño.",
+      "inicio": 18.853,
+      "fin": 19.44
+    }
+  ]
+}

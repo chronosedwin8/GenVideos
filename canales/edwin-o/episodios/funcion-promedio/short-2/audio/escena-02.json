@@ -1,0 +1,365 @@
+{
+  "num": "02",
+  "titulo": "El ponderado",
+  "texto": "El grupo A tiene dos estudiantes con promedio de noventa. El grupo B tiene ocho, con promedio de setenta. Si sacas el promedio de los dos promedios, te da ochenta. Pero el grupo B pesa cuatro veces más. El promedio real del curso es setenta y cuatro, y se calcula con suma producto de estudiantes por promedio, dividido entre el total de estudiantes. Nunca promedies promedios de grupos de distinto tamaño.",
+  "texto_tts": "El grupo A tiene dos estudiantes con promedio de noventa. El grupo B tiene ocho, con promedio de setenta. Si sacas el promedio de los dos promedios, te da ochenta. Pero el grupo B pesa cuatro veces más. El promedio real del curso es setenta y cuatro, y se calcula con suma producto de estudiantes por promedio, dividido entre el total de estudiantes. Nunca promedies promedios de grupos de distinto tamaño.",
+  "modelo": "eleven_v3",
+  "duracion": 33.04,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "grupo",
+      "inicio": 0.213,
+      "fin": 0.48
+    },
+    {
+      "texto": "A",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.787,
+      "fin": 1.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.18,
+      "fin": 1.36
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 1.42,
+      "fin": 2.08
+    },
+    {
+      "texto": "con",
+      "inicio": 2.12,
+      "fin": 2.24
+    },
+    {
+      "texto": "promedio",
+      "inicio": 2.304,
+      "fin": 2.72
+    },
+    {
+      "texto": "de",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "noventa.",
+      "inicio": 2.853,
+      "fin": 3.44
+    },
+    {
+      "texto": "El",
+      "inicio": 3.787,
+      "fin": 4.48
+    },
+    {
+      "texto": "grupo",
+      "inicio": 4.533,
+      "fin": 4.8
+    },
+    {
+      "texto": "B",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.107,
+      "fin": 5.44
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 5.6,
+      "fin": 6.0
+    },
+    {
+      "texto": "con",
+      "inicio": 6.1,
+      "fin": 6.4
+    },
+    {
+      "texto": "promedio",
+      "inicio": 6.448,
+      "fin": 6.88
+    },
+    {
+      "texto": "de",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 7.02,
+      "fin": 7.6
+    },
+    {
+      "texto": "Si",
+      "inicio": 7.893,
+      "fin": 8.48
+    },
+    {
+      "texto": "sacas",
+      "inicio": 8.54,
+      "fin": 8.8
+    },
+    {
+      "texto": "el",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "promedio",
+      "inicio": 8.928,
+      "fin": 9.44
+    },
+    {
+      "texto": "de",
+      "inicio": 9.52,
+      "fin": 9.68
+    },
+    {
+      "texto": "los",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "promedios,",
+      "inicio": 10.064,
+      "fin": 11.2
+    },
+    {
+      "texto": "te",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "da",
+      "inicio": 11.333,
+      "fin": 11.44
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 11.48,
+      "fin": 12.08
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.304,
+      "fin": 13.2
+    },
+    {
+      "texto": "el",
+      "inicio": 13.227,
+      "fin": 13.28
+    },
+    {
+      "texto": "grupo",
+      "inicio": 13.347,
+      "fin": 13.68
+    },
+    {
+      "texto": "B",
+      "inicio": 13.84,
+      "fin": 14.0
+    },
+    {
+      "texto": "pesa",
+      "inicio": 14.12,
+      "fin": 14.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 14.629,
+      "fin": 15.04
+    },
+    {
+      "texto": "veces",
+      "inicio": 15.107,
+      "fin": 15.44
+    },
+    {
+      "texto": "más.",
+      "inicio": 15.56,
+      "fin": 16.08
+    },
+    {
+      "texto": "El",
+      "inicio": 16.4,
+      "fin": 17.04
+    },
+    {
+      "texto": "promedio",
+      "inicio": 17.12,
+      "fin": 17.68
+    },
+    {
+      "texto": "real",
+      "inicio": 17.76,
+      "fin": 18.08
+    },
+    {
+      "texto": "del",
+      "inicio": 18.12,
+      "fin": 18.24
+    },
+    {
+      "texto": "curso",
+      "inicio": 18.333,
+      "fin": 18.8
+    },
+    {
+      "texto": "es",
+      "inicio": 18.933,
+      "fin": 19.2
+    },
+    {
+      "texto": "setenta",
+      "inicio": 19.24,
+      "fin": 19.6
+    },
+    {
+      "texto": "y",
+      "inicio": 19.68,
+      "fin": 19.76
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 19.817,
+      "fin": 20.32
+    },
+    {
+      "texto": "y",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "texto": "se",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "calcula",
+      "inicio": 21.029,
+      "fin": 21.52
+    },
+    {
+      "texto": "con",
+      "inicio": 21.6,
+      "fin": 21.84
+    },
+    {
+      "texto": "suma",
+      "inicio": 22.0,
+      "fin": 22.64
+    },
+    {
+      "texto": "producto",
+      "inicio": 22.72,
+      "fin": 23.36
+    },
+    {
+      "texto": "de",
+      "inicio": 23.44,
+      "fin": 23.6
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 23.667,
+      "fin": 24.4
+    },
+    {
+      "texto": "por",
+      "inicio": 24.44,
+      "fin": 24.56
+    },
+    {
+      "texto": "promedio,",
+      "inicio": 24.608,
+      "fin": 25.84
+    },
+    {
+      "texto": "dividido",
+      "inicio": 25.907,
+      "fin": 26.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 26.64,
+      "fin": 27.04
+    },
+    {
+      "texto": "el",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "total",
+      "inicio": 27.173,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.467,
+      "fin": 27.52
+    },
+    {
+      "texto": "estudiantes.",
+      "inicio": 27.587,
+      "fin": 28.48
+    },
+    {
+      "texto": "Nunca",
+      "inicio": 28.72,
+      "fin": 29.68
+    },
+    {
+      "texto": "promedies",
+      "inicio": 29.76,
+      "fin": 30.48
+    },
+    {
+      "texto": "promedios",
+      "inicio": 30.544,
+      "fin": 31.28
+    },
+    {
+      "texto": "de",
+      "inicio": 31.307,
+      "fin": 31.36
+    },
+    {
+      "texto": "grupos",
+      "inicio": 31.429,
+      "fin": 31.84
+    },
+    {
+      "texto": "de",
+      "inicio": 31.893,
+      "fin": 32.0
+    },
+    {
+      "texto": "distinto",
+      "inicio": 32.048,
+      "fin": 32.48
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 32.549,
+      "fin": 33.04
+    }
+  ]
+}

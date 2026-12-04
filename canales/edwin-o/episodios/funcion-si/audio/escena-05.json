@@ -1,0 +1,325 @@
+{
+  "num": "05",
+  "titulo": "La sintaxis",
+  "texto": "La función si tiene tres partes, separadas con punto y coma. Primero, la prueba lógica: la pregunta. Segundo, qué mostrar si la respuesta es verdadera. Tercero, qué mostrar si es falsa. Para las preguntas usas los operadores de comparación: igual, distinto, mayor que, menor que, mayor o igual, y menor o igual. Y una regla de oro: los textos siempre van entre comillas.",
+  "texto_tts": "La función si tiene tres partes, separadas con punto y coma. Primero, la prueba lógica: la pregunta. Segundo, qué mostrar si la respuesta es verdadera. Tercero, qué mostrar si es falsa. Para las preguntas usas los operadores de comparación: igual, distinto, mayor que, menor que, mayor o igual, y menor o igual. Y una regla de oro: los textos siempre van entre comillas.",
+  "modelo": "eleven_v3",
+  "duracion": 32.72,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.15,
+      "fin": 0.64
+    },
+    {
+      "texto": "si",
+      "inicio": 0.773,
+      "fin": 1.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.424,
+      "fin": 1.68
+    },
+    {
+      "texto": "partes,",
+      "inicio": 1.749,
+      "fin": 2.4
+    },
+    {
+      "texto": "separadas",
+      "inicio": 2.453,
+      "fin": 2.88
+    },
+    {
+      "texto": "con",
+      "inicio": 2.92,
+      "fin": 3.04
+    },
+    {
+      "texto": "punto",
+      "inicio": 3.093,
+      "fin": 3.36
+    },
+    {
+      "texto": "y",
+      "inicio": 3.4,
+      "fin": 3.44
+    },
+    {
+      "texto": "coma.",
+      "inicio": 3.52,
+      "fin": 4.28
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 4.368,
+      "fin": 4.96
+    },
+    {
+      "texto": "la",
+      "inicio": 5.067,
+      "fin": 5.28
+    },
+    {
+      "texto": "prueba",
+      "inicio": 5.337,
+      "fin": 5.68
+    },
+    {
+      "texto": "lógica:",
+      "inicio": 5.72,
+      "fin": 6.24
+    },
+    {
+      "texto": "la",
+      "inicio": 6.347,
+      "fin": 6.56
+    },
+    {
+      "texto": "pregunta.",
+      "inicio": 6.631,
+      "fin": 7.28
+    },
+    {
+      "texto": "Segundo,",
+      "inicio": 7.52,
+      "fin": 8.72
+    },
+    {
+      "texto": "qué",
+      "inicio": 8.84,
+      "fin": 9.2
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 9.27,
+      "fin": 9.76
+    },
+    {
+      "texto": "si",
+      "inicio": 9.84,
+      "fin": 10.0
+    },
+    {
+      "texto": "la",
+      "inicio": 10.053,
+      "fin": 10.16
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 10.224,
+      "fin": 10.8
+    },
+    {
+      "texto": "es",
+      "inicio": 10.88,
+      "fin": 11.04
+    },
+    {
+      "texto": "verdadera.",
+      "inicio": 11.088,
+      "fin": 11.76
+    },
+    {
+      "texto": "Tercero,",
+      "inicio": 12.2,
+      "fin": 13.12
+    },
+    {
+      "texto": "qué",
+      "inicio": 13.26,
+      "fin": 13.68
+    },
+    {
+      "texto": "mostrar",
+      "inicio": 13.74,
+      "fin": 14.16
+    },
+    {
+      "texto": "si",
+      "inicio": 14.24,
+      "fin": 14.4
+    },
+    {
+      "texto": "es",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "falsa.",
+      "inicio": 14.56,
+      "fin": 15.12
+    },
+    {
+      "texto": "Para",
+      "inicio": 15.344,
+      "fin": 16.24
+    },
+    {
+      "texto": "las",
+      "inicio": 16.26,
+      "fin": 16.32
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 16.384,
+      "fin": 17.12
+    },
+    {
+      "texto": "usas",
+      "inicio": 17.253,
+      "fin": 17.68
+    },
+    {
+      "texto": "los",
+      "inicio": 17.74,
+      "fin": 17.92
+    },
+    {
+      "texto": "operadores",
+      "inicio": 17.984,
+      "fin": 18.48
+    },
+    {
+      "texto": "de",
+      "inicio": 18.533,
+      "fin": 18.64
+    },
+    {
+      "texto": "comparación:",
+      "inicio": 18.686,
+      "fin": 20.0
+    },
+    {
+      "texto": "igual,",
+      "inicio": 20.093,
+      "fin": 20.8
+    },
+    {
+      "texto": "distinto,",
+      "inicio": 20.896,
+      "fin": 22.16
+    },
+    {
+      "texto": "mayor",
+      "inicio": 22.227,
+      "fin": 22.56
+    },
+    {
+      "texto": "que,",
+      "inicio": 22.64,
+      "fin": 23.28
+    },
+    {
+      "texto": "menor",
+      "inicio": 23.347,
+      "fin": 23.68
+    },
+    {
+      "texto": "que,",
+      "inicio": 23.78,
+      "fin": 24.24
+    },
+    {
+      "texto": "mayor",
+      "inicio": 24.347,
+      "fin": 24.88
+    },
+    {
+      "texto": "o",
+      "inicio": 24.92,
+      "fin": 24.96
+    },
+    {
+      "texto": "igual,",
+      "inicio": 25.027,
+      "fin": 25.44
+    },
+    {
+      "texto": "y",
+      "inicio": 25.64,
+      "fin": 25.84
+    },
+    {
+      "texto": "menor",
+      "inicio": 25.907,
+      "fin": 26.24
+    },
+    {
+      "texto": "o",
+      "inicio": 26.4,
+      "fin": 26.56
+    },
+    {
+      "texto": "igual.",
+      "inicio": 26.627,
+      "fin": 27.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.52,
+      "fin": 27.92
+    },
+    {
+      "texto": "una",
+      "inicio": 27.98,
+      "fin": 28.16
+    },
+    {
+      "texto": "regla",
+      "inicio": 28.22,
+      "fin": 28.56
+    },
+    {
+      "texto": "de",
+      "inicio": 28.587,
+      "fin": 28.64
+    },
+    {
+      "texto": "oro:",
+      "inicio": 28.72,
+      "fin": 29.04
+    },
+    {
+      "texto": "los",
+      "inicio": 29.22,
+      "fin": 29.76
+    },
+    {
+      "texto": "textos",
+      "inicio": 29.856,
+      "fin": 30.4
+    },
+    {
+      "texto": "siempre",
+      "inicio": 30.5,
+      "fin": 31.2
+    },
+    {
+      "texto": "van",
+      "inicio": 31.28,
+      "fin": 31.52
+    },
+    {
+      "texto": "entre",
+      "inicio": 31.587,
+      "fin": 31.92
+    },
+    {
+      "texto": "comillas.",
+      "inicio": 31.98,
+      "fin": 32.72
+    }
+  ]
+}

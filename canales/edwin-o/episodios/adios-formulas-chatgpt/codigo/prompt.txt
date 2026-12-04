@@ -1,0 +1,7 @@
+Tengo Excel 365 en español (separador ;). Dame solo la fórmula para cada caso:
+1. En A2:A50 hay fechas, en B2:B50 nombres de vendedores y en C2:C50 montos. Quiero el total que vendió «Ana» entre el 1 y el 15 de marzo de 2026, incluidos ambos días.
+2. En A2 está la fecha de inicio de un proyecto y en B2 la fecha de entrega. Quiero los días hábiles entre ambas, sin contar sábados, domingos ni los festivos que tengo en F2:F10.
+3. En A2 hay un correo como maria.lopez@empresa.com. Quiero solo el dominio: empresa.com.
+4. En A2 está la fecha de nacimiento de una persona. Quiero su edad exacta en años cumplidos a hoy.
+5. En la hoja Precios, la columna A tiene códigos y la B precios. En A2 de esta hoja hay un código; quiero su precio, y si el código no existe, que diga «No existe».
+6. En A2:A100 hay montos y algunas celdas están vacías. Quiero el promedio contando las celdas vacías como cero.

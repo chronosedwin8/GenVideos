@@ -1,0 +1,265 @@
+{
+  "num": "11",
+  "titulo": "Prueba 3: cruzar dos campos",
+  "texto": "Prueba tres: zonas en las filas y productos en las columnas. La tabla dinámica lo hace arrastrando producto a columnas. La fórmula pivotar por lo hace en una línea: zona, producto, monto y suma. Norte vendió mil doscientos diez en café y sesenta en té. Los mismos números en las dos.",
+  "texto_tts": "Prueba tres: zonas en las filas y productos en las columnas. La tabla dinámica lo hace arrastrando producto a columnas. La fórmula pivotar por lo hace en una línea: zona, producto, monto y suma. Norte vendió mil doscientos diez en café y sesenta en té. Los mismos números en las dos.",
+  "modelo": "eleven_v3",
+  "duracion": 23.44,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres:",
+      "inicio": 0.304,
+      "fin": 1.04
+    },
+    {
+      "texto": "zonas",
+      "inicio": 1.12,
+      "fin": 1.44
+    },
+    {
+      "texto": "en",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "las",
+      "inicio": 1.54,
+      "fin": 1.6
+    },
+    {
+      "texto": "filas",
+      "inicio": 1.68,
+      "fin": 2.16
+    },
+    {
+      "texto": "y",
+      "inicio": 2.24,
+      "fin": 2.32
+    },
+    {
+      "texto": "productos",
+      "inicio": 2.384,
+      "fin": 2.96
+    },
+    {
+      "texto": "en",
+      "inicio": 3.013,
+      "fin": 3.12
+    },
+    {
+      "texto": "las",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "columnas.",
+      "inicio": 3.349,
+      "fin": 4.08
+    },
+    {
+      "texto": "La",
+      "inicio": 4.32,
+      "fin": 4.8
+    },
+    {
+      "texto": "tabla",
+      "inicio": 4.84,
+      "fin": 5.04
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 5.08,
+      "fin": 5.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "hace",
+      "inicio": 5.664,
+      "fin": 5.92
+    },
+    {
+      "texto": "arrastrando",
+      "inicio": 6.0,
+      "fin": 6.64
+    },
+    {
+      "texto": "producto",
+      "inicio": 6.72,
+      "fin": 7.36
+    },
+    {
+      "texto": "a",
+      "inicio": 7.48,
+      "fin": 7.6
+    },
+    {
+      "texto": "columnas.",
+      "inicio": 7.669,
+      "fin": 8.56
+    },
+    {
+      "texto": "La",
+      "inicio": 8.72,
+      "fin": 9.04
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 9.08,
+      "fin": 9.44
+    },
+    {
+      "texto": "pivotar",
+      "inicio": 9.507,
+      "fin": 10.0
+    },
+    {
+      "texto": "por",
+      "inicio": 10.08,
+      "fin": 10.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.427,
+      "fin": 10.64
+    },
+    {
+      "texto": "hace",
+      "inicio": 10.704,
+      "fin": 10.96
+    },
+    {
+      "texto": "en",
+      "inicio": 11.04,
+      "fin": 11.2
+    },
+    {
+      "texto": "una",
+      "inicio": 11.24,
+      "fin": 11.36
+    },
+    {
+      "texto": "línea:",
+      "inicio": 11.44,
+      "fin": 12.24
+    },
+    {
+      "texto": "zona,",
+      "inicio": 12.32,
+      "fin": 12.88
+    },
+    {
+      "texto": "producto,",
+      "inicio": 12.951,
+      "fin": 13.76
+    },
+    {
+      "texto": "monto",
+      "inicio": 13.84,
+      "fin": 14.32
+    },
+    {
+      "texto": "y",
+      "inicio": 14.44,
+      "fin": 14.56
+    },
+    {
+      "texto": "suma.",
+      "inicio": 14.656,
+      "fin": 15.36
+    },
+    {
+      "texto": "Norte",
+      "inicio": 15.6,
+      "fin": 16.8
+    },
+    {
+      "texto": "vendió",
+      "inicio": 16.848,
+      "fin": 17.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 17.3,
+      "fin": 17.6
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 17.66,
+      "fin": 18.16
+    },
+    {
+      "texto": "diez",
+      "inicio": 18.22,
+      "fin": 18.52
+    },
+    {
+      "texto": "en",
+      "inicio": 18.56,
+      "fin": 18.64
+    },
+    {
+      "texto": "café",
+      "inicio": 18.784,
+      "fin": 19.36
+    },
+    {
+      "texto": "y",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 19.68,
+      "fin": 20.16
+    },
+    {
+      "texto": "en",
+      "inicio": 20.213,
+      "fin": 20.32
+    },
+    {
+      "texto": "té.",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "Los",
+      "inicio": 20.92,
+      "fin": 21.52
+    },
+    {
+      "texto": "mismos",
+      "inicio": 21.568,
+      "fin": 21.92
+    },
+    {
+      "texto": "números",
+      "inicio": 21.98,
+      "fin": 22.4
+    },
+    {
+      "texto": "en",
+      "inicio": 22.453,
+      "fin": 22.56
+    },
+    {
+      "texto": "las",
+      "inicio": 22.62,
+      "fin": 22.8
+    },
+    {
+      "texto": "dos.",
+      "inicio": 22.88,
+      "fin": 23.44
+    }
+  ]
+}

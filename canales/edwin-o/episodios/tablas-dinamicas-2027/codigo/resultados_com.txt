@@ -1,0 +1,6 @@
+Excel 365 real (COM), 28 nov 2026 · scratchpad com_lote2.py
+Tabla dinámica (Zona → suma de Monto): [('Centro', '70'), ('Norte', '270'), ('Sur', '280'), ('Total general', '620')]
+AGRUPARPOR(TV[Zona];TV[Monto];SUMA) = Centro [('Centro', '70'), ('Norte', '270'), ('Sur', '280'), ('Total', '620')]
+Cambio Norte/Café de 120 a 1120 → tabla dinámica (sin actualizar): [('Centro', '70'), ('Norte', '270'), ('Sur', '280'), ('Total general', '620')] · AGRUPARPOR: [('Centro', '70'), ('Norte', '1270'), ('Sur', '280'), ('Total', '1620')]
+Tras Actualizar la tabla dinámica: [('Centro', '70'), ('Norte', '1270'), ('Sur', '280'), ('Total general', '1620')]
+PIVOTARPOR(TV[Zona];TV[Producto];TV[Monto];SUMA) =  [['', 'Café', 'Té', 'Total'], ['Centro', '', '70', '70'], ['Norte', '1210', '60', '1270'], ['Sur', '200', '80', '280'], ['Total', '1410', '210', '1620']]

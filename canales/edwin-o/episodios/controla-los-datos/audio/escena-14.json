@@ -1,0 +1,305 @@
+{
+  "num": "14",
+  "titulo": "Solución 1: listas que crecen",
+  "texto": "¿Cómo hacerlo mejor? Solución uno: que la lista salga de una tabla. Puse las zonas en una tabla llamada T zonas y agregué una nueva: Oeste. La lista que apuntaba a un rango fijo no la reconoció. La que usa indirecto con el nombre de la tabla, sí. Así, cuando cambie la lista, no tienes que corregir las reglas.",
+  "texto_tts": "¿Cómo hacerlo mejor? Solución uno: que la lista salga de una tabla. Puse las zonas en una tabla llamada T zonas y agregué una nueva: Oeste. La lista que apuntaba a un rango fijo no la reconoció. La que usa indirecto con el nombre de la tabla, sí. Así, cuando cambie la lista, no tienes que corregir las reglas.",
+  "modelo": "eleven_v3",
+  "duracion": 22.4,
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "hacerlo",
+      "inicio": 0.213,
+      "fin": 0.72
+    },
+    {
+      "texto": "mejor?",
+      "inicio": 0.76,
+      "fin": 1.12
+    },
+    {
+      "texto": "Solución",
+      "inicio": 1.34,
+      "fin": 2.32
+    },
+    {
+      "texto": "uno:",
+      "inicio": 2.38,
+      "fin": 2.72
+    },
+    {
+      "texto": "que",
+      "inicio": 2.84,
+      "fin": 3.2
+    },
+    {
+      "texto": "la",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "lista",
+      "inicio": 3.413,
+      "fin": 3.68
+    },
+    {
+      "texto": "salga",
+      "inicio": 3.76,
+      "fin": 4.08
+    },
+    {
+      "texto": "de",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "una",
+      "inicio": 4.28,
+      "fin": 4.4
+    },
+    {
+      "texto": "tabla.",
+      "inicio": 4.467,
+      "fin": 4.88
+    },
+    {
+      "texto": "Puse",
+      "inicio": 5.28,
+      "fin": 5.92
+    },
+    {
+      "texto": "las",
+      "inicio": 5.94,
+      "fin": 6.0
+    },
+    {
+      "texto": "zonas",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "en",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "una",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "tabla",
+      "inicio": 6.867,
+      "fin": 7.2
+    },
+    {
+      "texto": "llamada",
+      "inicio": 7.264,
+      "fin": 7.68
+    },
+    {
+      "texto": "T",
+      "inicio": 7.8,
+      "fin": 7.92
+    },
+    {
+      "texto": "zonas",
+      "inicio": 8.04,
+      "fin": 8.48
+    },
+    {
+      "texto": "y",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "agregué",
+      "inicio": 8.773,
+      "fin": 9.12
+    },
+    {
+      "texto": "una",
+      "inicio": 9.16,
+      "fin": 9.28
+    },
+    {
+      "texto": "nueva:",
+      "inicio": 9.347,
+      "fin": 9.76
+    },
+    {
+      "texto": "Oeste.",
+      "inicio": 9.92,
+      "fin": 10.56
+    },
+    {
+      "texto": "La",
+      "inicio": 10.827,
+      "fin": 11.36
+    },
+    {
+      "texto": "lista",
+      "inicio": 11.427,
+      "fin": 11.76
+    },
+    {
+      "texto": "que",
+      "inicio": 11.82,
+      "fin": 12.0
+    },
+    {
+      "texto": "apuntaba",
+      "inicio": 12.053,
+      "fin": 12.56
+    },
+    {
+      "texto": "a",
+      "inicio": 12.64,
+      "fin": 12.72
+    },
+    {
+      "texto": "un",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "rango",
+      "inicio": 12.88,
+      "fin": 13.2
+    },
+    {
+      "texto": "fijo",
+      "inicio": 13.28,
+      "fin": 13.6
+    },
+    {
+      "texto": "no",
+      "inicio": 13.733,
+      "fin": 14.0
+    },
+    {
+      "texto": "la",
+      "inicio": 14.053,
+      "fin": 14.16
+    },
+    {
+      "texto": "reconoció.",
+      "inicio": 14.2,
+      "fin": 14.88
+    },
+    {
+      "texto": "La",
+      "inicio": 15.12,
+      "fin": 15.6
+    },
+    {
+      "texto": "que",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "usa",
+      "inicio": 15.82,
+      "fin": 16.0
+    },
+    {
+      "texto": "indirecto",
+      "inicio": 16.053,
+      "fin": 16.56
+    },
+    {
+      "texto": "con",
+      "inicio": 16.6,
+      "fin": 16.72
+    },
+    {
+      "texto": "el",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "nombre",
+      "inicio": 16.846,
+      "fin": 17.12
+    },
+    {
+      "texto": "de",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "la",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 17.347,
+      "fin": 17.84
+    },
+    {
+      "texto": "sí.",
+      "inicio": 17.92,
+      "fin": 18.24
+    },
+    {
+      "texto": "Así,",
+      "inicio": 18.507,
+      "fin": 19.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 19.246,
+      "fin": 19.52
+    },
+    {
+      "texto": "cambie",
+      "inicio": 19.568,
+      "fin": 19.84
+    },
+    {
+      "texto": "la",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "lista,",
+      "inicio": 20.067,
+      "fin": 20.56
+    },
+    {
+      "texto": "no",
+      "inicio": 20.613,
+      "fin": 20.72
+    },
+    {
+      "texto": "tienes",
+      "inicio": 20.754,
+      "fin": 20.96
+    },
+    {
+      "texto": "que",
+      "inicio": 21.0,
+      "fin": 21.12
+    },
+    {
+      "texto": "corregir",
+      "inicio": 21.16,
+      "fin": 21.52
+    },
+    {
+      "texto": "las",
+      "inicio": 21.54,
+      "fin": 21.6
+    },
+    {
+      "texto": "reglas.",
+      "inicio": 21.68,
+      "fin": 22.4
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "num": "03",
+  "titulo": "Contexto",
+  "texto": "Un dato de contexto. El investigador Raymond Panko, de la Universidad de Hawái, recopiló auditorías reales de hojas de cálculo hechas entre mil novecientos noventa y cinco y dos mil siete. En ciento trece hojas revisadas, el ochenta y ocho por ciento tenía al menos un error. No es un dato sobre todos los archivos del mundo, pero muestra algo claro: entre más desordenado el archivo, más fácil que un error se esconda.",
+  "texto_tts": "Un dato de contexto. El investigador Raymond Panko, de la Universidad de Hawái, recopiló auditorías reales de hojas de cálculo hechas entre mil novecientos noventa y cinco y dos mil siete. En ciento trece hojas revisadas, el ochenta y ocho por ciento tenía al menos un error. No es un dato sobre todos los archivos del mundo, pero muestra algo claro: entre más desordenado el archivo, más fácil que un error se esconda.",
+  "modelo": "eleven_v3",
+  "duracion": 28.32,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "dato",
+      "inicio": 0.208,
+      "fin": 0.4
+    },
+    {
+      "texto": "de",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "contexto.",
+      "inicio": 0.551,
+      "fin": 1.28
+    },
+    {
+      "texto": "El",
+      "inicio": 1.467,
+      "fin": 1.84
+    },
+    {
+      "texto": "investigador",
+      "inicio": 1.884,
+      "fin": 2.48
+    },
+    {
+      "texto": "Raymond",
+      "inicio": 2.53,
+      "fin": 2.88
+    },
+    {
+      "texto": "Panko,",
+      "inicio": 2.96,
+      "fin": 3.6
+    },
+    {
+      "texto": "de",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "la",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "Universidad",
+      "inicio": 3.8,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "Hawái,",
+      "inicio": 4.38,
+      "fin": 4.96
+    },
+    {
+      "texto": "recopiló",
+      "inicio": 5.04,
+      "fin": 5.6
+    },
+    {
+      "texto": "auditorías",
+      "inicio": 5.67,
+      "fin": 6.4
+    },
+    {
+      "texto": "reales",
+      "inicio": 6.48,
+      "fin": 7.04
+    },
+    {
+      "texto": "de",
+      "inicio": 7.12,
+      "fin": 7.28
+    },
+    {
+      "texto": "hojas",
+      "inicio": 7.307,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "cálculo",
+      "inicio": 7.64,
+      "fin": 8.16
+    },
+    {
+      "texto": "hechas",
+      "inicio": 8.373,
+      "fin": 8.88
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.933,
+      "fin": 9.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.22,
+      "fin": 9.28
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 9.333,
+      "fin": 9.84
+    },
+    {
+      "texto": "noventa",
+      "inicio": 9.893,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.2,
+      "fin": 10.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 10.307,
+      "fin": 10.64
+    },
+    {
+      "texto": "y",
+      "inicio": 10.8,
+      "fin": 10.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.0,
+      "fin": 11.12
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.16,
+      "fin": 11.28
+    },
+    {
+      "texto": "siete.",
+      "inicio": 11.36,
+      "fin": 11.76
+    },
+    {
+      "texto": "En",
+      "inicio": 12.053,
+      "fin": 12.64
+    },
+    {
+      "texto": "ciento",
+      "inicio": 12.68,
+      "fin": 12.96
+    },
+    {
+      "texto": "trece",
+      "inicio": 13.02,
+      "fin": 13.36
+    },
+    {
+      "texto": "hojas",
+      "inicio": 13.467,
+      "fin": 13.84
+    },
+    {
+      "texto": "revisadas,",
+      "inicio": 13.907,
+      "fin": 15.12
+    },
+    {
+      "texto": "el",
+      "inicio": 15.147,
+      "fin": 15.2
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 15.26,
+      "fin": 15.68
+    },
+    {
+      "texto": "y",
+      "inicio": 15.72,
+      "fin": 15.76
+    },
+    {
+      "texto": "ocho",
+      "inicio": 15.88,
+      "fin": 16.12
+    },
+    {
+      "texto": "por",
+      "inicio": 16.15,
+      "fin": 16.24
+    },
+    {
+      "texto": "ciento",
+      "inicio": 16.32,
+      "fin": 16.64
+    },
+    {
+      "texto": "tenía",
+      "inicio": 16.707,
+      "fin": 17.04
+    },
+    {
+      "texto": "al",
+      "inicio": 17.173,
+      "fin": 17.44
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.507,
+      "fin": 17.84
+    },
+    {
+      "texto": "un",
+      "inicio": 17.92,
+      "fin": 18.08
+    },
+    {
+      "texto": "error.",
+      "inicio": 18.16,
+      "fin": 18.64
+    },
+    {
+      "texto": "No",
+      "inicio": 18.96,
+      "fin": 19.6
+    },
+    {
+      "texto": "es",
+      "inicio": 19.653,
+      "fin": 19.76
+    },
+    {
+      "texto": "un",
+      "inicio": 19.787,
+      "fin": 19.84
+    },
+    {
+      "texto": "dato",
+      "inicio": 19.904,
+      "fin": 20.16
+    },
+    {
+      "texto": "sobre",
+      "inicio": 20.2,
+      "fin": 20.4
+    },
+    {
+      "texto": "todos",
+      "inicio": 20.453,
+      "fin": 20.72
+    },
+    {
+      "texto": "los",
+      "inicio": 20.76,
+      "fin": 20.88
+    },
+    {
+      "texto": "archivos",
+      "inicio": 20.924,
+      "fin": 21.28
+    },
+    {
+      "texto": "del",
+      "inicio": 21.32,
+      "fin": 21.44
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 21.507,
+      "fin": 21.92
+    },
+    {
+      "texto": "pero",
+      "inicio": 21.968,
+      "fin": 22.16
+    },
+    {
+      "texto": "muestra",
+      "inicio": 22.21,
+      "fin": 22.56
+    },
+    {
+      "texto": "algo",
+      "inicio": 22.608,
+      "fin": 22.8
+    },
+    {
+      "texto": "claro:",
+      "inicio": 22.867,
+      "fin": 23.76
+    },
+    {
+      "texto": "entre",
+      "inicio": 23.827,
+      "fin": 24.16
+    },
+    {
+      "texto": "más",
+      "inicio": 24.22,
+      "fin": 24.4
+    },
+    {
+      "texto": "desordenado",
+      "inicio": 24.44,
+      "fin": 25.04
+    },
+    {
+      "texto": "el",
+      "inicio": 25.067,
+      "fin": 25.12
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 25.19,
+      "fin": 26.24
+    },
+    {
+      "texto": "más",
+      "inicio": 26.3,
+      "fin": 26.48
+    },
+    {
+      "texto": "fácil",
+      "inicio": 26.56,
+      "fin": 26.96
+    },
+    {
+      "texto": "que",
+      "inicio": 27.02,
+      "fin": 27.2
+    },
+    {
+      "texto": "un",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "error",
+      "inicio": 27.333,
+      "fin": 27.6
+    },
+    {
+      "texto": "se",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "esconda.",
+      "inicio": 27.733,
+      "fin": 28.32
+    }
+  ]
+}

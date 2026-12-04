@@ -1,0 +1,420 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: numeración automática",
+  "texto": "Sexto ejemplo, uno que impresiona. Quiero numerar la lista, pero saltando los renglones vacíos. Escribo: si, K tres igual a comillas vacías, entonces comillas vacías; si no, contara desde K tres fijo, hasta K tres. Fíjate que solo el inicio del rango lleva signos de dólar. Al arrastrar, el rango crece fila por fila, y contara va contando cuántos nombres lleva. Resultado: uno, dos, el renglón vacío queda sin número, tres, cuatro… Y si agregas un nombre, la numeración se reacomoda sola.",
+  "texto_tts": "Sexto ejemplo, uno que impresiona. Quiero numerar la lista, pero saltando los renglones vacíos. Escribo: si, K tres igual a comillas vacías, entonces comillas vacías; si no, contara desde K tres fijo, hasta K tres. Fíjate que solo el inicio del rango lleva signos de dólar. Al arrastrar, el rango crece fila por fila, y contara va contando cuántos nombres lleva. Resultado: uno, dos, el renglón vacío queda sin número, tres, cuatro… Y si agregas un nombre, la numeración se reacomoda sola.",
+  "modelo": "eleven_v3",
+  "duracion": 43.04,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.47,
+      "fin": 1.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 1.26,
+      "fin": 1.44
+    },
+    {
+      "texto": "que",
+      "inicio": 1.46,
+      "fin": 1.52
+    },
+    {
+      "texto": "impresiona.",
+      "inicio": 1.577,
+      "fin": 2.4
+    },
+    {
+      "texto": "Quiero",
+      "inicio": 2.427,
+      "fin": 2.56
+    },
+    {
+      "texto": "numerar",
+      "inicio": 2.627,
+      "fin": 3.12
+    },
+    {
+      "texto": "la",
+      "inicio": 3.147,
+      "fin": 3.2
+    },
+    {
+      "texto": "lista,",
+      "inicio": 3.267,
+      "fin": 3.68
+    },
+    {
+      "texto": "pero",
+      "inicio": 3.712,
+      "fin": 3.84
+    },
+    {
+      "texto": "saltando",
+      "inicio": 3.904,
+      "fin": 4.4
+    },
+    {
+      "texto": "los",
+      "inicio": 4.44,
+      "fin": 4.56
+    },
+    {
+      "texto": "renglones",
+      "inicio": 4.613,
+      "fin": 5.04
+    },
+    {
+      "texto": "vacíos.",
+      "inicio": 5.12,
+      "fin": 5.76
+    },
+    {
+      "texto": "Escribo:",
+      "inicio": 5.84,
+      "fin": 6.48
+    },
+    {
+      "texto": "si,",
+      "inicio": 6.853,
+      "fin": 7.68
+    },
+    {
+      "texto": "K",
+      "inicio": 7.92,
+      "fin": 8.16
+    },
+    {
+      "texto": "tres",
+      "inicio": 8.224,
+      "fin": 8.48
+    },
+    {
+      "texto": "igual",
+      "inicio": 8.613,
+      "fin": 9.28
+    },
+    {
+      "texto": "a",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "comillas",
+      "inicio": 9.78,
+      "fin": 10.32
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 10.38,
+      "fin": 11.04
+    },
+    {
+      "texto": "entonces",
+      "inicio": 11.164,
+      "fin": 12.16
+    },
+    {
+      "texto": "comillas",
+      "inicio": 12.24,
+      "fin": 12.72
+    },
+    {
+      "texto": "vacías;",
+      "inicio": 12.8,
+      "fin": 13.52
+    },
+    {
+      "texto": "si",
+      "inicio": 13.733,
+      "fin": 14.16
+    },
+    {
+      "texto": "no,",
+      "inicio": 14.267,
+      "fin": 14.56
+    },
+    {
+      "texto": "contara",
+      "inicio": 14.72,
+      "fin": 15.6
+    },
+    {
+      "texto": "desde",
+      "inicio": 15.653,
+      "fin": 15.92
+    },
+    {
+      "texto": "K",
+      "inicio": 16.08,
+      "fin": 16.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 16.304,
+      "fin": 16.56
+    },
+    {
+      "texto": "fijo,",
+      "inicio": 16.68,
+      "fin": 17.44
+    },
+    {
+      "texto": "hasta",
+      "inicio": 17.507,
+      "fin": 17.84
+    },
+    {
+      "texto": "K",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "tres.",
+      "inicio": 18.16,
+      "fin": 18.64
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 19.2,
+      "fin": 20.08
+    },
+    {
+      "texto": "que",
+      "inicio": 20.14,
+      "fin": 20.32
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.464,
+      "fin": 21.04
+    },
+    {
+      "texto": "el",
+      "inicio": 21.067,
+      "fin": 21.12
+    },
+    {
+      "texto": "inicio",
+      "inicio": 21.177,
+      "fin": 21.52
+    },
+    {
+      "texto": "del",
+      "inicio": 21.56,
+      "fin": 21.68
+    },
+    {
+      "texto": "rango",
+      "inicio": 21.76,
+      "fin": 22.24
+    },
+    {
+      "texto": "lleva",
+      "inicio": 22.304,
+      "fin": 22.64
+    },
+    {
+      "texto": "signos",
+      "inicio": 22.704,
+      "fin": 23.12
+    },
+    {
+      "texto": "de",
+      "inicio": 23.147,
+      "fin": 23.2
+    },
+    {
+      "texto": "dólar.",
+      "inicio": 23.253,
+      "fin": 23.6
+    },
+    {
+      "texto": "Al",
+      "inicio": 23.867,
+      "fin": 24.4
+    },
+    {
+      "texto": "arrastrar,",
+      "inicio": 24.44,
+      "fin": 25.28
+    },
+    {
+      "texto": "el",
+      "inicio": 25.333,
+      "fin": 25.44
+    },
+    {
+      "texto": "rango",
+      "inicio": 25.52,
+      "fin": 25.92
+    },
+    {
+      "texto": "crece",
+      "inicio": 25.96,
+      "fin": 26.32
+    },
+    {
+      "texto": "fila",
+      "inicio": 26.432,
+      "fin": 26.88
+    },
+    {
+      "texto": "por",
+      "inicio": 26.92,
+      "fin": 27.04
+    },
+    {
+      "texto": "fila,",
+      "inicio": 27.136,
+      "fin": 27.6
+    },
+    {
+      "texto": "y",
+      "inicio": 27.84,
+      "fin": 28.08
+    },
+    {
+      "texto": "contara",
+      "inicio": 28.144,
+      "fin": 28.72
+    },
+    {
+      "texto": "va",
+      "inicio": 28.853,
+      "fin": 29.12
+    },
+    {
+      "texto": "contando",
+      "inicio": 29.168,
+      "fin": 29.68
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 29.76,
+      "fin": 30.24
+    },
+    {
+      "texto": "nombres",
+      "inicio": 30.3,
+      "fin": 30.72
+    },
+    {
+      "texto": "lleva.",
+      "inicio": 30.768,
+      "fin": 31.68
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 31.76,
+      "fin": 32.64
+    },
+    {
+      "texto": "uno,",
+      "inicio": 32.82,
+      "fin": 33.76
+    },
+    {
+      "texto": "dos,",
+      "inicio": 33.86,
+      "fin": 34.32
+    },
+    {
+      "texto": "el",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "renglón",
+      "inicio": 34.533,
+      "fin": 34.88
+    },
+    {
+      "texto": "vacío",
+      "inicio": 34.96,
+      "fin": 35.44
+    },
+    {
+      "texto": "queda",
+      "inicio": 35.507,
+      "fin": 35.84
+    },
+    {
+      "texto": "sin",
+      "inicio": 35.88,
+      "fin": 36.0
+    },
+    {
+      "texto": "número,",
+      "inicio": 36.069,
+      "fin": 37.08
+    },
+    {
+      "texto": "tres,",
+      "inicio": 37.2,
+      "fin": 38.16
+    },
+    {
+      "texto": "cuatro…",
+      "inicio": 38.229,
+      "fin": 38.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 39.0,
+      "fin": 39.12
+    },
+    {
+      "texto": "si",
+      "inicio": 39.147,
+      "fin": 39.2
+    },
+    {
+      "texto": "agregas",
+      "inicio": 39.253,
+      "fin": 39.68
+    },
+    {
+      "texto": "un",
+      "inicio": 39.707,
+      "fin": 39.76
+    },
+    {
+      "texto": "nombre,",
+      "inicio": 39.84,
+      "fin": 40.4
+    },
+    {
+      "texto": "la",
+      "inicio": 40.507,
+      "fin": 40.72
+    },
+    {
+      "texto": "numeración",
+      "inicio": 40.773,
+      "fin": 41.44
+    },
+    {
+      "texto": "se",
+      "inicio": 41.52,
+      "fin": 41.68
+    },
+    {
+      "texto": "reacomoda",
+      "inicio": 41.733,
+      "fin": 42.32
+    },
+    {
+      "texto": "sola.",
+      "inicio": 42.464,
+      "fin": 43.04
+    }
+  ]
+}

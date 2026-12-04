@@ -1,0 +1,485 @@
+{
+  "num": "10",
+  "titulo": "Ejemplo 5: tabla de descuentos por cantidad",
+  "texto": "Quinto ejemplo, el que te prometí. Tengo una tabla de descuentos: desde una unidad, cero por ciento; desde diez, cinco; desde cincuenta, diez; y desde cien, quince. Un cliente compra treinta y siete unidades. Ese número no está en la tabla, así que una búsqueda exacta da error. Por eso uso el quinto argumento: dejo el cuarto vacío con dos punto y coma seguidos, y escribo menos uno. Eso le dice a Excel: si no lo encuentras exacto, usa el siguiente valor menor. Treinta y siete cae en el rango desde diez: cinco por ciento.",
+  "texto_tts": "Quinto ejemplo, el que te prometí. Tengo una tabla de descuentos: desde una unidad, cero por ciento; desde diez, cinco; desde cincuenta, diez; y desde cien, quince. Un cliente compra treinta y siete unidades. Ese número no está en la tabla, así que una búsqueda exacta da error. Por eso uso el quinto argumento: dejo el cuarto vacío con dos punto y coma seguidos, y escribo menos uno. Eso le dice a Excel: si no lo encuentras exacto, usa el siguiente valor menor. Treinta y siete cae en el rango desde diez: cinco por ciento.",
+  "modelo": "eleven_v3",
+  "duracion": 42.72,
+  "palabras": [
+    {
+      "texto": "Quinto",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.38,
+      "fin": 0.88
+    },
+    {
+      "texto": "el",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "que",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "te",
+      "inicio": 1.227,
+      "fin": 1.28
+    },
+    {
+      "texto": "prometí.",
+      "inicio": 1.328,
+      "fin": 2.0
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 2.4,
+      "fin": 2.96
+    },
+    {
+      "texto": "una",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "tabla",
+      "inicio": 3.187,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "descuentos:",
+      "inicio": 3.648,
+      "fin": 4.8
+    },
+    {
+      "texto": "desde",
+      "inicio": 4.867,
+      "fin": 5.2
+    },
+    {
+      "texto": "una",
+      "inicio": 5.28,
+      "fin": 5.52
+    },
+    {
+      "texto": "unidad,",
+      "inicio": 5.589,
+      "fin": 6.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "por",
+      "inicio": 6.72,
+      "fin": 6.96
+    },
+    {
+      "texto": "ciento;",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "desde",
+      "inicio": 7.52,
+      "fin": 8.32
+    },
+    {
+      "texto": "diez,",
+      "inicio": 8.4,
+      "fin": 8.8
+    },
+    {
+      "texto": "cinco;",
+      "inicio": 8.933,
+      "fin": 9.76
+    },
+    {
+      "texto": "desde",
+      "inicio": 9.88,
+      "fin": 10.48
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 10.52,
+      "fin": 11.44
+    },
+    {
+      "texto": "diez;",
+      "inicio": 11.56,
+      "fin": 12.16
+    },
+    {
+      "texto": "y",
+      "inicio": 12.4,
+      "fin": 12.64
+    },
+    {
+      "texto": "desde",
+      "inicio": 12.68,
+      "fin": 12.88
+    },
+    {
+      "texto": "cien,",
+      "inicio": 13.0,
+      "fin": 13.76
+    },
+    {
+      "texto": "quince.",
+      "inicio": 13.787,
+      "fin": 14.4
+    },
+    {
+      "texto": "Un",
+      "inicio": 14.693,
+      "fin": 15.28
+    },
+    {
+      "texto": "cliente",
+      "inicio": 15.35,
+      "fin": 15.84
+    },
+    {
+      "texto": "compra",
+      "inicio": 15.897,
+      "fin": 16.24
+    },
+    {
+      "texto": "treinta",
+      "inicio": 16.3,
+      "fin": 16.64
+    },
+    {
+      "texto": "y",
+      "inicio": 16.68,
+      "fin": 16.72
+    },
+    {
+      "texto": "siete",
+      "inicio": 16.8,
+      "fin": 17.04
+    },
+    {
+      "texto": "unidades.",
+      "inicio": 17.12,
+      "fin": 17.92
+    },
+    {
+      "texto": "Ese",
+      "inicio": 18.24,
+      "fin": 18.72
+    },
+    {
+      "texto": "número",
+      "inicio": 18.777,
+      "fin": 19.12
+    },
+    {
+      "texto": "no",
+      "inicio": 19.2,
+      "fin": 19.36
+    },
+    {
+      "texto": "está",
+      "inicio": 19.408,
+      "fin": 19.6
+    },
+    {
+      "texto": "en",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "la",
+      "inicio": 19.733,
+      "fin": 19.84
+    },
+    {
+      "texto": "tabla,",
+      "inicio": 19.907,
+      "fin": 20.56
+    },
+    {
+      "texto": "así",
+      "inicio": 20.62,
+      "fin": 20.8
+    },
+    {
+      "texto": "que",
+      "inicio": 20.82,
+      "fin": 20.88
+    },
+    {
+      "texto": "una",
+      "inicio": 20.92,
+      "fin": 21.04
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 21.084,
+      "fin": 21.44
+    },
+    {
+      "texto": "exacta",
+      "inicio": 21.52,
+      "fin": 22.0
+    },
+    {
+      "texto": "da",
+      "inicio": 22.107,
+      "fin": 22.32
+    },
+    {
+      "texto": "error.",
+      "inicio": 22.387,
+      "fin": 22.8
+    },
+    {
+      "texto": "Por",
+      "inicio": 22.98,
+      "fin": 23.52
+    },
+    {
+      "texto": "eso",
+      "inicio": 23.58,
+      "fin": 23.76
+    },
+    {
+      "texto": "uso",
+      "inicio": 23.82,
+      "fin": 24.0
+    },
+    {
+      "texto": "el",
+      "inicio": 24.053,
+      "fin": 24.16
+    },
+    {
+      "texto": "quinto",
+      "inicio": 24.213,
+      "fin": 24.48
+    },
+    {
+      "texto": "argumento:",
+      "inicio": 24.551,
+      "fin": 25.68
+    },
+    {
+      "texto": "dejo",
+      "inicio": 25.733,
+      "fin": 25.92
+    },
+    {
+      "texto": "el",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 26.08,
+      "fin": 26.48
+    },
+    {
+      "texto": "vacío",
+      "inicio": 26.56,
+      "fin": 27.28
+    },
+    {
+      "texto": "con",
+      "inicio": 27.36,
+      "fin": 27.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.66,
+      "fin": 27.84
+    },
+    {
+      "texto": "punto",
+      "inicio": 27.907,
+      "fin": 28.24
+    },
+    {
+      "texto": "y",
+      "inicio": 28.28,
+      "fin": 28.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 28.368,
+      "fin": 28.56
+    },
+    {
+      "texto": "seguidos,",
+      "inicio": 28.6,
+      "fin": 29.2
+    },
+    {
+      "texto": "y",
+      "inicio": 29.36,
+      "fin": 29.52
+    },
+    {
+      "texto": "escribo",
+      "inicio": 29.587,
+      "fin": 30.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 30.413,
+      "fin": 30.88
+    },
+    {
+      "texto": "uno.",
+      "inicio": 31.02,
+      "fin": 31.52
+    },
+    {
+      "texto": "Eso",
+      "inicio": 32.0,
+      "fin": 32.56
+    },
+    {
+      "texto": "le",
+      "inicio": 32.613,
+      "fin": 32.72
+    },
+    {
+      "texto": "dice",
+      "inicio": 32.752,
+      "fin": 32.88
+    },
+    {
+      "texto": "a",
+      "inicio": 32.92,
+      "fin": 32.96
+    },
+    {
+      "texto": "Excel:",
+      "inicio": 33.027,
+      "fin": 33.52
+    },
+    {
+      "texto": "si",
+      "inicio": 33.68,
+      "fin": 34.0
+    },
+    {
+      "texto": "no",
+      "inicio": 34.053,
+      "fin": 34.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.187,
+      "fin": 34.24
+    },
+    {
+      "texto": "encuentras",
+      "inicio": 34.28,
+      "fin": 34.72
+    },
+    {
+      "texto": "exacto,",
+      "inicio": 34.8,
+      "fin": 35.64
+    },
+    {
+      "texto": "usa",
+      "inicio": 35.71,
+      "fin": 35.92
+    },
+    {
+      "texto": "el",
+      "inicio": 35.947,
+      "fin": 36.0
+    },
+    {
+      "texto": "siguiente",
+      "inicio": 36.048,
+      "fin": 36.48
+    },
+    {
+      "texto": "valor",
+      "inicio": 36.533,
+      "fin": 36.8
+    },
+    {
+      "texto": "menor.",
+      "inicio": 36.867,
+      "fin": 37.28
+    },
+    {
+      "texto": "Treinta",
+      "inicio": 37.5,
+      "fin": 38.32
+    },
+    {
+      "texto": "y",
+      "inicio": 38.36,
+      "fin": 38.4
+    },
+    {
+      "texto": "siete",
+      "inicio": 38.52,
+      "fin": 38.88
+    },
+    {
+      "texto": "cae",
+      "inicio": 39.067,
+      "fin": 39.52
+    },
+    {
+      "texto": "en",
+      "inicio": 39.547,
+      "fin": 39.6
+    },
+    {
+      "texto": "el",
+      "inicio": 39.627,
+      "fin": 39.68
+    },
+    {
+      "texto": "rango",
+      "inicio": 39.76,
+      "fin": 40.24
+    },
+    {
+      "texto": "desde",
+      "inicio": 40.333,
+      "fin": 40.8
+    },
+    {
+      "texto": "diez:",
+      "inicio": 40.86,
+      "fin": 41.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 41.733,
+      "fin": 42.0
+    },
+    {
+      "texto": "por",
+      "inicio": 42.04,
+      "fin": 42.16
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 42.24,
+      "fin": 42.72
+    }
+  ]
+}

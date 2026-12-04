@@ -1,0 +1,370 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una plantilla de pedidos con código, cliente, zona y cantidad. Le puse tres reglas de validación. La zona, una lista desplegable con Norte, Sur y Centro. La cantidad, un número entero entre uno y cien. Y el código, sin repetidos, con una regla personalizada que usa contar si. Y el jefe dice: Perfecto. Ya la comparto con todo el equipo. Con esas reglas, nadie se puede equivocar.",
+  "texto_tts": "El escenario: una plantilla de pedidos con código, cliente, zona y cantidad. Le puse tres reglas de validación. La zona, una lista desplegable con Norte, Sur y Centro. La cantidad, un número entero entre uno y cien. Y el código, sin repetidos, con una regla personalizada que usa contar si. Y el jefe dice: {jefe}Perfecto. Ya la comparto con todo el equipo. Con esas reglas, nadie se puede equivocar.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 28.57,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.14,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 0.94,
+      "fin": 1.36
+    },
+    {
+      "texto": "plantilla",
+      "inicio": 1.413,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "pedidos",
+      "inicio": 1.96,
+      "fin": 2.4
+    },
+    {
+      "texto": "con",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "código,",
+      "inicio": 2.64,
+      "fin": 3.2
+    },
+    {
+      "texto": "cliente,",
+      "inicio": 3.27,
+      "fin": 3.92
+    },
+    {
+      "texto": "zona",
+      "inicio": 3.968,
+      "fin": 4.16
+    },
+    {
+      "texto": "y",
+      "inicio": 4.2,
+      "fin": 4.24
+    },
+    {
+      "texto": "cantidad.",
+      "inicio": 4.302,
+      "fin": 4.88
+    },
+    {
+      "texto": "Le",
+      "inicio": 5.173,
+      "fin": 5.76
+    },
+    {
+      "texto": "puse",
+      "inicio": 5.8,
+      "fin": 6.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.128,
+      "fin": 6.32
+    },
+    {
+      "texto": "reglas",
+      "inicio": 6.36,
+      "fin": 6.64
+    },
+    {
+      "texto": "de",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "validación.",
+      "inicio": 6.773,
+      "fin": 7.72
+    },
+    {
+      "texto": "La",
+      "inicio": 7.813,
+      "fin": 8.0
+    },
+    {
+      "texto": "zona,",
+      "inicio": 8.08,
+      "fin": 8.56
+    },
+    {
+      "texto": "una",
+      "inicio": 8.68,
+      "fin": 9.04
+    },
+    {
+      "texto": "lista",
+      "inicio": 9.093,
+      "fin": 9.36
+    },
+    {
+      "texto": "desplegable",
+      "inicio": 9.4,
+      "fin": 10.0
+    },
+    {
+      "texto": "con",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "Norte,",
+      "inicio": 10.32,
+      "fin": 10.88
+    },
+    {
+      "texto": "Sur",
+      "inicio": 10.96,
+      "fin": 11.2
+    },
+    {
+      "texto": "y",
+      "inicio": 11.32,
+      "fin": 11.44
+    },
+    {
+      "texto": "Centro.",
+      "inicio": 11.52,
+      "fin": 12.4
+    },
+    {
+      "texto": "La",
+      "inicio": 12.533,
+      "fin": 12.8
+    },
+    {
+      "texto": "cantidad,",
+      "inicio": 12.862,
+      "fin": 13.52
+    },
+    {
+      "texto": "un",
+      "inicio": 13.6,
+      "fin": 13.76
+    },
+    {
+      "texto": "número",
+      "inicio": 13.806,
+      "fin": 14.08
+    },
+    {
+      "texto": "entero",
+      "inicio": 14.14,
+      "fin": 14.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 14.653,
+      "fin": 15.12
+    },
+    {
+      "texto": "uno",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "y",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "texto": "cien.",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.16,
+      "fin": 16.48
+    },
+    {
+      "texto": "el",
+      "inicio": 16.533,
+      "fin": 16.64
+    },
+    {
+      "texto": "código,",
+      "inicio": 16.709,
+      "fin": 17.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 17.36,
+      "fin": 17.6
+    },
+    {
+      "texto": "repetidos,",
+      "inicio": 17.667,
+      "fin": 18.4
+    },
+    {
+      "texto": "con",
+      "inicio": 18.48,
+      "fin": 18.72
+    },
+    {
+      "texto": "una",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "regla",
+      "inicio": 18.94,
+      "fin": 19.2
+    },
+    {
+      "texto": "personalizada",
+      "inicio": 19.253,
+      "fin": 20.08
+    },
+    {
+      "texto": "que",
+      "inicio": 20.14,
+      "fin": 20.32
+    },
+    {
+      "texto": "usa",
+      "inicio": 20.38,
+      "fin": 20.56
+    },
+    {
+      "texto": "contar",
+      "inicio": 20.629,
+      "fin": 21.04
+    },
+    {
+      "texto": "si.",
+      "inicio": 21.147,
+      "fin": 21.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.08,
+      "fin": 22.32
+    },
+    {
+      "texto": "el",
+      "inicio": 22.347,
+      "fin": 22.4
+    },
+    {
+      "texto": "jefe",
+      "inicio": 22.48,
+      "fin": 22.72
+    },
+    {
+      "texto": "dice:",
+      "inicio": 22.8,
+      "fin": 23.28
+    },
+    {
+      "texto": "Perfecto.",
+      "inicio": 23.53,
+      "fin": 24.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Ya",
+      "inicio": 24.357,
+      "fin": 24.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 24.517,
+      "fin": 24.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "comparto",
+      "inicio": 24.618,
+      "fin": 25.05,
+      "voz": "jefe"
+    },
+    {
+      "texto": "con",
+      "inicio": 25.09,
+      "fin": 25.21,
+      "voz": "jefe"
+    },
+    {
+      "texto": "todo",
+      "inicio": 25.258,
+      "fin": 25.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "el",
+      "inicio": 25.477,
+      "fin": 25.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "equipo.",
+      "inicio": 25.587,
+      "fin": 26.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Con",
+      "inicio": 26.19,
+      "fin": 26.49,
+      "voz": "jefe"
+    },
+    {
+      "texto": "esas",
+      "inicio": 26.538,
+      "fin": 26.73,
+      "voz": "jefe"
+    },
+    {
+      "texto": "reglas,",
+      "inicio": 26.77,
+      "fin": 27.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "nadie",
+      "inicio": 27.35,
+      "fin": 27.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "se",
+      "inicio": 27.637,
+      "fin": 27.69,
+      "voz": "jefe"
+    },
+    {
+      "texto": "puede",
+      "inicio": 27.73,
+      "fin": 27.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "equivocar.",
+      "inicio": 27.97,
+      "fin": 28.57,
+      "voz": "jefe"
+    }
+  ]
+}

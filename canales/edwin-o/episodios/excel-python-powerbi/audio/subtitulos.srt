@@ -1,0 +1,919 @@
+1
+00:00:00,067 --> 00:00:02,480
+Si quieres trabajar con datos, seguro te
+
+2
+00:00:02,520 --> 00:00:04,800
+has preguntado qué aprender primero:
+
+3
+00:00:04,880 --> 00:00:07,120
+Excel, Python o Power BI.
+
+4
+00:00:07,400 --> 00:00:09,360
+Y en internet cada quien defiende la
+
+5
+00:00:09,440 --> 00:00:09,920
+suya.
+
+6
+00:00:10,133 --> 00:00:12,160
+Así que hoy no voy a opinar.
+
+7
+00:00:12,373 --> 00:00:14,000
+Le voy a dar el mismo reto
+
+8
+00:00:14,040 --> 00:00:15,840
+a las tres, y vamos a ver
+
+9
+00:00:15,920 --> 00:00:17,440
+qué hace bien cada una.
+
+10
+00:00:18,080 --> 00:00:19,600
+¡Bienvenidos, amigos del canal!
+
+11
+00:00:19,700 --> 00:00:21,440
+Vamos en busca del poder
+
+12
+00:00:21,504 --> 00:00:22,720
+tecnológico.
+
+13
+00:00:22,800 --> 00:00:25,120
+Esto es Excel sin filtros.
+
+14
+00:00:25,140 --> 00:00:27,200
+Quédate hasta el final, porque la respuesta
+
+15
+00:00:27,413 --> 00:00:29,040
+no es la que dicen la mayoría
+
+16
+00:00:29,067 --> 00:00:30,480
+de los cursos, y te voy a
+
+17
+00:00:30,520 --> 00:00:32,800
+dar una ruta concreta según lo que
+
+18
+00:00:32,853 --> 00:00:33,760
+quieras hacer.
+
+19
+00:00:34,160 --> 00:00:35,840
+¿Por qué esta pregunta cambió?
+
+20
+00:00:35,900 --> 00:00:38,160
+Porque las tres herramientas se están mezclando.
+
+21
+00:00:38,373 --> 00:00:41,360
+Power Query, el motor para limpiar
+
+22
+00:00:41,440 --> 00:00:44,400
+datos, vive dentro de Excel y dentro
+
+23
+00:00:44,427 --> 00:00:45,280
+de Power BI.
+
+24
+00:00:45,467 --> 00:00:48,240
+Desde septiembre de dos mil veinticuatro,
+
+25
+00:00:48,354 --> 00:00:51,040
+Python funciona dentro de Excel para las
+
+26
+00:00:51,107 --> 00:00:53,600
+cuentas empresariales de Microsoft trescientos sesenta y
+
+27
+00:00:53,667 --> 00:00:54,080
+cinco.
+
+28
+00:00:54,480 --> 00:00:57,360
+Y en dos mil veintiséis, la inteligencia
+
+29
+00:00:57,455 --> 00:01:00,240
+artificial escribe fórmulas y código
+
+30
+00:01:00,300 --> 00:01:00,880
+por ti.
+
+31
+00:01:01,253 --> 00:01:03,120
+Ya no se trata de elegir un
+
+32
+00:01:03,160 --> 00:01:03,680
+bando.
+
+33
+00:01:04,080 --> 00:01:05,600
+En una frase cada una.
+
+34
+00:01:05,693 --> 00:01:07,680
+Excel es la hoja de cálculo que
+
+35
+00:01:07,760 --> 00:01:09,840
+casi todas las empresas ya tienen.
+
+36
+00:01:10,057 --> 00:01:12,320
+Python es un lenguaje de
+
+37
+00:01:12,370 --> 00:01:15,280
+programación, gratuito, muy usado en
+
+38
+00:01:15,344 --> 00:01:17,360
+análisis y automatización.
+
+39
+00:01:17,760 --> 00:01:20,560
+Y Power BI es la herramienta de
+
+40
+00:01:20,640 --> 00:01:22,560
+Microsoft para crear tableros
+
+41
+00:01:22,627 --> 00:01:25,280
+interactivos y compartirlos con otras
+
+42
+00:01:25,351 --> 00:01:26,080
+personas.
+
+43
+00:01:26,480 --> 00:01:27,520
+El reto:
+
+44
+00:01:27,620 --> 00:01:30,400
+una cadena con tres sucursales,
+
+45
+00:01:30,464 --> 00:01:32,400
+cada una con su propio archivo de
+
+46
+00:01:32,457 --> 00:01:33,920
+ventas del primer trimestre.
+
+47
+00:01:34,280 --> 00:01:35,680
+Y llega el pedido:
+
+48
+00:01:35,930 --> 00:01:38,090
+Necesito el total por producto y por
+
+49
+00:01:38,190 --> 00:01:40,730
+mes de las tres sucursales juntas.
+
+50
+00:01:41,050 --> 00:01:43,210
+Y el mes que viene, lo mismo.
+
+51
+00:01:43,460 --> 00:01:45,380
+Fíjate en la segunda parte.
+
+52
+00:01:45,513 --> 00:01:47,140
+No es un informe.
+
+53
+00:01:47,460 --> 00:01:50,420
+Es un informe que se repite.
+
+54
+00:01:50,820 --> 00:01:51,860
+Las reglas:
+
+55
+00:01:51,900 --> 00:01:54,900
+los mismos datos, el mismo resultado esperado,
+
+56
+00:01:54,980 --> 00:01:56,420
+y cuatro criterios.
+
+57
+00:01:56,500 --> 00:01:59,140
+Cuánto cuesta prepararlo, cuánto cuesta
+
+58
+00:01:59,207 --> 00:02:01,940
+repetirlo el mes siguiente, qué tan fácil
+
+59
+00:02:01,967 --> 00:02:04,180
+es compartirlo, y cuánto hay que aprender.
+
+60
+00:02:04,420 --> 00:02:06,900
+Excel y Python los probé de
+
+61
+00:02:06,957 --> 00:02:07,460
+verdad.
+
+62
+00:02:07,540 --> 00:02:09,220
+Power BI no lo tengo instalado en
+
+63
+00:02:09,268 --> 00:02:10,980
+este equipo, así que te mostraré cómo
+
+64
+00:02:11,033 --> 00:02:13,300
+se haría según la documentación oficial de
+
+65
+00:02:13,364 --> 00:02:14,020
+Microsoft.
+
+66
+00:02:14,420 --> 00:02:15,460
+Primero, Excel.
+
+67
+00:02:15,660 --> 00:02:18,580
+Pegué cada sucursal en su propia
+
+68
+00:02:18,633 --> 00:02:21,540
+hoja, y con una sola fórmula resolví
+
+69
+00:02:21,620 --> 00:02:22,020
+todo.
+
+70
+00:02:22,280 --> 00:02:24,580
+Let guarda los datos de las tres
+
+71
+00:02:24,633 --> 00:02:26,900
+hojas, apilados con apilar v.
+
+72
+00:02:27,340 --> 00:02:30,340
+Y pivotar por arma la tabla:
+
+73
+00:02:30,404 --> 00:02:32,580
+productos en las filas, meses en las
+
+74
+00:02:32,649 --> 00:02:35,220
+columnas, y cantidad por precio como
+
+75
+00:02:35,300 --> 00:02:35,780
+valor.
+
+76
+00:02:36,180 --> 00:02:37,060
+El resultado:
+
+77
+00:02:37,204 --> 00:02:39,700
+café, mil doscientos
+
+78
+00:02:39,727 --> 00:02:42,660
+veinticuatro en enero, mil novecientos
+
+79
+00:02:42,740 --> 00:02:45,540
+ochenta en febrero y mil trescientos
+
+80
+00:02:45,600 --> 00:02:47,380
+treinta y dos en marzo.
+
+81
+00:02:47,524 --> 00:02:50,100
+Chocolate fue el producto que más
+
+82
+00:02:50,164 --> 00:02:52,740
+vendió, con cinco mil setecientos noventa y
+
+83
+00:02:52,820 --> 00:02:53,380
+seis.
+
+84
+00:02:53,700 --> 00:02:55,780
+Y el total de las tres sucursales:
+
+85
+00:02:56,060 --> 00:02:58,740
+catorce mil ochocientos trece coma
+
+86
+00:02:58,807 --> 00:02:59,220
+cinco.
+
+87
+00:02:59,620 --> 00:03:00,820
+¿El punto débil?
+
+88
+00:03:01,300 --> 00:03:04,100
+El mes que viene tengo que pegar
+
+89
+00:03:04,140 --> 00:03:06,260
+los datos nuevos y ampliar el rango
+
+90
+00:03:06,287 --> 00:03:07,060
+de la fórmula.
+
+91
+00:03:07,193 --> 00:03:10,100
+Se puede evitar con Power Query, conectando
+
+92
+00:03:10,207 --> 00:03:12,180
+Excel a la carpeta donde llegan los
+
+93
+00:03:12,242 --> 00:03:12,820
+archivos.
+
+94
+00:03:12,964 --> 00:03:14,660
+Pero eso ya es un paso más
+
+95
+00:03:14,700 --> 00:03:15,460
+que aprender.
+
+96
+00:03:15,860 --> 00:03:16,980
+Ahora, Python.
+
+97
+00:03:17,113 --> 00:03:19,860
+Escribí un programa de doce líneas con
+
+98
+00:03:19,951 --> 00:03:22,580
+pandas, la biblioteca más usada para datos.
+
+99
+00:03:22,800 --> 00:03:25,220
+Lee todos los archivos que empiecen por
+
+100
+00:03:25,300 --> 00:03:27,860
+ventas, los une, calcula el
+
+101
+00:03:27,953 --> 00:03:30,260
+total y el mes, y arma la
+
+102
+00:03:30,300 --> 00:03:31,060
+misma tabla.
+
+103
+00:03:31,327 --> 00:03:34,180
+Lo ejecuté y dio exactamente los
+
+104
+00:03:34,228 --> 00:03:36,020
+mismos números que Excel:
+
+105
+00:03:36,116 --> 00:03:38,980
+café, mil doscientos veinticuatro, y el
+
+106
+00:03:39,060 --> 00:03:42,020
+total, catorce mil ochocientos trece
+
+107
+00:03:42,116 --> 00:03:42,980
+coma cinco.
+
+108
+00:03:43,380 --> 00:03:44,420
+La gran ventaja:
+
+109
+00:03:44,820 --> 00:03:47,300
+el mes que viene, si llegan
+
+110
+00:03:47,426 --> 00:03:50,100
+cuatro sucursales o cuarenta,
+
+111
+00:03:50,180 --> 00:03:52,980
+ejecuto el mismo programa sin tocar nada.
+
+112
+00:03:53,268 --> 00:03:55,380
+Pero tiene un costo.
+
+113
+00:03:55,460 --> 00:03:58,020
+Hay que instalar Python, entender los
+
+114
+00:03:58,073 --> 00:03:59,940
+mensajes de error, y si se lo
+
+115
+00:04:00,004 --> 00:04:01,700
+paso a un compañero que no sabe
+
+116
+00:04:01,760 --> 00:04:04,420
+programar, no lo va a poder ajustar.
+
+117
+00:04:04,820 --> 00:04:05,860
+Y Power BI.
+
+118
+00:04:06,140 --> 00:04:08,340
+Según la documentación de
+
+119
+00:04:08,420 --> 00:04:10,420
+Microsoft, el camino sería:
+
+120
+00:04:10,640 --> 00:04:12,900
+obtener datos desde la
+
+121
+00:04:12,964 --> 00:04:15,700
+carpeta, con el mismo Power
+
+122
+00:04:15,780 --> 00:04:17,060
+Query de Excel.
+
+123
+00:04:17,400 --> 00:04:19,860
+Crear una medida que multiplique
+
+124
+00:04:19,922 --> 00:04:21,220
+cantidad por precio.
+
+125
+00:04:21,740 --> 00:04:23,940
+Y armar una matriz de productos por
+
+126
+00:04:24,040 --> 00:04:26,500
+mes, más gráficos que el gerente puede
+
+127
+00:04:26,567 --> 00:04:27,860
+filtrar con un clic.
+
+128
+00:04:28,260 --> 00:04:29,940
+Su ventaja es la presentación:
+
+129
+00:04:30,047 --> 00:04:32,340
+un tablero interactivo que se actualiza con
+
+130
+00:04:32,367 --> 00:04:34,740
+un clic y se ve muy profesional.
+
+131
+00:04:34,927 --> 00:04:37,780
+Power BI Desktop es gratuito,
+
+132
+00:04:37,828 --> 00:04:40,020
+pero para publicar y compartir los tableros
+
+133
+00:04:40,073 --> 00:04:41,860
+en la nube con tu equipo se
+
+134
+00:04:41,922 --> 00:04:44,020
+necesita una licencia de pago.
+
+135
+00:04:44,260 --> 00:04:46,260
+Y hay que aprender un lenguaje propio
+
+136
+00:04:46,292 --> 00:04:48,660
+para las medidas, llamado DAX.
+
+137
+00:04:49,060 --> 00:04:50,980
+El resultado en los cuatro criterios.
+
+138
+00:04:51,080 --> 00:04:51,860
+Preparar:
+
+139
+00:04:51,940 --> 00:04:54,500
+Excel, una fórmula; Python, doce
+
+140
+00:04:54,580 --> 00:04:57,140
+líneas; Power BI, varios pasos
+
+141
+00:04:57,180 --> 00:04:57,780
+guiados.
+
+142
+00:04:58,060 --> 00:05:00,100
+Repetir el mes siguiente:
+
+143
+00:05:00,214 --> 00:05:02,820
+Python y Power BI ganan, porque se
+
+144
+00:05:02,877 --> 00:05:04,100
+conectan a la carpeta.
+
+145
+00:05:04,400 --> 00:05:05,860
+Compartir:
+
+146
+00:05:05,993 --> 00:05:08,980
+Power BI gana para tableros, y Excel,
+
+147
+00:05:09,060 --> 00:05:10,980
+para archivos que cualquiera abre.
+
+148
+00:05:11,380 --> 00:05:12,420
+Y aprender:
+
+149
+00:05:12,567 --> 00:05:14,900
+Excel es el más rápido, porque ya
+
+150
+00:05:14,927 --> 00:05:16,900
+lo tienes y ya sabes lo básico.
+
+151
+00:05:17,300 --> 00:05:19,140
+Y el dato clave que casi nadie
+
+152
+00:05:19,204 --> 00:05:19,940
+menciona:
+
+153
+00:05:20,233 --> 00:05:22,660
+lo que aprendes en Excel no se
+
+154
+00:05:22,740 --> 00:05:23,380
+pierde.
+
+155
+00:05:23,673 --> 00:05:26,180
+Power Query es el
+
+156
+00:05:26,273 --> 00:05:28,820
+mismo en Excel y en Power BI.
+
+157
+00:05:29,124 --> 00:05:32,020
+Pensar en tablas, filas y
+
+158
+00:05:32,089 --> 00:05:34,900
+columnas es lo mismo en pandas.
+
+159
+00:05:35,460 --> 00:05:38,100
+Y Python ya funciona
+
+160
+00:05:38,191 --> 00:05:39,380
+dentro de Excel.
+
+161
+00:05:40,060 --> 00:05:42,980
+Aprender Excel bien es la
+
+162
+00:05:43,060 --> 00:05:45,620
+mitad del camino hacia las otras dos.
+
+163
+00:05:46,420 --> 00:05:48,580
+Fíjate en este experimento:
+
+164
+00:05:48,873 --> 00:05:51,780
+la lógica fue idéntica en las
+
+165
+00:05:51,844 --> 00:05:53,140
+tres herramientas.
+
+166
+00:05:53,580 --> 00:05:56,260
+Juntar los datos, calcular el
+
+167
+00:05:56,380 --> 00:05:58,980
+total y resumir por producto y
+
+168
+00:05:59,080 --> 00:05:59,460
+mes.
+
+169
+00:05:59,833 --> 00:06:02,660
+Lo que cambia es la forma de
+
+170
+00:06:02,700 --> 00:06:03,460
+escribirlo.
+
+171
+00:06:03,913 --> 00:06:06,580
+Si entiendes la lógica,
+
+172
+00:06:06,640 --> 00:06:09,140
+cambiar de herramienta es mucho más
+
+173
+00:06:09,220 --> 00:06:09,780
+fácil.
+
+174
+00:06:10,180 --> 00:06:12,340
+Lo que he visto en mis estudiantes:
+
+175
+00:06:12,540 --> 00:06:15,140
+los que llegan a Python sabiendo bien
+
+176
+00:06:15,273 --> 00:06:17,380
+Excel aprenden mucho más
+
+177
+00:06:17,437 --> 00:06:20,420
+rápido, porque ya piensan en datos.
+
+178
+00:06:20,540 --> 00:06:22,980
+Los que empiezan directo por Python se
+
+179
+00:06:23,007 --> 00:06:24,660
+pelean con el código y con los
+
+180
+00:06:24,727 --> 00:06:26,100
+datos al mismo tiempo.
+
+181
+00:06:26,500 --> 00:06:27,780
+El veredicto:
+
+182
+00:06:27,830 --> 00:06:30,020
+primero, Excel moderno.
+
+183
+00:06:30,260 --> 00:06:33,220
+Tablas, fórmulas dinámicas y Power
+
+184
+00:06:33,300 --> 00:06:34,340
+Query.
+
+185
+00:06:34,500 --> 00:06:37,060
+Después, depende de tu trabajo.
+
+186
+00:06:37,327 --> 00:06:40,180
+Si tu trabajo es presentar informes a
+
+187
+00:06:40,220 --> 00:06:42,740
+otras personas, sigue con Power BI.
+
+188
+00:06:43,113 --> 00:06:46,100
+Si tu trabajo es repetir procesos
+
+189
+00:06:46,160 --> 00:06:48,900
+con muchos archivos, automatizar
+
+190
+00:06:49,180 --> 00:06:51,380
+o ir hacia la ciencia de datos,
+
+191
+00:06:51,433 --> 00:06:52,500
+sigue con Python.
+
+192
+00:06:53,020 --> 00:06:55,060
+Y lo que deberías dejar de hacer:
+
+193
+00:06:55,184 --> 00:06:57,540
+aprender las tres al mismo tiempo
+
+194
+00:06:57,720 --> 00:07:00,620
+sin un problema real que resolver.
+
+195
+00:07:00,820 --> 00:07:03,140
+Si eres estudiante o trabajas en una
+
+196
+00:07:03,193 --> 00:07:05,700
+oficina, empieza por resolver con
+
+197
+00:07:05,807 --> 00:07:08,260
+Excel los informes que ya haces cada
+
+198
+00:07:08,329 --> 00:07:08,820
+semana.
+
+199
+00:07:08,991 --> 00:07:11,780
+Cuando sientas que repites lo mismo cada
+
+200
+00:07:11,860 --> 00:07:13,940
+mes, ese es el momento de dar
+
+201
+00:07:13,967 --> 00:07:15,380
+el siguiente paso.
+
+202
+00:07:15,540 --> 00:07:17,700
+El problema te dirá qué
+
+203
+00:07:17,765 --> 00:07:19,380
+herramienta necesitas.
+
+204
+00:07:19,780 --> 00:07:21,460
+¿Y la inteligencia artificial?
+
+205
+00:07:21,647 --> 00:07:23,060
+Te ayuda en las tres:
+
+206
+00:07:23,300 --> 00:07:26,260
+escribe la fórmula, el código de Python
+
+207
+00:07:26,340 --> 00:07:27,620
+o la medida de Power BI.
+
+208
+00:07:27,844 --> 00:07:30,740
+Pero, como vimos en los videos anteriores
+
+209
+00:07:30,767 --> 00:07:33,380
+de esta serie, alguien tiene que saber
+
+210
+00:07:33,500 --> 00:07:36,100
+qué pedir y revisar el resultado.
+
+211
+00:07:36,540 --> 00:07:38,820
+Y eso se aprende resolviendo
+
+212
+00:07:38,884 --> 00:07:41,860
+problemas, no copiando respuestas.
+
+213
+00:07:42,260 --> 00:07:43,460
+Cuéntame en los comentarios:
+
+214
+00:07:43,500 --> 00:07:44,820
+¿con cuál empezaste tú?
+
+215
+00:07:45,020 --> 00:07:46,660
+¿Y cuál te ha servido más en
+
+216
+00:07:46,740 --> 00:07:48,660
+tu trabajo o en tus estudios?
+
+217
+00:07:49,060 --> 00:07:51,140
+En el canal tienes videos de Power
+
+218
+00:07:51,207 --> 00:07:53,540
+Query, de Python con Excel y de
+
+219
+00:07:53,580 --> 00:07:56,580
+fórmulas dinámicas que explican estos temas con
+
+220
+00:07:56,620 --> 00:07:59,620
+mayor profundidad, con pantallas reales de Excel.
+
+221
+00:07:59,980 --> 00:08:02,340
+Y pásate por la tienda, en edwin
+
+222
+00:08:02,400 --> 00:08:04,980
+ortiz punto net, donde encontrarás muchas
+
+223
+00:08:05,020 --> 00:08:06,900
+soluciones hechas con Excel.
+
+224
+00:08:07,300 --> 00:08:08,980
+En el próximo video te cuento los
+
+225
+00:08:09,040 --> 00:08:10,980
+errores de Excel más caros de la
+
+226
+00:08:11,033 --> 00:08:13,380
+historia, y cómo evitar que te pase
+
+227
+00:08:13,420 --> 00:08:14,340
+a ti.
+
+228
+00:08:14,400 --> 00:08:16,500
+Suscríbete para no perdértelo.
+
+229
+00:08:16,540 --> 00:08:17,300
+Y recuerda:
+
+230
+00:08:17,407 --> 00:08:20,020
+vamos en busca del poder tecnológico.

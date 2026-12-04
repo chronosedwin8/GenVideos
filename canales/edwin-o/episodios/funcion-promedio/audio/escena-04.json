@@ -1,0 +1,340 @@
+{
+  "num": "04",
+  "titulo": "Qué es PROMEDIO",
+  "texto": "La función promedio calcula la media aritmética. Es decir, suma todos los números y divide entre cuántos números hay. Si un estudiante sacó ochenta y cinco, setenta y dos, noventa, sesenta y cuatro y ochenta y nueve, la suma da cuatrocientos. Hay cinco notas, así que cuatrocientos entre cinco: ochenta. promedio hace esas dos cuentas en un solo paso, y se actualiza si cambias cualquier nota.",
+  "texto_tts": "La función promedio calcula la media aritmética. Es decir, suma todos los números y divide entre cuántos números hay. Si un estudiante sacó ochenta y cinco, setenta y dos, noventa, sesenta y cuatro y ochenta y nueve, la suma da cuatrocientos. Hay cinco notas, así que cuatrocientos entre cinco: ochenta. promedio hace esas dos cuentas en un solo paso, y se actualiza si cambias cualquier nota.",
+  "modelo": "eleven_v3",
+  "duracion": 34.64,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "función",
+      "inicio": 0.14,
+      "fin": 0.56
+    },
+    {
+      "texto": "promedio",
+      "inicio": 0.624,
+      "fin": 1.36
+    },
+    {
+      "texto": "calcula",
+      "inicio": 1.531,
+      "fin": 2.8
+    },
+    {
+      "texto": "la",
+      "inicio": 2.933,
+      "fin": 3.2
+    },
+    {
+      "texto": "media",
+      "inicio": 3.267,
+      "fin": 3.6
+    },
+    {
+      "texto": "aritmética.",
+      "inicio": 3.707,
+      "fin": 4.72
+    },
+    {
+      "texto": "Es",
+      "inicio": 4.987,
+      "fin": 5.52
+    },
+    {
+      "texto": "decir,",
+      "inicio": 5.587,
+      "fin": 6.32
+    },
+    {
+      "texto": "suma",
+      "inicio": 6.4,
+      "fin": 6.72
+    },
+    {
+      "texto": "todos",
+      "inicio": 6.773,
+      "fin": 7.04
+    },
+    {
+      "texto": "los",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "números",
+      "inicio": 7.29,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 8.12,
+      "fin": 8.32
+    },
+    {
+      "texto": "divide",
+      "inicio": 8.389,
+      "fin": 8.8
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.867,
+      "fin": 9.2
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 9.253,
+      "fin": 9.68
+    },
+    {
+      "texto": "números",
+      "inicio": 9.73,
+      "fin": 10.08
+    },
+    {
+      "texto": "hay.",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "texto": "Si",
+      "inicio": 10.773,
+      "fin": 11.36
+    },
+    {
+      "texto": "un",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 11.56,
+      "fin": 12.24
+    },
+    {
+      "texto": "sacó",
+      "inicio": 12.3,
+      "fin": 12.64
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 12.76,
+      "fin": 13.36
+    },
+    {
+      "texto": "y",
+      "inicio": 13.44,
+      "fin": 13.52
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 13.587,
+      "fin": 14.08
+    },
+    {
+      "texto": "setenta",
+      "inicio": 14.14,
+      "fin": 14.56
+    },
+    {
+      "texto": "y",
+      "inicio": 14.64,
+      "fin": 14.72
+    },
+    {
+      "texto": "dos,",
+      "inicio": 14.82,
+      "fin": 15.52
+    },
+    {
+      "texto": "noventa,",
+      "inicio": 15.573,
+      "fin": 16.64
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 16.68,
+      "fin": 17.12
+    },
+    {
+      "texto": "y",
+      "inicio": 17.2,
+      "fin": 17.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 17.337,
+      "fin": 17.68
+    },
+    {
+      "texto": "y",
+      "inicio": 17.84,
+      "fin": 18.0
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 18.06,
+      "fin": 18.4
+    },
+    {
+      "texto": "y",
+      "inicio": 18.48,
+      "fin": 18.56
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 18.6,
+      "fin": 19.12
+    },
+    {
+      "texto": "la",
+      "inicio": 19.307,
+      "fin": 19.68
+    },
+    {
+      "texto": "suma",
+      "inicio": 19.744,
+      "fin": 20.0
+    },
+    {
+      "texto": "da",
+      "inicio": 20.08,
+      "fin": 20.24
+    },
+    {
+      "texto": "cuatrocientos.",
+      "inicio": 20.366,
+      "fin": 21.76
+    },
+    {
+      "texto": "Hay",
+      "inicio": 21.98,
+      "fin": 22.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 22.693,
+      "fin": 22.96
+    },
+    {
+      "texto": "notas,",
+      "inicio": 23.053,
+      "fin": 24.0
+    },
+    {
+      "texto": "así",
+      "inicio": 24.06,
+      "fin": 24.24
+    },
+    {
+      "texto": "que",
+      "inicio": 24.3,
+      "fin": 24.48
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 24.537,
+      "fin": 25.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 25.28,
+      "fin": 25.68
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 25.733,
+      "fin": 26.64
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 26.7,
+      "fin": 27.36
+    },
+    {
+      "texto": "promedio",
+      "inicio": 27.536,
+      "fin": 28.64
+    },
+    {
+      "texto": "hace",
+      "inicio": 28.752,
+      "fin": 29.2
+    },
+    {
+      "texto": "esas",
+      "inicio": 29.264,
+      "fin": 29.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.56,
+      "fin": 29.68
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 29.76,
+      "fin": 30.32
+    },
+    {
+      "texto": "en",
+      "inicio": 30.427,
+      "fin": 30.64
+    },
+    {
+      "texto": "un",
+      "inicio": 30.693,
+      "fin": 30.8
+    },
+    {
+      "texto": "solo",
+      "inicio": 30.864,
+      "fin": 31.12
+    },
+    {
+      "texto": "paso,",
+      "inicio": 31.2,
+      "fin": 32.08
+    },
+    {
+      "texto": "y",
+      "inicio": 32.12,
+      "fin": 32.16
+    },
+    {
+      "texto": "se",
+      "inicio": 32.213,
+      "fin": 32.32
+    },
+    {
+      "texto": "actualiza",
+      "inicio": 32.377,
+      "fin": 32.96
+    },
+    {
+      "texto": "si",
+      "inicio": 33.067,
+      "fin": 33.28
+    },
+    {
+      "texto": "cambias",
+      "inicio": 33.328,
+      "fin": 33.76
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 33.808,
+      "fin": 34.24
+    },
+    {
+      "texto": "nota.",
+      "inicio": 34.32,
+      "fin": 34.64
+    }
+  ]
+}

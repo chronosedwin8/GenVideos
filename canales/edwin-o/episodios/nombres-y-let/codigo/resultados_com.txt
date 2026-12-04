@@ -1,0 +1,9 @@
+Pruebas del 30 nov 2026 en Excel para Microsoft 365 en español (COM).
+Fórmula larga (BUSCARX repetido 3 veces): 181 caracteres · recálculo completo de 20000 filas: 0.014 s
+   =SI(BUSCARX(C2;Tarifas!$A$2:$A$4;Tarifas!$B$2:$B$4)*D2*1,19>5000;BUSCARX(C2;Tarifas!$A$2:$A$4;Tarifas!$B$2:$B$4)*D2*1,19*0,9;BUSCARX(C2;Tarifas!$A$2:$A$4;Tarifas!$B$2:$B$4)*D2*1,19)
+Con LET: 112 caracteres · 0.056 s
+   =LET(precio;BUSCARX(C2;Tarifas!$A$2:$A$4;Tarifas!$B$2:$B$4);total;precio*D2*1,19;SI(total>5000;total*0,9;total))
+Con LET + nombres (IVA, Productos, Precios): 93 caracteres · 0.010 s
+   =LET(precio;BUSCARX(C2;Productos;Precios);total;precio*D2*IVA;SI(total>5000;total*0,9;total))
+Mismos resultados en las tres: True · muestra: [3377.7, 4541.04, 2960.12, 3778.25]
+Cambiar el IVA a 16 %: con el nombre IVA (celda Tarifas!D2) basta editar 1 celda → G2 = 3292.54; en la fórmula larga habría que cambiar 3 números en cada una de las 20000 fórmulas

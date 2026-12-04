@@ -1,0 +1,275 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Ana Ruiz aparecía cuatro veces: normal, en minúsculas, en mayúsculas y con un espacio al final. Quitar duplicados unió las tres primeras, pero la del espacio sobrevivió, porque para Excel es otro texto. La suma quedó con cien de más. La solución: primero limpia con espacios y nombre propio, y después quita duplicados.",
+  "texto_tts": "Ana Ruiz aparecía cuatro veces: normal, en minúsculas, en mayúsculas y con un espacio al final. Quitar duplicados unió las tres primeras, pero la del espacio sobrevivió, porque para Excel es otro texto. La suma quedó con cien de más. La solución: primero limpia con espacios y nombre propio, y después quita duplicados.",
+  "modelo": "eleven_v3",
+  "duracion": 25.84,
+  "palabras": [
+    {
+      "texto": "Ana",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "Ruiz",
+      "inicio": 0.304,
+      "fin": 0.56
+    },
+    {
+      "texto": "aparecía",
+      "inicio": 0.613,
+      "fin": 1.12
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 1.166,
+      "fin": 1.44
+    },
+    {
+      "texto": "veces:",
+      "inicio": 1.52,
+      "fin": 2.08
+    },
+    {
+      "texto": "normal,",
+      "inicio": 2.171,
+      "fin": 2.88
+    },
+    {
+      "texto": "en",
+      "inicio": 3.067,
+      "fin": 3.44
+    },
+    {
+      "texto": "minúsculas,",
+      "inicio": 3.5,
+      "fin": 4.24
+    },
+    {
+      "texto": "en",
+      "inicio": 4.347,
+      "fin": 4.56
+    },
+    {
+      "texto": "mayúsculas",
+      "inicio": 4.62,
+      "fin": 5.36
+    },
+    {
+      "texto": "y",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "con",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "un",
+      "inicio": 5.787,
+      "fin": 5.84
+    },
+    {
+      "texto": "espacio",
+      "inicio": 5.9,
+      "fin": 6.32
+    },
+    {
+      "texto": "al",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "final.",
+      "inicio": 6.547,
+      "fin": 6.96
+    },
+    {
+      "texto": "Quitar",
+      "inicio": 7.68,
+      "fin": 8.64
+    },
+    {
+      "texto": "duplicados",
+      "inicio": 8.697,
+      "fin": 9.44
+    },
+    {
+      "texto": "unió",
+      "inicio": 9.573,
+      "fin": 9.92
+    },
+    {
+      "texto": "las",
+      "inicio": 9.94,
+      "fin": 10.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.048,
+      "fin": 10.24
+    },
+    {
+      "texto": "primeras,",
+      "inicio": 10.309,
+      "fin": 11.44
+    },
+    {
+      "texto": "pero",
+      "inicio": 11.472,
+      "fin": 11.6
+    },
+    {
+      "texto": "la",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "del",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "espacio",
+      "inicio": 11.97,
+      "fin": 12.32
+    },
+    {
+      "texto": "sobrevivió,",
+      "inicio": 12.38,
+      "fin": 13.6
+    },
+    {
+      "texto": "porque",
+      "inicio": 13.634,
+      "fin": 13.84
+    },
+    {
+      "texto": "para",
+      "inicio": 13.872,
+      "fin": 14.0
+    },
+    {
+      "texto": "Excel",
+      "inicio": 14.067,
+      "fin": 14.4
+    },
+    {
+      "texto": "es",
+      "inicio": 14.507,
+      "fin": 14.72
+    },
+    {
+      "texto": "otro",
+      "inicio": 14.784,
+      "fin": 15.04
+    },
+    {
+      "texto": "texto.",
+      "inicio": 15.12,
+      "fin": 15.88
+    },
+    {
+      "texto": "La",
+      "inicio": 16.0,
+      "fin": 16.24
+    },
+    {
+      "texto": "suma",
+      "inicio": 16.32,
+      "fin": 16.64
+    },
+    {
+      "texto": "quedó",
+      "inicio": 16.72,
+      "fin": 17.12
+    },
+    {
+      "texto": "con",
+      "inicio": 17.14,
+      "fin": 17.2
+    },
+    {
+      "texto": "cien",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "texto": "de",
+      "inicio": 17.573,
+      "fin": 17.68
+    },
+    {
+      "texto": "más.",
+      "inicio": 17.78,
+      "fin": 18.24
+    },
+    {
+      "texto": "La",
+      "inicio": 18.667,
+      "fin": 19.52
+    },
+    {
+      "texto": "solución:",
+      "inicio": 19.58,
+      "fin": 21.04
+    },
+    {
+      "texto": "primero",
+      "inicio": 21.09,
+      "fin": 21.44
+    },
+    {
+      "texto": "limpia",
+      "inicio": 21.52,
+      "fin": 21.92
+    },
+    {
+      "texto": "con",
+      "inicio": 21.96,
+      "fin": 22.08
+    },
+    {
+      "texto": "espacios",
+      "inicio": 22.14,
+      "fin": 22.64
+    },
+    {
+      "texto": "y",
+      "inicio": 22.68,
+      "fin": 22.72
+    },
+    {
+      "texto": "nombre",
+      "inicio": 22.766,
+      "fin": 23.04
+    },
+    {
+      "texto": "propio,",
+      "inicio": 23.097,
+      "fin": 23.52
+    },
+    {
+      "texto": "y",
+      "inicio": 23.72,
+      "fin": 23.92
+    },
+    {
+      "texto": "después",
+      "inicio": 23.98,
+      "fin": 24.4
+    },
+    {
+      "texto": "quita",
+      "inicio": 24.533,
+      "fin": 24.96
+    },
+    {
+      "texto": "duplicados.",
+      "inicio": 25.017,
+      "fin": 25.84
+    }
+  ]
+}

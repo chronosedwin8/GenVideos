@@ -1,0 +1,305 @@
+{
+  "num": "12",
+  "titulo": "Lo que la tabla dinámica hace mejor",
+  "texto": "Pero ojo, la tabla dinámica no está muerta. Sigue haciendo cosas que las fórmulas no hacen igual. Las segmentaciones, esos botones para filtrar con un clic. Expandir y contraer niveles. Los gráficos dinámicos. Y algo muy importante: no hay que saber escribir ninguna fórmula. Para alguien que explora datos sin saber qué busca, sigue siendo la herramienta más amigable.",
+  "texto_tts": "Pero ojo, la tabla dinámica no está muerta. Sigue haciendo cosas que las fórmulas no hacen igual. Las segmentaciones, esos botones para filtrar con un clic. Expandir y contraer niveles. Los gráficos dinámicos. Y algo muy importante: no hay que saber escribir ninguna fórmula. Para alguien que explora datos sin saber qué busca, sigue siendo la herramienta más amigable.",
+  "modelo": "eleven_v3",
+  "duracion": 28.96,
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "ojo,",
+      "inicio": 0.24,
+      "fin": 0.96
+    },
+    {
+      "texto": "la",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "tabla",
+      "inicio": 1.187,
+      "fin": 1.52
+    },
+    {
+      "texto": "dinámica",
+      "inicio": 1.56,
+      "fin": 2.32
+    },
+    {
+      "texto": "no",
+      "inicio": 2.453,
+      "fin": 2.72
+    },
+    {
+      "texto": "está",
+      "inicio": 2.784,
+      "fin": 3.04
+    },
+    {
+      "texto": "muerta.",
+      "inicio": 3.093,
+      "fin": 3.76
+    },
+    {
+      "texto": "Sigue",
+      "inicio": 4.16,
+      "fin": 4.8
+    },
+    {
+      "texto": "haciendo",
+      "inicio": 4.862,
+      "fin": 5.36
+    },
+    {
+      "texto": "cosas",
+      "inicio": 5.427,
+      "fin": 5.76
+    },
+    {
+      "texto": "que",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "las",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 6.16,
+      "fin": 6.72
+    },
+    {
+      "texto": "no",
+      "inicio": 6.853,
+      "fin": 7.12
+    },
+    {
+      "texto": "hacen",
+      "inicio": 7.173,
+      "fin": 7.44
+    },
+    {
+      "texto": "igual.",
+      "inicio": 7.507,
+      "fin": 8.0
+    },
+    {
+      "texto": "Las",
+      "inicio": 8.2,
+      "fin": 8.8
+    },
+    {
+      "texto": "segmentaciones,",
+      "inicio": 8.87,
+      "fin": 9.92
+    },
+    {
+      "texto": "esos",
+      "inicio": 9.984,
+      "fin": 10.24
+    },
+    {
+      "texto": "botones",
+      "inicio": 10.28,
+      "fin": 10.64
+    },
+    {
+      "texto": "para",
+      "inicio": 10.688,
+      "fin": 10.88
+    },
+    {
+      "texto": "filtrar",
+      "inicio": 10.947,
+      "fin": 11.36
+    },
+    {
+      "texto": "con",
+      "inicio": 11.42,
+      "fin": 11.6
+    },
+    {
+      "texto": "un",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "clic.",
+      "inicio": 11.856,
+      "fin": 12.32
+    },
+    {
+      "texto": "Expandir",
+      "inicio": 12.469,
+      "fin": 13.52
+    },
+    {
+      "texto": "y",
+      "inicio": 13.56,
+      "fin": 13.6
+    },
+    {
+      "texto": "contraer",
+      "inicio": 13.657,
+      "fin": 14.16
+    },
+    {
+      "texto": "niveles.",
+      "inicio": 14.224,
+      "fin": 15.04
+    },
+    {
+      "texto": "Los",
+      "inicio": 15.18,
+      "fin": 15.6
+    },
+    {
+      "texto": "gráficos",
+      "inicio": 15.653,
+      "fin": 16.08
+    },
+    {
+      "texto": "dinámicos.",
+      "inicio": 16.14,
+      "fin": 17.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.32,
+      "fin": 17.6
+    },
+    {
+      "texto": "algo",
+      "inicio": 17.648,
+      "fin": 17.84
+    },
+    {
+      "texto": "muy",
+      "inicio": 17.9,
+      "fin": 18.08
+    },
+    {
+      "texto": "importante:",
+      "inicio": 18.145,
+      "fin": 19.36
+    },
+    {
+      "texto": "no",
+      "inicio": 19.44,
+      "fin": 19.6
+    },
+    {
+      "texto": "hay",
+      "inicio": 19.66,
+      "fin": 19.84
+    },
+    {
+      "texto": "que",
+      "inicio": 19.88,
+      "fin": 20.0
+    },
+    {
+      "texto": "saber",
+      "inicio": 20.067,
+      "fin": 20.4
+    },
+    {
+      "texto": "escribir",
+      "inicio": 20.467,
+      "fin": 20.96
+    },
+    {
+      "texto": "ninguna",
+      "inicio": 21.03,
+      "fin": 21.52
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 21.6,
+      "fin": 22.24
+    },
+    {
+      "texto": "Para",
+      "inicio": 22.416,
+      "fin": 23.12
+    },
+    {
+      "texto": "alguien",
+      "inicio": 23.16,
+      "fin": 23.44
+    },
+    {
+      "texto": "que",
+      "inicio": 23.48,
+      "fin": 23.6
+    },
+    {
+      "texto": "explora",
+      "inicio": 23.648,
+      "fin": 24.08
+    },
+    {
+      "texto": "datos",
+      "inicio": 24.147,
+      "fin": 24.48
+    },
+    {
+      "texto": "sin",
+      "inicio": 24.56,
+      "fin": 24.8
+    },
+    {
+      "texto": "saber",
+      "inicio": 24.867,
+      "fin": 25.2
+    },
+    {
+      "texto": "qué",
+      "inicio": 25.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "busca,",
+      "inicio": 25.44,
+      "fin": 26.32
+    },
+    {
+      "texto": "sigue",
+      "inicio": 26.373,
+      "fin": 26.64
+    },
+    {
+      "texto": "siendo",
+      "inicio": 26.686,
+      "fin": 26.96
+    },
+    {
+      "texto": "la",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "herramienta",
+      "inicio": 27.084,
+      "fin": 27.6
+    },
+    {
+      "texto": "más",
+      "inicio": 27.74,
+      "fin": 28.16
+    },
+    {
+      "texto": "amigable.",
+      "inicio": 28.213,
+      "fin": 28.96
+    }
+  ]
+}

@@ -1,0 +1,895 @@
+1
+00:00:00,133 --> 00:00:02,640
+Escribo el código sept uno en Excel,
+
+2
+00:00:02,688 --> 00:00:05,280
+presiono Enter… y Excel lo
+
+3
+00:00:05,328 --> 00:00:07,520
+convierte en septiembre de dos mil uno.
+
+4
+00:00:07,813 --> 00:00:09,840
+No me preguntó nada.
+
+5
+00:00:10,120 --> 00:00:12,720
+Hoy te muestro por qué Excel cambia
+
+6
+00:00:12,760 --> 00:00:14,960
+tus datos sin permiso, qué tan grave
+
+7
+00:00:15,013 --> 00:00:17,840
+puede ser, y cómo evitarlo para siempre.
+
+8
+00:00:18,312 --> 00:00:20,160
+¡Bienvenidos, amigos del canal!
+
+9
+00:00:20,360 --> 00:00:22,480
+Vamos en busca del poder
+
+10
+00:00:22,528 --> 00:00:23,440
+tecnológico.
+
+11
+00:00:23,584 --> 00:00:26,400
+Esto es Excel sin filtros.
+
+12
+00:00:26,520 --> 00:00:28,240
+Y quédate hasta el final, porque te
+
+13
+00:00:28,280 --> 00:00:30,880
+voy a mostrar un archivo que convierte
+
+14
+00:00:30,987 --> 00:00:33,440
+la mitad de una columna en fechas
+
+15
+00:00:33,493 --> 00:00:35,920
+equivocadas y la otra mitad en
+
+16
+00:00:36,000 --> 00:00:36,560
+texto.
+
+17
+00:00:36,960 --> 00:00:38,560
+Esto no es un problema pequeño.
+
+18
+00:00:38,827 --> 00:00:41,360
+En dos mil dieciséis, un estudio
+
+19
+00:00:41,467 --> 00:00:44,240
+revisó artículos científicos de genética
+
+20
+00:00:44,360 --> 00:00:47,040
+que publicaban listas de genes en Excel,
+
+21
+00:00:47,400 --> 00:00:49,920
+y encontró que alrededor de uno de
+
+22
+00:00:49,984 --> 00:00:52,320
+cada cinco tenía nombres de genes
+
+23
+00:00:52,380 --> 00:00:53,920
+convertidos en fechas.
+
+24
+00:00:54,213 --> 00:00:57,040
+En dos mil veintiuno, otro estudio
+
+25
+00:00:57,100 --> 00:00:59,760
+con más de once mil artículos lo
+
+26
+00:00:59,820 --> 00:01:02,160
+subió a más del treinta por ciento.
+
+27
+00:01:02,560 --> 00:01:04,640
+El problema llegó a tal punto que
+
+28
+00:01:04,667 --> 00:01:06,800
+en dos mil veinte el comité que
+
+29
+00:01:06,880 --> 00:01:09,760
+nombra los genes humanos cambió el nombre
+
+30
+00:01:09,893 --> 00:01:11,840
+de unos veintisiete genes.
+
+31
+00:01:12,064 --> 00:01:14,720
+sept uno pasó a llamarse
+
+32
+00:01:14,864 --> 00:01:17,440
+septin uno, y march
+
+33
+00:01:17,580 --> 00:01:20,000
+uno, march efe uno.
+
+34
+00:01:20,400 --> 00:01:23,200
+Fue más fácil renombrar genes que cambiar
+
+35
+00:01:23,293 --> 00:01:23,840
+Excel.
+
+36
+00:01:24,280 --> 00:01:26,400
+Hasta que, en octubre de dos mil
+
+37
+00:01:26,453 --> 00:01:29,040
+veintitrés, Microsoft agregó una
+
+38
+00:01:29,143 --> 00:01:31,280
+opción para desactivar estas
+
+39
+00:01:31,338 --> 00:01:32,160
+conversiones.
+
+40
+00:01:32,560 --> 00:01:34,320
+Pero tú no trabajas con genes.
+
+41
+00:01:34,528 --> 00:01:37,200
+Trabajas con códigos de producto,
+
+42
+00:01:37,250 --> 00:01:39,520
+números de documento, cuentas y fechas.
+
+43
+00:01:39,813 --> 00:01:42,400
+Así que hice un experimento en Excel,
+
+44
+00:01:42,427 --> 00:01:43,920
+en español:
+
+45
+00:01:43,973 --> 00:01:46,480
+escribí doce datos típicos de oficina,
+
+46
+00:01:46,533 --> 00:01:49,280
+exactamente como los escribirías tú, y
+
+47
+00:01:49,307 --> 00:01:51,200
+anoté qué guardó Excel en cada celda.
+
+48
+00:01:51,600 --> 00:01:52,240
+La regla:
+
+49
+00:01:52,400 --> 00:01:54,560
+no basta con mirar la celda.
+
+50
+00:01:54,760 --> 00:01:57,760
+Hay que revisar qué valor guardó de
+
+51
+00:01:57,840 --> 00:02:00,640
+verdad, porque lo que ves y lo
+
+52
+00:02:00,680 --> 00:02:02,640
+que hay adentro no siempre es lo
+
+53
+00:02:02,720 --> 00:02:03,200
+mismo.
+
+54
+00:02:03,600 --> 00:02:04,400
+Primer grupo.
+
+55
+00:02:04,480 --> 00:02:07,440
+Escribo uno guion dos, que podría
+
+56
+00:02:07,480 --> 00:02:09,280
+ser una talla o un número de
+
+57
+00:02:09,320 --> 00:02:11,760
+lote, y Excel guarda el uno de
+
+58
+00:02:11,840 --> 00:02:12,480
+febrero.
+
+59
+00:02:13,240 --> 00:02:16,080
+Tres barra cuatro, que puede ser una
+
+60
+00:02:16,133 --> 00:02:18,560
+fracción, se vuelve el tres de
+
+61
+00:02:18,640 --> 00:02:19,360
+abril.
+
+62
+00:02:19,920 --> 00:02:22,800
+Y doce guion diez, el doce
+
+63
+00:02:22,853 --> 00:02:23,760
+de octubre.
+
+64
+00:02:24,000 --> 00:02:26,960
+Para Excel, cualquier cosa que parezca una
+
+65
+00:02:27,040 --> 00:02:28,960
+fecha, es una fecha.
+
+66
+00:02:29,360 --> 00:02:31,760
+Segundo grupo, los códigos.
+
+67
+00:02:31,872 --> 00:02:34,560
+sept uno se volvió septiembre
+
+68
+00:02:34,667 --> 00:02:35,840
+de dos mil uno.
+
+69
+00:02:36,180 --> 00:02:38,960
+mar uno, marzo
+
+70
+00:02:39,067 --> 00:02:40,160
+de dos mil uno.
+
+71
+00:02:40,520 --> 00:02:42,160
+dic uno,
+
+72
+00:02:42,384 --> 00:02:44,800
+diciembre de dos mil uno.
+
+73
+00:02:45,200 --> 00:02:47,360
+Y fíjate en este detalle:
+
+74
+00:02:47,427 --> 00:02:50,320
+march uno no cambió, porque en Excel
+
+75
+00:02:50,347 --> 00:02:52,800
+en español march no es un mes.
+
+76
+00:02:53,093 --> 00:02:56,080
+El problema depende del idioma de tu
+
+77
+00:02:56,147 --> 00:02:56,720
+Excel.
+
+78
+00:02:57,120 --> 00:02:57,840
+Tercer grupo:
+
+79
+00:02:57,900 --> 00:02:59,200
+los ceros a la izquierda.
+
+80
+00:02:59,520 --> 00:03:01,681
+Cero cero uno dos tres se vuelve
+
+81
+00:03:01,721 --> 00:03:02,961
+ciento veintitrés.
+
+82
+00:03:03,228 --> 00:03:05,283
+Un número de documento que empieza con
+
+83
+00:03:05,363 --> 00:03:07,043
+ceros pierde los ceros.
+
+84
+00:03:07,310 --> 00:03:09,923
+Si después buscas ese documento con buscar
+
+85
+00:03:10,023 --> 00:03:11,763
+equis, no lo vas a encontrar.
+
+86
+00:03:12,163 --> 00:03:14,003
+Cuarto, el más peligroso.
+
+87
+00:03:14,376 --> 00:03:16,563
+Escribo un número de dieciséis
+
+88
+00:03:16,643 --> 00:03:18,723
+dígitos, como el de una tarjeta.
+
+89
+00:03:18,936 --> 00:03:21,203
+Excel lo muestra en notación
+
+90
+00:03:21,270 --> 00:03:23,843
+científica, y cuando reviso el valor
+
+91
+00:03:23,923 --> 00:03:26,563
+real, el último dígito se volvió
+
+92
+00:03:26,803 --> 00:03:27,363
+cero.
+
+93
+00:03:27,643 --> 00:03:30,643
+Excel trabaja con quince dígitos de
+
+94
+00:03:30,700 --> 00:03:31,363
+precisión.
+
+95
+00:03:31,571 --> 00:03:33,763
+Todo lo que pase de ahí se
+
+96
+00:03:33,811 --> 00:03:36,403
+pierde, y no hay forma de recuperarlo.
+
+97
+00:03:36,803 --> 00:03:38,923
+Y el quinto me encanta.
+
+98
+00:03:38,990 --> 00:03:41,603
+El código de producto dos E tres
+
+99
+00:03:41,790 --> 00:03:43,683
+se convierte en dos mil.
+
+100
+00:03:44,043 --> 00:03:45,043
+¿Por qué?
+
+101
+00:03:45,123 --> 00:03:47,843
+Porque en notación científica, dos
+
+102
+00:03:48,043 --> 00:03:51,043
+E tres significa dos por diez a
+
+103
+00:03:51,096 --> 00:03:51,843
+la tres.
+
+104
+00:03:52,110 --> 00:03:54,803
+Si tus productos tienen una E en
+
+105
+00:03:54,856 --> 00:03:57,363
+medio de números, ten cuidado.
+
+106
+00:03:57,763 --> 00:03:59,283
+Ahora la prueba más común en una
+
+107
+00:03:59,343 --> 00:03:59,923
+empresa.
+
+108
+00:04:00,110 --> 00:04:02,163
+Un compañero te escribe:
+
+109
+00:04:02,413 --> 00:04:03,853
+Te mando el archivo de pedidos que
+
+110
+00:04:03,910 --> 00:04:05,373
+exporté del sistema.
+
+111
+00:04:05,453 --> 00:04:07,533
+Ábrelo y saca los pedidos por mes.
+
+112
+00:04:07,783 --> 00:04:10,183
+El sistema está configurado en inglés, así
+
+113
+00:04:10,203 --> 00:04:12,423
+que escribe las fechas como mes, día
+
+114
+00:04:12,543 --> 00:04:13,143
+y año.
+
+115
+00:04:13,503 --> 00:04:16,183
+Y tu Excel, en español, las lee
+
+116
+00:04:16,247 --> 00:04:18,103
+como día, mes y año.
+
+117
+00:04:18,503 --> 00:04:21,463
+Hice doble clic y esto
+
+118
+00:04:21,523 --> 00:04:22,023
+pasó.
+
+119
+00:04:22,450 --> 00:04:24,983
+El tres de abril quedó como cuatro
+
+120
+00:04:25,036 --> 00:04:25,943
+de marzo.
+
+121
+00:04:26,343 --> 00:04:29,223
+El uno de diciembre, como doce de
+
+122
+00:04:29,250 --> 00:04:29,863
+enero.
+
+123
+00:04:30,463 --> 00:04:32,503
+Y las fechas donde el día era
+
+124
+00:04:32,556 --> 00:04:35,543
+mayor que doce quedaron como texto, porque
+
+125
+00:04:35,596 --> 00:04:37,063
+no existe el mes trece.
+
+126
+00:04:37,436 --> 00:04:39,943
+La misma columna terminó con fechas
+
+127
+00:04:39,996 --> 00:04:42,103
+equivocadas y con textos.
+
+128
+00:04:42,343 --> 00:04:45,063
+Los filtros, el orden y las sumas
+
+129
+00:04:45,123 --> 00:04:47,623
+por mes, todo falla en silencio.
+
+130
+00:04:48,023 --> 00:04:50,183
+Ahora, las soluciones, todas probadas.
+
+131
+00:04:50,343 --> 00:04:52,823
+Primera, para los datos que escribes a
+
+132
+00:04:52,887 --> 00:04:53,223
+mano:
+
+133
+00:04:53,583 --> 00:04:56,343
+dale formato de texto a la columna
+
+134
+00:04:56,436 --> 00:04:57,623
+antes de escribir.
+
+135
+00:04:57,863 --> 00:05:00,503
+Así, cero cero uno dos tres
+
+136
+00:05:00,663 --> 00:05:03,143
+se queda tal cual, y también los
+
+137
+00:05:03,203 --> 00:05:04,503
+dieciséis dígitos.
+
+138
+00:05:04,743 --> 00:05:07,223
+Si es una sola celda, empieza con
+
+139
+00:05:07,276 --> 00:05:10,023
+un apóstrofo, y Excel la guarda como
+
+140
+00:05:10,103 --> 00:05:10,583
+texto.
+
+141
+00:05:10,983 --> 00:05:11,623
+Segunda:
+
+142
+00:05:11,783 --> 00:05:13,863
+la opción que Microsoft agregó.
+
+143
+00:05:13,943 --> 00:05:16,583
+Ve a archivo, opciones, datos,
+
+144
+00:05:16,863 --> 00:05:19,863
+y busca conversión automática de datos.
+
+145
+00:05:20,103 --> 00:05:22,983
+Ahí puedes desactivar, una por una, la
+
+146
+00:05:23,029 --> 00:05:25,863
+eliminación de los ceros, los números largos
+
+147
+00:05:25,916 --> 00:05:28,743
+en notación científica, la letra E y
+
+148
+00:05:28,803 --> 00:05:29,903
+las fechas.
+
+149
+00:05:30,043 --> 00:05:30,743
+Eso sí:
+
+150
+00:05:30,930 --> 00:05:32,983
+aplica a lo que escribas o pegues
+
+151
+00:05:33,063 --> 00:05:35,463
+después, no repara lo que ya cambió.
+
+152
+00:05:35,863 --> 00:05:37,703
+Y tercera, para los archivos que vienen
+
+153
+00:05:37,756 --> 00:05:39,143
+de otros sistemas:
+
+154
+00:05:39,490 --> 00:05:42,183
+no los abras con doble clic.
+
+155
+00:05:42,403 --> 00:05:44,743
+Impórtalos desde la pestaña
+
+156
+00:05:44,836 --> 00:05:46,903
+datos, con la opción de texto o
+
+157
+00:05:47,063 --> 00:05:47,703
+CSV.
+
+158
+00:05:47,996 --> 00:05:50,583
+En el editor, cambia el tipo de
+
+159
+00:05:50,610 --> 00:05:53,383
+la columna usando la configuración regional del
+
+160
+00:05:53,452 --> 00:05:55,943
+origen, en este caso inglés de Estados
+
+161
+00:05:56,012 --> 00:05:56,583
+Unidos.
+
+162
+00:05:56,823 --> 00:05:59,623
+Así Excel entiende que el primer número
+
+163
+00:05:59,756 --> 00:06:00,663
+es el mes.
+
+164
+00:06:01,063 --> 00:06:02,583
+¿Y si el daño ya está hecho?
+
+165
+00:06:02,883 --> 00:06:05,223
+Hay arreglos, también
+
+166
+00:06:05,255 --> 00:06:06,023
+probados.
+
+167
+00:06:06,290 --> 00:06:08,983
+Si los códigos tenían cinco dígitos,
+
+168
+00:06:09,143 --> 00:06:11,703
+la función texto con cinco ceros
+
+169
+00:06:11,823 --> 00:06:13,463
+les devuelve los ceros.
+
+170
+00:06:13,756 --> 00:06:15,783
+Si una fecha quedó con el día
+
+171
+00:06:15,823 --> 00:06:18,103
+y el mes al revés, la armas
+
+172
+00:06:18,151 --> 00:06:20,263
+otra vez con la función fecha,
+
+173
+00:06:20,330 --> 00:06:22,503
+intercambiando día y mes.
+
+174
+00:06:22,903 --> 00:06:25,463
+Y las que quedaron como texto, las
+
+175
+00:06:25,530 --> 00:06:28,023
+separas con derecha, izquierda y
+
+176
+00:06:28,103 --> 00:06:29,383
+extrae.
+
+177
+00:06:29,623 --> 00:06:31,783
+Lo único que no tiene arreglo es
+
+178
+00:06:31,836 --> 00:06:34,183
+el dígito dieciséis:
+
+179
+00:06:34,243 --> 00:06:35,143
+ese se perdió.
+
+180
+00:06:35,543 --> 00:06:36,983
+El resultado del experimento:
+
+181
+00:06:37,223 --> 00:06:39,943
+de doce datos típicos de oficina, Excel
+
+182
+00:06:40,007 --> 00:06:41,943
+cambió diez sin avisar.
+
+183
+00:06:42,163 --> 00:06:44,663
+Uno se perdió para siempre, el dígito
+
+184
+00:06:44,743 --> 00:06:46,583
+dieciséis de la tarjeta.
+
+185
+00:06:46,823 --> 00:06:48,903
+Y el archivo exportado quedó con fechas
+
+186
+00:06:48,943 --> 00:06:51,063
+equivocadas que parecen correctas.
+
+187
+00:06:51,436 --> 00:06:53,383
+El problema no es que Excel sea
+
+188
+00:06:53,443 --> 00:06:53,863
+malo.
+
+189
+00:06:54,023 --> 00:06:56,423
+Es que intenta adivinar, y a veces
+
+190
+00:06:56,543 --> 00:06:57,383
+adivina mal.
+
+191
+00:06:57,783 --> 00:07:00,743
+Un consejo que doy siempre:
+
+192
+00:07:00,803 --> 00:07:02,663
+los números que no se suman, como
+
+193
+00:07:02,750 --> 00:07:05,543
+documentos, teléfonos o códigos,
+
+194
+00:07:05,730 --> 00:07:06,983
+no son números.
+
+195
+00:07:07,203 --> 00:07:08,743
+Son textos.
+
+196
+00:07:09,036 --> 00:07:11,863
+Si no vas a sumarlos, guárdalos como
+
+197
+00:07:11,943 --> 00:07:13,703
+texto desde el principio.
+
+198
+00:07:14,103 --> 00:07:15,063
+El veredicto:
+
+199
+00:07:15,090 --> 00:07:17,623
+lo que sigue siendo valioso es entender
+
+200
+00:07:17,683 --> 00:07:18,903
+los tipos de datos.
+
+201
+00:07:19,103 --> 00:07:21,703
+Saber cuándo algo es un número, una
+
+202
+00:07:21,783 --> 00:07:23,303
+fecha o un texto.
+
+203
+00:07:23,703 --> 00:07:25,623
+Y lo que deberías dejar de hacer
+
+204
+00:07:25,756 --> 00:07:28,263
+es abrir archivos CSV con doble
+
+205
+00:07:28,375 --> 00:07:30,663
+clic y confiar en lo que ves.
+
+206
+00:07:31,143 --> 00:07:33,703
+Tres hábitos y se acabó el problema.
+
+207
+00:07:34,103 --> 00:07:35,943
+Cuéntame en los comentarios:
+
+208
+00:07:35,983 --> 00:07:37,463
+¿qué dato te ha cambiado Excel sin
+
+209
+00:07:37,527 --> 00:07:38,503
+permiso?
+
+210
+00:07:38,563 --> 00:07:40,343
+Tengo curiosidad por ver cuál es el
+
+211
+00:07:40,383 --> 00:07:41,303
+más común.
+
+212
+00:07:41,703 --> 00:07:43,623
+En el canal tienes videos que explican
+
+213
+00:07:43,690 --> 00:07:46,023
+Power Query, las fechas y los formatos
+
+214
+00:07:46,063 --> 00:07:48,743
+con mayor profundidad, con pantallas reales de
+
+215
+00:07:48,810 --> 00:07:49,303
+Excel.
+
+216
+00:07:49,663 --> 00:07:51,863
+Y pásate por la tienda, en edwin
+
+217
+00:07:51,923 --> 00:07:54,503
+ortiz punto net, donde encontrarás muchas
+
+218
+00:07:54,543 --> 00:07:56,103
+soluciones hechas con Excel.
+
+219
+00:07:56,503 --> 00:07:58,663
+En el próximo video ponemos a prueba
+
+220
+00:07:58,703 --> 00:08:01,383
+a la inteligencia artificial con dos trampas
+
+221
+00:08:01,463 --> 00:08:03,863
+clásicas del análisis de datos.
+
+222
+00:08:03,923 --> 00:08:06,023
+Suscríbete para no perdértelo.
+
+223
+00:08:06,063 --> 00:08:07,063
+Y recuerda:
+
+224
+00:08:07,103 --> 00:08:09,303
+vamos en busca del poder tecnológico.

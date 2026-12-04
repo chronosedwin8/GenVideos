@@ -1,0 +1,275 @@
+{
+  "num": "11",
+  "titulo": "Pruebas 2 y 3",
+  "texto": "Pruebas dos y tres. Días punto lab, del dos al veintisiete de marzo con un festivo: diecinueve días hábiles. Correcto. El dominio del correo funciona, incluso con correos largos. Solo falla si el correo no tiene arroba. Pero eso, más que un error de la fórmula, es un dato que habría que limpiar.",
+  "texto_tts": "Pruebas dos y tres. Días punto lab, del dos al veintisiete de marzo con un festivo: diecinueve días hábiles. Correcto. El dominio del correo funciona, incluso con correos largos. Solo falla si el correo no tiene arroba. Pero eso, más que un error de la fórmula, es un dato que habría que limpiar.",
+  "modelo": "eleven_v3",
+  "duracion": 23.68,
+  "palabras": [
+    {
+      "texto": "Pruebas",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.38,
+      "fin": 0.56
+    },
+    {
+      "texto": "y",
+      "inicio": 0.6,
+      "fin": 0.64
+    },
+    {
+      "texto": "tres.",
+      "inicio": 0.752,
+      "fin": 1.64
+    },
+    {
+      "texto": "Días",
+      "inicio": 1.86,
+      "fin": 2.48
+    },
+    {
+      "texto": "punto",
+      "inicio": 2.573,
+      "fin": 3.04
+    },
+    {
+      "texto": "lab,",
+      "inicio": 3.2,
+      "fin": 3.76
+    },
+    {
+      "texto": "del",
+      "inicio": 3.86,
+      "fin": 4.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.26,
+      "fin": 4.56
+    },
+    {
+      "texto": "al",
+      "inicio": 4.64,
+      "fin": 4.8
+    },
+    {
+      "texto": "veintisiete",
+      "inicio": 4.827,
+      "fin": 5.44
+    },
+    {
+      "texto": "de",
+      "inicio": 5.493,
+      "fin": 5.6
+    },
+    {
+      "texto": "marzo",
+      "inicio": 5.68,
+      "fin": 6.08
+    },
+    {
+      "texto": "con",
+      "inicio": 6.16,
+      "fin": 6.4
+    },
+    {
+      "texto": "un",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "festivo:",
+      "inicio": 6.544,
+      "fin": 7.84
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 7.9,
+      "fin": 8.48
+    },
+    {
+      "texto": "días",
+      "inicio": 8.608,
+      "fin": 9.12
+    },
+    {
+      "texto": "hábiles.",
+      "inicio": 9.227,
+      "fin": 9.92
+    },
+    {
+      "texto": "Correcto.",
+      "inicio": 10.01,
+      "fin": 11.24
+    },
+    {
+      "texto": "El",
+      "inicio": 11.413,
+      "fin": 11.76
+    },
+    {
+      "texto": "dominio",
+      "inicio": 11.813,
+      "fin": 12.16
+    },
+    {
+      "texto": "del",
+      "inicio": 12.18,
+      "fin": 12.24
+    },
+    {
+      "texto": "correo",
+      "inicio": 12.309,
+      "fin": 12.72
+    },
+    {
+      "texto": "funciona,",
+      "inicio": 12.782,
+      "fin": 13.52
+    },
+    {
+      "texto": "incluso",
+      "inicio": 13.58,
+      "fin": 14.0
+    },
+    {
+      "texto": "con",
+      "inicio": 14.04,
+      "fin": 14.16
+    },
+    {
+      "texto": "correos",
+      "inicio": 14.227,
+      "fin": 14.64
+    },
+    {
+      "texto": "largos.",
+      "inicio": 14.72,
+      "fin": 15.36
+    },
+    {
+      "texto": "Solo",
+      "inicio": 15.536,
+      "fin": 16.24
+    },
+    {
+      "texto": "falla",
+      "inicio": 16.304,
+      "fin": 16.64
+    },
+    {
+      "texto": "si",
+      "inicio": 16.747,
+      "fin": 16.96
+    },
+    {
+      "texto": "el",
+      "inicio": 17.013,
+      "fin": 17.12
+    },
+    {
+      "texto": "correo",
+      "inicio": 17.177,
+      "fin": 17.52
+    },
+    {
+      "texto": "no",
+      "inicio": 17.573,
+      "fin": 17.68
+    },
+    {
+      "texto": "tiene",
+      "inicio": 17.72,
+      "fin": 17.92
+    },
+    {
+      "texto": "arroba.",
+      "inicio": 17.973,
+      "fin": 18.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.576,
+      "fin": 19.28
+    },
+    {
+      "texto": "eso,",
+      "inicio": 19.38,
+      "fin": 19.84
+    },
+    {
+      "texto": "más",
+      "inicio": 19.88,
+      "fin": 20.0
+    },
+    {
+      "texto": "que",
+      "inicio": 20.04,
+      "fin": 20.16
+    },
+    {
+      "texto": "un",
+      "inicio": 20.187,
+      "fin": 20.24
+    },
+    {
+      "texto": "error",
+      "inicio": 20.293,
+      "fin": 20.56
+    },
+    {
+      "texto": "de",
+      "inicio": 20.587,
+      "fin": 20.64
+    },
+    {
+      "texto": "la",
+      "inicio": 20.667,
+      "fin": 20.72
+    },
+    {
+      "texto": "fórmula,",
+      "inicio": 20.8,
+      "fin": 21.68
+    },
+    {
+      "texto": "es",
+      "inicio": 21.733,
+      "fin": 21.84
+    },
+    {
+      "texto": "un",
+      "inicio": 21.893,
+      "fin": 22.0
+    },
+    {
+      "texto": "dato",
+      "inicio": 22.08,
+      "fin": 22.4
+    },
+    {
+      "texto": "que",
+      "inicio": 22.46,
+      "fin": 22.64
+    },
+    {
+      "texto": "habría",
+      "inicio": 22.66,
+      "fin": 22.96
+    },
+    {
+      "texto": "que",
+      "inicio": 22.98,
+      "fin": 23.04
+    },
+    {
+      "texto": "limpiar.",
+      "inicio": 23.1,
+      "fin": 23.68
+    }
+  ]
+}

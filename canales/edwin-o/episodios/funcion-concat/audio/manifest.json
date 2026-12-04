@@ -1,0 +1,5775 @@
+{
+  "canal": "edwin-o",
+  "slug": "funcion-concat",
+  "duracion_total": 526.566,
+  "pausa_entre_escenas": 0.4,
+  "escenas": [
+    {
+      "num": "01",
+      "titulo": "Gancho",
+      "audio": "escena-01.mp3",
+      "inicio": 0.0,
+      "duracion": 15.126,
+      "palabras": [
+        {
+          "texto": "¿Tienes",
+          "inicio": 0.16,
+          "fin": 0.24
+        },
+        {
+          "texto": "que",
+          "inicio": 0.26,
+          "fin": 0.32
+        },
+        {
+          "texto": "escribir",
+          "inicio": 0.373,
+          "fin": 0.96
+        },
+        {
+          "texto": "cien",
+          "inicio": 1.04,
+          "fin": 1.36
+        },
+        {
+          "texto": "correos",
+          "inicio": 1.413,
+          "fin": 1.76
+        },
+        {
+          "texto": "corporativos",
+          "inicio": 1.817,
+          "fin": 2.56
+        },
+        {
+          "texto": "a",
+          "inicio": 2.64,
+          "fin": 2.72
+        },
+        {
+          "texto": "mano,",
+          "inicio": 2.8,
+          "fin": 3.52
+        },
+        {
+          "texto": "nombre",
+          "inicio": 3.589,
+          "fin": 4.0
+        },
+        {
+          "texto": "punto",
+          "inicio": 4.053,
+          "fin": 4.32
+        },
+        {
+          "texto": "apellido",
+          "inicio": 4.391,
+          "fin": 4.96
+        },
+        {
+          "texto": "arroba",
+          "inicio": 5.067,
+          "fin": 5.44
+        },
+        {
+          "texto": "empresa?",
+          "inicio": 5.51,
+          "fin": 6.16
+        },
+        {
+          "texto": "Con",
+          "inicio": 6.906,
+          "fin": 6.966
+        },
+        {
+          "texto": "una",
+          "inicio": 7.006,
+          "fin": 7.126
+        },
+        {
+          "texto": "fórmula,",
+          "inicio": 7.206,
+          "fin": 7.926
+        },
+        {
+          "texto": "Excel",
+          "inicio": 7.993,
+          "fin": 8.326
+        },
+        {
+          "texto": "los",
+          "inicio": 8.406,
+          "fin": 8.646
+        },
+        {
+          "texto": "arma",
+          "inicio": 8.71,
+          "fin": 8.966
+        },
+        {
+          "texto": "todos",
+          "inicio": 9.019,
+          "fin": 9.286
+        },
+        {
+          "texto": "en",
+          "inicio": 9.339,
+          "fin": 9.446
+        },
+        {
+          "texto": "un",
+          "inicio": 9.473,
+          "fin": 9.526
+        },
+        {
+          "texto": "segundo.",
+          "inicio": 9.596,
+          "fin": 10.166
+        },
+        {
+          "texto": "Hoy",
+          "inicio": 10.366,
+          "fin": 10.966
+        },
+        {
+          "texto": "cerramos",
+          "inicio": 10.998,
+          "fin": 11.286
+        },
+        {
+          "texto": "la",
+          "inicio": 11.339,
+          "fin": 11.446
+        },
+        {
+          "texto": "serie",
+          "inicio": 11.486,
+          "fin": 11.686
+        },
+        {
+          "texto": "con",
+          "inicio": 11.746,
+          "fin": 11.926
+        },
+        {
+          "texto": "concat,",
+          "inicio": 12.017,
+          "fin": 12.966
+        },
+        {
+          "texto": "la",
+          "inicio": 12.993,
+          "fin": 13.046
+        },
+        {
+          "texto": "función",
+          "inicio": 13.106,
+          "fin": 13.526
+        },
+        {
+          "texto": "que",
+          "inicio": 13.566,
+          "fin": 13.686
+        },
+        {
+          "texto": "une",
+          "inicio": 13.786,
+          "fin": 14.086
+        },
+        {
+          "texto": "textos.",
+          "inicio": 14.198,
+          "fin": 15.126
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "titulo": "Presentación",
+      "audio": "escena-02.mp3",
+      "inicio": 15.526,
+      "duracion": 30.88,
+      "palabras": [
+        {
+          "texto": "¡Bienvenidos,",
+          "inicio": 0.072,
+          "fin": 0.96
+        },
+        {
+          "texto": "amigos",
+          "inicio": 1.017,
+          "fin": 1.36
+        },
+        {
+          "texto": "del",
+          "inicio": 1.42,
+          "fin": 1.6
+        },
+        {
+          "texto": "canal!",
+          "inicio": 1.693,
+          "fin": 2.24
+        },
+        {
+          "texto": "Vamos",
+          "inicio": 2.48,
+          "fin": 3.12
+        },
+        {
+          "texto": "en",
+          "inicio": 3.2,
+          "fin": 3.36
+        },
+        {
+          "texto": "busca",
+          "inicio": 3.453,
+          "fin": 3.92
+        },
+        {
+          "texto": "del",
+          "inicio": 4.02,
+          "fin": 4.32
+        },
+        {
+          "texto": "poder",
+          "inicio": 4.4,
+          "fin": 4.8
+        },
+        {
+          "texto": "tecnológico.",
+          "inicio": 4.88,
+          "fin": 6.16
+        },
+        {
+          "texto": "Llegamos",
+          "inicio": 6.36,
+          "fin": 7.12
+        },
+        {
+          "texto": "al",
+          "inicio": 7.173,
+          "fin": 7.28
+        },
+        {
+          "texto": "décimo",
+          "inicio": 7.38,
+          "fin": 7.92
+        },
+        {
+          "texto": "y",
+          "inicio": 8.04,
+          "fin": 8.16
+        },
+        {
+          "texto": "último",
+          "inicio": 8.229,
+          "fin": 8.64
+        },
+        {
+          "texto": "video",
+          "inicio": 8.733,
+          "fin": 9.2
+        },
+        {
+          "texto": "de",
+          "inicio": 9.28,
+          "fin": 9.44
+        },
+        {
+          "texto": "la",
+          "inicio": 9.467,
+          "fin": 9.52
+        },
+        {
+          "texto": "serie",
+          "inicio": 9.587,
+          "fin": 9.92
+        },
+        {
+          "texto": "de",
+          "inicio": 9.947,
+          "fin": 10.0
+        },
+        {
+          "texto": "funciones",
+          "inicio": 10.056,
+          "fin": 10.56
+        },
+        {
+          "texto": "esenciales",
+          "inicio": 10.667,
+          "fin": 11.52
+        },
+        {
+          "texto": "de",
+          "inicio": 11.6,
+          "fin": 11.76
+        },
+        {
+          "texto": "Excel.",
+          "inicio": 11.853,
+          "fin": 12.56
+        },
+        {
+          "texto": "Hoy",
+          "inicio": 12.78,
+          "fin": 13.44
+        },
+        {
+          "texto": "vemos",
+          "inicio": 13.52,
+          "fin": 14.0
+        },
+        {
+          "texto": "concat,",
+          "inicio": 14.126,
+          "fin": 14.96
+        },
+        {
+          "texto": "para",
+          "inicio": 15.136,
+          "fin": 15.84
+        },
+        {
+          "texto": "unir",
+          "inicio": 15.893,
+          "fin": 16.16
+        },
+        {
+          "texto": "nombres,",
+          "inicio": 16.24,
+          "fin": 16.96
+        },
+        {
+          "texto": "armar",
+          "inicio": 17.013,
+          "fin": 17.28
+        },
+        {
+          "texto": "frases",
+          "inicio": 17.333,
+          "fin": 17.76
+        },
+        {
+          "texto": "automáticas,",
+          "inicio": 17.83,
+          "fin": 18.8
+        },
+        {
+          "texto": "crear",
+          "inicio": 18.907,
+          "fin": 19.44
+        },
+        {
+          "texto": "códigos",
+          "inicio": 19.52,
+          "fin": 20.16
+        },
+        {
+          "texto": "y",
+          "inicio": 20.28,
+          "fin": 20.4
+        },
+        {
+          "texto": "correos.",
+          "inicio": 20.48,
+          "fin": 21.36
+        },
+        {
+          "texto": "Quédate",
+          "inicio": 21.54,
+          "fin": 22.32
+        },
+        {
+          "texto": "hasta",
+          "inicio": 22.347,
+          "fin": 22.48
+        },
+        {
+          "texto": "el",
+          "inicio": 22.507,
+          "fin": 22.56
+        },
+        {
+          "texto": "final,",
+          "inicio": 22.627,
+          "fin": 23.36
+        },
+        {
+          "texto": "porque",
+          "inicio": 23.406,
+          "fin": 23.68
+        },
+        {
+          "texto": "te",
+          "inicio": 23.707,
+          "fin": 23.76
+        },
+        {
+          "texto": "voy",
+          "inicio": 23.8,
+          "fin": 23.92
+        },
+        {
+          "texto": "a",
+          "inicio": 23.96,
+          "fin": 24.0
+        },
+        {
+          "texto": "mostrar",
+          "inicio": 24.06,
+          "fin": 24.48
+        },
+        {
+          "texto": "por",
+          "inicio": 24.6,
+          "fin": 24.96
+        },
+        {
+          "texto": "qué",
+          "inicio": 25.06,
+          "fin": 25.36
+        },
+        {
+          "texto": "tus",
+          "inicio": 25.42,
+          "fin": 25.6
+        },
+        {
+          "texto": "números",
+          "inicio": 25.67,
+          "fin": 26.16
+        },
+        {
+          "texto": "salen",
+          "inicio": 26.22,
+          "fin": 26.48
+        },
+        {
+          "texto": "feos",
+          "inicio": 26.613,
+          "fin": 27.2
+        },
+        {
+          "texto": "cuando",
+          "inicio": 27.246,
+          "fin": 27.52
+        },
+        {
+          "texto": "los",
+          "inicio": 27.58,
+          "fin": 27.76
+        },
+        {
+          "texto": "unes",
+          "inicio": 27.84,
+          "fin": 28.08
+        },
+        {
+          "texto": "con",
+          "inicio": 28.14,
+          "fin": 28.32
+        },
+        {
+          "texto": "texto,",
+          "inicio": 28.427,
+          "fin": 29.52
+        },
+        {
+          "texto": "y",
+          "inicio": 29.56,
+          "fin": 29.6
+        },
+        {
+          "texto": "cómo",
+          "inicio": 29.664,
+          "fin": 29.92
+        },
+        {
+          "texto": "arreglarlo.",
+          "inicio": 29.973,
+          "fin": 30.88
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "titulo": "El caso: los goleadores del Mundial",
+      "audio": "escena-03.mp3",
+      "inicio": 46.806,
+      "duracion": 39.76,
+      "palabras": [
+        {
+          "texto": "Un",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "caso",
+          "inicio": 0.128,
+          "fin": 0.32
+        },
+        {
+          "texto": "para",
+          "inicio": 0.368,
+          "fin": 0.56
+        },
+        {
+          "texto": "arrancar.",
+          "inicio": 0.6,
+          "fin": 1.2
+        },
+        {
+          "texto": "En",
+          "inicio": 1.44,
+          "fin": 1.92
+        },
+        {
+          "texto": "el",
+          "inicio": 1.973,
+          "fin": 2.08
+        },
+        {
+          "texto": "Mundial",
+          "inicio": 2.128,
+          "fin": 2.48
+        },
+        {
+          "texto": "de",
+          "inicio": 2.533,
+          "fin": 2.64
+        },
+        {
+          "texto": "dos",
+          "inicio": 2.66,
+          "fin": 2.72
+        },
+        {
+          "texto": "mil",
+          "inicio": 2.76,
+          "fin": 2.88
+        },
+        {
+          "texto": "veintiséis,",
+          "inicio": 2.933,
+          "fin": 3.92
+        },
+        {
+          "texto": "Kylian",
+          "inicio": 3.973,
+          "fin": 4.24
+        },
+        {
+          "texto": "Mbappé",
+          "inicio": 4.32,
+          "fin": 4.72
+        },
+        {
+          "texto": "fue",
+          "inicio": 4.76,
+          "fin": 4.88
+        },
+        {
+          "texto": "el",
+          "inicio": 4.907,
+          "fin": 4.96
+        },
+        {
+          "texto": "goleador",
+          "inicio": 5.013,
+          "fin": 5.44
+        },
+        {
+          "texto": "del",
+          "inicio": 5.48,
+          "fin": 5.6
+        },
+        {
+          "texto": "torneo",
+          "inicio": 5.68,
+          "fin": 6.32
+        },
+        {
+          "texto": "con",
+          "inicio": 6.42,
+          "fin": 6.72
+        },
+        {
+          "texto": "diez",
+          "inicio": 6.76,
+          "fin": 6.96
+        },
+        {
+          "texto": "goles,",
+          "inicio": 6.987,
+          "fin": 8.0
+        },
+        {
+          "texto": "y",
+          "inicio": 8.04,
+          "fin": 8.08
+        },
+        {
+          "texto": "con",
+          "inicio": 8.12,
+          "fin": 8.24
+        },
+        {
+          "texto": "eso",
+          "inicio": 8.3,
+          "fin": 8.48
+        },
+        {
+          "texto": "llegó",
+          "inicio": 8.528,
+          "fin": 8.76
+        },
+        {
+          "texto": "a",
+          "inicio": 8.78,
+          "fin": 8.8
+        },
+        {
+          "texto": "veintidós",
+          "inicio": 8.853,
+          "fin": 9.68
+        },
+        {
+          "texto": "en",
+          "inicio": 9.787,
+          "fin": 10.0
+        },
+        {
+          "texto": "toda",
+          "inicio": 10.064,
+          "fin": 10.32
+        },
+        {
+          "texto": "la",
+          "inicio": 10.347,
+          "fin": 10.4
+        },
+        {
+          "texto": "historia",
+          "inicio": 10.444,
+          "fin": 10.8
+        },
+        {
+          "texto": "de",
+          "inicio": 10.827,
+          "fin": 10.88
+        },
+        {
+          "texto": "los",
+          "inicio": 10.9,
+          "fin": 10.96
+        },
+        {
+          "texto": "mundiales,",
+          "inicio": 11.008,
+          "fin": 12.24
+        },
+        {
+          "texto": "uno",
+          "inicio": 12.3,
+          "fin": 12.48
+        },
+        {
+          "texto": "más",
+          "inicio": 12.54,
+          "fin": 12.72
+        },
+        {
+          "texto": "que",
+          "inicio": 12.74,
+          "fin": 12.8
+        },
+        {
+          "texto": "Lionel",
+          "inicio": 12.857,
+          "fin": 13.2
+        },
+        {
+          "texto": "Messi.",
+          "inicio": 13.267,
+          "fin": 13.68
+        },
+        {
+          "texto": "Detrás,",
+          "inicio": 13.96,
+          "fin": 15.28
+        },
+        {
+          "texto": "en",
+          "inicio": 15.307,
+          "fin": 15.36
+        },
+        {
+          "texto": "esa",
+          "inicio": 15.42,
+          "fin": 15.6
+        },
+        {
+          "texto": "edición,",
+          "inicio": 15.627,
+          "fin": 16.32
+        },
+        {
+          "texto": "quedaron",
+          "inicio": 16.352,
+          "fin": 16.72
+        },
+        {
+          "texto": "Messi",
+          "inicio": 16.787,
+          "fin": 17.12
+        },
+        {
+          "texto": "con",
+          "inicio": 17.18,
+          "fin": 17.36
+        },
+        {
+          "texto": "ocho,",
+          "inicio": 17.48,
+          "fin": 18.32
+        },
+        {
+          "texto": "y",
+          "inicio": 18.36,
+          "fin": 18.4
+        },
+        {
+          "texto": "Jude",
+          "inicio": 18.464,
+          "fin": 18.72
+        },
+        {
+          "texto": "Bellingham",
+          "inicio": 18.76,
+          "fin": 19.44
+        },
+        {
+          "texto": "y",
+          "inicio": 19.56,
+          "fin": 19.68
+        },
+        {
+          "texto": "Erling",
+          "inicio": 19.74,
+          "fin": 20.08
+        },
+        {
+          "texto": "Haaland",
+          "inicio": 20.107,
+          "fin": 20.48
+        },
+        {
+          "texto": "con",
+          "inicio": 20.56,
+          "fin": 20.8
+        },
+        {
+          "texto": "siete.",
+          "inicio": 20.88,
+          "fin": 21.36
+        },
+        {
+          "texto": "Ahora",
+          "inicio": 21.813,
+          "fin": 22.8
+        },
+        {
+          "texto": "imagina",
+          "inicio": 22.864,
+          "fin": 23.28
+        },
+        {
+          "texto": "que",
+          "inicio": 23.32,
+          "fin": 23.44
+        },
+        {
+          "texto": "tienes",
+          "inicio": 23.509,
+          "fin": 23.92
+        },
+        {
+          "texto": "esa",
+          "inicio": 24.04,
+          "fin": 24.4
+        },
+        {
+          "texto": "tabla",
+          "inicio": 24.507,
+          "fin": 25.04
+        },
+        {
+          "texto": "y",
+          "inicio": 25.36,
+          "fin": 25.68
+        },
+        {
+          "texto": "quieres",
+          "inicio": 25.73,
+          "fin": 26.08
+        },
+        {
+          "texto": "que",
+          "inicio": 26.1,
+          "fin": 26.16
+        },
+        {
+          "texto": "Excel",
+          "inicio": 26.227,
+          "fin": 26.56
+        },
+        {
+          "texto": "escriba",
+          "inicio": 26.613,
+          "fin": 27.04
+        },
+        {
+          "texto": "solo",
+          "inicio": 27.104,
+          "fin": 27.36
+        },
+        {
+          "texto": "las",
+          "inicio": 27.42,
+          "fin": 27.6
+        },
+        {
+          "texto": "frases",
+          "inicio": 27.653,
+          "fin": 28.32
+        },
+        {
+          "texto": "para",
+          "inicio": 28.416,
+          "fin": 28.8
+        },
+        {
+          "texto": "un",
+          "inicio": 28.827,
+          "fin": 28.88
+        },
+        {
+          "texto": "informe",
+          "inicio": 28.949,
+          "fin": 29.44
+        },
+        {
+          "texto": "o",
+          "inicio": 29.48,
+          "fin": 29.52
+        },
+        {
+          "texto": "una",
+          "inicio": 29.56,
+          "fin": 29.68
+        },
+        {
+          "texto": "publicación.",
+          "inicio": 29.749,
+          "fin": 31.24
+        },
+        {
+          "texto": "Kylian",
+          "inicio": 31.467,
+          "fin": 32.08
+        },
+        {
+          "texto": "Mbappé",
+          "inicio": 32.16,
+          "fin": 32.56
+        },
+        {
+          "texto": "anotó",
+          "inicio": 32.613,
+          "fin": 32.96
+        },
+        {
+          "texto": "diez",
+          "inicio": 33.0,
+          "fin": 33.2
+        },
+        {
+          "texto": "goles.",
+          "inicio": 33.253,
+          "fin": 33.76
+        },
+        {
+          "texto": "Eso",
+          "inicio": 34.16,
+          "fin": 34.72
+        },
+        {
+          "texto": "se",
+          "inicio": 34.773,
+          "fin": 34.88
+        },
+        {
+          "texto": "hace",
+          "inicio": 34.96,
+          "fin": 35.28
+        },
+        {
+          "texto": "uniendo",
+          "inicio": 35.413,
+          "fin": 35.92
+        },
+        {
+          "texto": "textos",
+          "inicio": 36.016,
+          "fin": 36.56
+        },
+        {
+          "texto": "y",
+          "inicio": 36.68,
+          "fin": 36.8
+        },
+        {
+          "texto": "números,",
+          "inicio": 36.87,
+          "fin": 37.92
+        },
+        {
+          "texto": "y",
+          "inicio": 37.96,
+          "fin": 38.0
+        },
+        {
+          "texto": "es",
+          "inicio": 38.053,
+          "fin": 38.16
+        },
+        {
+          "texto": "justo",
+          "inicio": 38.227,
+          "fin": 38.56
+        },
+        {
+          "texto": "lo",
+          "inicio": 38.587,
+          "fin": 38.64
+        },
+        {
+          "texto": "que",
+          "inicio": 38.68,
+          "fin": 38.8
+        },
+        {
+          "texto": "hace",
+          "inicio": 38.848,
+          "fin": 39.04
+        },
+        {
+          "texto": "concat.",
+          "inicio": 39.131,
+          "fin": 39.76
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "titulo": "Qué es CONCAT",
+      "audio": "escena-04.mp3",
+      "inicio": 86.966,
+      "duracion": 26.16,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "función",
+          "inicio": 0.13,
+          "fin": 0.48
+        },
+        {
+          "texto": "concat",
+          "inicio": 0.549,
+          "fin": 0.96
+        },
+        {
+          "texto": "une",
+          "inicio": 1.06,
+          "fin": 1.36
+        },
+        {
+          "texto": "el",
+          "inicio": 1.413,
+          "fin": 1.52
+        },
+        {
+          "texto": "contenido",
+          "inicio": 1.584,
+          "fin": 2.16
+        },
+        {
+          "texto": "de",
+          "inicio": 2.213,
+          "fin": 2.32
+        },
+        {
+          "texto": "varias",
+          "inicio": 2.377,
+          "fin": 2.72
+        },
+        {
+          "texto": "celdas",
+          "inicio": 2.76,
+          "fin": 3.2
+        },
+        {
+          "texto": "o",
+          "inicio": 3.28,
+          "fin": 3.36
+        },
+        {
+          "texto": "textos",
+          "inicio": 3.456,
+          "fin": 4.08
+        },
+        {
+          "texto": "en",
+          "inicio": 4.16,
+          "fin": 4.32
+        },
+        {
+          "texto": "uno",
+          "inicio": 4.36,
+          "fin": 4.48
+        },
+        {
+          "texto": "solo.",
+          "inicio": 4.56,
+          "fin": 4.96
+        },
+        {
+          "texto": "Le",
+          "inicio": 5.173,
+          "fin": 5.6
+        },
+        {
+          "texto": "das",
+          "inicio": 5.64,
+          "fin": 5.76
+        },
+        {
+          "texto": "las",
+          "inicio": 5.82,
+          "fin": 6.0
+        },
+        {
+          "texto": "piezas,",
+          "inicio": 6.06,
+          "fin": 6.64
+        },
+        {
+          "texto": "en",
+          "inicio": 6.667,
+          "fin": 6.72
+        },
+        {
+          "texto": "el",
+          "inicio": 6.773,
+          "fin": 6.88
+        },
+        {
+          "texto": "orden",
+          "inicio": 6.933,
+          "fin": 7.2
+        },
+        {
+          "texto": "que",
+          "inicio": 7.24,
+          "fin": 7.36
+        },
+        {
+          "texto": "quieras,",
+          "inicio": 7.387,
+          "fin": 8.24
+        },
+        {
+          "texto": "y",
+          "inicio": 8.28,
+          "fin": 8.32
+        },
+        {
+          "texto": "Excel",
+          "inicio": 8.387,
+          "fin": 8.72
+        },
+        {
+          "texto": "las",
+          "inicio": 8.82,
+          "fin": 9.12
+        },
+        {
+          "texto": "pega",
+          "inicio": 9.16,
+          "fin": 9.44
+        },
+        {
+          "texto": "una",
+          "inicio": 9.56,
+          "fin": 9.92
+        },
+        {
+          "texto": "detrás",
+          "inicio": 10.0,
+          "fin": 10.4
+        },
+        {
+          "texto": "de",
+          "inicio": 10.427,
+          "fin": 10.48
+        },
+        {
+          "texto": "otra.",
+          "inicio": 10.56,
+          "fin": 10.96
+        },
+        {
+          "texto": "Puedes",
+          "inicio": 11.4,
+          "fin": 12.08
+        },
+        {
+          "texto": "unir",
+          "inicio": 12.133,
+          "fin": 12.32
+        },
+        {
+          "texto": "celdas,",
+          "inicio": 12.44,
+          "fin": 13.28
+        },
+        {
+          "texto": "textos",
+          "inicio": 13.328,
+          "fin": 13.68
+        },
+        {
+          "texto": "escritos",
+          "inicio": 13.737,
+          "fin": 14.16
+        },
+        {
+          "texto": "entre",
+          "inicio": 14.2,
+          "fin": 14.4
+        },
+        {
+          "texto": "comillas,",
+          "inicio": 14.46,
+          "fin": 15.28
+        },
+        {
+          "texto": "números",
+          "inicio": 15.37,
+          "fin": 16.0
+        },
+        {
+          "texto": "y",
+          "inicio": 16.24,
+          "fin": 16.48
+        },
+        {
+          "texto": "resultados",
+          "inicio": 16.545,
+          "fin": 17.2
+        },
+        {
+          "texto": "de",
+          "inicio": 17.253,
+          "fin": 17.36
+        },
+        {
+          "texto": "otras",
+          "inicio": 17.413,
+          "fin": 17.68
+        },
+        {
+          "texto": "fórmulas.",
+          "inicio": 17.72,
+          "fin": 18.48
+        },
+        {
+          "texto": "Llegó",
+          "inicio": 18.76,
+          "fin": 19.28
+        },
+        {
+          "texto": "en",
+          "inicio": 19.307,
+          "fin": 19.36
+        },
+        {
+          "texto": "Excel",
+          "inicio": 19.413,
+          "fin": 19.68
+        },
+        {
+          "texto": "dos",
+          "inicio": 19.72,
+          "fin": 19.84
+        },
+        {
+          "texto": "mil",
+          "inicio": 19.88,
+          "fin": 20.0
+        },
+        {
+          "texto": "diecinueve",
+          "inicio": 20.06,
+          "fin": 20.64
+        },
+        {
+          "texto": "para",
+          "inicio": 20.752,
+          "fin": 21.2
+        },
+        {
+          "texto": "reemplazar",
+          "inicio": 21.253,
+          "fin": 21.76
+        },
+        {
+          "texto": "a",
+          "inicio": 21.8,
+          "fin": 21.84
+        },
+        {
+          "texto": "la",
+          "inicio": 21.867,
+          "fin": 21.92
+        },
+        {
+          "texto": "vieja",
+          "inicio": 21.96,
+          "fin": 22.24
+        },
+        {
+          "texto": "concatenar,",
+          "inicio": 22.293,
+          "fin": 23.36
+        },
+        {
+          "texto": "que",
+          "inicio": 23.4,
+          "fin": 23.52
+        },
+        {
+          "texto": "todavía",
+          "inicio": 23.56,
+          "fin": 23.92
+        },
+        {
+          "texto": "funciona,",
+          "inicio": 23.982,
+          "fin": 24.72
+        },
+        {
+          "texto": "pero",
+          "inicio": 24.768,
+          "fin": 24.96
+        },
+        {
+          "texto": "ya",
+          "inicio": 25.04,
+          "fin": 25.2
+        },
+        {
+          "texto": "no",
+          "inicio": 25.28,
+          "fin": 25.44
+        },
+        {
+          "texto": "se",
+          "inicio": 25.493,
+          "fin": 25.6
+        },
+        {
+          "texto": "recomienda.",
+          "inicio": 25.653,
+          "fin": 26.16
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "titulo": "La sintaxis",
+      "audio": "escena-05.mp3",
+      "inicio": 113.526,
+      "duracion": 24.32,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "sintaxis:",
+          "inicio": 0.144,
+          "fin": 1.04
+        },
+        {
+          "texto": "igual,",
+          "inicio": 1.16,
+          "fin": 1.84
+        },
+        {
+          "texto": "concat,",
+          "inicio": 1.977,
+          "fin": 2.88
+        },
+        {
+          "texto": "abres",
+          "inicio": 3.013,
+          "fin": 3.44
+        },
+        {
+          "texto": "paréntesis,",
+          "inicio": 3.48,
+          "fin": 4.24
+        },
+        {
+          "texto": "y",
+          "inicio": 4.48,
+          "fin": 4.72
+        },
+        {
+          "texto": "escribes",
+          "inicio": 4.8,
+          "fin": 5.28
+        },
+        {
+          "texto": "las",
+          "inicio": 5.34,
+          "fin": 5.52
+        },
+        {
+          "texto": "piezas",
+          "inicio": 5.56,
+          "fin": 5.84
+        },
+        {
+          "texto": "separadas",
+          "inicio": 5.893,
+          "fin": 6.48
+        },
+        {
+          "texto": "con",
+          "inicio": 6.54,
+          "fin": 6.72
+        },
+        {
+          "texto": "punto",
+          "inicio": 6.773,
+          "fin": 7.04
+        },
+        {
+          "texto": "y",
+          "inicio": 7.08,
+          "fin": 7.12
+        },
+        {
+          "texto": "coma.",
+          "inicio": 7.184,
+          "fin": 7.52
+        },
+        {
+          "texto": "Y",
+          "inicio": 8.0,
+          "fin": 8.48
+        },
+        {
+          "texto": "aquí",
+          "inicio": 8.528,
+          "fin": 8.72
+        },
+        {
+          "texto": "va",
+          "inicio": 8.773,
+          "fin": 8.88
+        },
+        {
+          "texto": "lo",
+          "inicio": 8.96,
+          "fin": 9.12
+        },
+        {
+          "texto": "más",
+          "inicio": 9.18,
+          "fin": 9.36
+        },
+        {
+          "texto": "importante:",
+          "inicio": 9.425,
+          "fin": 10.88
+        },
+        {
+          "texto": "Excel",
+          "inicio": 10.973,
+          "fin": 11.44
+        },
+        {
+          "texto": "no",
+          "inicio": 11.573,
+          "fin": 11.84
+        },
+        {
+          "texto": "agrega",
+          "inicio": 11.893,
+          "fin": 12.24
+        },
+        {
+          "texto": "espacios",
+          "inicio": 12.3,
+          "fin": 12.72
+        },
+        {
+          "texto": "por",
+          "inicio": 12.76,
+          "fin": 12.88
+        },
+        {
+          "texto": "su",
+          "inicio": 12.933,
+          "fin": 13.04
+        },
+        {
+          "texto": "cuenta.",
+          "inicio": 13.109,
+          "fin": 13.96
+        },
+        {
+          "texto": "Si",
+          "inicio": 14.107,
+          "fin": 14.4
+        },
+        {
+          "texto": "quieres",
+          "inicio": 14.45,
+          "fin": 14.8
+        },
+        {
+          "texto": "un",
+          "inicio": 14.88,
+          "fin": 15.04
+        },
+        {
+          "texto": "espacio",
+          "inicio": 15.11,
+          "fin": 15.6
+        },
+        {
+          "texto": "entre",
+          "inicio": 15.64,
+          "fin": 15.84
+        },
+        {
+          "texto": "dos",
+          "inicio": 15.88,
+          "fin": 16.0
+        },
+        {
+          "texto": "palabras,",
+          "inicio": 16.08,
+          "fin": 16.88
+        },
+        {
+          "texto": "el",
+          "inicio": 17.093,
+          "fin": 17.52
+        },
+        {
+          "texto": "espacio",
+          "inicio": 17.59,
+          "fin": 18.08
+        },
+        {
+          "texto": "es",
+          "inicio": 18.16,
+          "fin": 18.32
+        },
+        {
+          "texto": "una",
+          "inicio": 18.38,
+          "fin": 18.56
+        },
+        {
+          "texto": "pieza",
+          "inicio": 18.6,
+          "fin": 18.88
+        },
+        {
+          "texto": "más,",
+          "inicio": 18.98,
+          "fin": 19.36
+        },
+        {
+          "texto": "y",
+          "inicio": 19.68,
+          "fin": 20.0
+        },
+        {
+          "texto": "se",
+          "inicio": 20.053,
+          "fin": 20.16
+        },
+        {
+          "texto": "escribe",
+          "inicio": 20.187,
+          "fin": 20.48
+        },
+        {
+          "texto": "así:",
+          "inicio": 20.56,
+          "fin": 21.44
+        },
+        {
+          "texto": "comillas,",
+          "inicio": 21.5,
+          "fin": 22.32
+        },
+        {
+          "texto": "espacio,",
+          "inicio": 22.42,
+          "fin": 23.52
+        },
+        {
+          "texto": "comillas.",
+          "inicio": 23.58,
+          "fin": 24.32
+        }
+      ]
+    },
+    {
+      "num": "06",
+      "titulo": "Ejemplo 1: nombre completo",
+      "audio": "escena-06.mp3",
+      "inicio": 138.246,
+      "duracion": 27.12,
+      "palabras": [
+        {
+          "texto": "Primer",
+          "inicio": 0.0,
+          "fin": 0.24
+        },
+        {
+          "texto": "ejemplo.",
+          "inicio": 0.3,
+          "fin": 0.8
+        },
+        {
+          "texto": "Tengo",
+          "inicio": 1.2,
+          "fin": 1.92
+        },
+        {
+          "texto": "el",
+          "inicio": 2.027,
+          "fin": 2.24
+        },
+        {
+          "texto": "nombre",
+          "inicio": 2.297,
+          "fin": 2.64
+        },
+        {
+          "texto": "en",
+          "inicio": 2.667,
+          "fin": 2.72
+        },
+        {
+          "texto": "la",
+          "inicio": 2.747,
+          "fin": 2.8
+        },
+        {
+          "texto": "columna",
+          "inicio": 2.85,
+          "fin": 3.2
+        },
+        {
+          "texto": "A",
+          "inicio": 3.44,
+          "fin": 3.68
+        },
+        {
+          "texto": "y",
+          "inicio": 3.76,
+          "fin": 3.84
+        },
+        {
+          "texto": "el",
+          "inicio": 3.867,
+          "fin": 3.92
+        },
+        {
+          "texto": "apellido",
+          "inicio": 3.964,
+          "fin": 4.32
+        },
+        {
+          "texto": "en",
+          "inicio": 4.347,
+          "fin": 4.4
+        },
+        {
+          "texto": "la",
+          "inicio": 4.427,
+          "fin": 4.48
+        },
+        {
+          "texto": "B.",
+          "inicio": 4.6,
+          "fin": 4.8
+        },
+        {
+          "texto": "Si",
+          "inicio": 5.067,
+          "fin": 5.6
+        },
+        {
+          "texto": "escribo",
+          "inicio": 5.64,
+          "fin": 6.08
+        },
+        {
+          "texto": "concat",
+          "inicio": 6.206,
+          "fin": 6.96
+        },
+        {
+          "texto": "de",
+          "inicio": 7.12,
+          "fin": 7.44
+        },
+        {
+          "texto": "A",
+          "inicio": 7.64,
+          "fin": 7.84
+        },
+        {
+          "texto": "tres",
+          "inicio": 7.904,
+          "fin": 8.16
+        },
+        {
+          "texto": "y",
+          "inicio": 8.28,
+          "fin": 8.4
+        },
+        {
+          "texto": "B",
+          "inicio": 8.56,
+          "fin": 8.72
+        },
+        {
+          "texto": "tres,",
+          "inicio": 8.752,
+          "fin": 9.36
+        },
+        {
+          "texto": "me",
+          "inicio": 9.413,
+          "fin": 9.52
+        },
+        {
+          "texto": "da",
+          "inicio": 9.573,
+          "fin": 9.68
+        },
+        {
+          "texto": "Ana",
+          "inicio": 9.8,
+          "fin": 10.16
+        },
+        {
+          "texto": "Torres,",
+          "inicio": 10.229,
+          "fin": 10.96
+        },
+        {
+          "texto": "todo",
+          "inicio": 10.992,
+          "fin": 11.12
+        },
+        {
+          "texto": "pegado.",
+          "inicio": 11.18,
+          "fin": 12.0
+        },
+        {
+          "texto": "Le",
+          "inicio": 12.133,
+          "fin": 12.4
+        },
+        {
+          "texto": "falta",
+          "inicio": 12.453,
+          "fin": 12.72
+        },
+        {
+          "texto": "el",
+          "inicio": 12.747,
+          "fin": 12.8
+        },
+        {
+          "texto": "espacio.",
+          "inicio": 12.86,
+          "fin": 13.36
+        },
+        {
+          "texto": "Corrijo:",
+          "inicio": 13.58,
+          "fin": 14.8
+        },
+        {
+          "texto": "concat,",
+          "inicio": 14.88,
+          "fin": 15.44
+        },
+        {
+          "texto": "A",
+          "inicio": 15.6,
+          "fin": 15.76
+        },
+        {
+          "texto": "tres,",
+          "inicio": 15.84,
+          "fin": 16.32
+        },
+        {
+          "texto": "punto",
+          "inicio": 16.4,
+          "fin": 16.8
+        },
+        {
+          "texto": "y",
+          "inicio": 16.84,
+          "fin": 16.88
+        },
+        {
+          "texto": "coma,",
+          "inicio": 16.928,
+          "fin": 17.28
+        },
+        {
+          "texto": "comillas",
+          "inicio": 17.34,
+          "fin": 17.76
+        },
+        {
+          "texto": "espacio",
+          "inicio": 17.82,
+          "fin": 18.24
+        },
+        {
+          "texto": "comillas,",
+          "inicio": 18.28,
+          "fin": 18.8
+        },
+        {
+          "texto": "punto",
+          "inicio": 18.853,
+          "fin": 19.12
+        },
+        {
+          "texto": "y",
+          "inicio": 19.16,
+          "fin": 19.2
+        },
+        {
+          "texto": "coma,",
+          "inicio": 19.264,
+          "fin": 19.6
+        },
+        {
+          "texto": "B",
+          "inicio": 19.76,
+          "fin": 19.92
+        },
+        {
+          "texto": "tres.",
+          "inicio": 20.0,
+          "fin": 20.48
+        },
+        {
+          "texto": "Ahora",
+          "inicio": 20.693,
+          "fin": 21.2
+        },
+        {
+          "texto": "sí:",
+          "inicio": 21.307,
+          "fin": 21.88
+        },
+        {
+          "texto": "Ana",
+          "inicio": 21.97,
+          "fin": 22.24
+        },
+        {
+          "texto": "Torres.",
+          "inicio": 22.32,
+          "fin": 22.88
+        },
+        {
+          "texto": "Arrastro",
+          "inicio": 23.1,
+          "fin": 24.0
+        },
+        {
+          "texto": "hacia",
+          "inicio": 24.027,
+          "fin": 24.16
+        },
+        {
+          "texto": "abajo,",
+          "inicio": 24.213,
+          "fin": 24.64
+        },
+        {
+          "texto": "y",
+          "inicio": 24.84,
+          "fin": 25.04
+        },
+        {
+          "texto": "tengo",
+          "inicio": 25.107,
+          "fin": 25.44
+        },
+        {
+          "texto": "todos",
+          "inicio": 25.507,
+          "fin": 25.84
+        },
+        {
+          "texto": "los",
+          "inicio": 25.88,
+          "fin": 26.0
+        },
+        {
+          "texto": "nombres",
+          "inicio": 26.04,
+          "fin": 26.32
+        },
+        {
+          "texto": "completos.",
+          "inicio": 26.38,
+          "fin": 27.12
+        }
+      ]
+    },
+    {
+      "num": "07",
+      "titulo": "Ejemplo 2: el atajo del ampersand",
+      "audio": "escena-07.mp3",
+      "inicio": 165.766,
+      "duracion": 29.28,
+      "palabras": [
+        {
+          "texto": "Segundo",
+          "inicio": 0.0,
+          "fin": 0.4
+        },
+        {
+          "texto": "ejemplo,",
+          "inicio": 0.46,
+          "fin": 1.28
+        },
+        {
+          "texto": "un",
+          "inicio": 1.333,
+          "fin": 1.44
+        },
+        {
+          "texto": "atajo",
+          "inicio": 1.52,
+          "fin": 1.84
+        },
+        {
+          "texto": "que",
+          "inicio": 1.88,
+          "fin": 2.0
+        },
+        {
+          "texto": "usan",
+          "inicio": 2.053,
+          "fin": 2.24
+        },
+        {
+          "texto": "muchos",
+          "inicio": 2.286,
+          "fin": 2.56
+        },
+        {
+          "texto": "profesionales.",
+          "inicio": 2.617,
+          "fin": 3.6
+        },
+        {
+          "texto": "En",
+          "inicio": 3.787,
+          "fin": 4.16
+        },
+        {
+          "texto": "lugar",
+          "inicio": 4.213,
+          "fin": 4.48
+        },
+        {
+          "texto": "de",
+          "inicio": 4.533,
+          "fin": 4.64
+        },
+        {
+          "texto": "la",
+          "inicio": 4.667,
+          "fin": 4.72
+        },
+        {
+          "texto": "función,",
+          "inicio": 4.79,
+          "fin": 5.68
+        },
+        {
+          "texto": "puedes",
+          "inicio": 5.726,
+          "fin": 6.0
+        },
+        {
+          "texto": "usar",
+          "inicio": 6.064,
+          "fin": 6.32
+        },
+        {
+          "texto": "el",
+          "inicio": 6.4,
+          "fin": 6.56
+        },
+        {
+          "texto": "signo",
+          "inicio": 6.624,
+          "fin": 6.96
+        },
+        {
+          "texto": "ampersand,",
+          "inicio": 7.06,
+          "fin": 8.4
+        },
+        {
+          "texto": "que",
+          "inicio": 8.42,
+          "fin": 8.48
+        },
+        {
+          "texto": "está",
+          "inicio": 8.528,
+          "fin": 8.72
+        },
+        {
+          "texto": "en",
+          "inicio": 8.747,
+          "fin": 8.8
+        },
+        {
+          "texto": "la",
+          "inicio": 8.827,
+          "fin": 8.88
+        },
+        {
+          "texto": "tecla",
+          "inicio": 8.933,
+          "fin": 9.28
+        },
+        {
+          "texto": "del",
+          "inicio": 9.32,
+          "fin": 9.44
+        },
+        {
+          "texto": "seis",
+          "inicio": 9.52,
+          "fin": 9.84
+        },
+        {
+          "texto": "con",
+          "inicio": 9.88,
+          "fin": 10.0
+        },
+        {
+          "texto": "Mayúscula.",
+          "inicio": 10.06,
+          "fin": 10.88
+        },
+        {
+          "texto": "A",
+          "inicio": 10.96,
+          "fin": 11.04
+        },
+        {
+          "texto": "cuatro,",
+          "inicio": 11.12,
+          "fin": 11.76
+        },
+        {
+          "texto": "ampersand,",
+          "inicio": 11.84,
+          "fin": 12.72
+        },
+        {
+          "texto": "comillas",
+          "inicio": 12.92,
+          "fin": 14.0
+        },
+        {
+          "texto": "espacio",
+          "inicio": 14.08,
+          "fin": 14.64
+        },
+        {
+          "texto": "comillas,",
+          "inicio": 14.7,
+          "fin": 15.44
+        },
+        {
+          "texto": "ampersand,",
+          "inicio": 15.52,
+          "fin": 16.4
+        },
+        {
+          "texto": "B",
+          "inicio": 16.56,
+          "fin": 16.72
+        },
+        {
+          "texto": "cuatro.",
+          "inicio": 16.811,
+          "fin": 17.52
+        },
+        {
+          "texto": "Mismo",
+          "inicio": 17.8,
+          "fin": 18.32
+        },
+        {
+          "texto": "resultado:",
+          "inicio": 18.392,
+          "fin": 19.2
+        },
+        {
+          "texto": "Luis",
+          "inicio": 19.28,
+          "fin": 19.6
+        },
+        {
+          "texto": "Rojas.",
+          "inicio": 19.733,
+          "fin": 21.04
+        },
+        {
+          "texto": "Para",
+          "inicio": 21.168,
+          "fin": 21.68
+        },
+        {
+          "texto": "unir",
+          "inicio": 21.733,
+          "fin": 22.0
+        },
+        {
+          "texto": "dos",
+          "inicio": 22.1,
+          "fin": 22.4
+        },
+        {
+          "texto": "o",
+          "inicio": 22.52,
+          "fin": 22.64
+        },
+        {
+          "texto": "tres",
+          "inicio": 22.688,
+          "fin": 22.88
+        },
+        {
+          "texto": "piezas,",
+          "inicio": 22.96,
+          "fin": 23.68
+        },
+        {
+          "texto": "el",
+          "inicio": 23.733,
+          "fin": 23.84
+        },
+        {
+          "texto": "ampersand",
+          "inicio": 23.9,
+          "fin": 24.56
+        },
+        {
+          "texto": "es",
+          "inicio": 24.613,
+          "fin": 24.72
+        },
+        {
+          "texto": "más",
+          "inicio": 24.76,
+          "fin": 24.88
+        },
+        {
+          "texto": "rápido.",
+          "inicio": 24.96,
+          "fin": 25.441
+        },
+        {
+          "texto": "Para",
+          "inicio": 25.632,
+          "fin": 26.4
+        },
+        {
+          "texto": "muchas",
+          "inicio": 26.446,
+          "fin": 26.72
+        },
+        {
+          "texto": "piezas,",
+          "inicio": 26.8,
+          "fin": 27.44
+        },
+        {
+          "texto": "concat",
+          "inicio": 27.554,
+          "fin": 28.24
+        },
+        {
+          "texto": "se",
+          "inicio": 28.32,
+          "fin": 28.48
+        },
+        {
+          "texto": "lee",
+          "inicio": 28.54,
+          "fin": 28.72
+        },
+        {
+          "texto": "mejor.",
+          "inicio": 28.8,
+          "fin": 29.28
+        }
+      ]
+    },
+    {
+      "num": "08",
+      "titulo": "Ejemplo 3: frases automáticas",
+      "audio": "escena-08.mp3",
+      "inicio": 195.446,
+      "duracion": 37.6,
+      "palabras": [
+        {
+          "texto": "Tercer",
+          "inicio": 0.0,
+          "fin": 0.24
+        },
+        {
+          "texto": "ejemplo,",
+          "inicio": 0.3,
+          "fin": 0.8
+        },
+        {
+          "texto": "con",
+          "inicio": 0.92,
+          "fin": 1.28
+        },
+        {
+          "texto": "los",
+          "inicio": 1.3,
+          "fin": 1.36
+        },
+        {
+          "texto": "goleadores.",
+          "inicio": 1.413,
+          "fin": 2.24
+        },
+        {
+          "texto": "Escribo:",
+          "inicio": 2.427,
+          "fin": 3.56
+        },
+        {
+          "texto": "concat,",
+          "inicio": 3.623,
+          "fin": 4.36
+        },
+        {
+          "texto": "la",
+          "inicio": 4.48,
+          "fin": 4.72
+        },
+        {
+          "texto": "celda",
+          "inicio": 4.76,
+          "fin": 5.04
+        },
+        {
+          "texto": "del",
+          "inicio": 5.06,
+          "fin": 5.12
+        },
+        {
+          "texto": "jugador,",
+          "inicio": 5.19,
+          "fin": 5.76
+        },
+        {
+          "texto": "punto",
+          "inicio": 5.88,
+          "fin": 6.48
+        },
+        {
+          "texto": "y",
+          "inicio": 6.58,
+          "fin": 6.68
+        },
+        {
+          "texto": "coma,",
+          "inicio": 6.72,
+          "fin": 6.96
+        },
+        {
+          "texto": "entre",
+          "inicio": 7.147,
+          "fin": 8.08
+        },
+        {
+          "texto": "comillas",
+          "inicio": 8.12,
+          "fin": 8.56
+        },
+        {
+          "texto": "espacio",
+          "inicio": 8.67,
+          "fin": 9.44
+        },
+        {
+          "texto": "anotó",
+          "inicio": 9.573,
+          "fin": 10.16
+        },
+        {
+          "texto": "espacio,",
+          "inicio": 10.28,
+          "fin": 11.2
+        },
+        {
+          "texto": "punto",
+          "inicio": 11.293,
+          "fin": 11.76
+        },
+        {
+          "texto": "y",
+          "inicio": 11.8,
+          "fin": 11.84
+        },
+        {
+          "texto": "coma,",
+          "inicio": 11.888,
+          "fin": 12.24
+        },
+        {
+          "texto": "la",
+          "inicio": 12.507,
+          "fin": 13.04
+        },
+        {
+          "texto": "celda",
+          "inicio": 13.12,
+          "fin": 13.44
+        },
+        {
+          "texto": "de",
+          "inicio": 13.467,
+          "fin": 13.52
+        },
+        {
+          "texto": "los",
+          "inicio": 13.54,
+          "fin": 13.6
+        },
+        {
+          "texto": "goles,",
+          "inicio": 13.68,
+          "fin": 14.16
+        },
+        {
+          "texto": "punto",
+          "inicio": 14.253,
+          "fin": 14.72
+        },
+        {
+          "texto": "y",
+          "inicio": 14.82,
+          "fin": 14.92
+        },
+        {
+          "texto": "coma,",
+          "inicio": 14.96,
+          "fin": 15.28
+        },
+        {
+          "texto": "entre",
+          "inicio": 15.4,
+          "fin": 16.0
+        },
+        {
+          "texto": "comillas",
+          "inicio": 16.06,
+          "fin": 16.64
+        },
+        {
+          "texto": "espacio",
+          "inicio": 16.74,
+          "fin": 17.44
+        },
+        {
+          "texto": "goles.",
+          "inicio": 17.627,
+          "fin": 18.56
+        },
+        {
+          "texto": "Resultado:",
+          "inicio": 18.754,
+          "fin": 20.32
+        },
+        {
+          "texto": "Kylian",
+          "inicio": 20.693,
+          "fin": 21.68
+        },
+        {
+          "texto": "Mbappé",
+          "inicio": 21.813,
+          "fin": 22.4
+        },
+        {
+          "texto": "anotó",
+          "inicio": 22.56,
+          "fin": 23.2
+        },
+        {
+          "texto": "diez",
+          "inicio": 23.32,
+          "fin": 23.76
+        },
+        {
+          "texto": "goles.",
+          "inicio": 23.84,
+          "fin": 24.48
+        },
+        {
+          "texto": "Arrastro,",
+          "inicio": 24.76,
+          "fin": 26.16
+        },
+        {
+          "texto": "y",
+          "inicio": 26.44,
+          "fin": 26.72
+        },
+        {
+          "texto": "Excel",
+          "inicio": 26.773,
+          "fin": 27.04
+        },
+        {
+          "texto": "escribe",
+          "inicio": 27.093,
+          "fin": 27.44
+        },
+        {
+          "texto": "todas",
+          "inicio": 27.507,
+          "fin": 27.84
+        },
+        {
+          "texto": "las",
+          "inicio": 27.88,
+          "fin": 28.0
+        },
+        {
+          "texto": "frases.",
+          "inicio": 28.053,
+          "fin": 28.8
+        },
+        {
+          "texto": "Fíjate",
+          "inicio": 29.52,
+          "fin": 30.48
+        },
+        {
+          "texto": "en",
+          "inicio": 30.507,
+          "fin": 30.56
+        },
+        {
+          "texto": "los",
+          "inicio": 30.6,
+          "fin": 30.72
+        },
+        {
+          "texto": "espacios",
+          "inicio": 30.78,
+          "fin": 31.36
+        },
+        {
+          "texto": "dentro",
+          "inicio": 31.44,
+          "fin": 31.92
+        },
+        {
+          "texto": "de",
+          "inicio": 31.947,
+          "fin": 32.0
+        },
+        {
+          "texto": "las",
+          "inicio": 32.04,
+          "fin": 32.16
+        },
+        {
+          "texto": "comillas:",
+          "inicio": 32.22,
+          "fin": 32.96
+        },
+        {
+          "texto": "sin",
+          "inicio": 33.2,
+          "fin": 33.92
+        },
+        {
+          "texto": "ellos,",
+          "inicio": 34.0,
+          "fin": 34.88
+        },
+        {
+          "texto": "las",
+          "inicio": 34.92,
+          "fin": 35.04
+        },
+        {
+          "texto": "palabras",
+          "inicio": 35.093,
+          "fin": 35.52
+        },
+        {
+          "texto": "quedan",
+          "inicio": 35.552,
+          "fin": 35.84
+        },
+        {
+          "texto": "pegadas",
+          "inicio": 35.92,
+          "fin": 36.48
+        },
+        {
+          "texto": "a",
+          "inicio": 36.56,
+          "fin": 36.64
+        },
+        {
+          "texto": "los",
+          "inicio": 36.68,
+          "fin": 36.8
+        },
+        {
+          "texto": "números.",
+          "inicio": 36.89,
+          "fin": 37.6
+        }
+      ]
+    },
+    {
+      "num": "09",
+      "titulo": "Ejemplo 4: correos corporativos",
+      "audio": "escena-09.mp3",
+      "inicio": 233.446,
+      "duracion": 27.2,
+      "palabras": [
+        {
+          "texto": "Cuarto",
+          "inicio": 0.0,
+          "fin": 0.24
+        },
+        {
+          "texto": "ejemplo,",
+          "inicio": 0.29,
+          "fin": 0.72
+        },
+        {
+          "texto": "el",
+          "inicio": 0.773,
+          "fin": 0.88
+        },
+        {
+          "texto": "del",
+          "inicio": 0.9,
+          "fin": 0.96
+        },
+        {
+          "texto": "principio.",
+          "inicio": 1.024,
+          "fin": 1.68
+        },
+        {
+          "texto": "Para",
+          "inicio": 1.84,
+          "fin": 2.48
+        },
+        {
+          "texto": "el",
+          "inicio": 2.507,
+          "fin": 2.56
+        },
+        {
+          "texto": "correo,",
+          "inicio": 2.629,
+          "fin": 3.36
+        },
+        {
+          "texto": "uno",
+          "inicio": 3.4,
+          "fin": 3.52
+        },
+        {
+          "texto": "el",
+          "inicio": 3.573,
+          "fin": 3.68
+        },
+        {
+          "texto": "nombre,",
+          "inicio": 3.737,
+          "fin": 4.32
+        },
+        {
+          "texto": "un",
+          "inicio": 4.347,
+          "fin": 4.4
+        },
+        {
+          "texto": "punto,",
+          "inicio": 4.48,
+          "fin": 5.04
+        },
+        {
+          "texto": "el",
+          "inicio": 5.067,
+          "fin": 5.12
+        },
+        {
+          "texto": "apellido,",
+          "inicio": 5.182,
+          "fin": 5.92
+        },
+        {
+          "texto": "y",
+          "inicio": 5.96,
+          "fin": 6.0
+        },
+        {
+          "texto": "el",
+          "inicio": 6.027,
+          "fin": 6.08
+        },
+        {
+          "texto": "texto",
+          "inicio": 6.16,
+          "fin": 6.56
+        },
+        {
+          "texto": "arroba",
+          "inicio": 6.667,
+          "fin": 7.04
+        },
+        {
+          "texto": "empresa",
+          "inicio": 7.09,
+          "fin": 7.44
+        },
+        {
+          "texto": "punto",
+          "inicio": 7.48,
+          "fin": 7.68
+        },
+        {
+          "texto": "com.",
+          "inicio": 7.76,
+          "fin": 8.08
+        },
+        {
+          "texto": "Y",
+          "inicio": 8.52,
+          "fin": 8.96
+        },
+        {
+          "texto": "como",
+          "inicio": 8.992,
+          "fin": 9.12
+        },
+        {
+          "texto": "los",
+          "inicio": 9.16,
+          "fin": 9.28
+        },
+        {
+          "texto": "correos",
+          "inicio": 9.333,
+          "fin": 9.68
+        },
+        {
+          "texto": "van",
+          "inicio": 9.72,
+          "fin": 9.84
+        },
+        {
+          "texto": "en",
+          "inicio": 9.867,
+          "fin": 9.92
+        },
+        {
+          "texto": "minúscula,",
+          "inicio": 9.96,
+          "fin": 10.64
+        },
+        {
+          "texto": "envuelvo",
+          "inicio": 10.72,
+          "fin": 11.2
+        },
+        {
+          "texto": "todo",
+          "inicio": 11.28,
+          "fin": 11.6
+        },
+        {
+          "texto": "en",
+          "inicio": 11.68,
+          "fin": 11.84
+        },
+        {
+          "texto": "la",
+          "inicio": 11.867,
+          "fin": 11.92
+        },
+        {
+          "texto": "función",
+          "inicio": 11.98,
+          "fin": 12.4
+        },
+        {
+          "texto": "minúsc.",
+          "inicio": 12.5,
+          "fin": 13.28
+        },
+        {
+          "texto": "Resultado:",
+          "inicio": 13.44,
+          "fin": 14.72
+        },
+        {
+          "texto": "ana",
+          "inicio": 14.94,
+          "fin": 15.6
+        },
+        {
+          "texto": "punto",
+          "inicio": 15.667,
+          "fin": 16.0
+        },
+        {
+          "texto": "torres",
+          "inicio": 16.08,
+          "fin": 16.56
+        },
+        {
+          "texto": "arroba",
+          "inicio": 16.64,
+          "fin": 16.96
+        },
+        {
+          "texto": "empresa",
+          "inicio": 17.02,
+          "fin": 17.44
+        },
+        {
+          "texto": "punto",
+          "inicio": 17.467,
+          "fin": 17.6
+        },
+        {
+          "texto": "com.",
+          "inicio": 17.7,
+          "fin": 18.001
+        },
+        {
+          "texto": "Un",
+          "inicio": 18.32,
+          "fin": 18.96
+        },
+        {
+          "texto": "consejo:",
+          "inicio": 19.027,
+          "fin": 19.6
+        },
+        {
+          "texto": "si",
+          "inicio": 19.867,
+          "fin": 20.4
+        },
+        {
+          "texto": "los",
+          "inicio": 20.44,
+          "fin": 20.56
+        },
+        {
+          "texto": "nombres",
+          "inicio": 20.6,
+          "fin": 20.88
+        },
+        {
+          "texto": "tienen",
+          "inicio": 20.914,
+          "fin": 21.12
+        },
+        {
+          "texto": "tildes",
+          "inicio": 21.24,
+          "fin": 21.76
+        },
+        {
+          "texto": "o",
+          "inicio": 21.84,
+          "fin": 21.92
+        },
+        {
+          "texto": "eñes,",
+          "inicio": 22.04,
+          "fin": 22.56
+        },
+        {
+          "texto": "revisa",
+          "inicio": 22.693,
+          "fin": 23.4
+        },
+        {
+          "texto": "el",
+          "inicio": 23.413,
+          "fin": 23.44
+        },
+        {
+          "texto": "resultado,",
+          "inicio": 23.504,
+          "fin": 24.32
+        },
+        {
+          "texto": "porque",
+          "inicio": 24.366,
+          "fin": 24.64
+        },
+        {
+          "texto": "muchos",
+          "inicio": 24.697,
+          "fin": 25.04
+        },
+        {
+          "texto": "sistemas",
+          "inicio": 25.084,
+          "fin": 25.44
+        },
+        {
+          "texto": "de",
+          "inicio": 25.467,
+          "fin": 25.52
+        },
+        {
+          "texto": "correo",
+          "inicio": 25.589,
+          "fin": 26.0
+        },
+        {
+          "texto": "no",
+          "inicio": 26.133,
+          "fin": 26.4
+        },
+        {
+          "texto": "las",
+          "inicio": 26.46,
+          "fin": 26.64
+        },
+        {
+          "texto": "aceptan.",
+          "inicio": 26.707,
+          "fin": 27.2
+        }
+      ]
+    },
+    {
+      "num": "10",
+      "titulo": "Ejemplo 5: el número que sale feo",
+      "audio": "escena-10.mp3",
+      "inicio": 261.046,
+      "duracion": 43.76,
+      "palabras": [
+        {
+          "texto": "Quinto",
+          "inicio": 0.0,
+          "fin": 0.32
+        },
+        {
+          "texto": "ejemplo,",
+          "inicio": 0.37,
+          "fin": 0.8
+        },
+        {
+          "texto": "el",
+          "inicio": 0.827,
+          "fin": 0.88
+        },
+        {
+          "texto": "que",
+          "inicio": 0.9,
+          "fin": 0.96
+        },
+        {
+          "texto": "te",
+          "inicio": 1.013,
+          "fin": 1.12
+        },
+        {
+          "texto": "prometí.",
+          "inicio": 1.168,
+          "fin": 1.76
+        },
+        {
+          "texto": "Quiero",
+          "inicio": 1.867,
+          "fin": 2.32
+        },
+        {
+          "texto": "la",
+          "inicio": 2.347,
+          "fin": 2.4
+        },
+        {
+          "texto": "frase:",
+          "inicio": 2.493,
+          "fin": 3.12
+        },
+        {
+          "texto": "total,",
+          "inicio": 3.267,
+          "fin": 4.16
+        },
+        {
+          "texto": "mil",
+          "inicio": 4.32,
+          "fin": 4.8
+        },
+        {
+          "texto": "doscientos",
+          "inicio": 4.86,
+          "fin": 5.36
+        },
+        {
+          "texto": "cincuenta",
+          "inicio": 5.4,
+          "fin": 5.84
+        },
+        {
+          "texto": "con",
+          "inicio": 5.92,
+          "fin": 6.16
+        },
+        {
+          "texto": "cincuenta.",
+          "inicio": 6.2,
+          "fin": 6.96
+        },
+        {
+          "texto": "Pero",
+          "inicio": 7.184,
+          "fin": 8.08
+        },
+        {
+          "texto": "al",
+          "inicio": 8.133,
+          "fin": 8.24
+        },
+        {
+          "texto": "unirlo,",
+          "inicio": 8.293,
+          "fin": 8.88
+        },
+        {
+          "texto": "Excel",
+          "inicio": 8.96,
+          "fin": 9.36
+        },
+        {
+          "texto": "me",
+          "inicio": 9.413,
+          "fin": 9.52
+        },
+        {
+          "texto": "muestra",
+          "inicio": 9.62,
+          "fin": 10.32
+        },
+        {
+          "texto": "mil",
+          "inicio": 10.48,
+          "fin": 10.96
+        },
+        {
+          "texto": "doscientos",
+          "inicio": 11.02,
+          "fin": 11.52
+        },
+        {
+          "texto": "cincuenta",
+          "inicio": 11.56,
+          "fin": 12.16
+        },
+        {
+          "texto": "coma",
+          "inicio": 12.288,
+          "fin": 12.8
+        },
+        {
+          "texto": "cinco,",
+          "inicio": 12.947,
+          "fin": 14.28
+        },
+        {
+          "texto": "sin",
+          "inicio": 14.43,
+          "fin": 14.88
+        },
+        {
+          "texto": "separador",
+          "inicio": 14.947,
+          "fin": 15.52
+        },
+        {
+          "texto": "de",
+          "inicio": 15.547,
+          "fin": 15.6
+        },
+        {
+          "texto": "miles",
+          "inicio": 15.733,
+          "fin": 16.4
+        },
+        {
+          "texto": "y",
+          "inicio": 16.52,
+          "fin": 16.64
+        },
+        {
+          "texto": "con",
+          "inicio": 16.68,
+          "fin": 16.8
+        },
+        {
+          "texto": "un",
+          "inicio": 16.853,
+          "fin": 16.96
+        },
+        {
+          "texto": "solo",
+          "inicio": 17.024,
+          "fin": 17.28
+        },
+        {
+          "texto": "decimal.",
+          "inicio": 17.35,
+          "fin": 18.0
+        },
+        {
+          "texto": "¿Por",
+          "inicio": 18.4,
+          "fin": 18.88
+        },
+        {
+          "texto": "qué?",
+          "inicio": 18.96,
+          "fin": 19.52
+        },
+        {
+          "texto": "Porque",
+          "inicio": 19.6,
+          "fin": 19.92
+        },
+        {
+          "texto": "concat",
+          "inicio": 20.023,
+          "fin": 20.64
+        },
+        {
+          "texto": "usa",
+          "inicio": 20.76,
+          "fin": 21.12
+        },
+        {
+          "texto": "el",
+          "inicio": 21.147,
+          "fin": 21.2
+        },
+        {
+          "texto": "valor,",
+          "inicio": 21.267,
+          "fin": 22.08
+        },
+        {
+          "texto": "no",
+          "inicio": 22.187,
+          "fin": 22.4
+        },
+        {
+          "texto": "el",
+          "inicio": 22.427,
+          "fin": 22.48
+        },
+        {
+          "texto": "formato",
+          "inicio": 22.55,
+          "fin": 23.04
+        },
+        {
+          "texto": "de",
+          "inicio": 23.067,
+          "fin": 23.12
+        },
+        {
+          "texto": "la",
+          "inicio": 23.173,
+          "fin": 23.28
+        },
+        {
+          "texto": "celda.",
+          "inicio": 23.36,
+          "fin": 24.32
+        },
+        {
+          "texto": "La",
+          "inicio": 24.507,
+          "fin": 24.88
+        },
+        {
+          "texto": "solución",
+          "inicio": 24.94,
+          "fin": 25.44
+        },
+        {
+          "texto": "es",
+          "inicio": 25.467,
+          "fin": 25.52
+        },
+        {
+          "texto": "la",
+          "inicio": 25.547,
+          "fin": 25.6
+        },
+        {
+          "texto": "función",
+          "inicio": 25.67,
+          "fin": 26.16
+        },
+        {
+          "texto": "texto,",
+          "inicio": 26.28,
+          "fin": 27.44
+        },
+        {
+          "texto": "que",
+          "inicio": 27.46,
+          "fin": 27.52
+        },
+        {
+          "texto": "le",
+          "inicio": 27.573,
+          "fin": 27.68
+        },
+        {
+          "texto": "da",
+          "inicio": 27.707,
+          "fin": 27.76
+        },
+        {
+          "texto": "formato",
+          "inicio": 27.83,
+          "fin": 28.32
+        },
+        {
+          "texto": "al",
+          "inicio": 28.347,
+          "fin": 28.4
+        },
+        {
+          "texto": "número",
+          "inicio": 28.469,
+          "fin": 28.88
+        },
+        {
+          "texto": "antes",
+          "inicio": 28.973,
+          "fin": 29.44
+        },
+        {
+          "texto": "de",
+          "inicio": 29.467,
+          "fin": 29.52
+        },
+        {
+          "texto": "unirlo.",
+          "inicio": 29.573,
+          "fin": 30.52
+        },
+        {
+          "texto": "Ojo:",
+          "inicio": 30.78,
+          "fin": 31.28
+        },
+        {
+          "texto": "el",
+          "inicio": 31.52,
+          "fin": 32.0
+        },
+        {
+          "texto": "código",
+          "inicio": 32.057,
+          "fin": 32.4
+        },
+        {
+          "texto": "de",
+          "inicio": 32.453,
+          "fin": 32.56
+        },
+        {
+          "texto": "formato",
+          "inicio": 32.64,
+          "fin": 33.2
+        },
+        {
+          "texto": "depende",
+          "inicio": 33.291,
+          "fin": 33.92
+        },
+        {
+          "texto": "de",
+          "inicio": 33.947,
+          "fin": 34.0
+        },
+        {
+          "texto": "tu",
+          "inicio": 34.053,
+          "fin": 34.16
+        },
+        {
+          "texto": "configuración",
+          "inicio": 34.222,
+          "fin": 35.04
+        },
+        {
+          "texto": "regional.",
+          "inicio": 35.12,
+          "fin": 35.84
+        },
+        {
+          "texto": "En",
+          "inicio": 36.133,
+          "fin": 36.72
+        },
+        {
+          "texto": "mi",
+          "inicio": 36.773,
+          "fin": 36.88
+        },
+        {
+          "texto": "Excel,",
+          "inicio": 36.96,
+          "fin": 37.68
+        },
+        {
+          "texto": "los",
+          "inicio": 37.74,
+          "fin": 37.92
+        },
+        {
+          "texto": "miles",
+          "inicio": 37.973,
+          "fin": 38.24
+        },
+        {
+          "texto": "van",
+          "inicio": 38.3,
+          "fin": 38.48
+        },
+        {
+          "texto": "con",
+          "inicio": 38.54,
+          "fin": 38.72
+        },
+        {
+          "texto": "punto",
+          "inicio": 38.84,
+          "fin": 39.44
+        },
+        {
+          "texto": "y",
+          "inicio": 39.56,
+          "fin": 39.68
+        },
+        {
+          "texto": "los",
+          "inicio": 39.72,
+          "fin": 39.84
+        },
+        {
+          "texto": "decimales",
+          "inicio": 39.88,
+          "fin": 40.4
+        },
+        {
+          "texto": "con",
+          "inicio": 40.44,
+          "fin": 40.56
+        },
+        {
+          "texto": "coma.",
+          "inicio": 40.672,
+          "fin": 41.2
+        },
+        {
+          "texto": "En",
+          "inicio": 41.467,
+          "fin": 42.0
+        },
+        {
+          "texto": "otros,",
+          "inicio": 42.08,
+          "fin": 42.56
+        },
+        {
+          "texto": "es",
+          "inicio": 42.667,
+          "fin": 42.88
+        },
+        {
+          "texto": "al",
+          "inicio": 42.933,
+          "fin": 43.04
+        },
+        {
+          "texto": "revés.",
+          "inicio": 43.1,
+          "fin": 43.76
+        }
+      ]
+    },
+    {
+      "num": "11",
+      "titulo": "Ejemplo 6: fechas dentro de frases",
+      "audio": "escena-11.mp3",
+      "inicio": 305.206,
+      "duracion": 49.44,
+      "palabras": [
+        {
+          "texto": "Sexto",
+          "inicio": 0.0,
+          "fin": 0.56
+        },
+        {
+          "texto": "ejemplo,",
+          "inicio": 0.59,
+          "fin": 1.2
+        },
+        {
+          "texto": "con",
+          "inicio": 1.24,
+          "fin": 1.36
+        },
+        {
+          "texto": "fechas.",
+          "inicio": 1.467,
+          "fin": 2.08
+        },
+        {
+          "texto": "Si",
+          "inicio": 2.373,
+          "fin": 2.96
+        },
+        {
+          "texto": "uno",
+          "inicio": 3.0,
+          "fin": 3.12
+        },
+        {
+          "texto": "el",
+          "inicio": 3.173,
+          "fin": 3.28
+        },
+        {
+          "texto": "texto",
+          "inicio": 3.333,
+          "fin": 3.6
+        },
+        {
+          "texto": "entrega",
+          "inicio": 3.68,
+          "fin": 4.24
+        },
+        {
+          "texto": "con",
+          "inicio": 4.32,
+          "fin": 4.56
+        },
+        {
+          "texto": "una",
+          "inicio": 4.62,
+          "fin": 4.8
+        },
+        {
+          "texto": "celda",
+          "inicio": 4.88,
+          "fin": 5.44
+        },
+        {
+          "texto": "que",
+          "inicio": 5.52,
+          "fin": 5.76
+        },
+        {
+          "texto": "tiene",
+          "inicio": 5.8,
+          "fin": 6.0
+        },
+        {
+          "texto": "una",
+          "inicio": 6.04,
+          "fin": 6.16
+        },
+        {
+          "texto": "fecha,",
+          "inicio": 6.24,
+          "fin": 7.2
+        },
+        {
+          "texto": "Excel",
+          "inicio": 7.267,
+          "fin": 7.6
+        },
+        {
+          "texto": "me",
+          "inicio": 7.653,
+          "fin": 7.76
+        },
+        {
+          "texto": "muestra",
+          "inicio": 7.8,
+          "fin": 8.08
+        },
+        {
+          "texto": "un",
+          "inicio": 8.107,
+          "fin": 8.16
+        },
+        {
+          "texto": "número",
+          "inicio": 8.206,
+          "fin": 8.48
+        },
+        {
+          "texto": "de",
+          "inicio": 8.533,
+          "fin": 8.64
+        },
+        {
+          "texto": "cinco",
+          "inicio": 8.693,
+          "fin": 8.96
+        },
+        {
+          "texto": "cifras.",
+          "inicio": 9.06,
+          "fin": 9.76
+        },
+        {
+          "texto": "Es",
+          "inicio": 10.027,
+          "fin": 10.56
+        },
+        {
+          "texto": "el",
+          "inicio": 10.587,
+          "fin": 10.64
+        },
+        {
+          "texto": "número",
+          "inicio": 10.686,
+          "fin": 10.96
+        },
+        {
+          "texto": "de",
+          "inicio": 10.987,
+          "fin": 11.04
+        },
+        {
+          "texto": "serie",
+          "inicio": 11.107,
+          "fin": 11.44
+        },
+        {
+          "texto": "de",
+          "inicio": 11.467,
+          "fin": 11.52
+        },
+        {
+          "texto": "la",
+          "inicio": 11.547,
+          "fin": 11.6
+        },
+        {
+          "texto": "fecha.",
+          "inicio": 11.667,
+          "fin": 12.08
+        },
+        {
+          "texto": "La",
+          "inicio": 12.48,
+          "fin": 13.28
+        },
+        {
+          "texto": "solución,",
+          "inicio": 13.34,
+          "fin": 14.0
+        },
+        {
+          "texto": "otra",
+          "inicio": 14.064,
+          "fin": 14.32
+        },
+        {
+          "texto": "vez,",
+          "inicio": 14.38,
+          "fin": 14.72
+        },
+        {
+          "texto": "es",
+          "inicio": 14.8,
+          "fin": 14.96
+        },
+        {
+          "texto": "texto:",
+          "inicio": 15.08,
+          "fin": 15.84
+        },
+        {
+          "texto": "texto",
+          "inicio": 15.987,
+          "fin": 16.72
+        },
+        {
+          "texto": "de",
+          "inicio": 16.773,
+          "fin": 16.88
+        },
+        {
+          "texto": "la",
+          "inicio": 16.907,
+          "fin": 16.96
+        },
+        {
+          "texto": "celda,",
+          "inicio": 17.04,
+          "fin": 17.52
+        },
+        {
+          "texto": "y",
+          "inicio": 17.8,
+          "fin": 18.08
+        },
+        {
+          "texto": "entre",
+          "inicio": 18.133,
+          "fin": 18.4
+        },
+        {
+          "texto": "comillas",
+          "inicio": 18.46,
+          "fin": 18.88
+        },
+        {
+          "texto": "el",
+          "inicio": 18.933,
+          "fin": 19.04
+        },
+        {
+          "texto": "formato:",
+          "inicio": 19.12,
+          "fin": 20.08
+        },
+        {
+          "texto": "d",
+          "inicio": 20.28,
+          "fin": 20.48
+        },
+        {
+          "texto": "d,",
+          "inicio": 20.64,
+          "fin": 21.16
+        },
+        {
+          "texto": "barra,",
+          "inicio": 21.25,
+          "fin": 21.76
+        },
+        {
+          "texto": "m",
+          "inicio": 22.0,
+          "fin": 22.24
+        },
+        {
+          "texto": "m,",
+          "inicio": 22.44,
+          "fin": 22.8
+        },
+        {
+          "texto": "barra,",
+          "inicio": 22.94,
+          "fin": 23.52
+        },
+        {
+          "texto": "y",
+          "inicio": 23.88,
+          "fin": 24.24
+        },
+        {
+          "texto": "cuatro",
+          "inicio": 24.286,
+          "fin": 24.56
+        },
+        {
+          "texto": "letras",
+          "inicio": 24.617,
+          "fin": 24.96
+        },
+        {
+          "texto": "para",
+          "inicio": 24.992,
+          "fin": 25.12
+        },
+        {
+          "texto": "el",
+          "inicio": 25.173,
+          "fin": 25.28
+        },
+        {
+          "texto": "año.",
+          "inicio": 25.36,
+          "fin": 26.32
+        },
+        {
+          "texto": "Ahora",
+          "inicio": 26.56,
+          "fin": 27.2
+        },
+        {
+          "texto": "la",
+          "inicio": 27.227,
+          "fin": 27.28
+        },
+        {
+          "texto": "frase",
+          "inicio": 27.333,
+          "fin": 27.6
+        },
+        {
+          "texto": "dice:",
+          "inicio": 27.68,
+          "fin": 28.16
+        },
+        {
+          "texto": "entrega,",
+          "inicio": 28.3,
+          "fin": 29.44
+        },
+        {
+          "texto": "uno",
+          "inicio": 29.64,
+          "fin": 30.24
+        },
+        {
+          "texto": "de",
+          "inicio": 30.267,
+          "fin": 30.32
+        },
+        {
+          "texto": "febrero",
+          "inicio": 30.4,
+          "fin": 30.88
+        },
+        {
+          "texto": "de",
+          "inicio": 31.013,
+          "fin": 31.28
+        },
+        {
+          "texto": "dos",
+          "inicio": 31.32,
+          "fin": 31.44
+        },
+        {
+          "texto": "mil",
+          "inicio": 31.48,
+          "fin": 31.6
+        },
+        {
+          "texto": "veintisiete.",
+          "inicio": 31.653,
+          "fin": 32.56
+        },
+        {
+          "texto": "Ojo",
+          "inicio": 33.32,
+          "fin": 34.16
+        },
+        {
+          "texto": "con",
+          "inicio": 34.2,
+          "fin": 34.32
+        },
+        {
+          "texto": "la",
+          "inicio": 34.373,
+          "fin": 34.48
+        },
+        {
+          "texto": "letra",
+          "inicio": 34.533,
+          "fin": 34.8
+        },
+        {
+          "texto": "del",
+          "inicio": 34.84,
+          "fin": 34.96
+        },
+        {
+          "texto": "año:",
+          "inicio": 35.04,
+          "fin": 35.36
+        },
+        {
+          "texto": "depende",
+          "inicio": 35.52,
+          "fin": 36.56
+        },
+        {
+          "texto": "de",
+          "inicio": 36.587,
+          "fin": 36.64
+        },
+        {
+          "texto": "la",
+          "inicio": 36.667,
+          "fin": 36.72
+        },
+        {
+          "texto": "configuración",
+          "inicio": 36.773,
+          "fin": 37.52
+        },
+        {
+          "texto": "regional.",
+          "inicio": 37.591,
+          "fin": 38.68
+        },
+        {
+          "texto": "En",
+          "inicio": 38.853,
+          "fin": 39.2
+        },
+        {
+          "texto": "mi",
+          "inicio": 39.253,
+          "fin": 39.36
+        },
+        {
+          "texto": "Excel",
+          "inicio": 39.453,
+          "fin": 39.92
+        },
+        {
+          "texto": "es",
+          "inicio": 40.027,
+          "fin": 40.24
+        },
+        {
+          "texto": "la",
+          "inicio": 40.293,
+          "fin": 40.4
+        },
+        {
+          "texto": "y",
+          "inicio": 40.44,
+          "fin": 40.48
+        },
+        {
+          "texto": "griega.",
+          "inicio": 40.54,
+          "fin": 41.04
+        },
+        {
+          "texto": "En",
+          "inicio": 41.387,
+          "fin": 42.08
+        },
+        {
+          "texto": "otros",
+          "inicio": 42.16,
+          "fin": 42.56
+        },
+        {
+          "texto": "es",
+          "inicio": 42.667,
+          "fin": 42.88
+        },
+        {
+          "texto": "la",
+          "inicio": 42.933,
+          "fin": 43.04
+        },
+        {
+          "texto": "a,",
+          "inicio": 43.2,
+          "fin": 43.52
+        },
+        {
+          "texto": "de",
+          "inicio": 43.627,
+          "fin": 43.84
+        },
+        {
+          "texto": "año.",
+          "inicio": 43.94,
+          "fin": 44.8
+        },
+        {
+          "texto": "Si",
+          "inicio": 44.987,
+          "fin": 45.36
+        },
+        {
+          "texto": "te",
+          "inicio": 45.413,
+          "fin": 45.52
+        },
+        {
+          "texto": "sale",
+          "inicio": 45.568,
+          "fin": 45.76
+        },
+        {
+          "texto": "el",
+          "inicio": 45.787,
+          "fin": 45.84
+        },
+        {
+          "texto": "día",
+          "inicio": 45.92,
+          "fin": 46.16
+        },
+        {
+          "texto": "de",
+          "inicio": 46.187,
+          "fin": 46.24
+        },
+        {
+          "texto": "la",
+          "inicio": 46.267,
+          "fin": 46.32
+        },
+        {
+          "texto": "semana",
+          "inicio": 46.4,
+          "fin": 46.88
+        },
+        {
+          "texto": "en",
+          "inicio": 46.987,
+          "fin": 47.2
+        },
+        {
+          "texto": "lugar",
+          "inicio": 47.253,
+          "fin": 47.52
+        },
+        {
+          "texto": "del",
+          "inicio": 47.56,
+          "fin": 47.68
+        },
+        {
+          "texto": "año,",
+          "inicio": 47.76,
+          "fin": 48.4
+        },
+        {
+          "texto": "cambia",
+          "inicio": 48.464,
+          "fin": 48.8
+        },
+        {
+          "texto": "esa",
+          "inicio": 48.86,
+          "fin": 49.04
+        },
+        {
+          "texto": "letra.",
+          "inicio": 49.107,
+          "fin": 49.44
+        }
+      ]
+    },
+    {
+      "num": "13",
+      "titulo": "El aporte de Edwin",
+      "audio": "escena-13.mp3",
+      "inicio": 355.046,
+      "duracion": 28.8,
+      "palabras": [
+        {
+          "texto": "Cuando",
+          "inicio": 0.0,
+          "fin": 0.4
+        },
+        {
+          "texto": "desarrollé",
+          "inicio": 0.464,
+          "fin": 1.12
+        },
+        {
+          "texto": "un",
+          "inicio": 1.147,
+          "fin": 1.2
+        },
+        {
+          "texto": "sistema",
+          "inicio": 1.25,
+          "fin": 1.6
+        },
+        {
+          "texto": "de",
+          "inicio": 1.627,
+          "fin": 1.68
+        },
+        {
+          "texto": "hojas",
+          "inicio": 1.707,
+          "fin": 1.92
+        },
+        {
+          "texto": "de",
+          "inicio": 1.947,
+          "fin": 2.0
+        },
+        {
+          "texto": "vida,",
+          "inicio": 2.08,
+          "fin": 3.12
+        },
+        {
+          "texto": "una",
+          "inicio": 3.16,
+          "fin": 3.28
+        },
+        {
+          "texto": "de",
+          "inicio": 3.307,
+          "fin": 3.36
+        },
+        {
+          "texto": "las",
+          "inicio": 3.4,
+          "fin": 3.52
+        },
+        {
+          "texto": "tareas",
+          "inicio": 3.6,
+          "fin": 4.08
+        },
+        {
+          "texto": "era",
+          "inicio": 4.18,
+          "fin": 4.48
+        },
+        {
+          "texto": "armar",
+          "inicio": 4.613,
+          "fin": 5.04
+        },
+        {
+          "texto": "automáticamente",
+          "inicio": 5.11,
+          "fin": 6.16
+        },
+        {
+          "texto": "los",
+          "inicio": 6.24,
+          "fin": 6.48
+        },
+        {
+          "texto": "encabezados",
+          "inicio": 6.54,
+          "fin": 7.28
+        },
+        {
+          "texto": "de",
+          "inicio": 7.307,
+          "fin": 7.36
+        },
+        {
+          "texto": "cada",
+          "inicio": 7.424,
+          "fin": 7.68
+        },
+        {
+          "texto": "documento:",
+          "inicio": 7.744,
+          "fin": 9.04
+        },
+        {
+          "texto": "el",
+          "inicio": 9.093,
+          "fin": 9.2
+        },
+        {
+          "texto": "apellido",
+          "inicio": 9.244,
+          "fin": 9.6
+        },
+        {
+          "texto": "en",
+          "inicio": 9.627,
+          "fin": 9.68
+        },
+        {
+          "texto": "mayúsculas,",
+          "inicio": 9.74,
+          "fin": 10.48
+        },
+        {
+          "texto": "una",
+          "inicio": 10.58,
+          "fin": 10.88
+        },
+        {
+          "texto": "coma,",
+          "inicio": 10.96,
+          "fin": 11.44
+        },
+        {
+          "texto": "el",
+          "inicio": 11.6,
+          "fin": 11.92
+        },
+        {
+          "texto": "nombre,",
+          "inicio": 11.989,
+          "fin": 12.72
+        },
+        {
+          "texto": "y",
+          "inicio": 12.76,
+          "fin": 12.8
+        },
+        {
+          "texto": "el",
+          "inicio": 12.827,
+          "fin": 12.88
+        },
+        {
+          "texto": "cargo.",
+          "inicio": 12.973,
+          "fin": 13.52
+        },
+        {
+          "texto": "Todo",
+          "inicio": 13.776,
+          "fin": 14.8
+        },
+        {
+          "texto": "eso",
+          "inicio": 14.94,
+          "fin": 15.36
+        },
+        {
+          "texto": "es",
+          "inicio": 15.493,
+          "fin": 15.76
+        },
+        {
+          "texto": "unir",
+          "inicio": 15.867,
+          "fin": 16.24
+        },
+        {
+          "texto": "textos.",
+          "inicio": 16.368,
+          "fin": 17.28
+        },
+        {
+          "texto": "La",
+          "inicio": 17.6,
+          "fin": 18.24
+        },
+        {
+          "texto": "misma",
+          "inicio": 18.293,
+          "fin": 18.56
+        },
+        {
+          "texto": "idea",
+          "inicio": 18.624,
+          "fin": 18.88
+        },
+        {
+          "texto": "que",
+          "inicio": 18.92,
+          "fin": 19.04
+        },
+        {
+          "texto": "hoy",
+          "inicio": 19.08,
+          "fin": 19.2
+        },
+        {
+          "texto": "ves",
+          "inicio": 19.26,
+          "fin": 19.44
+        },
+        {
+          "texto": "en",
+          "inicio": 19.493,
+          "fin": 19.6
+        },
+        {
+          "texto": "Excel",
+          "inicio": 19.667,
+          "fin": 20.0
+        },
+        {
+          "texto": "con",
+          "inicio": 20.08,
+          "fin": 20.32
+        },
+        {
+          "texto": "concat",
+          "inicio": 20.411,
+          "fin": 20.96
+        },
+        {
+          "texto": "y",
+          "inicio": 21.0,
+          "fin": 21.04
+        },
+        {
+          "texto": "mayúsc,",
+          "inicio": 21.1,
+          "fin": 21.68
+        },
+        {
+          "texto": "la",
+          "inicio": 21.867,
+          "fin": 22.24
+        },
+        {
+          "texto": "usé",
+          "inicio": 22.32,
+          "fin": 22.56
+        },
+        {
+          "texto": "en",
+          "inicio": 22.587,
+          "fin": 22.64
+        },
+        {
+          "texto": "el",
+          "inicio": 22.667,
+          "fin": 22.72
+        },
+        {
+          "texto": "software.",
+          "inicio": 22.773,
+          "fin": 23.28
+        },
+        {
+          "texto": "Por",
+          "inicio": 23.5,
+          "fin": 24.16
+        },
+        {
+          "texto": "eso",
+          "inicio": 24.22,
+          "fin": 24.4
+        },
+        {
+          "texto": "digo",
+          "inicio": 24.48,
+          "fin": 24.84
+        },
+        {
+          "texto": "que",
+          "inicio": 24.87,
+          "fin": 24.96
+        },
+        {
+          "texto": "estas",
+          "inicio": 25.013,
+          "fin": 25.28
+        },
+        {
+          "texto": "funciones",
+          "inicio": 25.344,
+          "fin": 25.92
+        },
+        {
+          "texto": "son",
+          "inicio": 25.96,
+          "fin": 26.08
+        },
+        {
+          "texto": "la",
+          "inicio": 26.16,
+          "fin": 26.32
+        },
+        {
+          "texto": "base",
+          "inicio": 26.432,
+          "fin": 26.88
+        },
+        {
+          "texto": "de",
+          "inicio": 26.933,
+          "fin": 27.04
+        },
+        {
+          "texto": "muchas",
+          "inicio": 27.109,
+          "fin": 27.52
+        },
+        {
+          "texto": "automatizaciones.",
+          "inicio": 27.59,
+          "fin": 28.8
+        }
+      ]
+    },
+    {
+      "num": "14",
+      "titulo": "Errores comunes",
+      "audio": "escena-14.mp3",
+      "inicio": 384.246,
+      "duracion": 29.12,
+      "palabras": [
+        {
+          "texto": "Tres",
+          "inicio": 0.0,
+          "fin": 0.24
+        },
+        {
+          "texto": "errores",
+          "inicio": 0.29,
+          "fin": 0.64
+        },
+        {
+          "texto": "comunes.",
+          "inicio": 0.68,
+          "fin": 1.36
+        },
+        {
+          "texto": "Uno:",
+          "inicio": 1.58,
+          "fin": 3.04
+        },
+        {
+          "texto": "olvidar",
+          "inicio": 3.093,
+          "fin": 3.44
+        },
+        {
+          "texto": "los",
+          "inicio": 3.48,
+          "fin": 3.6
+        },
+        {
+          "texto": "espacios,",
+          "inicio": 3.68,
+          "fin": 4.64
+        },
+        {
+          "texto": "y",
+          "inicio": 4.68,
+          "fin": 4.72
+        },
+        {
+          "texto": "que",
+          "inicio": 4.76,
+          "fin": 4.88
+        },
+        {
+          "texto": "todo",
+          "inicio": 4.928,
+          "fin": 5.12
+        },
+        {
+          "texto": "quede",
+          "inicio": 5.173,
+          "fin": 5.44
+        },
+        {
+          "texto": "pegado.",
+          "inicio": 5.5,
+          "fin": 6.0
+        },
+        {
+          "texto": "Dos:",
+          "inicio": 6.36,
+          "fin": 8.16
+        },
+        {
+          "texto": "unir",
+          "inicio": 8.213,
+          "fin": 8.48
+        },
+        {
+          "texto": "números",
+          "inicio": 8.54,
+          "fin": 8.96
+        },
+        {
+          "texto": "o",
+          "inicio": 9.04,
+          "fin": 9.12
+        },
+        {
+          "texto": "fechas",
+          "inicio": 9.227,
+          "fin": 9.68
+        },
+        {
+          "texto": "sin",
+          "inicio": 9.78,
+          "fin": 10.08
+        },
+        {
+          "texto": "la",
+          "inicio": 10.107,
+          "fin": 10.16
+        },
+        {
+          "texto": "función",
+          "inicio": 10.23,
+          "fin": 10.72
+        },
+        {
+          "texto": "texto.",
+          "inicio": 10.813,
+          "fin": 11.36
+        },
+        {
+          "texto": "Una",
+          "inicio": 11.58,
+          "fin": 12.24
+        },
+        {
+          "texto": "fecha",
+          "inicio": 12.307,
+          "fin": 12.64
+        },
+        {
+          "texto": "unida",
+          "inicio": 12.747,
+          "fin": 13.12
+        },
+        {
+          "texto": "a",
+          "inicio": 13.16,
+          "fin": 13.2
+        },
+        {
+          "texto": "un",
+          "inicio": 13.227,
+          "fin": 13.28
+        },
+        {
+          "texto": "texto",
+          "inicio": 13.36,
+          "fin": 13.76
+        },
+        {
+          "texto": "aparece",
+          "inicio": 13.84,
+          "fin": 14.4
+        },
+        {
+          "texto": "como",
+          "inicio": 14.432,
+          "fin": 14.56
+        },
+        {
+          "texto": "un",
+          "inicio": 14.613,
+          "fin": 14.72
+        },
+        {
+          "texto": "número",
+          "inicio": 14.766,
+          "fin": 15.04
+        },
+        {
+          "texto": "de",
+          "inicio": 15.067,
+          "fin": 15.12
+        },
+        {
+          "texto": "cinco",
+          "inicio": 15.173,
+          "fin": 15.44
+        },
+        {
+          "texto": "cifras.",
+          "inicio": 15.52,
+          "fin": 16.16
+        },
+        {
+          "texto": "Y",
+          "inicio": 16.6,
+          "fin": 17.04
+        },
+        {
+          "texto": "tres:",
+          "inicio": 17.12,
+          "fin": 17.52
+        },
+        {
+          "texto": "darle",
+          "inicio": 17.72,
+          "fin": 18.4
+        },
+        {
+          "texto": "a",
+          "inicio": 18.54,
+          "fin": 18.68
+        },
+        {
+          "texto": "concat",
+          "inicio": 18.72,
+          "fin": 18.96
+        },
+        {
+          "texto": "un",
+          "inicio": 19.067,
+          "fin": 19.28
+        },
+        {
+          "texto": "rango",
+          "inicio": 19.32,
+          "fin": 19.6
+        },
+        {
+          "texto": "completo,",
+          "inicio": 19.671,
+          "fin": 20.4
+        },
+        {
+          "texto": "esperando",
+          "inicio": 20.453,
+          "fin": 20.88
+        },
+        {
+          "texto": "que",
+          "inicio": 20.92,
+          "fin": 21.04
+        },
+        {
+          "texto": "separe",
+          "inicio": 21.093,
+          "fin": 21.44
+        },
+        {
+          "texto": "con",
+          "inicio": 21.48,
+          "fin": 21.6
+        },
+        {
+          "texto": "comas.",
+          "inicio": 21.68,
+          "fin": 22.24
+        },
+        {
+          "texto": "concat",
+          "inicio": 22.4,
+          "fin": 23.36
+        },
+        {
+          "texto": "une",
+          "inicio": 23.44,
+          "fin": 23.68
+        },
+        {
+          "texto": "todo",
+          "inicio": 23.728,
+          "fin": 23.92
+        },
+        {
+          "texto": "seguido:",
+          "inicio": 23.98,
+          "fin": 25.04
+        },
+        {
+          "texto": "Ana,",
+          "inicio": 25.14,
+          "fin": 25.6
+        },
+        {
+          "texto": "Luis",
+          "inicio": 25.68,
+          "fin": 26.0
+        },
+        {
+          "texto": "y",
+          "inicio": 26.08,
+          "fin": 26.16
+        },
+        {
+          "texto": "Marta",
+          "inicio": 26.24,
+          "fin": 26.8
+        },
+        {
+          "texto": "quedan",
+          "inicio": 26.88,
+          "fin": 27.28
+        },
+        {
+          "texto": "pegados",
+          "inicio": 27.34,
+          "fin": 27.84
+        },
+        {
+          "texto": "en",
+          "inicio": 27.92,
+          "fin": 28.08
+        },
+        {
+          "texto": "una",
+          "inicio": 28.14,
+          "fin": 28.32
+        },
+        {
+          "texto": "sola",
+          "inicio": 28.368,
+          "fin": 28.56
+        },
+        {
+          "texto": "palabra.",
+          "inicio": 28.62,
+          "fin": 29.12
+        }
+      ]
+    },
+    {
+      "num": "15",
+      "titulo": "El truco: UNIRCADENAS",
+      "audio": "escena-15.mp3",
+      "inicio": 413.766,
+      "duracion": 21.6,
+      "palabras": [
+        {
+          "texto": "Para",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "ese",
+          "inicio": 0.14,
+          "fin": 0.32
+        },
+        {
+          "texto": "tercer",
+          "inicio": 0.377,
+          "fin": 0.72
+        },
+        {
+          "texto": "caso",
+          "inicio": 0.8,
+          "fin": 1.12
+        },
+        {
+          "texto": "existe",
+          "inicio": 1.223,
+          "fin": 1.84
+        },
+        {
+          "texto": "unir",
+          "inicio": 1.893,
+          "fin": 2.08
+        },
+        {
+          "texto": "cadenas.",
+          "inicio": 2.16,
+          "fin": 2.88
+        },
+        {
+          "texto": "Primero",
+          "inicio": 2.96,
+          "fin": 3.44
+        },
+        {
+          "texto": "le",
+          "inicio": 3.467,
+          "fin": 3.52
+        },
+        {
+          "texto": "das",
+          "inicio": 3.58,
+          "fin": 3.76
+        },
+        {
+          "texto": "el",
+          "inicio": 3.787,
+          "fin": 3.84
+        },
+        {
+          "texto": "separador,",
+          "inicio": 3.893,
+          "fin": 4.64
+        },
+        {
+          "texto": "por",
+          "inicio": 4.66,
+          "fin": 4.72
+        },
+        {
+          "texto": "ejemplo",
+          "inicio": 4.79,
+          "fin": 5.28
+        },
+        {
+          "texto": "coma",
+          "inicio": 5.392,
+          "fin": 5.84
+        },
+        {
+          "texto": "y",
+          "inicio": 5.88,
+          "fin": 5.92
+        },
+        {
+          "texto": "espacio.",
+          "inicio": 5.99,
+          "fin": 6.88
+        },
+        {
+          "texto": "Luego,",
+          "inicio": 7.08,
+          "fin": 7.68
+        },
+        {
+          "texto": "verdadero,",
+          "inicio": 7.76,
+          "fin": 8.56
+        },
+        {
+          "texto": "para",
+          "inicio": 8.624,
+          "fin": 8.88
+        },
+        {
+          "texto": "que",
+          "inicio": 8.9,
+          "fin": 8.96
+        },
+        {
+          "texto": "ignore",
+          "inicio": 9.017,
+          "fin": 9.36
+        },
+        {
+          "texto": "las",
+          "inicio": 9.38,
+          "fin": 9.44
+        },
+        {
+          "texto": "celdas",
+          "inicio": 9.48,
+          "fin": 9.76
+        },
+        {
+          "texto": "vacías.",
+          "inicio": 9.82,
+          "fin": 10.48
+        },
+        {
+          "texto": "Y",
+          "inicio": 10.68,
+          "fin": 10.88
+        },
+        {
+          "texto": "al",
+          "inicio": 10.933,
+          "fin": 11.04
+        },
+        {
+          "texto": "final,",
+          "inicio": 11.107,
+          "fin": 11.52
+        },
+        {
+          "texto": "el",
+          "inicio": 11.627,
+          "fin": 11.84
+        },
+        {
+          "texto": "rango.",
+          "inicio": 11.92,
+          "fin": 12.48
+        },
+        {
+          "texto": "Resultado:",
+          "inicio": 12.606,
+          "fin": 13.68
+        },
+        {
+          "texto": "Ana,",
+          "inicio": 13.8,
+          "fin": 14.24
+        },
+        {
+          "texto": "Luis,",
+          "inicio": 14.288,
+          "fin": 14.56
+        },
+        {
+          "texto": "Marta,",
+          "inicio": 14.64,
+          "fin": 15.12
+        },
+        {
+          "texto": "separados",
+          "inicio": 15.173,
+          "fin": 15.76
+        },
+        {
+          "texto": "como",
+          "inicio": 15.808,
+          "fin": 16.0
+        },
+        {
+          "texto": "debe",
+          "inicio": 16.048,
+          "fin": 16.24
+        },
+        {
+          "texto": "ser.",
+          "inicio": 16.32,
+          "fin": 16.64
+        },
+        {
+          "texto": "Es",
+          "inicio": 16.907,
+          "fin": 17.44
+        },
+        {
+          "texto": "perfecta",
+          "inicio": 17.5,
+          "fin": 18.04
+        },
+        {
+          "texto": "para",
+          "inicio": 18.064,
+          "fin": 18.16
+        },
+        {
+          "texto": "armar",
+          "inicio": 18.187,
+          "fin": 18.48
+        },
+        {
+          "texto": "listas",
+          "inicio": 18.528,
+          "fin": 18.8
+        },
+        {
+          "texto": "de",
+          "inicio": 18.827,
+          "fin": 18.88
+        },
+        {
+          "texto": "correos",
+          "inicio": 18.947,
+          "fin": 19.44
+        },
+        {
+          "texto": "o",
+          "inicio": 19.6,
+          "fin": 19.76
+        },
+        {
+          "texto": "de",
+          "inicio": 19.813,
+          "fin": 19.92
+        },
+        {
+          "texto": "nombres",
+          "inicio": 19.99,
+          "fin": 20.48
+        },
+        {
+          "texto": "en",
+          "inicio": 20.56,
+          "fin": 20.72
+        },
+        {
+          "texto": "una",
+          "inicio": 20.76,
+          "fin": 20.88
+        },
+        {
+          "texto": "sola",
+          "inicio": 20.944,
+          "fin": 21.2
+        },
+        {
+          "texto": "celda.",
+          "inicio": 21.24,
+          "fin": 21.6
+        }
+      ]
+    },
+    {
+      "num": "16",
+      "titulo": "Tu reto",
+      "audio": "escena-16.mp3",
+      "inicio": 435.766,
+      "duracion": 20.72,
+      "palabras": [
+        {
+          "texto": "Tu",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "reto",
+          "inicio": 0.133,
+          "fin": 0.4
+        },
+        {
+          "texto": "final",
+          "inicio": 0.48,
+          "fin": 0.88
+        },
+        {
+          "texto": "de",
+          "inicio": 0.96,
+          "fin": 1.12
+        },
+        {
+          "texto": "la",
+          "inicio": 1.173,
+          "fin": 1.28
+        },
+        {
+          "texto": "serie.",
+          "inicio": 1.347,
+          "fin": 1.76
+        },
+        {
+          "texto": "Tienes",
+          "inicio": 2.32,
+          "fin": 3.28
+        },
+        {
+          "texto": "un",
+          "inicio": 3.36,
+          "fin": 3.52
+        },
+        {
+          "texto": "código,",
+          "inicio": 3.6,
+          "fin": 4.48
+        },
+        {
+          "texto": "un",
+          "inicio": 4.507,
+          "fin": 4.56
+        },
+        {
+          "texto": "producto",
+          "inicio": 4.64,
+          "fin": 5.28
+        },
+        {
+          "texto": "y",
+          "inicio": 5.44,
+          "fin": 5.6
+        },
+        {
+          "texto": "un",
+          "inicio": 5.627,
+          "fin": 5.68
+        },
+        {
+          "texto": "precio.",
+          "inicio": 5.76,
+          "fin": 6.32
+        },
+        {
+          "texto": "Arma",
+          "inicio": 6.667,
+          "fin": 7.44
+        },
+        {
+          "texto": "con",
+          "inicio": 7.5,
+          "fin": 7.68
+        },
+        {
+          "texto": "una",
+          "inicio": 7.72,
+          "fin": 7.84
+        },
+        {
+          "texto": "fórmula",
+          "inicio": 7.92,
+          "fin": 8.24
+        },
+        {
+          "texto": "esta",
+          "inicio": 8.288,
+          "fin": 8.48
+        },
+        {
+          "texto": "etiqueta:",
+          "inicio": 8.52,
+          "fin": 9.28
+        },
+        {
+          "texto": "el",
+          "inicio": 9.307,
+          "fin": 9.36
+        },
+        {
+          "texto": "código,",
+          "inicio": 9.429,
+          "fin": 10.08
+        },
+        {
+          "texto": "una",
+          "inicio": 10.12,
+          "fin": 10.24
+        },
+        {
+          "texto": "barra",
+          "inicio": 10.3,
+          "fin": 10.56
+        },
+        {
+          "texto": "vertical,",
+          "inicio": 10.622,
+          "fin": 11.28
+        },
+        {
+          "texto": "el",
+          "inicio": 11.467,
+          "fin": 11.84
+        },
+        {
+          "texto": "producto,",
+          "inicio": 11.911,
+          "fin": 12.56
+        },
+        {
+          "texto": "otra",
+          "inicio": 12.64,
+          "fin": 12.96
+        },
+        {
+          "texto": "barra",
+          "inicio": 13.0,
+          "fin": 13.2
+        },
+        {
+          "texto": "vertical,",
+          "inicio": 13.262,
+          "fin": 14.0
+        },
+        {
+          "texto": "y",
+          "inicio": 14.2,
+          "fin": 14.4
+        },
+        {
+          "texto": "el",
+          "inicio": 14.427,
+          "fin": 14.48
+        },
+        {
+          "texto": "precio",
+          "inicio": 14.56,
+          "fin": 15.04
+        },
+        {
+          "texto": "con",
+          "inicio": 15.1,
+          "fin": 15.28
+        },
+        {
+          "texto": "signo",
+          "inicio": 15.344,
+          "fin": 15.68
+        },
+        {
+          "texto": "de",
+          "inicio": 15.707,
+          "fin": 15.76
+        },
+        {
+          "texto": "dólar",
+          "inicio": 15.84,
+          "fin": 16.16
+        },
+        {
+          "texto": "y",
+          "inicio": 16.28,
+          "fin": 16.4
+        },
+        {
+          "texto": "separador",
+          "inicio": 16.467,
+          "fin": 16.96
+        },
+        {
+          "texto": "de",
+          "inicio": 17.013,
+          "fin": 17.12
+        },
+        {
+          "texto": "miles.",
+          "inicio": 17.2,
+          "fin": 17.76
+        },
+        {
+          "texto": "Déjame",
+          "inicio": 18.027,
+          "fin": 18.72
+        },
+        {
+          "texto": "tu",
+          "inicio": 18.773,
+          "fin": 18.88
+        },
+        {
+          "texto": "fórmula",
+          "inicio": 18.96,
+          "fin": 19.44
+        },
+        {
+          "texto": "en",
+          "inicio": 19.52,
+          "fin": 19.68
+        },
+        {
+          "texto": "los",
+          "inicio": 19.7,
+          "fin": 19.76
+        },
+        {
+          "texto": "comentarios.",
+          "inicio": 19.827,
+          "fin": 20.72
+        }
+      ]
+    },
+    {
+      "num": "17",
+      "titulo": "Resumen de la serie",
+      "audio": "escena-17.mp3",
+      "inicio": 456.886,
+      "duracion": 34.96,
+      "palabras": [
+        {
+          "texto": "Repasemos.",
+          "inicio": 0.0,
+          "fin": 1.44
+        },
+        {
+          "texto": "concat",
+          "inicio": 1.543,
+          "fin": 2.16
+        },
+        {
+          "texto": "une",
+          "inicio": 2.26,
+          "fin": 2.56
+        },
+        {
+          "texto": "piezas,",
+          "inicio": 2.64,
+          "fin": 3.36
+        },
+        {
+          "texto": "y",
+          "inicio": 3.92,
+          "fin": 4.48
+        },
+        {
+          "texto": "los",
+          "inicio": 4.52,
+          "fin": 4.64
+        },
+        {
+          "texto": "espacios",
+          "inicio": 4.7,
+          "fin": 5.36
+        },
+        {
+          "texto": "son",
+          "inicio": 5.48,
+          "fin": 5.84
+        },
+        {
+          "texto": "piezas.",
+          "inicio": 5.92,
+          "fin": 6.56
+        },
+        {
+          "texto": "El",
+          "inicio": 6.933,
+          "fin": 7.68
+        },
+        {
+          "texto": "ampersand",
+          "inicio": 7.74,
+          "fin": 8.4
+        },
+        {
+          "texto": "es",
+          "inicio": 8.453,
+          "fin": 8.56
+        },
+        {
+          "texto": "su",
+          "inicio": 8.613,
+          "fin": 8.72
+        },
+        {
+          "texto": "atajo,",
+          "inicio": 8.773,
+          "fin": 10.24
+        },
+        {
+          "texto": "texto",
+          "inicio": 10.333,
+          "fin": 10.8
+        },
+        {
+          "texto": "le",
+          "inicio": 10.907,
+          "fin": 11.12
+        },
+        {
+          "texto": "da",
+          "inicio": 11.147,
+          "fin": 11.2
+        },
+        {
+          "texto": "formato",
+          "inicio": 11.26,
+          "fin": 11.68
+        },
+        {
+          "texto": "a",
+          "inicio": 11.72,
+          "fin": 11.76
+        },
+        {
+          "texto": "los",
+          "inicio": 11.78,
+          "fin": 11.84
+        },
+        {
+          "texto": "números,",
+          "inicio": 11.92,
+          "fin": 12.56
+        },
+        {
+          "texto": "y",
+          "inicio": 13.0,
+          "fin": 13.44
+        },
+        {
+          "texto": "unir",
+          "inicio": 13.493,
+          "fin": 13.68
+        },
+        {
+          "texto": "cadenas",
+          "inicio": 13.76,
+          "fin": 14.4
+        },
+        {
+          "texto": "separa",
+          "inicio": 14.507,
+          "fin": 15.16
+        },
+        {
+          "texto": "con",
+          "inicio": 15.19,
+          "fin": 15.28
+        },
+        {
+          "texto": "comas.",
+          "inicio": 15.36,
+          "fin": 16.0
+        },
+        {
+          "texto": "Y",
+          "inicio": 16.6,
+          "fin": 17.2
+        },
+        {
+          "texto": "con",
+          "inicio": 17.26,
+          "fin": 17.44
+        },
+        {
+          "texto": "esto",
+          "inicio": 17.504,
+          "fin": 17.76
+        },
+        {
+          "texto": "completas",
+          "inicio": 17.83,
+          "fin": 18.4
+        },
+        {
+          "texto": "las",
+          "inicio": 18.44,
+          "fin": 18.56
+        },
+        {
+          "texto": "diez",
+          "inicio": 18.62,
+          "fin": 19.04
+        },
+        {
+          "texto": "funciones",
+          "inicio": 19.064,
+          "fin": 19.28
+        },
+        {
+          "texto": "esenciales",
+          "inicio": 19.333,
+          "fin": 19.92
+        },
+        {
+          "texto": "de",
+          "inicio": 19.947,
+          "fin": 20.0
+        },
+        {
+          "texto": "Excel:",
+          "inicio": 20.067,
+          "fin": 21.2
+        },
+        {
+          "texto": "suma,",
+          "inicio": 21.28,
+          "fin": 21.76
+        },
+        {
+          "texto": "promedio,",
+          "inicio": 21.824,
+          "fin": 22.56
+        },
+        {
+          "texto": "contar,",
+          "inicio": 22.64,
+          "fin": 23.28
+        },
+        {
+          "texto": "contara,",
+          "inicio": 23.328,
+          "fin": 24.0
+        },
+        {
+          "texto": "si,",
+          "inicio": 24.133,
+          "fin": 24.48
+        },
+        {
+          "texto": "contar",
+          "inicio": 24.549,
+          "fin": 24.96
+        },
+        {
+          "texto": "si,",
+          "inicio": 25.04,
+          "fin": 25.36
+        },
+        {
+          "texto": "sumar",
+          "inicio": 25.5,
+          "fin": 26.08
+        },
+        {
+          "texto": "si,",
+          "inicio": 26.187,
+          "fin": 26.72
+        },
+        {
+          "texto": "buscar",
+          "inicio": 26.777,
+          "fin": 27.12
+        },
+        {
+          "texto": "equis,",
+          "inicio": 27.18,
+          "fin": 27.6
+        },
+        {
+          "texto": "si",
+          "inicio": 27.733,
+          "fin": 28.0
+        },
+        {
+          "texto": "error",
+          "inicio": 28.093,
+          "fin": 28.56
+        },
+        {
+          "texto": "y",
+          "inicio": 28.64,
+          "fin": 28.72
+        },
+        {
+          "texto": "concat.",
+          "inicio": 28.823,
+          "fin": 29.6
+        },
+        {
+          "texto": "Con",
+          "inicio": 29.82,
+          "fin": 30.48
+        },
+        {
+          "texto": "ellas",
+          "inicio": 30.547,
+          "fin": 30.88
+        },
+        {
+          "texto": "ya",
+          "inicio": 31.013,
+          "fin": 31.28
+        },
+        {
+          "texto": "resuelves",
+          "inicio": 31.34,
+          "fin": 31.76
+        },
+        {
+          "texto": "la",
+          "inicio": 31.813,
+          "fin": 31.92
+        },
+        {
+          "texto": "mayor",
+          "inicio": 31.973,
+          "fin": 32.24
+        },
+        {
+          "texto": "parte",
+          "inicio": 32.307,
+          "fin": 32.64
+        },
+        {
+          "texto": "del",
+          "inicio": 32.66,
+          "fin": 32.72
+        },
+        {
+          "texto": "trabajo",
+          "inicio": 32.78,
+          "fin": 33.2
+        },
+        {
+          "texto": "diario",
+          "inicio": 33.253,
+          "fin": 33.68
+        },
+        {
+          "texto": "en",
+          "inicio": 33.787,
+          "fin": 34.0
+        },
+        {
+          "texto": "cualquier",
+          "inicio": 34.04,
+          "fin": 34.4
+        },
+        {
+          "texto": "oficina.",
+          "inicio": 34.453,
+          "fin": 34.96
+        }
+      ]
+    },
+    {
+      "num": "18",
+      "titulo": "Más en el canal y en la tienda",
+      "audio": "escena-18.mp3",
+      "inicio": 492.246,
+      "duracion": 13.84,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "el",
+          "inicio": 0.107,
+          "fin": 0.16
+        },
+        {
+          "texto": "canal",
+          "inicio": 0.227,
+          "fin": 0.56
+        },
+        {
+          "texto": "encontrarás",
+          "inicio": 0.616,
+          "fin": 1.28
+        },
+        {
+          "texto": "videos",
+          "inicio": 1.337,
+          "fin": 1.68
+        },
+        {
+          "texto": "que",
+          "inicio": 1.7,
+          "fin": 1.76
+        },
+        {
+          "texto": "explican",
+          "inicio": 1.817,
+          "fin": 2.24
+        },
+        {
+          "texto": "estos",
+          "inicio": 2.293,
+          "fin": 2.56
+        },
+        {
+          "texto": "temas",
+          "inicio": 2.613,
+          "fin": 2.88
+        },
+        {
+          "texto": "con",
+          "inicio": 2.92,
+          "fin": 3.04
+        },
+        {
+          "texto": "mayor",
+          "inicio": 3.093,
+          "fin": 3.36
+        },
+        {
+          "texto": "profundidad,",
+          "inicio": 3.41,
+          "fin": 4.64
+        },
+        {
+          "texto": "con",
+          "inicio": 4.68,
+          "fin": 4.8
+        },
+        {
+          "texto": "pantallas",
+          "inicio": 4.848,
+          "fin": 5.28
+        },
+        {
+          "texto": "reales",
+          "inicio": 5.36,
+          "fin": 5.76
+        },
+        {
+          "texto": "de",
+          "inicio": 5.787,
+          "fin": 5.84
+        },
+        {
+          "texto": "Excel.",
+          "inicio": 5.907,
+          "fin": 6.32
+        },
+        {
+          "texto": "Y",
+          "inicio": 6.64,
+          "fin": 6.96
+        },
+        {
+          "texto": "pásate",
+          "inicio": 7.02,
+          "fin": 7.36
+        },
+        {
+          "texto": "por",
+          "inicio": 7.4,
+          "fin": 7.52
+        },
+        {
+          "texto": "la",
+          "inicio": 7.547,
+          "fin": 7.6
+        },
+        {
+          "texto": "tienda,",
+          "inicio": 7.653,
+          "fin": 8.32
+        },
+        {
+          "texto": "en",
+          "inicio": 8.373,
+          "fin": 8.48
+        },
+        {
+          "texto": "edwinortiz",
+          "inicio": 8.507,
+          "fin": 9.04
+        },
+        {
+          "texto": "punto",
+          "inicio": 9.08,
+          "fin": 9.28
+        },
+        {
+          "texto": "net",
+          "inicio": 9.36,
+          "fin": 9.6
+        },
+        {
+          "texto": "barra",
+          "inicio": 9.64,
+          "fin": 9.84
+        },
+        {
+          "texto": "tienda,",
+          "inicio": 9.893,
+          "fin": 10.4
+        },
+        {
+          "texto": "donde",
+          "inicio": 10.493,
+          "fin": 10.96
+        },
+        {
+          "texto": "encontrarás",
+          "inicio": 11.0,
+          "fin": 11.6
+        },
+        {
+          "texto": "muchas",
+          "inicio": 11.669,
+          "fin": 12.08
+        },
+        {
+          "texto": "soluciones",
+          "inicio": 12.12,
+          "fin": 12.72
+        },
+        {
+          "texto": "hechas",
+          "inicio": 12.827,
+          "fin": 13.2
+        },
+        {
+          "texto": "en",
+          "inicio": 13.253,
+          "fin": 13.36
+        },
+        {
+          "texto": "Excel.",
+          "inicio": 13.427,
+          "fin": 13.84
+        }
+      ]
+    },
+    {
+      "num": "19",
+      "titulo": "Cierre",
+      "audio": "escena-19.mp3",
+      "inicio": 506.486,
+      "duracion": 19.68,
+      "palabras": [
+        {
+          "texto": "Si",
+          "inicio": 0.0,
+          "fin": 0.08
+        },
+        {
+          "texto": "te",
+          "inicio": 0.133,
+          "fin": 0.24
+        },
+        {
+          "texto": "perdiste",
+          "inicio": 0.28,
+          "fin": 0.76
+        },
+        {
+          "texto": "alguna,",
+          "inicio": 0.789,
+          "fin": 1.36
+        },
+        {
+          "texto": "la",
+          "inicio": 1.413,
+          "fin": 1.52
+        },
+        {
+          "texto": "serie",
+          "inicio": 1.56,
+          "fin": 1.76
+        },
+        {
+          "texto": "completa",
+          "inicio": 1.813,
+          "fin": 2.24
+        },
+        {
+          "texto": "está",
+          "inicio": 2.336,
+          "fin": 2.72
+        },
+        {
+          "texto": "en",
+          "inicio": 2.747,
+          "fin": 2.8
+        },
+        {
+          "texto": "la",
+          "inicio": 2.827,
+          "fin": 2.88
+        },
+        {
+          "texto": "lista",
+          "inicio": 2.92,
+          "fin": 3.12
+        },
+        {
+          "texto": "de",
+          "inicio": 3.147,
+          "fin": 3.2
+        },
+        {
+          "texto": "reproducción",
+          "inicio": 3.25,
+          "fin": 3.92
+        },
+        {
+          "texto": "Funciones",
+          "inicio": 4.016,
+          "fin": 4.64
+        },
+        {
+          "texto": "esenciales",
+          "inicio": 4.693,
+          "fin": 5.12
+        },
+        {
+          "texto": "de",
+          "inicio": 5.147,
+          "fin": 5.2
+        },
+        {
+          "texto": "Excel.",
+          "inicio": 5.267,
+          "fin": 5.68
+        },
+        {
+          "texto": "Suscríbete",
+          "inicio": 6.18,
+          "fin": 8.16
+        },
+        {
+          "texto": "y",
+          "inicio": 8.36,
+          "fin": 8.56
+        },
+        {
+          "texto": "activa",
+          "inicio": 8.613,
+          "fin": 8.96
+        },
+        {
+          "texto": "la",
+          "inicio": 8.987,
+          "fin": 9.04
+        },
+        {
+          "texto": "campanita,",
+          "inicio": 9.08,
+          "fin": 9.84
+        },
+        {
+          "texto": "que",
+          "inicio": 9.86,
+          "fin": 9.92
+        },
+        {
+          "texto": "vienen",
+          "inicio": 9.973,
+          "fin": 10.24
+        },
+        {
+          "texto": "muchos",
+          "inicio": 10.297,
+          "fin": 10.64
+        },
+        {
+          "texto": "más",
+          "inicio": 10.68,
+          "fin": 10.8
+        },
+        {
+          "texto": "trucos.",
+          "inicio": 10.853,
+          "fin": 11.44
+        },
+        {
+          "texto": "Y",
+          "inicio": 11.72,
+          "fin": 12.0
+        },
+        {
+          "texto": "recuerda:",
+          "inicio": 12.06,
+          "fin": 12.64
+        },
+        {
+          "texto": "si",
+          "inicio": 12.827,
+          "fin": 13.2
+        },
+        {
+          "texto": "no",
+          "inicio": 13.253,
+          "fin": 13.36
+        },
+        {
+          "texto": "lo",
+          "inicio": 13.387,
+          "fin": 13.44
+        },
+        {
+          "texto": "aprendes",
+          "inicio": 13.486,
+          "fin": 13.84
+        },
+        {
+          "texto": "ahora,",
+          "inicio": 13.907,
+          "fin": 14.32
+        },
+        {
+          "texto": "te",
+          "inicio": 14.453,
+          "fin": 14.72
+        },
+        {
+          "texto": "extingues.",
+          "inicio": 14.78,
+          "fin": 16.0
+        },
+        {
+          "texto": "El",
+          "inicio": 16.187,
+          "fin": 16.56
+        },
+        {
+          "texto": "poder",
+          "inicio": 16.627,
+          "fin": 16.96
+        },
+        {
+          "texto": "de",
+          "inicio": 17.013,
+          "fin": 17.12
+        },
+        {
+          "texto": "la",
+          "inicio": 17.147,
+          "fin": 17.2
+        },
+        {
+          "texto": "tecnología",
+          "inicio": 17.248,
+          "fin": 18.0
+        },
+        {
+          "texto": "te",
+          "inicio": 18.107,
+          "fin": 18.32
+        },
+        {
+          "texto": "va",
+          "inicio": 18.347,
+          "fin": 18.4
+        },
+        {
+          "texto": "a",
+          "inicio": 18.44,
+          "fin": 18.48
+        },
+        {
+          "texto": "cambiar",
+          "inicio": 18.52,
+          "fin": 18.8
+        },
+        {
+          "texto": "el",
+          "inicio": 18.827,
+          "fin": 18.88
+        },
+        {
+          "texto": "mundo.",
+          "inicio": 18.947,
+          "fin": 19.68
+        }
+      ]
+    }
+  ]
+}

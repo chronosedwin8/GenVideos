@@ -1,0 +1,6 @@
+Pruebas del 30 nov 2026 en Excel para Microsoft 365 en español (COM).
+Abrir un CSV de 1,100,000 ventas (+ encabezado): Excel cargó hasta la fila 1,048,576 → quedaron por fuera 51,425 filas · 187.9 s
+Límite de filas de una hoja: 1,048,576
+Guardar 70.000 ventas como .xls (Excel 97-2003) y volver a abrir: llegan hasta la fila 65,536 (65,535 ventas) · límite del formato: 65,536 filas → se perdieron 4,465 ventas
+SQLite: cargó 1,100,000 ventas en 6.2 s · consulta por zona en 1.09 s → [('Centro', 366666, 168848739), ('Norte', 366667, 168116191), ('Sur', 366667, 168482570)]
+SQLite con clave primaria: insertar otra vez la venta V-0000001 → rechazó el duplicado (UNIQUE constraint failed: ventas.venta)

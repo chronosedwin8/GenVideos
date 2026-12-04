@@ -1,0 +1,79 @@
+1
+00:00:00,149 --> 00:00:02,080
+Le pedí a ChatGPT que limpiara mis
+
+2
+00:00:02,173 --> 00:00:02,720
+datos.
+
+3
+00:00:02,907 --> 00:00:05,760
+El total dio perfecto… y aun
+
+4
+00:00:05,860 --> 00:00:07,760
+así el informe estaba mal.
+
+5
+00:00:08,160 --> 00:00:10,960
+Su código de Power Query prometía
+
+6
+00:00:11,040 --> 00:00:11,520
+esto:
+
+7
+00:00:11,770 --> 00:00:14,410
+Seis abr dos mil veintiséis se convierte
+
+8
+00:00:14,517 --> 00:00:15,770
+en seis de abril.
+
+9
+00:00:16,020 --> 00:00:16,740
+No pasó.
+
+10
+00:00:16,900 --> 00:00:19,700
+Cuando una fecha no se podía convertir,
+
+11
+00:00:19,753 --> 00:00:22,260
+el código la dejaba vacía, sin avisar.
+
+12
+00:00:22,633 --> 00:00:25,380
+El total cuadraba, pero esa venta
+
+13
+00:00:25,480 --> 00:00:27,620
+desaparecía del informe por mes.
+
+14
+00:00:27,993 --> 00:00:29,380
+La solución:
+
+15
+00:00:29,780 --> 00:00:31,940
+pídele siempre una columna que avise lo
+
+16
+00:00:31,980 --> 00:00:34,340
+que no se pudo convertir, y revisa
+
+17
+00:00:34,360 --> 00:00:36,340
+una fila contra el archivo original.
+
+18
+00:00:36,740 --> 00:00:38,980
+El experimento completo, con los tres caminos,
+
+19
+00:00:39,012 --> 00:00:39,780
+está en el canal.
+
+20
+00:00:39,980 --> 00:00:42,900
+¡Sígueme para más de Excel sin filtros!

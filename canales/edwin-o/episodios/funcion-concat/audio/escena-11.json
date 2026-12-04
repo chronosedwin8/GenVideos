@@ -1,0 +1,565 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: fechas dentro de frases",
+  "texto": "Sexto ejemplo, con fechas. Si uno el texto entrega con una celda que tiene una fecha, Excel me muestra un número de cinco cifras. Es el número de serie de la fecha. La solución, otra vez, es texto: texto de la celda, y entre comillas el formato: d d, barra, m m, barra, y cuatro letras para el año. Ahora la frase dice: entrega, uno de febrero de dos mil veintisiete. Ojo con la letra del año: depende de la configuración regional. En mi Excel es la y griega. En otros es la a, de año. Si te sale el día de la semana en lugar del año, cambia esa letra.",
+  "texto_tts": "Sexto ejemplo, con fechas. Si uno el texto entrega con una celda que tiene una fecha, Excel me muestra un número de cinco cifras. Es el número de serie de la fecha. La solución, otra vez, es texto: texto de la celda, y entre comillas el formato: d d, barra, m m, barra, y cuatro letras para el año. Ahora la frase dice: entrega, uno de febrero de dos mil veintisiete. Ojo con la letra del año: depende de la configuración regional. En mi Excel es la y griega. En otros es la a, de año. Si te sale el día de la semana en lugar del año, cambia esa letra.",
+  "modelo": "eleven_v3",
+  "duracion": 49.44,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.59,
+      "fin": 1.2
+    },
+    {
+      "texto": "con",
+      "inicio": 1.24,
+      "fin": 1.36
+    },
+    {
+      "texto": "fechas.",
+      "inicio": 1.467,
+      "fin": 2.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.373,
+      "fin": 2.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "el",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "texto",
+      "inicio": 3.333,
+      "fin": 3.6
+    },
+    {
+      "texto": "entrega",
+      "inicio": 3.68,
+      "fin": 4.24
+    },
+    {
+      "texto": "con",
+      "inicio": 4.32,
+      "fin": 4.56
+    },
+    {
+      "texto": "una",
+      "inicio": 4.62,
+      "fin": 4.8
+    },
+    {
+      "texto": "celda",
+      "inicio": 4.88,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.52,
+      "fin": 5.76
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.8,
+      "fin": 6.0
+    },
+    {
+      "texto": "una",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "fecha,",
+      "inicio": 6.24,
+      "fin": 7.2
+    },
+    {
+      "texto": "Excel",
+      "inicio": 7.267,
+      "fin": 7.6
+    },
+    {
+      "texto": "me",
+      "inicio": 7.653,
+      "fin": 7.76
+    },
+    {
+      "texto": "muestra",
+      "inicio": 7.8,
+      "fin": 8.08
+    },
+    {
+      "texto": "un",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "número",
+      "inicio": 8.206,
+      "fin": 8.48
+    },
+    {
+      "texto": "de",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 8.693,
+      "fin": 8.96
+    },
+    {
+      "texto": "cifras.",
+      "inicio": 9.06,
+      "fin": 9.76
+    },
+    {
+      "texto": "Es",
+      "inicio": 10.027,
+      "fin": 10.56
+    },
+    {
+      "texto": "el",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "número",
+      "inicio": 10.686,
+      "fin": 10.96
+    },
+    {
+      "texto": "de",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "serie",
+      "inicio": 11.107,
+      "fin": 11.44
+    },
+    {
+      "texto": "de",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "la",
+      "inicio": 11.547,
+      "fin": 11.6
+    },
+    {
+      "texto": "fecha.",
+      "inicio": 11.667,
+      "fin": 12.08
+    },
+    {
+      "texto": "La",
+      "inicio": 12.48,
+      "fin": 13.28
+    },
+    {
+      "texto": "solución,",
+      "inicio": 13.34,
+      "fin": 14.0
+    },
+    {
+      "texto": "otra",
+      "inicio": 14.064,
+      "fin": 14.32
+    },
+    {
+      "texto": "vez,",
+      "inicio": 14.38,
+      "fin": 14.72
+    },
+    {
+      "texto": "es",
+      "inicio": 14.8,
+      "fin": 14.96
+    },
+    {
+      "texto": "texto:",
+      "inicio": 15.08,
+      "fin": 15.84
+    },
+    {
+      "texto": "texto",
+      "inicio": 15.987,
+      "fin": 16.72
+    },
+    {
+      "texto": "de",
+      "inicio": 16.773,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "celda,",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "texto": "y",
+      "inicio": 17.8,
+      "fin": 18.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 18.133,
+      "fin": 18.4
+    },
+    {
+      "texto": "comillas",
+      "inicio": 18.46,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.933,
+      "fin": 19.04
+    },
+    {
+      "texto": "formato:",
+      "inicio": 19.12,
+      "fin": 20.08
+    },
+    {
+      "texto": "d",
+      "inicio": 20.28,
+      "fin": 20.48
+    },
+    {
+      "texto": "d,",
+      "inicio": 20.64,
+      "fin": 21.16
+    },
+    {
+      "texto": "barra,",
+      "inicio": 21.25,
+      "fin": 21.76
+    },
+    {
+      "texto": "m",
+      "inicio": 22.0,
+      "fin": 22.24
+    },
+    {
+      "texto": "m,",
+      "inicio": 22.44,
+      "fin": 22.8
+    },
+    {
+      "texto": "barra,",
+      "inicio": 22.94,
+      "fin": 23.52
+    },
+    {
+      "texto": "y",
+      "inicio": 23.88,
+      "fin": 24.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 24.286,
+      "fin": 24.56
+    },
+    {
+      "texto": "letras",
+      "inicio": 24.617,
+      "fin": 24.96
+    },
+    {
+      "texto": "para",
+      "inicio": 24.992,
+      "fin": 25.12
+    },
+    {
+      "texto": "el",
+      "inicio": 25.173,
+      "fin": 25.28
+    },
+    {
+      "texto": "año.",
+      "inicio": 25.36,
+      "fin": 26.32
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 26.56,
+      "fin": 27.2
+    },
+    {
+      "texto": "la",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "frase",
+      "inicio": 27.333,
+      "fin": 27.6
+    },
+    {
+      "texto": "dice:",
+      "inicio": 27.68,
+      "fin": 28.16
+    },
+    {
+      "texto": "entrega,",
+      "inicio": 28.3,
+      "fin": 29.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 29.64,
+      "fin": 30.24
+    },
+    {
+      "texto": "de",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "febrero",
+      "inicio": 30.4,
+      "fin": 30.88
+    },
+    {
+      "texto": "de",
+      "inicio": 31.013,
+      "fin": 31.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "veintisiete.",
+      "inicio": 31.653,
+      "fin": 32.56
+    },
+    {
+      "texto": "Ojo",
+      "inicio": 33.32,
+      "fin": 34.16
+    },
+    {
+      "texto": "con",
+      "inicio": 34.2,
+      "fin": 34.32
+    },
+    {
+      "texto": "la",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "letra",
+      "inicio": 34.533,
+      "fin": 34.8
+    },
+    {
+      "texto": "del",
+      "inicio": 34.84,
+      "fin": 34.96
+    },
+    {
+      "texto": "año:",
+      "inicio": 35.04,
+      "fin": 35.36
+    },
+    {
+      "texto": "depende",
+      "inicio": 35.52,
+      "fin": 36.56
+    },
+    {
+      "texto": "de",
+      "inicio": 36.587,
+      "fin": 36.64
+    },
+    {
+      "texto": "la",
+      "inicio": 36.667,
+      "fin": 36.72
+    },
+    {
+      "texto": "configuración",
+      "inicio": 36.773,
+      "fin": 37.52
+    },
+    {
+      "texto": "regional.",
+      "inicio": 37.591,
+      "fin": 38.68
+    },
+    {
+      "texto": "En",
+      "inicio": 38.853,
+      "fin": 39.2
+    },
+    {
+      "texto": "mi",
+      "inicio": 39.253,
+      "fin": 39.36
+    },
+    {
+      "texto": "Excel",
+      "inicio": 39.453,
+      "fin": 39.92
+    },
+    {
+      "texto": "es",
+      "inicio": 40.027,
+      "fin": 40.24
+    },
+    {
+      "texto": "la",
+      "inicio": 40.293,
+      "fin": 40.4
+    },
+    {
+      "texto": "y",
+      "inicio": 40.44,
+      "fin": 40.48
+    },
+    {
+      "texto": "griega.",
+      "inicio": 40.54,
+      "fin": 41.04
+    },
+    {
+      "texto": "En",
+      "inicio": 41.387,
+      "fin": 42.08
+    },
+    {
+      "texto": "otros",
+      "inicio": 42.16,
+      "fin": 42.56
+    },
+    {
+      "texto": "es",
+      "inicio": 42.667,
+      "fin": 42.88
+    },
+    {
+      "texto": "la",
+      "inicio": 42.933,
+      "fin": 43.04
+    },
+    {
+      "texto": "a,",
+      "inicio": 43.2,
+      "fin": 43.52
+    },
+    {
+      "texto": "de",
+      "inicio": 43.627,
+      "fin": 43.84
+    },
+    {
+      "texto": "año.",
+      "inicio": 43.94,
+      "fin": 44.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 44.987,
+      "fin": 45.36
+    },
+    {
+      "texto": "te",
+      "inicio": 45.413,
+      "fin": 45.52
+    },
+    {
+      "texto": "sale",
+      "inicio": 45.568,
+      "fin": 45.76
+    },
+    {
+      "texto": "el",
+      "inicio": 45.787,
+      "fin": 45.84
+    },
+    {
+      "texto": "día",
+      "inicio": 45.92,
+      "fin": 46.16
+    },
+    {
+      "texto": "de",
+      "inicio": 46.187,
+      "fin": 46.24
+    },
+    {
+      "texto": "la",
+      "inicio": 46.267,
+      "fin": 46.32
+    },
+    {
+      "texto": "semana",
+      "inicio": 46.4,
+      "fin": 46.88
+    },
+    {
+      "texto": "en",
+      "inicio": 46.987,
+      "fin": 47.2
+    },
+    {
+      "texto": "lugar",
+      "inicio": 47.253,
+      "fin": 47.52
+    },
+    {
+      "texto": "del",
+      "inicio": 47.56,
+      "fin": 47.68
+    },
+    {
+      "texto": "año,",
+      "inicio": 47.76,
+      "fin": 48.4
+    },
+    {
+      "texto": "cambia",
+      "inicio": 48.464,
+      "fin": 48.8
+    },
+    {
+      "texto": "esa",
+      "inicio": 48.86,
+      "fin": 49.04
+    },
+    {
+      "texto": "letra.",
+      "inicio": 49.107,
+      "fin": 49.44
+    }
+  ]
+}

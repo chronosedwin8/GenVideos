@@ -1,0 +1,975 @@
+1
+00:00:00,056 --> 00:00:01,200
+¿Cuántos aprobaron?
+
+2
+00:00:01,320 --> 00:00:03,440
+¿Cuántos sacaron más de ochenta?
+
+3
+00:00:03,720 --> 00:00:06,160
+¿Cuántas casillas están marcadas?
+
+4
+00:00:06,930 --> 00:00:09,440
+Las tres preguntas se responden con la
+
+5
+00:00:09,493 --> 00:00:12,000
+misma función, y el número se actualiza
+
+6
+00:00:12,080 --> 00:00:14,000
+solo cada vez que cambias algo.
+
+7
+00:00:14,180 --> 00:00:16,800
+Hoy vemos contar si.
+
+8
+00:00:17,272 --> 00:00:19,280
+¡Bienvenidos, amigos del canal!
+
+9
+00:00:19,400 --> 00:00:20,960
+Vamos en busca del poder
+
+10
+00:00:21,024 --> 00:00:22,560
+tecnológico.
+
+11
+00:00:22,624 --> 00:00:24,800
+Este es el sexto video de la
+
+12
+00:00:24,853 --> 00:00:27,840
+serie de funciones esenciales de Excel.
+
+13
+00:00:28,187 --> 00:00:30,800
+Ya sabes contar con contar y
+
+14
+00:00:30,880 --> 00:00:33,680
+contara, y ya sabes preguntar con la
+
+15
+00:00:33,740 --> 00:00:34,800
+función si.
+
+16
+00:00:35,040 --> 00:00:37,760
+Hoy juntamos las dos ideas en
+
+17
+00:00:37,863 --> 00:00:39,360
+contar si.
+
+18
+00:00:39,660 --> 00:00:42,160
+Quédate hasta el final, porque te voy
+
+19
+00:00:42,200 --> 00:00:44,160
+a mostrar cómo contar casillas de
+
+20
+00:00:44,200 --> 00:00:46,800
+verificación, una de las novedades
+
+21
+00:00:46,940 --> 00:00:49,040
+más útiles de Excel.
+
+22
+00:00:49,440 --> 00:00:50,640
+Un caso reciente.
+
+23
+00:00:50,860 --> 00:00:53,840
+Durante años, para poner una casilla de
+
+24
+00:00:53,880 --> 00:00:56,720
+verificación en Excel había que activar
+
+25
+00:00:56,771 --> 00:00:59,360
+herramientas de programador y dibujar
+
+26
+00:00:59,440 --> 00:01:01,200
+controles uno por uno.
+
+27
+00:01:01,573 --> 00:01:04,480
+En dos mil veinticuatro, Microsoft
+
+28
+00:01:04,544 --> 00:01:07,200
+llevó las casillas directamente a las celdas
+
+29
+00:01:07,280 --> 00:01:09,201
+en Excel trescientos sesenta y cinco:
+
+30
+00:01:09,344 --> 00:01:12,080
+seleccionas el rango, vas a
+
+31
+00:01:12,149 --> 00:01:14,240
+Insertar, y eliges Casilla.
+
+32
+00:01:14,480 --> 00:01:17,280
+Por dentro, una casilla marcada
+
+33
+00:01:17,360 --> 00:01:20,000
+vale verdadero, y una sin marcar
+
+34
+00:01:20,096 --> 00:01:21,040
+vale falso.
+
+35
+00:01:21,400 --> 00:01:23,760
+Y eso significa que se pueden contar
+
+36
+00:01:23,820 --> 00:01:24,880
+con una fórmula.
+
+37
+00:01:25,120 --> 00:01:26,160
+La de hoy.
+
+38
+00:01:26,560 --> 00:01:29,280
+La función contar si cuenta cuántas
+
+39
+00:01:29,320 --> 00:01:32,240
+celdas de un rango cumplen una condición.
+
+40
+00:01:32,613 --> 00:01:34,880
+No todas las celdas, como
+
+41
+00:01:34,944 --> 00:01:37,520
+contara, sino solo las que pasan el
+
+42
+00:01:37,600 --> 00:01:38,720
+filtro.
+
+43
+00:01:38,740 --> 00:01:40,640
+Por ejemplo, cuántas dicen
+
+44
+00:01:40,720 --> 00:01:43,442
+aprobado, cuántas notas son mayores a
+
+45
+00:01:43,521 --> 00:01:46,241
+ochenta, o cuántos productos tienen la
+
+46
+00:01:46,301 --> 00:01:47,361
+palabra café.
+
+47
+00:01:47,734 --> 00:01:50,641
+Es como hacer un filtro y contar,
+
+48
+00:01:50,689 --> 00:01:52,481
+pero en una sola fórmula que se
+
+49
+00:01:52,538 --> 00:01:54,241
+actualiza sola.
+
+50
+00:01:54,521 --> 00:01:57,041
+Y aquí está su verdadero poder:
+
+51
+00:01:57,081 --> 00:01:59,361
+con un filtro, el resultado se queda
+
+52
+00:01:59,441 --> 00:02:01,841
+congelado hasta que vuelvas a filtrar.
+
+53
+00:02:02,081 --> 00:02:04,721
+Con contar si, el número
+
+54
+00:02:04,785 --> 00:02:07,121
+cambia en el mismo instante en que
+
+55
+00:02:07,171 --> 00:02:09,041
+alguien cambia un dato.
+
+56
+00:02:09,181 --> 00:02:11,121
+Por eso es la base de cualquier
+
+57
+00:02:11,181 --> 00:02:13,761
+tablero de seguimiento, desde notas de un
+
+58
+00:02:13,854 --> 00:02:15,921
+curso hasta pedidos de una tienda.
+
+59
+00:02:16,321 --> 00:02:18,001
+Tiene solo dos partes.
+
+60
+00:02:18,065 --> 00:02:20,641
+Primero, el rango donde vas a
+
+61
+00:02:20,710 --> 00:02:21,281
+buscar.
+
+62
+00:02:21,501 --> 00:02:24,081
+Segundo, el criterio, es decir, la
+
+63
+00:02:24,145 --> 00:02:24,881
+condición.
+
+64
+00:02:24,988 --> 00:02:27,361
+El criterio puede ser un texto, un
+
+65
+00:02:27,441 --> 00:02:30,321
+número, una comparación o una celda.
+
+66
+00:02:30,681 --> 00:02:32,881
+Y aquí va la regla más importante
+
+67
+00:02:32,901 --> 00:02:34,161
+del video:
+
+68
+00:02:34,214 --> 00:02:37,121
+si el criterio tiene un operador, como
+
+69
+00:02:37,188 --> 00:02:39,841
+mayor que, todo va entre
+
+70
+00:02:39,881 --> 00:02:40,561
+comillas.
+
+71
+00:02:40,961 --> 00:02:41,761
+Primer ejemplo.
+
+72
+00:02:42,161 --> 00:02:44,961
+Tengo un curso de diez estudiantes
+
+73
+00:02:45,021 --> 00:02:46,721
+con su nota y su estado.
+
+74
+00:02:46,801 --> 00:02:47,361
+Escribo:
+
+75
+00:02:47,521 --> 00:02:50,321
+igual, contar punto si, abro
+
+76
+00:02:50,361 --> 00:02:53,201
+paréntesis, D tres dos puntos D
+
+77
+00:02:53,254 --> 00:02:56,241
+doce, punto y coma, y entre comillas:
+
+78
+00:02:56,441 --> 00:02:57,281
+aprobado.
+
+79
+00:02:57,441 --> 00:02:58,321
+Enter.
+
+80
+00:02:58,641 --> 00:03:01,121
+Seis estudiantes aprobaron.
+
+81
+00:03:01,321 --> 00:03:02,321
+Y un detalle:
+
+82
+00:03:02,447 --> 00:03:05,281
+contar si no distingue mayúsculas de
+
+83
+00:03:05,321 --> 00:03:08,241
+minúsculas, así que aprobado con minúscula
+
+84
+00:03:08,321 --> 00:03:09,521
+también cuenta.
+
+85
+00:03:09,814 --> 00:03:12,641
+Si mañana un estudiante recupera y su
+
+86
+00:03:12,698 --> 00:03:15,681
+estado cambia a aprobado, el conteo
+
+87
+00:03:15,741 --> 00:03:17,521
+sube a siete sin que toques la
+
+88
+00:03:17,601 --> 00:03:18,161
+fórmula.
+
+89
+00:03:18,561 --> 00:03:19,601
+Segundo ejemplo.
+
+90
+00:03:20,041 --> 00:03:22,321
+¿Cuántos sacaron ochenta o más?
+
+91
+00:03:22,828 --> 00:03:25,361
+Ahora el rango es
+
+92
+00:03:25,548 --> 00:03:28,161
+la columna de notas, y el
+
+93
+00:03:28,241 --> 00:03:30,161
+criterio, entre comillas:
+
+94
+00:03:30,228 --> 00:03:32,241
+mayor o igual a ochenta.
+
+95
+00:03:32,435 --> 00:03:34,241
+Resultado:
+
+96
+00:03:34,321 --> 00:03:34,801
+tres.
+
+97
+00:03:35,481 --> 00:03:38,481
+¿Y cuántos están por debajo de sesenta?
+
+98
+00:03:38,785 --> 00:03:41,201
+Cambio el criterio a
+
+99
+00:03:41,321 --> 00:03:43,681
+menor que sesenta:
+
+100
+00:03:43,738 --> 00:03:44,161
+cuatro.
+
+101
+00:03:44,881 --> 00:03:47,281
+Fíjate que el operador y el número
+
+102
+00:03:47,341 --> 00:03:49,361
+van juntos dentro de las comillas.
+
+103
+00:03:49,548 --> 00:03:52,161
+Si quitas las comillas, Excel ni
+
+104
+00:03:52,241 --> 00:03:54,001
+siquiera te deja escribir la fórmula.
+
+105
+00:03:54,401 --> 00:03:56,401
+Tercer ejemplo, el de los profesionales.
+
+106
+00:03:56,694 --> 00:03:58,881
+En vez de escribir el criterio dentro
+
+107
+00:03:58,908 --> 00:04:00,241
+de la fórmula, lo pongo en una
+
+108
+00:04:00,281 --> 00:04:01,281
+celda.
+
+109
+00:04:01,409 --> 00:04:02,961
+Para el texto es fácil:
+
+110
+00:04:02,988 --> 00:04:04,721
+el criterio es J dos.
+
+111
+00:04:04,929 --> 00:04:07,281
+Para la comparación, se escribe así:
+
+112
+00:04:07,401 --> 00:04:09,921
+entre comillas el mayor o igual,
+
+113
+00:04:10,054 --> 00:04:12,881
+luego el signo ampersand, y luego
+
+114
+00:04:12,961 --> 00:04:14,481
+la celda J tres.
+
+115
+00:04:14,801 --> 00:04:17,361
+El ampersand une el operador con el
+
+116
+00:04:17,418 --> 00:04:18,481
+número.
+
+117
+00:04:18,721 --> 00:04:20,801
+Ahora, si cambio el ochenta por un
+
+118
+00:04:20,881 --> 00:04:23,441
+sesenta en la celda, el conteo cambia
+
+119
+00:04:23,521 --> 00:04:25,201
+solo, sin tocar la fórmula.
+
+120
+00:04:25,601 --> 00:04:26,401
+Cuarto ejemplo.
+
+121
+00:04:26,521 --> 00:04:28,561
+Tengo una lista de productos y quiero
+
+122
+00:04:28,628 --> 00:04:31,041
+saber cuántos son de café, sin importar
+
+123
+00:04:31,068 --> 00:04:31,601
+el tipo.
+
+124
+00:04:32,041 --> 00:04:34,961
+Uso el asterisco, que significa cualquier
+
+125
+00:04:35,054 --> 00:04:35,601
+texto.
+
+126
+00:04:35,889 --> 00:04:38,801
+Café asterisco cuenta
+
+127
+00:04:38,865 --> 00:04:40,881
+todo lo que empieza por café:
+
+128
+00:04:40,961 --> 00:04:41,441
+tres.
+
+129
+00:04:41,801 --> 00:04:44,081
+Y si pongo un asterisco antes y
+
+130
+00:04:44,145 --> 00:04:46,961
+otro después, cuenta todo lo que contiene
+
+131
+00:04:46,988 --> 00:04:49,281
+la palabra café en cualquier parte.
+
+132
+00:04:49,641 --> 00:04:52,601
+Hay otro comodín, el signo de
+
+133
+00:04:52,623 --> 00:04:55,361
+interrogación, que reemplaza un solo
+
+134
+00:04:55,401 --> 00:04:56,001
+carácter.
+
+135
+00:04:56,401 --> 00:04:58,481
+Quinto ejemplo, el de las casillas.
+
+136
+00:04:58,694 --> 00:05:01,281
+Agrego una columna de casillas para marcar
+
+137
+00:05:01,341 --> 00:05:02,641
+quién entregó el trabajo.
+
+138
+00:05:02,817 --> 00:05:04,961
+Para contarlas escribo:
+
+139
+00:05:05,075 --> 00:05:07,441
+contar si, el rango de
+
+140
+00:05:07,501 --> 00:05:10,001
+casillas, punto y coma, verdadero.
+
+141
+00:05:10,441 --> 00:05:12,481
+Siete casillas marcadas.
+
+142
+00:05:12,841 --> 00:05:15,281
+Y si divido ese resultado entre
+
+143
+00:05:15,361 --> 00:05:17,841
+contara del mismo rango, obtengo el
+
+144
+00:05:17,901 --> 00:05:19,601
+porcentaje de entrega:
+
+145
+00:05:19,661 --> 00:05:21,241
+setenta por ciento.
+
+146
+00:05:21,541 --> 00:05:23,521
+Cada vez que marco una casilla, el
+
+147
+00:05:23,581 --> 00:05:24,881
+porcentaje sube solo.
+
+148
+00:05:25,281 --> 00:05:26,241
+Sexto ejemplo.
+
+149
+00:05:26,801 --> 00:05:28,801
+¿Y si quiero contar todo lo que
+
+150
+00:05:28,881 --> 00:05:30,081
+no es aprobado?
+
+151
+00:05:30,641 --> 00:05:33,601
+Uso el operador distinto, que se escribe
+
+152
+00:05:33,641 --> 00:05:35,601
+con el signo menor que seguido del
+
+153
+00:05:35,654 --> 00:05:36,401
+mayor que.
+
+154
+00:05:36,534 --> 00:05:37,921
+Entre comillas:
+
+155
+00:05:38,097 --> 00:05:40,961
+distinto de aprobado.
+
+156
+00:05:41,052 --> 00:05:42,001
+Resultado:
+
+157
+00:05:42,104 --> 00:05:43,281
+cuatro.
+
+158
+00:05:43,561 --> 00:05:45,521
+Ese operador es muy útil para contar
+
+159
+00:05:45,548 --> 00:05:47,121
+lo que falta, lo que no está
+
+160
+00:05:47,161 --> 00:05:48,881
+pagado, o lo que no es de
+
+161
+00:05:48,934 --> 00:05:49,921
+cierta región.
+
+162
+00:05:50,321 --> 00:05:53,281
+Séptimo ejemplo, un clásico de oficina:
+
+163
+00:05:53,337 --> 00:05:54,921
+encontrar duplicados.
+
+164
+00:05:54,988 --> 00:05:56,401
+Al lado de la lista escribo:
+
+165
+00:05:56,550 --> 00:05:59,281
+contar si, toda la lista con signos
+
+166
+00:05:59,308 --> 00:06:01,601
+de dólar, punto y coma, la celda
+
+167
+00:06:01,628 --> 00:06:02,721
+de esa fila.
+
+168
+00:06:02,921 --> 00:06:05,601
+Eso me dice cuántas veces aparece ese
+
+169
+00:06:05,658 --> 00:06:06,081
+nombre.
+
+170
+00:06:06,294 --> 00:06:08,401
+Si le agrego mayor que uno, me
+
+171
+00:06:08,441 --> 00:06:11,281
+responde verdadero cuando el nombre está repetido.
+
+172
+00:06:11,561 --> 00:06:14,161
+Y con un formato condicional, los duplicados
+
+173
+00:06:14,241 --> 00:06:15,441
+se pintan de rojo.
+
+174
+00:06:15,841 --> 00:06:18,801
+En mis talleres con docentes, contar si
+
+175
+00:06:18,854 --> 00:06:20,881
+es la función que más agradecen.
+
+176
+00:06:21,121 --> 00:06:24,001
+Con tres o cuatro fórmulas arman un
+
+177
+00:06:24,041 --> 00:06:26,401
+pequeño tablero de seguimiento:
+
+178
+00:06:26,428 --> 00:06:28,801
+cuántos aprobaron, cuántos están en
+
+179
+00:06:28,865 --> 00:06:31,441
+riesgo, y cuántos no han entregado.
+
+180
+00:06:31,841 --> 00:06:34,481
+Y como todo se actualiza solo, el
+
+181
+00:06:34,541 --> 00:06:36,161
+día de la reunión de padres ya
+
+182
+00:06:36,207 --> 00:06:38,641
+tienen los números listos, sin contar a
+
+183
+00:06:38,705 --> 00:06:38,961
+mano.
+
+184
+00:06:39,361 --> 00:06:40,721
+Tres errores comunes.
+
+185
+00:06:40,881 --> 00:06:41,601
+Uno:
+
+186
+00:06:41,654 --> 00:06:44,321
+olvidar las comillas en criterios como mayor
+
+187
+00:06:44,361 --> 00:06:45,281
+que ochenta.
+
+188
+00:06:45,581 --> 00:06:46,561
+Dos:
+
+189
+00:06:46,681 --> 00:06:49,521
+esperar que distinga mayúsculas.
+
+190
+00:06:49,617 --> 00:06:52,481
+Para contar si, aprobado, Aprobado
+
+191
+00:06:52,561 --> 00:06:55,521
+y aprobado son exactamente lo mismo, así
+
+192
+00:06:55,541 --> 00:06:57,201
+que no sirve para separar códigos que
+
+193
+00:06:57,265 --> 00:06:58,481
+solo cambian en eso.
+
+194
+00:06:58,921 --> 00:06:59,841
+Y tres:
+
+195
+00:06:59,981 --> 00:07:01,441
+los espacios de más.
+
+196
+00:07:01,628 --> 00:07:04,081
+Si una celda dice aprobado con un
+
+197
+00:07:04,131 --> 00:07:06,321
+espacio al final, ya no coincide con
+
+198
+00:07:06,348 --> 00:07:07,121
+el criterio.
+
+199
+00:07:07,521 --> 00:07:09,841
+El truco para cuando tienes dos condiciones:
+
+200
+00:07:09,910 --> 00:07:11,761
+contar si punto conjunto.
+
+201
+00:07:12,001 --> 00:07:14,321
+Le das parejas de rango y criterio,
+
+202
+00:07:14,381 --> 00:07:15,441
+una detrás de otra.
+
+203
+00:07:15,541 --> 00:07:18,081
+Por ejemplo, cuántos estudiantes
+
+204
+00:07:18,145 --> 00:07:20,641
+aprobaron y además entregaron el trabajo.
+
+205
+00:07:20,881 --> 00:07:22,961
+Es la misma lógica de hoy, pero
+
+206
+00:07:23,021 --> 00:07:25,201
+con todas las condiciones que necesites.
+
+207
+00:07:25,601 --> 00:07:26,321
+Tu reto.
+
+208
+00:07:26,441 --> 00:07:28,001
+Tienes una lista de ventas con la
+
+209
+00:07:28,061 --> 00:07:29,201
+columna región.
+
+210
+00:07:29,561 --> 00:07:32,081
+¿Cómo cuentas cuántas ventas son de la
+
+211
+00:07:32,141 --> 00:07:34,081
+región Norte, si el nombre de la
+
+212
+00:07:34,141 --> 00:07:36,081
+región está escrito en la celda G
+
+213
+00:07:36,161 --> 00:07:36,481
+uno?
+
+214
+00:07:37,001 --> 00:07:38,241
+Pista:
+
+215
+00:07:38,268 --> 00:07:39,441
+no lleva comillas.
+
+216
+00:07:39,641 --> 00:07:42,641
+Escríbeme tu fórmula en los comentarios.
+
+217
+00:07:43,041 --> 00:07:43,921
+Repasemos.
+
+218
+00:07:44,121 --> 00:07:44,881
+Uno:
+
+219
+00:07:45,098 --> 00:07:47,681
+contar si cuenta lo que
+
+220
+00:07:47,761 --> 00:07:50,561
+cumple una condición, con un rango
+
+221
+00:07:50,761 --> 00:07:51,761
+y un criterio.
+
+222
+00:07:52,121 --> 00:07:53,281
+Dos:
+
+223
+00:07:53,541 --> 00:07:56,401
+los operadores van entre comillas,
+
+224
+00:07:56,521 --> 00:07:58,721
+y para usar una celda los unes
+
+225
+00:07:58,781 --> 00:08:00,161
+con el ampersand.
+
+226
+00:08:00,841 --> 00:08:02,001
+Tres:
+
+227
+00:08:02,281 --> 00:08:05,121
+las casillas marcadas se cuentan
+
+228
+00:08:05,201 --> 00:08:06,081
+con verdadero.
+
+229
+00:08:06,481 --> 00:08:09,041
+En el canal encontrarás videos que explican
+
+230
+00:08:09,094 --> 00:08:11,761
+estos temas con mayor profundidad, con
+
+231
+00:08:11,825 --> 00:08:13,601
+pantallas reales de Excel.
+
+232
+00:08:13,841 --> 00:08:16,001
+Y pásate por la tienda, en
+
+233
+00:08:16,081 --> 00:08:19,041
+edwinortiz punto net barra tienda, donde
+
+234
+00:08:19,097 --> 00:08:21,761
+encontrarás muchas soluciones hechas en
+
+235
+00:08:21,841 --> 00:08:22,561
+Excel.
+
+236
+00:08:22,961 --> 00:08:25,681
+En el próximo video pasamos de contar
+
+237
+00:08:25,721 --> 00:08:26,801
+a sumar:
+
+238
+00:08:26,861 --> 00:08:29,041
+sumar si, para sacar el total de
+
+239
+00:08:29,089 --> 00:08:31,681
+cada vendedor o de cada región sin
+
+240
+00:08:31,741 --> 00:08:32,881
+tablas dinámicas.
+
+241
+00:08:33,061 --> 00:08:35,601
+Suscríbete y activa la campanita.
+
+242
+00:08:35,741 --> 00:08:36,641
+Recuerda:
+
+243
+00:08:36,694 --> 00:08:38,721
+el poder de la tecnología te va
+
+244
+00:08:38,761 --> 00:08:39,921
+a cambiar el mundo.

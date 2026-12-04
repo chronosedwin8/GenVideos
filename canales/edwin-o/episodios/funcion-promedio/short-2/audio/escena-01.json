@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Noventa y setenta. El promedio es ochenta, ¿cierto? Falso.",
+  "texto_tts": "[curious] Noventa y setenta. El promedio es ochenta, ¿cierto? Falso.",
+  "modelo": "eleven_v3",
+  "duracion": 4.24,
+  "palabras": [
+    {
+      "texto": "Noventa",
+      "inicio": 0.133,
+      "fin": 0.48
+    },
+    {
+      "texto": "y",
+      "inicio": 0.56,
+      "fin": 0.64
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 0.7,
+      "fin": 1.28
+    },
+    {
+      "texto": "El",
+      "inicio": 1.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "promedio",
+      "inicio": 1.584,
+      "fin": 2.0
+    },
+    {
+      "texto": "es",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "ochenta,",
+      "inicio": 2.22,
+      "fin": 2.72
+    },
+    {
+      "texto": "¿cierto?",
+      "inicio": 2.74,
+      "fin": 3.2
+    },
+    {
+      "texto": "Falso.",
+      "inicio": 3.44,
+      "fin": 4.24
+    }
+  ]
+}

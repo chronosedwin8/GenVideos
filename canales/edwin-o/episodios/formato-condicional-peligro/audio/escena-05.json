@@ -1,0 +1,338 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una lista de seis clientes con su saldo vencido. Dos de esos saldos llegaron como texto, de un sistema externo: el de Marta, quinientos, y el de Juan, mil doscientos. En pantalla se ven iguales a los demás. Y el jefe pide: Márcame en rojo los clientes que deben más de mil. Esos son los que hay que llamar hoy.",
+  "texto_tts": "El escenario: una lista de seis clientes con su saldo vencido. Dos de esos saldos llegaron como texto, de un sistema externo: el de Marta, quinientos, y el de Juan, mil doscientos. En pantalla se ven iguales a los demás. Y el jefe pide: {jefe}Márcame en rojo los clientes que deben más de mil. Esos son los que hay que llamar hoy.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 22.81,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.12,
+      "fin": 0.88
+    },
+    {
+      "texto": "una",
+      "inicio": 0.94,
+      "fin": 1.12
+    },
+    {
+      "texto": "lista",
+      "inicio": 1.173,
+      "fin": 1.44
+    },
+    {
+      "texto": "de",
+      "inicio": 1.493,
+      "fin": 1.6
+    },
+    {
+      "texto": "seis",
+      "inicio": 1.68,
+      "fin": 2.0
+    },
+    {
+      "texto": "clientes",
+      "inicio": 2.062,
+      "fin": 2.56
+    },
+    {
+      "texto": "con",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "su",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "saldo",
+      "inicio": 2.933,
+      "fin": 3.2
+    },
+    {
+      "texto": "vencido.",
+      "inicio": 3.24,
+      "fin": 3.84
+    },
+    {
+      "texto": "Dos",
+      "inicio": 4.06,
+      "fin": 4.72
+    },
+    {
+      "texto": "de",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "esos",
+      "inicio": 4.848,
+      "fin": 5.04
+    },
+    {
+      "texto": "saldos",
+      "inicio": 5.1,
+      "fin": 5.52
+    },
+    {
+      "texto": "llegaron",
+      "inicio": 5.584,
+      "fin": 6.0
+    },
+    {
+      "texto": "como",
+      "inicio": 6.048,
+      "fin": 6.24
+    },
+    {
+      "texto": "texto,",
+      "inicio": 6.32,
+      "fin": 7.2
+    },
+    {
+      "texto": "de",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "un",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "sistema",
+      "inicio": 7.49,
+      "fin": 7.84
+    },
+    {
+      "texto": "externo:",
+      "inicio": 7.92,
+      "fin": 9.12
+    },
+    {
+      "texto": "el",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "Marta,",
+      "inicio": 9.44,
+      "fin": 9.92
+    },
+    {
+      "texto": "quinientos,",
+      "inicio": 9.973,
+      "fin": 10.88
+    },
+    {
+      "texto": "y",
+      "inicio": 10.92,
+      "fin": 10.96
+    },
+    {
+      "texto": "el",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "de",
+      "inicio": 11.067,
+      "fin": 11.12
+    },
+    {
+      "texto": "Juan,",
+      "inicio": 11.184,
+      "fin": 11.68
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.72,
+      "fin": 11.84
+    },
+    {
+      "texto": "doscientos.",
+      "inicio": 11.9,
+      "fin": 12.72
+    },
+    {
+      "texto": "En",
+      "inicio": 12.96,
+      "fin": 13.44
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 13.511,
+      "fin": 14.08
+    },
+    {
+      "texto": "se",
+      "inicio": 14.16,
+      "fin": 14.32
+    },
+    {
+      "texto": "ven",
+      "inicio": 14.38,
+      "fin": 14.56
+    },
+    {
+      "texto": "iguales",
+      "inicio": 14.64,
+      "fin": 15.04
+    },
+    {
+      "texto": "a",
+      "inicio": 15.08,
+      "fin": 15.12
+    },
+    {
+      "texto": "los",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "demás.",
+      "inicio": 15.32,
+      "fin": 15.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.2,
+      "fin": 16.56
+    },
+    {
+      "texto": "el",
+      "inicio": 16.613,
+      "fin": 16.72
+    },
+    {
+      "texto": "jefe",
+      "inicio": 16.76,
+      "fin": 17.04
+    },
+    {
+      "texto": "pide:",
+      "inicio": 17.08,
+      "fin": 17.52
+    },
+    {
+      "texto": "Márcame",
+      "inicio": 17.77,
+      "fin": 18.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "en",
+      "inicio": 18.197,
+      "fin": 18.25,
+      "voz": "jefe"
+    },
+    {
+      "texto": "rojo",
+      "inicio": 18.303,
+      "fin": 18.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "los",
+      "inicio": 18.65,
+      "fin": 18.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "clientes",
+      "inicio": 18.934,
+      "fin": 19.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 19.33,
+      "fin": 19.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "deben",
+      "inicio": 19.477,
+      "fin": 19.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "más",
+      "inicio": 19.69,
+      "fin": 19.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 20.01,
+      "fin": 20.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mil.",
+      "inicio": 20.25,
+      "fin": 20.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "Esos",
+      "inicio": 20.997,
+      "fin": 21.13,
+      "voz": "jefe"
+    },
+    {
+      "texto": "son",
+      "inicio": 21.17,
+      "fin": 21.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "los",
+      "inicio": 21.31,
+      "fin": 21.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 21.41,
+      "fin": 21.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "hay",
+      "inicio": 21.55,
+      "fin": 21.61,
+      "voz": "jefe"
+    },
+    {
+      "texto": "que",
+      "inicio": 21.65,
+      "fin": 21.77,
+      "voz": "jefe"
+    },
+    {
+      "texto": "llamar",
+      "inicio": 21.797,
+      "fin": 22.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 22.19,
+      "fin": 22.81,
+      "voz": "jefe"
+    }
+  ]
+}

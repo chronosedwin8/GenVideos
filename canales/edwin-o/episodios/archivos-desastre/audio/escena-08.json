@@ -1,0 +1,310 @@
+{
+  "num": "08",
+  "titulo": "Por qué pasa",
+  "texto": "¿Por qué? Porque indirecto es una función volátil: Excel la recalcula cada vez que cambias cualquier cosa en el libro, aunque no tenga relación. Otras volátiles son desref, hoy, ahora y aleatorio. Ojo: no son malas por sí solas. Con fórmulas sencillas, desref tardó veintiún milésimas y hoy, catorce. El problema es combinarlas con cálculos pesados, en miles de filas.",
+  "texto_tts": "¿Por qué? Porque indirecto es una función volátil: Excel la recalcula cada vez que cambias cualquier cosa en el libro, aunque no tenga relación. Otras volátiles son desref, hoy, ahora y aleatorio. Ojo: no son malas por sí solas. Con fórmulas sencillas, desref tardó veintiún milésimas y hoy, catorce. El problema es combinarlas con cálculos pesados, en miles de filas.",
+  "modelo": "eleven_v3",
+  "duracion": 26.64,
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "qué?",
+      "inicio": 0.22,
+      "fin": 0.48
+    },
+    {
+      "texto": "Porque",
+      "inicio": 0.52,
+      "fin": 0.72
+    },
+    {
+      "texto": "indirecto",
+      "inicio": 0.773,
+      "fin": 1.28
+    },
+    {
+      "texto": "es",
+      "inicio": 1.307,
+      "fin": 1.36
+    },
+    {
+      "texto": "una",
+      "inicio": 1.38,
+      "fin": 1.44
+    },
+    {
+      "texto": "función",
+      "inicio": 1.5,
+      "fin": 1.92
+    },
+    {
+      "texto": "volátil:",
+      "inicio": 1.98,
+      "fin": 2.56
+    },
+    {
+      "texto": "Excel",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "la",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "recalcula",
+      "inicio": 3.107,
+      "fin": 3.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 3.76,
+      "fin": 4.08
+    },
+    {
+      "texto": "vez",
+      "inicio": 4.12,
+      "fin": 4.24
+    },
+    {
+      "texto": "que",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "cambias",
+      "inicio": 4.512,
+      "fin": 4.8
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 4.84,
+      "fin": 5.2
+    },
+    {
+      "texto": "cosa",
+      "inicio": 5.248,
+      "fin": 5.44
+    },
+    {
+      "texto": "en",
+      "inicio": 5.493,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "libro,",
+      "inicio": 5.733,
+      "fin": 6.48
+    },
+    {
+      "texto": "aunque",
+      "inicio": 6.514,
+      "fin": 6.72
+    },
+    {
+      "texto": "no",
+      "inicio": 6.773,
+      "fin": 6.88
+    },
+    {
+      "texto": "tenga",
+      "inicio": 6.92,
+      "fin": 7.12
+    },
+    {
+      "texto": "relación.",
+      "inicio": 7.173,
+      "fin": 7.76
+    },
+    {
+      "texto": "Otras",
+      "inicio": 8.08,
+      "fin": 8.64
+    },
+    {
+      "texto": "volátiles",
+      "inicio": 8.7,
+      "fin": 9.28
+    },
+    {
+      "texto": "son",
+      "inicio": 9.34,
+      "fin": 9.52
+    },
+    {
+      "texto": "desref,",
+      "inicio": 9.6,
+      "fin": 10.64
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "ahora",
+      "inicio": 11.187,
+      "fin": 11.52
+    },
+    {
+      "texto": "y",
+      "inicio": 11.64,
+      "fin": 11.76
+    },
+    {
+      "texto": "aleatorio.",
+      "inicio": 11.8,
+      "fin": 12.48
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 12.8,
+      "fin": 13.44
+    },
+    {
+      "texto": "no",
+      "inicio": 13.627,
+      "fin": 14.0
+    },
+    {
+      "texto": "son",
+      "inicio": 14.06,
+      "fin": 14.24
+    },
+    {
+      "texto": "malas",
+      "inicio": 14.32,
+      "fin": 14.68
+    },
+    {
+      "texto": "por",
+      "inicio": 14.71,
+      "fin": 14.8
+    },
+    {
+      "texto": "sí",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "solas.",
+      "inicio": 15.04,
+      "fin": 15.6
+    },
+    {
+      "texto": "Con",
+      "inicio": 15.76,
+      "fin": 16.24
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 16.32,
+      "fin": 16.8
+    },
+    {
+      "texto": "sencillas,",
+      "inicio": 16.88,
+      "fin": 17.68
+    },
+    {
+      "texto": "desref",
+      "inicio": 17.74,
+      "fin": 18.4
+    },
+    {
+      "texto": "tardó",
+      "inicio": 18.528,
+      "fin": 19.12
+    },
+    {
+      "texto": "veintiún",
+      "inicio": 19.147,
+      "fin": 19.6
+    },
+    {
+      "texto": "milésimas",
+      "inicio": 19.66,
+      "fin": 20.4
+    },
+    {
+      "texto": "y",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 20.7,
+      "fin": 21.12
+    },
+    {
+      "texto": "catorce.",
+      "inicio": 21.16,
+      "fin": 21.84
+    },
+    {
+      "texto": "El",
+      "inicio": 22.107,
+      "fin": 22.64
+    },
+    {
+      "texto": "problema",
+      "inicio": 22.693,
+      "fin": 23.12
+    },
+    {
+      "texto": "es",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "combinarlas",
+      "inicio": 23.328,
+      "fin": 23.92
+    },
+    {
+      "texto": "con",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "cálculos",
+      "inicio": 24.12,
+      "fin": 24.56
+    },
+    {
+      "texto": "pesados,",
+      "inicio": 24.64,
+      "fin": 25.28
+    },
+    {
+      "texto": "en",
+      "inicio": 25.36,
+      "fin": 25.52
+    },
+    {
+      "texto": "miles",
+      "inicio": 25.587,
+      "fin": 25.92
+    },
+    {
+      "texto": "de",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "filas.",
+      "inicio": 26.08,
+      "fin": 26.64
+    }
+  ]
+}

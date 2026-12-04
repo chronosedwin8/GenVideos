@@ -1,0 +1,295 @@
+{
+  "num": "16",
+  "titulo": "Resultado",
+  "texto": "El resultado del experimento. En el libro A, la fórmula natural dio error, la alternativa necesitó una fórmula por mes, los subtotales duplicaron el total y los colores no se podían sumar. En el libro B, dos fórmulas respondieron las dos preguntas del jefe, y la próxima fila que llegue entra sola. Misma información. Muchísimo menos trabajo.",
+  "texto_tts": "El resultado del experimento. En el libro A, la fórmula natural dio error, la alternativa necesitó una fórmula por mes, los subtotales duplicaron el total y los colores no se podían sumar. En el libro B, dos fórmulas respondieron las dos preguntas del jefe, y la próxima fila que llegue entra sola. Misma información. Muchísimo menos trabajo.",
+  "modelo": "eleven_v3",
+  "duracion": 26.4,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "resultado",
+      "inicio": 0.136,
+      "fin": 0.64
+    },
+    {
+      "texto": "del",
+      "inicio": 0.66,
+      "fin": 0.72
+    },
+    {
+      "texto": "experimento.",
+      "inicio": 0.785,
+      "fin": 1.6
+    },
+    {
+      "texto": "En",
+      "inicio": 1.813,
+      "fin": 2.24
+    },
+    {
+      "texto": "el",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "libro",
+      "inicio": 2.373,
+      "fin": 2.64
+    },
+    {
+      "texto": "A,",
+      "inicio": 2.84,
+      "fin": 3.28
+    },
+    {
+      "texto": "la",
+      "inicio": 3.36,
+      "fin": 3.52
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 3.6,
+      "fin": 4.0
+    },
+    {
+      "texto": "natural",
+      "inicio": 4.06,
+      "fin": 4.48
+    },
+    {
+      "texto": "dio",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "error,",
+      "inicio": 4.867,
+      "fin": 5.84
+    },
+    {
+      "texto": "la",
+      "inicio": 5.867,
+      "fin": 5.92
+    },
+    {
+      "texto": "alternativa",
+      "inicio": 5.977,
+      "fin": 6.72
+    },
+    {
+      "texto": "necesitó",
+      "inicio": 6.813,
+      "fin": 7.52
+    },
+    {
+      "texto": "una",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 7.72,
+      "fin": 8.16
+    },
+    {
+      "texto": "por",
+      "inicio": 8.2,
+      "fin": 8.32
+    },
+    {
+      "texto": "mes,",
+      "inicio": 8.44,
+      "fin": 8.96
+    },
+    {
+      "texto": "los",
+      "inicio": 9.12,
+      "fin": 9.6
+    },
+    {
+      "texto": "subtotales",
+      "inicio": 9.66,
+      "fin": 10.32
+    },
+    {
+      "texto": "duplicaron",
+      "inicio": 10.389,
+      "fin": 11.04
+    },
+    {
+      "texto": "el",
+      "inicio": 11.067,
+      "fin": 11.12
+    },
+    {
+      "texto": "total",
+      "inicio": 11.227,
+      "fin": 11.76
+    },
+    {
+      "texto": "y",
+      "inicio": 11.88,
+      "fin": 12.0
+    },
+    {
+      "texto": "los",
+      "inicio": 12.02,
+      "fin": 12.08
+    },
+    {
+      "texto": "colores",
+      "inicio": 12.14,
+      "fin": 12.64
+    },
+    {
+      "texto": "no",
+      "inicio": 12.72,
+      "fin": 12.88
+    },
+    {
+      "texto": "se",
+      "inicio": 12.933,
+      "fin": 13.04
+    },
+    {
+      "texto": "podían",
+      "inicio": 13.08,
+      "fin": 13.44
+    },
+    {
+      "texto": "sumar.",
+      "inicio": 13.5,
+      "fin": 14.0
+    },
+    {
+      "texto": "En",
+      "inicio": 14.373,
+      "fin": 15.12
+    },
+    {
+      "texto": "el",
+      "inicio": 15.147,
+      "fin": 15.2
+    },
+    {
+      "texto": "libro",
+      "inicio": 15.253,
+      "fin": 15.52
+    },
+    {
+      "texto": "B,",
+      "inicio": 15.68,
+      "fin": 16.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.38,
+      "fin": 16.56
+    },
+    {
+      "texto": "fórmulas",
+      "inicio": 16.6,
+      "fin": 17.04
+    },
+    {
+      "texto": "respondieron",
+      "inicio": 17.09,
+      "fin": 17.6
+    },
+    {
+      "texto": "las",
+      "inicio": 17.64,
+      "fin": 17.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 17.968,
+      "fin": 18.4
+    },
+    {
+      "texto": "del",
+      "inicio": 18.44,
+      "fin": 18.56
+    },
+    {
+      "texto": "jefe,",
+      "inicio": 18.6,
+      "fin": 19.04
+    },
+    {
+      "texto": "y",
+      "inicio": 19.32,
+      "fin": 19.6
+    },
+    {
+      "texto": "la",
+      "inicio": 19.653,
+      "fin": 19.76
+    },
+    {
+      "texto": "próxima",
+      "inicio": 19.82,
+      "fin": 20.24
+    },
+    {
+      "texto": "fila",
+      "inicio": 20.304,
+      "fin": 20.56
+    },
+    {
+      "texto": "que",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "llegue",
+      "inicio": 20.768,
+      "fin": 21.12
+    },
+    {
+      "texto": "entra",
+      "inicio": 21.227,
+      "fin": 21.76
+    },
+    {
+      "texto": "sola.",
+      "inicio": 21.84,
+      "fin": 22.24
+    },
+    {
+      "texto": "Misma",
+      "inicio": 22.54,
+      "fin": 23.52
+    },
+    {
+      "texto": "información.",
+      "inicio": 23.573,
+      "fin": 24.24
+    },
+    {
+      "texto": "Muchísimo",
+      "inicio": 24.464,
+      "fin": 25.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 25.72,
+      "fin": 25.92
+    },
+    {
+      "texto": "trabajo.",
+      "inicio": 25.98,
+      "fin": 26.4
+    }
+  ]
+}

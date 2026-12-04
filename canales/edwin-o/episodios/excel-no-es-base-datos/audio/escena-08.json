@@ -1,0 +1,390 @@
+{
+  "num": "08",
+  "titulo": "Prueba 2: el formato antiguo",
+  "texto": "Prueba dos. Guardé setenta mil ventas en el formato antiguo, el que se llama libro de Excel noventa y siete a dos mil tres. Volví a abrir el archivo, y solo había sesenta y cinco mil quinientas treinta y cinco ventas. Cuatro mil cuatrocientas sesenta y cinco desaparecieron. Ese formato tiene un límite de sesenta y cinco mil quinientas treinta y seis filas, contando el encabezado. Es el mismo tipo de límite del caso de Inglaterra.",
+  "texto_tts": "Prueba dos. Guardé setenta mil ventas en el formato antiguo, el que se llama libro de Excel noventa y siete a dos mil tres. Volví a abrir el archivo, y solo había sesenta y cinco mil quinientas treinta y cinco ventas. Cuatro mil cuatrocientas sesenta y cinco desaparecieron. Ese formato tiene un límite de sesenta y cinco mil quinientas treinta y seis filas, contando el encabezado. Es el mismo tipo de límite del caso de Inglaterra.",
+  "modelo": "eleven_v3",
+  "duracion": 36.96,
+  "palabras": [
+    {
+      "texto": "Prueba",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "dos.",
+      "inicio": 0.42,
+      "fin": 0.8
+    },
+    {
+      "texto": "Guardé",
+      "inicio": 1.04,
+      "fin": 2.4
+    },
+    {
+      "texto": "setenta",
+      "inicio": 2.52,
+      "fin": 3.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 3.26,
+      "fin": 3.44
+    },
+    {
+      "texto": "ventas",
+      "inicio": 3.543,
+      "fin": 4.16
+    },
+    {
+      "texto": "en",
+      "inicio": 4.24,
+      "fin": 4.4
+    },
+    {
+      "texto": "el",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "formato",
+      "inicio": 4.55,
+      "fin": 5.04
+    },
+    {
+      "texto": "antiguo,",
+      "inicio": 5.12,
+      "fin": 5.92
+    },
+    {
+      "texto": "el",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "que",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "se",
+      "inicio": 6.213,
+      "fin": 6.32
+    },
+    {
+      "texto": "llama",
+      "inicio": 6.36,
+      "fin": 6.56
+    },
+    {
+      "texto": "libro",
+      "inicio": 6.627,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "Excel",
+      "inicio": 7.133,
+      "fin": 7.6
+    },
+    {
+      "texto": "noventa",
+      "inicio": 7.867,
+      "fin": 8.72
+    },
+    {
+      "texto": "y",
+      "inicio": 8.76,
+      "fin": 8.8
+    },
+    {
+      "texto": "siete",
+      "inicio": 8.88,
+      "fin": 9.28
+    },
+    {
+      "texto": "a",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.7,
+      "fin": 9.76
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.82,
+      "fin": 10.0
+    },
+    {
+      "texto": "tres.",
+      "inicio": 10.112,
+      "fin": 10.72
+    },
+    {
+      "texto": "Volví",
+      "inicio": 11.02,
+      "fin": 12.08
+    },
+    {
+      "texto": "a",
+      "inicio": 12.16,
+      "fin": 12.24
+    },
+    {
+      "texto": "abrir",
+      "inicio": 12.267,
+      "fin": 12.4
+    },
+    {
+      "texto": "el",
+      "inicio": 12.453,
+      "fin": 12.56
+    },
+    {
+      "texto": "archivo,",
+      "inicio": 12.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "y",
+      "inicio": 14.04,
+      "fin": 14.32
+    },
+    {
+      "texto": "solo",
+      "inicio": 14.384,
+      "fin": 14.64
+    },
+    {
+      "texto": "había",
+      "inicio": 14.707,
+      "fin": 15.04
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 15.14,
+      "fin": 15.76
+    },
+    {
+      "texto": "y",
+      "inicio": 15.8,
+      "fin": 15.84
+    },
+    {
+      "texto": "cinco",
+      "inicio": 15.907,
+      "fin": 16.24
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.3,
+      "fin": 16.48
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 16.56,
+      "fin": 17.28
+    },
+    {
+      "texto": "treinta",
+      "inicio": 17.34,
+      "fin": 17.76
+    },
+    {
+      "texto": "y",
+      "inicio": 17.8,
+      "fin": 17.84
+    },
+    {
+      "texto": "cinco",
+      "inicio": 17.92,
+      "fin": 18.32
+    },
+    {
+      "texto": "ventas.",
+      "inicio": 18.423,
+      "fin": 19.2
+    },
+    {
+      "texto": "Cuatro",
+      "inicio": 19.52,
+      "fin": 20.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.4,
+      "fin": 20.64
+    },
+    {
+      "texto": "cuatrocientas",
+      "inicio": 20.72,
+      "fin": 21.6
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 21.68,
+      "fin": 22.16
+    },
+    {
+      "texto": "y",
+      "inicio": 22.28,
+      "fin": 22.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 22.467,
+      "fin": 22.8
+    },
+    {
+      "texto": "desaparecieron.",
+      "inicio": 22.92,
+      "fin": 24.72
+    },
+    {
+      "texto": "Ese",
+      "inicio": 25.04,
+      "fin": 25.44
+    },
+    {
+      "texto": "formato",
+      "inicio": 25.52,
+      "fin": 26.08
+    },
+    {
+      "texto": "tiene",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "texto": "un",
+      "inicio": 26.587,
+      "fin": 26.64
+    },
+    {
+      "texto": "límite",
+      "inicio": 26.72,
+      "fin": 27.2
+    },
+    {
+      "texto": "de",
+      "inicio": 27.307,
+      "fin": 27.52
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 27.58,
+      "fin": 27.92
+    },
+    {
+      "texto": "y",
+      "inicio": 27.96,
+      "fin": 28.0
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.067,
+      "fin": 28.4
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.54,
+      "fin": 28.96
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 29.04,
+      "fin": 29.68
+    },
+    {
+      "texto": "treinta",
+      "inicio": 29.74,
+      "fin": 30.16
+    },
+    {
+      "texto": "y",
+      "inicio": 30.2,
+      "fin": 30.24
+    },
+    {
+      "texto": "seis",
+      "inicio": 30.304,
+      "fin": 30.56
+    },
+    {
+      "texto": "filas,",
+      "inicio": 30.66,
+      "fin": 31.52
+    },
+    {
+      "texto": "contando",
+      "inicio": 31.568,
+      "fin": 32.0
+    },
+    {
+      "texto": "el",
+      "inicio": 32.027,
+      "fin": 32.08
+    },
+    {
+      "texto": "encabezado.",
+      "inicio": 32.12,
+      "fin": 32.88
+    },
+    {
+      "texto": "Es",
+      "inicio": 33.227,
+      "fin": 33.92
+    },
+    {
+      "texto": "el",
+      "inicio": 33.973,
+      "fin": 34.08
+    },
+    {
+      "texto": "mismo",
+      "inicio": 34.147,
+      "fin": 34.48
+    },
+    {
+      "texto": "tipo",
+      "inicio": 34.56,
+      "fin": 34.88
+    },
+    {
+      "texto": "de",
+      "inicio": 34.907,
+      "fin": 34.96
+    },
+    {
+      "texto": "límite",
+      "inicio": 35.04,
+      "fin": 35.52
+    },
+    {
+      "texto": "del",
+      "inicio": 35.6,
+      "fin": 35.84
+    },
+    {
+      "texto": "caso",
+      "inicio": 35.92,
+      "fin": 36.24
+    },
+    {
+      "texto": "de",
+      "inicio": 36.267,
+      "fin": 36.32
+    },
+    {
+      "texto": "Inglaterra.",
+      "inicio": 36.36,
+      "fin": 36.96
+    }
+  ]
+}

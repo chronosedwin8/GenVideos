@@ -1,0 +1,98 @@
+{
+ "titulo": "Nunca combines celdas en Excel antes de conocer este problema",
+ "titulos_alternativos": [
+  "Combinar celdas daña tus sumas en Excel (prueba real)",
+  "Por qué los expertos odian combinar celdas en Excel"
+ ],
+ "intro": "Combiné la zona «Norte» en tres filas para que la tabla se viera bonita y luego la usé como cualquier tabla. SUMAR.SI dio 300 en lugar de 900, ordenar dio error, el filtro mostró una sola fila, la tabla dinámica mostró «(en blanco)» y CONTAR.SI contó 1. Todo probado en Excel real, con la alternativa que se ve igual y no rompe nada: centrar en la selección.",
+ "aprenderas": [
+  "Qué guarda Excel en una celda combinada",
+  "Lo que se rompe: sumas, orden, filtros y tablas dinámicas",
+  "Centrar en la selección",
+  "Cómo descombinar y rellenar los vacíos",
+  "Cuándo combinar sí está bien"
+ ],
+ "bloque": "📺 En el canal encontrarás videos que explican estos temas con mayor profundidad, con pantallas reales de Excel: https://www.youtube.com/@edwino/videos",
+ "capitulos": {
+  "01": "Provocación",
+  "02": "Bienvenida",
+  "03": "Contexto",
+  "04": "Por qué importa ahora",
+  "05": "El escenario",
+  "06": "Las reglas",
+  "07": "Prueba 1: sumar",
+  "08": "Por qué pasa",
+  "09": "Prueba 2: ordenar",
+  "10": "Prueba 3: filtrar",
+  "11": "Prueba extra: la tabla dinámica",
+  "12": "Y hay más",
+  "13": "Resultado",
+  "14": "La alternativa: centrar en la selección",
+  "15": "Y para las filas: repetir el dato",
+  "16": "El truco: descombinar en segundos",
+  "17": "¿Cuándo sí se puede combinar?",
+  "18": "El aporte de Edwin",
+  "20": "Tu reto",
+  "21": "Debate",
+  "23": "Cierre"
+ },
+ "fuentes": [
+  "Microsoft Support: combinar y separar celdas; centrar en la selección",
+  "Pruebas propias en Excel para Microsoft 365 en español (28 nov 2026); resultados en el archivo del episodio"
+ ],
+ "hashtags": [
+  "#Excel",
+  "#TrucosDeExcel",
+  "#ExcelSinFiltros"
+ ],
+ "tags": [
+  "combinar celdas excel",
+  "celdas combinadas problemas",
+  "centrar en la seleccion",
+  "descombinar celdas",
+  "ordenar celdas combinadas",
+  "excel sin filtros",
+  "excel",
+  "trucos de excel",
+  "errores de excel",
+  "excel en español",
+  "excel 2027",
+  "excel con ia",
+  "curso de excel",
+  "edwin o"
+ ],
+ "playlist": "Excel sin filtros",
+ "programar": "2027-04-01 07:00",
+ "contenido_sintetico": true,
+ "creado_para_ninos": false,
+ "shorts": [
+  {
+   "id": "short-1",
+   "titulo": "Combinar celdas daña tus sumas en Excel #shorts",
+   "descripcion": "SUMAR.SI dio 300 cuando eran 900. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "combinar celdas excel",
+    "celdas combinadas problemas",
+    "centrar en la seleccion",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-02 12:00"
+  },
+  {
+   "id": "short-2",
+   "titulo": "Centra sin combinar celdas en Excel #shorts",
+   "descripcion": "Se ve igual y no rompe nada. Video completo en el canal. 🛒 Soluciones en Excel: https://www.edwinortiz.net/tienda/",
+   "tags": [
+    "combinar celdas excel",
+    "celdas combinadas problemas",
+    "centrar en la seleccion",
+    "excel sin filtros"
+   ],
+   "programar": "2027-04-05 12:00"
+  }
+ ],
+ "enlaces": [
+  "📊 Guías de Excel en el blog: https://www.edwinortiz.net/excel/",
+  "🌐 Plantillas y cursos: https://www.edwinortiz.net"
+ ]
+}

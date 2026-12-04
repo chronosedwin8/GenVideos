@@ -1,0 +1,19 @@
+Google Sheets (cuenta de Edwin, chrome, 28 nov 2026). Hoja «Prueba Excel sin filtros (Claude) - se puede borrar».
+Datos: las mismas 12 ventas (Vendedor, Zona, Producto, Monto) en A1:D13. Fórmulas pegadas en G1:G17 (separador ;).
+SUM                                   =SUM(D2:D13) → 2960
+SUMA (nombre en español)              =SUMA(D2:D13) → 2960
+UNIQUE (contar vendedores)            =COUNTA(UNIQUE(A2:A13)) → 6
+SORT estilo Sheets (FALSE)            =INDEX(SORT(FILTER(A2:D13;B2:B13="Norte");4;FALSE);1;4) → 450
+SORT estilo Excel (-1)                =INDEX(SORT(FILTER(A2:D13;B2:B13="Norte");4;-1);1;4) → 150   ← en Sheets el 3.er argumento es «ascendente sí/no»: -1 cuenta como VERDADERO
+XLOOKUP                               =XLOOKUP("Pedro";A2:A13;D2:D13) → 80
+LET                                   =LET(x;5;x*2) → 10
+VSTACK                                =ROWS(VSTACK(A2:A4;A5:A7)) → 6
+TAKE                                  → #NAME?
+GROUPBY                               → #NAME?
+PIVOTBY                               → #NAME?
+TEXTBEFORE                            → #NAME?
+REGEXEXTRACT                          =REGEXEXTRACT("P-205";"\d+") → 205
+QUERY (solo Sheets)                   =INDEX(QUERY(A1:D13;"select B, sum(D) group by B";1);2;2) → 1080
+GOOGLETRANSLATE (solo Sheets)         =GOOGLETRANSLATE("hoja de cálculo";"es";"en") → spreadsheet
+GOOGLEFINANCE (solo Sheets)           =GOOGLEFINANCE("CURRENCY:USDCOP") → 3486,64458 (cotización del momento; Google avisa que puede tardar hasta 20 min)
+AI (Gemini)                           =AI("Clasifica como alto o bajo: 510") → Alto   (funcionó en esta cuenta)

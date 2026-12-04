@@ -1,0 +1,275 @@
+{
+  "num": "01",
+  "titulo": "Provocación",
+  "texto": "¿Puedes decirme qué hace esta fórmula? Tiene ciento ochenta y un caracteres, y repite la misma búsqueda tres veces. Ahora mira esta otra: hace exactamente lo mismo, con noventa y tres caracteres, y se lee casi como una frase. Hoy te muestro el truco, y lo pongo a prueba con veinte mil filas.",
+  "texto_tts": "[curious] ¿Puedes decirme qué hace esta fórmula? Tiene ciento ochenta y un caracteres, y repite la misma búsqueda tres veces. Ahora mira esta otra: hace exactamente lo mismo, con noventa y tres caracteres, y se lee casi como una frase. Hoy te muestro el truco, y lo pongo a prueba con veinte mil filas.",
+  "modelo": "eleven_v3",
+  "duracion": 21.68,
+  "palabras": [
+    {
+      "texto": "¿Puedes",
+      "inicio": 0.08,
+      "fin": 0.24
+    },
+    {
+      "texto": "decirme",
+      "inicio": 0.293,
+      "fin": 0.72
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.8,
+      "fin": 1.04
+    },
+    {
+      "texto": "hace",
+      "inicio": 1.088,
+      "fin": 1.28
+    },
+    {
+      "texto": "esta",
+      "inicio": 1.312,
+      "fin": 1.44
+    },
+    {
+      "texto": "fórmula?",
+      "inicio": 1.52,
+      "fin": 2.16
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 2.427,
+      "fin": 3.12
+    },
+    {
+      "texto": "ciento",
+      "inicio": 3.24,
+      "fin": 3.52
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 3.58,
+      "fin": 4.0
+    },
+    {
+      "texto": "y",
+      "inicio": 4.04,
+      "fin": 4.08
+    },
+    {
+      "texto": "un",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "caracteres,",
+      "inicio": 4.225,
+      "fin": 5.36
+    },
+    {
+      "texto": "y",
+      "inicio": 5.4,
+      "fin": 5.44
+    },
+    {
+      "texto": "repite",
+      "inicio": 5.5,
+      "fin": 5.92
+    },
+    {
+      "texto": "la",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "misma",
+      "inicio": 6.04,
+      "fin": 6.24
+    },
+    {
+      "texto": "búsqueda",
+      "inicio": 6.293,
+      "fin": 6.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.8,
+      "fin": 7.12
+    },
+    {
+      "texto": "veces.",
+      "inicio": 7.2,
+      "fin": 7.68
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 8.053,
+      "fin": 8.96
+    },
+    {
+      "texto": "mira",
+      "inicio": 9.02,
+      "fin": 9.32
+    },
+    {
+      "texto": "esta",
+      "inicio": 9.344,
+      "fin": 9.44
+    },
+    {
+      "texto": "otra:",
+      "inicio": 9.504,
+      "fin": 9.84
+    },
+    {
+      "texto": "hace",
+      "inicio": 10.032,
+      "fin": 10.8
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 10.88,
+      "fin": 11.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 11.627,
+      "fin": 11.68
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 11.747,
+      "fin": 12.48
+    },
+    {
+      "texto": "con",
+      "inicio": 12.5,
+      "fin": 12.56
+    },
+    {
+      "texto": "noventa",
+      "inicio": 12.613,
+      "fin": 12.96
+    },
+    {
+      "texto": "y",
+      "inicio": 13.04,
+      "fin": 13.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.136,
+      "fin": 13.2
+    },
+    {
+      "texto": "caracteres,",
+      "inicio": 13.273,
+      "fin": 14.48
+    },
+    {
+      "texto": "y",
+      "inicio": 14.52,
+      "fin": 14.56
+    },
+    {
+      "texto": "se",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "lee",
+      "inicio": 14.78,
+      "fin": 14.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 15.056,
+      "fin": 15.44
+    },
+    {
+      "texto": "como",
+      "inicio": 15.488,
+      "fin": 15.68
+    },
+    {
+      "texto": "una",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "frase.",
+      "inicio": 15.92,
+      "fin": 16.4
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 16.64,
+      "fin": 17.36
+    },
+    {
+      "texto": "te",
+      "inicio": 17.467,
+      "fin": 17.68
+    },
+    {
+      "texto": "muestro",
+      "inicio": 17.72,
+      "fin": 18.0
+    },
+    {
+      "texto": "el",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "truco,",
+      "inicio": 18.133,
+      "fin": 19.04
+    },
+    {
+      "texto": "y",
+      "inicio": 19.08,
+      "fin": 19.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.173,
+      "fin": 19.28
+    },
+    {
+      "texto": "pongo",
+      "inicio": 19.32,
+      "fin": 19.52
+    },
+    {
+      "texto": "a",
+      "inicio": 19.56,
+      "fin": 19.6
+    },
+    {
+      "texto": "prueba",
+      "inicio": 19.657,
+      "fin": 20.0
+    },
+    {
+      "texto": "con",
+      "inicio": 20.08,
+      "fin": 20.32
+    },
+    {
+      "texto": "veinte",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.7,
+      "fin": 20.88
+    },
+    {
+      "texto": "filas.",
+      "inicio": 20.96,
+      "fin": 21.68
+    }
+  ]
+}

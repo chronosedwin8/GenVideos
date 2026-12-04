@@ -1,0 +1,959 @@
+1
+00:00:00,130 --> 00:00:01,920
+Combinar celdas es de las primeras cosas
+
+2
+00:00:01,940 --> 00:00:03,040
+que aprendemos en Excel.
+
+3
+00:00:03,307 --> 00:00:05,520
+Seleccionas, combinas y
+
+4
+00:00:05,616 --> 00:00:08,160
+centras, y la tabla se ve ordenada
+
+5
+00:00:08,200 --> 00:00:09,040
+y profesional.
+
+6
+00:00:09,520 --> 00:00:12,320
+Hasta que necesitas ordenar, filtrar
+
+7
+00:00:12,440 --> 00:00:13,040
+o sumar.
+
+8
+00:00:13,260 --> 00:00:16,000
+Hoy te muestro, con pruebas, qué se
+
+9
+00:00:16,060 --> 00:00:18,480
+rompe cuando combinas celdas, y la
+
+10
+00:00:18,526 --> 00:00:21,120
+alternativa que se ve igual sin romper
+
+11
+00:00:21,200 --> 00:00:21,520
+nada.
+
+12
+00:00:21,992 --> 00:00:24,160
+¡Bienvenidos, amigos del canal!
+
+13
+00:00:24,720 --> 00:00:27,200
+Vamos en busca del poder
+
+14
+00:00:27,296 --> 00:00:28,560
+tecnológico.
+
+15
+00:00:28,720 --> 00:00:31,600
+Esto es Excel sin filtros.
+
+16
+00:00:31,880 --> 00:00:34,000
+Y quédate hasta el final, porque te
+
+17
+00:00:34,040 --> 00:00:36,160
+voy a enseñar a deshacer en
+
+18
+00:00:36,267 --> 00:00:39,120
+segundos una tabla llena de
+
+19
+00:00:39,200 --> 00:00:41,040
+celdas combinadas.
+
+20
+00:00:41,440 --> 00:00:42,880
+No es solo una opinión mía.
+
+21
+00:00:43,120 --> 00:00:45,520
+La propia Microsoft, en su guía de
+
+22
+00:00:45,573 --> 00:00:48,480
+accesibilidad para Excel, recomienda evitar
+
+23
+00:00:48,520 --> 00:00:50,640
+las celdas combinadas en las tablas.
+
+24
+00:00:50,920 --> 00:00:51,840
+¿La razón?
+
+25
+00:00:52,080 --> 00:00:54,640
+Los lectores de pantalla que usan las
+
+26
+00:00:54,684 --> 00:00:57,520
+personas con discapacidad visual cuentan las
+
+27
+00:00:57,560 --> 00:01:00,000
+celdas para ubicarse, y una celda
+
+28
+00:01:00,057 --> 00:01:01,520
+combinada los confunde.
+
+29
+00:01:01,720 --> 00:01:04,320
+Excel incluso tiene un comprobador de
+
+30
+00:01:04,373 --> 00:01:07,200
+accesibilidad que las marca como un problema.
+
+31
+00:01:07,600 --> 00:01:09,360
+Y en dos mil veintisiete hay una
+
+32
+00:01:09,440 --> 00:01:10,320
+razón más.
+
+33
+00:01:10,500 --> 00:01:13,360
+Las tablas dinámicas, Power Query y la
+
+34
+00:01:13,410 --> 00:01:16,080
+inteligencia artificial necesitan
+
+35
+00:01:16,173 --> 00:01:19,040
+datos donde cada fila sea un registro
+
+36
+00:01:19,102 --> 00:01:19,760
+completo.
+
+37
+00:01:20,020 --> 00:01:22,720
+Una celda combinada rompe esa
+
+38
+00:01:22,780 --> 00:01:25,520
+regla, porque el dato queda escrito en
+
+39
+00:01:25,580 --> 00:01:28,080
+una sola fila y las demás quedan
+
+40
+00:01:28,140 --> 00:01:28,960
+vacías.
+
+41
+00:01:29,360 --> 00:01:30,440
+El escenario:
+
+42
+00:01:30,560 --> 00:01:32,480
+un informe de ventas por zona.
+
+43
+00:01:32,800 --> 00:01:35,520
+En la zona Norte venden Ana,
+
+44
+00:01:35,600 --> 00:01:36,640
+Luis y Marta.
+
+45
+00:01:36,933 --> 00:01:39,920
+En la zona Sur, Pedro, Sofía y
+
+46
+00:01:40,000 --> 00:01:40,920
+Juan.
+
+47
+00:01:41,040 --> 00:01:43,680
+Para que se vea bonito, alguien combinó
+
+48
+00:01:43,700 --> 00:01:45,640
+las tres celdas de cada zona.
+
+49
+00:01:45,860 --> 00:01:47,200
+Y el jefe pregunta:
+
+50
+00:01:47,450 --> 00:01:49,210
+¿Cuánto vendió la zona Norte?
+
+51
+00:01:49,250 --> 00:01:51,450
+Y ordénamelo de mayor a menor, por
+
+52
+00:01:51,503 --> 00:01:51,850
+favor.
+
+53
+00:01:52,250 --> 00:01:53,690
+Las reglas del experimento:
+
+54
+00:01:53,830 --> 00:01:55,610
+los mismos datos en dos
+
+55
+00:01:55,670 --> 00:01:58,570
+versiones, una con celdas combinadas
+
+56
+00:01:58,730 --> 00:02:00,650
+y otra sin combinar.
+
+57
+00:02:00,930 --> 00:02:03,050
+Y tres pruebas que cualquiera hace en
+
+58
+00:02:03,103 --> 00:02:04,410
+su trabajo:
+
+59
+00:02:04,470 --> 00:02:07,370
+sumar por zona, ordenar y filtrar.
+
+60
+00:02:07,770 --> 00:02:08,490
+Prueba uno:
+
+61
+00:02:08,650 --> 00:02:09,530
+sumar.
+
+62
+00:02:09,830 --> 00:02:12,570
+Con la tabla sin combinar,
+
+63
+00:02:12,650 --> 00:02:15,210
+sumar punto si de la zona Norte
+
+64
+00:02:15,397 --> 00:02:17,450
+da novecientos:
+
+65
+00:02:17,498 --> 00:02:20,330
+trescientos de Ana, cuatrocientos cincuenta de
+
+66
+00:02:20,410 --> 00:02:22,810
+Luis y ciento cincuenta de Marta.
+
+67
+00:02:23,090 --> 00:02:26,010
+Con las celdas combinadas, la misma
+
+68
+00:02:26,050 --> 00:02:27,850
+fórmula da trescientos.
+
+69
+00:02:28,026 --> 00:02:30,410
+Solo cuenta la venta de Ana.
+
+70
+00:02:30,810 --> 00:02:31,210
+¿Por qué?
+
+71
+00:02:31,250 --> 00:02:34,010
+Porque una celda combinada guarda el texto
+
+72
+00:02:34,074 --> 00:02:35,530
+solo en la primera celda.
+
+73
+00:02:36,250 --> 00:02:39,130
+A dos dice Norte, pero A tres
+
+74
+00:02:39,210 --> 00:02:41,210
+y A cuatro están vacías, aunque en
+
+75
+00:02:41,254 --> 00:02:43,210
+pantalla parezca que todo dice Norte.
+
+76
+00:02:43,434 --> 00:02:45,850
+Para Excel, las ventas de Luis y
+
+77
+00:02:45,914 --> 00:02:47,610
+Marta no tienen zona.
+
+78
+00:02:47,810 --> 00:02:48,650
+Y lo peor:
+
+79
+00:02:48,810 --> 00:02:50,490
+no aparece ningún error.
+
+80
+00:02:50,890 --> 00:02:52,130
+Prueba dos:
+
+81
+00:02:52,217 --> 00:02:55,210
+ordenar por ventas de mayor a menor.
+
+82
+00:02:55,430 --> 00:02:58,090
+Con las celdas combinadas, Excel se
+
+83
+00:02:58,150 --> 00:02:59,770
+niega y muestra este
+
+84
+00:02:59,840 --> 00:03:01,210
+mensaje:
+
+85
+00:03:01,242 --> 00:03:03,370
+para ello, es necesario que todas las
+
+86
+00:03:03,410 --> 00:03:06,010
+celdas combinadas tengan el mismo
+
+87
+00:03:06,101 --> 00:03:06,730
+tamaño.
+
+88
+00:03:06,997 --> 00:03:09,210
+No puedes ordenar tu propio
+
+89
+00:03:09,279 --> 00:03:10,010
+informe.
+
+90
+00:03:10,410 --> 00:03:11,290
+Prueba tres:
+
+91
+00:03:11,383 --> 00:03:12,650
+filtrar.
+
+92
+00:03:12,790 --> 00:03:14,970
+Activo el filtro y elijo la zona
+
+93
+00:03:15,050 --> 00:03:15,530
+Norte.
+
+94
+00:03:15,690 --> 00:03:17,850
+Excel muestra una sola fila:
+
+95
+00:03:17,903 --> 00:03:19,090
+la de Ana.
+
+96
+00:03:19,194 --> 00:03:21,850
+Luis y Marta desaparecen, porque sus celdas
+
+97
+00:03:21,877 --> 00:03:23,730
+de zona están vacías.
+
+98
+00:03:23,903 --> 00:03:26,250
+Si alguien revisa este filtro con prisa,
+
+99
+00:03:26,303 --> 00:03:27,770
+va a creer que Norte tiene un
+
+100
+00:03:27,818 --> 00:03:28,730
+solo vendedor.
+
+101
+00:03:29,130 --> 00:03:31,770
+Hice una prueba extra, porque muchos
+
+102
+00:03:31,823 --> 00:03:33,770
+piensan que una tabla dinámica lo arregla
+
+103
+00:03:33,834 --> 00:03:34,250
+todo.
+
+104
+00:03:34,450 --> 00:03:37,130
+Con los mismos datos combinados, la tabla
+
+105
+00:03:37,170 --> 00:03:40,170
+dinámica mostró Norte, trescientos.
+
+106
+00:03:40,390 --> 00:03:42,410
+Sur, quinientos.
+
+107
+00:03:42,610 --> 00:03:44,890
+Y una tercera zona llamada en blanco,
+
+108
+00:03:44,930 --> 00:03:46,410
+con mil ciento cincuenta.
+
+109
+00:03:46,677 --> 00:03:49,210
+El total general sí da mil
+
+110
+00:03:49,263 --> 00:03:52,010
+novecientos cincuenta, así que el informe parece
+
+111
+00:03:52,063 --> 00:03:52,650
+cuadrar.
+
+112
+00:03:52,826 --> 00:03:55,210
+Pero cuatro de las seis ventas
+
+113
+00:03:55,274 --> 00:03:57,530
+quedaron en una zona que no existe.
+
+114
+00:03:57,930 --> 00:03:59,050
+Y los problemas siguen.
+
+115
+00:03:59,162 --> 00:04:01,690
+Contar punto si de la zona
+
+116
+00:04:01,770 --> 00:04:04,730
+Norte da uno, cuando son tres vendedores.
+
+117
+00:04:05,130 --> 00:04:08,010
+Y si intentas pegar dos datos sobre
+
+118
+00:04:08,050 --> 00:04:10,170
+una parte de la celda combinada, Excel
+
+119
+00:04:10,200 --> 00:04:11,770
+muestra un error:
+
+120
+00:04:11,823 --> 00:04:13,290
+el área de copiar y el área
+
+121
+00:04:13,317 --> 00:04:15,370
+de pegado no tienen el mismo tamaño.
+
+122
+00:04:15,930 --> 00:04:18,410
+Cada tarea sencilla se vuelve una pelea
+
+123
+00:04:18,450 --> 00:04:19,210
+con el archivo.
+
+124
+00:04:19,610 --> 00:04:20,410
+El resultado:
+
+125
+00:04:20,490 --> 00:04:23,130
+con celdas combinadas, cero de tres pruebas
+
+126
+00:04:23,197 --> 00:04:24,330
+superadas.
+
+127
+00:04:24,463 --> 00:04:26,330
+La suma da un número equivocado sin
+
+128
+00:04:26,378 --> 00:04:28,730
+avisar, el orden se bloquea y el
+
+129
+00:04:28,787 --> 00:04:30,170
+filtro esconde datos.
+
+130
+00:04:30,490 --> 00:04:33,450
+Y la tabla dinámica inventa una zona
+
+131
+00:04:33,477 --> 00:04:34,170
+en blanco.
+
+132
+00:04:34,450 --> 00:04:37,450
+Sin combinar, las tres pruebas salen bien
+
+133
+00:04:37,477 --> 00:04:38,490
+al primer intento.
+
+134
+00:04:38,890 --> 00:04:41,130
+Y la diferencia visual entre las dos
+
+135
+00:04:41,210 --> 00:04:42,650
+tablas es mínima.
+
+136
+00:04:43,050 --> 00:04:45,210
+Entonces, ¿cómo logro que se vea bonito?
+
+137
+00:04:45,350 --> 00:04:47,530
+Con centrar en la selección.
+
+138
+00:04:47,797 --> 00:04:49,050
+Seleccionas las
+
+139
+00:04:49,090 --> 00:04:51,690
+celdas, abres formato de
+
+140
+00:04:51,770 --> 00:04:54,410
+celdas, vas a alineación,
+
+141
+00:04:54,890 --> 00:04:57,370
+y en horizontal eliges centrar en la
+
+142
+00:04:57,434 --> 00:04:58,730
+selección.
+
+143
+00:04:58,970 --> 00:05:01,930
+El texto se ve centrado sobre
+
+144
+00:05:02,010 --> 00:05:04,250
+varias columnas, exactamente igual que
+
+145
+00:05:04,307 --> 00:05:07,050
+combinado, pero cada celda
+
+146
+00:05:07,103 --> 00:05:08,930
+sigue siendo independiente.
+
+147
+00:05:09,017 --> 00:05:10,490
+Ideal para los títulos.
+
+148
+00:05:10,810 --> 00:05:12,330
+Un atajo:
+
+149
+00:05:12,400 --> 00:05:15,290
+control uno abre formato de celdas
+
+150
+00:05:15,336 --> 00:05:16,170
+directamente.
+
+151
+00:05:16,570 --> 00:05:18,410
+Y si ya tenías un título
+
+152
+00:05:18,467 --> 00:05:20,490
+combinado, primero lo
+
+153
+00:05:20,550 --> 00:05:22,970
+descombinas y después aplicas
+
+154
+00:05:23,077 --> 00:05:24,570
+centrar en la selección.
+
+155
+00:05:24,970 --> 00:05:27,130
+¿Y para las zonas, que van en
+
+156
+00:05:27,190 --> 00:05:27,770
+filas?
+
+157
+00:05:28,037 --> 00:05:30,410
+La regla es escribir la zona en
+
+158
+00:05:30,490 --> 00:05:31,290
+cada fila.
+
+159
+00:05:31,517 --> 00:05:34,050
+Norte, Norte,
+
+160
+00:05:34,123 --> 00:05:34,570
+Norte.
+
+161
+00:05:34,810 --> 00:05:37,370
+Se ve repetido, sí, pero es lo
+
+162
+00:05:37,430 --> 00:05:38,010
+correcto.
+
+163
+00:05:38,223 --> 00:05:41,130
+Si te molesta visualmente, puedes usar una
+
+164
+00:05:41,183 --> 00:05:43,850
+tabla dinámica para el informe impreso, que
+
+165
+00:05:43,910 --> 00:05:46,330
+agrupa las zonas sin romper los datos.
+
+166
+00:05:46,730 --> 00:05:49,210
+Y el truco que te prometí, para
+
+167
+00:05:49,256 --> 00:05:51,610
+cuando recibes una tabla llena de
+
+168
+00:05:51,667 --> 00:05:52,570
+combinadas.
+
+169
+00:05:52,757 --> 00:05:55,210
+Selecciona la columna y desactiva
+
+170
+00:05:55,274 --> 00:05:56,570
+combinar y centrar.
+
+171
+00:05:56,710 --> 00:05:58,490
+Las celdas quedan vacías.
+
+172
+00:05:58,757 --> 00:06:01,210
+Ahora ve a buscar y seleccionar, ir
+
+173
+00:06:01,390 --> 00:06:04,250
+a especial, y elige celdas en blanco.
+
+174
+00:06:04,570 --> 00:06:07,290
+Escribe igual y la celda de arriba,
+
+175
+00:06:07,310 --> 00:06:09,850
+por ejemplo A dos, y presiona
+
+176
+00:06:09,930 --> 00:06:11,050
+control Enter.
+
+177
+00:06:11,230 --> 00:06:13,530
+Todas las vacías se llenan con la
+
+178
+00:06:13,578 --> 00:06:14,330
+zona de arriba.
+
+179
+00:06:14,597 --> 00:06:16,970
+Al final, copia y pega como
+
+180
+00:06:17,040 --> 00:06:17,690
+valores.
+
+181
+00:06:17,818 --> 00:06:18,890
+Listo:
+
+182
+00:06:18,930 --> 00:06:21,690
+sumar punto si vuelve a dar novecientos.
+
+183
+00:06:22,090 --> 00:06:23,530
+Entonces, ¿nunca se puede combinar?
+
+184
+00:06:23,690 --> 00:06:25,850
+Sí se puede, en lugares donde nadie
+
+185
+00:06:25,877 --> 00:06:26,650
+va a calcular.
+
+186
+00:06:26,863 --> 00:06:28,810
+El título de un formulario que se
+
+187
+00:06:28,874 --> 00:06:31,690
+imprime, el encabezado de una factura o
+
+188
+00:06:31,730 --> 00:06:32,570
+una portada.
+
+189
+00:06:32,837 --> 00:06:34,810
+La pregunta que debes hacerte es una
+
+190
+00:06:34,890 --> 00:06:35,290
+sola:
+
+191
+00:06:35,410 --> 00:06:38,410
+¿alguien va a sumar, ordenar o filtrar
+
+192
+00:06:38,463 --> 00:06:39,290
+estas celdas?
+
+193
+00:06:39,530 --> 00:06:42,090
+Si la respuesta es sí, no las
+
+194
+00:06:42,170 --> 00:06:42,890
+combines.
+
+195
+00:06:43,290 --> 00:06:45,370
+Cuando me llega un archivo para revisar,
+
+196
+00:06:45,397 --> 00:06:47,690
+lo primero que busco son celdas combinadas
+
+197
+00:06:47,717 --> 00:06:48,490
+en los datos.
+
+198
+00:06:48,890 --> 00:06:51,370
+Casi siempre explican por qué una suma
+
+199
+00:06:51,490 --> 00:06:53,050
+o un filtro no cuadran.
+
+200
+00:06:53,450 --> 00:06:54,330
+El veredicto:
+
+201
+00:06:54,490 --> 00:06:57,450
+combinar celdas no es un pecado
+
+202
+00:06:57,530 --> 00:06:58,650
+en todas partes.
+
+203
+00:06:58,863 --> 00:07:00,970
+En un título o en un formulario
+
+204
+00:07:01,030 --> 00:07:02,650
+impreso, no hace daño.
+
+205
+00:07:02,810 --> 00:07:05,450
+Pero dentro de los datos, nunca.
+
+206
+00:07:05,797 --> 00:07:07,610
+Lo que sigue valiendo:
+
+207
+00:07:07,797 --> 00:07:10,330
+un dato en cada fila, y centrar
+
+208
+00:07:10,383 --> 00:07:12,010
+en la selección para que se vea
+
+209
+00:07:12,090 --> 00:07:12,930
+bien.
+
+210
+00:07:13,103 --> 00:07:15,050
+Lo que deberías dejar de hacer:
+
+211
+00:07:15,226 --> 00:07:18,170
+combinar celdas en cualquier tabla que alguien
+
+212
+00:07:18,210 --> 00:07:20,730
+vaya a sumar, ordenar o filtrar.
+
+213
+00:07:21,130 --> 00:07:22,810
+Te dejo un reto para practicar.
+
+214
+00:07:23,030 --> 00:07:25,850
+Busca un archivo con celdas combinadas en
+
+215
+00:07:25,890 --> 00:07:28,090
+una columna de datos, o crea uno
+
+216
+00:07:28,150 --> 00:07:29,210
+con tres zonas.
+
+217
+00:07:29,410 --> 00:07:32,010
+Descombínalo y rellena las celdas
+
+218
+00:07:32,070 --> 00:07:34,090
+vacías con el truco de ir a
+
+219
+00:07:34,161 --> 00:07:36,890
+especial, en menos de un minuto.
+
+220
+00:07:37,030 --> 00:07:39,210
+Después prueba de nuevo la suma, el
+
+221
+00:07:39,277 --> 00:07:40,490
+orden y el filtro.
+
+222
+00:07:40,690 --> 00:07:43,290
+Vas a ver la diferencia de inmediato.
+
+223
+00:07:43,690 --> 00:07:45,130
+Cuéntame en los comentarios:
+
+224
+00:07:45,450 --> 00:07:48,090
+¿tienes en tu trabajo algún archivo lleno
+
+225
+00:07:48,143 --> 00:07:49,530
+de celdas combinadas?
+
+226
+00:07:49,810 --> 00:07:52,410
+¿Y quién se atreve a descombinarlo?
+
+227
+00:07:52,810 --> 00:07:54,810
+En el canal tienes videos de tablas,
+
+228
+00:07:54,874 --> 00:07:57,370
+filtros y tablas dinámicas que explican estos
+
+229
+00:07:57,410 --> 00:08:00,330
+temas con mayor profundidad, con pantallas reales
+
+230
+00:08:00,357 --> 00:08:00,810
+de Excel.
+
+231
+00:08:01,250 --> 00:08:03,610
+Y pásate por la tienda, en edwin
+
+232
+00:08:03,650 --> 00:08:06,170
+ortiz punto net, donde encontrarás muchas
+
+233
+00:08:06,210 --> 00:08:07,850
+soluciones hechas con Excel.
+
+234
+00:08:08,250 --> 00:08:10,410
+En el próximo video pongo a prueba
+
+235
+00:08:10,530 --> 00:08:12,890
+a las tablas dinámicas contra las fórmulas
+
+236
+00:08:12,947 --> 00:08:14,010
+nuevas de Excel.
+
+237
+00:08:14,250 --> 00:08:16,010
+¿Siguen siendo necesarias?
+
+238
+00:08:16,210 --> 00:08:19,050
+Suscríbete para no perdértelo.
+
+239
+00:08:19,090 --> 00:08:20,090
+Y recuerda:
+
+240
+00:08:20,183 --> 00:08:23,130
+vamos en busca del poder tecnológico.

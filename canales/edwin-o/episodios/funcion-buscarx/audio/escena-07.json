@@ -1,0 +1,355 @@
+{
+  "num": "07",
+  "titulo": "Ejemplo 2: cuando el código no existe",
+  "texto": "Segundo ejemplo. ¿Qué pasa si busco un código que no existe, como el P novecientos noventa y nueve? Excel devuelve el error ene de, de no disponible. Para que se vea mejor, uso el cuarto argumento: agrego un punto y coma, y entre comillas, no existe. Ahora, en lugar del error, aparece un mensaje claro. Con buscar uve necesitabas otra función para eso. Con buscar equis, ya viene incluido.",
+  "texto_tts": "Segundo ejemplo. ¿Qué pasa si busco un código que no existe, como el P novecientos noventa y nueve? Excel devuelve el error ene de, de no disponible. Para que se vea mejor, uso el cuarto argumento: agrego un punto y coma, y entre comillas, no existe. Ahora, en lugar del error, aparece un mensaje claro. Con buscar uve necesitabas otra función para eso. Con buscar equis, ya viene incluido.",
+  "modelo": "eleven_v3",
+  "duracion": 29.52,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.38,
+      "fin": 0.88
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 1.16,
+      "fin": 1.52
+    },
+    {
+      "texto": "pasa",
+      "inicio": 1.568,
+      "fin": 1.76
+    },
+    {
+      "texto": "si",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "busco",
+      "inicio": 1.98,
+      "fin": 2.24
+    },
+    {
+      "texto": "un",
+      "inicio": 2.293,
+      "fin": 2.4
+    },
+    {
+      "texto": "código",
+      "inicio": 2.457,
+      "fin": 2.8
+    },
+    {
+      "texto": "que",
+      "inicio": 2.84,
+      "fin": 2.96
+    },
+    {
+      "texto": "no",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "existe,",
+      "inicio": 3.12,
+      "fin": 3.76
+    },
+    {
+      "texto": "como",
+      "inicio": 3.792,
+      "fin": 3.92
+    },
+    {
+      "texto": "el",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "P",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 4.373,
+      "fin": 4.88
+    },
+    {
+      "texto": "noventa",
+      "inicio": 4.96,
+      "fin": 5.28
+    },
+    {
+      "texto": "y",
+      "inicio": 5.36,
+      "fin": 5.44
+    },
+    {
+      "texto": "nueve?",
+      "inicio": 5.48,
+      "fin": 5.92
+    },
+    {
+      "texto": "Excel",
+      "inicio": 6.12,
+      "fin": 7.12
+    },
+    {
+      "texto": "devuelve",
+      "inicio": 7.173,
+      "fin": 7.6
+    },
+    {
+      "texto": "el",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "error",
+      "inicio": 7.733,
+      "fin": 8.0
+    },
+    {
+      "texto": "ene",
+      "inicio": 8.16,
+      "fin": 8.72
+    },
+    {
+      "texto": "de,",
+      "inicio": 8.8,
+      "fin": 9.04
+    },
+    {
+      "texto": "de",
+      "inicio": 9.12,
+      "fin": 9.28
+    },
+    {
+      "texto": "no",
+      "inicio": 9.333,
+      "fin": 9.44
+    },
+    {
+      "texto": "disponible.",
+      "inicio": 9.498,
+      "fin": 10.16
+    },
+    {
+      "texto": "Para",
+      "inicio": 10.352,
+      "fin": 11.12
+    },
+    {
+      "texto": "que",
+      "inicio": 11.16,
+      "fin": 11.28
+    },
+    {
+      "texto": "se",
+      "inicio": 11.333,
+      "fin": 11.44
+    },
+    {
+      "texto": "vea",
+      "inicio": 11.467,
+      "fin": 11.6
+    },
+    {
+      "texto": "mejor,",
+      "inicio": 11.68,
+      "fin": 12.72
+    },
+    {
+      "texto": "uso",
+      "inicio": 12.78,
+      "fin": 12.96
+    },
+    {
+      "texto": "el",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 13.093,
+      "fin": 13.44
+    },
+    {
+      "texto": "argumento:",
+      "inicio": 13.502,
+      "fin": 14.48
+    },
+    {
+      "texto": "agrego",
+      "inicio": 14.613,
+      "fin": 15.12
+    },
+    {
+      "texto": "un",
+      "inicio": 15.147,
+      "fin": 15.2
+    },
+    {
+      "texto": "punto",
+      "inicio": 15.253,
+      "fin": 15.52
+    },
+    {
+      "texto": "y",
+      "inicio": 15.62,
+      "fin": 15.72
+    },
+    {
+      "texto": "coma,",
+      "inicio": 15.76,
+      "fin": 16.0
+    },
+    {
+      "texto": "y",
+      "inicio": 16.24,
+      "fin": 16.48
+    },
+    {
+      "texto": "entre",
+      "inicio": 16.52,
+      "fin": 16.72
+    },
+    {
+      "texto": "comillas,",
+      "inicio": 16.76,
+      "fin": 17.44
+    },
+    {
+      "texto": "no",
+      "inicio": 17.573,
+      "fin": 17.84
+    },
+    {
+      "texto": "existe.",
+      "inicio": 17.92,
+      "fin": 18.56
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 18.933,
+      "fin": 20.0
+    },
+    {
+      "texto": "en",
+      "inicio": 20.027,
+      "fin": 20.08
+    },
+    {
+      "texto": "lugar",
+      "inicio": 20.133,
+      "fin": 20.4
+    },
+    {
+      "texto": "del",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "error,",
+      "inicio": 20.613,
+      "fin": 21.04
+    },
+    {
+      "texto": "aparece",
+      "inicio": 21.093,
+      "fin": 21.44
+    },
+    {
+      "texto": "un",
+      "inicio": 21.467,
+      "fin": 21.52
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 21.58,
+      "fin": 22.0
+    },
+    {
+      "texto": "claro.",
+      "inicio": 22.067,
+      "fin": 22.48
+    },
+    {
+      "texto": "Con",
+      "inicio": 22.76,
+      "fin": 23.6
+    },
+    {
+      "texto": "buscar",
+      "inicio": 23.657,
+      "fin": 24.0
+    },
+    {
+      "texto": "uve",
+      "inicio": 24.12,
+      "fin": 24.48
+    },
+    {
+      "texto": "necesitabas",
+      "inicio": 24.56,
+      "fin": 25.36
+    },
+    {
+      "texto": "otra",
+      "inicio": 25.424,
+      "fin": 25.68
+    },
+    {
+      "texto": "función",
+      "inicio": 25.73,
+      "fin": 26.08
+    },
+    {
+      "texto": "para",
+      "inicio": 26.128,
+      "fin": 26.32
+    },
+    {
+      "texto": "eso.",
+      "inicio": 26.4,
+      "fin": 27.04
+    },
+    {
+      "texto": "Con",
+      "inicio": 27.14,
+      "fin": 27.44
+    },
+    {
+      "texto": "buscar",
+      "inicio": 27.486,
+      "fin": 27.76
+    },
+    {
+      "texto": "equis,",
+      "inicio": 27.86,
+      "fin": 28.56
+    },
+    {
+      "texto": "ya",
+      "inicio": 28.613,
+      "fin": 28.72
+    },
+    {
+      "texto": "viene",
+      "inicio": 28.76,
+      "fin": 28.96
+    },
+    {
+      "texto": "incluido.",
+      "inicio": 29.008,
+      "fin": 29.52
+    }
+  ]
+}

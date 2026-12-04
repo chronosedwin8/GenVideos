@@ -1,0 +1,504 @@
+{
+  "num": "05",
+  "titulo": "El escenario",
+  "texto": "El escenario: una exportación de ventas que llega de dos sistemas distintos. Ocho filas, con seis trampas. Una fecha en formato año, mes y día. Otra escrita con letras: seis abr dos mil veintiséis. Montos con signo de pesos, con punto de miles y con coma decimal. Un N A donde debería haber un número. Y una fila repetida. Lo correcto, que calculé a mano y verifiqué, son siete ventas que suman seis mil trescientos uno con veinticinco. Y el jefe pide: Necesito las ventas limpias, por cliente y por mes, para la reunión de hoy.",
+  "texto_tts": "El escenario: una exportación de ventas que llega de dos sistemas distintos. Ocho filas, con seis trampas. Una fecha en formato año, mes y día. Otra escrita con letras: seis abr dos mil veintiséis. Montos con signo de pesos, con punto de miles y con coma decimal. Un N A donde debería haber un número. Y una fila repetida. Lo correcto, que calculé a mano y verifiqué, son siete ventas que suman seis mil trescientos uno con veinticinco. Y el jefe pide: {jefe}Necesito las ventas limpias, por cliente y por mes, para la reunión de hoy.{/jefe}",
+  "modelo": "eleven_v3",
+  "duracion": 42.41,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "escenario:",
+      "inicio": 0.14,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 1.0,
+      "fin": 1.6
+    },
+    {
+      "texto": "exportación",
+      "inicio": 1.657,
+      "fin": 2.24
+    },
+    {
+      "texto": "de",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "ventas",
+      "inicio": 2.389,
+      "fin": 2.8
+    },
+    {
+      "texto": "que",
+      "inicio": 2.84,
+      "fin": 2.96
+    },
+    {
+      "texto": "llega",
+      "inicio": 2.992,
+      "fin": 3.2
+    },
+    {
+      "texto": "de",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "sistemas",
+      "inicio": 3.564,
+      "fin": 3.92
+    },
+    {
+      "texto": "distintos.",
+      "inicio": 3.98,
+      "fin": 4.72
+    },
+    {
+      "texto": "Ocho",
+      "inicio": 5.08,
+      "fin": 5.52
+    },
+    {
+      "texto": "filas,",
+      "inicio": 5.6,
+      "fin": 6.16
+    },
+    {
+      "texto": "con",
+      "inicio": 6.28,
+      "fin": 6.64
+    },
+    {
+      "texto": "seis",
+      "inicio": 6.688,
+      "fin": 6.88
+    },
+    {
+      "texto": "trampas.",
+      "inicio": 6.933,
+      "fin": 7.68
+    },
+    {
+      "texto": "Una",
+      "inicio": 7.88,
+      "fin": 8.48
+    },
+    {
+      "texto": "fecha",
+      "inicio": 8.533,
+      "fin": 8.8
+    },
+    {
+      "texto": "en",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "formato",
+      "inicio": 8.95,
+      "fin": 9.44
+    },
+    {
+      "texto": "año,",
+      "inicio": 9.58,
+      "fin": 10.24
+    },
+    {
+      "texto": "mes",
+      "inicio": 10.34,
+      "fin": 10.64
+    },
+    {
+      "texto": "y",
+      "inicio": 10.72,
+      "fin": 10.8
+    },
+    {
+      "texto": "día.",
+      "inicio": 10.9,
+      "fin": 11.28
+    },
+    {
+      "texto": "Otra",
+      "inicio": 11.72,
+      "fin": 12.32
+    },
+    {
+      "texto": "escrita",
+      "inicio": 12.377,
+      "fin": 12.8
+    },
+    {
+      "texto": "con",
+      "inicio": 12.84,
+      "fin": 12.96
+    },
+    {
+      "texto": "letras:",
+      "inicio": 13.051,
+      "fin": 14.16
+    },
+    {
+      "texto": "seis",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "abr",
+      "inicio": 14.693,
+      "fin": 15.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.26,
+      "fin": 15.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 15.653,
+      "fin": 16.56
+    },
+    {
+      "texto": "Montos",
+      "inicio": 16.816,
+      "fin": 17.92
+    },
+    {
+      "texto": "con",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "signo",
+      "inicio": 18.128,
+      "fin": 18.4
+    },
+    {
+      "texto": "de",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 18.573,
+      "fin": 19.12
+    },
+    {
+      "texto": "con",
+      "inicio": 19.22,
+      "fin": 19.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.587,
+      "fin": 19.92
+    },
+    {
+      "texto": "de",
+      "inicio": 19.973,
+      "fin": 20.08
+    },
+    {
+      "texto": "miles",
+      "inicio": 20.16,
+      "fin": 20.56
+    },
+    {
+      "texto": "y",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "texto": "con",
+      "inicio": 20.78,
+      "fin": 20.96
+    },
+    {
+      "texto": "coma",
+      "inicio": 21.024,
+      "fin": 21.28
+    },
+    {
+      "texto": "decimal.",
+      "inicio": 21.35,
+      "fin": 22.52
+    },
+    {
+      "texto": "Un",
+      "inicio": 22.747,
+      "fin": 23.2
+    },
+    {
+      "texto": "N",
+      "inicio": 23.44,
+      "fin": 23.68
+    },
+    {
+      "texto": "A",
+      "inicio": 23.84,
+      "fin": 24.0
+    },
+    {
+      "texto": "donde",
+      "inicio": 24.08,
+      "fin": 24.48
+    },
+    {
+      "texto": "debería",
+      "inicio": 24.52,
+      "fin": 24.8
+    },
+    {
+      "texto": "haber",
+      "inicio": 24.84,
+      "fin": 25.04
+    },
+    {
+      "texto": "un",
+      "inicio": 25.067,
+      "fin": 25.12
+    },
+    {
+      "texto": "número.",
+      "inicio": 25.177,
+      "fin": 25.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 26.04,
+      "fin": 26.48
+    },
+    {
+      "texto": "una",
+      "inicio": 26.52,
+      "fin": 26.64
+    },
+    {
+      "texto": "fila",
+      "inicio": 26.704,
+      "fin": 26.96
+    },
+    {
+      "texto": "repetida.",
+      "inicio": 27.013,
+      "fin": 27.6
+    },
+    {
+      "texto": "Lo",
+      "inicio": 27.92,
+      "fin": 28.56
+    },
+    {
+      "texto": "correcto,",
+      "inicio": 28.62,
+      "fin": 29.2
+    },
+    {
+      "texto": "que",
+      "inicio": 29.26,
+      "fin": 29.44
+    },
+    {
+      "texto": "calculé",
+      "inicio": 29.497,
+      "fin": 29.92
+    },
+    {
+      "texto": "a",
+      "inicio": 29.96,
+      "fin": 30.0
+    },
+    {
+      "texto": "mano",
+      "inicio": 30.048,
+      "fin": 30.24
+    },
+    {
+      "texto": "y",
+      "inicio": 30.28,
+      "fin": 30.32
+    },
+    {
+      "texto": "verifiqué,",
+      "inicio": 30.36,
+      "fin": 31.36
+    },
+    {
+      "texto": "son",
+      "inicio": 31.42,
+      "fin": 31.6
+    },
+    {
+      "texto": "siete",
+      "inicio": 31.72,
+      "fin": 32.0
+    },
+    {
+      "texto": "ventas",
+      "inicio": 32.08,
+      "fin": 32.56
+    },
+    {
+      "texto": "que",
+      "inicio": 32.62,
+      "fin": 32.8
+    },
+    {
+      "texto": "suman",
+      "inicio": 32.86,
+      "fin": 33.36
+    },
+    {
+      "texto": "seis",
+      "inicio": 33.456,
+      "fin": 33.84
+    },
+    {
+      "texto": "mil",
+      "inicio": 33.92,
+      "fin": 34.16
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 34.24,
+      "fin": 34.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 34.96,
+      "fin": 35.2
+    },
+    {
+      "texto": "con",
+      "inicio": 35.28,
+      "fin": 35.52
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 35.547,
+      "fin": 37.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 37.24,
+      "fin": 37.28
+    },
+    {
+      "texto": "el",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "jefe",
+      "inicio": 37.4,
+      "fin": 37.68
+    },
+    {
+      "texto": "pide:",
+      "inicio": 37.72,
+      "fin": 38.16
+    },
+    {
+      "texto": "Necesito",
+      "inicio": 38.41,
+      "fin": 38.89,
+      "voz": "jefe"
+    },
+    {
+      "texto": "las",
+      "inicio": 38.91,
+      "fin": 38.97,
+      "voz": "jefe"
+    },
+    {
+      "texto": "ventas",
+      "inicio": 39.027,
+      "fin": 39.37,
+      "voz": "jefe"
+    },
+    {
+      "texto": "limpias,",
+      "inicio": 39.41,
+      "fin": 40.09,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 40.11,
+      "fin": 40.17,
+      "voz": "jefe"
+    },
+    {
+      "texto": "cliente",
+      "inicio": 40.22,
+      "fin": 40.57,
+      "voz": "jefe"
+    },
+    {
+      "texto": "y",
+      "inicio": 40.61,
+      "fin": 40.65,
+      "voz": "jefe"
+    },
+    {
+      "texto": "por",
+      "inicio": 40.69,
+      "fin": 40.81,
+      "voz": "jefe"
+    },
+    {
+      "texto": "mes,",
+      "inicio": 40.89,
+      "fin": 41.29,
+      "voz": "jefe"
+    },
+    {
+      "texto": "para",
+      "inicio": 41.322,
+      "fin": 41.45,
+      "voz": "jefe"
+    },
+    {
+      "texto": "la",
+      "inicio": 41.477,
+      "fin": 41.53,
+      "voz": "jefe"
+    },
+    {
+      "texto": "reunión",
+      "inicio": 41.578,
+      "fin": 41.93,
+      "voz": "jefe"
+    },
+    {
+      "texto": "de",
+      "inicio": 41.957,
+      "fin": 42.01,
+      "voz": "jefe"
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 42.07,
+      "fin": 42.41,
+      "voz": "jefe"
+    }
+  ]
+}

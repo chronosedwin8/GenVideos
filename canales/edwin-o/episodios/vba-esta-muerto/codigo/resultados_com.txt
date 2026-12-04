@@ -1,0 +1,5 @@
+Pruebas del 30 nov 2026 en Excel para Microsoft 365 en español (COM).
+Excel 16.0 (build 20625.0): VBA disponible y ejecutándose el 30/11/2026
+Macro que escribe celda por celda (20.000 filas): 2.50 s · la misma lógica con una matriz en memoria: 0.061 s (×41) · mismos resultados: True
+Archivo .xlsm con marca de internet (ZoneId=3), abierto con la seguridad del usuario: la macro NO se ejecutó → No se puede ejecutar la macro "'reporte_macro.xlsm'!ConMatriz". Puede que la macro no esté disponible en este libro o que se hayan deshabilitado todas las macros.
+El mismo archivo sin la marca: la macro NO se ejecutó → No se puede ejecutar la macro "'reporte_macro.xlsm'!ConMatriz". Puede que la macro no esté disponible en este libro o que se hayan deshabilitado todas las macros.

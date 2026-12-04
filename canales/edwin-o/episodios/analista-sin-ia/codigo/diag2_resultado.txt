@@ -1,0 +1,8 @@
+Prueba | Resultado
+Culture es-ES | ERROR
+Culture es-CO | ERROR
+Culture es-MX | ERROR
+Format d MMM yyyy es-ES | ERROR
+«6 abr. 2026» es-ES | 6/04/2026
+Format d MMM. yyyy es-ES con punto | ERROR
+Reemplazar abr por /04/ | 6/04/2026

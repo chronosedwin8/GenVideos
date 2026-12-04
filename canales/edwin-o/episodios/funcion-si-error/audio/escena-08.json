@@ -1,0 +1,385 @@
+{
+  "num": "08",
+  "titulo": "Ejemplo 3: el cero que daña el promedio",
+  "texto": "Tercer ejemplo, y aquí empieza lo interesante. Si promedio la columna donde puse ceros, me da treinta. Pero eso está mal, porque el cero de la tienda norte no es una venta real: es un cálculo que no se pudo hacer. Si en lugar del cero uso comillas vacías, promedio ignora esa celda, y el promedio correcto es cuarenta y cinco. El valor que eliges en si error cambia los resultados de toda la hoja.",
+  "texto_tts": "Tercer ejemplo, y aquí empieza lo interesante. Si promedio la columna donde puse ceros, me da treinta. Pero eso está mal, porque el cero de la tienda norte no es una venta real: es un cálculo que no se pudo hacer. Si en lugar del cero uso comillas vacías, promedio ignora esa celda, y el promedio correcto es cuarenta y cinco. El valor que eliges en si error cambia los resultados de toda la hoja.",
+  "modelo": "eleven_v3",
+  "duracion": 35.6,
+  "palabras": [
+    {
+      "texto": "Tercer",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 0.31,
+      "fin": 1.28
+    },
+    {
+      "texto": "y",
+      "inicio": 1.32,
+      "fin": 1.36
+    },
+    {
+      "texto": "aquí",
+      "inicio": 1.392,
+      "fin": 1.52
+    },
+    {
+      "texto": "empieza",
+      "inicio": 1.56,
+      "fin": 1.84
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "interesante.",
+      "inicio": 2.04,
+      "fin": 2.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.147,
+      "fin": 3.84
+    },
+    {
+      "texto": "promedio",
+      "inicio": 3.92,
+      "fin": 4.64
+    },
+    {
+      "texto": "la",
+      "inicio": 4.747,
+      "fin": 4.96
+    },
+    {
+      "texto": "columna",
+      "inicio": 5.02,
+      "fin": 5.44
+    },
+    {
+      "texto": "donde",
+      "inicio": 5.493,
+      "fin": 5.76
+    },
+    {
+      "texto": "puse",
+      "inicio": 5.8,
+      "fin": 6.16
+    },
+    {
+      "texto": "ceros,",
+      "inicio": 6.24,
+      "fin": 6.88
+    },
+    {
+      "texto": "me",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "da",
+      "inicio": 7.44,
+      "fin": 7.6
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 7.72,
+      "fin": 8.64
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.896,
+      "fin": 9.92
+    },
+    {
+      "texto": "eso",
+      "inicio": 9.96,
+      "fin": 10.08
+    },
+    {
+      "texto": "está",
+      "inicio": 10.128,
+      "fin": 10.32
+    },
+    {
+      "texto": "mal,",
+      "inicio": 10.38,
+      "fin": 11.12
+    },
+    {
+      "texto": "porque",
+      "inicio": 11.166,
+      "fin": 11.44
+    },
+    {
+      "texto": "el",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "cero",
+      "inicio": 11.64,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "la",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "tienda",
+      "inicio": 12.133,
+      "fin": 12.48
+    },
+    {
+      "texto": "norte",
+      "inicio": 12.52,
+      "fin": 12.96
+    },
+    {
+      "texto": "no",
+      "inicio": 13.067,
+      "fin": 13.28
+    },
+    {
+      "texto": "es",
+      "inicio": 13.36,
+      "fin": 13.52
+    },
+    {
+      "texto": "una",
+      "inicio": 13.56,
+      "fin": 13.68
+    },
+    {
+      "texto": "venta",
+      "inicio": 13.747,
+      "fin": 14.08
+    },
+    {
+      "texto": "real:",
+      "inicio": 14.16,
+      "fin": 15.12
+    },
+    {
+      "texto": "es",
+      "inicio": 15.173,
+      "fin": 15.28
+    },
+    {
+      "texto": "un",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "cálculo",
+      "inicio": 15.56,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.24,
+      "fin": 16.48
+    },
+    {
+      "texto": "no",
+      "inicio": 16.56,
+      "fin": 16.72
+    },
+    {
+      "texto": "se",
+      "inicio": 16.8,
+      "fin": 16.96
+    },
+    {
+      "texto": "pudo",
+      "inicio": 17.056,
+      "fin": 17.44
+    },
+    {
+      "texto": "hacer.",
+      "inicio": 17.547,
+      "fin": 18.24
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.667,
+      "fin": 19.52
+    },
+    {
+      "texto": "en",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "lugar",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "del",
+      "inicio": 19.98,
+      "fin": 20.16
+    },
+    {
+      "texto": "cero",
+      "inicio": 20.28,
+      "fin": 20.64
+    },
+    {
+      "texto": "uso",
+      "inicio": 20.76,
+      "fin": 21.12
+    },
+    {
+      "texto": "comillas",
+      "inicio": 21.18,
+      "fin": 21.6
+    },
+    {
+      "texto": "vacías,",
+      "inicio": 21.68,
+      "fin": 22.48
+    },
+    {
+      "texto": "promedio",
+      "inicio": 22.624,
+      "fin": 23.44
+    },
+    {
+      "texto": "ignora",
+      "inicio": 23.56,
+      "fin": 24.16
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "celda,",
+      "inicio": 24.4,
+      "fin": 24.88
+    },
+    {
+      "texto": "y",
+      "inicio": 25.2,
+      "fin": 25.52
+    },
+    {
+      "texto": "el",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "promedio",
+      "inicio": 25.664,
+      "fin": 26.08
+    },
+    {
+      "texto": "correcto",
+      "inicio": 26.15,
+      "fin": 26.72
+    },
+    {
+      "texto": "es",
+      "inicio": 26.8,
+      "fin": 26.96
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 27.013,
+      "fin": 27.44
+    },
+    {
+      "texto": "y",
+      "inicio": 27.48,
+      "fin": 27.52
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 27.6,
+      "fin": 28.08
+    },
+    {
+      "texto": "El",
+      "inicio": 28.56,
+      "fin": 29.52
+    },
+    {
+      "texto": "valor",
+      "inicio": 29.587,
+      "fin": 29.92
+    },
+    {
+      "texto": "que",
+      "inicio": 29.96,
+      "fin": 30.08
+    },
+    {
+      "texto": "eliges",
+      "inicio": 30.144,
+      "fin": 30.64
+    },
+    {
+      "texto": "en",
+      "inicio": 30.72,
+      "fin": 30.88
+    },
+    {
+      "texto": "si",
+      "inicio": 30.987,
+      "fin": 31.2
+    },
+    {
+      "texto": "error",
+      "inicio": 31.293,
+      "fin": 31.76
+    },
+    {
+      "texto": "cambia",
+      "inicio": 31.888,
+      "fin": 32.56
+    },
+    {
+      "texto": "los",
+      "inicio": 32.6,
+      "fin": 32.72
+    },
+    {
+      "texto": "resultados",
+      "inicio": 32.807,
+      "fin": 33.68
+    },
+    {
+      "texto": "de",
+      "inicio": 33.813,
+      "fin": 34.08
+    },
+    {
+      "texto": "toda",
+      "inicio": 34.208,
+      "fin": 34.72
+    },
+    {
+      "texto": "la",
+      "inicio": 34.827,
+      "fin": 35.04
+    },
+    {
+      "texto": "hoja.",
+      "inicio": 35.147,
+      "fin": 35.6
+    }
+  ]
+}

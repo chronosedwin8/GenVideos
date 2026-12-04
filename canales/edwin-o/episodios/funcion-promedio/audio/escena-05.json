@@ -1,0 +1,345 @@
+{
+  "num": "05",
+  "titulo": "La sintaxis",
+  "texto": "La sintaxis es igual a la de suma. Igual, promedio, abres paréntesis, y le das el rango de números. También puedes darle varios rangos o números sueltos, separados con punto y coma. Y algo importante: promedio solo tiene en cuenta los números. Las celdas vacías y los textos los ignora. Eso es una ventaja, pero también es la trampa del principio. Ya vas a ver por qué.",
+  "texto_tts": "La sintaxis es igual a la de suma. Igual, promedio, abres paréntesis, y le das el rango de números. También puedes darle varios rangos o números sueltos, separados con punto y coma. Y algo importante: promedio solo tiene en cuenta los números. Las celdas vacías y los textos los ignora. Eso es una ventaja, pero también es la trampa del principio. Ya vas a ver por qué.",
+  "modelo": "eleven_v3",
+  "duracion": 28.88,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "sintaxis",
+      "inicio": 0.144,
+      "fin": 0.72
+    },
+    {
+      "texto": "es",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "igual",
+      "inicio": 0.96,
+      "fin": 1.36
+    },
+    {
+      "texto": "a",
+      "inicio": 1.56,
+      "fin": 1.76
+    },
+    {
+      "texto": "la",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "suma.",
+      "inicio": 2.096,
+      "fin": 2.56
+    },
+    {
+      "texto": "Igual,",
+      "inicio": 2.827,
+      "fin": 3.68
+    },
+    {
+      "texto": "promedio,",
+      "inicio": 3.76,
+      "fin": 4.64
+    },
+    {
+      "texto": "abres",
+      "inicio": 4.88,
+      "fin": 5.52
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 5.56,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.68,
+      "fin": 6.88
+    },
+    {
+      "texto": "le",
+      "inicio": 6.933,
+      "fin": 7.04
+    },
+    {
+      "texto": "das",
+      "inicio": 7.1,
+      "fin": 7.28
+    },
+    {
+      "texto": "el",
+      "inicio": 7.36,
+      "fin": 7.52
+    },
+    {
+      "texto": "rango",
+      "inicio": 7.6,
+      "fin": 8.0
+    },
+    {
+      "texto": "de",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "números.",
+      "inicio": 8.16,
+      "fin": 9.24
+    },
+    {
+      "texto": "También",
+      "inicio": 9.305,
+      "fin": 9.76
+    },
+    {
+      "texto": "puedes",
+      "inicio": 9.794,
+      "fin": 10.0
+    },
+    {
+      "texto": "darle",
+      "inicio": 10.04,
+      "fin": 10.32
+    },
+    {
+      "texto": "varios",
+      "inicio": 10.366,
+      "fin": 10.64
+    },
+    {
+      "texto": "rangos",
+      "inicio": 10.704,
+      "fin": 11.28
+    },
+    {
+      "texto": "o",
+      "inicio": 11.48,
+      "fin": 11.68
+    },
+    {
+      "texto": "números",
+      "inicio": 11.73,
+      "fin": 12.08
+    },
+    {
+      "texto": "sueltos,",
+      "inicio": 12.133,
+      "fin": 12.72
+    },
+    {
+      "texto": "separados",
+      "inicio": 12.787,
+      "fin": 13.28
+    },
+    {
+      "texto": "con",
+      "inicio": 13.32,
+      "fin": 13.44
+    },
+    {
+      "texto": "punto",
+      "inicio": 13.493,
+      "fin": 13.76
+    },
+    {
+      "texto": "y",
+      "inicio": 13.8,
+      "fin": 13.84
+    },
+    {
+      "texto": "coma.",
+      "inicio": 13.92,
+      "fin": 14.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.02,
+      "fin": 15.28
+    },
+    {
+      "texto": "algo",
+      "inicio": 15.312,
+      "fin": 15.44
+    },
+    {
+      "texto": "importante:",
+      "inicio": 15.505,
+      "fin": 16.24
+    },
+    {
+      "texto": "promedio",
+      "inicio": 16.4,
+      "fin": 17.28
+    },
+    {
+      "texto": "solo",
+      "inicio": 17.392,
+      "fin": 17.84
+    },
+    {
+      "texto": "tiene",
+      "inicio": 17.88,
+      "fin": 18.08
+    },
+    {
+      "texto": "en",
+      "inicio": 18.133,
+      "fin": 18.24
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 18.286,
+      "fin": 18.56
+    },
+    {
+      "texto": "los",
+      "inicio": 18.62,
+      "fin": 18.8
+    },
+    {
+      "texto": "números.",
+      "inicio": 18.87,
+      "fin": 19.52
+    },
+    {
+      "texto": "Las",
+      "inicio": 19.66,
+      "fin": 20.08
+    },
+    {
+      "texto": "celdas",
+      "inicio": 20.12,
+      "fin": 20.48
+    },
+    {
+      "texto": "vacías",
+      "inicio": 20.54,
+      "fin": 21.04
+    },
+    {
+      "texto": "y",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "los",
+      "inicio": 21.24,
+      "fin": 21.36
+    },
+    {
+      "texto": "textos",
+      "inicio": 21.44,
+      "fin": 22.0
+    },
+    {
+      "texto": "los",
+      "inicio": 22.08,
+      "fin": 22.32
+    },
+    {
+      "texto": "ignora.",
+      "inicio": 22.38,
+      "fin": 22.96
+    },
+    {
+      "texto": "Eso",
+      "inicio": 23.48,
+      "fin": 24.08
+    },
+    {
+      "texto": "es",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "una",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "ventaja,",
+      "inicio": 24.368,
+      "fin": 25.44
+    },
+    {
+      "texto": "pero",
+      "inicio": 25.472,
+      "fin": 25.6
+    },
+    {
+      "texto": "también",
+      "inicio": 25.65,
+      "fin": 26.0
+    },
+    {
+      "texto": "es",
+      "inicio": 26.027,
+      "fin": 26.08
+    },
+    {
+      "texto": "la",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "trampa",
+      "inicio": 26.213,
+      "fin": 26.64
+    },
+    {
+      "texto": "del",
+      "inicio": 26.66,
+      "fin": 26.72
+    },
+    {
+      "texto": "principio.",
+      "inicio": 26.784,
+      "fin": 27.44
+    },
+    {
+      "texto": "Ya",
+      "inicio": 27.6,
+      "fin": 27.92
+    },
+    {
+      "texto": "vas",
+      "inicio": 27.96,
+      "fin": 28.08
+    },
+    {
+      "texto": "a",
+      "inicio": 28.12,
+      "fin": 28.16
+    },
+    {
+      "texto": "ver",
+      "inicio": 28.2,
+      "fin": 28.32
+    },
+    {
+      "texto": "por",
+      "inicio": 28.36,
+      "fin": 28.48
+    },
+    {
+      "texto": "qué.",
+      "inicio": 28.54,
+      "fin": 28.88
+    }
+  ]
+}

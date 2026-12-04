@@ -1,0 +1,370 @@
+{
+  "num": "06",
+  "titulo": "Ejemplo 1: aprobado o reprobado",
+  "texto": "Primer ejemplo. Tengo cinco estudiantes con su nota. En la columna C escribo: igual, si, abro paréntesis, B tres mayor o igual a sesenta, punto y coma, entre comillas aprobado, punto y coma, entre comillas reprobado. Enter. Ana, con ochenta y cinco, aprobado. Arrastro hacia abajo. Luis, con cuarenta y cinco, reprobado. Marta, con sesenta justos, aprobada, porque usé mayor o igual. Y Pedro, con cincuenta y nueve, reprobado por un punto.",
+  "texto_tts": "Primer ejemplo. Tengo cinco estudiantes con su nota. En la columna C escribo: igual, si, abro paréntesis, B tres mayor o igual a sesenta, punto y coma, entre comillas aprobado, punto y coma, entre comillas reprobado. Enter. Ana, con ochenta y cinco, aprobado. Arrastro hacia abajo. Luis, con cuarenta y cinco, reprobado. Marta, con sesenta justos, aprobada, porque usé mayor o igual. Y Pedro, con cincuenta y nueve, reprobado por un punto.",
+  "modelo": "eleven_v3",
+  "duracion": 42.96,
+  "palabras": [
+    {
+      "texto": "Primer",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.39,
+      "fin": 1.44
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 1.72,
+      "fin": 2.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 2.293,
+      "fin": 2.56
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 2.613,
+      "fin": 3.2
+    },
+    {
+      "texto": "con",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "su",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "nota.",
+      "inicio": 3.6,
+      "fin": 4.0
+    },
+    {
+      "texto": "En",
+      "inicio": 4.187,
+      "fin": 4.56
+    },
+    {
+      "texto": "la",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "columna",
+      "inicio": 4.7,
+      "fin": 5.12
+    },
+    {
+      "texto": "C",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "texto": "escribo:",
+      "inicio": 5.653,
+      "fin": 6.16
+    },
+    {
+      "texto": "igual,",
+      "inicio": 6.28,
+      "fin": 7.04
+    },
+    {
+      "texto": "si,",
+      "inicio": 7.253,
+      "fin": 8.12
+    },
+    {
+      "texto": "abro",
+      "inicio": 8.267,
+      "fin": 8.64
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 8.68,
+      "fin": 9.52
+    },
+    {
+      "texto": "B",
+      "inicio": 9.8,
+      "fin": 10.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.144,
+      "fin": 10.4
+    },
+    {
+      "texto": "mayor",
+      "inicio": 10.547,
+      "fin": 11.28
+    },
+    {
+      "texto": "o",
+      "inicio": 11.4,
+      "fin": 11.52
+    },
+    {
+      "texto": "igual",
+      "inicio": 11.573,
+      "fin": 11.839
+    },
+    {
+      "texto": "a",
+      "inicio": 11.84,
+      "fin": 11.841
+    },
+    {
+      "texto": "sesenta,",
+      "inicio": 11.92,
+      "fin": 12.72
+    },
+    {
+      "texto": "punto",
+      "inicio": 12.8,
+      "fin": 13.2
+    },
+    {
+      "texto": "y",
+      "inicio": 13.28,
+      "fin": 13.36
+    },
+    {
+      "texto": "coma,",
+      "inicio": 13.408,
+      "fin": 13.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.867,
+      "fin": 14.8
+    },
+    {
+      "texto": "comillas",
+      "inicio": 14.86,
+      "fin": 15.36
+    },
+    {
+      "texto": "aprobado,",
+      "inicio": 15.56,
+      "fin": 16.64
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.693,
+      "fin": 16.96
+    },
+    {
+      "texto": "y",
+      "inicio": 17.0,
+      "fin": 17.04
+    },
+    {
+      "texto": "coma,",
+      "inicio": 17.104,
+      "fin": 17.44
+    },
+    {
+      "texto": "entre",
+      "inicio": 17.56,
+      "fin": 18.16
+    },
+    {
+      "texto": "comillas",
+      "inicio": 18.2,
+      "fin": 18.96
+    },
+    {
+      "texto": "reprobado.",
+      "inicio": 19.067,
+      "fin": 19.84
+    },
+    {
+      "texto": "Enter.",
+      "inicio": 20.027,
+      "fin": 21.12
+    },
+    {
+      "texto": "Ana,",
+      "inicio": 21.48,
+      "fin": 22.64
+    },
+    {
+      "texto": "con",
+      "inicio": 22.74,
+      "fin": 23.04
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 23.08,
+      "fin": 23.44
+    },
+    {
+      "texto": "y",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 23.587,
+      "fin": 24.2
+    },
+    {
+      "texto": "aprobado.",
+      "inicio": 24.34,
+      "fin": 25.44
+    },
+    {
+      "texto": "Arrastro",
+      "inicio": 25.54,
+      "fin": 26.08
+    },
+    {
+      "texto": "hacia",
+      "inicio": 26.107,
+      "fin": 26.24
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 26.293,
+      "fin": 26.72
+    },
+    {
+      "texto": "Luis,",
+      "inicio": 26.992,
+      "fin": 28.16
+    },
+    {
+      "texto": "con",
+      "inicio": 28.24,
+      "fin": 28.48
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 28.533,
+      "fin": 28.96
+    },
+    {
+      "texto": "y",
+      "inicio": 29.0,
+      "fin": 29.04
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 29.107,
+      "fin": 29.52
+    },
+    {
+      "texto": "reprobado.",
+      "inicio": 29.733,
+      "fin": 30.8
+    },
+    {
+      "texto": "Marta,",
+      "inicio": 31.056,
+      "fin": 32.32
+    },
+    {
+      "texto": "con",
+      "inicio": 32.42,
+      "fin": 32.72
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 32.78,
+      "fin": 33.2
+    },
+    {
+      "texto": "justos,",
+      "inicio": 33.296,
+      "fin": 33.92
+    },
+    {
+      "texto": "aprobada,",
+      "inicio": 34.08,
+      "fin": 35.28
+    },
+    {
+      "texto": "porque",
+      "inicio": 35.314,
+      "fin": 35.52
+    },
+    {
+      "texto": "usé",
+      "inicio": 35.6,
+      "fin": 35.92
+    },
+    {
+      "texto": "mayor",
+      "inicio": 36.04,
+      "fin": 36.64
+    },
+    {
+      "texto": "o",
+      "inicio": 36.8,
+      "fin": 36.96
+    },
+    {
+      "texto": "igual.",
+      "inicio": 37.027,
+      "fin": 37.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 37.92,
+      "fin": 38.4
+    },
+    {
+      "texto": "Pedro,",
+      "inicio": 38.48,
+      "fin": 38.96
+    },
+    {
+      "texto": "con",
+      "inicio": 39.04,
+      "fin": 39.28
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 39.4,
+      "fin": 39.84
+    },
+    {
+      "texto": "y",
+      "inicio": 39.92,
+      "fin": 40.0
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 40.06,
+      "fin": 40.72
+    },
+    {
+      "texto": "reprobado",
+      "inicio": 40.853,
+      "fin": 41.68
+    },
+    {
+      "texto": "por",
+      "inicio": 41.8,
+      "fin": 42.16
+    },
+    {
+      "texto": "un",
+      "inicio": 42.213,
+      "fin": 42.32
+    },
+    {
+      "texto": "punto.",
+      "inicio": 42.413,
+      "fin": 42.96
+    }
+  ]
+}

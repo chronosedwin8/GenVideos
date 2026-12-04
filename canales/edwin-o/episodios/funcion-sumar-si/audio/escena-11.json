@@ -1,0 +1,270 @@
+{
+  "num": "11",
+  "titulo": "Ejemplo 6: todo menos Juan",
+  "texto": "Sexto ejemplo. ¿Cuánto vendieron todos, menos Juan? Uso el operador distinto, que se escribe con menor que y mayor que, entre comillas junto al nombre. Resultado: dos mil trescientos noventa. Y para comprobar: el total era cuatro mil cincuenta, menos los mil seiscientos sesenta de Juan, da exactamente dos mil trescientos noventa.",
+  "texto_tts": "Sexto ejemplo. ¿Cuánto vendieron todos, menos Juan? Uso el operador distinto, que se escribe con menor que y mayor que, entre comillas junto al nombre. Resultado: dos mil trescientos noventa. Y para comprobar: el total era cuatro mil cincuenta, menos los mil seiscientos sesenta de Juan, da exactamente dos mil trescientos noventa.",
+  "modelo": "eleven_v3",
+  "duracion": 26.24,
+  "palabras": [
+    {
+      "texto": "Sexto",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 0.51,
+      "fin": 0.8
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 1.04,
+      "fin": 1.6
+    },
+    {
+      "texto": "vendieron",
+      "inicio": 1.648,
+      "fin": 2.08
+    },
+    {
+      "texto": "todos,",
+      "inicio": 2.187,
+      "fin": 2.8
+    },
+    {
+      "texto": "menos",
+      "inicio": 2.853,
+      "fin": 3.12
+    },
+    {
+      "texto": "Juan?",
+      "inicio": 3.184,
+      "fin": 3.84
+    },
+    {
+      "texto": "Uso",
+      "inicio": 4.0,
+      "fin": 4.24
+    },
+    {
+      "texto": "el",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "operador",
+      "inicio": 4.368,
+      "fin": 4.8
+    },
+    {
+      "texto": "distinto,",
+      "inicio": 4.88,
+      "fin": 5.68
+    },
+    {
+      "texto": "que",
+      "inicio": 5.82,
+      "fin": 6.24
+    },
+    {
+      "texto": "se",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "escribe",
+      "inicio": 6.373,
+      "fin": 6.72
+    },
+    {
+      "texto": "con",
+      "inicio": 6.8,
+      "fin": 7.04
+    },
+    {
+      "texto": "menor",
+      "inicio": 7.16,
+      "fin": 7.76
+    },
+    {
+      "texto": "que",
+      "inicio": 7.84,
+      "fin": 8.08
+    },
+    {
+      "texto": "y",
+      "inicio": 8.24,
+      "fin": 8.4
+    },
+    {
+      "texto": "mayor",
+      "inicio": 8.48,
+      "fin": 8.88
+    },
+    {
+      "texto": "que,",
+      "inicio": 8.94,
+      "fin": 9.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 9.293,
+      "fin": 9.76
+    },
+    {
+      "texto": "comillas",
+      "inicio": 9.82,
+      "fin": 10.32
+    },
+    {
+      "texto": "junto",
+      "inicio": 10.4,
+      "fin": 10.8
+    },
+    {
+      "texto": "al",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "nombre.",
+      "inicio": 10.949,
+      "fin": 11.6
+    },
+    {
+      "texto": "Resultado:",
+      "inicio": 11.714,
+      "fin": 12.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "texto": "mil",
+      "inicio": 13.18,
+      "fin": 13.36
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 13.424,
+      "fin": 14.0
+    },
+    {
+      "texto": "noventa.",
+      "inicio": 14.053,
+      "fin": 15.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.22,
+      "fin": 15.44
+    },
+    {
+      "texto": "para",
+      "inicio": 15.488,
+      "fin": 15.68
+    },
+    {
+      "texto": "comprobar:",
+      "inicio": 15.72,
+      "fin": 16.32
+    },
+    {
+      "texto": "el",
+      "inicio": 16.48,
+      "fin": 16.8
+    },
+    {
+      "texto": "total",
+      "inicio": 16.907,
+      "fin": 17.44
+    },
+    {
+      "texto": "era",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 17.817,
+      "fin": 18.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 18.22,
+      "fin": 18.4
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 18.48,
+      "fin": 19.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.653,
+      "fin": 20.32
+    },
+    {
+      "texto": "los",
+      "inicio": 20.4,
+      "fin": 20.64
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.7,
+      "fin": 20.88
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 20.933,
+      "fin": 21.52
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 21.58,
+      "fin": 22.0
+    },
+    {
+      "texto": "de",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "Juan,",
+      "inicio": 22.224,
+      "fin": 23.04
+    },
+    {
+      "texto": "da",
+      "inicio": 23.093,
+      "fin": 23.2
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 23.267,
+      "fin": 24.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.18,
+      "fin": 24.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.54,
+      "fin": 24.72
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 24.8,
+      "fin": 25.52
+    },
+    {
+      "texto": "noventa.",
+      "inicio": 25.6,
+      "fin": 26.24
+    }
+  ]
+}

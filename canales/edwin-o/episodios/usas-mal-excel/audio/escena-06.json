@@ -1,0 +1,310 @@
+{
+  "num": "06",
+  "titulo": "Error 1: una hoja por mes",
+  "texto": "Error uno: una hoja por mes. Parece ordenado, ¿verdad? Pero mira lo que pasa. Para sumar todo el trimestre, la función suma acepta varias hojas a la vez. Pero si intento sumar solo lo de Ana con sumar punto si a través de las tres hojas, Excel responde con un error de valor. Esa función no trabaja con varias hojas.",
+  "texto_tts": "Error uno: una hoja por mes. Parece ordenado, ¿verdad? Pero mira lo que pasa. Para sumar todo el trimestre, la función suma acepta varias hojas a la vez. Pero si intento sumar solo lo de Ana con sumar punto si a través de las tres hojas, Excel responde con un error de valor. Esa función no trabaja con varias hojas.",
+  "modelo": "eleven_v3",
+  "duracion": 24.48,
+  "palabras": [
+    {
+      "texto": "Error",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "uno:",
+      "inicio": 0.4,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 1.0,
+      "fin": 1.6
+    },
+    {
+      "texto": "hoja",
+      "inicio": 1.653,
+      "fin": 1.84
+    },
+    {
+      "texto": "por",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "mes.",
+      "inicio": 2.1,
+      "fin": 2.48
+    },
+    {
+      "texto": "Parece",
+      "inicio": 2.72,
+      "fin": 3.76
+    },
+    {
+      "texto": "ordenado,",
+      "inicio": 3.813,
+      "fin": 4.28
+    },
+    {
+      "texto": "¿verdad?",
+      "inicio": 4.3,
+      "fin": 4.72
+    },
+    {
+      "texto": "Pero",
+      "inicio": 4.848,
+      "fin": 5.36
+    },
+    {
+      "texto": "mira",
+      "inicio": 5.4,
+      "fin": 5.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "que",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "pasa.",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "Para",
+      "inicio": 6.512,
+      "fin": 7.28
+    },
+    {
+      "texto": "sumar",
+      "inicio": 7.34,
+      "fin": 7.6
+    },
+    {
+      "texto": "todo",
+      "inicio": 7.664,
+      "fin": 7.92
+    },
+    {
+      "texto": "el",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "trimestre,",
+      "inicio": 8.06,
+      "fin": 8.96
+    },
+    {
+      "texto": "la",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "función",
+      "inicio": 9.1,
+      "fin": 9.52
+    },
+    {
+      "texto": "suma",
+      "inicio": 9.648,
+      "fin": 10.16
+    },
+    {
+      "texto": "acepta",
+      "inicio": 10.253,
+      "fin": 10.8
+    },
+    {
+      "texto": "varias",
+      "inicio": 10.869,
+      "fin": 11.28
+    },
+    {
+      "texto": "hojas",
+      "inicio": 11.333,
+      "fin": 11.6
+    },
+    {
+      "texto": "a",
+      "inicio": 11.64,
+      "fin": 11.68
+    },
+    {
+      "texto": "la",
+      "inicio": 11.733,
+      "fin": 11.84
+    },
+    {
+      "texto": "vez.",
+      "inicio": 11.92,
+      "fin": 12.24
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.448,
+      "fin": 13.28
+    },
+    {
+      "texto": "si",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "intento",
+      "inicio": 13.417,
+      "fin": 13.88
+    },
+    {
+      "texto": "sumar",
+      "inicio": 13.91,
+      "fin": 14.16
+    },
+    {
+      "texto": "solo",
+      "inicio": 14.256,
+      "fin": 14.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "de",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "Ana",
+      "inicio": 15.06,
+      "fin": 15.36
+    },
+    {
+      "texto": "con",
+      "inicio": 15.46,
+      "fin": 15.76
+    },
+    {
+      "texto": "sumar",
+      "inicio": 15.82,
+      "fin": 16.16
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.213,
+      "fin": 16.48
+    },
+    {
+      "texto": "si",
+      "inicio": 16.587,
+      "fin": 16.8
+    },
+    {
+      "texto": "a",
+      "inicio": 16.92,
+      "fin": 17.04
+    },
+    {
+      "texto": "través",
+      "inicio": 17.086,
+      "fin": 17.36
+    },
+    {
+      "texto": "de",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "las",
+      "inicio": 17.46,
+      "fin": 17.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.584,
+      "fin": 17.84
+    },
+    {
+      "texto": "hojas,",
+      "inicio": 17.893,
+      "fin": 18.72
+    },
+    {
+      "texto": "Excel",
+      "inicio": 18.787,
+      "fin": 19.12
+    },
+    {
+      "texto": "responde",
+      "inicio": 19.18,
+      "fin": 19.68
+    },
+    {
+      "texto": "con",
+      "inicio": 19.74,
+      "fin": 19.92
+    },
+    {
+      "texto": "un",
+      "inicio": 19.973,
+      "fin": 20.08
+    },
+    {
+      "texto": "error",
+      "inicio": 20.12,
+      "fin": 20.32
+    },
+    {
+      "texto": "de",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "valor.",
+      "inicio": 20.467,
+      "fin": 20.88
+    },
+    {
+      "texto": "Esa",
+      "inicio": 21.24,
+      "fin": 21.68
+    },
+    {
+      "texto": "función",
+      "inicio": 21.75,
+      "fin": 22.24
+    },
+    {
+      "texto": "no",
+      "inicio": 22.453,
+      "fin": 22.88
+    },
+    {
+      "texto": "trabaja",
+      "inicio": 22.944,
+      "fin": 23.36
+    },
+    {
+      "texto": "con",
+      "inicio": 23.42,
+      "fin": 23.6
+    },
+    {
+      "texto": "varias",
+      "inicio": 23.646,
+      "fin": 23.92
+    },
+    {
+      "texto": "hojas.",
+      "inicio": 23.973,
+      "fin": 24.48
+    }
+  ]
+}

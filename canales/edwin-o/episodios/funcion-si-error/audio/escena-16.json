@@ -1,0 +1,260 @@
+{
+  "num": "16",
+  "titulo": "Tu reto",
+  "texto": "Tu reto. Tienes el precio total de un pedido en A dos, y la cantidad de unidades en B dos, pero a veces la cantidad está vacía. Escribe una fórmula que calcule el precio por unidad, y que si no se puede, muestre la palabra revisar. Déjamela en los comentarios.",
+  "texto_tts": "Tu reto. Tienes el precio total de un pedido en A dos, y la cantidad de unidades en B dos, pero a veces la cantidad está vacía. Escribe una fórmula que calcule el precio por unidad, y que si no se puede, muestre la palabra revisar. Déjamela en los comentarios.",
+  "modelo": "eleven_v3",
+  "duracion": 18.0,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.133,
+      "fin": 0.56
+    },
+    {
+      "texto": "Tienes",
+      "inicio": 0.76,
+      "fin": 1.28
+    },
+    {
+      "texto": "el",
+      "inicio": 1.333,
+      "fin": 1.44
+    },
+    {
+      "texto": "precio",
+      "inicio": 1.497,
+      "fin": 1.84
+    },
+    {
+      "texto": "total",
+      "inicio": 1.92,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "un",
+      "inicio": 2.453,
+      "fin": 2.56
+    },
+    {
+      "texto": "pedido",
+      "inicio": 2.617,
+      "fin": 2.96
+    },
+    {
+      "texto": "en",
+      "inicio": 3.013,
+      "fin": 3.12
+    },
+    {
+      "texto": "A",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "dos,",
+      "inicio": 3.46,
+      "fin": 4.24
+    },
+    {
+      "texto": "y",
+      "inicio": 4.28,
+      "fin": 4.32
+    },
+    {
+      "texto": "la",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 4.524,
+      "fin": 4.88
+    },
+    {
+      "texto": "de",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "unidades",
+      "inicio": 5.093,
+      "fin": 5.52
+    },
+    {
+      "texto": "en",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "texto": "B",
+      "inicio": 5.84,
+      "fin": 5.92
+    },
+    {
+      "texto": "dos,",
+      "inicio": 6.0,
+      "fin": 6.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.912,
+      "fin": 7.04
+    },
+    {
+      "texto": "a",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "veces",
+      "inicio": 7.227,
+      "fin": 7.36
+    },
+    {
+      "texto": "la",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 7.493,
+      "fin": 7.92
+    },
+    {
+      "texto": "está",
+      "inicio": 7.968,
+      "fin": 8.16
+    },
+    {
+      "texto": "vacía.",
+      "inicio": 8.22,
+      "fin": 8.72
+    },
+    {
+      "texto": "Escribe",
+      "inicio": 9.04,
+      "fin": 9.68
+    },
+    {
+      "texto": "una",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 9.88,
+      "fin": 10.24
+    },
+    {
+      "texto": "que",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "calcule",
+      "inicio": 10.448,
+      "fin": 10.8
+    },
+    {
+      "texto": "el",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "precio",
+      "inicio": 10.937,
+      "fin": 11.28
+    },
+    {
+      "texto": "por",
+      "inicio": 11.32,
+      "fin": 11.44
+    },
+    {
+      "texto": "unidad,",
+      "inicio": 11.509,
+      "fin": 12.4
+    },
+    {
+      "texto": "y",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "texto": "que",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "si",
+      "inicio": 12.693,
+      "fin": 12.8
+    },
+    {
+      "texto": "no",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "se",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "puede,",
+      "inicio": 13.107,
+      "fin": 13.76
+    },
+    {
+      "texto": "muestre",
+      "inicio": 13.8,
+      "fin": 14.08
+    },
+    {
+      "texto": "la",
+      "inicio": 14.107,
+      "fin": 14.16
+    },
+    {
+      "texto": "palabra",
+      "inicio": 14.25,
+      "fin": 14.88
+    },
+    {
+      "texto": "revisar.",
+      "inicio": 14.973,
+      "fin": 15.92
+    },
+    {
+      "texto": "Déjamela",
+      "inicio": 16.133,
+      "fin": 16.8
+    },
+    {
+      "texto": "en",
+      "inicio": 16.827,
+      "fin": 16.88
+    },
+    {
+      "texto": "los",
+      "inicio": 16.9,
+      "fin": 16.96
+    },
+    {
+      "texto": "comentarios.",
+      "inicio": 17.04,
+      "fin": 18.0
+    }
+  ]
+}

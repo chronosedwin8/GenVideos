@@ -1,0 +1,250 @@
+{
+  "num": "18",
+  "titulo": "Ojo con Power Query",
+  "texto": "Y si limpias con Power Query, ten en cuenta una diferencia. Allí quitar duplicados sí distingue mayúsculas y minúsculas: ANA RUIZ en mayúsculas y Ana Ruiz quedan como dos clientes. Por eso, en Power Query también conviene limpiar primero, recortando espacios y unificando mayúsculas, antes de quitar duplicados.",
+  "texto_tts": "Y si limpias con Power Query, ten en cuenta una diferencia. Allí quitar duplicados sí distingue mayúsculas y minúsculas: ANA RUIZ en mayúsculas y Ana Ruiz quedan como dos clientes. Por eso, en Power Query también conviene limpiar primero, recortando espacios y unificando mayúsculas, antes de quitar duplicados.",
+  "modelo": "eleven_v3",
+  "duracion": 22.4,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "si",
+      "inicio": 0.16,
+      "fin": 0.32
+    },
+    {
+      "texto": "limpias",
+      "inicio": 0.38,
+      "fin": 0.72
+    },
+    {
+      "texto": "con",
+      "inicio": 0.78,
+      "fin": 0.96
+    },
+    {
+      "texto": "Power",
+      "inicio": 1.013,
+      "fin": 1.28
+    },
+    {
+      "texto": "Query,",
+      "inicio": 1.36,
+      "fin": 1.92
+    },
+    {
+      "texto": "ten",
+      "inicio": 1.98,
+      "fin": 2.16
+    },
+    {
+      "texto": "en",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 2.274,
+      "fin": 2.48
+    },
+    {
+      "texto": "una",
+      "inicio": 2.54,
+      "fin": 2.72
+    },
+    {
+      "texto": "diferencia.",
+      "inicio": 2.778,
+      "fin": 3.52
+    },
+    {
+      "texto": "Allí",
+      "inicio": 3.66,
+      "fin": 4.16
+    },
+    {
+      "texto": "quitar",
+      "inicio": 4.187,
+      "fin": 4.56
+    },
+    {
+      "texto": "duplicados",
+      "inicio": 4.617,
+      "fin": 5.44
+    },
+    {
+      "texto": "sí",
+      "inicio": 5.547,
+      "fin": 5.76
+    },
+    {
+      "texto": "distingue",
+      "inicio": 5.824,
+      "fin": 6.4
+    },
+    {
+      "texto": "mayúsculas",
+      "inicio": 6.48,
+      "fin": 7.12
+    },
+    {
+      "texto": "y",
+      "inicio": 7.16,
+      "fin": 7.2
+    },
+    {
+      "texto": "minúsculas:",
+      "inicio": 7.26,
+      "fin": 8.16
+    },
+    {
+      "texto": "ANA",
+      "inicio": 8.373,
+      "fin": 8.88
+    },
+    {
+      "texto": "RUIZ",
+      "inicio": 8.96,
+      "fin": 9.2
+    },
+    {
+      "texto": "en",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "mayúsculas",
+      "inicio": 9.34,
+      "fin": 10.0
+    },
+    {
+      "texto": "y",
+      "inicio": 10.12,
+      "fin": 10.24
+    },
+    {
+      "texto": "Ana",
+      "inicio": 10.34,
+      "fin": 10.64
+    },
+    {
+      "texto": "Ruiz",
+      "inicio": 10.72,
+      "fin": 11.04
+    },
+    {
+      "texto": "quedan",
+      "inicio": 11.104,
+      "fin": 11.44
+    },
+    {
+      "texto": "como",
+      "inicio": 11.504,
+      "fin": 11.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.86,
+      "fin": 12.16
+    },
+    {
+      "texto": "clientes.",
+      "inicio": 12.231,
+      "fin": 12.96
+    },
+    {
+      "texto": "Por",
+      "inicio": 13.1,
+      "fin": 13.52
+    },
+    {
+      "texto": "eso,",
+      "inicio": 13.56,
+      "fin": 13.72
+    },
+    {
+      "texto": "en",
+      "inicio": 13.733,
+      "fin": 13.76
+    },
+    {
+      "texto": "Power",
+      "inicio": 13.827,
+      "fin": 14.16
+    },
+    {
+      "texto": "Query",
+      "inicio": 14.227,
+      "fin": 14.56
+    },
+    {
+      "texto": "también",
+      "inicio": 14.62,
+      "fin": 15.04
+    },
+    {
+      "texto": "conviene",
+      "inicio": 15.12,
+      "fin": 15.92
+    },
+    {
+      "texto": "limpiar",
+      "inicio": 16.12,
+      "fin": 16.96
+    },
+    {
+      "texto": "primero,",
+      "inicio": 17.03,
+      "fin": 17.68
+    },
+    {
+      "texto": "recortando",
+      "inicio": 17.72,
+      "fin": 18.24
+    },
+    {
+      "texto": "espacios",
+      "inicio": 18.3,
+      "fin": 18.8
+    },
+    {
+      "texto": "y",
+      "inicio": 18.84,
+      "fin": 18.88
+    },
+    {
+      "texto": "unificando",
+      "inicio": 18.907,
+      "fin": 19.44
+    },
+    {
+      "texto": "mayúsculas,",
+      "inicio": 19.5,
+      "fin": 20.56
+    },
+    {
+      "texto": "antes",
+      "inicio": 20.627,
+      "fin": 20.96
+    },
+    {
+      "texto": "de",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "quitar",
+      "inicio": 21.093,
+      "fin": 21.44
+    },
+    {
+      "texto": "duplicados.",
+      "inicio": 21.497,
+      "fin": 22.4
+    }
+  ]
+}
