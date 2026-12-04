@@ -20,6 +20,8 @@ type Base = {
   hasta?: Cue;
   /** Las capas se superponen a los bloques normales y no los cortan. */
   capa?: boolean;
+  /** Efecto de sonido al aparecer: 'sfx:ding' (biblioteca abierta) o false para silenciarlo. Ver comun/Efectos.tsx. */
+  sfx?: string | false;
 };
 
 export type Bloque = Base &
@@ -61,7 +63,10 @@ export type Bloque = Base &
     | {tipo: 'barras'; titulo?: string; items: {etiqueta: string; valor: number}[]; ancho?: number; alto?: number; x?: number; y?: number}
     | {tipo: 'cortinilla'; titulo?: string}
     | {tipo: 'cierre'; siguiente: string; suscribir?: Cue; /** Cuándo aparece la píldora "edwinortiz.net/tienda". */ web?: Cue}
+    /** `src`: ruta en public/ o 'img:nombre' de la biblioteca abierta (scripts/medios.py). */
     | {tipo: 'imagenes'; titulo?: string; items: {src: string; pie?: string; desde: Cue; ancho?: number; alto?: number}[]}
+    /** Foto o ilustración de la biblioteca ('img:nombre'), sola o con título y texto al lado. Lleva el crédito encima. */
+    | {tipo: 'foto'; src: string; titulo?: string; texto?: string; pie?: string; lado?: 'izq' | 'der'; ajuste?: 'cover' | 'contain'}
     | {tipo: 'etiquetas'; titulo?: string; columnas?: number; items: {codigo: string; producto: string; ubicacion: string; qr: string; barras: string; desde: Cue}[]}
     | {
         tipo: 'movil';
@@ -88,9 +93,14 @@ export type Bloque = Base &
     | {tipo: 'pildora'; texto: string; abajo?: boolean; tamano?: number}
   );
 
+/** Fondos disponibles (ver Fondo en Basicos.tsx). */
+export type NombreFondo = 'naranja' | 'azul' | 'claro' | 'oscuro' | 'verde' | 'morado' | 'turquesa' | 'noche' | 'coral' | 'cuadricula' | 'indigo';
+
 export type EspecEscena = {
-  fondo?: 'naranja' | 'azul' | 'claro' | 'oscuro';
+  fondo?: NombreFondo;
   sinSubtitulos?: boolean;
+  /** false = sin efectos de sonido en esta escena. */
+  sonidos?: boolean;
   /** Etiqueta "PASO N" arriba a la izquierda. */
   paso?: {n: number | string; texto?: string; prefijo?: string; en?: Cue};
   bloques: Bloque[];
@@ -109,11 +119,20 @@ export type EspecMiniatura = {
   lineas: LineaEsp[];
   pildora?: string;
   insignia?: string;
+  /** Fondo de la miniatura (por defecto, naranja) y lado del apoyo visual (por defecto, izquierda). */
+  fondo?: NombreFondo;
+  apoyoA?: 'izq' | 'der';
+  /** Sticker grande con el resultado o la emoción (p. ej. '= 80 ✅', '¡ERROR!'). */
+  sticker?: string;
+  /** Color del marco grueso alrededor de la miniatura. */
+  marco?: string;
   /** Apoyo visual: mini hoja de Excel o mini código. */
   filas?: (string | number)[][];
   formula?: string;
   resaltarFila?: number;
   codigo?: string;
+  /** Apoyo visual de la biblioteca abierta: ícono ('fluent-emoji:robot') o foto ('img:nombre'). */
+  figura?: string;
 };
 
 export type EspecEpisodio = {
@@ -123,6 +142,59 @@ export type EspecEpisodio = {
   id: string;
   manifest: Manifest;
   escenas: Record<string, EspecEscena>;
+  /** Fondo de las escenas que no definen el suyo (para variar el look entre videos). */
+  fondoBase?: NombreFondo;
+  /** Shorts viejos (escena 16:9 incrustada). Los nuevos van en `verticales`. */
   shorts: EspecShort[];
+  /** Shorts verticales nativos, con guion y voz propios (regla desde el 28 nov 2026). */
+  verticales?: EspecVertical[];
   miniatura: EspecMiniatura;
+};
+
+/* ───────── Shorts verticales nativos (1080×1920) ───────── */
+
+export type CeldaV = {ref: string; valor: string | number; desde?: Cue; hasta?: Cue; negrita?: boolean; fondo?: string; color?: string; alinear?: 'left' | 'right' | 'center'};
+
+export type BloqueV = Base &
+  (
+    /** Título gigante apilado (gancho). `icono`: ícono de la biblioteca o emoji encima. */
+    | {tipo: 'gancho'; lineas: LineaEsp[]; icono?: string; sub?: string}
+    /** Hoja de Excel compacta pensada para vertical: pocas columnas, letra grande, barra de fórmulas que envuelve. */
+    | {
+        tipo: 'hoja';
+        archivo?: string;
+        /** Anchos de columna en px (la suma debería rondar 860). La primera columna es `primeraCol`. */
+        anchos: number[];
+        primeraCol?: string;
+        filas?: number;
+        celdas: CeldaV[];
+        escritura?: {celda: string; texto: string; desde: Cue; duracion?: number; enter?: Cue}[];
+        resaltes?: {rango: string; desde: Cue; hasta?: Cue; color?: string}[];
+        notas?: {texto: string; desde: Cue; hasta?: Cue; color?: string}[];
+        /** Fórmula fija en la barra (cuando no hay escritura). */
+        fx?: string;
+      }
+    /** Fórmula grande partida en renglones, con notas por parte. */
+    | {tipo: 'formula'; formula: string; titulo?: string; partes?: {texto: string; nota: string; desde: Cue; color?: string}[]}
+    | {tipo: 'cifra'; valor: string; texto: string; color?: string; icono?: string}
+    | {tipo: 'lista'; titulo?: string; items: {texto: string; desde: Cue; icono?: string}[]}
+    | {tipo: 'comparar'; arriba: {titulo: string; texto: string; icono?: string; color?: string}; abajo: {titulo: string; texto: string; icono?: string; color?: string; desde: Cue}}
+    | {tipo: 'teclas'; teclas: string[]; texto?: string}
+    | {tipo: 'icono'; icono: string; texto?: string; sub?: string}
+    | {tipo: 'foto'; src: string; titulo?: string; texto?: string}
+    /** Cierre: logo, «video completo en el canal», tienda y «sígueme». */
+    | {tipo: 'cta'; texto?: string}
+    | {tipo: 'pildora'; texto: string; abajo?: boolean}
+  );
+
+export type EspecEscenaV = {fondo?: NombreFondo; bloques: BloqueV[]};
+
+export type EspecVertical = {
+  id: string;
+  /** Manifest de la voz propia del Short (episodios/<slug>/short-N/audio/manifest.json). */
+  manifest: Manifest;
+  /** Etiqueta fija arriba (p. ej. 'EXCEL · SUMA'). */
+  cabecera?: string;
+  fondo?: NombreFondo;
+  escenas: Record<string, EspecEscenaV>;
 };

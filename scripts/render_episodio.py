@@ -45,12 +45,22 @@ def main():
         sys.exit(f"No existe {audio / 'manifest.json'}: genera la voz primero (scripts/tts_elevenlabs.py).")
     pub = VIDEO / "public" / a.canal / a.slug
     pub.mkdir(parents=True, exist_ok=True)
-    for f in list(audio.glob("*.mp3")) + [audio / "manifest.json"]:
-        destino = pub / f.name
-        if not destino.exists() or destino.stat().st_mtime < f.stat().st_mtime or destino.stat().st_size != f.stat().st_size:
-            shutil.copy2(f, destino)
+    # Audio del video y, si existen, de los Shorts verticales nativos (episodios/<slug>/short-N/audio/).
+    carpetas = [(audio, pub)] + [(d / "audio", pub / d.name) for d in sorted(ep.glob("short-*")) if (d / "audio" / "manifest.json").exists()]
+    for origen, dest in carpetas:
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in list(origen.glob("*.mp3")) + [origen / "manifest.json"]:
+            destino = dest / f.name
+            if not destino.exists() or destino.stat().st_mtime < f.stat().st_mtime or destino.stat().st_size != f.stat().st_size:
+                shutil.copy2(f, destino)
 
+    # Íconos de la biblioteca abierta citados en el código que aún no estén en el catálogo (no hace nada si ya están).
+    r = subprocess.run([sys.executable, str(RAIZ / "scripts" / "medios.py"), "sincronizar"], cwd=RAIZ)
+    if r.returncode:
+        sys.exit("Faltan íconos o imágenes (ver arriba). Corrige las referencias o descárgalas con scripts/medios.py.")
     correr([NPM, "run", "-s", "validar"])
+    # Créditos de las imágenes/íconos que usa este episodio → creditos_medios.json (los lee generar_publicacion.py).
+    subprocess.run([sys.executable, str(RAIZ / "scripts" / "medios.py"), "creditos", a.canal, a.slug], cwd=RAIZ)
     render = ep / "render"
     render.mkdir(exist_ok=True)
 

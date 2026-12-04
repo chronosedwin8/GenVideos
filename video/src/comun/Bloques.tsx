@@ -1,4 +1,5 @@
 import React from 'react';
+import {iconoO} from './medios/Medio';
 import {AbsoluteFill, useVideoConfig} from 'remotion';
 import {TituloContorno} from './Basicos';
 import type {Tema} from './tipos';
@@ -133,7 +134,7 @@ export const Comparar: React.FC<{tema: Tema; titulo?: string; izq: LadoComparar;
     return (
       <div style={{width: 780, background: 'white', border: BORDE, borderRadius: 30, boxShadow: SOMBRA, overflow: 'hidden', transform: `translateY(${(1 - e) * 700}px)`, fontFamily: tema.fuentes.texto}}>
         <div style={{background: color, padding: '22px 32px', display: 'flex', gap: 18, alignItems: 'center', borderBottom: BORDE}}>
-          {l.icono ? <span style={{fontSize: 64}}>{l.icono}</span> : null}
+          {l.icono ? iconoO(l.icono, 72, <span style={{fontSize: 64}}>{l.icono}</span>) : null}
           <span style={{fontFamily: tema.fuentes.titulo, fontSize: 68, color: 'white', textShadow: contorno(3, '#000', false)}}>{l.titulo}</span>
         </div>
         <div style={{padding: '24px 32px', display: 'flex', flexDirection: 'column', gap: 18}}>
@@ -141,7 +142,7 @@ export const Comparar: React.FC<{tema: Tema; titulo?: string; izq: LadoComparar;
             const ei = entrada(s, fps, it.desde, 200);
             return (
               <div key={k} style={{display: 'flex', gap: 16, fontSize: 40, fontWeight: 700, lineHeight: 1.25, opacity: ei, transform: `translateX(${(1 - ei) * 60}px)`}}>
-                <span style={{flex: 'none'}}>{it.icono ?? (i === 0 ? '✗' : '✓')}</span>
+                {iconoO(it.icono, 50, <span style={{flex: 'none'}}>{it.icono ?? (i === 0 ? '✗' : '✓')}</span>)}
                 <span><TextoRico tema={tema} texto={it.texto} /></span>
               </div>
             );
@@ -209,7 +210,7 @@ export const ListaCheck: React.FC<{tema: Tema; titulo?: string; items: {texto: s
         const e = entrada(s, fps, it.desde, 200);
         return (
           <div key={i} style={{display: 'flex', alignItems: 'center', gap: 26, background: 'white', border: BORDE, borderRadius: 24, boxShadow: '8px 8px 0 #000', padding: '18px 30px', fontSize: tam, fontWeight: 700, transform: `translateX(${(1 - e) * -1900}px)`, opacity: e > 0.01 ? 1 : 0, lineHeight: 1.25}}>
-            <span style={{fontSize: tam * 1.3, flex: 'none'}}>{it.icono ?? '✅'}</span>
+            {iconoO(it.icono, tam * 1.45, <span style={{fontSize: tam * 1.3, flex: 'none'}}>{it.icono ?? '✅'}</span>)}
             <span><TextoRico tema={tema} texto={it.texto} /></span>
           </div>
         );
@@ -234,7 +235,7 @@ export const Cuadricula: React.FC<{tema: Tema; titulo?: string; items: {icono: s
           const e = entrada(s, fps, it.desde, 190);
           return (
             <div key={i} style={{background: 'white', border: BORDE, borderRadius: 28, boxShadow: '9px 9px 0 #000', padding: compacto ? '14px 16px' : '26px 24px', display: 'flex', flexDirection: compacto ? 'row' : 'column', justifyContent: 'center', alignItems: 'center', gap: 12, transform: `scale(${e}) rotate(${(1 - e) * 12}deg)`, fontFamily: tema.fuentes.texto}}>
-              <div style={{fontSize: compacto ? 52 : 92}}>{it.icono}</div>
+              {iconoO(it.icono, compacto ? 64 : 120, <div style={{fontSize: compacto ? 52 : 92}}>{it.icono}</div>)}
               <div style={{fontSize: compacto ? 34 : 38, fontWeight: 800, textAlign: 'center', lineHeight: 1.2}}>
                 <TextoRico tema={tema} texto={it.texto} />
               </div>
@@ -337,7 +338,7 @@ export const Cronologia: React.FC<{tema: Tema; titulo?: string; items: {fecha: s
         return (
           <React.Fragment key={i}>
             <div style={{position: 'absolute', left: x - 34, top: 533, width: 68, height: 68, borderRadius: 34, background: it.color ?? tema.colores.acento, border: BORDE, transform: `scale(${e})`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 34}}>
-              {it.icono ?? ''}
+              {iconoO(it.icono, 42, it.icono ?? '', '#000')}
             </div>
             <div
               style={{

@@ -231,7 +231,21 @@ def extras(yt, ep, video_id, d, simular):
         print(f"  ✓ agregado a la playlist '{d['playlist']}'")
 
 
-def buscar_o_crear_playlist(yt, nombre):
+def asegurar_audiencia(yt, vid, d, estado):
+    """YouTube a veces ignora selfDeclaredMadeForKids en la primera actualización de un borrador subido en Studio
+    (pasó con los lotes de dic 2026 y ene 2027). Se verifica y, si no quedó, se reenvía solo el estado."""
+    quiere = bool(d.get("creado_para_ninos", False))
+    s = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    if bool(s.get("selfDeclaredMadeForKids")) == quiere:
+        return
+    yt.videos().update(part="status", body={"id": vid, "status": cuerpo_video(vid, d, estado)["status"]}).execute()
+    s = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    print(f"  {'✓' if bool(s.get('selfDeclaredMadeForKids')) == quiere else '✗'} audiencia reenviada "
+          f"(creado para niños: {'sí' if quiere else 'no'})")
+
+
+def buscar_o_crear_playlist(yt, nombre, crear=True):
+    """Devuelve el id de la playlist; si no existe la crea (o devuelve None con crear=False)."""
     token = None
     while True:
         r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=token).execute()
@@ -241,6 +255,8 @@ def buscar_o_crear_playlist(yt, nombre):
         token = r.get("nextPageToken")
         if not token:
             break
+    if not crear:
+        return None
     p = yt.playlists().insert(part="snippet,status", body={
         "snippet": {"title": nombre, "defaultLanguage": "es"}, "status": {"privacyStatus": "public"}}).execute()
     print(f"  + playlist nueva '{nombre}'")
@@ -282,6 +298,7 @@ def cmd_publicar(a):
     resumen(d, estado, vid)
     yt.videos().update(part="snippet,status", body=cuerpo_video(vid, d, estado)).execute()
     print("  ✓ metadatos y estado")
+    asegurar_audiencia(yt, vid, d, estado)
     extras(yt, ep, vid, d, False)
     guardar_registro(ep, a, vid, estado)
     print(f"\nListo: https://youtu.be/{vid}")

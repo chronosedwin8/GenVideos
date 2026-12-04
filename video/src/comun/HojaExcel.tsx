@@ -59,6 +59,11 @@ export type HojaExcelProps = {
   hoja?: string;
   /** Segundo en que aparece la ventana (por defecto 0). */
   aparece?: number;
+  /** Primera columna visible (p. ej. 'J' para mostrar J, K, L…) y alto de fila en px (por defecto 48). */
+  primeraCol?: string;
+  altoFila?: number;
+  /** Fórmula fija en la barra (cuando no se está escribiendo): la de la celda seleccionada. */
+  fx?: string;
 };
 
 // Geometría (en px dentro del lienzo 1920×1080)
@@ -92,11 +97,13 @@ type Caja = {x: number; y: number; w: number; h: number};
 
 const geometria = (p: HojaExcelProps) => {
   const ncol = p.columnas ?? 7;
-  const anchos = new Array(ncol).fill(0).map((_, i) => p.anchos?.[letra(i)] ?? ANCHO_COL);
+  const c0 = colIndice(p.primeraCol ?? 'A');
+  const af = p.altoFila ?? ALTO_FILA;
+  const anchos = new Array(ncol).fill(0).map((_, i) => p.anchos?.[letra(c0 + i)] ?? ANCHO_COL);
   const xCol = (c: number) => CAB_FILA + anchos.slice(0, c).reduce((a, b) => a + b, 0);
   const celda = (ref: string): Caja => {
     const {col, fila} = parsearRef(ref);
-    return {x: xCol(col), y: Y_CELDAS + (fila - 1) * ALTO_FILA, w: anchos[col] ?? ANCHO_COL, h: ALTO_FILA};
+    return {x: xCol(col - c0), y: Y_CELDAS + (fila - 1) * af, w: anchos[col - c0] ?? ANCHO_COL, h: af};
   };
   const rango = (r: string): Caja => {
     const [a, b] = r.split(':');
@@ -122,7 +129,7 @@ const geometria = (p: HojaExcelProps) => {
     }
     return {x: 20, y: BARRA_TITULO + BARRA_PESTANAS + 8, w: 100, h: CINTA - 16};
   };
-  return {ncol, anchos, xCol, celda, rango, pestanas, tab, botones, btn};
+  return {ncol, c0, af, anchos, xCol, celda, rango, pestanas, tab, botones, btn};
 };
 
 type Geo = ReturnType<typeof geometria>;
@@ -204,6 +211,7 @@ export const HojaExcel: React.FC<HojaExcelProps> = (p) => {
     [...p.celdas].reverse().find((c) => c.ref === ref && (c.desde ?? 0) <= s && (c.hasta === undefined || s < c.hasta));
   const textoFx = (() => {
     if (escrActiva) return textoEscrito(escrActiva).texto;
+    if (p.fx) return p.fx;
     const c = celdaActiva ? valorCelda(celdaActiva) : undefined;
     return c && (c.desde ?? 0) <= s ? String(c.valor) : '';
   })();
@@ -301,19 +309,19 @@ export const HojaExcel: React.FC<HojaExcelProps> = (p) => {
           {/* Encabezados de columna */}
           <div style={{position: 'absolute', top: Y_CELDAS - CAB_COL, left: 0, right: 0, height: CAB_COL, background: '#F0F0F0', borderBottom: '1px solid #CCC'}}>
             {geo.anchos.map((w, i) => (
-              <div key={i} style={{position: 'absolute', left: geo.xCol(i), width: w, height: CAB_COL, borderRight: '1px solid #D0D0D0', textAlign: 'center', fontSize: 20, lineHeight: `${CAB_COL}px`, color: '#444', background: celdaActiva && parsearRef(celdaActiva).col === i ? '#D3E6DA' : undefined}}>
-                {letra(i)}
+              <div key={i} style={{position: 'absolute', left: geo.xCol(i), width: w, height: CAB_COL, borderRight: '1px solid #D0D0D0', textAlign: 'center', fontSize: 20, lineHeight: `${CAB_COL}px`, color: '#444', background: celdaActiva && parsearRef(celdaActiva).col - geo.c0 === i ? '#D3E6DA' : undefined}}>
+                {letra(geo.c0 + i)}
               </div>
             ))}
           </div>
           {/* Filas */}
           {new Array(filas).fill(0).map((_, r) => (
-            <div key={r} style={{position: 'absolute', top: Y_CELDAS + r * ALTO_FILA, left: 0, right: 0, height: ALTO_FILA, borderBottom: '1px solid #E2E2E2'}}>
-              <div style={{position: 'absolute', left: 0, width: CAB_FILA, height: ALTO_FILA, background: celdaActiva && parsearRef(celdaActiva).fila === r + 1 ? '#D3E6DA' : '#F0F0F0', borderRight: '1px solid #CCC', textAlign: 'center', fontSize: 20, lineHeight: `${ALTO_FILA}px`, color: '#444'}}>
+            <div key={r} style={{position: 'absolute', top: Y_CELDAS + r * geo.af, left: 0, right: 0, height: geo.af, borderBottom: '1px solid #E2E2E2'}}>
+              <div style={{position: 'absolute', left: 0, width: CAB_FILA, height: geo.af, background: celdaActiva && parsearRef(celdaActiva).fila === r + 1 ? '#D3E6DA' : '#F0F0F0', borderRight: '1px solid #CCC', textAlign: 'center', fontSize: 20, lineHeight: `${geo.af}px`, color: '#444'}}>
                 {r + 1}
               </div>
               {geo.anchos.map((w, i) => (
-                <div key={i} style={{position: 'absolute', left: geo.xCol(i), width: w, height: ALTO_FILA, borderRight: '1px solid #E2E2E2'}} />
+                <div key={i} style={{position: 'absolute', left: geo.xCol(i), width: w, height: geo.af, borderRight: '1px solid #E2E2E2'}} />
               ))}
             </div>
           ))}

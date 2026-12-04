@@ -44,7 +44,14 @@ def main():
         partes.append("\n".join(d["enlaces"]))
     if d.get("fuentes"):
         partes.append("Fuentes\n" + "\n".join(d["fuentes"]))
+    # Créditos de imágenes e íconos de bibliotecas abiertas (los escribe scripts/medios.py creditos; CC BY lo exige).
+    cred = ep / "creditos_medios.json"
+    lineas_cred = json.loads(cred.read_text(encoding="utf-8")).get("lineas", []) if cred.exists() else []
+    if lineas_cred:
+        partes.append("Imágenes e íconos\n" + "\n".join(lineas_cred))
     partes.append("La voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).")
+    if any(w.get("voz") for e in m["escenas"] for w in e["palabras"]):
+        partes.append("Las voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.")
     partes.append(d.get("cierre", "Vamos en busca del poder tecnológico. 🚀") + "\n" + " ".join(d.get("hashtags", [])))
     # Texto fijo del canal (enlaces a web, tienda, aula y redes) si existe: plantillas/pie-descripcion-<canal>.txt
     pie = RAIZ / "plantillas" / f"pie-descripcion-{canal}.txt"
@@ -60,7 +67,7 @@ def main():
         "tags": d["tags"],
         "categoria": 27,
         "idioma": "es",
-        "creado_para_ninos": False,
+        "creado_para_ninos": bool(d.get("creado_para_ninos", False)),
         "contenido_sintetico": True,
         "privacidad": "public",
         "programar": d["programar"],
@@ -69,7 +76,10 @@ def main():
         "miniatura": "miniatura.png",
         "subtitulos": "audio/subtitulos.srt",
         "shorts": [
-            {**s, "archivo": f"render/{s['id']}.mp4", "tags": s.get("tags", []) + ["shorts"]} for s in d.get("shorts", [])
+            {**s, "archivo": f"render/{s['id']}.mp4", "tags": s.get("tags", []) + ["shorts"],
+             **({"descripcion": s["descripcion"] + "\n\nImágenes e íconos: " + " · ".join(lineas_cred)}
+                if lineas_cred and s.get("descripcion") else {})}
+            for s in d.get("shorts", [])
         ],
     }
     (ep / "publicacion.json").write_text(json.dumps(pub, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -79,10 +89,10 @@ def main():
     md += ["", "## Programación (UTC-5)", f"- Video: **{d['programar']}**"]
     md += [f"- {s['id']}: {s['programar']} · {s['titulo']}" for s in d.get("shorts", [])]
     md += ["", "## Datos", f"- Playlist: \"{d['playlist']}\" · Categoría 27 (Educación) · Español",
-           "- Creado para niños: no. **Contenido alterado o sintético: sí** (voz clonada de Edwin; regla de YouTube para voces sintéticas de personas reales).",
+           f"- Creado para niños: **{'sí' if d.get('creado_para_ninos') else 'no'}**. **Contenido alterado o sintético: sí** (voz clonada de Edwin; regla de YouTube para voces sintéticas de personas reales).",
            "- Miniatura: `miniatura.png` · Subtítulos: `audio/subtitulos.srt`",
            f"- Duración: {mmss(m['duracion_total'])}", "", "## Capítulos", capitulos, "",
-           "## Antes de publicar", "- [ ] Edwin confirma el aporte personal (escena marcada `APORTE: confirmar` en guion.md).",
+           "## Antes de publicar", "- [ ] Edwin confirma el aporte personal (escena marcada `APORTE` en guion.md).",
            "- [ ] Edwin ve el video completo.", ""]
     (ep / "publicacion.md").write_text("\n".join(md), encoding="utf-8")
     print(f"✓ {slug}: {len(caps)} capítulos · {len(descripcion)} caracteres · {len(pub['shorts'])} shorts")

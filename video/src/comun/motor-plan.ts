@@ -46,15 +46,22 @@ const crearTEstricto = (palabras: EscenaProps['palabras']) => {
 /** Anticipación: los bloques aparecen un poco antes de que se diga la palabra. */
 const ANTICIPO = 0.25;
 
-export type BloqueResuelto = Bloque & {de: number; a: number};
+export type BloqueResuelto<B = Bloque> = B & {de: number; a: number};
 
-export const planificar = (esp: EspecEscena, palabras: EscenaProps['palabras'], duracion: number, faltantes?: string[]): BloqueResuelto[] => {
+type BloqueBase = {en: Cue; hasta?: Cue; capa?: boolean; tipo: string};
+
+export const planificar = <B extends BloqueBase = Bloque>(
+  esp: {bloques: B[]},
+  palabras: EscenaProps['palabras'],
+  duracion: number,
+  faltantes?: string[],
+): BloqueResuelto<B>[] => {
   const t = crearTEstricto(palabras);
   const r = (c: Cue) => resolverCue(t, c, faltantes);
   const resueltos = esp.bloques.map((b) => {
     const de = typeof b.en === 'number' ? b.en : Math.max(0, r(b.en) - ANTICIPO);
-    const res = resolverProfundo({...b, en: 0}, r) as unknown as Bloque;
-    return {...res, en: de, de, a: Infinity} as BloqueResuelto;
+    const res = resolverProfundo({...b, en: 0}, r) as unknown as B;
+    return {...res, en: de, de, a: Infinity} as BloqueResuelto<B>;
   });
   // Un bloque normal termina cuando empieza el siguiente bloque normal; las capas duran hasta `hasta` o el final.
   const normales = resueltos.filter((b) => !b.capa);
@@ -68,8 +75,36 @@ export const planificar = (esp: EspecEscena, palabras: EscenaProps['palabras'], 
   return resueltos;
 };
 
-/** Lista las palabras clave (cues) que no existen en el audio de cada escena. */
+/** Valida escenas (16:9 o verticales) contra su manifest. `prefijo` identifica el Short en los mensajes. */
+const validarEscenas = (manifest: EspecEpisodio['manifest'], escenas: Record<string, {bloques: BloqueBase[]}>, prefijo = ''): string[] => {
+  const errores: string[] = [];
+  for (const e of manifest.escenas) {
+    const def = escenas[e.num];
+    if (!def) {
+      errores.push(`${prefijo}${e.num}: sin escena visual`);
+      continue;
+    }
+    const faltan: string[] = [];
+    const plan = planificar(def, e.palabras, e.duracion, faltan);
+    faltan.forEach((f) => errores.push(`${prefijo}${e.num}: no se dice "${f}"`));
+    const normales = plan.filter((b) => !b.capa);
+    normales.forEach((b, i) => {
+      if (i > 0 && b.de < normales[i - 1].de) errores.push(`${prefijo}${e.num}: bloque ${i + 1} (${b.tipo}) empieza antes que el anterior`);
+    });
+  }
+  Object.keys(escenas).forEach((n) => {
+    if (!manifest.escenas.some((e) => e.num === n)) errores.push(`${prefijo}${n}: escena visual sin audio`);
+  });
+  return errores;
+};
+
+/** Lista las palabras clave (cues) que no existen en el audio de cada escena (video y Shorts verticales). */
 export const validarEpisodio = (esp: EspecEpisodio): string[] => {
+  const verticales = (esp.verticales ?? []).flatMap((v) => validarEscenas(v.manifest, v.escenas as Record<string, {bloques: BloqueBase[]}>, `${v.id}/`));
+  return [...validarEpisodio16(esp), ...verticales];
+};
+
+const validarEpisodio16 = (esp: EspecEpisodio): string[] => {
   const errores: string[] = [];
   for (const e of esp.manifest.escenas) {
     const def = esp.escenas[e.num];

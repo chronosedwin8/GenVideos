@@ -42,7 +42,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 API = "https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps"
 
 ESCENA_RE = re.compile(r"^##\s*ESCENA\s+(\d+)\s*[·\-:|]?\s*(.*)$", re.IGNORECASE)
-ETIQUETA_RE = re.compile(r"^\[(VOZ|VISUAL|NOTA|PANTALLA|SFX|GRABACION|GRABACIÓN|ZOOM|HOJA|FORMULA|FÓRMULA|CODIGO|CÓDIGO)\]\s*(.*)$", re.IGNORECASE)
+ETIQUETA_RE = re.compile(r"^\[(VOZ|VISUAL|NOTA|PANTALLA|SFX|GRABACION|GRABACIÓN|ZOOM|HOJA|FORMULA|FÓRMULA|CODIGO|CÓDIGO|GLOBO|ELENCO|QUIZ|BLOQUES)]\s*(.*)$", re.IGNORECASE)
 
 
 def leer_escenas(guion: Path):
@@ -86,9 +86,71 @@ def es_v3(modelo: str) -> bool:
     return modelo.startswith("eleven_v3")
 
 
+# Voces secundarias (personajes): en [VOZ] se escribe {ia}texto{/ia}. La voz sale de
+# ELEVENLABS_VOICE_ID_<CANAL>_<PERSONAJE> en .env (p. ej. ELEVENLABS_VOICE_ID_EDWIN_O_IA).
+SEGMENTO_RE = re.compile(r"\{(\w+)\}(.*?)\{/\1\}", re.DOTALL)
+MARCA_RE = re.compile(r"\{/?\w+\}")
+
+
 def sin_etiquetas(texto: str) -> str:
-    """Quita las etiquetas de emoción de eleven_v3 ([excited], [laughs]…) para subtítulos y conteos."""
-    return re.sub(r"\s{2,}", " ", ETIQUETA_AUDIO_RE.sub(" ", texto)).strip()
+    """Quita las etiquetas de emoción de eleven_v3 ([excited], [laughs]…) y las marcas de personaje para subtítulos y conteos."""
+    return re.sub(r"\s{2,}", " ", MARCA_RE.sub(" ", ETIQUETA_AUDIO_RE.sub(" ", texto))).strip()
+
+
+def segmentos(texto: str):
+    """[(personaje|None, texto)] en orden. None = voz principal del canal."""
+    out, pos = [], 0
+    for m in SEGMENTO_RE.finditer(texto):
+        antes = texto[pos:m.start()].strip()
+        if antes:
+            out.append((None, antes))
+        out.append((m.group(1).lower(), m.group(2).strip()))
+        pos = m.end()
+    resto = texto[pos:].strip()
+    if resto:
+        out.append((None, resto))
+    return out
+
+
+def duracion_mp3(ruta: Path) -> float:
+    import subprocess
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(ruta)],
+                       capture_output=True, text=True)
+    return float(r.stdout.strip())
+
+
+def tts_con_personajes(texto, cfg, cfg_de, previo, siguiente, tmp: Path, pausa=0.25):
+    """Genera cada segmento con su voz y los une con ffmpeg. Devuelve (mp3_bytes, palabras)."""
+    import subprocess
+    partes = segmentos(texto)
+    if len(partes) == 1 and partes[0][0] is None:
+        audio, al = tts(texto, cfg, previo, siguiente)
+        return audio, palabras_desde_alineacion(al)
+    archivos, palabras, t = [], [], 0.0
+    sil = tmp / "silencio.mp3"
+    if not sil.exists():
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=mono", "-t", str(pausa),
+                        "-b:a", "128k", str(sil)], check=True)
+    for k, (quien, txt) in enumerate(partes):
+        c = cfg_de(quien)
+        audio, al = tts(txt, c, previo if k == 0 else "", siguiente if k == len(partes) - 1 else "")
+        f = tmp / f"seg-{k:02}.mp3"; f.write_bytes(audio)
+        if c.get("efecto"):  # filtro del personaje; no cambia la velocidad, así que los tiempos por palabra siguen valiendo
+            crudo = tmp / f"seg-{k:02}-crudo.mp3"; f.replace(crudo)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-af", c["efecto"], "-ar", "44100", "-ac", "1",
+                            "-b:a", "128k", str(f)], check=True)
+        d = duracion_mp3(f)
+        for pw in palabras_desde_alineacion(al):
+            palabras.append({**pw, "inicio": round(pw["inicio"] + t, 3), "fin": round(pw["fin"] + t, 3), **({"voz": quien} if quien else {})})
+        archivos.append(f); t += d
+        if k < len(partes) - 1:
+            archivos.append(sil); t += pausa
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{a.as_posix()}'\n" for a in archivos), encoding="utf-8")
+    salida = tmp / "unido.mp3"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-ar", "44100", "-ac", "1",
+                    "-b:a", "128k", str(salida)], check=True)
+    return salida.read_bytes(), palabras
 
 
 def palabras_desde_alineacion(al):
@@ -241,6 +303,22 @@ def main():
     if not cfg["api_key"] or not cfg["voice_id"] or "pega_aqui" in cfg["api_key"] + cfg["voice_id"]:
         sys.exit(f"Configura ELEVENLABS_API_KEY y ELEVENLABS_VOICE_ID{sufijo} en .env (ver .env.example)")
 
+    def cfg_de(quien):
+        """Configuración de la voz de un personaje ({ia}…{/ia}); None = voz principal."""
+        if not quien:
+            return cfg
+        vid = os.getenv(f"ELEVENLABS_VOICE_ID{sufijo}_{quien.upper()}") or os.getenv(f"ELEVENLABS_VOICE_ID_{quien.upper()}")
+        if not vid:
+            sys.exit(f"Falta ELEVENLABS_VOICE_ID{sufijo}_{quien.upper()} en .env para el personaje '{quien}'")
+        # Efecto opcional solo para ese personaje (filtro de ffmpeg -af), p. ej. un timbre robótico para Tempo:
+        # ELEVENLABS_EFECTO_LOS_ATEMPORALES_TEMPO=aecho=0.8:0.5:12:0.3,...
+        efecto = os.getenv(f"ELEVENLABS_EFECTO{sufijo}_{quien.upper()}", "")
+        return {**cfg, "voice_id": vid, "efecto": efecto}
+
+    for e in escenas:  # valida que existan las voces de todos los personajes antes de gastar créditos
+        for quien, _ in segmentos(e["voz"]):
+            cfg_de(quien)
+
     out = ep / "audio"
     out.mkdir(exist_ok=True)
     objetivo = args.escena.zfill(2) if args.escena else None
@@ -256,8 +334,9 @@ def main():
         previo = escenas[i - 1]["voz"] if i > 0 else ""
         siguiente = escenas[i + 1]["voz"] if i + 1 < len(escenas) else ""
         print(f"  → generando escena {e['num']} · {e['titulo']} ({len(e['voz'])} car.)")
-        audio, al = tts(e["voz"], cfg, previo, siguiente)
-        palabras = palabras_desde_alineacion(al)
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            audio, palabras = tts_con_personajes(e["voz"], cfg, cfg_de, previo, siguiente, Path(td))
         dur = palabras[-1]["fin"] if palabras else 0
         mp3.write_bytes(audio)
         meta.write_text(json.dumps({"num": e["num"], "titulo": e["titulo"], "texto": sin_etiquetas(e["voz"]),

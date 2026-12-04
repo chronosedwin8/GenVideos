@@ -14,8 +14,9 @@ import {
   type VarianteFondo,
 } from './Basicos';
 import {Barras, ChatIA, Cifra, Comparar, Cronologia, Cuadricula, FormulaGrande, ListaCheck, Teclas, TextoRico} from './Bloques';
-import {EditorPQ, Etiquetas, Imagenes, Movil, PildoraWeb, Tienda} from './Bloques2';
+import {EditorPQ, Etiquetas, FotoExplicada, Imagenes, Movil, PildoraWeb, Tienda} from './Bloques2';
 import {CodigoAnimado, Terminal} from './Codigo';
+import {Efectos} from './Efectos';
 import {Episodio, type DefEscena} from './Episodio';
 import {HojaExcel} from './HojaExcel';
 import {ShortEscena} from './Short';
@@ -138,6 +139,8 @@ const RenderBloque: React.FC<{tema: Tema; b: BloqueResuelto; conPaso?: boolean}>
       );
     case 'imagenes':
       return <Imagenes tema={tema} titulo={b.titulo} items={b.items as never} desde={d} />;
+    case 'foto':
+      return <FotoExplicada tema={tema} src={b.src} titulo={b.titulo} texto={b.texto} pie={b.pie} lado={b.lado} ajuste={b.ajuste} desde={d} />;
     case 'etiquetas':
       return <Etiquetas tema={tema} titulo={b.titulo} items={b.items as never} columnas={b.columnas} desde={d} />;
     case 'movil':
@@ -187,6 +190,7 @@ export const EscenaMotor: React.FC<EscenaProps & {esp: EspecEscena}> = ({tema, p
         </Capa>
       ))}
       {paso ? <EtiquetaPaso tema={tema} n={paso.n} texto={paso.texto} prefijo={paso.prefijo} desde={paso.en === undefined ? 0.1 : resolverCue(t, paso.en)} /> : null}
+      {esp.sonidos === false ? null : <Efectos plan={plan as never} />}
     </>
   );
 };
@@ -196,7 +200,7 @@ export const definiciones = (esp: EspecEpisodio): Record<string, DefEscena> =>
   Object.fromEntries(
     Object.entries(esp.escenas).map(([num, e]) => {
       const Visual: React.FC<EscenaProps> = (props) => <EscenaMotor {...props} esp={e} />;
-      return [num, {fondo: e.fondo as VarianteFondo | undefined, sinSubtitulos: e.sinSubtitulos, Visual}];
+      return [num, {fondo: (e.fondo ?? esp.fondoBase) as VarianteFondo | undefined, sinSubtitulos: e.sinSubtitulos, Visual}];
     }),
   );
 

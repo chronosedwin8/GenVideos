@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import {AbsoluteFill, random, useVideoConfig} from 'remotion';
 import type {Palabra, Tema} from './tipos';
 import {contorno, entrada, progreso, useSegundos, visible} from './tiempo';
+import {iconoO} from './medios/Medio';
 
 /* ───────────── Fondos ───────────── */
 
@@ -43,7 +44,58 @@ const Circuito: React.FC<{s: number; color: string; semilla?: string}> = ({s, co
   );
 };
 
-export type VarianteFondo = 'naranja' | 'azul' | 'claro' | 'oscuro';
+export type VarianteFondo =
+  | 'naranja'
+  | 'azul'
+  | 'claro'
+  | 'oscuro'
+  /* Variantes nuevas (dic 2026) para variar el look de cada video. */
+  | 'verde'
+  | 'morado'
+  | 'turquesa'
+  | 'noche'
+  | 'coral'
+  | 'cuadricula'
+  | 'indigo';
+
+/** Cuadrícula tipo hoja de cálculo que se desplaza despacio. */
+const Rejilla: React.FC<{s: number; color: string; paso?: number}> = ({s, color, paso = 90}) => (
+  <AbsoluteFill
+    style={{
+      backgroundImage: `linear-gradient(${color} 2px, transparent 2px), linear-gradient(90deg, ${color} 2px, transparent 2px)`,
+      backgroundSize: `${paso * 1.6}px ${paso}px`,
+      backgroundPosition: `${-s * 12}px ${-s * 6}px`,
+    }}
+  />
+);
+
+/** Burbujas suaves que flotan (fondos de color sólido). */
+const Burbujas: React.FC<{s: number; color: string; semilla?: string}> = ({s, color, semilla = 'b'}) => {
+  const bs = useMemo(
+    () => new Array(9).fill(0).map((_, i) => ({x: random(`${semilla}x${i}`), y: random(`${semilla}y${i}`), r: 80 + random(`${semilla}r${i}`) * 220, f: random(`${semilla}f${i}`) * 6})),
+    [semilla],
+  );
+  return (
+    <AbsoluteFill>
+      {bs.map((b, i) => (
+        <div
+          key={i}
+          style={{
+            position: 'absolute',
+            left: `${b.x * 100}%`,
+            top: `${((b.y * 100 - s * 1.5 + 120) % 120) - 10}%`,
+            width: b.r,
+            height: b.r,
+            marginLeft: -b.r / 2,
+            borderRadius: '50%',
+            background: color,
+            opacity: 0.16 + 0.06 * Math.sin(s * 1.5 + b.f),
+          }}
+        />
+      ))}
+    </AbsoluteFill>
+  );
+};
 
 export const Fondo: React.FC<{tema: Tema; variante?: VarianteFondo; semilla?: string}> = ({
   tema,
@@ -52,6 +104,57 @@ export const Fondo: React.FC<{tema: Tema; variante?: VarianteFondo; semilla?: st
 }) => {
   const s = useSegundos();
   const c = tema.colores;
+  if (variante === 'verde') {
+    return (
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 30% 30%, #2FB36B 0%, #17803F 55%, #0C5229 100%)'}}>
+        <Rejilla s={s} color="rgba(255,255,255,0.08)" />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'morado') {
+    return (
+      <AbsoluteFill style={{background: 'linear-gradient(150deg, #8E2DE2 0%, #5B12A8 55%, #2E0A63 100%)'}}>
+        <AbsoluteFill style={{background: `repeating-linear-gradient(${120 + s * 2}deg, rgba(255,255,255,0.07) 0 26px, rgba(255,255,255,0) 26px 70px)`}} />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'turquesa') {
+    return (
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 70% 25%, #5CF2E2 0%, #13A89E 50%, #07655F 100%)'}}>
+        <Burbujas s={s} color="#FFFFFF" semilla={semilla} />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'noche') {
+    return (
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 35%, #1D2B64 0%, #0B1033 60%, #05071A 100%)'}}>
+        <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(255,229,0,0.35) 2px, transparent 2.5px)', backgroundSize: '60px 60px', backgroundPosition: `0 ${s * 8}px`}} />
+        <Circuito s={s} color="#FFE500" semilla={semilla} />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'coral') {
+    return (
+      <AbsoluteFill style={{background: 'linear-gradient(160deg, #FF7A59 0%, #F0436A 55%, #B0174D 100%)'}}>
+        <AbsoluteFill style={{background: `repeating-conic-gradient(from ${-s * 4}deg at 80% 20%, rgba(255,255,255,0.09) 0deg 8deg, rgba(255,255,255,0) 8deg 22deg)`}} />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'cuadricula') {
+    return (
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, #E8F5EC 0%, #CFEBD8 100%)'}}>
+        <Rejilla s={s} color="rgba(33,115,70,0.16)" paso={64} />
+        <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, rgba(255,255,255,0) 40%, rgba(12,82,41,0.35) 100%)'}} />
+      </AbsoluteFill>
+    );
+  }
+  if (variante === 'indigo') {
+    return (
+      <AbsoluteFill style={{background: 'linear-gradient(135deg, #3A1C71 0%, #3F51B5 50%, #00A3C4 100%)'}}>
+        <AbsoluteFill style={{background: `repeating-linear-gradient(${-35 + Math.sin(s / 3) * 4}deg, rgba(255,255,255,0.10) 0 4px, rgba(255,255,255,0) 4px 120px)`}} />
+      </AbsoluteFill>
+    );
+  }
   if (variante === 'naranja') {
     return (
       <AbsoluteFill
@@ -276,7 +379,8 @@ export const Subtitulos: React.FC<{
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          gap: '0 18px',
+          // Separación proporcional al tamaño, holgada para que el contorno negro no pegue las palabras.
+          gap: `0 ${Math.round(tamano * 0.38)}px`,
           maxWidth: 1500,
           fontFamily: tema.fuentes.texto,
           fontWeight: 800,
@@ -292,7 +396,8 @@ export const Subtitulos: React.FC<{
               style={{
                 color: activa ? tema.colores.acento : 'white',
                 textShadow: contorno(5, '#000', false),
-                transform: `scale(${activa ? 1.08 : 1})`,
+                // Se eleva en vez de crecer: escalar una palabra larga invadía el espacio de la siguiente.
+                transform: `translateY(${activa ? -Math.round(tamano * 0.06) : 0}px)`,
                 display: 'inline-block',
               }}
             >
@@ -335,7 +440,7 @@ export const Tarjeta: React.FC<{
       }}
     >
       <div style={{display: 'flex', alignItems: 'center', gap: 24}}>
-        {icono ? <div style={{fontSize: 80}}>{icono}</div> : null}
+        {icono ? iconoO(icono, 110, <div style={{fontSize: 80}}>{icono}</div>) : null}
         <div style={{fontFamily: tema.fuentes.titulo, fontSize: 76, color: color ?? tema.colores.azul, lineHeight: 1.05}}>
           {titulo}
         </div>

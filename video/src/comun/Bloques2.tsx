@@ -4,6 +4,7 @@ import {TituloContorno} from './Basicos';
 import {TextoRico} from './Bloques';
 import type {Tema} from './tipos';
 import {contorno, entrada, progreso, useSegundos} from './tiempo';
+import {FotoMedio, iconoO, imagenDe, proporcion} from './medios/Medio';
 
 /* Bloques del lote de enero 2027: imágenes reales (QR, códigos de barras), etiquetas de inventario,
    celular con la app de Claude, editor de Power Query y tarjeta de la tienda. Tiempos en segundos de la escena. */
@@ -28,12 +29,17 @@ export const Imagenes: React.FC<{
       <div style={{display: 'flex', gap: 60, alignItems: 'flex-end'}}>
         {items.map((it, i) => {
           const e = entrada(s, fps, it.desde);
-          if (s < it.desde - 0.05) return <div key={i} style={{width: it.ancho ?? 420}} />;
+          if (s < it.desde - 0.05) return <div key={i} style={{width: it.ancho ?? (imagenDe(it.src) ? 620 : 420)}} />;
           return (
             <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, transform: `scale(${e})`}}>
-              <div style={{background: 'white', border: BORDE, boxShadow: SOMBRA, borderRadius: 24, padding: 24}}>
-                <Img src={staticFile(it.src)} style={{width: it.ancho ?? 420, height: it.alto ?? it.ancho ?? 420, objectFit: 'contain', imageRendering: 'pixelated'}} />
-              </div>
+              {imagenDe(it.src) ? (
+                // Foto de la biblioteca abierta (img:nombre): marco, acercamiento lento y crédito
+                <FotoMedio src={it.src} ancho={it.ancho ?? 620} alto={it.alto ?? Math.round((it.ancho ?? 620) / Math.max(0.75, Math.min(1.8, proporcion(it.src))))} desde={it.desde} fuenteCredito={tema.fuentes.texto} />
+              ) : (
+                <div style={{background: 'white', border: BORDE, boxShadow: SOMBRA, borderRadius: 24, padding: 24}}>
+                  <Img src={staticFile(it.src)} style={{width: it.ancho ?? 420, height: it.alto ?? it.ancho ?? 420, objectFit: 'contain', imageRendering: 'pixelated'}} />
+                </div>
+              )}
               {it.pie ? (
                 <div style={{fontFamily: tema.fuentes.texto, fontWeight: 800, fontSize: 40, color: 'white', textShadow: contorno(4, '#000', false), textAlign: 'center', maxWidth: (it.ancho ?? 420) + 120}}>
                   <TextoRico tema={tema} texto={it.pie} />
@@ -43,6 +49,56 @@ export const Imagenes: React.FC<{
           );
         })}
       </div>
+    </AbsoluteFill>
+  );
+};
+
+/* ───────────── Foto de la biblioteca abierta, sola o con explicación al lado ───────────── */
+
+export const FotoExplicada: React.FC<{
+  tema: Tema;
+  src: string;
+  titulo?: string;
+  texto?: string;
+  pie?: string;
+  lado?: 'izq' | 'der';
+  ajuste?: 'cover' | 'contain';
+  desde?: number;
+}> = ({tema, src, titulo, texto, pie, lado = 'izq', ajuste = 'cover', desde = 0}) => {
+  const s = useSegundos();
+  const {fps} = useVideoConfig();
+  const e = entrada(s, fps, desde);
+  const conTexto = Boolean(titulo || texto);
+  const p = Math.max(0.7, Math.min(2.0, proporcion(src)));
+  const anchoMax = conTexto ? 900 : 1500;
+  const altoMax = conTexto ? 760 : 820;
+  const ancho = Math.round(Math.min(anchoMax, altoMax * p));
+  const alto = Math.round(ancho / p);
+  const foto = (
+    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 18, transform: `scale(${e}) rotate(${lado === 'izq' ? -1.5 : 1.5}deg)`}}>
+      <FotoMedio src={src} ancho={ancho} alto={alto} desde={desde} ajuste={ajuste} fuenteCredito={tema.fuentes.texto} />
+      {pie ? (
+        <div style={{fontFamily: tema.fuentes.texto, fontWeight: 800, fontSize: 38, color: 'white', textShadow: contorno(4, '#000', false), textAlign: 'center', maxWidth: ancho}}>
+          <TextoRico tema={tema} texto={pie} />
+        </div>
+      ) : null}
+    </div>
+  );
+  const e2 = entrada(s, fps, desde + 0.35);
+  const lateral = conTexto ? (
+    <div style={{display: 'flex', flexDirection: 'column', gap: 30, width: 1700 - ancho - 80, opacity: Math.min(1, e2), transform: `translateX(${(1 - e2) * (lado === 'izq' ? 60 : -60)}px)`}}>
+      {titulo ? <TituloContorno tema={tema} desde={desde + 0.2} tamano={titulo.length > 22 ? 70 : 88} rotacion={0} lineas={[{texto: titulo, color: 'white'}]} /> : null}
+      {texto ? (
+        <div style={{background: 'white', border: BORDE, boxShadow: SOMBRA, borderRadius: 24, padding: '26px 32px', fontFamily: tema.fuentes.texto, fontWeight: 700, fontSize: 42, lineHeight: 1.3}}>
+          <TextoRico tema={tema} texto={texto} />
+        </div>
+      ) : null}
+    </div>
+  ) : null;
+  return (
+    <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 70, padding: '0 90px'}}>
+      {lado === 'izq' ? foto : lateral}
+      {lado === 'izq' ? lateral : foto}
     </AbsoluteFill>
   );
 };
@@ -149,7 +205,7 @@ export const Movil: React.FC<{
             {items.map((it, i) =>
               s >= it.desde ? (
                 <div key={i} style={{background: 'white', borderRadius: 18, padding: '16px 18px', border: '2px solid #E4DDD3', display: 'flex', alignItems: 'center', gap: 14, opacity: progreso(s, it.desde, 0.3)}}>
-                  <span style={{fontSize: 34}}>{it.icono ?? '💻'}</span>
+                  {iconoO(it.icono, 40, <span style={{fontSize: 34}}>{it.icono ?? '💻'}</span>)}
                   <div style={{flex: 1, minWidth: 0}}>
                     <div style={{fontSize: 26, fontWeight: 800, color: '#222', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis'}}>{it.texto}</div>
                     {it.sub ? <div style={{fontSize: 21, color: '#777'}}>{it.sub}</div> : null}
@@ -186,7 +242,7 @@ export const Movil: React.FC<{
           {notas.map((n, i) =>
             s >= n.desde ? (
               <div key={i} style={{background: 'white', border: BORDE, boxShadow: SOMBRA, borderRadius: 22, padding: '20px 28px', fontFamily: tema.fuentes.texto, fontWeight: 800, fontSize: 40, color: '#111', display: 'flex', gap: 18, alignItems: 'center', transform: `scale(${entrada(s, fps, n.desde)})`}}>
-                <span style={{fontSize: 46}}>{n.icono ?? '✅'}</span>
+                {iconoO(n.icono, 52, <span style={{fontSize: 46}}>{n.icono ?? '✅'}</span>)}
                 <span>
                   <TextoRico tema={tema} texto={n.texto} />
                 </span>

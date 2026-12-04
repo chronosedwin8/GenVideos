@@ -42,6 +42,10 @@ canales/<canal>/backlog.csv
   (anécdota, opinión, ejemplo suyo). YouTube no monetiza contenido genérico o hecho en masa (ver `docs/monetizacion.md`).
 - Datos con fuente; nada de citas inventadas.
 - Escribir la voz como se habla, en la variante de español y el trato (tú/usted) definidos en `canal.md`.
+  **Lenguaje siempre neutro** en todos los canales y proyectos: ninguna palabra propia de un solo país.
+- **Shorts y videos verticales nativos** (todos los canales y proyectos, desde el 28 nov 2026):
+  - cada Short tiene su propio guion (`episodios/<slug>/short-N/guion.md`), su propia voz y escenas diseñadas para 1080×1920;
+  - nunca se incrusta la escena 16:9 encogida.
 
 ## Herramientas
 - `scripts/tts_elevenlabs.py <canal> <slug>`: voz por escenas con tiempos por palabra (endpoint *with-timestamps*).
@@ -57,4 +61,6 @@ canales/<canal>/backlog.csv
 - `scripts/render_episodio.py <canal> <slug> <Id> [--muestras s1 s2 …] [--solo video|shorts|miniatura]`: copia el audio,
   valida y renderiza video, Shorts y miniatura (los mp4 no se suben a git).
 - `scripts/generar_publicacion.py <canal> <slug>`: crea `publicacion.json/.md` desde `datos_publicacion.json` con capítulos reales.
+- `scripts/medios.py`: íconos (Iconify) y fotos (Openverse) de bibliotecas abiertas con licencia verificada; se citan como
+  `'fluent-emoji:robot'` o `'img:nombre'`. **Todo video nuevo lleva fotos reales e íconos de biblioteca** (ver `docs/medios.md`).
 - Nunca imprimir, mostrar ni commitear claves (`.env`, `secretos/`).

@@ -1,0 +1,34 @@
+import type {EpisodioA} from '../motor-tipos';
+import {episodio as e_triangulo_imposible} from './triangulo-imposible';
+import {episodio as e_tangram_7_piezas} from './tangram-7-piezas';
+import {episodio as e_como_trabaja_el_corazon} from './como-trabaja-el-corazon';
+import {episodio as e_encender_un_led} from './encender-un-led';
+import {episodio as e_balon_pentagonos_hexagonos} from './balon-pentagonos-hexagonos';
+import {episodio as e_montana_rusa_de_cabeza} from './montana-rusa-de-cabeza';
+import {episodio as e_grano_de_arroz_duplicar} from './grano-de-arroz-duplicar';
+import {episodio as e_por_que_el_hielo_flota} from './por-que-el-hielo-flota';
+import {episodio as e_plantas_carnivoras} from './plantas-carnivoras';
+import {episodio as e_como_se_forma_un_arcoiris} from './como-se-forma-un-arcoiris';
+import {episodio as e_girasoles_fibonacci} from './girasoles-fibonacci';
+import {episodio as e_luciernagas_bioluminiscencia} from './luciernagas-bioluminiscencia';
+import {episodio as e_como_se_forma_un_rayo} from './como-se-forma-un-rayo';
+import {episodio as e_panales_hexagonos} from './panales-hexagonos';
+import {episodio as e_eclipse_luna_tapa_sol} from './eclipse-luna-tapa-sol';
+import {episodio as e_monty_hall} from './monty-hall';
+import {episodio as e_numero_pi} from './numero-pi';
+import {episodio as e_seno_coseno_ondas} from './seno-coseno-ondas';
+import {episodio as e_compuertas_logicas} from './compuertas-logicas';
+import {episodio as e_por_que_olvidamos} from './por-que-olvidamos';
+import {episodio as e_eratostenes_tierra} from './eratostenes-tierra';
+import {episodio as e_paradoja_cumpleanos} from './paradoja-cumpleanos';
+import {episodio as e_pila_electricidad} from './pila-electricidad';
+import {episodio as e_resistencia_condensador_transistor} from './resistencia-condensador-transistor';
+import {episodio as e_altura_avion_triangulacion} from './altura-avion-triangulacion';
+import {episodio as e_astronautas_flotan} from './astronautas-flotan';
+import {episodio as e_altura_arbol_trigonometria} from './altura-arbol-trigonometria';
+import {episodio as e_piramides_geometria} from './piramides-geometria';
+import {episodio as e_infinitos_mas_grandes} from './infinitos-mas-grandes';
+import {episodio as e_adn_herencia} from './adn-herencia';
+
+/** Temporada 9 «Ciencia curiosa» (feb–may 2027). Generado por registrar9.py: solo episodios con voz. */
+export const TEMPORADA9: EpisodioA[] = [e_triangulo_imposible, e_tangram_7_piezas, e_como_trabaja_el_corazon, e_encender_un_led, e_balon_pentagonos_hexagonos, e_montana_rusa_de_cabeza, e_grano_de_arroz_duplicar, e_por_que_el_hielo_flota, e_plantas_carnivoras, e_como_se_forma_un_arcoiris, e_girasoles_fibonacci, e_luciernagas_bioluminiscencia, e_como_se_forma_un_rayo, e_panales_hexagonos, e_eclipse_luna_tapa_sol, e_monty_hall, e_numero_pi, e_seno_coseno_ondas, e_compuertas_logicas, e_por_que_olvidamos, e_eratostenes_tierra, e_paradoja_cumpleanos, e_pila_electricidad, e_resistencia_condensador_transistor, e_altura_avion_triangulacion, e_astronautas_flotan, e_altura_arbol_trigonometria, e_piramides_geometria, e_infinitos_mas_grandes, e_adn_herencia];

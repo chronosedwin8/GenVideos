@@ -18,15 +18,22 @@ el guion no se aprueba sin él. Varía ganchos y visuales entre episodios (ver `
 - Extensión de [VOZ] según la tabla de formatos de `canal.md`. Reporta el conteo de palabras al final.
 - Frases cortas (máx. ~20 palabras; ~12 si el público es infantil). Una idea por frase.
 - Escribe como se pronuncia: números en letras cuando suenen raros, siglas como se leen. Prueba con `--simular`.
+- Atajos de Excel: los de Excel en español no son los de inglés (Ctrl+Shift+E = relleno rápido; Ctrl+E selecciona todo; Alt+, = solo visibles; Ctrl+, = fecha; Ctrl+J = rellenar abajo). Usa solo atajos probados (`canales/edwin-o/episodios/olvidate-del-mouse/codigo/atajos_com.txt`) o pruébalos antes; si cambian con el idioma, menciona las dos versiones.
 - Puntuación = respiración. Sin paréntesis ni guiones largos en [VOZ].
 - Trato y variante de español definidos en `canal.md`. La escena 01 nunca empieza con "hola a todos".
 - Si el canal usa `eleven_v3`, se pueden poner etiquetas de emoción en minúscula dentro de [VOZ]: `[excited]`, `[curious]`,
   `[surprised]`, `[laughs]`, `[cheerfully]`, `[whispers]`. Máximo 1–2 por escena; el script las quita de subtítulos y tiempos.
 - Etiquetas no narradas extra: `[HOJA]` (datos de la hoja), `[FORMULA]` (fórmula exacta), `[CODIGO]` (código exacto).
+- **Voces de personajes** (todos los canales, desde el 28 nov 2026): dentro de [VOZ], `{ia}texto{/ia}` (o `{jefe}`, `{noticiero}`, …) lo
+  dice otra voz. La voz sale de `ELEVENLABS_VOICE_ID_<CANAL>_<PERSONAJE>` en `.env` (edwin-o: ia = Luisa, jefe = Jaider, noticiero = JC).
+  Úsalas para respuestas reales de una IA, un cliente, un jefe o un titular. Elige la voz que mejor encaje y anótala en el frontmatter (`voces:`).
+  Nunca uses una voz clonada de otra persona real.
   Todo cálculo que aparezca en pantalla se verifica (Python o documentación oficial) y se anota en `ficha.md`.
 
 ## Visual
 - Cada escena con al menos un [VISUAL]: diagramas, comparaciones, líneas de tiempo, íconos. [PANTALLA] máx. 12 palabras.
+- Planea **al menos 3 fotos reales** por video (objetos, lugares, personajes históricos, experimentos) y escribe en el [VISUAL]
+  `FOTO: <qué debe verse>`; los íconos se toman de bibliotecas abiertas (ver `docs/medios.md`).
 - Tutoriales: una escena por paso con `[GRABACION]` exacto y `[ZOOM]`, y una **lista de grabación** al final.
 
 ## Al terminar

@@ -2,6 +2,7 @@ import React from 'react';
 import {interpolate, useVideoConfig} from 'remotion';
 import {ICONOS, NOTO, PUBLIC} from './fuentes';
 import {entrada, useSegundos} from '../comun/tiempo';
+import {esMedio, Icono as IconoMedio} from '../comun/medios/Medio';
 
 /* Colores reales de la app (Tailwind config de entrenador-docente-cnsc + clases usadas). */
 export const C = {
@@ -41,8 +42,14 @@ export const C = {
 };
 export const F = {titulo: PUBLIC, texto: NOTO};
 
-/** Ícono Material Symbols (mismo nombre que en la app). */
-export const Icono: React.FC<{n: string; t?: number; c?: string; lleno?: boolean; style?: React.CSSProperties}> = ({n, t = 24, c, lleno, style}) => (
+/**
+ * Ícono Material Symbols (mismo nombre que en la app: 'timer'), o de la biblioteca abierta con prefijo
+ * ('fluent-emoji:teacher', 'img:nombre'), ver scripts/medios.py.
+ */
+export const Icono: React.FC<{n: string; t?: number; c?: string; lleno?: boolean; style?: React.CSSProperties}> = ({n, t = 24, c, lleno, style}) =>
+  esMedio(n) ? (
+    <IconoMedio v={n} tam={t} color={c} style={{display: 'inline-block', ...style}} />
+  ) : (
   <span
     style={{
       fontFamily: ICONOS,
