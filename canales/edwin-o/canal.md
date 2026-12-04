@@ -18,7 +18,7 @@ Python o IA, y ahorre horas cada semana.
 Chile 6,2 % y España 4,9 %. Son empresarios, emprendedores, auxiliares administrativos, personal de sistemas,
 docentes y universitarios. El 66 % ve desde computador, normalmente mientras trabaja: llega buscando una solución concreta.
 Nivel de entrada: de básico a intermedio.
-**Voz:** `ELEVENLABS_VOICE_ID_EDWIN_O` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v3`.
+**Voz:** `ELEVENLABS_VOICE_ID_EDWIN_O` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v4` desde el 4 dic 2026 (igual que en la web de ElevenLabs: estabilidad 0,5, similitud 0,75, idioma automático; antes `eleven_v3`).
 Desde el 25 nov 2026 la voz tiene el acento **español latinoamericano** (`es-latin-american`, ajustado por Edwin en ElevenLabs)
 y el script pide `language_code: es`.
 Tono cercano, enérgico, radiante y con ritmo de creador de contenido.

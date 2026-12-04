@@ -25,7 +25,7 @@ entienda la idea de verdad y pueda explicársela a otro. El público son niños 
    `creado_para_ninos: false` y, por lo tanto, admiten comentarios.
    Los temas de la misma temporada que son para primaria siguen siendo `true`.
 Países: Latinoamérica, sobre todo Colombia y México. Confirmar con YouTube Studio (Analytics → Público).
-**Voz:** `ELEVENLABS_VOICE_ID_LOS_ATEMPORALES` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v3`,
+**Voz:** `ELEVENLABS_VOICE_ID_LOS_ATEMPORALES` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v4` desde el 4 dic 2026 (igual que en la web de ElevenLabs: estabilidad 0,5, similitud 0,75, idioma automático; antes `eleven_v3`),
 `language_code: es`, con el mismo ajuste que edwin-o. Es la voz principal.
 **Tempo tiene voz propia** desde la temporada 9 (decisión de Edwin, 30 nov 2026): en [VOZ] se escribe `{tempo}texto{/tempo}`.
 La voz sale de `ELEVENLABS_VOICE_ID_LOS_ATEMPORALES_TEMPO`, una voz de la biblioteca de ElevenLabs con timbre de robot simpático

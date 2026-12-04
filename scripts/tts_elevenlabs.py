@@ -86,6 +86,15 @@ def es_v3(modelo: str) -> bool:
     return modelo.startswith("eleven_v3")
 
 
+def es_v4(modelo: str) -> bool:
+    return modelo.startswith("eleven_v4")
+
+
+# Configuración con que se generó la voz de Edwin hasta el 4 dic 2026. Si un episodio ya tiene escenas
+# con ese modelo, una escena corregida se genera igual para no mezclar dos sonidos en el mismo video.
+LEGADO = {"eleven_v3": {"stability": 0.5, "similarity": 0.8, "language_code": "es"}}
+
+
 # Voces secundarias (personajes): en [VOZ] se escribe {ia}texto{/ia}. La voz sale de
 # ELEVENLABS_VOICE_ID_<CANAL>_<PERSONAJE> en .env (p. ej. ELEVENLABS_VOICE_ID_EDWIN_O_IA).
 SEGMENTO_RE = re.compile(r"\{(\w+)\}(.*?)\{/\1\}", re.DOTALL)
@@ -186,7 +195,9 @@ def tts(texto, cfg, previo="", siguiente=""):
     url = API.format(voice_id=cfg["voice_id"])
     v3 = es_v3(cfg["model_id"])
     ajustes = {"stability": cfg["stability"], "similarity_boost": cfg["similarity"]}
-    if v3:
+    if es_v4(cfg["model_id"]):
+        pass  # como en la web de ElevenLabs: solo estabilidad y similitud (sin estilo ni speaker boost)
+    elif v3:
         # eleven_v3 solo acepta estabilidad 0.0 (creativa), 0.5 (natural) o 1.0 (robusta)
         ajustes["stability"] = min((0.0, 0.5, 1.0), key=lambda x: abs(x - cfg["stability"]))
     else:
@@ -195,8 +206,8 @@ def tts(texto, cfg, previo="", siguiente=""):
     cuerpo = {"text": texto, "model_id": cfg["model_id"], "voice_settings": ajustes}
     if cfg.get("language_code"):  # p. ej. "es": fija el idioma (la variante la da el acento de la voz)
         cuerpo["language_code"] = cfg["language_code"]
-    # Contexto de las escenas vecinas para que la entonación fluya entre escenas (v3 no lo admite:
-    # su expresividad se controla con etiquetas como [excited] dentro del texto)
+    # Contexto de las escenas vecinas para que la entonación fluya entre escenas (v3 no lo admite; v4 y
+    # multilingual_v2 sí). La expresividad de v3 y v4 se controla con etiquetas como [excited] dentro del texto.
     if previo and not v3:
         cuerpo["previous_text"] = sin_etiquetas(previo)[-500:]
     if siguiente and not v3:
@@ -249,6 +260,8 @@ def main():
     ap.add_argument("slug", help="carpeta del episodio dentro de canales/<canal>/episodios/")
     ap.add_argument("--escena", help="número de escena a regenerar (p. ej. 05)")
     ap.add_argument("--forzar", action="store_true", help="regenerar todas las escenas")
+    ap.add_argument("--modelo-nuevo", action="store_true",
+                    help="en un episodio hecho con otro modelo, usar el modelo actual del .env (regenera todo con --forzar)")
     ap.add_argument("--simular", action="store_true", help="no llama a la API")
     ap.add_argument("--pausa", type=float, default=0.4, help="silencio entre escenas en segundos (para el manifest)")
     args = ap.parse_args()
@@ -322,6 +335,17 @@ def main():
     out = ep / "audio"
     out.mkdir(exist_ok=True)
     objetivo = args.escena.zfill(2) if args.escena else None
+
+    # No mezclar modelos dentro de un mismo video: si el episodio ya tiene escenas con otro modelo y no se
+    # regenera completo, se usa el modelo (y los ajustes) con que se hicieron.
+    previos = {json.loads(f.read_text(encoding="utf-8")).get("modelo") for f in out.glob("escena-*.json")} - {None}
+    if previos and cfg["model_id"] not in previos and not args.forzar and not args.modelo_nuevo:
+        if len(previos) > 1 or next(iter(previos)) not in LEGADO:
+            sys.exit(f"Este episodio tiene escenas con {sorted(previos)}. Regenera todo con --forzar --modelo-nuevo.")
+        viejo = next(iter(previos))
+        print(f"  ! episodio hecho con {viejo}: se mantiene ese modelo para no mezclar voces "
+              f"(usa --forzar --modelo-nuevo para rehacerlo con {cfg['model_id']})")
+        cfg.update({"model_id": viejo, **LEGADO[viejo]})
 
     for i, e in enumerate(escenas):
         mp3 = out / f"escena-{e['num']}.mp3"

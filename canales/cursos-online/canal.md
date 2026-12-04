@@ -25,7 +25,7 @@ Quien ve el video debe poder rehacer el ejercicio solo y explicar por qué cada 
 
 Países: Latinoamérica, sobre todo Colombia y México.
 
-**Voz:** `ELEVENLABS_VOICE_ID_CURSOS_ONLINE` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v3`,
+**Voz:** `ELEVENLABS_VOICE_ID_CURSOS_ONLINE` → **«Edwin_v2» (clon de la voz de Edwin, S3Y7QP9VYHGQnv4pBqq3; desde el 3 dic 2026, reemplaza a la v1 IFyYw2wOOJPqKpxnYQow)**, modelo `eleven_v4` desde el 4 dic 2026 (igual que en la web de ElevenLabs: estabilidad 0,5, similitud 0,75, idioma automático; antes `eleven_v3`),
 `language_code: es`, con los mismos ajustes que edwin-o y los-atemporales. Por eso todos los videos van con `contenido_sintetico: true`.
 Es una voz de profesor: pausada, clara y segura. Hace una pausa (punto) después de cada igualdad importante.
 

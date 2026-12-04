@@ -21,7 +21,7 @@ el guion no se aprueba sin él. Varía ganchos y visuales entre episodios (ver `
 - Atajos de Excel: los de Excel en español no son los de inglés (Ctrl+Shift+E = relleno rápido; Ctrl+E selecciona todo; Alt+, = solo visibles; Ctrl+, = fecha; Ctrl+J = rellenar abajo). Usa solo atajos probados (`canales/edwin-o/episodios/olvidate-del-mouse/codigo/atajos_com.txt`) o pruébalos antes; si cambian con el idioma, menciona las dos versiones.
 - Puntuación = respiración. Sin paréntesis ni guiones largos en [VOZ].
 - Trato y variante de español definidos en `canal.md`. La escena 01 nunca empieza con "hola a todos".
-- Si el canal usa `eleven_v3`, se pueden poner etiquetas de emoción en minúscula dentro de [VOZ]: `[excited]`, `[curious]`,
+- Si el canal usa `eleven_v3` o `eleven_v4`, se pueden poner etiquetas de emoción en minúscula dentro de [VOZ]: `[excited]`, `[curious]`,
   `[surprised]`, `[laughs]`, `[cheerfully]`, `[whispers]`. Máximo 1–2 por escena; el script las quita de subtítulos y tiempos.
 - Etiquetas no narradas extra: `[HOJA]` (datos de la hoja), `[FORMULA]` (fórmula exacta), `[CODIGO]` (código exacto).
 - **Voces de personajes** (todos los canales, desde el 28 nov 2026): dentro de [VOZ], `{ia}texto{/ia}` (o `{jefe}`, `{noticiero}`, …) lo
