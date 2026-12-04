@@ -1,0 +1,495 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Dos plantas de arveja son amarillas, pero las dos son A a: llevan escondida la versión verde. ¿Qué probabilidad hay de que una semilla hija sea verde? A: cero por ciento. B: veinticinco por ciento. C: cincuenta por ciento. Cinco segundos. ¡La respuesta es la B! Solo una de cada cuatro combinaciones es a a. Pregunta extra, para los comentarios: si una planta es A A y la otra es a a, ¿cuántas hijas serán verdes? Pista: haz el cuadro de Punnett. Y cuéntame también qué rasgo heredaste de tu familia que te parezca curioso.",
+  "texto_tts": "Tu reto. Dos plantas de arveja son amarillas, pero las dos son A a: llevan escondida la versión verde. ¿Qué probabilidad hay de que una semilla hija sea verde? A: cero por ciento. B: veinticinco por ciento. C: cincuenta por ciento. Cinco segundos. ¡La respuesta es la B! Solo una de cada cuatro combinaciones es a a. Pregunta extra, para los comentarios: si una planta es A A y la otra es a a, ¿cuántas hijas serán verdes? Pista: haz el cuadro de Punnett. Y cuéntame también qué rasgo heredaste de tu familia que te parezca curioso.",
+  "modelo": "eleven_v3",
+  "duracion": 54.24,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 1.24
+    },
+    {
+      "texto": "Dos",
+      "inicio": 1.39,
+      "fin": 1.84
+    },
+    {
+      "texto": "plantas",
+      "inicio": 1.907,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "arveja",
+      "inicio": 2.533,
+      "fin": 3.04
+    },
+    {
+      "texto": "son",
+      "inicio": 3.12,
+      "fin": 3.36
+    },
+    {
+      "texto": "amarillas,",
+      "inicio": 3.44,
+      "fin": 4.8
+    },
+    {
+      "texto": "pero",
+      "inicio": 4.848,
+      "fin": 5.04
+    },
+    {
+      "texto": "las",
+      "inicio": 5.1,
+      "fin": 5.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.38,
+      "fin": 5.68
+    },
+    {
+      "texto": "son",
+      "inicio": 5.82,
+      "fin": 6.24
+    },
+    {
+      "texto": "A",
+      "inicio": 6.48,
+      "fin": 6.72
+    },
+    {
+      "texto": "a:",
+      "inicio": 6.96,
+      "fin": 7.28
+    },
+    {
+      "texto": "llevan",
+      "inicio": 7.52,
+      "fin": 8.56
+    },
+    {
+      "texto": "escondida",
+      "inicio": 8.613,
+      "fin": 9.28
+    },
+    {
+      "texto": "la",
+      "inicio": 9.307,
+      "fin": 9.36
+    },
+    {
+      "texto": "versión",
+      "inicio": 9.42,
+      "fin": 9.84
+    },
+    {
+      "texto": "verde.",
+      "inicio": 9.92,
+      "fin": 10.4
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 10.84,
+      "fin": 11.36
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 11.408,
+      "fin": 12.0
+    },
+    {
+      "texto": "hay",
+      "inicio": 12.08,
+      "fin": 12.32
+    },
+    {
+      "texto": "de",
+      "inicio": 12.373,
+      "fin": 12.48
+    },
+    {
+      "texto": "que",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "una",
+      "inicio": 12.68,
+      "fin": 12.8
+    },
+    {
+      "texto": "semilla",
+      "inicio": 12.88,
+      "fin": 13.36
+    },
+    {
+      "texto": "hija",
+      "inicio": 13.48,
+      "fin": 14.0
+    },
+    {
+      "texto": "sea",
+      "inicio": 14.1,
+      "fin": 14.4
+    },
+    {
+      "texto": "verde?",
+      "inicio": 14.467,
+      "fin": 14.96
+    },
+    {
+      "texto": "A:",
+      "inicio": 15.2,
+      "fin": 16.0
+    },
+    {
+      "texto": "cero",
+      "inicio": 16.04,
+      "fin": 16.24
+    },
+    {
+      "texto": "por",
+      "inicio": 16.3,
+      "fin": 16.48
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 16.52,
+      "fin": 17.04
+    },
+    {
+      "texto": "B:",
+      "inicio": 17.48,
+      "fin": 18.0
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 18.133,
+      "fin": 19.04
+    },
+    {
+      "texto": "por",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 19.28,
+      "fin": 19.92
+    },
+    {
+      "texto": "C:",
+      "inicio": 20.36,
+      "fin": 20.96
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 21.12,
+      "fin": 21.84
+    },
+    {
+      "texto": "por",
+      "inicio": 21.9,
+      "fin": 22.08
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 22.16,
+      "fin": 22.64
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 22.88,
+      "fin": 23.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 23.769,
+      "fin": 24.56
+    },
+    {
+      "texto": "¡La",
+      "inicio": 25.6,
+      "fin": 26.72
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 26.776,
+      "fin": 27.28
+    },
+    {
+      "texto": "es",
+      "inicio": 27.387,
+      "fin": 27.6
+    },
+    {
+      "texto": "la",
+      "inicio": 27.733,
+      "fin": 28.0
+    },
+    {
+      "texto": "B!",
+      "inicio": 28.12,
+      "fin": 28.48
+    },
+    {
+      "texto": "Solo",
+      "inicio": 28.64,
+      "fin": 29.28
+    },
+    {
+      "texto": "una",
+      "inicio": 29.38,
+      "fin": 29.68
+    },
+    {
+      "texto": "de",
+      "inicio": 29.76,
+      "fin": 29.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 29.968,
+      "fin": 30.16
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 30.206,
+      "fin": 30.48
+    },
+    {
+      "texto": "combinaciones",
+      "inicio": 30.526,
+      "fin": 31.44
+    },
+    {
+      "texto": "es",
+      "inicio": 31.573,
+      "fin": 31.84
+    },
+    {
+      "texto": "a",
+      "inicio": 32.04,
+      "fin": 32.24
+    },
+    {
+      "texto": "a.",
+      "inicio": 32.48,
+      "fin": 32.8
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 33.24,
+      "fin": 34.0
+    },
+    {
+      "texto": "extra,",
+      "inicio": 34.067,
+      "fin": 34.96
+    },
+    {
+      "texto": "para",
+      "inicio": 35.008,
+      "fin": 35.2
+    },
+    {
+      "texto": "los",
+      "inicio": 35.24,
+      "fin": 35.36
+    },
+    {
+      "texto": "comentarios:",
+      "inicio": 35.427,
+      "fin": 36.24
+    },
+    {
+      "texto": "si",
+      "inicio": 36.507,
+      "fin": 37.04
+    },
+    {
+      "texto": "una",
+      "inicio": 37.08,
+      "fin": 37.2
+    },
+    {
+      "texto": "planta",
+      "inicio": 37.28,
+      "fin": 37.76
+    },
+    {
+      "texto": "es",
+      "inicio": 37.893,
+      "fin": 38.16
+    },
+    {
+      "texto": "A",
+      "inicio": 38.4,
+      "fin": 38.64
+    },
+    {
+      "texto": "A",
+      "inicio": 38.96,
+      "fin": 39.28
+    },
+    {
+      "texto": "y",
+      "inicio": 39.52,
+      "fin": 39.76
+    },
+    {
+      "texto": "la",
+      "inicio": 39.84,
+      "fin": 40.0
+    },
+    {
+      "texto": "otra",
+      "inicio": 40.08,
+      "fin": 40.4
+    },
+    {
+      "texto": "es",
+      "inicio": 40.533,
+      "fin": 40.8
+    },
+    {
+      "texto": "a",
+      "inicio": 41.04,
+      "fin": 41.28
+    },
+    {
+      "texto": "a,",
+      "inicio": 41.52,
+      "fin": 41.92
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 42.24,
+      "fin": 43.04
+    },
+    {
+      "texto": "hijas",
+      "inicio": 43.1,
+      "fin": 43.52
+    },
+    {
+      "texto": "serán",
+      "inicio": 43.6,
+      "fin": 44.0
+    },
+    {
+      "texto": "verdes?",
+      "inicio": 44.06,
+      "fin": 44.72
+    },
+    {
+      "texto": "Pista:",
+      "inicio": 45.0,
+      "fin": 46.32
+    },
+    {
+      "texto": "haz",
+      "inicio": 46.38,
+      "fin": 46.56
+    },
+    {
+      "texto": "el",
+      "inicio": 46.587,
+      "fin": 46.64
+    },
+    {
+      "texto": "cuadro",
+      "inicio": 46.72,
+      "fin": 47.12
+    },
+    {
+      "texto": "de",
+      "inicio": 47.173,
+      "fin": 47.28
+    },
+    {
+      "texto": "Punnett.",
+      "inicio": 47.36,
+      "fin": 48.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 49.2,
+      "fin": 49.6
+    },
+    {
+      "texto": "cuéntame",
+      "inicio": 49.653,
+      "fin": 50.08
+    },
+    {
+      "texto": "también",
+      "inicio": 50.13,
+      "fin": 50.48
+    },
+    {
+      "texto": "qué",
+      "inicio": 50.64,
+      "fin": 51.12
+    },
+    {
+      "texto": "rasgo",
+      "inicio": 51.2,
+      "fin": 51.52
+    },
+    {
+      "texto": "heredaste",
+      "inicio": 51.56,
+      "fin": 52.0
+    },
+    {
+      "texto": "de",
+      "inicio": 52.027,
+      "fin": 52.08
+    },
+    {
+      "texto": "tu",
+      "inicio": 52.133,
+      "fin": 52.24
+    },
+    {
+      "texto": "familia",
+      "inicio": 52.3,
+      "fin": 52.72
+    },
+    {
+      "texto": "que",
+      "inicio": 52.78,
+      "fin": 52.96
+    },
+    {
+      "texto": "te",
+      "inicio": 53.013,
+      "fin": 53.12
+    },
+    {
+      "texto": "parezca",
+      "inicio": 53.168,
+      "fin": 53.6
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 53.66,
+      "fin": 54.24
+    }
+  ]
+}

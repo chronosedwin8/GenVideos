@@ -1,0 +1,391 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "En binario solo existen el cero y el uno. Uno más uno da diez, que se lee uno cero: escribo cero y me llevo uno. El circuito que lo hace usa dos compuertas lógicas. Una XOR calcula la cifra de la suma, y una AND calcula lo que me llevo. Si encadenas muchos de estos circuitos, sumas números gigantes. Así empieza un procesador. Dos compuertas. Una suma. Miles de millones de veces por segundo.",
+  "texto_tts": "En binario solo existen el cero y el uno. Uno más uno da diez, que se lee uno cero: escribo cero y me llevo uno. El circuito que lo hace usa dos compuertas lógicas. Una XOR calcula la cifra de la suma, y una AND calcula lo que me llevo. Si encadenas muchos de estos circuitos, sumas números gigantes. Así empieza un procesador. {tempo}Dos compuertas. Una suma. Miles de millones de veces por segundo.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 36.97,
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "binario",
+      "inicio": 0.14,
+      "fin": 0.64
+    },
+    {
+      "texto": "solo",
+      "inicio": 0.688,
+      "fin": 0.88
+    },
+    {
+      "texto": "existen",
+      "inicio": 0.933,
+      "fin": 1.36
+    },
+    {
+      "texto": "el",
+      "inicio": 1.44,
+      "fin": 1.6
+    },
+    {
+      "texto": "cero",
+      "inicio": 1.68,
+      "fin": 2.0
+    },
+    {
+      "texto": "y",
+      "inicio": 2.08,
+      "fin": 2.16
+    },
+    {
+      "texto": "el",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.32,
+      "fin": 2.64
+    },
+    {
+      "texto": "Uno",
+      "inicio": 2.94,
+      "fin": 3.84
+    },
+    {
+      "texto": "más",
+      "inicio": 3.94,
+      "fin": 4.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.32,
+      "fin": 4.56
+    },
+    {
+      "texto": "da",
+      "inicio": 4.72,
+      "fin": 5.04
+    },
+    {
+      "texto": "diez,",
+      "inicio": 5.12,
+      "fin": 5.6
+    },
+    {
+      "texto": "que",
+      "inicio": 5.76,
+      "fin": 6.24
+    },
+    {
+      "texto": "se",
+      "inicio": 6.293,
+      "fin": 6.4
+    },
+    {
+      "texto": "lee",
+      "inicio": 6.52,
+      "fin": 6.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 6.98,
+      "fin": 7.28
+    },
+    {
+      "texto": "cero:",
+      "inicio": 7.48,
+      "fin": 8.0
+    },
+    {
+      "texto": "escribo",
+      "inicio": 8.173,
+      "fin": 9.12
+    },
+    {
+      "texto": "cero",
+      "inicio": 9.2,
+      "fin": 9.68
+    },
+    {
+      "texto": "y",
+      "inicio": 9.8,
+      "fin": 9.92
+    },
+    {
+      "texto": "me",
+      "inicio": 9.973,
+      "fin": 10.08
+    },
+    {
+      "texto": "llevo",
+      "inicio": 10.14,
+      "fin": 10.48
+    },
+    {
+      "texto": "uno.",
+      "inicio": 10.6,
+      "fin": 11.64
+    },
+    {
+      "texto": "El",
+      "inicio": 11.867,
+      "fin": 12.32
+    },
+    {
+      "texto": "circuito",
+      "inicio": 12.38,
+      "fin": 12.88
+    },
+    {
+      "texto": "que",
+      "inicio": 12.9,
+      "fin": 12.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "hace",
+      "inicio": 13.12,
+      "fin": 13.44
+    },
+    {
+      "texto": "usa",
+      "inicio": 13.54,
+      "fin": 13.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.92,
+      "fin": 14.16
+    },
+    {
+      "texto": "compuertas",
+      "inicio": 14.224,
+      "fin": 14.8
+    },
+    {
+      "texto": "lógicas.",
+      "inicio": 14.84,
+      "fin": 15.52
+    },
+    {
+      "texto": "Una",
+      "inicio": 15.74,
+      "fin": 16.4
+    },
+    {
+      "texto": "XOR",
+      "inicio": 16.62,
+      "fin": 17.28
+    },
+    {
+      "texto": "calcula",
+      "inicio": 17.371,
+      "fin": 18.0
+    },
+    {
+      "texto": "la",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "cifra",
+      "inicio": 18.16,
+      "fin": 18.48
+    },
+    {
+      "texto": "de",
+      "inicio": 18.507,
+      "fin": 18.56
+    },
+    {
+      "texto": "la",
+      "inicio": 18.613,
+      "fin": 18.72
+    },
+    {
+      "texto": "suma,",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "texto": "y",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "una",
+      "inicio": 19.92,
+      "fin": 20.16
+    },
+    {
+      "texto": "AND",
+      "inicio": 20.28,
+      "fin": 20.64
+    },
+    {
+      "texto": "calcula",
+      "inicio": 20.731,
+      "fin": 21.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.44,
+      "fin": 21.6
+    },
+    {
+      "texto": "que",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "me",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "llevo.",
+      "inicio": 21.96,
+      "fin": 22.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.72,
+      "fin": 23.52
+    },
+    {
+      "texto": "encadenas",
+      "inicio": 23.58,
+      "fin": 24.08
+    },
+    {
+      "texto": "muchos",
+      "inicio": 24.137,
+      "fin": 24.48
+    },
+    {
+      "texto": "de",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "estos",
+      "inicio": 24.6,
+      "fin": 24.8
+    },
+    {
+      "texto": "circuitos,",
+      "inicio": 24.86,
+      "fin": 25.76
+    },
+    {
+      "texto": "sumas",
+      "inicio": 25.82,
+      "fin": 26.16
+    },
+    {
+      "texto": "números",
+      "inicio": 26.2,
+      "fin": 26.48
+    },
+    {
+      "texto": "gigantes.",
+      "inicio": 26.56,
+      "fin": 27.44
+    },
+    {
+      "texto": "Así",
+      "inicio": 27.733,
+      "fin": 28.48
+    },
+    {
+      "texto": "empieza",
+      "inicio": 28.58,
+      "fin": 29.04
+    },
+    {
+      "texto": "un",
+      "inicio": 29.093,
+      "fin": 29.2
+    },
+    {
+      "texto": "procesador.",
+      "inicio": 29.257,
+      "fin": 30.0
+    },
+    {
+      "texto": "Dos",
+      "inicio": 30.25,
+      "fin": 30.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "compuertas.",
+      "inicio": 30.554,
+      "fin": 31.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Una",
+      "inicio": 31.85,
+      "fin": 32.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "suma.",
+      "inicio": 32.906,
+      "fin": 33.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Miles",
+      "inicio": 33.597,
+      "fin": 34.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 34.783,
+      "fin": 34.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "millones",
+      "inicio": 34.952,
+      "fin": 35.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 35.503,
+      "fin": 35.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veces",
+      "inicio": 35.69,
+      "fin": 36.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "por",
+      "inicio": 36.13,
+      "fin": 36.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 36.33,
+      "fin": 36.97,
+      "voz": "tempo"
+    }
+  ]
+}

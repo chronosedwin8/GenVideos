@@ -1,0 +1,590 @@
+{
+  "num": "09",
+  "titulo": "Aplicación: el cuadro de Punnett",
+  "texto": "Ahora una herramienta para predecir la herencia: el cuadro de Punnett. Usemos las arvejas de Mendel. Hay un gen del color de la semilla con dos versiones. La A mayúscula, amarilla, es dominante: si está, se ve. La a minúscula, verde, es recesiva: solo se ve si hay dos. Si los dos padres son A a, cada uno pasa una de sus dos letras al azar. En el cuadro, combinamos: A A, A a, a A y a a. Tres de cada cuatro combinaciones tienen al menos una A, y salen amarillas. Solo una de cada cuatro es a a, verde. Compruébalo con dos monedas: cara es A, sello es a. Lánzalas cuarenta veces y cuenta.",
+  "texto_tts": "Ahora una herramienta para predecir la herencia: el cuadro de Punnett. Usemos las arvejas de Mendel. Hay un gen del color de la semilla con dos versiones. La A mayúscula, amarilla, es dominante: si está, se ve. La a minúscula, verde, es recesiva: solo se ve si hay dos. Si los dos padres son A a, cada uno pasa una de sus dos letras al azar. En el cuadro, combinamos: A A, A a, a A y a a. Tres de cada cuatro combinaciones tienen al menos una A, y salen amarillas. Solo una de cada cuatro es a a, verde. Compruébalo con dos monedas: cara es A, sello es a. Lánzalas cuarenta veces y cuenta.",
+  "modelo": "eleven_v3",
+  "duracion": 50.56,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "una",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "herramienta",
+      "inicio": 0.364,
+      "fin": 0.92
+    },
+    {
+      "texto": "para",
+      "inicio": 0.944,
+      "fin": 1.04
+    },
+    {
+      "texto": "predecir",
+      "inicio": 1.1,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "herencia:",
+      "inicio": 1.64,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "cuadro",
+      "inicio": 2.48,
+      "fin": 2.88
+    },
+    {
+      "texto": "de",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "Punnett.",
+      "inicio": 3.08,
+      "fin": 3.6
+    },
+    {
+      "texto": "Usemos",
+      "inicio": 3.82,
+      "fin": 4.56
+    },
+    {
+      "texto": "las",
+      "inicio": 4.58,
+      "fin": 4.64
+    },
+    {
+      "texto": "arvejas",
+      "inicio": 4.693,
+      "fin": 5.04
+    },
+    {
+      "texto": "de",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "Mendel.",
+      "inicio": 5.168,
+      "fin": 5.96
+    },
+    {
+      "texto": "Hay",
+      "inicio": 6.05,
+      "fin": 6.32
+    },
+    {
+      "texto": "un",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "gen",
+      "inicio": 6.46,
+      "fin": 6.64
+    },
+    {
+      "texto": "del",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "color",
+      "inicio": 6.853,
+      "fin": 7.12
+    },
+    {
+      "texto": "de",
+      "inicio": 7.147,
+      "fin": 7.2
+    },
+    {
+      "texto": "la",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "semilla",
+      "inicio": 7.34,
+      "fin": 7.76
+    },
+    {
+      "texto": "con",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.04,
+      "fin": 8.16
+    },
+    {
+      "texto": "versiones.",
+      "inicio": 8.22,
+      "fin": 8.88
+    },
+    {
+      "texto": "La",
+      "inicio": 9.013,
+      "fin": 9.28
+    },
+    {
+      "texto": "A",
+      "inicio": 9.4,
+      "fin": 9.52
+    },
+    {
+      "texto": "mayúscula,",
+      "inicio": 9.58,
+      "fin": 10.24
+    },
+    {
+      "texto": "amarilla,",
+      "inicio": 10.293,
+      "fin": 10.88
+    },
+    {
+      "texto": "es",
+      "inicio": 10.933,
+      "fin": 11.04
+    },
+    {
+      "texto": "dominante:",
+      "inicio": 11.08,
+      "fin": 11.92
+    },
+    {
+      "texto": "si",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "está,",
+      "inicio": 12.08,
+      "fin": 12.48
+    },
+    {
+      "texto": "se",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "ve.",
+      "inicio": 12.72,
+      "fin": 13.04
+    },
+    {
+      "texto": "La",
+      "inicio": 13.307,
+      "fin": 13.84
+    },
+    {
+      "texto": "a",
+      "inicio": 13.92,
+      "fin": 14.0
+    },
+    {
+      "texto": "minúscula,",
+      "inicio": 14.06,
+      "fin": 14.721
+    },
+    {
+      "texto": "verde,",
+      "inicio": 14.827,
+      "fin": 15.44
+    },
+    {
+      "texto": "es",
+      "inicio": 15.493,
+      "fin": 15.6
+    },
+    {
+      "texto": "recesiva:",
+      "inicio": 15.64,
+      "fin": 16.72
+    },
+    {
+      "texto": "solo",
+      "inicio": 16.768,
+      "fin": 16.96
+    },
+    {
+      "texto": "se",
+      "inicio": 17.04,
+      "fin": 17.2
+    },
+    {
+      "texto": "ve",
+      "inicio": 17.253,
+      "fin": 17.36
+    },
+    {
+      "texto": "si",
+      "inicio": 17.467,
+      "fin": 17.68
+    },
+    {
+      "texto": "hay",
+      "inicio": 17.7,
+      "fin": 17.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.86,
+      "fin": 18.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.587,
+      "fin": 19.12
+    },
+    {
+      "texto": "los",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.34,
+      "fin": 19.52
+    },
+    {
+      "texto": "padres",
+      "inicio": 19.6,
+      "fin": 20.08
+    },
+    {
+      "texto": "son",
+      "inicio": 20.18,
+      "fin": 20.48
+    },
+    {
+      "texto": "A",
+      "inicio": 20.64,
+      "fin": 20.8
+    },
+    {
+      "texto": "a,",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "texto": "cada",
+      "inicio": 21.344,
+      "fin": 21.92
+    },
+    {
+      "texto": "uno",
+      "inicio": 21.98,
+      "fin": 22.16
+    },
+    {
+      "texto": "pasa",
+      "inicio": 22.24,
+      "fin": 22.56
+    },
+    {
+      "texto": "una",
+      "inicio": 22.66,
+      "fin": 22.96
+    },
+    {
+      "texto": "de",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "sus",
+      "inicio": 23.1,
+      "fin": 23.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "texto": "letras",
+      "inicio": 23.509,
+      "fin": 23.92
+    },
+    {
+      "texto": "al",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "azar.",
+      "inicio": 24.133,
+      "fin": 24.96
+    },
+    {
+      "texto": "En",
+      "inicio": 25.12,
+      "fin": 25.44
+    },
+    {
+      "texto": "el",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "cuadro,",
+      "inicio": 25.6,
+      "fin": 26.08
+    },
+    {
+      "texto": "combinamos:",
+      "inicio": 26.126,
+      "fin": 26.88
+    },
+    {
+      "texto": "A",
+      "inicio": 27.08,
+      "fin": 27.28
+    },
+    {
+      "texto": "A,",
+      "inicio": 27.44,
+      "fin": 27.76
+    },
+    {
+      "texto": "A",
+      "inicio": 28.2,
+      "fin": 28.64
+    },
+    {
+      "texto": "a,",
+      "inicio": 28.84,
+      "fin": 29.2
+    },
+    {
+      "texto": "a",
+      "inicio": 29.56,
+      "fin": 29.92
+    },
+    {
+      "texto": "A",
+      "inicio": 30.12,
+      "fin": 30.32
+    },
+    {
+      "texto": "y",
+      "inicio": 30.72,
+      "fin": 31.12
+    },
+    {
+      "texto": "a",
+      "inicio": 31.32,
+      "fin": 31.52
+    },
+    {
+      "texto": "a.",
+      "inicio": 31.72,
+      "fin": 32.08
+    },
+    {
+      "texto": "Tres",
+      "inicio": 32.6,
+      "fin": 33.2
+    },
+    {
+      "texto": "de",
+      "inicio": 33.253,
+      "fin": 33.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 33.408,
+      "fin": 33.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.657,
+      "fin": 34.0
+    },
+    {
+      "texto": "combinaciones",
+      "inicio": 34.046,
+      "fin": 34.72
+    },
+    {
+      "texto": "tienen",
+      "inicio": 34.766,
+      "fin": 35.04
+    },
+    {
+      "texto": "al",
+      "inicio": 35.093,
+      "fin": 35.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 35.267,
+      "fin": 35.6
+    },
+    {
+      "texto": "una",
+      "inicio": 35.68,
+      "fin": 35.92
+    },
+    {
+      "texto": "A,",
+      "inicio": 36.08,
+      "fin": 36.32
+    },
+    {
+      "texto": "y",
+      "inicio": 36.48,
+      "fin": 36.64
+    },
+    {
+      "texto": "salen",
+      "inicio": 36.72,
+      "fin": 37.04
+    },
+    {
+      "texto": "amarillas.",
+      "inicio": 37.147,
+      "fin": 38.0
+    },
+    {
+      "texto": "Solo",
+      "inicio": 38.16,
+      "fin": 38.8
+    },
+    {
+      "texto": "una",
+      "inicio": 38.88,
+      "fin": 39.12
+    },
+    {
+      "texto": "de",
+      "inicio": 39.173,
+      "fin": 39.28
+    },
+    {
+      "texto": "cada",
+      "inicio": 39.328,
+      "fin": 39.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 39.577,
+      "fin": 39.92
+    },
+    {
+      "texto": "es",
+      "inicio": 40.08,
+      "fin": 40.4
+    },
+    {
+      "texto": "a",
+      "inicio": 40.6,
+      "fin": 40.8
+    },
+    {
+      "texto": "a,",
+      "inicio": 40.96,
+      "fin": 41.36
+    },
+    {
+      "texto": "verde.",
+      "inicio": 41.453,
+      "fin": 42.0
+    },
+    {
+      "texto": "Compruébalo",
+      "inicio": 42.2,
+      "fin": 43.2
+    },
+    {
+      "texto": "con",
+      "inicio": 43.22,
+      "fin": 43.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.32,
+      "fin": 43.44
+    },
+    {
+      "texto": "monedas:",
+      "inicio": 43.5,
+      "fin": 44.56
+    },
+    {
+      "texto": "cara",
+      "inicio": 44.64,
+      "fin": 44.96
+    },
+    {
+      "texto": "es",
+      "inicio": 45.093,
+      "fin": 45.36
+    },
+    {
+      "texto": "A,",
+      "inicio": 45.56,
+      "fin": 45.84
+    },
+    {
+      "texto": "sello",
+      "inicio": 46.12,
+      "fin": 46.72
+    },
+    {
+      "texto": "es",
+      "inicio": 46.853,
+      "fin": 47.12
+    },
+    {
+      "texto": "a.",
+      "inicio": 47.32,
+      "fin": 47.6
+    },
+    {
+      "texto": "Lánzalas",
+      "inicio": 47.96,
+      "fin": 48.8
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 48.827,
+      "fin": 49.44
+    },
+    {
+      "texto": "veces",
+      "inicio": 49.48,
+      "fin": 49.68
+    },
+    {
+      "texto": "y",
+      "inicio": 49.8,
+      "fin": 49.92
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 50.0,
+      "fin": 50.56
+    }
+  ]
+}

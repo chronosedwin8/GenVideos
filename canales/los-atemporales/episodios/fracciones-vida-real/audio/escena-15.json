@@ -1,0 +1,295 @@
+{
+  "num": "15",
+  "titulo": "Reto: el diario de fracciones",
+  "texto": "Tu reto. Durante un día, lleva un diario de fracciones. Haz una tabla con tres columnas: la hora, el lugar y la fracción que encontraste. Por ejemplo: siete y media, en la casa, media hora. Al final del día, cuenta cuántas encontraste. ¿Le ganas a Mateo? Si haces el reto con tu familia, es todavía más divertido.",
+  "texto_tts": "Tu reto. Durante un día, lleva un diario de fracciones. Haz una tabla con tres columnas: la hora, el lugar y la fracción que encontraste. Por ejemplo: siete y media, en la casa, media hora. Al final del día, cuenta cuántas encontraste. ¿Le ganas a Mateo? Si haces el reto con tu familia, es todavía más divertido.",
+  "modelo": "eleven_v3",
+  "duracion": 23.44,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "Durante",
+      "inicio": 0.78,
+      "fin": 1.44
+    },
+    {
+      "texto": "un",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "día,",
+      "inicio": 1.6,
+      "fin": 2.24
+    },
+    {
+      "texto": "lleva",
+      "inicio": 2.272,
+      "fin": 2.48
+    },
+    {
+      "texto": "un",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "diario",
+      "inicio": 2.613,
+      "fin": 2.96
+    },
+    {
+      "texto": "de",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "fracciones.",
+      "inicio": 3.093,
+      "fin": 4.0
+    },
+    {
+      "texto": "Haz",
+      "inicio": 4.14,
+      "fin": 4.56
+    },
+    {
+      "texto": "una",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "tabla",
+      "inicio": 4.787,
+      "fin": 5.12
+    },
+    {
+      "texto": "con",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.328,
+      "fin": 5.52
+    },
+    {
+      "texto": "columnas:",
+      "inicio": 5.589,
+      "fin": 6.64
+    },
+    {
+      "texto": "la",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "hora,",
+      "inicio": 6.8,
+      "fin": 7.36
+    },
+    {
+      "texto": "el",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "lugar",
+      "inicio": 7.507,
+      "fin": 7.84
+    },
+    {
+      "texto": "y",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "la",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "fracción",
+      "inicio": 8.213,
+      "fin": 8.56
+    },
+    {
+      "texto": "que",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "encontraste.",
+      "inicio": 8.77,
+      "fin": 9.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 9.66,
+      "fin": 10.08
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 10.15,
+      "fin": 10.72
+    },
+    {
+      "texto": "siete",
+      "inicio": 10.92,
+      "fin": 11.28
+    },
+    {
+      "texto": "y",
+      "inicio": 11.32,
+      "fin": 11.36
+    },
+    {
+      "texto": "media,",
+      "inicio": 11.44,
+      "fin": 11.92
+    },
+    {
+      "texto": "en",
+      "inicio": 12.0,
+      "fin": 12.16
+    },
+    {
+      "texto": "la",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "casa,",
+      "inicio": 12.336,
+      "fin": 12.8
+    },
+    {
+      "texto": "media",
+      "inicio": 12.893,
+      "fin": 13.36
+    },
+    {
+      "texto": "hora.",
+      "inicio": 13.424,
+      "fin": 13.76
+    },
+    {
+      "texto": "Al",
+      "inicio": 14.053,
+      "fin": 14.64
+    },
+    {
+      "texto": "final",
+      "inicio": 14.693,
+      "fin": 14.96
+    },
+    {
+      "texto": "del",
+      "inicio": 15.0,
+      "fin": 15.12
+    },
+    {
+      "texto": "día,",
+      "inicio": 15.18,
+      "fin": 15.52
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 15.611,
+      "fin": 16.16
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 16.213,
+      "fin": 16.64
+    },
+    {
+      "texto": "encontraste.",
+      "inicio": 16.69,
+      "fin": 17.6
+    },
+    {
+      "texto": "¿Le",
+      "inicio": 17.8,
+      "fin": 18.08
+    },
+    {
+      "texto": "ganas",
+      "inicio": 18.14,
+      "fin": 18.4
+    },
+    {
+      "texto": "a",
+      "inicio": 18.44,
+      "fin": 18.48
+    },
+    {
+      "texto": "Mateo?",
+      "inicio": 18.56,
+      "fin": 19.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 19.307,
+      "fin": 19.84
+    },
+    {
+      "texto": "haces",
+      "inicio": 19.88,
+      "fin": 20.16
+    },
+    {
+      "texto": "el",
+      "inicio": 20.187,
+      "fin": 20.24
+    },
+    {
+      "texto": "reto",
+      "inicio": 20.293,
+      "fin": 20.56
+    },
+    {
+      "texto": "con",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "tu",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "familia,",
+      "inicio": 20.87,
+      "fin": 21.52
+    },
+    {
+      "texto": "es",
+      "inicio": 21.6,
+      "fin": 21.76
+    },
+    {
+      "texto": "todavía",
+      "inicio": 21.8,
+      "fin": 22.24
+    },
+    {
+      "texto": "más",
+      "inicio": 22.34,
+      "fin": 22.64
+    },
+    {
+      "texto": "divertido.",
+      "inicio": 22.697,
+      "fin": 23.44
+    }
+  ]
+}

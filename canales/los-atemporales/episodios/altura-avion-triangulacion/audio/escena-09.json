@@ -1,0 +1,520 @@
+{
+  "num": "09",
+  "titulo": "Aplicación: así se mide en la vida real",
+  "texto": "Seamos claros: los pilotos no calculan su altura así. Los aviones tienen un altímetro, que mide la presión del aire: cuanto más alto, menos presión. Cerca del suelo usan un radioaltímetro, que envía una señal hacia abajo y mide cuánto tarda en volver. Y también tienen GPS. Además, un aparato llamado transpondedor transmite la altura y la posición del avión, y cualquier persona con una antena puede recibir esos datos. Entonces, ¿para qué sirve la triangulación? Para muchísimas cosas: hacer mapas, medir terrenos, ubicar montañas, localizar señales y verificar mediciones. Y para que tú compruebes, con matemáticas, lo que dicen los instrumentos.",
+  "texto_tts": "Seamos claros: los pilotos no calculan su altura así. Los aviones tienen un altímetro, que mide la presión del aire: cuanto más alto, menos presión. Cerca del suelo usan un radioaltímetro, que envía una señal hacia abajo y mide cuánto tarda en volver. Y también tienen GPS. Además, un aparato llamado transpondedor transmite la altura y la posición del avión, y cualquier persona con una antena puede recibir esos datos. Entonces, ¿para qué sirve la triangulación? Para muchísimas cosas: hacer mapas, medir terrenos, ubicar montañas, localizar señales y verificar mediciones. Y para que tú compruebes, con matemáticas, lo que dicen los instrumentos.",
+  "modelo": "eleven_v3",
+  "duracion": 48.08,
+  "palabras": [
+    {
+      "texto": "Seamos",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "claros:",
+      "inicio": 0.448,
+      "fin": 0.88
+    },
+    {
+      "texto": "los",
+      "inicio": 1.04,
+      "fin": 1.52
+    },
+    {
+      "texto": "pilotos",
+      "inicio": 1.58,
+      "fin": 2.08
+    },
+    {
+      "texto": "no",
+      "inicio": 2.16,
+      "fin": 2.32
+    },
+    {
+      "texto": "calculan",
+      "inicio": 2.377,
+      "fin": 2.88
+    },
+    {
+      "texto": "su",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "altura",
+      "inicio": 3.097,
+      "fin": 3.44
+    },
+    {
+      "texto": "así.",
+      "inicio": 3.56,
+      "fin": 4.0
+    },
+    {
+      "texto": "Los",
+      "inicio": 4.22,
+      "fin": 4.88
+    },
+    {
+      "texto": "aviones",
+      "inicio": 4.933,
+      "fin": 5.36
+    },
+    {
+      "texto": "tienen",
+      "inicio": 5.394,
+      "fin": 5.6
+    },
+    {
+      "texto": "un",
+      "inicio": 5.653,
+      "fin": 5.76
+    },
+    {
+      "texto": "altímetro,",
+      "inicio": 5.82,
+      "fin": 6.88
+    },
+    {
+      "texto": "que",
+      "inicio": 6.9,
+      "fin": 6.96
+    },
+    {
+      "texto": "mide",
+      "inicio": 7.04,
+      "fin": 7.28
+    },
+    {
+      "texto": "la",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "presión",
+      "inicio": 7.424,
+      "fin": 7.76
+    },
+    {
+      "texto": "del",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "aire:",
+      "inicio": 8.048,
+      "fin": 8.64
+    },
+    {
+      "texto": "cuanto",
+      "inicio": 8.697,
+      "fin": 9.04
+    },
+    {
+      "texto": "más",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "alto,",
+      "inicio": 9.28,
+      "fin": 9.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 9.813,
+      "fin": 10.08
+    },
+    {
+      "texto": "presión.",
+      "inicio": 10.128,
+      "fin": 11.04
+    },
+    {
+      "texto": "Cerca",
+      "inicio": 11.16,
+      "fin": 11.6
+    },
+    {
+      "texto": "del",
+      "inicio": 11.64,
+      "fin": 11.76
+    },
+    {
+      "texto": "suelo",
+      "inicio": 11.84,
+      "fin": 12.16
+    },
+    {
+      "texto": "usan",
+      "inicio": 12.267,
+      "fin": 12.56
+    },
+    {
+      "texto": "un",
+      "inicio": 12.613,
+      "fin": 12.72
+    },
+    {
+      "texto": "radioaltímetro,",
+      "inicio": 12.787,
+      "fin": 14.08
+    },
+    {
+      "texto": "que",
+      "inicio": 14.1,
+      "fin": 14.16
+    },
+    {
+      "texto": "envía",
+      "inicio": 14.2,
+      "fin": 14.48
+    },
+    {
+      "texto": "una",
+      "inicio": 14.52,
+      "fin": 14.64
+    },
+    {
+      "texto": "señal",
+      "inicio": 14.7,
+      "fin": 14.96
+    },
+    {
+      "texto": "hacia",
+      "inicio": 14.987,
+      "fin": 15.12
+    },
+    {
+      "texto": "abajo",
+      "inicio": 15.173,
+      "fin": 15.52
+    },
+    {
+      "texto": "y",
+      "inicio": 15.68,
+      "fin": 15.84
+    },
+    {
+      "texto": "mide",
+      "inicio": 15.88,
+      "fin": 16.16
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 16.213,
+      "fin": 16.64
+    },
+    {
+      "texto": "tarda",
+      "inicio": 16.688,
+      "fin": 16.96
+    },
+    {
+      "texto": "en",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "volver.",
+      "inicio": 17.097,
+      "fin": 17.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.88,
+      "fin": 18.24
+    },
+    {
+      "texto": "también",
+      "inicio": 18.28,
+      "fin": 18.56
+    },
+    {
+      "texto": "tienen",
+      "inicio": 18.606,
+      "fin": 18.88
+    },
+    {
+      "texto": "GPS.",
+      "inicio": 19.04,
+      "fin": 19.6
+    },
+    {
+      "texto": "Además,",
+      "inicio": 19.771,
+      "fin": 21.12
+    },
+    {
+      "texto": "un",
+      "inicio": 21.173,
+      "fin": 21.28
+    },
+    {
+      "texto": "aparato",
+      "inicio": 21.328,
+      "fin": 21.68
+    },
+    {
+      "texto": "llamado",
+      "inicio": 21.728,
+      "fin": 22.08
+    },
+    {
+      "texto": "transpondedor",
+      "inicio": 22.133,
+      "fin": 23.04
+    },
+    {
+      "texto": "transmite",
+      "inicio": 23.12,
+      "fin": 23.76
+    },
+    {
+      "texto": "la",
+      "inicio": 23.787,
+      "fin": 23.84
+    },
+    {
+      "texto": "altura",
+      "inicio": 23.909,
+      "fin": 24.32
+    },
+    {
+      "texto": "y",
+      "inicio": 24.4,
+      "fin": 24.48
+    },
+    {
+      "texto": "la",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "posición",
+      "inicio": 24.702,
+      "fin": 25.2
+    },
+    {
+      "texto": "del",
+      "inicio": 25.22,
+      "fin": 25.28
+    },
+    {
+      "texto": "avión,",
+      "inicio": 25.333,
+      "fin": 26.16
+    },
+    {
+      "texto": "y",
+      "inicio": 26.2,
+      "fin": 26.24
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 26.288,
+      "fin": 26.72
+    },
+    {
+      "texto": "persona",
+      "inicio": 26.8,
+      "fin": 27.36
+    },
+    {
+      "texto": "con",
+      "inicio": 27.42,
+      "fin": 27.6
+    },
+    {
+      "texto": "una",
+      "inicio": 27.62,
+      "fin": 27.68
+    },
+    {
+      "texto": "antena",
+      "inicio": 27.74,
+      "fin": 28.32
+    },
+    {
+      "texto": "puede",
+      "inicio": 28.427,
+      "fin": 28.96
+    },
+    {
+      "texto": "recibir",
+      "inicio": 29.01,
+      "fin": 29.36
+    },
+    {
+      "texto": "esos",
+      "inicio": 29.424,
+      "fin": 29.68
+    },
+    {
+      "texto": "datos.",
+      "inicio": 29.747,
+      "fin": 30.16
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 30.42,
+      "fin": 31.68
+    },
+    {
+      "texto": "¿para",
+      "inicio": 31.84,
+      "fin": 32.08
+    },
+    {
+      "texto": "qué",
+      "inicio": 32.14,
+      "fin": 32.32
+    },
+    {
+      "texto": "sirve",
+      "inicio": 32.4,
+      "fin": 32.72
+    },
+    {
+      "texto": "la",
+      "inicio": 32.747,
+      "fin": 32.8
+    },
+    {
+      "texto": "triangulación?",
+      "inicio": 32.846,
+      "fin": 33.6
+    },
+    {
+      "texto": "Para",
+      "inicio": 33.808,
+      "fin": 34.64
+    },
+    {
+      "texto": "muchísimas",
+      "inicio": 34.688,
+      "fin": 35.2
+    },
+    {
+      "texto": "cosas:",
+      "inicio": 35.28,
+      "fin": 36.16
+    },
+    {
+      "texto": "hacer",
+      "inicio": 36.213,
+      "fin": 36.48
+    },
+    {
+      "texto": "mapas,",
+      "inicio": 36.56,
+      "fin": 37.2
+    },
+    {
+      "texto": "medir",
+      "inicio": 37.24,
+      "fin": 37.44
+    },
+    {
+      "texto": "terrenos,",
+      "inicio": 37.5,
+      "fin": 38.48
+    },
+    {
+      "texto": "ubicar",
+      "inicio": 38.544,
+      "fin": 38.88
+    },
+    {
+      "texto": "montañas,",
+      "inicio": 38.944,
+      "fin": 39.84
+    },
+    {
+      "texto": "localizar",
+      "inicio": 39.893,
+      "fin": 40.4
+    },
+    {
+      "texto": "señales",
+      "inicio": 40.5,
+      "fin": 41.2
+    },
+    {
+      "texto": "y",
+      "inicio": 41.24,
+      "fin": 41.28
+    },
+    {
+      "texto": "verificar",
+      "inicio": 41.344,
+      "fin": 41.92
+    },
+    {
+      "texto": "mediciones.",
+      "inicio": 41.987,
+      "fin": 42.72
+    },
+    {
+      "texto": "Y",
+      "inicio": 43.16,
+      "fin": 43.6
+    },
+    {
+      "texto": "para",
+      "inicio": 43.632,
+      "fin": 43.76
+    },
+    {
+      "texto": "que",
+      "inicio": 43.8,
+      "fin": 43.92
+    },
+    {
+      "texto": "tú",
+      "inicio": 43.973,
+      "fin": 44.08
+    },
+    {
+      "texto": "compruebes,",
+      "inicio": 44.133,
+      "fin": 44.88
+    },
+    {
+      "texto": "con",
+      "inicio": 44.92,
+      "fin": 45.04
+    },
+    {
+      "texto": "matemáticas,",
+      "inicio": 45.1,
+      "fin": 46.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 46.133,
+      "fin": 46.24
+    },
+    {
+      "texto": "que",
+      "inicio": 46.28,
+      "fin": 46.4
+    },
+    {
+      "texto": "dicen",
+      "inicio": 46.46,
+      "fin": 46.8
+    },
+    {
+      "texto": "los",
+      "inicio": 46.88,
+      "fin": 47.12
+    },
+    {
+      "texto": "instrumentos.",
+      "inicio": 47.178,
+      "fin": 48.08
+    }
+  ]
+}

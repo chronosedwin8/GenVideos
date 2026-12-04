@@ -1,0 +1,545 @@
+{
+  "num": "04",
+  "titulo": "Un alfabeto de cuatro letras",
+  "texto": "Los peldaños de esa escalera son pares de moléculas que representamos con cuatro letras: A, T, C y G. Siempre se emparejan igual: la A con la T, y la C con la G. Tu ADN tiene unos tres mil millones de esos pares de letras. Piensa en él como una biblioteca gigante. Los cromosomas son los tomos. Dentro de cada tomo hay recetas, que se llaman genes. Un gen es un pedazo de ADN con la instrucción para fabricar una proteína. Y las proteínas hacen casi todo en tu cuerpo: forman tus músculos, dan color a tus ojos, digieren tu comida. Tenemos unos veinte mil genes.",
+  "texto_tts": "Los peldaños de esa escalera son pares de moléculas que representamos con cuatro letras: A, T, C y G. Siempre se emparejan igual: la A con la T, y la C con la G. Tu ADN tiene unos tres mil millones de esos pares de letras. Piensa en él como una biblioteca gigante. Los cromosomas son los tomos. Dentro de cada tomo hay recetas, que se llaman genes. Un gen es un pedazo de ADN con la instrucción para fabricar una proteína. Y las proteínas hacen casi todo en tu cuerpo: forman tus músculos, dan color a tus ojos, digieren tu comida. Tenemos unos veinte mil genes.",
+  "modelo": "eleven_v3",
+  "duracion": 47.2,
+  "palabras": [
+    {
+      "texto": "Los",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "peldaños",
+      "inicio": 0.12,
+      "fin": 0.64
+    },
+    {
+      "texto": "de",
+      "inicio": 0.667,
+      "fin": 0.72
+    },
+    {
+      "texto": "esa",
+      "inicio": 0.76,
+      "fin": 0.88
+    },
+    {
+      "texto": "escalera",
+      "inicio": 0.933,
+      "fin": 1.44
+    },
+    {
+      "texto": "son",
+      "inicio": 1.78,
+      "fin": 2.8
+    },
+    {
+      "texto": "pares",
+      "inicio": 2.92,
+      "fin": 3.28
+    },
+    {
+      "texto": "de",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "moléculas",
+      "inicio": 3.42,
+      "fin": 4.08
+    },
+    {
+      "texto": "que",
+      "inicio": 4.14,
+      "fin": 4.32
+    },
+    {
+      "texto": "representamos",
+      "inicio": 4.36,
+      "fin": 4.96
+    },
+    {
+      "texto": "con",
+      "inicio": 5.02,
+      "fin": 5.2
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 5.246,
+      "fin": 5.52
+    },
+    {
+      "texto": "letras:",
+      "inicio": 5.6,
+      "fin": 6.88
+    },
+    {
+      "texto": "A,",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "T,",
+      "inicio": 7.36,
+      "fin": 7.6
+    },
+    {
+      "texto": "C",
+      "inicio": 7.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "y",
+      "inicio": 7.88,
+      "fin": 7.92
+    },
+    {
+      "texto": "G.",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "Siempre",
+      "inicio": 8.533,
+      "fin": 8.96
+    },
+    {
+      "texto": "se",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "emparejan",
+      "inicio": 9.173,
+      "fin": 9.6
+    },
+    {
+      "texto": "igual:",
+      "inicio": 9.667,
+      "fin": 10.56
+    },
+    {
+      "texto": "la",
+      "inicio": 10.613,
+      "fin": 10.72
+    },
+    {
+      "texto": "A",
+      "inicio": 10.8,
+      "fin": 10.88
+    },
+    {
+      "texto": "con",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "la",
+      "inicio": 11.093,
+      "fin": 11.2
+    },
+    {
+      "texto": "T,",
+      "inicio": 11.36,
+      "fin": 11.6
+    },
+    {
+      "texto": "y",
+      "inicio": 11.72,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.893,
+      "fin": 12.0
+    },
+    {
+      "texto": "C",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "con",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "la",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "G.",
+      "inicio": 12.64,
+      "fin": 12.88
+    },
+    {
+      "texto": "Tu",
+      "inicio": 13.227,
+      "fin": 13.92
+    },
+    {
+      "texto": "ADN",
+      "inicio": 14.0,
+      "fin": 14.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 14.373,
+      "fin": 14.64
+    },
+    {
+      "texto": "unos",
+      "inicio": 14.672,
+      "fin": 14.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.864,
+      "fin": 15.12
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.22,
+      "fin": 15.52
+    },
+    {
+      "texto": "millones",
+      "inicio": 15.6,
+      "fin": 16.24
+    },
+    {
+      "texto": "de",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "esos",
+      "inicio": 16.448,
+      "fin": 16.64
+    },
+    {
+      "texto": "pares",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "de",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "letras.",
+      "inicio": 17.109,
+      "fin": 17.6
+    },
+    {
+      "texto": "Piensa",
+      "inicio": 17.893,
+      "fin": 18.64
+    },
+    {
+      "texto": "en",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "él",
+      "inicio": 18.773,
+      "fin": 18.88
+    },
+    {
+      "texto": "como",
+      "inicio": 18.928,
+      "fin": 19.12
+    },
+    {
+      "texto": "una",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "biblioteca",
+      "inicio": 19.333,
+      "fin": 19.92
+    },
+    {
+      "texto": "gigante.",
+      "inicio": 20.0,
+      "fin": 20.88
+    },
+    {
+      "texto": "Los",
+      "inicio": 21.12,
+      "fin": 21.84
+    },
+    {
+      "texto": "cromosomas",
+      "inicio": 21.92,
+      "fin": 22.72
+    },
+    {
+      "texto": "son",
+      "inicio": 22.84,
+      "fin": 23.2
+    },
+    {
+      "texto": "los",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "tomos.",
+      "inicio": 23.44,
+      "fin": 24.08
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 24.272,
+      "fin": 25.12
+    },
+    {
+      "texto": "de",
+      "inicio": 25.2,
+      "fin": 25.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 25.408,
+      "fin": 25.6
+    },
+    {
+      "texto": "tomo",
+      "inicio": 25.707,
+      "fin": 26.08
+    },
+    {
+      "texto": "hay",
+      "inicio": 26.18,
+      "fin": 26.48
+    },
+    {
+      "texto": "recetas,",
+      "inicio": 26.56,
+      "fin": 27.28
+    },
+    {
+      "texto": "que",
+      "inicio": 27.32,
+      "fin": 27.44
+    },
+    {
+      "texto": "se",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "llaman",
+      "inicio": 27.627,
+      "fin": 27.92
+    },
+    {
+      "texto": "genes.",
+      "inicio": 28.053,
+      "fin": 28.88
+    },
+    {
+      "texto": "Un",
+      "inicio": 29.227,
+      "fin": 29.92
+    },
+    {
+      "texto": "gen",
+      "inicio": 30.04,
+      "fin": 30.4
+    },
+    {
+      "texto": "es",
+      "inicio": 30.64,
+      "fin": 31.12
+    },
+    {
+      "texto": "un",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 31.26,
+      "fin": 31.68
+    },
+    {
+      "texto": "de",
+      "inicio": 31.707,
+      "fin": 31.76
+    },
+    {
+      "texto": "ADN",
+      "inicio": 31.893,
+      "fin": 32.32
+    },
+    {
+      "texto": "con",
+      "inicio": 32.38,
+      "fin": 32.56
+    },
+    {
+      "texto": "la",
+      "inicio": 32.587,
+      "fin": 32.64
+    },
+    {
+      "texto": "instrucción",
+      "inicio": 32.68,
+      "fin": 33.28
+    },
+    {
+      "texto": "para",
+      "inicio": 33.328,
+      "fin": 33.52
+    },
+    {
+      "texto": "fabricar",
+      "inicio": 33.577,
+      "fin": 34.08
+    },
+    {
+      "texto": "una",
+      "inicio": 34.16,
+      "fin": 34.4
+    },
+    {
+      "texto": "proteína.",
+      "inicio": 34.467,
+      "fin": 35.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 35.64,
+      "fin": 36.16
+    },
+    {
+      "texto": "las",
+      "inicio": 36.18,
+      "fin": 36.24
+    },
+    {
+      "texto": "proteínas",
+      "inicio": 36.293,
+      "fin": 36.88
+    },
+    {
+      "texto": "hacen",
+      "inicio": 36.947,
+      "fin": 37.28
+    },
+    {
+      "texto": "casi",
+      "inicio": 37.344,
+      "fin": 37.6
+    },
+    {
+      "texto": "todo",
+      "inicio": 37.664,
+      "fin": 37.92
+    },
+    {
+      "texto": "en",
+      "inicio": 37.947,
+      "fin": 38.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 38.053,
+      "fin": 38.16
+    },
+    {
+      "texto": "cuerpo:",
+      "inicio": 38.229,
+      "fin": 39.44
+    },
+    {
+      "texto": "forman",
+      "inicio": 39.488,
+      "fin": 39.76
+    },
+    {
+      "texto": "tus",
+      "inicio": 39.82,
+      "fin": 40.0
+    },
+    {
+      "texto": "músculos,",
+      "inicio": 40.08,
+      "fin": 40.96
+    },
+    {
+      "texto": "dan",
+      "inicio": 41.02,
+      "fin": 41.2
+    },
+    {
+      "texto": "color",
+      "inicio": 41.253,
+      "fin": 41.52
+    },
+    {
+      "texto": "a",
+      "inicio": 41.56,
+      "fin": 41.6
+    },
+    {
+      "texto": "tus",
+      "inicio": 41.64,
+      "fin": 41.76
+    },
+    {
+      "texto": "ojos,",
+      "inicio": 41.92,
+      "fin": 42.64
+    },
+    {
+      "texto": "digieren",
+      "inicio": 42.7,
+      "fin": 43.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 43.147,
+      "fin": 43.2
+    },
+    {
+      "texto": "comida.",
+      "inicio": 43.28,
+      "fin": 43.84
+    },
+    {
+      "texto": "Tenemos",
+      "inicio": 44.16,
+      "fin": 45.44
+    },
+    {
+      "texto": "unos",
+      "inicio": 45.488,
+      "fin": 45.68
+    },
+    {
+      "texto": "veinte",
+      "inicio": 45.733,
+      "fin": 46.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 46.16,
+      "fin": 46.4
+    },
+    {
+      "texto": "genes.",
+      "inicio": 46.507,
+      "fin": 47.2
+    }
+  ]
+}

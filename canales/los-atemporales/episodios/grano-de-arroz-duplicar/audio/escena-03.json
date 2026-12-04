@@ -1,0 +1,525 @@
+{
+  "num": "03",
+  "titulo": "¿Qué es duplicar?",
+  "texto": "Primero, ¿qué es duplicar? Duplicar es hacer el doble. Si tienes tres fichas y las duplicas, pones otras tres al lado. Ahora tienes seis. Es lo mismo que multiplicar por dos. Si tienes cinco, el doble es diez. Si tienes diez, el doble es veinte. Fácil, ¿verdad? Pero ¿qué pasa si duplicas, y vuelves a duplicar, y vuelves a duplicar, muchas veces seguidas? Ahí empieza la magia. Una cantidad que se duplica una y otra vez crece de una forma especial. Los matemáticos la llaman crecimiento exponencial. Es una palabra larga, pero la idea es sencilla: cada paso es el doble del anterior.",
+  "texto_tts": "Primero, ¿qué es duplicar? Duplicar es hacer el doble. Si tienes tres fichas y las duplicas, pones otras tres al lado. Ahora tienes seis. Es lo mismo que multiplicar por dos. Si tienes cinco, el doble es diez. Si tienes diez, el doble es veinte. Fácil, ¿verdad? Pero ¿qué pasa si duplicas, y vuelves a duplicar, y vuelves a duplicar, muchas veces seguidas? Ahí empieza la magia. Una cantidad que se duplica una y otra vez crece de una forma especial. Los matemáticos la llaman crecimiento exponencial. Es una palabra larga, pero la idea es sencilla: cada paso es el doble del anterior.",
+  "modelo": "eleven_v3",
+  "duracion": 49.6,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "es",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "duplicar?",
+      "inicio": 0.697,
+      "fin": 1.28
+    },
+    {
+      "texto": "Duplicar",
+      "inicio": 1.4,
+      "fin": 1.92
+    },
+    {
+      "texto": "es",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "hacer",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "el",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "doble.",
+      "inicio": 2.72,
+      "fin": 3.2
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.68,
+      "fin": 4.64
+    },
+    {
+      "texto": "tienes",
+      "inicio": 4.686,
+      "fin": 4.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.008,
+      "fin": 5.2
+    },
+    {
+      "texto": "fichas",
+      "inicio": 5.264,
+      "fin": 5.76
+    },
+    {
+      "texto": "y",
+      "inicio": 5.88,
+      "fin": 6.0
+    },
+    {
+      "texto": "las",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "duplicas,",
+      "inicio": 6.217,
+      "fin": 6.88
+    },
+    {
+      "texto": "pones",
+      "inicio": 6.92,
+      "fin": 7.2
+    },
+    {
+      "texto": "otras",
+      "inicio": 7.253,
+      "fin": 7.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 7.6,
+      "fin": 7.92
+    },
+    {
+      "texto": "al",
+      "inicio": 8.0,
+      "fin": 8.16
+    },
+    {
+      "texto": "lado.",
+      "inicio": 8.224,
+      "fin": 8.64
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 8.693,
+      "fin": 8.88
+    },
+    {
+      "texto": "tienes",
+      "inicio": 8.926,
+      "fin": 9.2
+    },
+    {
+      "texto": "seis.",
+      "inicio": 9.296,
+      "fin": 9.84
+    },
+    {
+      "texto": "Es",
+      "inicio": 10.133,
+      "fin": 10.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "mismo",
+      "inicio": 10.92,
+      "fin": 11.12
+    },
+    {
+      "texto": "que",
+      "inicio": 11.16,
+      "fin": 11.28
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 11.328,
+      "fin": 11.84
+    },
+    {
+      "texto": "por",
+      "inicio": 11.9,
+      "fin": 12.08
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.18,
+      "fin": 12.56
+    },
+    {
+      "texto": "Si",
+      "inicio": 12.8,
+      "fin": 13.28
+    },
+    {
+      "texto": "tienes",
+      "inicio": 13.326,
+      "fin": 13.6
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 13.693,
+      "fin": 14.64
+    },
+    {
+      "texto": "el",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "doble",
+      "inicio": 14.88,
+      "fin": 15.28
+    },
+    {
+      "texto": "es",
+      "inicio": 15.36,
+      "fin": 15.52
+    },
+    {
+      "texto": "diez.",
+      "inicio": 15.58,
+      "fin": 16.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.4,
+      "fin": 16.88
+    },
+    {
+      "texto": "tienes",
+      "inicio": 16.937,
+      "fin": 17.28
+    },
+    {
+      "texto": "diez,",
+      "inicio": 17.34,
+      "fin": 17.76
+    },
+    {
+      "texto": "el",
+      "inicio": 17.867,
+      "fin": 18.08
+    },
+    {
+      "texto": "doble",
+      "inicio": 18.16,
+      "fin": 18.56
+    },
+    {
+      "texto": "es",
+      "inicio": 18.693,
+      "fin": 18.96
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 18.987,
+      "fin": 19.44
+    },
+    {
+      "texto": "Fácil,",
+      "inicio": 19.72,
+      "fin": 20.28
+    },
+    {
+      "texto": "¿verdad?",
+      "inicio": 20.3,
+      "fin": 20.64
+    },
+    {
+      "texto": "Pero",
+      "inicio": 20.848,
+      "fin": 21.68
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 21.72,
+      "fin": 21.84
+    },
+    {
+      "texto": "pasa",
+      "inicio": 21.92,
+      "fin": 22.24
+    },
+    {
+      "texto": "si",
+      "inicio": 22.32,
+      "fin": 22.48
+    },
+    {
+      "texto": "duplicas,",
+      "inicio": 22.56,
+      "fin": 23.52
+    },
+    {
+      "texto": "y",
+      "inicio": 23.88,
+      "fin": 24.24
+    },
+    {
+      "texto": "vuelves",
+      "inicio": 24.304,
+      "fin": 24.72
+    },
+    {
+      "texto": "a",
+      "inicio": 24.76,
+      "fin": 24.8
+    },
+    {
+      "texto": "duplicar,",
+      "inicio": 24.857,
+      "fin": 25.44
+    },
+    {
+      "texto": "y",
+      "inicio": 25.8,
+      "fin": 26.16
+    },
+    {
+      "texto": "vuelves",
+      "inicio": 26.208,
+      "fin": 26.64
+    },
+    {
+      "texto": "a",
+      "inicio": 26.68,
+      "fin": 26.72
+    },
+    {
+      "texto": "duplicar,",
+      "inicio": 26.777,
+      "fin": 27.44
+    },
+    {
+      "texto": "muchas",
+      "inicio": 27.566,
+      "fin": 28.32
+    },
+    {
+      "texto": "veces",
+      "inicio": 28.373,
+      "fin": 28.64
+    },
+    {
+      "texto": "seguidas?",
+      "inicio": 28.7,
+      "fin": 29.44
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 29.76,
+      "fin": 30.52
+    },
+    {
+      "texto": "empieza",
+      "inicio": 30.55,
+      "fin": 30.8
+    },
+    {
+      "texto": "la",
+      "inicio": 30.853,
+      "fin": 30.96
+    },
+    {
+      "texto": "magia.",
+      "inicio": 31.02,
+      "fin": 31.96
+    },
+    {
+      "texto": "Una",
+      "inicio": 32.11,
+      "fin": 32.56
+    },
+    {
+      "texto": "cantidad",
+      "inicio": 32.631,
+      "fin": 33.2
+    },
+    {
+      "texto": "que",
+      "inicio": 33.24,
+      "fin": 33.36
+    },
+    {
+      "texto": "se",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "duplica",
+      "inicio": 33.509,
+      "fin": 34.0
+    },
+    {
+      "texto": "una",
+      "inicio": 34.14,
+      "fin": 34.56
+    },
+    {
+      "texto": "y",
+      "inicio": 34.72,
+      "fin": 34.88
+    },
+    {
+      "texto": "otra",
+      "inicio": 34.928,
+      "fin": 35.12
+    },
+    {
+      "texto": "vez",
+      "inicio": 35.26,
+      "fin": 35.68
+    },
+    {
+      "texto": "crece",
+      "inicio": 35.84,
+      "fin": 36.56
+    },
+    {
+      "texto": "de",
+      "inicio": 36.587,
+      "fin": 36.64
+    },
+    {
+      "texto": "una",
+      "inicio": 36.7,
+      "fin": 36.88
+    },
+    {
+      "texto": "forma",
+      "inicio": 36.92,
+      "fin": 37.12
+    },
+    {
+      "texto": "especial.",
+      "inicio": 37.182,
+      "fin": 37.76
+    },
+    {
+      "texto": "Los",
+      "inicio": 38.02,
+      "fin": 38.8
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 38.86,
+      "fin": 39.6
+    },
+    {
+      "texto": "la",
+      "inicio": 39.627,
+      "fin": 39.68
+    },
+    {
+      "texto": "llaman",
+      "inicio": 39.733,
+      "fin": 40.08
+    },
+    {
+      "texto": "crecimiento",
+      "inicio": 40.16,
+      "fin": 41.12
+    },
+    {
+      "texto": "exponencial.",
+      "inicio": 41.253,
+      "fin": 42.24
+    },
+    {
+      "texto": "Es",
+      "inicio": 42.587,
+      "fin": 43.28
+    },
+    {
+      "texto": "una",
+      "inicio": 43.32,
+      "fin": 43.44
+    },
+    {
+      "texto": "palabra",
+      "inicio": 43.49,
+      "fin": 43.84
+    },
+    {
+      "texto": "larga,",
+      "inicio": 43.904,
+      "fin": 44.56
+    },
+    {
+      "texto": "pero",
+      "inicio": 44.592,
+      "fin": 44.72
+    },
+    {
+      "texto": "la",
+      "inicio": 44.747,
+      "fin": 44.8
+    },
+    {
+      "texto": "idea",
+      "inicio": 44.848,
+      "fin": 45.04
+    },
+    {
+      "texto": "es",
+      "inicio": 45.093,
+      "fin": 45.2
+    },
+    {
+      "texto": "sencilla:",
+      "inicio": 45.24,
+      "fin": 46.56
+    },
+    {
+      "texto": "cada",
+      "inicio": 46.624,
+      "fin": 46.88
+    },
+    {
+      "texto": "paso",
+      "inicio": 46.992,
+      "fin": 47.44
+    },
+    {
+      "texto": "es",
+      "inicio": 47.6,
+      "fin": 47.92
+    },
+    {
+      "texto": "el",
+      "inicio": 47.973,
+      "fin": 48.08
+    },
+    {
+      "texto": "doble",
+      "inicio": 48.16,
+      "fin": 48.64
+    },
+    {
+      "texto": "del",
+      "inicio": 48.72,
+      "fin": 48.96
+    },
+    {
+      "texto": "anterior.",
+      "inicio": 49.022,
+      "fin": 49.6
+    }
+  ]
+}

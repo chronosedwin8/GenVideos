@@ -1,0 +1,405 @@
+{
+  "num": "09",
+  "titulo": "Misión 2: fracción por un número entero",
+  "texto": "Misión número dos: multiplicar una fracción por un número entero. Tres por dos quintos. El tres lo puedes pensar como tres sobre uno. Arriba: tres por dos, seis. Abajo: uno por cinco, cinco. Seis quintos, que es un entero y un quinto. Y cuando te pidan una fracción de un número, como tres cuartos de veinte caramelos, haz esto: divide veinte entre cuatro, que da cinco caramelos en cada grupo. Y toma tres grupos: tres por cinco, quince caramelos.",
+  "texto_tts": "Misión número dos: multiplicar una fracción por un número entero. Tres por dos quintos. El tres lo puedes pensar como tres sobre uno. Arriba: tres por dos, seis. Abajo: uno por cinco, cinco. Seis quintos, que es un entero y un quinto. Y cuando te pidan una fracción de un número, como tres cuartos de veinte caramelos, haz esto: divide veinte entre cuatro, que da cinco caramelos en cada grupo. Y toma tres grupos: tres por cinco, quince caramelos.",
+  "modelo": "eleven_v3",
+  "duracion": 43.52,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "número",
+      "inicio": 0.446,
+      "fin": 0.72
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.8,
+      "fin": 1.12
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 1.208,
+      "fin": 2.08
+    },
+    {
+      "texto": "una",
+      "inicio": 2.12,
+      "fin": 2.24
+    },
+    {
+      "texto": "fracción",
+      "inicio": 2.32,
+      "fin": 2.96
+    },
+    {
+      "texto": "por",
+      "inicio": 3.08,
+      "fin": 3.44
+    },
+    {
+      "texto": "un",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "número",
+      "inicio": 3.577,
+      "fin": 3.92
+    },
+    {
+      "texto": "entero.",
+      "inicio": 3.96,
+      "fin": 4.48
+    },
+    {
+      "texto": "Tres",
+      "inicio": 4.92,
+      "fin": 5.6
+    },
+    {
+      "texto": "por",
+      "inicio": 5.68,
+      "fin": 5.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.0,
+      "fin": 6.24
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 6.333,
+      "fin": 7.52
+    },
+    {
+      "texto": "El",
+      "inicio": 7.707,
+      "fin": 8.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 8.16,
+      "fin": 8.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 8.587,
+      "fin": 8.8
+    },
+    {
+      "texto": "puedes",
+      "inicio": 8.846,
+      "fin": 9.12
+    },
+    {
+      "texto": "pensar",
+      "inicio": 9.177,
+      "fin": 9.52
+    },
+    {
+      "texto": "como",
+      "inicio": 9.6,
+      "fin": 9.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.032,
+      "fin": 10.48
+    },
+    {
+      "texto": "sobre",
+      "inicio": 10.587,
+      "fin": 11.12
+    },
+    {
+      "texto": "uno.",
+      "inicio": 11.22,
+      "fin": 11.76
+    },
+    {
+      "texto": "Arriba:",
+      "inicio": 12.08,
+      "fin": 13.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.2,
+      "fin": 13.52
+    },
+    {
+      "texto": "por",
+      "inicio": 13.58,
+      "fin": 13.76
+    },
+    {
+      "texto": "dos,",
+      "inicio": 13.84,
+      "fin": 14.56
+    },
+    {
+      "texto": "seis.",
+      "inicio": 14.688,
+      "fin": 15.28
+    },
+    {
+      "texto": "Abajo:",
+      "inicio": 15.52,
+      "fin": 16.48
+    },
+    {
+      "texto": "uno",
+      "inicio": 16.58,
+      "fin": 16.88
+    },
+    {
+      "texto": "por",
+      "inicio": 16.96,
+      "fin": 17.2
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 17.293,
+      "fin": 18.24
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 18.36,
+      "fin": 19.04
+    },
+    {
+      "texto": "Seis",
+      "inicio": 19.387,
+      "fin": 20.16
+    },
+    {
+      "texto": "quintos,",
+      "inicio": 20.28,
+      "fin": 21.2
+    },
+    {
+      "texto": "que",
+      "inicio": 21.28,
+      "fin": 21.52
+    },
+    {
+      "texto": "es",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "un",
+      "inicio": 21.787,
+      "fin": 22.0
+    },
+    {
+      "texto": "entero",
+      "inicio": 22.08,
+      "fin": 22.64
+    },
+    {
+      "texto": "y",
+      "inicio": 22.88,
+      "fin": 23.12
+    },
+    {
+      "texto": "un",
+      "inicio": 23.2,
+      "fin": 23.36
+    },
+    {
+      "texto": "quinto.",
+      "inicio": 23.44,
+      "fin": 24.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.64,
+      "fin": 25.04
+    },
+    {
+      "texto": "cuando",
+      "inicio": 25.086,
+      "fin": 25.36
+    },
+    {
+      "texto": "te",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "pidan",
+      "inicio": 25.5,
+      "fin": 25.76
+    },
+    {
+      "texto": "una",
+      "inicio": 25.8,
+      "fin": 25.92
+    },
+    {
+      "texto": "fracción",
+      "inicio": 25.973,
+      "fin": 26.48
+    },
+    {
+      "texto": "de",
+      "inicio": 26.507,
+      "fin": 26.56
+    },
+    {
+      "texto": "un",
+      "inicio": 26.613,
+      "fin": 26.72
+    },
+    {
+      "texto": "número,",
+      "inicio": 26.8,
+      "fin": 27.76
+    },
+    {
+      "texto": "como",
+      "inicio": 27.808,
+      "fin": 28.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 28.08,
+      "fin": 28.4
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 28.507,
+      "fin": 29.12
+    },
+    {
+      "texto": "de",
+      "inicio": 29.173,
+      "fin": 29.28
+    },
+    {
+      "texto": "veinte",
+      "inicio": 29.333,
+      "fin": 29.68
+    },
+    {
+      "texto": "caramelos,",
+      "inicio": 29.75,
+      "fin": 30.72
+    },
+    {
+      "texto": "haz",
+      "inicio": 30.82,
+      "fin": 31.12
+    },
+    {
+      "texto": "esto:",
+      "inicio": 31.2,
+      "fin": 31.68
+    },
+    {
+      "texto": "divide",
+      "inicio": 31.749,
+      "fin": 32.16
+    },
+    {
+      "texto": "veinte",
+      "inicio": 32.293,
+      "fin": 32.88
+    },
+    {
+      "texto": "entre",
+      "inicio": 32.987,
+      "fin": 33.52
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 33.589,
+      "fin": 34.16
+    },
+    {
+      "texto": "que",
+      "inicio": 34.34,
+      "fin": 34.88
+    },
+    {
+      "texto": "da",
+      "inicio": 34.96,
+      "fin": 35.12
+    },
+    {
+      "texto": "cinco",
+      "inicio": 35.24,
+      "fin": 35.84
+    },
+    {
+      "texto": "caramelos",
+      "inicio": 35.9,
+      "fin": 36.4
+    },
+    {
+      "texto": "en",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "cada",
+      "inicio": 36.624,
+      "fin": 36.88
+    },
+    {
+      "texto": "grupo.",
+      "inicio": 36.96,
+      "fin": 37.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 37.88,
+      "fin": 38.16
+    },
+    {
+      "texto": "toma",
+      "inicio": 38.24,
+      "fin": 38.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 38.64,
+      "fin": 38.96
+    },
+    {
+      "texto": "grupos:",
+      "inicio": 39.051,
+      "fin": 40.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 40.432,
+      "fin": 40.56
+    },
+    {
+      "texto": "por",
+      "inicio": 40.62,
+      "fin": 40.8
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 40.907,
+      "fin": 41.84
+    },
+    {
+      "texto": "quince",
+      "inicio": 41.893,
+      "fin": 42.32
+    },
+    {
+      "texto": "caramelos.",
+      "inicio": 42.39,
+      "fin": 43.52
+    }
+  ]
+}

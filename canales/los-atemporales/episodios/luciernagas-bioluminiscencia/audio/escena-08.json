@@ -1,0 +1,510 @@
+{
+  "num": "08",
+  "titulo": "Experimento: luz química en tu casa",
+  "texto": "¡Misión luz química! Necesitas dos barritas luminosas iguales, de esas que se doblan y brillan. Ojo: esas barritas no son bioluminiscencia, porque no están vivas. Pero funcionan con una reacción química parecida. Pídele a un adulto que prepare un vaso con agua tibia, no caliente, y otro con agua y hielo. Dobla las dos barritas hasta oír el crack, para que se mezclen sus químicos, y mete una en cada vaso. Ahora apaga la luz. ¿Cuál brilla más? ¡La del agua tibia! El calor hace que la reacción vaya más rápido. Y muy importante: nunca abras ni muerdas una barrita.",
+  "texto_tts": "¡Misión luz química! Necesitas dos barritas luminosas iguales, de esas que se doblan y brillan. Ojo: esas barritas no son bioluminiscencia, porque no están vivas. Pero funcionan con una reacción química parecida. Pídele a un adulto que prepare un vaso con agua tibia, no caliente, y otro con agua y hielo. Dobla las dos barritas hasta oír el crack, para que se mezclen sus químicos, y mete una en cada vaso. Ahora apaga la luz. ¿Cuál brilla más? ¡La del agua tibia! El calor hace que la reacción vaya más rápido. Y muy importante: nunca abras ni muerdas una barrita.",
+  "modelo": "eleven_v3",
+  "duracion": 45.04,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.72
+    },
+    {
+      "texto": "luz",
+      "inicio": 0.84,
+      "fin": 1.2
+    },
+    {
+      "texto": "química!",
+      "inicio": 1.253,
+      "fin": 2.08
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 2.28,
+      "fin": 3.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.72,
+      "fin": 3.84
+    },
+    {
+      "texto": "barritas",
+      "inicio": 3.88,
+      "fin": 4.32
+    },
+    {
+      "texto": "luminosas",
+      "inicio": 4.373,
+      "fin": 5.04
+    },
+    {
+      "texto": "iguales,",
+      "inicio": 5.147,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "esas",
+      "inicio": 6.384,
+      "fin": 6.64
+    },
+    {
+      "texto": "que",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "se",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "doblan",
+      "inicio": 7.013,
+      "fin": 7.44
+    },
+    {
+      "texto": "y",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "brillan.",
+      "inicio": 7.747,
+      "fin": 8.72
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 8.84,
+      "fin": 9.2
+    },
+    {
+      "texto": "esas",
+      "inicio": 9.328,
+      "fin": 9.84
+    },
+    {
+      "texto": "barritas",
+      "inicio": 9.88,
+      "fin": 10.4
+    },
+    {
+      "texto": "no",
+      "inicio": 10.48,
+      "fin": 10.64
+    },
+    {
+      "texto": "son",
+      "inicio": 10.72,
+      "fin": 10.96
+    },
+    {
+      "texto": "bioluminiscencia,",
+      "inicio": 11.013,
+      "fin": 12.16
+    },
+    {
+      "texto": "porque",
+      "inicio": 12.24,
+      "fin": 12.72
+    },
+    {
+      "texto": "no",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "están",
+      "inicio": 12.867,
+      "fin": 13.2
+    },
+    {
+      "texto": "vivas.",
+      "inicio": 13.26,
+      "fin": 13.76
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.856,
+      "fin": 14.24
+    },
+    {
+      "texto": "funcionan",
+      "inicio": 14.29,
+      "fin": 14.8
+    },
+    {
+      "texto": "con",
+      "inicio": 14.84,
+      "fin": 14.96
+    },
+    {
+      "texto": "una",
+      "inicio": 15.0,
+      "fin": 15.12
+    },
+    {
+      "texto": "reacción",
+      "inicio": 15.173,
+      "fin": 15.52
+    },
+    {
+      "texto": "química",
+      "inicio": 15.6,
+      "fin": 16.0
+    },
+    {
+      "texto": "parecida.",
+      "inicio": 16.064,
+      "fin": 16.72
+    },
+    {
+      "texto": "Pídele",
+      "inicio": 17.12,
+      "fin": 17.76
+    },
+    {
+      "texto": "a",
+      "inicio": 17.78,
+      "fin": 17.8
+    },
+    {
+      "texto": "un",
+      "inicio": 17.813,
+      "fin": 17.84
+    },
+    {
+      "texto": "adulto",
+      "inicio": 17.92,
+      "fin": 18.4
+    },
+    {
+      "texto": "que",
+      "inicio": 18.46,
+      "fin": 18.64
+    },
+    {
+      "texto": "prepare",
+      "inicio": 18.69,
+      "fin": 19.04
+    },
+    {
+      "texto": "un",
+      "inicio": 19.067,
+      "fin": 19.12
+    },
+    {
+      "texto": "vaso",
+      "inicio": 19.16,
+      "fin": 19.44
+    },
+    {
+      "texto": "con",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "agua",
+      "inicio": 19.664,
+      "fin": 19.92
+    },
+    {
+      "texto": "tibia,",
+      "inicio": 20.04,
+      "fin": 20.72
+    },
+    {
+      "texto": "no",
+      "inicio": 20.773,
+      "fin": 20.88
+    },
+    {
+      "texto": "caliente,",
+      "inicio": 20.951,
+      "fin": 21.68
+    },
+    {
+      "texto": "y",
+      "inicio": 21.88,
+      "fin": 22.08
+    },
+    {
+      "texto": "otro",
+      "inicio": 22.16,
+      "fin": 22.48
+    },
+    {
+      "texto": "con",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "texto": "agua",
+      "inicio": 22.864,
+      "fin": 23.12
+    },
+    {
+      "texto": "y",
+      "inicio": 23.16,
+      "fin": 23.2
+    },
+    {
+      "texto": "hielo.",
+      "inicio": 23.28,
+      "fin": 23.76
+    },
+    {
+      "texto": "Dobla",
+      "inicio": 24.0,
+      "fin": 24.8
+    },
+    {
+      "texto": "las",
+      "inicio": 24.84,
+      "fin": 24.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.0,
+      "fin": 25.12
+    },
+    {
+      "texto": "barritas",
+      "inicio": 25.18,
+      "fin": 25.68
+    },
+    {
+      "texto": "hasta",
+      "inicio": 25.72,
+      "fin": 25.92
+    },
+    {
+      "texto": "oír",
+      "inicio": 25.96,
+      "fin": 26.16
+    },
+    {
+      "texto": "el",
+      "inicio": 26.187,
+      "fin": 26.24
+    },
+    {
+      "texto": "crack,",
+      "inicio": 26.32,
+      "fin": 27.28
+    },
+    {
+      "texto": "para",
+      "inicio": 27.312,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "se",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "mezclen",
+      "inicio": 27.74,
+      "fin": 28.08
+    },
+    {
+      "texto": "sus",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "químicos,",
+      "inicio": 28.373,
+      "fin": 29.44
+    },
+    {
+      "texto": "y",
+      "inicio": 29.48,
+      "fin": 29.52
+    },
+    {
+      "texto": "mete",
+      "inicio": 29.58,
+      "fin": 29.84
+    },
+    {
+      "texto": "una",
+      "inicio": 29.94,
+      "fin": 30.24
+    },
+    {
+      "texto": "en",
+      "inicio": 30.32,
+      "fin": 30.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 30.56,
+      "fin": 30.88
+    },
+    {
+      "texto": "vaso.",
+      "inicio": 30.92,
+      "fin": 31.68
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 31.813,
+      "fin": 32.24
+    },
+    {
+      "texto": "apaga",
+      "inicio": 32.373,
+      "fin": 32.8
+    },
+    {
+      "texto": "la",
+      "inicio": 32.853,
+      "fin": 32.96
+    },
+    {
+      "texto": "luz.",
+      "inicio": 33.06,
+      "fin": 33.44
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 33.76,
+      "fin": 34.24
+    },
+    {
+      "texto": "brilla",
+      "inicio": 34.293,
+      "fin": 34.64
+    },
+    {
+      "texto": "más?",
+      "inicio": 34.74,
+      "fin": 35.2
+    },
+    {
+      "texto": "¡La",
+      "inicio": 35.4,
+      "fin": 35.68
+    },
+    {
+      "texto": "del",
+      "inicio": 35.72,
+      "fin": 35.84
+    },
+    {
+      "texto": "agua",
+      "inicio": 35.888,
+      "fin": 36.08
+    },
+    {
+      "texto": "tibia!",
+      "inicio": 36.16,
+      "fin": 36.72
+    },
+    {
+      "texto": "El",
+      "inicio": 36.88,
+      "fin": 37.2
+    },
+    {
+      "texto": "calor",
+      "inicio": 37.293,
+      "fin": 37.76
+    },
+    {
+      "texto": "hace",
+      "inicio": 37.808,
+      "fin": 38.0
+    },
+    {
+      "texto": "que",
+      "inicio": 38.04,
+      "fin": 38.16
+    },
+    {
+      "texto": "la",
+      "inicio": 38.187,
+      "fin": 38.24
+    },
+    {
+      "texto": "reacción",
+      "inicio": 38.293,
+      "fin": 38.72
+    },
+    {
+      "texto": "vaya",
+      "inicio": 38.8,
+      "fin": 39.04
+    },
+    {
+      "texto": "más",
+      "inicio": 39.08,
+      "fin": 39.2
+    },
+    {
+      "texto": "rápido.",
+      "inicio": 39.28,
+      "fin": 39.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 40.12,
+      "fin": 40.4
+    },
+    {
+      "texto": "muy",
+      "inicio": 40.46,
+      "fin": 40.64
+    },
+    {
+      "texto": "importante:",
+      "inicio": 40.713,
+      "fin": 41.52
+    },
+    {
+      "texto": "nunca",
+      "inicio": 41.667,
+      "fin": 42.4
+    },
+    {
+      "texto": "abras",
+      "inicio": 42.493,
+      "fin": 42.96
+    },
+    {
+      "texto": "ni",
+      "inicio": 43.04,
+      "fin": 43.2
+    },
+    {
+      "texto": "muerdas",
+      "inicio": 43.28,
+      "fin": 44.0
+    },
+    {
+      "texto": "una",
+      "inicio": 44.1,
+      "fin": 44.4
+    },
+    {
+      "texto": "barrita.",
+      "inicio": 44.46,
+      "fin": 45.04
+    }
+  ]
+}

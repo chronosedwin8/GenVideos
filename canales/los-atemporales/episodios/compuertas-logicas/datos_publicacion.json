@@ -1,0 +1,79 @@
+{
+  "titulo": "¿Cómo toman decisiones los circuitos electrónicos? El lenguaje de los bits y las compuertas lógicas",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "Abres la puerta del microondas, presionas iniciar… y no pasa nada. Cierras la puerta, presionas otra vez, y empieza a calentar. El microondas acaba de tomar una decisión: solo funciono si la puerta está cerrada y si presionaste el botón. No tiene cerebro. Tiene compuertas lógicas. Un video animado de ciencia para estudiantes de bachillerato (8.º a 11.º).",
+  "aprenderas": [
+    "El bit: encendido o apagado",
+    "La compuerta NOT: la que lleva la contraria",
+    "La compuerta AND: las dos condiciones",
+    "La compuerta OR: al menos una",
+    "El «o» del lenguaje y el «o» de la lógica",
+    "AND y OR con interruptores"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "El bit: encendido o apagado",
+    "04": "La compuerta NOT: la que lleva la contraria",
+    "05": "La compuerta AND: las dos condiciones",
+    "06": "La compuerta OR: al menos una",
+    "07": "El error típico: el «o» del lenguaje y el «o» de la lógica",
+    "08": "Experimento: AND y OR con interruptores",
+    "09": "Aplicación: cómo suma un computador",
+    "10": "Caso actual: un ChatGPT dentro de Minecraft",
+    "11": "Curiosidad histórica: Boole y Shannon",
+    "12": "Reto final: la luz del jardín",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Compuertas AND, OR y NOT, con sus tablas de verdad. Los transistores funcionan como interruptores que las construyen. Fuente: https://learn.sparkfun.com/tutorials/digital-logic · https://www.britannica.com/technology/logic-gate",
+    "George Boole publicó An Investigation of the Laws of Thought en 1854. Fuente: https://www.britannica.com/biography/George-Boole",
+    "Claude Shannon mostró en su tesis de maestría del MIT (1937, publicada en 1938) que los circuitos de relés pueden calcular con el álgebra de Boole. Fuente: https://www.britannica.com/biography/Claude-Shannon",
+    "Caso actual — en septiembre de 2025, el youtuber sammyuri presentó CraftGPT, un pequeño modelo de lenguaje construido solo con circuitos de redstone dentro de Minecraft. Tiene unos 439 millones de bloques y 5.087.280 parámetros, y tarda unas 2 horas por respuesta aunque el juego vaya ~40.000 veces más rápido. Fuentes: https://github.com/sammyuri/craftgpt · https://www.tomshardware.com/tech-industry/artificial-intelligence/famed-gamer-creates-working-5-million-parameter-chatgpt-ai-model-in-minecraft-made-with-438-million-blocks-ai-trained-to-hold-conversations-working-model-runs-inference-in-the-game",
+    "Scratch tiene bloques de operadores «y», «o» y «no». Fuente: https://scratch.mit.edu (categoría Operadores)."
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Electrónica",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "compuertas lógicas",
+    "AND OR NOT",
+    "qué es un bit",
+    "sistema binario",
+    "tabla de verdad",
+    "sumador binario",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Electrónica básica",
+  "programar": "2027-04-14 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "¿Cómo suma un computador 1 + 1? 💻 #shorts",
+      "descripcion": "En binario solo existen el cero y el uno. Uno más uno da diez, que se lee uno cero: escribo cero y me llevo uno. El circuito que lo hace usa dos compuertas lógicas. Una XOR calcula la cifra de la suma, y una AND calcula lo que me llevo. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "compuertas lógicas",
+        "AND OR NOT",
+        "qué es un bit"
+      ],
+      "programar": "2027-04-15 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Alguien construyó un ChatGPT dentro de Minecraft #shorts",
+      "descripcion": "Se llama CraftGPT, y lo presentó en dos mil veinticinco un creador llamado sammyuri. Lo hizo solo con redstone, los circuitos del juego, que permiten construir compuertas lógicas. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "compuertas lógicas",
+        "AND OR NOT",
+        "qué es un bit"
+      ],
+      "programar": "2027-04-16 18:00"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "num": "03",
+  "titulo": "Una pirámide es un poliedro",
+  "texto": "Primero, la figura. La Gran Pirámide es un poliedro, un cuerpo geométrico cuyas caras son polígonos planos. En particular, es una pirámide de base cuadrada. Tiene una base, que es un cuadrado, y cuatro caras laterales, que son triángulos que se juntan arriba, en un punto llamado cúspide. Contemos. Caras: cinco. Aristas, que son los bordes donde se juntan dos caras: ocho. Vértices, las esquinas: cinco. Y aquí hay una relación curiosa, descubierta por Euler: caras menos aristas más vértices da dos. Cinco menos ocho más cinco: dos. Funciona en todos los poliedros sin agujeros. Lo comprobaremos en el reto.",
+  "texto_tts": "Primero, la figura. La Gran Pirámide es un poliedro, un cuerpo geométrico cuyas caras son polígonos planos. En particular, es una pirámide de base cuadrada. Tiene una base, que es un cuadrado, y cuatro caras laterales, que son triángulos que se juntan arriba, en un punto llamado cúspide. Contemos. Caras: cinco. Aristas, que son los bordes donde se juntan dos caras: ocho. Vértices, las esquinas: cinco. Y aquí hay una relación curiosa, descubierta por Euler: caras menos aristas más vértices da dos. Cinco menos ocho más cinco: dos. Funciona en todos los poliedros sin agujeros. Lo comprobaremos en el reto.",
+  "modelo": "eleven_v3",
+  "duracion": 58.48,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "la",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "figura.",
+      "inicio": 0.56,
+      "fin": 1.12
+    },
+    {
+      "texto": "La",
+      "inicio": 1.467,
+      "fin": 2.16
+    },
+    {
+      "texto": "Gran",
+      "inicio": 2.192,
+      "fin": 2.32
+    },
+    {
+      "texto": "Pirámide",
+      "inicio": 2.38,
+      "fin": 3.04
+    },
+    {
+      "texto": "es",
+      "inicio": 3.147,
+      "fin": 3.36
+    },
+    {
+      "texto": "un",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "poliedro,",
+      "inicio": 3.62,
+      "fin": 4.88
+    },
+    {
+      "texto": "un",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.097,
+      "fin": 5.44
+    },
+    {
+      "texto": "geométrico",
+      "inicio": 5.488,
+      "fin": 6.32
+    },
+    {
+      "texto": "cuyas",
+      "inicio": 6.64,
+      "fin": 7.2
+    },
+    {
+      "texto": "caras",
+      "inicio": 7.26,
+      "fin": 7.52
+    },
+    {
+      "texto": "son",
+      "inicio": 7.58,
+      "fin": 7.76
+    },
+    {
+      "texto": "polígonos",
+      "inicio": 7.82,
+      "fin": 8.32
+    },
+    {
+      "texto": "planos.",
+      "inicio": 8.4,
+      "fin": 9.12
+    },
+    {
+      "texto": "En",
+      "inicio": 9.44,
+      "fin": 10.08
+    },
+    {
+      "texto": "particular,",
+      "inicio": 10.131,
+      "fin": 10.96
+    },
+    {
+      "texto": "es",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "una",
+      "inicio": 11.16,
+      "fin": 11.28
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 11.36,
+      "fin": 12.0
+    },
+    {
+      "texto": "de",
+      "inicio": 12.08,
+      "fin": 12.24
+    },
+    {
+      "texto": "base",
+      "inicio": 12.304,
+      "fin": 12.56
+    },
+    {
+      "texto": "cuadrada.",
+      "inicio": 12.613,
+      "fin": 13.28
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 13.573,
+      "fin": 14.24
+    },
+    {
+      "texto": "una",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "base,",
+      "inicio": 14.496,
+      "fin": 15.08
+    },
+    {
+      "texto": "que",
+      "inicio": 15.13,
+      "fin": 15.28
+    },
+    {
+      "texto": "es",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "un",
+      "inicio": 15.467,
+      "fin": 15.52
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 15.573,
+      "fin": 16.8
+    },
+    {
+      "texto": "y",
+      "inicio": 16.84,
+      "fin": 16.88
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 16.937,
+      "fin": 17.28
+    },
+    {
+      "texto": "caras",
+      "inicio": 17.36,
+      "fin": 17.68
+    },
+    {
+      "texto": "laterales,",
+      "inicio": 17.733,
+      "fin": 18.64
+    },
+    {
+      "texto": "que",
+      "inicio": 18.68,
+      "fin": 18.8
+    },
+    {
+      "texto": "son",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 19.04,
+      "fin": 19.68
+    },
+    {
+      "texto": "que",
+      "inicio": 19.7,
+      "fin": 19.76
+    },
+    {
+      "texto": "se",
+      "inicio": 19.813,
+      "fin": 19.92
+    },
+    {
+      "texto": "juntan",
+      "inicio": 20.0,
+      "fin": 20.48
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 20.587,
+      "fin": 21.76
+    },
+    {
+      "texto": "en",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "un",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "punto",
+      "inicio": 22.067,
+      "fin": 22.4
+    },
+    {
+      "texto": "llamado",
+      "inicio": 22.448,
+      "fin": 22.88
+    },
+    {
+      "texto": "cúspide.",
+      "inicio": 23.0,
+      "fin": 23.76
+    },
+    {
+      "texto": "Contemos.",
+      "inicio": 23.984,
+      "fin": 25.84
+    },
+    {
+      "texto": "Caras:",
+      "inicio": 25.96,
+      "fin": 26.64
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 26.787,
+      "fin": 27.68
+    },
+    {
+      "texto": "Aristas,",
+      "inicio": 28.053,
+      "fin": 29.52
+    },
+    {
+      "texto": "que",
+      "inicio": 29.58,
+      "fin": 29.76
+    },
+    {
+      "texto": "son",
+      "inicio": 29.82,
+      "fin": 30.0
+    },
+    {
+      "texto": "los",
+      "inicio": 30.04,
+      "fin": 30.16
+    },
+    {
+      "texto": "bordes",
+      "inicio": 30.224,
+      "fin": 30.72
+    },
+    {
+      "texto": "donde",
+      "inicio": 30.787,
+      "fin": 31.12
+    },
+    {
+      "texto": "se",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "juntan",
+      "inicio": 31.32,
+      "fin": 31.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.66,
+      "fin": 31.84
+    },
+    {
+      "texto": "caras:",
+      "inicio": 31.9,
+      "fin": 32.4
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 32.88,
+      "fin": 33.68
+    },
+    {
+      "texto": "Vértices,",
+      "inicio": 34.28,
+      "fin": 35.52
+    },
+    {
+      "texto": "las",
+      "inicio": 35.64,
+      "fin": 36.0
+    },
+    {
+      "texto": "esquinas:",
+      "inicio": 36.08,
+      "fin": 36.8
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 36.96,
+      "fin": 37.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.36,
+      "fin": 38.88
+    },
+    {
+      "texto": "aquí",
+      "inicio": 38.96,
+      "fin": 39.28
+    },
+    {
+      "texto": "hay",
+      "inicio": 39.34,
+      "fin": 39.52
+    },
+    {
+      "texto": "una",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "relación",
+      "inicio": 39.733,
+      "fin": 40.16
+    },
+    {
+      "texto": "curiosa,",
+      "inicio": 40.24,
+      "fin": 41.12
+    },
+    {
+      "texto": "descubierta",
+      "inicio": 41.168,
+      "fin": 41.76
+    },
+    {
+      "texto": "por",
+      "inicio": 41.8,
+      "fin": 41.92
+    },
+    {
+      "texto": "Euler:",
+      "inicio": 42.027,
+      "fin": 43.52
+    },
+    {
+      "texto": "caras",
+      "inicio": 43.58,
+      "fin": 44.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 44.08,
+      "fin": 44.48
+    },
+    {
+      "texto": "aristas",
+      "inicio": 44.533,
+      "fin": 45.28
+    },
+    {
+      "texto": "más",
+      "inicio": 45.38,
+      "fin": 45.68
+    },
+    {
+      "texto": "vértices",
+      "inicio": 45.733,
+      "fin": 46.32
+    },
+    {
+      "texto": "da",
+      "inicio": 46.56,
+      "fin": 47.04
+    },
+    {
+      "texto": "dos.",
+      "inicio": 47.26,
+      "fin": 48.0
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 48.28,
+      "fin": 49.36
+    },
+    {
+      "texto": "menos",
+      "inicio": 49.427,
+      "fin": 49.76
+    },
+    {
+      "texto": "ocho",
+      "inicio": 49.88,
+      "fin": 50.16
+    },
+    {
+      "texto": "más",
+      "inicio": 50.28,
+      "fin": 50.64
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 50.707,
+      "fin": 51.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 51.86,
+      "fin": 52.24
+    },
+    {
+      "texto": "Funciona",
+      "inicio": 52.464,
+      "fin": 53.6
+    },
+    {
+      "texto": "en",
+      "inicio": 53.653,
+      "fin": 53.76
+    },
+    {
+      "texto": "todos",
+      "inicio": 53.853,
+      "fin": 54.32
+    },
+    {
+      "texto": "los",
+      "inicio": 54.36,
+      "fin": 54.48
+    },
+    {
+      "texto": "poliedros",
+      "inicio": 54.54,
+      "fin": 55.12
+    },
+    {
+      "texto": "sin",
+      "inicio": 55.16,
+      "fin": 55.28
+    },
+    {
+      "texto": "agujeros.",
+      "inicio": 55.333,
+      "fin": 56.16
+    },
+    {
+      "texto": "Lo",
+      "inicio": 56.347,
+      "fin": 56.72
+    },
+    {
+      "texto": "comprobaremos",
+      "inicio": 56.76,
+      "fin": 57.6
+    },
+    {
+      "texto": "en",
+      "inicio": 57.707,
+      "fin": 57.92
+    },
+    {
+      "texto": "el",
+      "inicio": 57.947,
+      "fin": 58.0
+    },
+    {
+      "texto": "reto.",
+      "inicio": 58.08,
+      "fin": 58.48
+    }
+  ]
+}

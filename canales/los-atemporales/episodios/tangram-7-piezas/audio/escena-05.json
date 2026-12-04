@@ -1,0 +1,530 @@
+{
+  "num": "05",
+  "titulo": "¿Cuál pieza es más grande?",
+  "texto": "Ahora, un juego de tamaños. Vamos a usar el triángulo pequeño como unidad de medida, como si fuera una baldosa. ¿Cuántos triángulos pequeños caben en el cuadrado? ¡Dos! ¿Y en el romboide? También dos. ¿Y en el triángulo mediano? ¡También dos! Qué sorpresa: el cuadrado, el romboide y el triángulo mediano tienen formas diferentes, pero el mismo tamaño. Decimos que tienen la misma área. El área es cuánto espacio cubre una figura. ¿Y el triángulo grande? Ahí caben cuatro. Entonces, todo el tangram junto tiene un área de dieciséis triángulos pequeños. ¿Tú qué crees que pasa con el área cuando armas un gato? Piénsalo.",
+  "texto_tts": "Ahora, un juego de tamaños. Vamos a usar el triángulo pequeño como unidad de medida, como si fuera una baldosa. ¿Cuántos triángulos pequeños caben en el cuadrado? ¡Dos! ¿Y en el romboide? También dos. ¿Y en el triángulo mediano? ¡También dos! Qué sorpresa: el cuadrado, el romboide y el triángulo mediano tienen formas diferentes, pero el mismo tamaño. Decimos que tienen la misma área. El área es cuánto espacio cubre una figura. ¿Y el triángulo grande? Ahí caben cuatro. Entonces, todo el tangram junto tiene un área de dieciséis triángulos pequeños. ¿Tú qué crees que pasa con el área cuando armas un gato? Piénsalo.",
+  "modelo": "eleven_v3",
+  "duracion": 59.2,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "un",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "juego",
+      "inicio": 0.6,
+      "fin": 0.8
+    },
+    {
+      "texto": "de",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "tamaños.",
+      "inicio": 1.0,
+      "fin": 1.88
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 2.02,
+      "fin": 2.32
+    },
+    {
+      "texto": "a",
+      "inicio": 2.36,
+      "fin": 2.4
+    },
+    {
+      "texto": "usar",
+      "inicio": 2.496,
+      "fin": 2.88
+    },
+    {
+      "texto": "el",
+      "inicio": 3.04,
+      "fin": 3.36
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 3.42,
+      "fin": 3.92
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 3.987,
+      "fin": 4.56
+    },
+    {
+      "texto": "como",
+      "inicio": 4.624,
+      "fin": 4.88
+    },
+    {
+      "texto": "unidad",
+      "inicio": 4.937,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "medida,",
+      "inicio": 5.429,
+      "fin": 5.92
+    },
+    {
+      "texto": "como",
+      "inicio": 5.952,
+      "fin": 6.08
+    },
+    {
+      "texto": "si",
+      "inicio": 6.133,
+      "fin": 6.24
+    },
+    {
+      "texto": "fuera",
+      "inicio": 6.28,
+      "fin": 6.48
+    },
+    {
+      "texto": "una",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "baldosa.",
+      "inicio": 6.688,
+      "fin": 7.88
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 8.22,
+      "fin": 8.96
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 9.0,
+      "fin": 9.52
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 9.573,
+      "fin": 10.16
+    },
+    {
+      "texto": "caben",
+      "inicio": 10.24,
+      "fin": 10.64
+    },
+    {
+      "texto": "en",
+      "inicio": 10.72,
+      "fin": 10.88
+    },
+    {
+      "texto": "el",
+      "inicio": 10.933,
+      "fin": 11.04
+    },
+    {
+      "texto": "cuadrado?",
+      "inicio": 11.093,
+      "fin": 11.76
+    },
+    {
+      "texto": "¡Dos!",
+      "inicio": 12.64,
+      "fin": 13.92
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 14.4,
+      "fin": 14.96
+    },
+    {
+      "texto": "en",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "el",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "romboide?",
+      "inicio": 15.2,
+      "fin": 16.08
+    },
+    {
+      "texto": "También",
+      "inicio": 16.26,
+      "fin": 17.52
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.64,
+      "fin": 18.48
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 18.72,
+      "fin": 19.04
+    },
+    {
+      "texto": "en",
+      "inicio": 19.067,
+      "fin": 19.12
+    },
+    {
+      "texto": "el",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 19.26,
+      "fin": 19.76
+    },
+    {
+      "texto": "mediano?",
+      "inicio": 19.82,
+      "fin": 20.48
+    },
+    {
+      "texto": "¡También",
+      "inicio": 20.92,
+      "fin": 21.84
+    },
+    {
+      "texto": "dos!",
+      "inicio": 21.94,
+      "fin": 22.32
+    },
+    {
+      "texto": "Qué",
+      "inicio": 22.42,
+      "fin": 22.72
+    },
+    {
+      "texto": "sorpresa:",
+      "inicio": 22.8,
+      "fin": 23.52
+    },
+    {
+      "texto": "el",
+      "inicio": 23.76,
+      "fin": 24.24
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 24.293,
+      "fin": 25.04
+    },
+    {
+      "texto": "el",
+      "inicio": 25.093,
+      "fin": 25.2
+    },
+    {
+      "texto": "romboide",
+      "inicio": 25.28,
+      "fin": 26.0
+    },
+    {
+      "texto": "y",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "el",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 26.4,
+      "fin": 26.96
+    },
+    {
+      "texto": "mediano",
+      "inicio": 27.0,
+      "fin": 27.52
+    },
+    {
+      "texto": "tienen",
+      "inicio": 27.589,
+      "fin": 28.0
+    },
+    {
+      "texto": "formas",
+      "inicio": 28.069,
+      "fin": 28.48
+    },
+    {
+      "texto": "diferentes,",
+      "inicio": 28.56,
+      "fin": 30.0
+    },
+    {
+      "texto": "pero",
+      "inicio": 30.032,
+      "fin": 30.16
+    },
+    {
+      "texto": "el",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "mismo",
+      "inicio": 30.4,
+      "fin": 30.8
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 30.88,
+      "fin": 31.44
+    },
+    {
+      "texto": "Decimos",
+      "inicio": 31.72,
+      "fin": 32.8
+    },
+    {
+      "texto": "que",
+      "inicio": 32.84,
+      "fin": 32.96
+    },
+    {
+      "texto": "tienen",
+      "inicio": 33.017,
+      "fin": 33.36
+    },
+    {
+      "texto": "la",
+      "inicio": 33.413,
+      "fin": 33.52
+    },
+    {
+      "texto": "misma",
+      "inicio": 33.587,
+      "fin": 33.92
+    },
+    {
+      "texto": "área.",
+      "inicio": 34.064,
+      "fin": 35.24
+    },
+    {
+      "texto": "El",
+      "inicio": 35.44,
+      "fin": 35.84
+    },
+    {
+      "texto": "área",
+      "inicio": 35.92,
+      "fin": 36.24
+    },
+    {
+      "texto": "es",
+      "inicio": 36.373,
+      "fin": 36.64
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 36.72,
+      "fin": 37.2
+    },
+    {
+      "texto": "espacio",
+      "inicio": 37.26,
+      "fin": 37.68
+    },
+    {
+      "texto": "cubre",
+      "inicio": 37.8,
+      "fin": 38.24
+    },
+    {
+      "texto": "una",
+      "inicio": 38.36,
+      "fin": 38.72
+    },
+    {
+      "texto": "figura.",
+      "inicio": 38.8,
+      "fin": 39.36
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 40.08,
+      "fin": 40.88
+    },
+    {
+      "texto": "el",
+      "inicio": 40.907,
+      "fin": 40.96
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 41.0,
+      "fin": 41.52
+    },
+    {
+      "texto": "grande?",
+      "inicio": 41.589,
+      "fin": 42.16
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 42.507,
+      "fin": 43.36
+    },
+    {
+      "texto": "caben",
+      "inicio": 43.4,
+      "fin": 43.84
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 43.954,
+      "fin": 44.8
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 45.06,
+      "fin": 46.56
+    },
+    {
+      "texto": "todo",
+      "inicio": 46.64,
+      "fin": 46.96
+    },
+    {
+      "texto": "el",
+      "inicio": 46.987,
+      "fin": 47.04
+    },
+    {
+      "texto": "tangram",
+      "inicio": 47.12,
+      "fin": 47.6
+    },
+    {
+      "texto": "junto",
+      "inicio": 47.707,
+      "fin": 48.24
+    },
+    {
+      "texto": "tiene",
+      "inicio": 48.373,
+      "fin": 49.04
+    },
+    {
+      "texto": "un",
+      "inicio": 49.093,
+      "fin": 49.2
+    },
+    {
+      "texto": "área",
+      "inicio": 49.264,
+      "fin": 49.52
+    },
+    {
+      "texto": "de",
+      "inicio": 49.627,
+      "fin": 49.84
+    },
+    {
+      "texto": "dieciséis",
+      "inicio": 49.92,
+      "fin": 50.72
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 50.82,
+      "fin": 51.6
+    },
+    {
+      "texto": "pequeños.",
+      "inicio": 51.653,
+      "fin": 52.48
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 53.12,
+      "fin": 53.84
+    },
+    {
+      "texto": "qué",
+      "inicio": 53.88,
+      "fin": 54.0
+    },
+    {
+      "texto": "crees",
+      "inicio": 54.06,
+      "fin": 54.32
+    },
+    {
+      "texto": "que",
+      "inicio": 54.36,
+      "fin": 54.48
+    },
+    {
+      "texto": "pasa",
+      "inicio": 54.544,
+      "fin": 54.8
+    },
+    {
+      "texto": "con",
+      "inicio": 54.86,
+      "fin": 55.04
+    },
+    {
+      "texto": "el",
+      "inicio": 55.093,
+      "fin": 55.2
+    },
+    {
+      "texto": "área",
+      "inicio": 55.264,
+      "fin": 55.52
+    },
+    {
+      "texto": "cuando",
+      "inicio": 55.577,
+      "fin": 55.92
+    },
+    {
+      "texto": "armas",
+      "inicio": 55.98,
+      "fin": 56.32
+    },
+    {
+      "texto": "un",
+      "inicio": 56.427,
+      "fin": 56.64
+    },
+    {
+      "texto": "gato?",
+      "inicio": 56.72,
+      "fin": 57.2
+    },
+    {
+      "texto": "Piénsalo.",
+      "inicio": 57.68,
+      "fin": 59.2
+    }
+  ]
+}

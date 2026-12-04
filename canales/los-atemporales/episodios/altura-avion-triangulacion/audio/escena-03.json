@@ -1,0 +1,525 @@
+{
+  "num": "03",
+  "titulo": "El problema: no conocemos la distancia horizontal",
+  "texto": "Primero, entendamos el problema. En el video del árbol medíamos la distancia hasta el tronco y el ángulo de elevación, y con la tangente encontrábamos la altura. Pero con un avión no puedes caminar hasta el punto que está justo debajo de él. Si solo tienes un ángulo, tienes una línea de mirada, y el avión podría estar en cualquier punto de esa línea. Podría estar cerca y bajo, o lejos y muy alto. Un solo ángulo no basta. Necesitamos otra línea que se cruce con la primera. Y el punto donde las dos líneas se cruzan es exactamente donde está el avión.",
+  "texto_tts": "Primero, entendamos el problema. En el video del árbol medíamos la distancia hasta el tronco y el ángulo de elevación, y con la tangente encontrábamos la altura. Pero con un avión no puedes caminar hasta el punto que está justo debajo de él. Si solo tienes un ángulo, tienes una línea de mirada, y el avión podría estar en cualquier punto de esa línea. Podría estar cerca y bajo, o lejos y muy alto. Un solo ángulo no basta. Necesitamos otra línea que se cruce con la primera. Y el punto donde las dos líneas se cruzan es exactamente donde está el avión.",
+  "modelo": "eleven_v3",
+  "duracion": 36.0,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "entendamos",
+      "inicio": 0.446,
+      "fin": 0.96
+    },
+    {
+      "texto": "el",
+      "inicio": 0.987,
+      "fin": 1.04
+    },
+    {
+      "texto": "problema.",
+      "inicio": 1.093,
+      "fin": 1.68
+    },
+    {
+      "texto": "En",
+      "inicio": 1.76,
+      "fin": 1.92
+    },
+    {
+      "texto": "el",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "video",
+      "inicio": 2.147,
+      "fin": 2.48
+    },
+    {
+      "texto": "del",
+      "inicio": 2.58,
+      "fin": 2.88
+    },
+    {
+      "texto": "árbol",
+      "inicio": 2.92,
+      "fin": 3.28
+    },
+    {
+      "texto": "medíamos",
+      "inicio": 3.38,
+      "fin": 3.92
+    },
+    {
+      "texto": "la",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "distancia",
+      "inicio": 4.048,
+      "fin": 4.48
+    },
+    {
+      "texto": "hasta",
+      "inicio": 4.52,
+      "fin": 4.72
+    },
+    {
+      "texto": "el",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "tronco",
+      "inicio": 4.853,
+      "fin": 5.36
+    },
+    {
+      "texto": "y",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 5.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "de",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "elevación,",
+      "inicio": 6.112,
+      "fin": 7.2
+    },
+    {
+      "texto": "y",
+      "inicio": 7.24,
+      "fin": 7.28
+    },
+    {
+      "texto": "con",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "la",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "tangente",
+      "inicio": 7.584,
+      "fin": 8.16
+    },
+    {
+      "texto": "encontrábamos",
+      "inicio": 8.21,
+      "fin": 8.8
+    },
+    {
+      "texto": "la",
+      "inicio": 8.827,
+      "fin": 8.88
+    },
+    {
+      "texto": "altura.",
+      "inicio": 8.949,
+      "fin": 9.6
+    },
+    {
+      "texto": "Pero",
+      "inicio": 9.744,
+      "fin": 10.32
+    },
+    {
+      "texto": "con",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "un",
+      "inicio": 10.507,
+      "fin": 10.56
+    },
+    {
+      "texto": "avión",
+      "inicio": 10.64,
+      "fin": 10.96
+    },
+    {
+      "texto": "no",
+      "inicio": 11.093,
+      "fin": 11.36
+    },
+    {
+      "texto": "puedes",
+      "inicio": 11.417,
+      "fin": 11.76
+    },
+    {
+      "texto": "caminar",
+      "inicio": 11.8,
+      "fin": 12.24
+    },
+    {
+      "texto": "hasta",
+      "inicio": 12.293,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "punto",
+      "inicio": 12.693,
+      "fin": 12.96
+    },
+    {
+      "texto": "que",
+      "inicio": 12.98,
+      "fin": 13.04
+    },
+    {
+      "texto": "está",
+      "inicio": 13.088,
+      "fin": 13.28
+    },
+    {
+      "texto": "justo",
+      "inicio": 13.347,
+      "fin": 13.68
+    },
+    {
+      "texto": "debajo",
+      "inicio": 13.72,
+      "fin": 14.0
+    },
+    {
+      "texto": "de",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "él.",
+      "inicio": 14.16,
+      "fin": 14.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 14.827,
+      "fin": 15.2
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.248,
+      "fin": 15.44
+    },
+    {
+      "texto": "tienes",
+      "inicio": 15.486,
+      "fin": 15.76
+    },
+    {
+      "texto": "un",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 15.96,
+      "fin": 16.56
+    },
+    {
+      "texto": "tienes",
+      "inicio": 16.594,
+      "fin": 16.8
+    },
+    {
+      "texto": "una",
+      "inicio": 16.86,
+      "fin": 17.04
+    },
+    {
+      "texto": "línea",
+      "inicio": 17.093,
+      "fin": 17.36
+    },
+    {
+      "texto": "de",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "mirada,",
+      "inicio": 17.48,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "texto": "el",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "avión",
+      "inicio": 18.453,
+      "fin": 18.72
+    },
+    {
+      "texto": "podría",
+      "inicio": 18.777,
+      "fin": 19.12
+    },
+    {
+      "texto": "estar",
+      "inicio": 19.16,
+      "fin": 19.36
+    },
+    {
+      "texto": "en",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 19.56,
+      "fin": 19.92
+    },
+    {
+      "texto": "punto",
+      "inicio": 20.0,
+      "fin": 20.4
+    },
+    {
+      "texto": "de",
+      "inicio": 20.427,
+      "fin": 20.48
+    },
+    {
+      "texto": "esa",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "línea.",
+      "inicio": 20.707,
+      "fin": 21.36
+    },
+    {
+      "texto": "Podría",
+      "inicio": 21.52,
+      "fin": 22.08
+    },
+    {
+      "texto": "estar",
+      "inicio": 22.133,
+      "fin": 22.4
+    },
+    {
+      "texto": "cerca",
+      "inicio": 22.453,
+      "fin": 22.72
+    },
+    {
+      "texto": "y",
+      "inicio": 22.76,
+      "fin": 22.8
+    },
+    {
+      "texto": "bajo,",
+      "inicio": 22.88,
+      "fin": 23.44
+    },
+    {
+      "texto": "o",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "lejos",
+      "inicio": 23.6,
+      "fin": 24.0
+    },
+    {
+      "texto": "y",
+      "inicio": 24.08,
+      "fin": 24.16
+    },
+    {
+      "texto": "muy",
+      "inicio": 24.22,
+      "fin": 24.4
+    },
+    {
+      "texto": "alto.",
+      "inicio": 24.48,
+      "fin": 25.12
+    },
+    {
+      "texto": "Un",
+      "inicio": 25.307,
+      "fin": 25.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 25.744,
+      "fin": 26.0
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 26.04,
+      "fin": 26.4
+    },
+    {
+      "texto": "no",
+      "inicio": 26.507,
+      "fin": 26.72
+    },
+    {
+      "texto": "basta.",
+      "inicio": 26.76,
+      "fin": 27.28
+    },
+    {
+      "texto": "Necesitamos",
+      "inicio": 27.54,
+      "fin": 28.8
+    },
+    {
+      "texto": "otra",
+      "inicio": 28.864,
+      "fin": 29.12
+    },
+    {
+      "texto": "línea",
+      "inicio": 29.187,
+      "fin": 29.52
+    },
+    {
+      "texto": "que",
+      "inicio": 29.58,
+      "fin": 29.76
+    },
+    {
+      "texto": "se",
+      "inicio": 29.813,
+      "fin": 29.92
+    },
+    {
+      "texto": "cruce",
+      "inicio": 29.973,
+      "fin": 30.24
+    },
+    {
+      "texto": "con",
+      "inicio": 30.26,
+      "fin": 30.32
+    },
+    {
+      "texto": "la",
+      "inicio": 30.373,
+      "fin": 30.48
+    },
+    {
+      "texto": "primera.",
+      "inicio": 30.54,
+      "fin": 31.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.48,
+      "fin": 31.76
+    },
+    {
+      "texto": "el",
+      "inicio": 31.787,
+      "fin": 31.84
+    },
+    {
+      "texto": "punto",
+      "inicio": 31.92,
+      "fin": 32.32
+    },
+    {
+      "texto": "donde",
+      "inicio": 32.36,
+      "fin": 32.56
+    },
+    {
+      "texto": "las",
+      "inicio": 32.6,
+      "fin": 32.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 32.76,
+      "fin": 32.88
+    },
+    {
+      "texto": "líneas",
+      "inicio": 32.933,
+      "fin": 33.12
+    },
+    {
+      "texto": "se",
+      "inicio": 33.173,
+      "fin": 33.28
+    },
+    {
+      "texto": "cruzan",
+      "inicio": 33.344,
+      "fin": 33.68
+    },
+    {
+      "texto": "es",
+      "inicio": 33.813,
+      "fin": 34.08
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 34.147,
+      "fin": 34.88
+    },
+    {
+      "texto": "donde",
+      "inicio": 34.933,
+      "fin": 35.2
+    },
+    {
+      "texto": "está",
+      "inicio": 35.232,
+      "fin": 35.36
+    },
+    {
+      "texto": "el",
+      "inicio": 35.387,
+      "fin": 35.44
+    },
+    {
+      "texto": "avión.",
+      "inicio": 35.467,
+      "fin": 36.0
+    }
+  ]
+}

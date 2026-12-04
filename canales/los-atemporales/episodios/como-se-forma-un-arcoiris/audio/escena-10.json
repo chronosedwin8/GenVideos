@@ -1,0 +1,576 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el arco extra de Noruega",
+  "texto": "Archivo de diciembre de dos mil veinticinco: en Noruega fotografiaron un arcoíris con un arco extra. Así es. En diciembre de dos mil veinticinco, la Sociedad de Apreciación de las Nubes compartió la foto de un arcoíris en Noruega. Por dentro del arco principal había otro arco muy fino. Se llama arco supernumerario. Aparece cuando las gotas son muy pequeñitas y todas del mismo tamaño. ¡Hay que ser muy buen observador para verlo! Y otro dato increíble: desde un avión, o desde una montaña muy alta, el arcoíris se puede ver como un círculo completo. Desde el suelo solo vemos la mitad de arriba, porque la tierra tapa el resto.",
+  "texto_tts": "{tempo}Archivo de diciembre de dos mil veinticinco: en Noruega fotografiaron un arcoíris con un arco extra.{/tempo} Así es. En diciembre de dos mil veinticinco, la Sociedad de Apreciación de las Nubes compartió la foto de un arcoíris en Noruega. Por dentro del arco principal había otro arco muy fino. Se llama arco supernumerario. Aparece cuando las gotas son muy pequeñitas y todas del mismo tamaño. ¡Hay que ser muy buen observador para verlo! Y otro dato increíble: desde un avión, o desde una montaña muy alta, el arcoíris se puede ver como un círculo completo. Desde el suelo solo vemos la mitad de arriba, porque la tierra tapa el resto.",
+  "modelo": "eleven_v3",
+  "duracion": 48.907,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.453,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 0.624,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.227,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.34,
+      "fin": 1.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.58,
+      "fin": 1.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.813,
+      "fin": 3.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 3.253,
+      "fin": 3.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Noruega",
+      "inicio": 3.42,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "fotografiaron",
+      "inicio": 3.96,
+      "fin": 4.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 4.933,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 5.067,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 5.92,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 6.24,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "arco",
+      "inicio": 6.453,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "extra.",
+      "inicio": 6.8,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 7.547,
+      "fin": 7.787
+    },
+    {
+      "texto": "es.",
+      "inicio": 7.894,
+      "fin": 8.187
+    },
+    {
+      "texto": "En",
+      "inicio": 8.214,
+      "fin": 8.267
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 8.331,
+      "fin": 8.907
+    },
+    {
+      "texto": "de",
+      "inicio": 8.96,
+      "fin": 9.067
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.107,
+      "fin": 9.227
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.267,
+      "fin": 9.387
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 9.44,
+      "fin": 10.987
+    },
+    {
+      "texto": "la",
+      "inicio": 11.014,
+      "fin": 11.067
+    },
+    {
+      "texto": "Sociedad",
+      "inicio": 11.147,
+      "fin": 11.547
+    },
+    {
+      "texto": "de",
+      "inicio": 11.574,
+      "fin": 11.627
+    },
+    {
+      "texto": "Apreciación",
+      "inicio": 11.667,
+      "fin": 12.187
+    },
+    {
+      "texto": "de",
+      "inicio": 12.214,
+      "fin": 12.267
+    },
+    {
+      "texto": "las",
+      "inicio": 12.307,
+      "fin": 12.427
+    },
+    {
+      "texto": "Nubes",
+      "inicio": 12.467,
+      "fin": 12.907
+    },
+    {
+      "texto": "compartió",
+      "inicio": 12.977,
+      "fin": 13.547
+    },
+    {
+      "texto": "la",
+      "inicio": 13.6,
+      "fin": 13.707
+    },
+    {
+      "texto": "foto",
+      "inicio": 13.787,
+      "fin": 14.107
+    },
+    {
+      "texto": "de",
+      "inicio": 14.134,
+      "fin": 14.187
+    },
+    {
+      "texto": "un",
+      "inicio": 14.24,
+      "fin": 14.347
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 14.374,
+      "fin": 14.987
+    },
+    {
+      "texto": "en",
+      "inicio": 15.014,
+      "fin": 15.067
+    },
+    {
+      "texto": "Noruega.",
+      "inicio": 15.127,
+      "fin": 15.707
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.987,
+      "fin": 16.827
+    },
+    {
+      "texto": "dentro",
+      "inicio": 16.884,
+      "fin": 17.227
+    },
+    {
+      "texto": "del",
+      "inicio": 17.267,
+      "fin": 17.387
+    },
+    {
+      "texto": "arco",
+      "inicio": 17.44,
+      "fin": 17.707
+    },
+    {
+      "texto": "principal",
+      "inicio": 17.779,
+      "fin": 18.427
+    },
+    {
+      "texto": "había",
+      "inicio": 18.52,
+      "fin": 18.987
+    },
+    {
+      "texto": "otro",
+      "inicio": 19.051,
+      "fin": 19.307
+    },
+    {
+      "texto": "arco",
+      "inicio": 19.414,
+      "fin": 19.787
+    },
+    {
+      "texto": "muy",
+      "inicio": 19.847,
+      "fin": 20.027
+    },
+    {
+      "texto": "fino.",
+      "inicio": 20.107,
+      "fin": 20.587
+    },
+    {
+      "texto": "Se",
+      "inicio": 20.8,
+      "fin": 21.227
+    },
+    {
+      "texto": "llama",
+      "inicio": 21.28,
+      "fin": 21.547
+    },
+    {
+      "texto": "arco",
+      "inicio": 21.654,
+      "fin": 22.107
+    },
+    {
+      "texto": "supernumerario.",
+      "inicio": 22.176,
+      "fin": 23.307
+    },
+    {
+      "texto": "Aparece",
+      "inicio": 23.747,
+      "fin": 24.587
+    },
+    {
+      "texto": "cuando",
+      "inicio": 24.633,
+      "fin": 24.907
+    },
+    {
+      "texto": "las",
+      "inicio": 24.927,
+      "fin": 24.987
+    },
+    {
+      "texto": "gotas",
+      "inicio": 25.067,
+      "fin": 25.467
+    },
+    {
+      "texto": "son",
+      "inicio": 25.547,
+      "fin": 25.787
+    },
+    {
+      "texto": "muy",
+      "inicio": 25.827,
+      "fin": 25.947
+    },
+    {
+      "texto": "pequeñitas",
+      "inicio": 26.014,
+      "fin": 26.987
+    },
+    {
+      "texto": "y",
+      "inicio": 27.187,
+      "fin": 27.387
+    },
+    {
+      "texto": "todas",
+      "inicio": 27.454,
+      "fin": 27.787
+    },
+    {
+      "texto": "del",
+      "inicio": 27.827,
+      "fin": 27.947
+    },
+    {
+      "texto": "mismo",
+      "inicio": 28.0,
+      "fin": 28.267
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 28.347,
+      "fin": 28.907
+    },
+    {
+      "texto": "¡Hay",
+      "inicio": 29.267,
+      "fin": 29.787
+    },
+    {
+      "texto": "que",
+      "inicio": 29.807,
+      "fin": 29.867
+    },
+    {
+      "texto": "ser",
+      "inicio": 29.927,
+      "fin": 30.107
+    },
+    {
+      "texto": "muy",
+      "inicio": 30.207,
+      "fin": 30.507
+    },
+    {
+      "texto": "buen",
+      "inicio": 30.571,
+      "fin": 30.827
+    },
+    {
+      "texto": "observador",
+      "inicio": 30.884,
+      "fin": 31.387
+    },
+    {
+      "texto": "para",
+      "inicio": 31.451,
+      "fin": 31.707
+    },
+    {
+      "texto": "verlo!",
+      "inicio": 31.767,
+      "fin": 32.187
+    },
+    {
+      "texto": "Y",
+      "inicio": 32.627,
+      "fin": 33.067
+    },
+    {
+      "texto": "otro",
+      "inicio": 33.131,
+      "fin": 33.387
+    },
+    {
+      "texto": "dato",
+      "inicio": 33.435,
+      "fin": 33.627
+    },
+    {
+      "texto": "increíble:",
+      "inicio": 33.68,
+      "fin": 34.747
+    },
+    {
+      "texto": "desde",
+      "inicio": 34.787,
+      "fin": 34.987
+    },
+    {
+      "texto": "un",
+      "inicio": 35.04,
+      "fin": 35.147
+    },
+    {
+      "texto": "avión,",
+      "inicio": 35.2,
+      "fin": 35.787
+    },
+    {
+      "texto": "o",
+      "inicio": 36.067,
+      "fin": 36.347
+    },
+    {
+      "texto": "desde",
+      "inicio": 36.387,
+      "fin": 36.587
+    },
+    {
+      "texto": "una",
+      "inicio": 36.627,
+      "fin": 36.747
+    },
+    {
+      "texto": "montaña",
+      "inicio": 36.827,
+      "fin": 37.387
+    },
+    {
+      "texto": "muy",
+      "inicio": 37.447,
+      "fin": 37.627
+    },
+    {
+      "texto": "alta,",
+      "inicio": 37.723,
+      "fin": 38.747
+    },
+    {
+      "texto": "el",
+      "inicio": 38.8,
+      "fin": 38.907
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 38.96,
+      "fin": 39.467
+    },
+    {
+      "texto": "se",
+      "inicio": 39.52,
+      "fin": 39.627
+    },
+    {
+      "texto": "puede",
+      "inicio": 39.68,
+      "fin": 39.947
+    },
+    {
+      "texto": "ver",
+      "inicio": 40.047,
+      "fin": 40.347
+    },
+    {
+      "texto": "como",
+      "inicio": 40.427,
+      "fin": 40.747
+    },
+    {
+      "texto": "un",
+      "inicio": 40.8,
+      "fin": 40.907
+    },
+    {
+      "texto": "círculo",
+      "inicio": 40.96,
+      "fin": 41.387
+    },
+    {
+      "texto": "completo.",
+      "inicio": 41.458,
+      "fin": 42.107
+    },
+    {
+      "texto": "Desde",
+      "inicio": 42.28,
+      "fin": 43.147
+    },
+    {
+      "texto": "el",
+      "inicio": 43.174,
+      "fin": 43.227
+    },
+    {
+      "texto": "suelo",
+      "inicio": 43.307,
+      "fin": 43.947
+    },
+    {
+      "texto": "solo",
+      "inicio": 44.059,
+      "fin": 44.507
+    },
+    {
+      "texto": "vemos",
+      "inicio": 44.547,
+      "fin": 44.987
+    },
+    {
+      "texto": "la",
+      "inicio": 45.067,
+      "fin": 45.227
+    },
+    {
+      "texto": "mitad",
+      "inicio": 45.267,
+      "fin": 45.547
+    },
+    {
+      "texto": "de",
+      "inicio": 45.574,
+      "fin": 45.627
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 45.68,
+      "fin": 46.747
+    },
+    {
+      "texto": "porque",
+      "inicio": 46.793,
+      "fin": 47.067
+    },
+    {
+      "texto": "la",
+      "inicio": 47.094,
+      "fin": 47.147
+    },
+    {
+      "texto": "tierra",
+      "inicio": 47.227,
+      "fin": 47.707
+    },
+    {
+      "texto": "tapa",
+      "inicio": 47.807,
+      "fin": 48.187
+    },
+    {
+      "texto": "el",
+      "inicio": 48.214,
+      "fin": 48.267
+    },
+    {
+      "texto": "resto.",
+      "inicio": 48.36,
+      "fin": 48.907
+    }
+  ]
+}

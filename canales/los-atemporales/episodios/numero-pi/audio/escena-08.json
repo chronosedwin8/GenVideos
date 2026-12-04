@@ -1,0 +1,575 @@
+{
+  "num": "08",
+  "titulo": "Experimento: mide pi con una cuerda",
+  "texto": "Te toca medir pi a ti. Busca tres objetos redondos: una tapa, un plato y un balde, por ejemplo. Rodea cada uno con una cuerda, o con una tira de papel, y marca dónde se junta. Estira la cuerda y mídela con una regla: esa es la circunferencia. Luego mide el diámetro, pasando por el centro. Divide la circunferencia entre el diámetro. Con una tapa de ocho coma cinco centímetros, la cuerda debería medir unos veintiséis coma siete. Divide, y te dará más o menos tres coma catorce. Haz una tabla con tus tres objetos, y saca el promedio. Si trabajas con cuidado, tendrás pi con dos decimales, medido con tus propias manos.",
+  "texto_tts": "Te toca medir pi a ti. Busca tres objetos redondos: una tapa, un plato y un balde, por ejemplo. Rodea cada uno con una cuerda, o con una tira de papel, y marca dónde se junta. Estira la cuerda y mídela con una regla: esa es la circunferencia. Luego mide el diámetro, pasando por el centro. Divide la circunferencia entre el diámetro. Con una tapa de ocho coma cinco centímetros, la cuerda debería medir unos veintiséis coma siete. Divide, y te dará más o menos tres coma catorce. Haz una tabla con tus tres objetos, y saca el promedio. Si trabajas con cuidado, tendrás pi con dos decimales, medido con tus propias manos.",
+  "modelo": "eleven_v3",
+  "duracion": 46.4,
+  "palabras": [
+    {
+      "texto": "Te",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "toca",
+      "inicio": 0.133,
+      "fin": 0.32
+    },
+    {
+      "texto": "medir",
+      "inicio": 0.38,
+      "fin": 0.72
+    },
+    {
+      "texto": "pi",
+      "inicio": 0.827,
+      "fin": 1.04
+    },
+    {
+      "texto": "a",
+      "inicio": 1.12,
+      "fin": 1.2
+    },
+    {
+      "texto": "ti.",
+      "inicio": 1.307,
+      "fin": 1.68
+    },
+    {
+      "texto": "Busca",
+      "inicio": 1.9,
+      "fin": 2.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.768,
+      "fin": 2.96
+    },
+    {
+      "texto": "objetos",
+      "inicio": 3.03,
+      "fin": 3.52
+    },
+    {
+      "texto": "redondos:",
+      "inicio": 3.58,
+      "fin": 4.32
+    },
+    {
+      "texto": "una",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "tapa,",
+      "inicio": 4.58,
+      "fin": 5.12
+    },
+    {
+      "texto": "un",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "plato",
+      "inicio": 5.28,
+      "fin": 5.76
+    },
+    {
+      "texto": "y",
+      "inicio": 5.84,
+      "fin": 5.92
+    },
+    {
+      "texto": "un",
+      "inicio": 5.973,
+      "fin": 6.08
+    },
+    {
+      "texto": "balde,",
+      "inicio": 6.14,
+      "fin": 6.48
+    },
+    {
+      "texto": "por",
+      "inicio": 6.5,
+      "fin": 6.56
+    },
+    {
+      "texto": "ejemplo.",
+      "inicio": 6.62,
+      "fin": 7.12
+    },
+    {
+      "texto": "Rodea",
+      "inicio": 7.56,
+      "fin": 8.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 8.384,
+      "fin": 8.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 8.7,
+      "fin": 8.88
+    },
+    {
+      "texto": "con",
+      "inicio": 8.92,
+      "fin": 9.04
+    },
+    {
+      "texto": "una",
+      "inicio": 9.1,
+      "fin": 9.28
+    },
+    {
+      "texto": "cuerda,",
+      "inicio": 9.328,
+      "fin": 9.92
+    },
+    {
+      "texto": "o",
+      "inicio": 9.96,
+      "fin": 10.0
+    },
+    {
+      "texto": "con",
+      "inicio": 10.04,
+      "fin": 10.16
+    },
+    {
+      "texto": "una",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "tira",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "de",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "papel,",
+      "inicio": 10.707,
+      "fin": 11.28
+    },
+    {
+      "texto": "y",
+      "inicio": 11.32,
+      "fin": 11.36
+    },
+    {
+      "texto": "marca",
+      "inicio": 11.427,
+      "fin": 11.76
+    },
+    {
+      "texto": "dónde",
+      "inicio": 11.813,
+      "fin": 12.08
+    },
+    {
+      "texto": "se",
+      "inicio": 12.133,
+      "fin": 12.24
+    },
+    {
+      "texto": "junta.",
+      "inicio": 12.3,
+      "fin": 12.88
+    },
+    {
+      "texto": "Estira",
+      "inicio": 13.1,
+      "fin": 13.92
+    },
+    {
+      "texto": "la",
+      "inicio": 13.947,
+      "fin": 14.0
+    },
+    {
+      "texto": "cuerda",
+      "inicio": 14.048,
+      "fin": 14.48
+    },
+    {
+      "texto": "y",
+      "inicio": 14.56,
+      "fin": 14.64
+    },
+    {
+      "texto": "mídela",
+      "inicio": 14.693,
+      "fin": 15.04
+    },
+    {
+      "texto": "con",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "una",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "regla:",
+      "inicio": 15.42,
+      "fin": 16.24
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.3,
+      "fin": 16.48
+    },
+    {
+      "texto": "es",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "la",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "circunferencia.",
+      "inicio": 16.704,
+      "fin": 17.68
+    },
+    {
+      "texto": "Luego",
+      "inicio": 18.12,
+      "fin": 18.8
+    },
+    {
+      "texto": "mide",
+      "inicio": 18.84,
+      "fin": 19.04
+    },
+    {
+      "texto": "el",
+      "inicio": 19.067,
+      "fin": 19.12
+    },
+    {
+      "texto": "diámetro,",
+      "inicio": 19.173,
+      "fin": 19.76
+    },
+    {
+      "texto": "pasando",
+      "inicio": 19.82,
+      "fin": 20.24
+    },
+    {
+      "texto": "por",
+      "inicio": 20.28,
+      "fin": 20.4
+    },
+    {
+      "texto": "el",
+      "inicio": 20.427,
+      "fin": 20.48
+    },
+    {
+      "texto": "centro.",
+      "inicio": 20.571,
+      "fin": 21.2
+    },
+    {
+      "texto": "Divide",
+      "inicio": 21.383,
+      "fin": 22.48
+    },
+    {
+      "texto": "la",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "circunferencia",
+      "inicio": 22.624,
+      "fin": 23.52
+    },
+    {
+      "texto": "entre",
+      "inicio": 23.587,
+      "fin": 23.92
+    },
+    {
+      "texto": "el",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "diámetro.",
+      "inicio": 24.133,
+      "fin": 24.64
+    },
+    {
+      "texto": "Con",
+      "inicio": 24.78,
+      "fin": 25.2
+    },
+    {
+      "texto": "una",
+      "inicio": 25.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "tapa",
+      "inicio": 25.44,
+      "fin": 25.76
+    },
+    {
+      "texto": "de",
+      "inicio": 25.84,
+      "fin": 26.0
+    },
+    {
+      "texto": "ocho",
+      "inicio": 26.08,
+      "fin": 26.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 26.32,
+      "fin": 26.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 26.68,
+      "fin": 26.88
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 26.944,
+      "fin": 28.32
+    },
+    {
+      "texto": "la",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "cuerda",
+      "inicio": 28.464,
+      "fin": 28.88
+    },
+    {
+      "texto": "debería",
+      "inicio": 28.92,
+      "fin": 29.28
+    },
+    {
+      "texto": "medir",
+      "inicio": 29.34,
+      "fin": 29.6
+    },
+    {
+      "texto": "unos",
+      "inicio": 29.68,
+      "fin": 30.0
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 30.027,
+      "fin": 30.64
+    },
+    {
+      "texto": "coma",
+      "inicio": 30.72,
+      "fin": 31.04
+    },
+    {
+      "texto": "siete.",
+      "inicio": 31.12,
+      "fin": 31.52
+    },
+    {
+      "texto": "Divide,",
+      "inicio": 31.726,
+      "fin": 33.04
+    },
+    {
+      "texto": "y",
+      "inicio": 33.16,
+      "fin": 33.28
+    },
+    {
+      "texto": "te",
+      "inicio": 33.333,
+      "fin": 33.44
+    },
+    {
+      "texto": "dará",
+      "inicio": 33.5,
+      "fin": 33.76
+    },
+    {
+      "texto": "más",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "o",
+      "inicio": 34.12,
+      "fin": 34.16
+    },
+    {
+      "texto": "menos",
+      "inicio": 34.227,
+      "fin": 34.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 34.64,
+      "fin": 34.96
+    },
+    {
+      "texto": "coma",
+      "inicio": 35.024,
+      "fin": 35.28
+    },
+    {
+      "texto": "catorce.",
+      "inicio": 35.36,
+      "fin": 36.0
+    },
+    {
+      "texto": "Haz",
+      "inicio": 36.3,
+      "fin": 37.2
+    },
+    {
+      "texto": "una",
+      "inicio": 37.24,
+      "fin": 37.36
+    },
+    {
+      "texto": "tabla",
+      "inicio": 37.427,
+      "fin": 37.76
+    },
+    {
+      "texto": "con",
+      "inicio": 37.8,
+      "fin": 37.92
+    },
+    {
+      "texto": "tus",
+      "inicio": 37.96,
+      "fin": 38.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 38.128,
+      "fin": 38.32
+    },
+    {
+      "texto": "objetos,",
+      "inicio": 38.41,
+      "fin": 39.12
+    },
+    {
+      "texto": "y",
+      "inicio": 39.16,
+      "fin": 39.2
+    },
+    {
+      "texto": "saca",
+      "inicio": 39.28,
+      "fin": 39.56
+    },
+    {
+      "texto": "el",
+      "inicio": 39.573,
+      "fin": 39.6
+    },
+    {
+      "texto": "promedio.",
+      "inicio": 39.664,
+      "fin": 40.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 40.56,
+      "fin": 41.04
+    },
+    {
+      "texto": "trabajas",
+      "inicio": 41.086,
+      "fin": 41.52
+    },
+    {
+      "texto": "con",
+      "inicio": 41.56,
+      "fin": 41.68
+    },
+    {
+      "texto": "cuidado,",
+      "inicio": 41.744,
+      "fin": 42.4
+    },
+    {
+      "texto": "tendrás",
+      "inicio": 42.44,
+      "fin": 42.8
+    },
+    {
+      "texto": "pi",
+      "inicio": 42.907,
+      "fin": 43.12
+    },
+    {
+      "texto": "con",
+      "inicio": 43.18,
+      "fin": 43.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.42,
+      "fin": 43.6
+    },
+    {
+      "texto": "decimales,",
+      "inicio": 43.64,
+      "fin": 44.4
+    },
+    {
+      "texto": "medido",
+      "inicio": 44.48,
+      "fin": 44.96
+    },
+    {
+      "texto": "con",
+      "inicio": 45.0,
+      "fin": 45.12
+    },
+    {
+      "texto": "tus",
+      "inicio": 45.18,
+      "fin": 45.36
+    },
+    {
+      "texto": "propias",
+      "inicio": 45.408,
+      "fin": 45.76
+    },
+    {
+      "texto": "manos.",
+      "inicio": 45.84,
+      "fin": 46.4
+    }
+  ]
+}

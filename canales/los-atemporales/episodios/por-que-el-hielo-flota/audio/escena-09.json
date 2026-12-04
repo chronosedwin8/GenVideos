@@ -1,0 +1,535 @@
+{
+  "num": "09",
+  "titulo": "Experimento 2: ¿cuánto queda escondido?",
+  "texto": "Ahora pon un cubo de hielo grande en un vaso transparente con agua. Agáchate y míralo de lado, justo a la altura del agua. ¿Qué ves? La mayor parte del cubo está debajo del agua, y solo asoma una puntita. ¡Es un iceberg en miniatura! Ahora prepara otro vaso con agua y mucha sal, y revuelve bien. Pon otro cubo de hielo. ¿Notas la diferencia? Flota un poquito más alto. ¿Por qué? Porque el agua salada es más densa que el agua dulce. Por eso los icebergs en el mar, que es salado, flotan como lo hacen. Anota tus observaciones en tu libreta de descubrimientos.",
+  "texto_tts": "Ahora pon un cubo de hielo grande en un vaso transparente con agua. Agáchate y míralo de lado, justo a la altura del agua. ¿Qué ves? La mayor parte del cubo está debajo del agua, y solo asoma una puntita. ¡Es un iceberg en miniatura! Ahora prepara otro vaso con agua y mucha sal, y revuelve bien. Pon otro cubo de hielo. ¿Notas la diferencia? Flota un poquito más alto. ¿Por qué? Porque el agua salada es más densa que el agua dulce. Por eso los icebergs en el mar, que es salado, flotan como lo hacen. Anota tus observaciones en tu libreta de descubrimientos.",
+  "modelo": "eleven_v3",
+  "duracion": 44.56,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "pon",
+      "inicio": 0.42,
+      "fin": 0.72
+    },
+    {
+      "texto": "un",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "cubo",
+      "inicio": 0.94,
+      "fin": 1.2
+    },
+    {
+      "texto": "de",
+      "inicio": 1.227,
+      "fin": 1.28
+    },
+    {
+      "texto": "hielo",
+      "inicio": 1.32,
+      "fin": 1.6
+    },
+    {
+      "texto": "grande",
+      "inicio": 1.669,
+      "fin": 2.08
+    },
+    {
+      "texto": "en",
+      "inicio": 2.187,
+      "fin": 2.4
+    },
+    {
+      "texto": "un",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "vaso",
+      "inicio": 2.56,
+      "fin": 2.8
+    },
+    {
+      "texto": "transparente",
+      "inicio": 2.853,
+      "fin": 3.56
+    },
+    {
+      "texto": "con",
+      "inicio": 3.59,
+      "fin": 3.68
+    },
+    {
+      "texto": "agua.",
+      "inicio": 3.744,
+      "fin": 4.08
+    },
+    {
+      "texto": "Agáchate",
+      "inicio": 4.453,
+      "fin": 5.68
+    },
+    {
+      "texto": "y",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "míralo",
+      "inicio": 5.973,
+      "fin": 6.32
+    },
+    {
+      "texto": "de",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "lado,",
+      "inicio": 6.544,
+      "fin": 7.2
+    },
+    {
+      "texto": "justo",
+      "inicio": 7.253,
+      "fin": 7.52
+    },
+    {
+      "texto": "a",
+      "inicio": 7.56,
+      "fin": 7.6
+    },
+    {
+      "texto": "la",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "altura",
+      "inicio": 7.726,
+      "fin": 8.0
+    },
+    {
+      "texto": "del",
+      "inicio": 8.06,
+      "fin": 8.24
+    },
+    {
+      "texto": "agua.",
+      "inicio": 8.288,
+      "fin": 8.56
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 8.88,
+      "fin": 9.28
+    },
+    {
+      "texto": "ves?",
+      "inicio": 9.36,
+      "fin": 9.76
+    },
+    {
+      "texto": "La",
+      "inicio": 10.08,
+      "fin": 10.72
+    },
+    {
+      "texto": "mayor",
+      "inicio": 10.773,
+      "fin": 11.04
+    },
+    {
+      "texto": "parte",
+      "inicio": 11.107,
+      "fin": 11.44
+    },
+    {
+      "texto": "del",
+      "inicio": 11.48,
+      "fin": 11.6
+    },
+    {
+      "texto": "cubo",
+      "inicio": 11.68,
+      "fin": 12.0
+    },
+    {
+      "texto": "está",
+      "inicio": 12.096,
+      "fin": 12.48
+    },
+    {
+      "texto": "debajo",
+      "inicio": 12.56,
+      "fin": 12.96
+    },
+    {
+      "texto": "del",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "agua,",
+      "inicio": 13.248,
+      "fin": 13.68
+    },
+    {
+      "texto": "y",
+      "inicio": 13.72,
+      "fin": 13.76
+    },
+    {
+      "texto": "solo",
+      "inicio": 13.824,
+      "fin": 14.08
+    },
+    {
+      "texto": "asoma",
+      "inicio": 14.133,
+      "fin": 14.4
+    },
+    {
+      "texto": "una",
+      "inicio": 14.44,
+      "fin": 14.56
+    },
+    {
+      "texto": "puntita.",
+      "inicio": 14.624,
+      "fin": 15.28
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 15.56,
+      "fin": 16.0
+    },
+    {
+      "texto": "un",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "iceberg",
+      "inicio": 16.22,
+      "fin": 16.64
+    },
+    {
+      "texto": "en",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "miniatura!",
+      "inicio": 16.848,
+      "fin": 17.44
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 17.84,
+      "fin": 18.88
+    },
+    {
+      "texto": "prepara",
+      "inicio": 18.96,
+      "fin": 19.52
+    },
+    {
+      "texto": "otro",
+      "inicio": 19.6,
+      "fin": 19.92
+    },
+    {
+      "texto": "vaso",
+      "inicio": 19.96,
+      "fin": 20.16
+    },
+    {
+      "texto": "con",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "agua",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "y",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "mucha",
+      "inicio": 21.024,
+      "fin": 21.36
+    },
+    {
+      "texto": "sal,",
+      "inicio": 21.44,
+      "fin": 22.16
+    },
+    {
+      "texto": "y",
+      "inicio": 22.24,
+      "fin": 22.32
+    },
+    {
+      "texto": "revuelve",
+      "inicio": 22.38,
+      "fin": 22.88
+    },
+    {
+      "texto": "bien.",
+      "inicio": 22.944,
+      "fin": 23.28
+    },
+    {
+      "texto": "Pon",
+      "inicio": 23.56,
+      "fin": 24.4
+    },
+    {
+      "texto": "otro",
+      "inicio": 24.448,
+      "fin": 24.64
+    },
+    {
+      "texto": "cubo",
+      "inicio": 24.72,
+      "fin": 25.04
+    },
+    {
+      "texto": "de",
+      "inicio": 25.067,
+      "fin": 25.12
+    },
+    {
+      "texto": "hielo.",
+      "inicio": 25.16,
+      "fin": 25.6
+    },
+    {
+      "texto": "¿Notas",
+      "inicio": 26.04,
+      "fin": 26.72
+    },
+    {
+      "texto": "la",
+      "inicio": 26.747,
+      "fin": 26.8
+    },
+    {
+      "texto": "diferencia?",
+      "inicio": 26.858,
+      "fin": 27.6
+    },
+    {
+      "texto": "Flota",
+      "inicio": 27.92,
+      "fin": 28.8
+    },
+    {
+      "texto": "un",
+      "inicio": 28.853,
+      "fin": 28.96
+    },
+    {
+      "texto": "poquito",
+      "inicio": 28.987,
+      "fin": 29.36
+    },
+    {
+      "texto": "más",
+      "inicio": 29.4,
+      "fin": 29.52
+    },
+    {
+      "texto": "alto.",
+      "inicio": 29.6,
+      "fin": 30.08
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 30.4,
+      "fin": 30.8
+    },
+    {
+      "texto": "qué?",
+      "inicio": 30.9,
+      "fin": 31.28
+    },
+    {
+      "texto": "Porque",
+      "inicio": 31.52,
+      "fin": 32.32
+    },
+    {
+      "texto": "el",
+      "inicio": 32.347,
+      "fin": 32.4
+    },
+    {
+      "texto": "agua",
+      "inicio": 32.448,
+      "fin": 32.64
+    },
+    {
+      "texto": "salada",
+      "inicio": 32.7,
+      "fin": 33.12
+    },
+    {
+      "texto": "es",
+      "inicio": 33.227,
+      "fin": 33.44
+    },
+    {
+      "texto": "más",
+      "inicio": 33.52,
+      "fin": 33.76
+    },
+    {
+      "texto": "densa",
+      "inicio": 33.84,
+      "fin": 34.24
+    },
+    {
+      "texto": "que",
+      "inicio": 34.26,
+      "fin": 34.32
+    },
+    {
+      "texto": "el",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "agua",
+      "inicio": 34.448,
+      "fin": 34.64
+    },
+    {
+      "texto": "dulce.",
+      "inicio": 34.68,
+      "fin": 35.12
+    },
+    {
+      "texto": "Por",
+      "inicio": 35.3,
+      "fin": 35.84
+    },
+    {
+      "texto": "eso",
+      "inicio": 35.9,
+      "fin": 36.08
+    },
+    {
+      "texto": "los",
+      "inicio": 36.12,
+      "fin": 36.24
+    },
+    {
+      "texto": "icebergs",
+      "inicio": 36.34,
+      "fin": 36.88
+    },
+    {
+      "texto": "en",
+      "inicio": 36.96,
+      "fin": 37.12
+    },
+    {
+      "texto": "el",
+      "inicio": 37.147,
+      "fin": 37.2
+    },
+    {
+      "texto": "mar,",
+      "inicio": 37.28,
+      "fin": 37.68
+    },
+    {
+      "texto": "que",
+      "inicio": 37.72,
+      "fin": 37.84
+    },
+    {
+      "texto": "es",
+      "inicio": 37.867,
+      "fin": 37.92
+    },
+    {
+      "texto": "salado,",
+      "inicio": 37.98,
+      "fin": 38.72
+    },
+    {
+      "texto": "flotan",
+      "inicio": 38.8,
+      "fin": 39.2
+    },
+    {
+      "texto": "como",
+      "inicio": 39.248,
+      "fin": 39.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.493,
+      "fin": 39.6
+    },
+    {
+      "texto": "hacen.",
+      "inicio": 39.653,
+      "fin": 40.0
+    },
+    {
+      "texto": "Anota",
+      "inicio": 40.347,
+      "fin": 41.2
+    },
+    {
+      "texto": "tus",
+      "inicio": 41.24,
+      "fin": 41.36
+    },
+    {
+      "texto": "observaciones",
+      "inicio": 41.417,
+      "fin": 42.24
+    },
+    {
+      "texto": "en",
+      "inicio": 42.347,
+      "fin": 42.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 42.613,
+      "fin": 42.72
+    },
+    {
+      "texto": "libreta",
+      "inicio": 42.76,
+      "fin": 43.2
+    },
+    {
+      "texto": "de",
+      "inicio": 43.227,
+      "fin": 43.28
+    },
+    {
+      "texto": "descubrimientos.",
+      "inicio": 43.344,
+      "fin": 44.56
+    }
+  ]
+}

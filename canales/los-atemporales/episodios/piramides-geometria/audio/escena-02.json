@@ -1,0 +1,405 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de octavo a décimo. Hoy vamos a estudiar la Gran Pirámide como si fuéramos sus arquitectos: sus caras, sus aristas, su inclinación y su volumen. Y veremos cómo los egipcios medían ángulos sin transportador. Yo estuve allá. Bueno, mi base de datos estuvo allá. Y al final, un reto con caras, aristas y vértices.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de octavo a décimo. Hoy vamos a estudiar la Gran Pirámide como si fuéramos sus arquitectos: sus caras, sus aristas, su inclinación y su volumen. Y veremos cómo los egipcios medían ángulos sin transportador. {tempo}Yo estuve allá. Bueno, mi base de datos estuvo allá.{/tempo} Y al final, un reto con caras, aristas y vértices.",
+  "modelo": "eleven_v3",
+  "duracion": 33.717,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.189,
+      "fin": 0.28
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.293,
+      "fin": 1.04
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.136,
+      "fin": 1.92
+    },
+    {
+      "texto": "al",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.067,
+      "fin": 2.4
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.467,
+      "fin": 2.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "que",
+      "inicio": 2.9,
+      "fin": 2.96
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.017,
+      "fin": 3.6
+    },
+    {
+      "texto": "no",
+      "inicio": 3.733,
+      "fin": 4.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.064,
+      "fin": 4.32
+    },
+    {
+      "texto": "de",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.48,
+      "fin": 4.88
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.06,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.067,
+      "fin": 6.8
+    },
+    {
+      "texto": "y",
+      "inicio": 6.84,
+      "fin": 6.88
+    },
+    {
+      "texto": "este",
+      "inicio": 6.944,
+      "fin": 7.2
+    },
+    {
+      "texto": "video",
+      "inicio": 7.253,
+      "fin": 7.52
+    },
+    {
+      "texto": "es",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "para",
+      "inicio": 7.632,
+      "fin": 7.76
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 7.807,
+      "fin": 8.32
+    },
+    {
+      "texto": "de",
+      "inicio": 8.347,
+      "fin": 8.4
+    },
+    {
+      "texto": "octavo",
+      "inicio": 8.46,
+      "fin": 8.96
+    },
+    {
+      "texto": "a",
+      "inicio": 9.12,
+      "fin": 9.28
+    },
+    {
+      "texto": "décimo.",
+      "inicio": 9.36,
+      "fin": 10.32
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 10.44,
+      "fin": 10.8
+    },
+    {
+      "texto": "vamos",
+      "inicio": 10.853,
+      "fin": 11.12
+    },
+    {
+      "texto": "a",
+      "inicio": 11.16,
+      "fin": 11.2
+    },
+    {
+      "texto": "estudiar",
+      "inicio": 11.24,
+      "fin": 11.6
+    },
+    {
+      "texto": "la",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "Gran",
+      "inicio": 11.808,
+      "fin": 12.0
+    },
+    {
+      "texto": "Pirámide",
+      "inicio": 12.06,
+      "fin": 12.64
+    },
+    {
+      "texto": "como",
+      "inicio": 12.72,
+      "fin": 13.04
+    },
+    {
+      "texto": "si",
+      "inicio": 13.093,
+      "fin": 13.2
+    },
+    {
+      "texto": "fuéramos",
+      "inicio": 13.253,
+      "fin": 13.6
+    },
+    {
+      "texto": "sus",
+      "inicio": 13.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "arquitectos:",
+      "inicio": 13.813,
+      "fin": 15.12
+    },
+    {
+      "texto": "sus",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "caras,",
+      "inicio": 15.36,
+      "fin": 16.08
+    },
+    {
+      "texto": "sus",
+      "inicio": 16.12,
+      "fin": 16.24
+    },
+    {
+      "texto": "aristas,",
+      "inicio": 16.293,
+      "fin": 17.12
+    },
+    {
+      "texto": "su",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "inclinación",
+      "inicio": 17.248,
+      "fin": 18.16
+    },
+    {
+      "texto": "y",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "su",
+      "inicio": 18.453,
+      "fin": 18.56
+    },
+    {
+      "texto": "volumen.",
+      "inicio": 18.627,
+      "fin": 19.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.48,
+      "fin": 19.84
+    },
+    {
+      "texto": "veremos",
+      "inicio": 19.9,
+      "fin": 20.32
+    },
+    {
+      "texto": "cómo",
+      "inicio": 20.384,
+      "fin": 20.64
+    },
+    {
+      "texto": "los",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "egipcios",
+      "inicio": 20.853,
+      "fin": 21.36
+    },
+    {
+      "texto": "medían",
+      "inicio": 21.42,
+      "fin": 21.76
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 21.8,
+      "fin": 22.48
+    },
+    {
+      "texto": "sin",
+      "inicio": 22.58,
+      "fin": 22.88
+    },
+    {
+      "texto": "transportador.",
+      "inicio": 22.928,
+      "fin": 23.76
+    },
+    {
+      "texto": "Yo",
+      "inicio": 24.01,
+      "fin": 24.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "estuve",
+      "inicio": 24.23,
+      "fin": 24.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "allá.",
+      "inicio": 24.61,
+      "fin": 25.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Bueno,",
+      "inicio": 25.162,
+      "fin": 25.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mi",
+      "inicio": 25.983,
+      "fin": 26.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "base",
+      "inicio": 26.474,
+      "fin": 26.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 26.783,
+      "fin": 26.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "datos",
+      "inicio": 27.01,
+      "fin": 27.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 27.71,
+      "fin": 28.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "allá.",
+      "inicio": 28.21,
+      "fin": 28.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.837,
+      "fin": 28.917
+    },
+    {
+      "texto": "al",
+      "inicio": 28.944,
+      "fin": 28.997
+    },
+    {
+      "texto": "final,",
+      "inicio": 29.064,
+      "fin": 29.637
+    },
+    {
+      "texto": "un",
+      "inicio": 29.69,
+      "fin": 29.797
+    },
+    {
+      "texto": "reto",
+      "inicio": 29.877,
+      "fin": 30.197
+    },
+    {
+      "texto": "con",
+      "inicio": 30.277,
+      "fin": 30.517
+    },
+    {
+      "texto": "caras,",
+      "inicio": 30.617,
+      "fin": 31.637
+    },
+    {
+      "texto": "aristas",
+      "inicio": 31.717,
+      "fin": 32.437
+    },
+    {
+      "texto": "y",
+      "inicio": 32.557,
+      "fin": 32.677
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 32.757,
+      "fin": 33.717
+    }
+  ]
+}

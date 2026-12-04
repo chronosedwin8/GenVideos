@@ -1,0 +1,385 @@
+{
+  "num": "08",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo vio el cinco en cero coma cinco, y escribió un quinto. Es uno de los errores más comunes. Pero un quinto es cero coma dos, mucho menos que la mitad. Cero coma cinco son cinco décimos, o sea, la mitad. En clase les pido que siempre lean el decimal en voz alta con su apellido: cinco décimos, veinticinco centésimos. El apellido del decimal les dice el denominador. Cuando lo leen así, el error desaparece.",
+  "texto_tts": "Mateo vio el cinco en cero coma cinco, y escribió un quinto. Es uno de los errores más comunes. Pero un quinto es cero coma dos, mucho menos que la mitad. Cero coma cinco son cinco décimos, o sea, la mitad.  En clase les pido que siempre lean el decimal en voz alta con su apellido: cinco décimos, veinticinco centésimos. El apellido del decimal les dice el denominador. Cuando lo leen así, el error desaparece.",
+  "modelo": "eleven_v3",
+  "duracion": 33.84,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "vio",
+      "inicio": 0.36,
+      "fin": 0.48
+    },
+    {
+      "texto": "el",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 0.72,
+      "fin": 1.12
+    },
+    {
+      "texto": "en",
+      "inicio": 1.253,
+      "fin": 1.52
+    },
+    {
+      "texto": "cero",
+      "inicio": 1.56,
+      "fin": 1.76
+    },
+    {
+      "texto": "coma",
+      "inicio": 1.824,
+      "fin": 2.08
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 2.147,
+      "fin": 2.72
+    },
+    {
+      "texto": "y",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "texto": "escribió",
+      "inicio": 3.08,
+      "fin": 3.44
+    },
+    {
+      "texto": "un",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "quinto.",
+      "inicio": 3.573,
+      "fin": 4.52
+    },
+    {
+      "texto": "Es",
+      "inicio": 4.667,
+      "fin": 4.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "de",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "los",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "errores",
+      "inicio": 5.41,
+      "fin": 5.76
+    },
+    {
+      "texto": "más",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "comunes.",
+      "inicio": 6.0,
+      "fin": 6.64
+    },
+    {
+      "texto": "Pero",
+      "inicio": 6.784,
+      "fin": 7.36
+    },
+    {
+      "texto": "un",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "quinto",
+      "inicio": 7.573,
+      "fin": 8.08
+    },
+    {
+      "texto": "es",
+      "inicio": 8.213,
+      "fin": 8.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 8.52,
+      "fin": 8.72
+    },
+    {
+      "texto": "coma",
+      "inicio": 8.784,
+      "fin": 9.04
+    },
+    {
+      "texto": "dos,",
+      "inicio": 9.12,
+      "fin": 9.84
+    },
+    {
+      "texto": "mucho",
+      "inicio": 9.893,
+      "fin": 10.16
+    },
+    {
+      "texto": "menos",
+      "inicio": 10.213,
+      "fin": 10.48
+    },
+    {
+      "texto": "que",
+      "inicio": 10.52,
+      "fin": 10.64
+    },
+    {
+      "texto": "la",
+      "inicio": 10.667,
+      "fin": 10.72
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 10.78,
+      "fin": 11.28
+    },
+    {
+      "texto": "Cero",
+      "inicio": 11.72,
+      "fin": 12.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.288,
+      "fin": 12.48
+    },
+    {
+      "texto": "cinco",
+      "inicio": 12.573,
+      "fin": 13.04
+    },
+    {
+      "texto": "son",
+      "inicio": 13.18,
+      "fin": 13.6
+    },
+    {
+      "texto": "cinco",
+      "inicio": 13.653,
+      "fin": 13.92
+    },
+    {
+      "texto": "décimos,",
+      "inicio": 14.02,
+      "fin": 14.8
+    },
+    {
+      "texto": "o",
+      "inicio": 14.84,
+      "fin": 14.88
+    },
+    {
+      "texto": "sea,",
+      "inicio": 14.96,
+      "fin": 15.36
+    },
+    {
+      "texto": "la",
+      "inicio": 15.387,
+      "fin": 15.44
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 15.52,
+      "fin": 16.0
+    },
+    {
+      "texto": "En",
+      "inicio": 16.693,
+      "fin": 17.04
+    },
+    {
+      "texto": "clase",
+      "inicio": 17.12,
+      "fin": 17.52
+    },
+    {
+      "texto": "les",
+      "inicio": 17.64,
+      "fin": 18.0
+    },
+    {
+      "texto": "pido",
+      "inicio": 18.04,
+      "fin": 18.24
+    },
+    {
+      "texto": "que",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "siempre",
+      "inicio": 18.46,
+      "fin": 18.88
+    },
+    {
+      "texto": "lean",
+      "inicio": 18.944,
+      "fin": 19.2
+    },
+    {
+      "texto": "el",
+      "inicio": 19.227,
+      "fin": 19.28
+    },
+    {
+      "texto": "decimal",
+      "inicio": 19.35,
+      "fin": 19.84
+    },
+    {
+      "texto": "en",
+      "inicio": 19.947,
+      "fin": 20.16
+    },
+    {
+      "texto": "voz",
+      "inicio": 20.22,
+      "fin": 20.4
+    },
+    {
+      "texto": "alta",
+      "inicio": 20.496,
+      "fin": 20.88
+    },
+    {
+      "texto": "con",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "texto": "su",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "apellido:",
+      "inicio": 21.422,
+      "fin": 22.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 22.72,
+      "fin": 23.12
+    },
+    {
+      "texto": "décimos,",
+      "inicio": 23.2,
+      "fin": 24.08
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 24.133,
+      "fin": 25.04
+    },
+    {
+      "texto": "centésimos.",
+      "inicio": 25.184,
+      "fin": 26.8
+    },
+    {
+      "texto": "El",
+      "inicio": 26.96,
+      "fin": 27.28
+    },
+    {
+      "texto": "apellido",
+      "inicio": 27.342,
+      "fin": 27.84
+    },
+    {
+      "texto": "del",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "decimal",
+      "inicio": 28.08,
+      "fin": 28.64
+    },
+    {
+      "texto": "les",
+      "inicio": 28.74,
+      "fin": 29.04
+    },
+    {
+      "texto": "dice",
+      "inicio": 29.088,
+      "fin": 29.28
+    },
+    {
+      "texto": "el",
+      "inicio": 29.333,
+      "fin": 29.44
+    },
+    {
+      "texto": "denominador.",
+      "inicio": 29.49,
+      "fin": 30.32
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 30.434,
+      "fin": 31.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "leen",
+      "inicio": 31.333,
+      "fin": 31.6
+    },
+    {
+      "texto": "así,",
+      "inicio": 31.7,
+      "fin": 32.4
+    },
+    {
+      "texto": "el",
+      "inicio": 32.427,
+      "fin": 32.48
+    },
+    {
+      "texto": "error",
+      "inicio": 32.56,
+      "fin": 32.96
+    },
+    {
+      "texto": "desaparece.",
+      "inicio": 33.04,
+      "fin": 33.84
+    }
+  ]
+}

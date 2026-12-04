@@ -1,0 +1,440 @@
+{
+  "num": "07",
+  "titulo": "Misión 2: los condicionales",
+  "texto": "Misión número dos: los condicionales. Un condicional sirve para tomar decisiones. Tú tomas decisiones así todos los días. Sofi mira por la ventana y piensa: si llueve, entonces llevo paraguas. Si no, llevo gorra. Eso es un condicional. Tiene una pregunta que se responde con sí o con no. Y dependiendo de la respuesta, hace una cosa o la otra. Otro ejemplo: si tengo hambre, entonces como algo. Si el semáforo está en rojo, entonces espero. Tu cerebro hace condicionales todo el día, sin darte cuenta.",
+  "texto_tts": "Misión número dos: los condicionales. Un condicional sirve para tomar decisiones. Tú tomas decisiones así todos los días. Sofi mira por la ventana y piensa: si llueve, entonces llevo paraguas. Si no, llevo gorra. Eso es un condicional. Tiene una pregunta que se responde con sí o con no. Y dependiendo de la respuesta, hace una cosa o la otra. Otro ejemplo: si tengo hambre, entonces como algo. Si el semáforo está en rojo, entonces espero. Tu cerebro hace condicionales todo el día, sin darte cuenta.",
+  "modelo": "eleven_v3",
+  "duracion": 44.16,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "número",
+      "inicio": 0.377,
+      "fin": 0.72
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.82,
+      "fin": 1.2
+    },
+    {
+      "texto": "los",
+      "inicio": 1.38,
+      "fin": 1.92
+    },
+    {
+      "texto": "condicionales.",
+      "inicio": 1.984,
+      "fin": 3.12
+    },
+    {
+      "texto": "Un",
+      "inicio": 3.52,
+      "fin": 4.32
+    },
+    {
+      "texto": "condicional",
+      "inicio": 4.368,
+      "fin": 5.12
+    },
+    {
+      "texto": "sirve",
+      "inicio": 5.32,
+      "fin": 6.08
+    },
+    {
+      "texto": "para",
+      "inicio": 6.112,
+      "fin": 6.24
+    },
+    {
+      "texto": "tomar",
+      "inicio": 6.307,
+      "fin": 6.64
+    },
+    {
+      "texto": "decisiones.",
+      "inicio": 6.711,
+      "fin": 7.6
+    },
+    {
+      "texto": "Tú",
+      "inicio": 7.96,
+      "fin": 8.4
+    },
+    {
+      "texto": "tomas",
+      "inicio": 8.427,
+      "fin": 8.64
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 8.693,
+      "fin": 9.2
+    },
+    {
+      "texto": "así",
+      "inicio": 9.28,
+      "fin": 9.52
+    },
+    {
+      "texto": "todos",
+      "inicio": 9.587,
+      "fin": 9.92
+    },
+    {
+      "texto": "los",
+      "inicio": 9.96,
+      "fin": 10.08
+    },
+    {
+      "texto": "días.",
+      "inicio": 10.16,
+      "fin": 10.64
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 10.86,
+      "fin": 11.68
+    },
+    {
+      "texto": "mira",
+      "inicio": 11.72,
+      "fin": 11.96
+    },
+    {
+      "texto": "por",
+      "inicio": 11.99,
+      "fin": 12.08
+    },
+    {
+      "texto": "la",
+      "inicio": 12.107,
+      "fin": 12.16
+    },
+    {
+      "texto": "ventana",
+      "inicio": 12.21,
+      "fin": 12.56
+    },
+    {
+      "texto": "y",
+      "inicio": 12.64,
+      "fin": 12.72
+    },
+    {
+      "texto": "piensa:",
+      "inicio": 12.747,
+      "fin": 13.28
+    },
+    {
+      "texto": "si",
+      "inicio": 13.467,
+      "fin": 13.84
+    },
+    {
+      "texto": "llueve,",
+      "inicio": 13.92,
+      "fin": 14.64
+    },
+    {
+      "texto": "entonces",
+      "inicio": 14.72,
+      "fin": 15.36
+    },
+    {
+      "texto": "llevo",
+      "inicio": 15.4,
+      "fin": 15.6
+    },
+    {
+      "texto": "paraguas.",
+      "inicio": 15.64,
+      "fin": 16.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.507,
+      "fin": 16.88
+    },
+    {
+      "texto": "no,",
+      "inicio": 16.987,
+      "fin": 17.48
+    },
+    {
+      "texto": "llevo",
+      "inicio": 17.55,
+      "fin": 17.92
+    },
+    {
+      "texto": "gorra.",
+      "inicio": 18.0,
+      "fin": 18.48
+    },
+    {
+      "texto": "Eso",
+      "inicio": 18.84,
+      "fin": 19.44
+    },
+    {
+      "texto": "es",
+      "inicio": 19.52,
+      "fin": 19.68
+    },
+    {
+      "texto": "un",
+      "inicio": 19.733,
+      "fin": 19.84
+    },
+    {
+      "texto": "condicional.",
+      "inicio": 19.888,
+      "fin": 20.64
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 20.933,
+      "fin": 21.6
+    },
+    {
+      "texto": "una",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 21.831,
+      "fin": 22.4
+    },
+    {
+      "texto": "que",
+      "inicio": 22.42,
+      "fin": 22.48
+    },
+    {
+      "texto": "se",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "responde",
+      "inicio": 22.7,
+      "fin": 23.2
+    },
+    {
+      "texto": "con",
+      "inicio": 23.26,
+      "fin": 23.44
+    },
+    {
+      "texto": "sí",
+      "inicio": 23.573,
+      "fin": 23.84
+    },
+    {
+      "texto": "o",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "con",
+      "inicio": 24.14,
+      "fin": 24.32
+    },
+    {
+      "texto": "no.",
+      "inicio": 24.427,
+      "fin": 24.72
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.04,
+      "fin": 25.36
+    },
+    {
+      "texto": "dependiendo",
+      "inicio": 25.417,
+      "fin": 26.08
+    },
+    {
+      "texto": "de",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "la",
+      "inicio": 26.213,
+      "fin": 26.32
+    },
+    {
+      "texto": "respuesta,",
+      "inicio": 26.384,
+      "fin": 27.2
+    },
+    {
+      "texto": "hace",
+      "inicio": 27.264,
+      "fin": 27.52
+    },
+    {
+      "texto": "una",
+      "inicio": 27.58,
+      "fin": 27.76
+    },
+    {
+      "texto": "cosa",
+      "inicio": 27.888,
+      "fin": 28.4
+    },
+    {
+      "texto": "o",
+      "inicio": 28.52,
+      "fin": 28.64
+    },
+    {
+      "texto": "la",
+      "inicio": 28.693,
+      "fin": 28.8
+    },
+    {
+      "texto": "otra.",
+      "inicio": 28.864,
+      "fin": 29.2
+    },
+    {
+      "texto": "Otro",
+      "inicio": 29.573,
+      "fin": 30.4
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 30.47,
+      "fin": 31.04
+    },
+    {
+      "texto": "si",
+      "inicio": 31.28,
+      "fin": 31.76
+    },
+    {
+      "texto": "tengo",
+      "inicio": 31.827,
+      "fin": 32.16
+    },
+    {
+      "texto": "hambre,",
+      "inicio": 32.2,
+      "fin": 33.04
+    },
+    {
+      "texto": "entonces",
+      "inicio": 33.111,
+      "fin": 33.68
+    },
+    {
+      "texto": "como",
+      "inicio": 33.76,
+      "fin": 34.08
+    },
+    {
+      "texto": "algo.",
+      "inicio": 34.16,
+      "fin": 34.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 34.907,
+      "fin": 35.44
+    },
+    {
+      "texto": "el",
+      "inicio": 35.467,
+      "fin": 35.52
+    },
+    {
+      "texto": "semáforo",
+      "inicio": 35.6,
+      "fin": 36.2
+    },
+    {
+      "texto": "está",
+      "inicio": 36.224,
+      "fin": 36.32
+    },
+    {
+      "texto": "en",
+      "inicio": 36.373,
+      "fin": 36.48
+    },
+    {
+      "texto": "rojo,",
+      "inicio": 36.587,
+      "fin": 37.36
+    },
+    {
+      "texto": "entonces",
+      "inicio": 37.44,
+      "fin": 38.08
+    },
+    {
+      "texto": "espero.",
+      "inicio": 38.187,
+      "fin": 38.88
+    },
+    {
+      "texto": "Tu",
+      "inicio": 39.28,
+      "fin": 40.08
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 40.144,
+      "fin": 40.64
+    },
+    {
+      "texto": "hace",
+      "inicio": 40.72,
+      "fin": 41.04
+    },
+    {
+      "texto": "condicionales",
+      "inicio": 41.088,
+      "fin": 41.84
+    },
+    {
+      "texto": "todo",
+      "inicio": 41.904,
+      "fin": 42.16
+    },
+    {
+      "texto": "el",
+      "inicio": 42.213,
+      "fin": 42.32
+    },
+    {
+      "texto": "día,",
+      "inicio": 42.4,
+      "fin": 42.88
+    },
+    {
+      "texto": "sin",
+      "inicio": 42.96,
+      "fin": 43.2
+    },
+    {
+      "texto": "darte",
+      "inicio": 43.24,
+      "fin": 43.6
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 43.669,
+      "fin": 44.16
+    }
+  ]
+}

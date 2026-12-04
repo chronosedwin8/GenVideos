@@ -1,0 +1,590 @@
+{
+  "num": "08",
+  "titulo": "Experimento: tu propio clinómetro",
+  "texto": "Para medir el ángulo, puedes construir tu propio clinómetro. Necesitas un transportador, una pajita, un hilo y una tuerca. Pega la pajita sobre el borde recto del transportador. Amarra el hilo en el agujero del centro, y cuelga la tuerca en la punta, para que el hilo quede siempre vertical. Ahora mira la punta del árbol a través de la pajita, y pídele a un compañero que lea dónde cae el hilo. Ojo: el ángulo de elevación es noventa menos esa lectura. Si el hilo marca cincuenta y cinco, tu ángulo es de treinta y cinco grados. Mide la distancia al árbol con una cinta métrica, o contando pasos de medida conocida, y ya tienes todo.",
+  "texto_tts": "Para medir el ángulo, puedes construir tu propio clinómetro. Necesitas un transportador, una pajita, un hilo y una tuerca. Pega la pajita sobre el borde recto del transportador. Amarra el hilo en el agujero del centro, y cuelga la tuerca en la punta, para que el hilo quede siempre vertical. Ahora mira la punta del árbol a través de la pajita, y pídele a un compañero que lea dónde cae el hilo. Ojo: el ángulo de elevación es noventa menos esa lectura. Si el hilo marca cincuenta y cinco, tu ángulo es de treinta y cinco grados. Mide la distancia al árbol con una cinta métrica, o contando pasos de medida conocida, y ya tienes todo.",
+  "modelo": "eleven_v3",
+  "duracion": 48.16,
+  "palabras": [
+    {
+      "texto": "Para",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "medir",
+      "inicio": 0.2,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 0.6,
+      "fin": 1.2
+    },
+    {
+      "texto": "puedes",
+      "inicio": 1.246,
+      "fin": 1.52
+    },
+    {
+      "texto": "construir",
+      "inicio": 1.566,
+      "fin": 2.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "propio",
+      "inicio": 2.217,
+      "fin": 2.56
+    },
+    {
+      "texto": "clinómetro.",
+      "inicio": 2.624,
+      "fin": 3.44
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 3.64,
+      "fin": 4.96
+    },
+    {
+      "texto": "un",
+      "inicio": 5.013,
+      "fin": 5.12
+    },
+    {
+      "texto": "transportador,",
+      "inicio": 5.168,
+      "fin": 6.4
+    },
+    {
+      "texto": "una",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "pajita,",
+      "inicio": 6.62,
+      "fin": 7.52
+    },
+    {
+      "texto": "un",
+      "inicio": 7.6,
+      "fin": 7.76
+    },
+    {
+      "texto": "hilo",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "y",
+      "inicio": 8.2,
+      "fin": 8.4
+    },
+    {
+      "texto": "una",
+      "inicio": 8.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "tuerca.",
+      "inicio": 8.6,
+      "fin": 9.12
+    },
+    {
+      "texto": "Pega",
+      "inicio": 9.68,
+      "fin": 10.4
+    },
+    {
+      "texto": "la",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "pajita",
+      "inicio": 10.54,
+      "fin": 10.88
+    },
+    {
+      "texto": "sobre",
+      "inicio": 10.933,
+      "fin": 11.2
+    },
+    {
+      "texto": "el",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "borde",
+      "inicio": 11.34,
+      "fin": 11.68
+    },
+    {
+      "texto": "recto",
+      "inicio": 11.744,
+      "fin": 12.08
+    },
+    {
+      "texto": "del",
+      "inicio": 12.1,
+      "fin": 12.16
+    },
+    {
+      "texto": "transportador.",
+      "inicio": 12.208,
+      "fin": 13.2
+    },
+    {
+      "texto": "Amarra",
+      "inicio": 13.392,
+      "fin": 14.24
+    },
+    {
+      "texto": "el",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "hilo",
+      "inicio": 14.36,
+      "fin": 14.64
+    },
+    {
+      "texto": "en",
+      "inicio": 14.72,
+      "fin": 14.88
+    },
+    {
+      "texto": "el",
+      "inicio": 14.907,
+      "fin": 14.96
+    },
+    {
+      "texto": "agujero",
+      "inicio": 15.013,
+      "fin": 15.44
+    },
+    {
+      "texto": "del",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "centro,",
+      "inicio": 15.68,
+      "fin": 16.72
+    },
+    {
+      "texto": "y",
+      "inicio": 16.76,
+      "fin": 16.8
+    },
+    {
+      "texto": "cuelga",
+      "inicio": 16.84,
+      "fin": 17.12
+    },
+    {
+      "texto": "la",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "tuerca",
+      "inicio": 17.32,
+      "fin": 17.6
+    },
+    {
+      "texto": "en",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "la",
+      "inicio": 17.733,
+      "fin": 17.84
+    },
+    {
+      "texto": "punta,",
+      "inicio": 17.9,
+      "fin": 18.56
+    },
+    {
+      "texto": "para",
+      "inicio": 18.592,
+      "fin": 18.72
+    },
+    {
+      "texto": "que",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "hilo",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "quede",
+      "inicio": 19.253,
+      "fin": 19.6
+    },
+    {
+      "texto": "siempre",
+      "inicio": 19.66,
+      "fin": 20.08
+    },
+    {
+      "texto": "vertical.",
+      "inicio": 20.142,
+      "fin": 20.88
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 21.253,
+      "fin": 22.16
+    },
+    {
+      "texto": "mira",
+      "inicio": 22.26,
+      "fin": 22.64
+    },
+    {
+      "texto": "la",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "punta",
+      "inicio": 22.78,
+      "fin": 23.2
+    },
+    {
+      "texto": "del",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "árbol",
+      "inicio": 23.4,
+      "fin": 23.76
+    },
+    {
+      "texto": "a",
+      "inicio": 23.84,
+      "fin": 23.92
+    },
+    {
+      "texto": "través",
+      "inicio": 23.966,
+      "fin": 24.24
+    },
+    {
+      "texto": "de",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "la",
+      "inicio": 24.347,
+      "fin": 24.4
+    },
+    {
+      "texto": "pajita,",
+      "inicio": 24.46,
+      "fin": 25.52
+    },
+    {
+      "texto": "y",
+      "inicio": 25.6,
+      "fin": 25.68
+    },
+    {
+      "texto": "pídele",
+      "inicio": 25.72,
+      "fin": 26.0
+    },
+    {
+      "texto": "a",
+      "inicio": 26.02,
+      "fin": 26.04
+    },
+    {
+      "texto": "un",
+      "inicio": 26.053,
+      "fin": 26.08
+    },
+    {
+      "texto": "compañero",
+      "inicio": 26.149,
+      "fin": 26.8
+    },
+    {
+      "texto": "que",
+      "inicio": 26.86,
+      "fin": 27.04
+    },
+    {
+      "texto": "lea",
+      "inicio": 27.12,
+      "fin": 27.36
+    },
+    {
+      "texto": "dónde",
+      "inicio": 27.52,
+      "fin": 28.0
+    },
+    {
+      "texto": "cae",
+      "inicio": 28.08,
+      "fin": 28.32
+    },
+    {
+      "texto": "el",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "hilo.",
+      "inicio": 28.44,
+      "fin": 28.96
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 29.32,
+      "fin": 29.92
+    },
+    {
+      "texto": "el",
+      "inicio": 30.16,
+      "fin": 30.64
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 30.68,
+      "fin": 31.04
+    },
+    {
+      "texto": "de",
+      "inicio": 31.067,
+      "fin": 31.12
+    },
+    {
+      "texto": "elevación",
+      "inicio": 31.168,
+      "fin": 31.76
+    },
+    {
+      "texto": "es",
+      "inicio": 31.92,
+      "fin": 32.24
+    },
+    {
+      "texto": "noventa",
+      "inicio": 32.293,
+      "fin": 32.8
+    },
+    {
+      "texto": "menos",
+      "inicio": 32.92,
+      "fin": 33.52
+    },
+    {
+      "texto": "esa",
+      "inicio": 33.6,
+      "fin": 33.84
+    },
+    {
+      "texto": "lectura.",
+      "inicio": 33.888,
+      "fin": 34.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 34.72,
+      "fin": 35.36
+    },
+    {
+      "texto": "el",
+      "inicio": 35.387,
+      "fin": 35.44
+    },
+    {
+      "texto": "hilo",
+      "inicio": 35.48,
+      "fin": 35.68
+    },
+    {
+      "texto": "marca",
+      "inicio": 35.747,
+      "fin": 36.08
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 36.12,
+      "fin": 36.56
+    },
+    {
+      "texto": "y",
+      "inicio": 36.6,
+      "fin": 36.64
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 36.707,
+      "fin": 37.44
+    },
+    {
+      "texto": "tu",
+      "inicio": 37.493,
+      "fin": 37.6
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 37.64,
+      "fin": 38.0
+    },
+    {
+      "texto": "es",
+      "inicio": 38.08,
+      "fin": 38.24
+    },
+    {
+      "texto": "de",
+      "inicio": 38.347,
+      "fin": 38.56
+    },
+    {
+      "texto": "treinta",
+      "inicio": 38.6,
+      "fin": 38.88
+    },
+    {
+      "texto": "y",
+      "inicio": 38.96,
+      "fin": 39.04
+    },
+    {
+      "texto": "cinco",
+      "inicio": 39.08,
+      "fin": 39.28
+    },
+    {
+      "texto": "grados.",
+      "inicio": 39.36,
+      "fin": 40.16
+    },
+    {
+      "texto": "Mide",
+      "inicio": 40.76,
+      "fin": 41.52
+    },
+    {
+      "texto": "la",
+      "inicio": 41.573,
+      "fin": 41.68
+    },
+    {
+      "texto": "distancia",
+      "inicio": 41.728,
+      "fin": 42.16
+    },
+    {
+      "texto": "al",
+      "inicio": 42.187,
+      "fin": 42.24
+    },
+    {
+      "texto": "árbol",
+      "inicio": 42.32,
+      "fin": 42.64
+    },
+    {
+      "texto": "con",
+      "inicio": 42.68,
+      "fin": 42.8
+    },
+    {
+      "texto": "una",
+      "inicio": 42.86,
+      "fin": 43.04
+    },
+    {
+      "texto": "cinta",
+      "inicio": 43.08,
+      "fin": 43.36
+    },
+    {
+      "texto": "métrica,",
+      "inicio": 43.413,
+      "fin": 44.4
+    },
+    {
+      "texto": "o",
+      "inicio": 44.44,
+      "fin": 44.48
+    },
+    {
+      "texto": "contando",
+      "inicio": 44.528,
+      "fin": 45.04
+    },
+    {
+      "texto": "pasos",
+      "inicio": 45.1,
+      "fin": 45.36
+    },
+    {
+      "texto": "de",
+      "inicio": 45.413,
+      "fin": 45.52
+    },
+    {
+      "texto": "medida",
+      "inicio": 45.566,
+      "fin": 45.84
+    },
+    {
+      "texto": "conocida,",
+      "inicio": 45.893,
+      "fin": 46.88
+    },
+    {
+      "texto": "y",
+      "inicio": 46.92,
+      "fin": 46.96
+    },
+    {
+      "texto": "ya",
+      "inicio": 47.013,
+      "fin": 47.12
+    },
+    {
+      "texto": "tienes",
+      "inicio": 47.166,
+      "fin": 47.44
+    },
+    {
+      "texto": "todo.",
+      "inicio": 47.504,
+      "fin": 48.16
+    }
+  ]
+}

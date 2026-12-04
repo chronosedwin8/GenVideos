@@ -1,0 +1,495 @@
+{
+  "num": "03",
+  "titulo": "¿Qué es un poliedro?",
+  "texto": "Primero, una palabra nueva: poliedro. Un poliedro es un cuerpo con volumen, de tres dimensiones, cuyas caras son planas y tienen forma de polígono. Un dado es un poliedro: es un cubo. Vamos a conocer sus partes. Cada superficie plana es una cara. El cubo tiene seis caras, todas cuadradas. El borde donde se juntan dos caras se llama arista. El cubo tiene doce aristas. Y la esquina donde se juntan varias aristas se llama vértice. El cubo tiene ocho vértices. Recuerda estas tres palabras: caras, aristas y vértices. Las vamos a necesitar para entender el balón.",
+  "texto_tts": "Primero, una palabra nueva: poliedro. Un poliedro es un cuerpo con volumen, de tres dimensiones, cuyas caras son planas y tienen forma de polígono. Un dado es un poliedro: es un cubo. Vamos a conocer sus partes. Cada superficie plana es una cara. El cubo tiene seis caras, todas cuadradas. El borde donde se juntan dos caras se llama arista. El cubo tiene doce aristas. Y la esquina donde se juntan varias aristas se llama vértice. El cubo tiene ocho vértices. Recuerda estas tres palabras: caras, aristas y vértices. Las vamos a necesitar para entender el balón.",
+  "modelo": "eleven_v3",
+  "duracion": 61.76,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.8
+    },
+    {
+      "texto": "una",
+      "inicio": 0.86,
+      "fin": 1.04
+    },
+    {
+      "texto": "palabra",
+      "inicio": 1.09,
+      "fin": 1.44
+    },
+    {
+      "texto": "nueva:",
+      "inicio": 1.52,
+      "fin": 2.0
+    },
+    {
+      "texto": "poliedro.",
+      "inicio": 2.14,
+      "fin": 3.28
+    },
+    {
+      "texto": "Un",
+      "inicio": 3.627,
+      "fin": 4.32
+    },
+    {
+      "texto": "poliedro",
+      "inicio": 4.4,
+      "fin": 5.04
+    },
+    {
+      "texto": "es",
+      "inicio": 5.147,
+      "fin": 5.36
+    },
+    {
+      "texto": "un",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 5.531,
+      "fin": 6.08
+    },
+    {
+      "texto": "con",
+      "inicio": 6.18,
+      "fin": 6.48
+    },
+    {
+      "texto": "volumen,",
+      "inicio": 6.573,
+      "fin": 7.36
+    },
+    {
+      "texto": "de",
+      "inicio": 7.52,
+      "fin": 7.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 7.888,
+      "fin": 8.08
+    },
+    {
+      "texto": "dimensiones,",
+      "inicio": 8.152,
+      "fin": 9.6
+    },
+    {
+      "texto": "cuyas",
+      "inicio": 9.64,
+      "fin": 10.0
+    },
+    {
+      "texto": "caras",
+      "inicio": 10.04,
+      "fin": 10.32
+    },
+    {
+      "texto": "son",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "planas",
+      "inicio": 10.56,
+      "fin": 11.28
+    },
+    {
+      "texto": "y",
+      "inicio": 11.52,
+      "fin": 11.76
+    },
+    {
+      "texto": "tienen",
+      "inicio": 11.806,
+      "fin": 12.08
+    },
+    {
+      "texto": "forma",
+      "inicio": 12.147,
+      "fin": 12.48
+    },
+    {
+      "texto": "de",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "polígono.",
+      "inicio": 12.64,
+      "fin": 13.44
+    },
+    {
+      "texto": "Un",
+      "inicio": 13.947,
+      "fin": 14.96
+    },
+    {
+      "texto": "dado",
+      "inicio": 15.088,
+      "fin": 15.6
+    },
+    {
+      "texto": "es",
+      "inicio": 15.733,
+      "fin": 16.0
+    },
+    {
+      "texto": "un",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "poliedro:",
+      "inicio": 16.24,
+      "fin": 17.12
+    },
+    {
+      "texto": "es",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "un",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "cubo.",
+      "inicio": 17.46,
+      "fin": 18.0
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 18.6,
+      "fin": 19.36
+    },
+    {
+      "texto": "a",
+      "inicio": 19.4,
+      "fin": 19.44
+    },
+    {
+      "texto": "conocer",
+      "inicio": 19.5,
+      "fin": 19.92
+    },
+    {
+      "texto": "sus",
+      "inicio": 19.98,
+      "fin": 20.16
+    },
+    {
+      "texto": "partes.",
+      "inicio": 20.251,
+      "fin": 20.88
+    },
+    {
+      "texto": "Cada",
+      "inicio": 21.44,
+      "fin": 22.16
+    },
+    {
+      "texto": "superficie",
+      "inicio": 22.229,
+      "fin": 22.88
+    },
+    {
+      "texto": "plana",
+      "inicio": 22.976,
+      "fin": 23.6
+    },
+    {
+      "texto": "es",
+      "inicio": 23.84,
+      "fin": 24.32
+    },
+    {
+      "texto": "una",
+      "inicio": 24.36,
+      "fin": 24.48
+    },
+    {
+      "texto": "cara.",
+      "inicio": 24.576,
+      "fin": 25.04
+    },
+    {
+      "texto": "El",
+      "inicio": 25.413,
+      "fin": 26.16
+    },
+    {
+      "texto": "cubo",
+      "inicio": 26.26,
+      "fin": 26.72
+    },
+    {
+      "texto": "tiene",
+      "inicio": 26.853,
+      "fin": 27.52
+    },
+    {
+      "texto": "seis",
+      "inicio": 27.648,
+      "fin": 28.16
+    },
+    {
+      "texto": "caras,",
+      "inicio": 28.24,
+      "fin": 28.8
+    },
+    {
+      "texto": "todas",
+      "inicio": 28.96,
+      "fin": 29.76
+    },
+    {
+      "texto": "cuadradas.",
+      "inicio": 29.813,
+      "fin": 30.56
+    },
+    {
+      "texto": "El",
+      "inicio": 31.04,
+      "fin": 32.0
+    },
+    {
+      "texto": "borde",
+      "inicio": 32.08,
+      "fin": 32.56
+    },
+    {
+      "texto": "donde",
+      "inicio": 32.627,
+      "fin": 32.96
+    },
+    {
+      "texto": "se",
+      "inicio": 33.04,
+      "fin": 33.2
+    },
+    {
+      "texto": "juntan",
+      "inicio": 33.24,
+      "fin": 33.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.76,
+      "fin": 34.0
+    },
+    {
+      "texto": "caras",
+      "inicio": 34.08,
+      "fin": 34.72
+    },
+    {
+      "texto": "se",
+      "inicio": 34.853,
+      "fin": 35.12
+    },
+    {
+      "texto": "llama",
+      "inicio": 35.187,
+      "fin": 35.52
+    },
+    {
+      "texto": "arista.",
+      "inicio": 35.68,
+      "fin": 36.56
+    },
+    {
+      "texto": "El",
+      "inicio": 36.987,
+      "fin": 37.84
+    },
+    {
+      "texto": "cubo",
+      "inicio": 37.94,
+      "fin": 38.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 38.44,
+      "fin": 39.04
+    },
+    {
+      "texto": "doce",
+      "inicio": 39.2,
+      "fin": 39.68
+    },
+    {
+      "texto": "aristas.",
+      "inicio": 39.76,
+      "fin": 41.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.58,
+      "fin": 41.92
+    },
+    {
+      "texto": "la",
+      "inicio": 41.947,
+      "fin": 42.0
+    },
+    {
+      "texto": "esquina",
+      "inicio": 42.08,
+      "fin": 42.64
+    },
+    {
+      "texto": "donde",
+      "inicio": 42.72,
+      "fin": 43.12
+    },
+    {
+      "texto": "se",
+      "inicio": 43.2,
+      "fin": 43.36
+    },
+    {
+      "texto": "juntan",
+      "inicio": 43.4,
+      "fin": 43.84
+    },
+    {
+      "texto": "varias",
+      "inicio": 43.909,
+      "fin": 44.32
+    },
+    {
+      "texto": "aristas",
+      "inicio": 44.373,
+      "fin": 45.12
+    },
+    {
+      "texto": "se",
+      "inicio": 45.307,
+      "fin": 45.68
+    },
+    {
+      "texto": "llama",
+      "inicio": 45.747,
+      "fin": 46.08
+    },
+    {
+      "texto": "vértice.",
+      "inicio": 46.24,
+      "fin": 47.2
+    },
+    {
+      "texto": "El",
+      "inicio": 47.627,
+      "fin": 48.48
+    },
+    {
+      "texto": "cubo",
+      "inicio": 48.56,
+      "fin": 48.88
+    },
+    {
+      "texto": "tiene",
+      "inicio": 48.987,
+      "fin": 49.52
+    },
+    {
+      "texto": "ocho",
+      "inicio": 49.76,
+      "fin": 50.16
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 50.213,
+      "fin": 51.76
+    },
+    {
+      "texto": "Recuerda",
+      "inicio": 51.94,
+      "fin": 52.72
+    },
+    {
+      "texto": "estas",
+      "inicio": 52.773,
+      "fin": 53.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 53.088,
+      "fin": 53.28
+    },
+    {
+      "texto": "palabras:",
+      "inicio": 53.369,
+      "fin": 54.88
+    },
+    {
+      "texto": "caras,",
+      "inicio": 54.94,
+      "fin": 55.92
+    },
+    {
+      "texto": "aristas",
+      "inicio": 56.0,
+      "fin": 56.88
+    },
+    {
+      "texto": "y",
+      "inicio": 57.04,
+      "fin": 57.2
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 57.253,
+      "fin": 58.08
+    },
+    {
+      "texto": "Las",
+      "inicio": 58.3,
+      "fin": 58.96
+    },
+    {
+      "texto": "vamos",
+      "inicio": 59.013,
+      "fin": 59.28
+    },
+    {
+      "texto": "a",
+      "inicio": 59.32,
+      "fin": 59.36
+    },
+    {
+      "texto": "necesitar",
+      "inicio": 59.427,
+      "fin": 60.24
+    },
+    {
+      "texto": "para",
+      "inicio": 60.32,
+      "fin": 60.64
+    },
+    {
+      "texto": "entender",
+      "inicio": 60.702,
+      "fin": 61.2
+    },
+    {
+      "texto": "el",
+      "inicio": 61.227,
+      "fin": 61.28
+    },
+    {
+      "texto": "balón.",
+      "inicio": 61.34,
+      "fin": 61.76
+    }
+  ]
+}

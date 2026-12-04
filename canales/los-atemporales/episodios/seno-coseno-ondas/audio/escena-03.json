@@ -1,0 +1,565 @@
+{
+  "num": "03",
+  "titulo": "Del triángulo al círculo",
+  "texto": "Empecemos con algo que ya conoces. En un triángulo rectángulo, el seno de un ángulo es el cateto opuesto sobre la hipotenusa, y el coseno es el cateto adyacente sobre la hipotenusa. Ahora pongamos ese triángulo dentro de un círculo de radio uno, llamado círculo unitario. Un punto gira por el borde. En cada momento, se forma un triángulo rectángulo con hipotenusa uno. Entonces, la altura del punto es exactamente el seno del ángulo. Y su distancia horizontal al centro es el coseno. Así, el seno y el coseno ya no dependen de un triángulo fijo: sirven para cualquier ángulo, incluso más de noventa grados, y hasta más de una vuelta.",
+  "texto_tts": "Empecemos con algo que ya conoces. En un triángulo rectángulo, el seno de un ángulo es el cateto opuesto sobre la hipotenusa, y el coseno es el cateto adyacente sobre la hipotenusa. Ahora pongamos ese triángulo dentro de un círculo de radio uno, llamado círculo unitario. Un punto gira por el borde. En cada momento, se forma un triángulo rectángulo con hipotenusa uno. Entonces, la altura del punto es exactamente el seno del ángulo. Y su distancia horizontal al centro es el coseno. Así, el seno y el coseno ya no dependen de un triángulo fijo: sirven para cualquier ángulo, incluso más de noventa grados, y hasta más de una vuelta.",
+  "modelo": "eleven_v3",
+  "duracion": 56.56,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "con",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "algo",
+      "inicio": 0.752,
+      "fin": 0.88
+    },
+    {
+      "texto": "que",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "ya",
+      "inicio": 1.093,
+      "fin": 1.2
+    },
+    {
+      "texto": "conoces.",
+      "inicio": 1.267,
+      "fin": 1.92
+    },
+    {
+      "texto": "En",
+      "inicio": 2.133,
+      "fin": 2.56
+    },
+    {
+      "texto": "un",
+      "inicio": 2.587,
+      "fin": 2.64
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 2.7,
+      "fin": 3.12
+    },
+    {
+      "texto": "rectángulo,",
+      "inicio": 3.2,
+      "fin": 4.4
+    },
+    {
+      "texto": "el",
+      "inicio": 4.453,
+      "fin": 4.56
+    },
+    {
+      "texto": "seno",
+      "inicio": 4.66,
+      "fin": 5.04
+    },
+    {
+      "texto": "de",
+      "inicio": 5.147,
+      "fin": 5.36
+    },
+    {
+      "texto": "un",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 5.56,
+      "fin": 6.0
+    },
+    {
+      "texto": "es",
+      "inicio": 6.267,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.907,
+      "fin": 7.12
+    },
+    {
+      "texto": "cateto",
+      "inicio": 7.2,
+      "fin": 7.68
+    },
+    {
+      "texto": "opuesto",
+      "inicio": 7.733,
+      "fin": 8.32
+    },
+    {
+      "texto": "sobre",
+      "inicio": 8.427,
+      "fin": 8.96
+    },
+    {
+      "texto": "la",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "hipotenusa,",
+      "inicio": 9.08,
+      "fin": 10.56
+    },
+    {
+      "texto": "y",
+      "inicio": 10.6,
+      "fin": 10.64
+    },
+    {
+      "texto": "el",
+      "inicio": 10.667,
+      "fin": 10.72
+    },
+    {
+      "texto": "coseno",
+      "inicio": 10.82,
+      "fin": 11.36
+    },
+    {
+      "texto": "es",
+      "inicio": 11.547,
+      "fin": 11.92
+    },
+    {
+      "texto": "el",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "cateto",
+      "inicio": 12.08,
+      "fin": 12.48
+    },
+    {
+      "texto": "adyacente",
+      "inicio": 12.56,
+      "fin": 13.44
+    },
+    {
+      "texto": "sobre",
+      "inicio": 13.52,
+      "fin": 13.92
+    },
+    {
+      "texto": "la",
+      "inicio": 13.973,
+      "fin": 14.08
+    },
+    {
+      "texto": "hipotenusa.",
+      "inicio": 14.12,
+      "fin": 15.04
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 15.387,
+      "fin": 16.16
+    },
+    {
+      "texto": "pongamos",
+      "inicio": 16.208,
+      "fin": 16.64
+    },
+    {
+      "texto": "ese",
+      "inicio": 16.7,
+      "fin": 16.88
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 16.94,
+      "fin": 17.6
+    },
+    {
+      "texto": "dentro",
+      "inicio": 17.691,
+      "fin": 18.24
+    },
+    {
+      "texto": "de",
+      "inicio": 18.267,
+      "fin": 18.32
+    },
+    {
+      "texto": "un",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "círculo",
+      "inicio": 18.56,
+      "fin": 19.04
+    },
+    {
+      "texto": "de",
+      "inicio": 19.173,
+      "fin": 19.44
+    },
+    {
+      "texto": "radio",
+      "inicio": 19.507,
+      "fin": 19.84
+    },
+    {
+      "texto": "uno,",
+      "inicio": 19.94,
+      "fin": 20.64
+    },
+    {
+      "texto": "llamado",
+      "inicio": 20.688,
+      "fin": 21.12
+    },
+    {
+      "texto": "círculo",
+      "inicio": 21.28,
+      "fin": 22.0
+    },
+    {
+      "texto": "unitario.",
+      "inicio": 22.096,
+      "fin": 22.88
+    },
+    {
+      "texto": "Un",
+      "inicio": 23.28,
+      "fin": 24.08
+    },
+    {
+      "texto": "punto",
+      "inicio": 24.173,
+      "fin": 24.64
+    },
+    {
+      "texto": "gira",
+      "inicio": 24.84,
+      "fin": 25.2
+    },
+    {
+      "texto": "por",
+      "inicio": 25.26,
+      "fin": 25.44
+    },
+    {
+      "texto": "el",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "borde.",
+      "inicio": 25.6,
+      "fin": 26.48
+    },
+    {
+      "texto": "En",
+      "inicio": 26.64,
+      "fin": 26.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.008,
+      "fin": 27.2
+    },
+    {
+      "texto": "momento,",
+      "inicio": 27.28,
+      "fin": 28.08
+    },
+    {
+      "texto": "se",
+      "inicio": 28.133,
+      "fin": 28.24
+    },
+    {
+      "texto": "forma",
+      "inicio": 28.293,
+      "fin": 28.56
+    },
+    {
+      "texto": "un",
+      "inicio": 28.613,
+      "fin": 28.72
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 28.76,
+      "fin": 29.2
+    },
+    {
+      "texto": "rectángulo",
+      "inicio": 29.28,
+      "fin": 30.08
+    },
+    {
+      "texto": "con",
+      "inicio": 30.18,
+      "fin": 30.48
+    },
+    {
+      "texto": "hipotenusa",
+      "inicio": 30.52,
+      "fin": 31.2
+    },
+    {
+      "texto": "uno.",
+      "inicio": 31.3,
+      "fin": 31.84
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 32.06,
+      "fin": 33.68
+    },
+    {
+      "texto": "la",
+      "inicio": 33.707,
+      "fin": 33.76
+    },
+    {
+      "texto": "altura",
+      "inicio": 33.829,
+      "fin": 34.24
+    },
+    {
+      "texto": "del",
+      "inicio": 34.3,
+      "fin": 34.48
+    },
+    {
+      "texto": "punto",
+      "inicio": 34.56,
+      "fin": 34.96
+    },
+    {
+      "texto": "es",
+      "inicio": 35.12,
+      "fin": 35.44
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 35.533,
+      "fin": 36.56
+    },
+    {
+      "texto": "el",
+      "inicio": 36.693,
+      "fin": 36.96
+    },
+    {
+      "texto": "seno",
+      "inicio": 37.06,
+      "fin": 37.48
+    },
+    {
+      "texto": "del",
+      "inicio": 37.51,
+      "fin": 37.6
+    },
+    {
+      "texto": "ángulo.",
+      "inicio": 37.64,
+      "fin": 38.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.64,
+      "fin": 38.96
+    },
+    {
+      "texto": "su",
+      "inicio": 39.013,
+      "fin": 39.12
+    },
+    {
+      "texto": "distancia",
+      "inicio": 39.184,
+      "fin": 39.76
+    },
+    {
+      "texto": "horizontal",
+      "inicio": 39.825,
+      "fin": 40.48
+    },
+    {
+      "texto": "al",
+      "inicio": 40.587,
+      "fin": 40.8
+    },
+    {
+      "texto": "centro",
+      "inicio": 40.903,
+      "fin": 41.52
+    },
+    {
+      "texto": "es",
+      "inicio": 41.68,
+      "fin": 42.0
+    },
+    {
+      "texto": "el",
+      "inicio": 42.027,
+      "fin": 42.08
+    },
+    {
+      "texto": "coseno.",
+      "inicio": 42.16,
+      "fin": 42.8
+    },
+    {
+      "texto": "Así,",
+      "inicio": 43.173,
+      "fin": 44.48
+    },
+    {
+      "texto": "el",
+      "inicio": 44.587,
+      "fin": 44.8
+    },
+    {
+      "texto": "seno",
+      "inicio": 44.88,
+      "fin": 45.2
+    },
+    {
+      "texto": "y",
+      "inicio": 45.24,
+      "fin": 45.28
+    },
+    {
+      "texto": "el",
+      "inicio": 45.333,
+      "fin": 45.44
+    },
+    {
+      "texto": "coseno",
+      "inicio": 45.52,
+      "fin": 46.08
+    },
+    {
+      "texto": "ya",
+      "inicio": 46.267,
+      "fin": 46.64
+    },
+    {
+      "texto": "no",
+      "inicio": 46.693,
+      "fin": 46.8
+    },
+    {
+      "texto": "dependen",
+      "inicio": 46.869,
+      "fin": 47.44
+    },
+    {
+      "texto": "de",
+      "inicio": 47.52,
+      "fin": 47.68
+    },
+    {
+      "texto": "un",
+      "inicio": 47.733,
+      "fin": 47.84
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 47.88,
+      "fin": 48.4
+    },
+    {
+      "texto": "fijo:",
+      "inicio": 48.48,
+      "fin": 49.44
+    },
+    {
+      "texto": "sirven",
+      "inicio": 49.52,
+      "fin": 49.92
+    },
+    {
+      "texto": "para",
+      "inicio": 49.968,
+      "fin": 50.16
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 50.2,
+      "fin": 50.56
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 50.6,
+      "fin": 51.44
+    },
+    {
+      "texto": "incluso",
+      "inicio": 51.52,
+      "fin": 52.08
+    },
+    {
+      "texto": "más",
+      "inicio": 52.18,
+      "fin": 52.48
+    },
+    {
+      "texto": "de",
+      "inicio": 52.533,
+      "fin": 52.64
+    },
+    {
+      "texto": "noventa",
+      "inicio": 52.667,
+      "fin": 53.04
+    },
+    {
+      "texto": "grados,",
+      "inicio": 53.093,
+      "fin": 54.0
+    },
+    {
+      "texto": "y",
+      "inicio": 54.04,
+      "fin": 54.08
+    },
+    {
+      "texto": "hasta",
+      "inicio": 54.16,
+      "fin": 54.56
+    },
+    {
+      "texto": "más",
+      "inicio": 54.72,
+      "fin": 55.2
+    },
+    {
+      "texto": "de",
+      "inicio": 55.307,
+      "fin": 55.52
+    },
+    {
+      "texto": "una",
+      "inicio": 55.58,
+      "fin": 55.76
+    },
+    {
+      "texto": "vuelta.",
+      "inicio": 55.808,
+      "fin": 56.56
+    }
+  ]
+}

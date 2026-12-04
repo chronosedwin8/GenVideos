@@ -1,0 +1,578 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: dos infinitos nuevos",
+  "texto": "Archivo de dos mil veinticinco: unos matemáticos propusieron dos tipos nuevos de infinito. Así es. Esta historia no terminó con Cantor. Los matemáticos siguen estudiando infinitos enormes, que llaman cardinales grandes. Entre dos mil veinticuatro y dos mil veinticinco, Juan Aguilera, Joan Bagaria y Philipp Lücke propusieron dos tipos nuevos, con nombres en inglés que significan algo así como exigentes y ultraexigentes. Son tan raros que, según ellos, desafían una conjetura importante sobre cómo se ordenan los infinitos. La revista Quanta Magazine lo contó en junio de dos mil veinticinco. Ojo: todavía se está discutiendo. Así funciona la ciencia: una idea nueva se propone, se revisa y se pone a prueba.",
+  "texto_tts": "{tempo}Archivo de dos mil veinticinco: unos matemáticos propusieron dos tipos nuevos de infinito.{/tempo} Así es. Esta historia no terminó con Cantor. Los matemáticos siguen estudiando infinitos enormes, que llaman cardinales grandes. Entre dos mil veinticuatro y dos mil veinticinco, Juan Aguilera, Joan Bagaria y Philipp Lücke propusieron dos tipos nuevos, con nombres en inglés que significan algo así como exigentes y ultraexigentes. Son tan raros que, según ellos, desafían una conjetura importante sobre cómo se ordenan los infinitos. La revista Quanta Magazine lo contó en junio de dos mil veinticinco. Ojo: todavía se está discutiendo. Así funciona la ciencia: una idea nueva se propone, se revisa y se pone a prueba.",
+  "modelo": "eleven_v3",
+  "duracion": 56.267,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.343,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.343,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.453,
+      "fin": 0.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.64,
+      "fin": 0.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 0.8,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "unos",
+      "inicio": 1.48,
+      "fin": 2.416,
+      "voz": "tempo"
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 2.464,
+      "fin": 3.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "propusieron",
+      "inicio": 3.488,
+      "fin": 4.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.2,
+      "fin": 4.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tipos",
+      "inicio": 4.4,
+      "fin": 4.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "nuevos",
+      "inicio": 4.869,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "infinito.",
+      "inicio": 5.43,
+      "fin": 6.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 6.347,
+      "fin": 6.667
+    },
+    {
+      "texto": "es.",
+      "inicio": 6.774,
+      "fin": 7.107
+    },
+    {
+      "texto": "Esta",
+      "inicio": 7.131,
+      "fin": 7.227
+    },
+    {
+      "texto": "historia",
+      "inicio": 7.271,
+      "fin": 7.627
+    },
+    {
+      "texto": "no",
+      "inicio": 7.68,
+      "fin": 7.787
+    },
+    {
+      "texto": "terminó",
+      "inicio": 7.833,
+      "fin": 8.187
+    },
+    {
+      "texto": "con",
+      "inicio": 8.247,
+      "fin": 8.427
+    },
+    {
+      "texto": "Cantor.",
+      "inicio": 8.491,
+      "fin": 9.467
+    },
+    {
+      "texto": "Los",
+      "inicio": 9.507,
+      "fin": 9.627
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 9.687,
+      "fin": 10.587
+    },
+    {
+      "texto": "siguen",
+      "inicio": 10.627,
+      "fin": 10.907
+    },
+    {
+      "texto": "estudiando",
+      "inicio": 10.947,
+      "fin": 11.467
+    },
+    {
+      "texto": "infinitos",
+      "inicio": 11.537,
+      "fin": 12.187
+    },
+    {
+      "texto": "enormes,",
+      "inicio": 12.28,
+      "fin": 12.987
+    },
+    {
+      "texto": "que",
+      "inicio": 13.007,
+      "fin": 13.067
+    },
+    {
+      "texto": "llaman",
+      "inicio": 13.12,
+      "fin": 13.467
+    },
+    {
+      "texto": "cardinales",
+      "inicio": 13.531,
+      "fin": 14.107
+    },
+    {
+      "texto": "grandes.",
+      "inicio": 14.197,
+      "fin": 14.907
+    },
+    {
+      "texto": "Entre",
+      "inicio": 15.067,
+      "fin": 15.867
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.907,
+      "fin": 16.027
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.087,
+      "fin": 16.267
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 16.32,
+      "fin": 17.067
+    },
+    {
+      "texto": "y",
+      "inicio": 17.227,
+      "fin": 17.387
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.427,
+      "fin": 17.547
+    },
+    {
+      "texto": "mil",
+      "inicio": 17.607,
+      "fin": 17.787
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 17.84,
+      "fin": 18.747
+    },
+    {
+      "texto": "Juan",
+      "inicio": 18.891,
+      "fin": 19.467
+    },
+    {
+      "texto": "Aguilera,",
+      "inicio": 19.52,
+      "fin": 20.427
+    },
+    {
+      "texto": "Joan",
+      "inicio": 20.507,
+      "fin": 20.827
+    },
+    {
+      "texto": "Bagaria",
+      "inicio": 20.887,
+      "fin": 21.627
+    },
+    {
+      "texto": "y",
+      "inicio": 21.747,
+      "fin": 21.867
+    },
+    {
+      "texto": "Philipp",
+      "inicio": 21.927,
+      "fin": 22.347
+    },
+    {
+      "texto": "Lücke",
+      "inicio": 22.427,
+      "fin": 22.747
+    },
+    {
+      "texto": "propusieron",
+      "inicio": 22.907,
+      "fin": 23.947
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.027,
+      "fin": 24.267
+    },
+    {
+      "texto": "tipos",
+      "inicio": 24.32,
+      "fin": 24.587
+    },
+    {
+      "texto": "nuevos,",
+      "inicio": 24.667,
+      "fin": 25.707
+    },
+    {
+      "texto": "con",
+      "inicio": 25.747,
+      "fin": 25.867
+    },
+    {
+      "texto": "nombres",
+      "inicio": 25.927,
+      "fin": 26.347
+    },
+    {
+      "texto": "en",
+      "inicio": 26.374,
+      "fin": 26.427
+    },
+    {
+      "texto": "inglés",
+      "inicio": 26.491,
+      "fin": 26.987
+    },
+    {
+      "texto": "que",
+      "inicio": 27.067,
+      "fin": 27.307
+    },
+    {
+      "texto": "significan",
+      "inicio": 27.36,
+      "fin": 27.867
+    },
+    {
+      "texto": "algo",
+      "inicio": 27.915,
+      "fin": 28.107
+    },
+    {
+      "texto": "así",
+      "inicio": 28.167,
+      "fin": 28.347
+    },
+    {
+      "texto": "como",
+      "inicio": 28.459,
+      "fin": 28.907
+    },
+    {
+      "texto": "exigentes",
+      "inicio": 29.051,
+      "fin": 30.187
+    },
+    {
+      "texto": "y",
+      "inicio": 30.347,
+      "fin": 30.507
+    },
+    {
+      "texto": "ultraexigentes.",
+      "inicio": 30.627,
+      "fin": 32.187
+    },
+    {
+      "texto": "Son",
+      "inicio": 32.367,
+      "fin": 32.907
+    },
+    {
+      "texto": "tan",
+      "inicio": 32.987,
+      "fin": 33.227
+    },
+    {
+      "texto": "raros",
+      "inicio": 33.307,
+      "fin": 33.787
+    },
+    {
+      "texto": "que,",
+      "inicio": 33.847,
+      "fin": 34.107
+    },
+    {
+      "texto": "según",
+      "inicio": 34.16,
+      "fin": 34.427
+    },
+    {
+      "texto": "ellos,",
+      "inicio": 34.494,
+      "fin": 35.307
+    },
+    {
+      "texto": "desafían",
+      "inicio": 35.347,
+      "fin": 35.867
+    },
+    {
+      "texto": "una",
+      "inicio": 35.907,
+      "fin": 36.027
+    },
+    {
+      "texto": "conjetura",
+      "inicio": 36.087,
+      "fin": 36.587
+    },
+    {
+      "texto": "importante",
+      "inicio": 36.66,
+      "fin": 37.387
+    },
+    {
+      "texto": "sobre",
+      "inicio": 37.454,
+      "fin": 37.787
+    },
+    {
+      "texto": "cómo",
+      "inicio": 37.851,
+      "fin": 38.107
+    },
+    {
+      "texto": "se",
+      "inicio": 38.134,
+      "fin": 38.187
+    },
+    {
+      "texto": "ordenan",
+      "inicio": 38.24,
+      "fin": 38.587
+    },
+    {
+      "texto": "los",
+      "inicio": 38.627,
+      "fin": 38.747
+    },
+    {
+      "texto": "infinitos.",
+      "inicio": 38.817,
+      "fin": 39.627
+    },
+    {
+      "texto": "La",
+      "inicio": 39.92,
+      "fin": 40.507
+    },
+    {
+      "texto": "revista",
+      "inicio": 40.547,
+      "fin": 40.987
+    },
+    {
+      "texto": "Quanta",
+      "inicio": 41.067,
+      "fin": 41.547
+    },
+    {
+      "texto": "Magazine",
+      "inicio": 41.618,
+      "fin": 42.187
+    },
+    {
+      "texto": "lo",
+      "inicio": 42.294,
+      "fin": 42.507
+    },
+    {
+      "texto": "contó",
+      "inicio": 42.571,
+      "fin": 42.987
+    },
+    {
+      "texto": "en",
+      "inicio": 43.12,
+      "fin": 43.387
+    },
+    {
+      "texto": "junio",
+      "inicio": 43.467,
+      "fin": 43.867
+    },
+    {
+      "texto": "de",
+      "inicio": 43.947,
+      "fin": 44.107
+    },
+    {
+      "texto": "dos",
+      "inicio": 44.147,
+      "fin": 44.267
+    },
+    {
+      "texto": "mil",
+      "inicio": 44.307,
+      "fin": 44.427
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 44.48,
+      "fin": 46.187
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 46.307,
+      "fin": 46.667
+    },
+    {
+      "texto": "todavía",
+      "inicio": 46.887,
+      "fin": 47.947
+    },
+    {
+      "texto": "se",
+      "inicio": 47.974,
+      "fin": 48.027
+    },
+    {
+      "texto": "está",
+      "inicio": 48.075,
+      "fin": 48.267
+    },
+    {
+      "texto": "discutiendo.",
+      "inicio": 48.315,
+      "fin": 49.547
+    },
+    {
+      "texto": "Así",
+      "inicio": 49.68,
+      "fin": 50.027
+    },
+    {
+      "texto": "funciona",
+      "inicio": 50.08,
+      "fin": 50.507
+    },
+    {
+      "texto": "la",
+      "inicio": 50.56,
+      "fin": 50.667
+    },
+    {
+      "texto": "ciencia:",
+      "inicio": 50.72,
+      "fin": 51.787
+    },
+    {
+      "texto": "una",
+      "inicio": 51.827,
+      "fin": 51.947
+    },
+    {
+      "texto": "idea",
+      "inicio": 52.027,
+      "fin": 52.347
+    },
+    {
+      "texto": "nueva",
+      "inicio": 52.4,
+      "fin": 52.667
+    },
+    {
+      "texto": "se",
+      "inicio": 52.72,
+      "fin": 52.827
+    },
+    {
+      "texto": "propone,",
+      "inicio": 52.875,
+      "fin": 54.027
+    },
+    {
+      "texto": "se",
+      "inicio": 54.054,
+      "fin": 54.107
+    },
+    {
+      "texto": "revisa",
+      "inicio": 54.187,
+      "fin": 54.747
+    },
+    {
+      "texto": "y",
+      "inicio": 55.027,
+      "fin": 55.307
+    },
+    {
+      "texto": "se",
+      "inicio": 55.36,
+      "fin": 55.467
+    },
+    {
+      "texto": "pone",
+      "inicio": 55.547,
+      "fin": 55.787
+    },
+    {
+      "texto": "a",
+      "inicio": 55.887,
+      "fin": 55.987
+    },
+    {
+      "texto": "prueba.",
+      "inicio": 56.016,
+      "fin": 56.267
+    }
+  ]
+}

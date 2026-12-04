@@ -1,0 +1,525 @@
+{
+  "num": "06",
+  "titulo": "El ejemplo completo",
+  "texto": "Hagámoslo con números. Te paras a veinte metros del árbol y mides un ángulo de elevación de treinta y cinco grados. La tangente de treinta y cinco grados es, más o menos, cero coma siete. Multiplicamos: veinte por cero coma siete da catorce metros. Pero falta un detalle. Ese ángulo lo mediste desde tus ojos, no desde el suelo. Tus ojos están a un metro y medio de altura, más o menos. Entonces hay que sumarlos: catorce más uno coma cinco. El árbol mide unos quince metros y medio. Con un ángulo, una distancia y una suma, mediste algo que no podías tocar.",
+  "texto_tts": "Hagámoslo con números. Te paras a veinte metros del árbol y mides un ángulo de elevación de treinta y cinco grados. La tangente de treinta y cinco grados es, más o menos, cero coma siete. Multiplicamos: veinte por cero coma siete da catorce metros. Pero falta un detalle. Ese ángulo lo mediste desde tus ojos, no desde el suelo. Tus ojos están a un metro y medio de altura, más o menos. Entonces hay que sumarlos: catorce más uno coma cinco. El árbol mide unos quince metros y medio. Con un ángulo, una distancia y una suma, mediste algo que no podías tocar.",
+  "modelo": "eleven_v3",
+  "duracion": 46.24,
+  "palabras": [
+    {
+      "texto": "Hagámoslo",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "con",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "números.",
+      "inicio": 0.71,
+      "fin": 1.28
+    },
+    {
+      "texto": "Te",
+      "inicio": 1.52,
+      "fin": 2.0
+    },
+    {
+      "texto": "paras",
+      "inicio": 2.04,
+      "fin": 2.24
+    },
+    {
+      "texto": "a",
+      "inicio": 2.28,
+      "fin": 2.32
+    },
+    {
+      "texto": "veinte",
+      "inicio": 2.347,
+      "fin": 2.64
+    },
+    {
+      "texto": "metros",
+      "inicio": 2.697,
+      "fin": 3.04
+    },
+    {
+      "texto": "del",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "árbol",
+      "inicio": 3.24,
+      "fin": 3.76
+    },
+    {
+      "texto": "y",
+      "inicio": 3.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "mides",
+      "inicio": 4.2,
+      "fin": 4.48
+    },
+    {
+      "texto": "un",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 4.6,
+      "fin": 4.96
+    },
+    {
+      "texto": "de",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "elevación",
+      "inicio": 5.072,
+      "fin": 5.52
+    },
+    {
+      "texto": "de",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 5.66,
+      "fin": 6.0
+    },
+    {
+      "texto": "y",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "cinco",
+      "inicio": 6.147,
+      "fin": 6.48
+    },
+    {
+      "texto": "grados.",
+      "inicio": 6.56,
+      "fin": 7.2
+    },
+    {
+      "texto": "La",
+      "inicio": 7.573,
+      "fin": 8.32
+    },
+    {
+      "texto": "tangente",
+      "inicio": 8.384,
+      "fin": 8.96
+    },
+    {
+      "texto": "de",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "treinta",
+      "inicio": 9.08,
+      "fin": 9.36
+    },
+    {
+      "texto": "y",
+      "inicio": 9.44,
+      "fin": 9.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.56,
+      "fin": 9.76
+    },
+    {
+      "texto": "grados",
+      "inicio": 9.84,
+      "fin": 10.32
+    },
+    {
+      "texto": "es,",
+      "inicio": 10.453,
+      "fin": 10.8
+    },
+    {
+      "texto": "más",
+      "inicio": 10.9,
+      "fin": 11.2
+    },
+    {
+      "texto": "o",
+      "inicio": 11.24,
+      "fin": 11.28
+    },
+    {
+      "texto": "menos,",
+      "inicio": 11.347,
+      "fin": 11.84
+    },
+    {
+      "texto": "cero",
+      "inicio": 12.04,
+      "fin": 12.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.368,
+      "fin": 12.56
+    },
+    {
+      "texto": "siete.",
+      "inicio": 12.64,
+      "fin": 13.12
+    },
+    {
+      "texto": "Multiplicamos:",
+      "inicio": 13.314,
+      "fin": 15.12
+    },
+    {
+      "texto": "veinte",
+      "inicio": 15.227,
+      "fin": 15.68
+    },
+    {
+      "texto": "por",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "cero",
+      "inicio": 15.92,
+      "fin": 16.08
+    },
+    {
+      "texto": "coma",
+      "inicio": 16.128,
+      "fin": 16.32
+    },
+    {
+      "texto": "siete",
+      "inicio": 16.4,
+      "fin": 16.88
+    },
+    {
+      "texto": "da",
+      "inicio": 17.013,
+      "fin": 17.28
+    },
+    {
+      "texto": "catorce",
+      "inicio": 17.48,
+      "fin": 18.08
+    },
+    {
+      "texto": "metros.",
+      "inicio": 18.16,
+      "fin": 18.72
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.944,
+      "fin": 19.84
+    },
+    {
+      "texto": "falta",
+      "inicio": 19.88,
+      "fin": 20.08
+    },
+    {
+      "texto": "un",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "detalle.",
+      "inicio": 20.22,
+      "fin": 20.8
+    },
+    {
+      "texto": "Ese",
+      "inicio": 21.16,
+      "fin": 21.68
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 21.76,
+      "fin": 22.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "mediste",
+      "inicio": 22.28,
+      "fin": 22.8
+    },
+    {
+      "texto": "desde",
+      "inicio": 22.88,
+      "fin": 23.28
+    },
+    {
+      "texto": "tus",
+      "inicio": 23.34,
+      "fin": 23.52
+    },
+    {
+      "texto": "ojos,",
+      "inicio": 23.64,
+      "fin": 24.64
+    },
+    {
+      "texto": "no",
+      "inicio": 24.693,
+      "fin": 24.8
+    },
+    {
+      "texto": "desde",
+      "inicio": 24.853,
+      "fin": 25.12
+    },
+    {
+      "texto": "el",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 25.28,
+      "fin": 25.76
+    },
+    {
+      "texto": "Tus",
+      "inicio": 26.08,
+      "fin": 27.04
+    },
+    {
+      "texto": "ojos",
+      "inicio": 27.12,
+      "fin": 27.36
+    },
+    {
+      "texto": "están",
+      "inicio": 27.413,
+      "fin": 27.68
+    },
+    {
+      "texto": "a",
+      "inicio": 27.72,
+      "fin": 27.76
+    },
+    {
+      "texto": "un",
+      "inicio": 27.813,
+      "fin": 27.92
+    },
+    {
+      "texto": "metro",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "y",
+      "inicio": 28.28,
+      "fin": 28.32
+    },
+    {
+      "texto": "medio",
+      "inicio": 28.373,
+      "fin": 28.64
+    },
+    {
+      "texto": "de",
+      "inicio": 28.667,
+      "fin": 28.72
+    },
+    {
+      "texto": "altura,",
+      "inicio": 28.789,
+      "fin": 29.36
+    },
+    {
+      "texto": "más",
+      "inicio": 29.4,
+      "fin": 29.52
+    },
+    {
+      "texto": "o",
+      "inicio": 29.56,
+      "fin": 29.6
+    },
+    {
+      "texto": "menos.",
+      "inicio": 29.667,
+      "fin": 30.08
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 30.3,
+      "fin": 31.36
+    },
+    {
+      "texto": "hay",
+      "inicio": 31.42,
+      "fin": 31.6
+    },
+    {
+      "texto": "que",
+      "inicio": 31.64,
+      "fin": 31.76
+    },
+    {
+      "texto": "sumarlos:",
+      "inicio": 31.82,
+      "fin": 33.04
+    },
+    {
+      "texto": "catorce",
+      "inicio": 33.08,
+      "fin": 33.84
+    },
+    {
+      "texto": "más",
+      "inicio": 33.94,
+      "fin": 34.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 34.28,
+      "fin": 34.4
+    },
+    {
+      "texto": "coma",
+      "inicio": 34.448,
+      "fin": 34.64
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 34.72,
+      "fin": 35.2
+    },
+    {
+      "texto": "El",
+      "inicio": 35.573,
+      "fin": 36.32
+    },
+    {
+      "texto": "árbol",
+      "inicio": 36.36,
+      "fin": 36.72
+    },
+    {
+      "texto": "mide",
+      "inicio": 36.8,
+      "fin": 37.2
+    },
+    {
+      "texto": "unos",
+      "inicio": 37.28,
+      "fin": 37.6
+    },
+    {
+      "texto": "quince",
+      "inicio": 37.68,
+      "fin": 38.16
+    },
+    {
+      "texto": "metros",
+      "inicio": 38.24,
+      "fin": 38.72
+    },
+    {
+      "texto": "y",
+      "inicio": 38.84,
+      "fin": 38.96
+    },
+    {
+      "texto": "medio.",
+      "inicio": 39.053,
+      "fin": 40.24
+    },
+    {
+      "texto": "Con",
+      "inicio": 40.42,
+      "fin": 40.96
+    },
+    {
+      "texto": "un",
+      "inicio": 40.987,
+      "fin": 41.04
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 41.12,
+      "fin": 41.76
+    },
+    {
+      "texto": "una",
+      "inicio": 41.82,
+      "fin": 42.0
+    },
+    {
+      "texto": "distancia",
+      "inicio": 42.072,
+      "fin": 42.72
+    },
+    {
+      "texto": "y",
+      "inicio": 42.84,
+      "fin": 42.96
+    },
+    {
+      "texto": "una",
+      "inicio": 43.0,
+      "fin": 43.12
+    },
+    {
+      "texto": "suma,",
+      "inicio": 43.2,
+      "fin": 44.0
+    },
+    {
+      "texto": "mediste",
+      "inicio": 44.06,
+      "fin": 44.56
+    },
+    {
+      "texto": "algo",
+      "inicio": 44.624,
+      "fin": 44.88
+    },
+    {
+      "texto": "que",
+      "inicio": 44.94,
+      "fin": 45.12
+    },
+    {
+      "texto": "no",
+      "inicio": 45.173,
+      "fin": 45.28
+    },
+    {
+      "texto": "podías",
+      "inicio": 45.34,
+      "fin": 45.76
+    },
+    {
+      "texto": "tocar.",
+      "inicio": 45.813,
+      "fin": 46.24
+    }
+  ]
+}

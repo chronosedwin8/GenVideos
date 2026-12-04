@@ -1,0 +1,535 @@
+{
+  "num": "08",
+  "titulo": "Experimento 1: el balde que no se derrama",
+  "texto": "¡Misión balde! Hazlo al aire libre, en un patio amplio, con un adulto y lejos de otras personas. Pon un poquito de agua en un balde pequeño con asa. Primero balancéalo hacia adelante y hacia atrás. Luego, con decisión, gíralo rápido, dando una vuelta completa sobre tu cabeza. ¡El agua no se cae! Sofi no lo puede creer. El agua quiere seguir derecho, por inercia, y el fondo del balde la empuja hacia el centro del círculo. Es la misma física del loop. Pero ojo: si giras muy despacio, el agua sí se cae. Por eso, si te mojas, ¡ya sabes que ibas muy lento!",
+  "texto_tts": "¡Misión balde! Hazlo al aire libre, en un patio amplio, con un adulto y lejos de otras personas. Pon un poquito de agua en un balde pequeño con asa. Primero balancéalo hacia adelante y hacia atrás. Luego, con decisión, gíralo rápido, dando una vuelta completa sobre tu cabeza. ¡El agua no se cae! Sofi no lo puede creer. El agua quiere seguir derecho, por inercia, y el fondo del balde la empuja hacia el centro del círculo. Es la misma física del loop. Pero ojo: si giras muy despacio, el agua sí se cae. Por eso, si te mojas, ¡ya sabes que ibas muy lento!",
+  "modelo": "eleven_v3",
+  "duracion": 51.84,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "balde!",
+      "inicio": 0.68,
+      "fin": 1.36
+    },
+    {
+      "texto": "Hazlo",
+      "inicio": 1.54,
+      "fin": 2.16
+    },
+    {
+      "texto": "al",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "aire",
+      "inicio": 2.384,
+      "fin": 2.64
+    },
+    {
+      "texto": "libre,",
+      "inicio": 2.72,
+      "fin": 3.6
+    },
+    {
+      "texto": "en",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "un",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "patio",
+      "inicio": 3.987,
+      "fin": 4.32
+    },
+    {
+      "texto": "amplio,",
+      "inicio": 4.432,
+      "fin": 5.36
+    },
+    {
+      "texto": "con",
+      "inicio": 5.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "un",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "texto": "adulto",
+      "inicio": 5.867,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.64,
+      "fin": 6.8
+    },
+    {
+      "texto": "lejos",
+      "inicio": 6.933,
+      "fin": 7.36
+    },
+    {
+      "texto": "de",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "otras",
+      "inicio": 7.587,
+      "fin": 7.92
+    },
+    {
+      "texto": "personas.",
+      "inicio": 8.0,
+      "fin": 8.88
+    },
+    {
+      "texto": "Pon",
+      "inicio": 9.02,
+      "fin": 9.44
+    },
+    {
+      "texto": "un",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "poquito",
+      "inicio": 9.653,
+      "fin": 10.0
+    },
+    {
+      "texto": "de",
+      "inicio": 10.08,
+      "fin": 10.24
+    },
+    {
+      "texto": "agua",
+      "inicio": 10.32,
+      "fin": 10.64
+    },
+    {
+      "texto": "en",
+      "inicio": 10.747,
+      "fin": 10.96
+    },
+    {
+      "texto": "un",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "balde",
+      "inicio": 11.18,
+      "fin": 11.44
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 11.52,
+      "fin": 12.08
+    },
+    {
+      "texto": "con",
+      "inicio": 12.16,
+      "fin": 12.4
+    },
+    {
+      "texto": "asa.",
+      "inicio": 12.48,
+      "fin": 13.04
+    },
+    {
+      "texto": "Primero",
+      "inicio": 13.168,
+      "fin": 13.92
+    },
+    {
+      "texto": "balancéalo",
+      "inicio": 14.0,
+      "fin": 14.88
+    },
+    {
+      "texto": "hacia",
+      "inicio": 14.92,
+      "fin": 15.12
+    },
+    {
+      "texto": "adelante",
+      "inicio": 15.184,
+      "fin": 15.84
+    },
+    {
+      "texto": "y",
+      "inicio": 15.96,
+      "fin": 16.08
+    },
+    {
+      "texto": "hacia",
+      "inicio": 16.12,
+      "fin": 16.32
+    },
+    {
+      "texto": "atrás.",
+      "inicio": 16.4,
+      "fin": 17.2
+    },
+    {
+      "texto": "Luego,",
+      "inicio": 17.4,
+      "fin": 18.08
+    },
+    {
+      "texto": "con",
+      "inicio": 18.12,
+      "fin": 18.24
+    },
+    {
+      "texto": "decisión,",
+      "inicio": 18.32,
+      "fin": 19.52
+    },
+    {
+      "texto": "gíralo",
+      "inicio": 19.6,
+      "fin": 20.08
+    },
+    {
+      "texto": "rápido,",
+      "inicio": 20.16,
+      "fin": 20.96
+    },
+    {
+      "texto": "dando",
+      "inicio": 21.04,
+      "fin": 21.44
+    },
+    {
+      "texto": "una",
+      "inicio": 21.5,
+      "fin": 21.68
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 21.728,
+      "fin": 22.08
+    },
+    {
+      "texto": "completa",
+      "inicio": 22.178,
+      "fin": 22.96
+    },
+    {
+      "texto": "sobre",
+      "inicio": 23.013,
+      "fin": 23.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 23.52,
+      "fin": 24.32
+    },
+    {
+      "texto": "¡El",
+      "inicio": 24.48,
+      "fin": 24.8
+    },
+    {
+      "texto": "agua",
+      "inicio": 24.896,
+      "fin": 25.28
+    },
+    {
+      "texto": "no",
+      "inicio": 25.467,
+      "fin": 25.84
+    },
+    {
+      "texto": "se",
+      "inicio": 25.947,
+      "fin": 26.16
+    },
+    {
+      "texto": "cae!",
+      "inicio": 26.24,
+      "fin": 26.8
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 26.94,
+      "fin": 27.52
+    },
+    {
+      "texto": "no",
+      "inicio": 27.6,
+      "fin": 27.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.813,
+      "fin": 27.92
+    },
+    {
+      "texto": "puede",
+      "inicio": 27.987,
+      "fin": 28.32
+    },
+    {
+      "texto": "creer.",
+      "inicio": 28.38,
+      "fin": 28.88
+    },
+    {
+      "texto": "El",
+      "inicio": 29.067,
+      "fin": 29.44
+    },
+    {
+      "texto": "agua",
+      "inicio": 29.504,
+      "fin": 29.76
+    },
+    {
+      "texto": "quiere",
+      "inicio": 29.817,
+      "fin": 30.16
+    },
+    {
+      "texto": "seguir",
+      "inicio": 30.217,
+      "fin": 30.56
+    },
+    {
+      "texto": "derecho,",
+      "inicio": 30.64,
+      "fin": 31.44
+    },
+    {
+      "texto": "por",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "inercia,",
+      "inicio": 31.653,
+      "fin": 32.56
+    },
+    {
+      "texto": "y",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "el",
+      "inicio": 32.853,
+      "fin": 32.96
+    },
+    {
+      "texto": "fondo",
+      "inicio": 33.04,
+      "fin": 33.44
+    },
+    {
+      "texto": "del",
+      "inicio": 33.5,
+      "fin": 33.68
+    },
+    {
+      "texto": "balde",
+      "inicio": 33.76,
+      "fin": 34.16
+    },
+    {
+      "texto": "la",
+      "inicio": 34.347,
+      "fin": 34.72
+    },
+    {
+      "texto": "empuja",
+      "inicio": 34.827,
+      "fin": 35.44
+    },
+    {
+      "texto": "hacia",
+      "inicio": 35.507,
+      "fin": 35.84
+    },
+    {
+      "texto": "el",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "centro",
+      "inicio": 36.069,
+      "fin": 36.48
+    },
+    {
+      "texto": "del",
+      "inicio": 36.54,
+      "fin": 36.72
+    },
+    {
+      "texto": "círculo.",
+      "inicio": 36.8,
+      "fin": 37.68
+    },
+    {
+      "texto": "Es",
+      "inicio": 37.84,
+      "fin": 38.16
+    },
+    {
+      "texto": "la",
+      "inicio": 38.213,
+      "fin": 38.32
+    },
+    {
+      "texto": "misma",
+      "inicio": 38.427,
+      "fin": 38.96
+    },
+    {
+      "texto": "física",
+      "inicio": 39.06,
+      "fin": 39.52
+    },
+    {
+      "texto": "del",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "loop.",
+      "inicio": 39.776,
+      "fin": 40.32
+    },
+    {
+      "texto": "Pero",
+      "inicio": 40.416,
+      "fin": 40.8
+    },
+    {
+      "texto": "ojo:",
+      "inicio": 40.92,
+      "fin": 41.36
+    },
+    {
+      "texto": "si",
+      "inicio": 41.573,
+      "fin": 42.0
+    },
+    {
+      "texto": "giras",
+      "inicio": 42.08,
+      "fin": 42.48
+    },
+    {
+      "texto": "muy",
+      "inicio": 42.62,
+      "fin": 43.04
+    },
+    {
+      "texto": "despacio,",
+      "inicio": 43.12,
+      "fin": 44.32
+    },
+    {
+      "texto": "el",
+      "inicio": 44.4,
+      "fin": 44.56
+    },
+    {
+      "texto": "agua",
+      "inicio": 44.656,
+      "fin": 45.04
+    },
+    {
+      "texto": "sí",
+      "inicio": 45.2,
+      "fin": 45.52
+    },
+    {
+      "texto": "se",
+      "inicio": 45.6,
+      "fin": 45.76
+    },
+    {
+      "texto": "cae.",
+      "inicio": 45.84,
+      "fin": 46.24
+    },
+    {
+      "texto": "Por",
+      "inicio": 46.4,
+      "fin": 46.88
+    },
+    {
+      "texto": "eso,",
+      "inicio": 46.98,
+      "fin": 47.36
+    },
+    {
+      "texto": "si",
+      "inicio": 47.44,
+      "fin": 47.6
+    },
+    {
+      "texto": "te",
+      "inicio": 47.653,
+      "fin": 47.76
+    },
+    {
+      "texto": "mojas,",
+      "inicio": 47.84,
+      "fin": 48.64
+    },
+    {
+      "texto": "¡ya",
+      "inicio": 48.8,
+      "fin": 49.12
+    },
+    {
+      "texto": "sabes",
+      "inicio": 49.2,
+      "fin": 49.68
+    },
+    {
+      "texto": "que",
+      "inicio": 49.74,
+      "fin": 49.92
+    },
+    {
+      "texto": "ibas",
+      "inicio": 50.0,
+      "fin": 50.4
+    },
+    {
+      "texto": "muy",
+      "inicio": 50.54,
+      "fin": 50.96
+    },
+    {
+      "texto": "lento!",
+      "inicio": 51.04,
+      "fin": 51.84
+    }
+  ]
+}

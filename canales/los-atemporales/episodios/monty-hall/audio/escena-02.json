@@ -1,0 +1,466 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Este acertijo se llama el problema de Monty Hall, por el presentador de un concurso de televisión. Y ha hecho discutir a profesores, a matemáticos y hasta a inteligencias artificiales. Mis cálculos dicen que cambiar es mejor. Mi intuición dice cincuenta y cincuenta. Error del sistema. Tranquilo, Tempo, a todos nos pasa. Al final te dejo un reto con cuatro puertas.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Este acertijo se llama el problema de Monty Hall, por el presentador de un concurso de televisión. Y ha hecho discutir a profesores, a matemáticos y hasta a inteligencias artificiales. {tempo}Mis cálculos dicen que cambiar es mejor. Mi intuición dice cincuenta y cincuenta. Error del sistema.{/tempo} Tranquilo, Tempo, a todos nos pasa. Al final te dejo un reto con cuatro puertas.",
+  "modelo": "eleven_v3",
+  "duracion": 40.357,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.126,
+      "fin": 0.2
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.213,
+      "fin": 1.2
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.248,
+      "fin": 2.0
+    },
+    {
+      "texto": "al",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.227,
+      "fin": 2.56
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 2.98,
+      "fin": 3.04
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.109,
+      "fin": 3.76
+    },
+    {
+      "texto": "no",
+      "inicio": 3.867,
+      "fin": 4.08
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.16,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.64,
+      "fin": 5.68
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.74,
+      "fin": 5.92
+    },
+    {
+      "texto": "el",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "profe",
+      "inicio": 6.04,
+      "fin": 6.32
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.387,
+      "fin": 6.8
+    },
+    {
+      "texto": "y",
+      "inicio": 6.96,
+      "fin": 7.12
+    },
+    {
+      "texto": "este",
+      "inicio": 7.184,
+      "fin": 7.44
+    },
+    {
+      "texto": "video",
+      "inicio": 7.52,
+      "fin": 7.92
+    },
+    {
+      "texto": "es",
+      "inicio": 8.027,
+      "fin": 8.24
+    },
+    {
+      "texto": "para",
+      "inicio": 8.272,
+      "fin": 8.4
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 8.467,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.307,
+      "fin": 9.52
+    },
+    {
+      "texto": "noveno",
+      "inicio": 9.6,
+      "fin": 10.16
+    },
+    {
+      "texto": "a",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "once.",
+      "inicio": 10.64,
+      "fin": 11.04
+    },
+    {
+      "texto": "Este",
+      "inicio": 11.28,
+      "fin": 12.24
+    },
+    {
+      "texto": "acertijo",
+      "inicio": 12.293,
+      "fin": 12.8
+    },
+    {
+      "texto": "se",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "llama",
+      "inicio": 13.027,
+      "fin": 13.36
+    },
+    {
+      "texto": "el",
+      "inicio": 13.44,
+      "fin": 13.6
+    },
+    {
+      "texto": "problema",
+      "inicio": 13.662,
+      "fin": 14.16
+    },
+    {
+      "texto": "de",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "Monty",
+      "inicio": 14.304,
+      "fin": 14.64
+    },
+    {
+      "texto": "Hall,",
+      "inicio": 14.72,
+      "fin": 15.12
+    },
+    {
+      "texto": "por",
+      "inicio": 15.26,
+      "fin": 15.68
+    },
+    {
+      "texto": "el",
+      "inicio": 15.707,
+      "fin": 15.76
+    },
+    {
+      "texto": "presentador",
+      "inicio": 15.82,
+      "fin": 16.48
+    },
+    {
+      "texto": "de",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "un",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "concurso",
+      "inicio": 16.7,
+      "fin": 17.2
+    },
+    {
+      "texto": "de",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "televisión.",
+      "inicio": 17.34,
+      "fin": 18.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.48,
+      "fin": 18.88
+    },
+    {
+      "texto": "ha",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "hecho",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "discutir",
+      "inicio": 19.248,
+      "fin": 19.76
+    },
+    {
+      "texto": "a",
+      "inicio": 19.92,
+      "fin": 20.08
+    },
+    {
+      "texto": "profesores,",
+      "inicio": 20.149,
+      "fin": 21.36
+    },
+    {
+      "texto": "a",
+      "inicio": 21.4,
+      "fin": 21.44
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 21.48,
+      "fin": 22.48
+    },
+    {
+      "texto": "y",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "texto": "hasta",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "texto": "a",
+      "inicio": 23.28,
+      "fin": 23.36
+    },
+    {
+      "texto": "inteligencias",
+      "inicio": 23.41,
+      "fin": 24.08
+    },
+    {
+      "texto": "artificiales.",
+      "inicio": 24.12,
+      "fin": 25.04
+    },
+    {
+      "texto": "Mis",
+      "inicio": 25.29,
+      "fin": 25.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cálculos",
+      "inicio": 25.57,
+      "fin": 26.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dicen",
+      "inicio": 26.17,
+      "fin": 26.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "que",
+      "inicio": 26.61,
+      "fin": 26.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 26.81,
+      "fin": 27.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "es",
+      "inicio": 27.503,
+      "fin": 27.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mejor.",
+      "inicio": 27.863,
+      "fin": 28.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Mi",
+      "inicio": 28.783,
+      "fin": 29.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "intuición",
+      "inicio": 29.59,
+      "fin": 30.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dice",
+      "inicio": 30.33,
+      "fin": 30.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 30.85,
+      "fin": 31.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 31.57,
+      "fin": 31.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 31.73,
+      "fin": 32.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Error",
+      "inicio": 32.623,
+      "fin": 34.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 34.13,
+      "fin": 34.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "sistema.",
+      "inicio": 34.32,
+      "fin": 34.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Tranquilo,",
+      "inicio": 35.157,
+      "fin": 35.717
+    },
+    {
+      "texto": "Tempo,",
+      "inicio": 35.744,
+      "fin": 36.037
+    },
+    {
+      "texto": "a",
+      "inicio": 36.077,
+      "fin": 36.117
+    },
+    {
+      "texto": "todos",
+      "inicio": 36.17,
+      "fin": 36.437
+    },
+    {
+      "texto": "nos",
+      "inicio": 36.477,
+      "fin": 36.597
+    },
+    {
+      "texto": "pasa.",
+      "inicio": 36.661,
+      "fin": 36.997
+    },
+    {
+      "texto": "Al",
+      "inicio": 37.05,
+      "fin": 37.157
+    },
+    {
+      "texto": "final",
+      "inicio": 37.25,
+      "fin": 37.717
+    },
+    {
+      "texto": "te",
+      "inicio": 37.877,
+      "fin": 38.197
+    },
+    {
+      "texto": "dejo",
+      "inicio": 38.224,
+      "fin": 38.357
+    },
+    {
+      "texto": "un",
+      "inicio": 38.41,
+      "fin": 38.517
+    },
+    {
+      "texto": "reto",
+      "inicio": 38.597,
+      "fin": 38.917
+    },
+    {
+      "texto": "con",
+      "inicio": 38.997,
+      "fin": 39.237
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 39.294,
+      "fin": 39.637
+    },
+    {
+      "texto": "puertas.",
+      "inicio": 39.69,
+      "fin": 40.357
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "num": "07",
+  "titulo": "Misión 2: el mesón",
+  "texto": "Misión número dos: el mesón. La memoria RAM es el lugar donde el computador pone lo que está usando ahora mismo. El juego que tienes abierto, la página que estás viendo, la canción que suena. Todo eso está sobre el mesón. ¿Por qué no lo saca directamente de la despensa? Porque el mesón está al lado del chef, y es muchísimo más rápido. Así el chef no tiene que caminar cada vez que necesita algo.",
+  "texto_tts": "Misión número dos: el mesón. La memoria RAM es el lugar donde el computador pone lo que está usando ahora mismo. El juego que tienes abierto, la página que estás viendo, la canción que suena. Todo eso está sobre el mesón. ¿Por qué no lo saca directamente de la despensa? Porque el mesón está al lado del chef, y es muchísimo más rápido. Así el chef no tiene que caminar cada vez que necesita algo.",
+  "modelo": "eleven_v3",
+  "duracion": 29.36,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "número",
+      "inicio": 0.457,
+      "fin": 0.8
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.9,
+      "fin": 1.56
+    },
+    {
+      "texto": "el",
+      "inicio": 1.68,
+      "fin": 1.92
+    },
+    {
+      "texto": "mesón.",
+      "inicio": 2.0,
+      "fin": 2.96
+    },
+    {
+      "texto": "La",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "memoria",
+      "inicio": 3.49,
+      "fin": 3.84
+    },
+    {
+      "texto": "RAM",
+      "inicio": 3.92,
+      "fin": 4.16
+    },
+    {
+      "texto": "es",
+      "inicio": 4.267,
+      "fin": 4.48
+    },
+    {
+      "texto": "el",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "lugar",
+      "inicio": 4.613,
+      "fin": 4.88
+    },
+    {
+      "texto": "donde",
+      "inicio": 4.92,
+      "fin": 5.12
+    },
+    {
+      "texto": "el",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "computador",
+      "inicio": 5.257,
+      "fin": 5.84
+    },
+    {
+      "texto": "pone",
+      "inicio": 5.92,
+      "fin": 6.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.293,
+      "fin": 6.4
+    },
+    {
+      "texto": "que",
+      "inicio": 6.42,
+      "fin": 6.48
+    },
+    {
+      "texto": "está",
+      "inicio": 6.544,
+      "fin": 6.8
+    },
+    {
+      "texto": "usando",
+      "inicio": 6.869,
+      "fin": 7.28
+    },
+    {
+      "texto": "ahora",
+      "inicio": 7.373,
+      "fin": 7.84
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 7.907,
+      "fin": 8.76
+    },
+    {
+      "texto": "El",
+      "inicio": 8.933,
+      "fin": 9.28
+    },
+    {
+      "texto": "juego",
+      "inicio": 9.333,
+      "fin": 9.6
+    },
+    {
+      "texto": "que",
+      "inicio": 9.62,
+      "fin": 9.68
+    },
+    {
+      "texto": "tienes",
+      "inicio": 9.737,
+      "fin": 10.08
+    },
+    {
+      "texto": "abierto,",
+      "inicio": 10.12,
+      "fin": 11.12
+    },
+    {
+      "texto": "la",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "página",
+      "inicio": 11.269,
+      "fin": 11.68
+    },
+    {
+      "texto": "que",
+      "inicio": 11.7,
+      "fin": 11.76
+    },
+    {
+      "texto": "estás",
+      "inicio": 11.8,
+      "fin": 12.08
+    },
+    {
+      "texto": "viendo,",
+      "inicio": 12.133,
+      "fin": 13.04
+    },
+    {
+      "texto": "la",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "canción",
+      "inicio": 13.2,
+      "fin": 13.68
+    },
+    {
+      "texto": "que",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "suena.",
+      "inicio": 13.893,
+      "fin": 14.32
+    },
+    {
+      "texto": "Todo",
+      "inicio": 14.512,
+      "fin": 15.28
+    },
+    {
+      "texto": "eso",
+      "inicio": 15.36,
+      "fin": 15.6
+    },
+    {
+      "texto": "está",
+      "inicio": 15.68,
+      "fin": 16.0
+    },
+    {
+      "texto": "sobre",
+      "inicio": 16.053,
+      "fin": 16.32
+    },
+    {
+      "texto": "el",
+      "inicio": 16.347,
+      "fin": 16.4
+    },
+    {
+      "texto": "mesón.",
+      "inicio": 16.46,
+      "fin": 16.88
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "qué",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "no",
+      "inicio": 17.973,
+      "fin": 18.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.107,
+      "fin": 18.16
+    },
+    {
+      "texto": "saca",
+      "inicio": 18.22,
+      "fin": 18.48
+    },
+    {
+      "texto": "directamente",
+      "inicio": 18.537,
+      "fin": 19.2
+    },
+    {
+      "texto": "de",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "la",
+      "inicio": 19.387,
+      "fin": 19.44
+    },
+    {
+      "texto": "despensa?",
+      "inicio": 19.488,
+      "fin": 20.16
+    },
+    {
+      "texto": "Porque",
+      "inicio": 20.42,
+      "fin": 21.28
+    },
+    {
+      "texto": "el",
+      "inicio": 21.307,
+      "fin": 21.36
+    },
+    {
+      "texto": "mesón",
+      "inicio": 21.42,
+      "fin": 21.84
+    },
+    {
+      "texto": "está",
+      "inicio": 21.92,
+      "fin": 22.24
+    },
+    {
+      "texto": "al",
+      "inicio": 22.267,
+      "fin": 22.32
+    },
+    {
+      "texto": "lado",
+      "inicio": 22.384,
+      "fin": 22.64
+    },
+    {
+      "texto": "del",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "chef,",
+      "inicio": 22.88,
+      "fin": 23.68
+    },
+    {
+      "texto": "y",
+      "inicio": 23.72,
+      "fin": 23.76
+    },
+    {
+      "texto": "es",
+      "inicio": 23.84,
+      "fin": 24.0
+    },
+    {
+      "texto": "muchísimo",
+      "inicio": 24.064,
+      "fin": 24.64
+    },
+    {
+      "texto": "más",
+      "inicio": 24.7,
+      "fin": 24.88
+    },
+    {
+      "texto": "rápido.",
+      "inicio": 24.949,
+      "fin": 25.44
+    },
+    {
+      "texto": "Así",
+      "inicio": 25.707,
+      "fin": 26.32
+    },
+    {
+      "texto": "el",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "chef",
+      "inicio": 26.464,
+      "fin": 26.72
+    },
+    {
+      "texto": "no",
+      "inicio": 26.773,
+      "fin": 26.88
+    },
+    {
+      "texto": "tiene",
+      "inicio": 26.92,
+      "fin": 27.12
+    },
+    {
+      "texto": "que",
+      "inicio": 27.16,
+      "fin": 27.28
+    },
+    {
+      "texto": "caminar",
+      "inicio": 27.32,
+      "fin": 27.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.76,
+      "fin": 28.08
+    },
+    {
+      "texto": "vez",
+      "inicio": 28.14,
+      "fin": 28.32
+    },
+    {
+      "texto": "que",
+      "inicio": 28.36,
+      "fin": 28.48
+    },
+    {
+      "texto": "necesita",
+      "inicio": 28.542,
+      "fin": 29.04
+    },
+    {
+      "texto": "algo.",
+      "inicio": 29.104,
+      "fin": 29.36
+    }
+  ]
+}

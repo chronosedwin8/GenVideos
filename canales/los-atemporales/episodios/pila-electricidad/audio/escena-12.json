@@ -1,0 +1,495 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Un control remoto tiene dos pilas AA de uno coma cinco voltios, conectadas en serie y bien puestas. ¿Qué voltaje recibe? A: uno coma cinco voltios. B: tres voltios. C: cero coma setenta y cinco voltios. Cinco segundos. ¡La respuesta es la B! En serie, los voltajes se suman. Ahora la pregunta difícil: ¿y si pones una de las dos al revés? Piénsalo. Los voltajes se restan, uno coma cinco menos uno coma cinco: cero voltios. El control no funciona. Cuéntame en los comentarios si alguna vez te pasó esto, y cuánto tardaste en descubrirlo.",
+  "texto_tts": "Tu reto. Un control remoto tiene dos pilas AA de uno coma cinco voltios, conectadas en serie y bien puestas. ¿Qué voltaje recibe? A: uno coma cinco voltios. B: tres voltios. C: cero coma setenta y cinco voltios. Cinco segundos. ¡La respuesta es la B! En serie, los voltajes se suman. Ahora la pregunta difícil: ¿y si pones una de las dos al revés? Piénsalo. Los voltajes se restan, uno coma cinco menos uno coma cinco: cero voltios. El control no funciona. Cuéntame en los comentarios si alguna vez te pasó esto, y cuánto tardaste en descubrirlo.",
+  "modelo": "eleven_v3",
+  "duracion": 49.76,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.133,
+      "fin": 0.56
+    },
+    {
+      "texto": "Un",
+      "inicio": 0.667,
+      "fin": 0.88
+    },
+    {
+      "texto": "control",
+      "inicio": 0.92,
+      "fin": 1.2
+    },
+    {
+      "texto": "remoto",
+      "inicio": 1.26,
+      "fin": 1.76
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.84,
+      "fin": 2.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.3,
+      "fin": 2.48
+    },
+    {
+      "texto": "pilas",
+      "inicio": 2.56,
+      "fin": 3.2
+    },
+    {
+      "texto": "AA",
+      "inicio": 3.387,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.92,
+      "fin": 4.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "cinco",
+      "inicio": 4.773,
+      "fin": 5.04
+    },
+    {
+      "texto": "voltios,",
+      "inicio": 5.12,
+      "fin": 6.0
+    },
+    {
+      "texto": "conectadas",
+      "inicio": 6.057,
+      "fin": 6.72
+    },
+    {
+      "texto": "en",
+      "inicio": 6.8,
+      "fin": 6.96
+    },
+    {
+      "texto": "serie",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 7.84
+    },
+    {
+      "texto": "bien",
+      "inicio": 7.904,
+      "fin": 8.16
+    },
+    {
+      "texto": "puestas.",
+      "inicio": 8.24,
+      "fin": 8.88
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 9.24,
+      "fin": 9.68
+    },
+    {
+      "texto": "voltaje",
+      "inicio": 9.744,
+      "fin": 10.24
+    },
+    {
+      "texto": "recibe?",
+      "inicio": 10.3,
+      "fin": 11.24
+    },
+    {
+      "texto": "A:",
+      "inicio": 11.46,
+      "fin": 11.76
+    },
+    {
+      "texto": "uno",
+      "inicio": 11.9,
+      "fin": 12.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.368,
+      "fin": 12.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 12.613,
+      "fin": 12.88
+    },
+    {
+      "texto": "voltios.",
+      "inicio": 12.96,
+      "fin": 13.6
+    },
+    {
+      "texto": "B:",
+      "inicio": 14.04,
+      "fin": 14.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "voltios.",
+      "inicio": 15.376,
+      "fin": 16.16
+    },
+    {
+      "texto": "C:",
+      "inicio": 16.56,
+      "fin": 17.12
+    },
+    {
+      "texto": "cero",
+      "inicio": 17.32,
+      "fin": 17.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 17.744,
+      "fin": 18.0
+    },
+    {
+      "texto": "setenta",
+      "inicio": 18.06,
+      "fin": 18.48
+    },
+    {
+      "texto": "y",
+      "inicio": 18.52,
+      "fin": 18.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 18.627,
+      "fin": 18.96
+    },
+    {
+      "texto": "voltios.",
+      "inicio": 19.024,
+      "fin": 19.68
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 19.84,
+      "fin": 20.4
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 20.471,
+      "fin": 22.16
+    },
+    {
+      "texto": "¡La",
+      "inicio": 23.4,
+      "fin": 24.72
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 24.776,
+      "fin": 25.28
+    },
+    {
+      "texto": "es",
+      "inicio": 25.333,
+      "fin": 25.44
+    },
+    {
+      "texto": "la",
+      "inicio": 25.573,
+      "fin": 25.84
+    },
+    {
+      "texto": "B!",
+      "inicio": 26.04,
+      "fin": 26.48
+    },
+    {
+      "texto": "En",
+      "inicio": 26.693,
+      "fin": 27.12
+    },
+    {
+      "texto": "serie,",
+      "inicio": 27.2,
+      "fin": 27.76
+    },
+    {
+      "texto": "los",
+      "inicio": 27.8,
+      "fin": 27.92
+    },
+    {
+      "texto": "voltajes",
+      "inicio": 27.984,
+      "fin": 28.48
+    },
+    {
+      "texto": "se",
+      "inicio": 28.533,
+      "fin": 28.64
+    },
+    {
+      "texto": "suman.",
+      "inicio": 28.7,
+      "fin": 29.12
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 29.387,
+      "fin": 30.08
+    },
+    {
+      "texto": "la",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 30.204,
+      "fin": 30.56
+    },
+    {
+      "texto": "difícil:",
+      "inicio": 30.62,
+      "fin": 31.2
+    },
+    {
+      "texto": "¿y",
+      "inicio": 31.4,
+      "fin": 31.68
+    },
+    {
+      "texto": "si",
+      "inicio": 31.707,
+      "fin": 31.76
+    },
+    {
+      "texto": "pones",
+      "inicio": 31.84,
+      "fin": 32.24
+    },
+    {
+      "texto": "una",
+      "inicio": 32.32,
+      "fin": 32.56
+    },
+    {
+      "texto": "de",
+      "inicio": 32.587,
+      "fin": 32.64
+    },
+    {
+      "texto": "las",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 32.88,
+      "fin": 33.12
+    },
+    {
+      "texto": "al",
+      "inicio": 33.253,
+      "fin": 33.52
+    },
+    {
+      "texto": "revés?",
+      "inicio": 33.58,
+      "fin": 34.16
+    },
+    {
+      "texto": "Piénsalo.",
+      "inicio": 34.427,
+      "fin": 35.76
+    },
+    {
+      "texto": "Los",
+      "inicio": 35.84,
+      "fin": 36.08
+    },
+    {
+      "texto": "voltajes",
+      "inicio": 36.144,
+      "fin": 36.64
+    },
+    {
+      "texto": "se",
+      "inicio": 36.693,
+      "fin": 36.8
+    },
+    {
+      "texto": "restan,",
+      "inicio": 36.88,
+      "fin": 37.76
+    },
+    {
+      "texto": "uno",
+      "inicio": 37.8,
+      "fin": 37.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 37.984,
+      "fin": 38.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 38.307,
+      "fin": 38.64
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.76,
+      "fin": 39.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 39.4,
+      "fin": 39.52
+    },
+    {
+      "texto": "coma",
+      "inicio": 39.6,
+      "fin": 39.92
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 39.973,
+      "fin": 40.96
+    },
+    {
+      "texto": "cero",
+      "inicio": 41.0,
+      "fin": 41.2
+    },
+    {
+      "texto": "voltios.",
+      "inicio": 41.28,
+      "fin": 41.92
+    },
+    {
+      "texto": "El",
+      "inicio": 42.08,
+      "fin": 42.4
+    },
+    {
+      "texto": "control",
+      "inicio": 42.46,
+      "fin": 42.88
+    },
+    {
+      "texto": "no",
+      "inicio": 43.04,
+      "fin": 43.36
+    },
+    {
+      "texto": "funciona.",
+      "inicio": 43.422,
+      "fin": 44.0
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 44.347,
+      "fin": 45.28
+    },
+    {
+      "texto": "en",
+      "inicio": 45.307,
+      "fin": 45.36
+    },
+    {
+      "texto": "los",
+      "inicio": 45.38,
+      "fin": 45.44
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 45.493,
+      "fin": 46.08
+    },
+    {
+      "texto": "si",
+      "inicio": 46.107,
+      "fin": 46.16
+    },
+    {
+      "texto": "alguna",
+      "inicio": 46.206,
+      "fin": 46.48
+    },
+    {
+      "texto": "vez",
+      "inicio": 46.54,
+      "fin": 46.72
+    },
+    {
+      "texto": "te",
+      "inicio": 46.747,
+      "fin": 46.8
+    },
+    {
+      "texto": "pasó",
+      "inicio": 46.86,
+      "fin": 47.12
+    },
+    {
+      "texto": "esto,",
+      "inicio": 47.2,
+      "fin": 47.6
+    },
+    {
+      "texto": "y",
+      "inicio": 47.8,
+      "fin": 48.0
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 48.08,
+      "fin": 48.48
+    },
+    {
+      "texto": "tardaste",
+      "inicio": 48.528,
+      "fin": 48.96
+    },
+    {
+      "texto": "en",
+      "inicio": 48.987,
+      "fin": 49.04
+    },
+    {
+      "texto": "descubrirlo.",
+      "inicio": 49.072,
+      "fin": 49.76
+    }
+  ]
+}

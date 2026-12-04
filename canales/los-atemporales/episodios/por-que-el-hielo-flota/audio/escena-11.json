@@ -1,0 +1,625 @@
+{
+  "num": "11",
+  "titulo": "Caso actual: el final del iceberg gigante",
+  "texto": "Archivo de dos mil veinticinco: el iceberg más grande del mundo se rompió en pedazos. Así es. Se llamaba A23a, y durante años fue el iceberg más grande del planeta. ¡Era más grande que muchas ciudades juntas! Se había separado de la Antártida hace casi cuarenta años, y estuvo mucho tiempo atascado. En dos mil veinticinco viajó hacia el norte, donde el agua es más cálida. En marzo encalló cerca de una isla llamada Georgia del Sur. Y durante ese año, el agua tibia y las olas lo fueron rompiendo en pedazos cada vez más pequeños. Los satélites tomaron fotos de todo su viaje. Y en todas, ¿sabes qué hacía? Flotar, con casi todo su cuerpo escondido bajo el agua.",
+  "texto_tts": "{tempo}Archivo de dos mil veinticinco: el iceberg más grande del mundo se rompió en pedazos.{/tempo} Así es. Se llamaba A23a, y durante años fue el iceberg más grande del planeta. ¡Era más grande que muchas ciudades juntas! Se había separado de la Antártida hace casi cuarenta años, y estuvo mucho tiempo atascado. En dos mil veinticinco viajó hacia el norte, donde el agua es más cálida. En marzo encalló cerca de una isla llamada Georgia del Sur. Y durante ese año, el agua tibia y las olas lo fueron rompiendo en pedazos cada vez más pequeños. Los satélites tomaron fotos de todo su viaje. Y en todas, ¿sabes qué hacía? Flotar, con casi todo su cuerpo escondido bajo el agua.",
+  "modelo": "eleven_v3",
+  "duracion": 53.467,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.453,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.6,
+      "fin": 0.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.78,
+      "fin": 0.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.013,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 2.24,
+      "fin": 2.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "iceberg",
+      "inicio": 2.63,
+      "fin": 3.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 3.2,
+      "fin": 3.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "grande",
+      "inicio": 3.497,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 3.9,
+      "fin": 4.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mundo",
+      "inicio": 4.147,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "se",
+      "inicio": 4.587,
+      "fin": 4.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "rompió",
+      "inicio": 4.86,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 5.227,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 5.34,
+      "fin": 6.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 6.347,
+      "fin": 6.587
+    },
+    {
+      "texto": "es.",
+      "inicio": 6.694,
+      "fin": 7.107
+    },
+    {
+      "texto": "Se",
+      "inicio": 7.174,
+      "fin": 7.307
+    },
+    {
+      "texto": "llamaba",
+      "inicio": 7.355,
+      "fin": 7.867
+    },
+    {
+      "texto": "A23a,",
+      "inicio": 8.027,
+      "fin": 9.387
+    },
+    {
+      "texto": "y",
+      "inicio": 9.707,
+      "fin": 10.027
+    },
+    {
+      "texto": "durante",
+      "inicio": 10.087,
+      "fin": 10.507
+    },
+    {
+      "texto": "años",
+      "inicio": 10.635,
+      "fin": 11.147
+    },
+    {
+      "texto": "fue",
+      "inicio": 11.287,
+      "fin": 11.707
+    },
+    {
+      "texto": "el",
+      "inicio": 11.734,
+      "fin": 11.787
+    },
+    {
+      "texto": "iceberg",
+      "inicio": 11.857,
+      "fin": 12.347
+    },
+    {
+      "texto": "más",
+      "inicio": 12.407,
+      "fin": 12.587
+    },
+    {
+      "texto": "grande",
+      "inicio": 12.656,
+      "fin": 13.067
+    },
+    {
+      "texto": "del",
+      "inicio": 13.107,
+      "fin": 13.227
+    },
+    {
+      "texto": "planeta.",
+      "inicio": 13.307,
+      "fin": 14.027
+    },
+    {
+      "texto": "¡Era",
+      "inicio": 14.187,
+      "fin": 14.507
+    },
+    {
+      "texto": "más",
+      "inicio": 14.567,
+      "fin": 14.747
+    },
+    {
+      "texto": "grande",
+      "inicio": 14.793,
+      "fin": 15.067
+    },
+    {
+      "texto": "que",
+      "inicio": 15.107,
+      "fin": 15.227
+    },
+    {
+      "texto": "muchas",
+      "inicio": 15.273,
+      "fin": 15.547
+    },
+    {
+      "texto": "ciudades",
+      "inicio": 15.6,
+      "fin": 16.107
+    },
+    {
+      "texto": "juntas!",
+      "inicio": 16.147,
+      "fin": 16.987
+    },
+    {
+      "texto": "Se",
+      "inicio": 17.227,
+      "fin": 17.707
+    },
+    {
+      "texto": "había",
+      "inicio": 17.76,
+      "fin": 18.027
+    },
+    {
+      "texto": "separado",
+      "inicio": 18.08,
+      "fin": 18.507
+    },
+    {
+      "texto": "de",
+      "inicio": 18.534,
+      "fin": 18.587
+    },
+    {
+      "texto": "la",
+      "inicio": 18.614,
+      "fin": 18.667
+    },
+    {
+      "texto": "Antártida",
+      "inicio": 18.747,
+      "fin": 19.307
+    },
+    {
+      "texto": "hace",
+      "inicio": 19.355,
+      "fin": 19.547
+    },
+    {
+      "texto": "casi",
+      "inicio": 19.627,
+      "fin": 19.947
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 19.974,
+      "fin": 20.707
+    },
+    {
+      "texto": "años,",
+      "inicio": 20.763,
+      "fin": 21.387
+    },
+    {
+      "texto": "y",
+      "inicio": 21.427,
+      "fin": 21.467
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 21.507,
+      "fin": 21.867
+    },
+    {
+      "texto": "mucho",
+      "inicio": 21.92,
+      "fin": 22.187
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 22.256,
+      "fin": 22.667
+    },
+    {
+      "texto": "atascado.",
+      "inicio": 22.72,
+      "fin": 23.467
+    },
+    {
+      "texto": "En",
+      "inicio": 23.707,
+      "fin": 24.187
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.227,
+      "fin": 24.347
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.407,
+      "fin": 24.587
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 24.64,
+      "fin": 25.467
+    },
+    {
+      "texto": "viajó",
+      "inicio": 25.587,
+      "fin": 26.147
+    },
+    {
+      "texto": "hacia",
+      "inicio": 26.167,
+      "fin": 26.267
+    },
+    {
+      "texto": "el",
+      "inicio": 26.32,
+      "fin": 26.427
+    },
+    {
+      "texto": "norte,",
+      "inicio": 26.467,
+      "fin": 27.387
+    },
+    {
+      "texto": "donde",
+      "inicio": 27.427,
+      "fin": 27.627
+    },
+    {
+      "texto": "el",
+      "inicio": 27.654,
+      "fin": 27.707
+    },
+    {
+      "texto": "agua",
+      "inicio": 27.771,
+      "fin": 28.027
+    },
+    {
+      "texto": "es",
+      "inicio": 28.08,
+      "fin": 28.187
+    },
+    {
+      "texto": "más",
+      "inicio": 28.227,
+      "fin": 28.347
+    },
+    {
+      "texto": "cálida.",
+      "inicio": 28.427,
+      "fin": 29.067
+    },
+    {
+      "texto": "En",
+      "inicio": 29.307,
+      "fin": 29.787
+    },
+    {
+      "texto": "marzo",
+      "inicio": 29.894,
+      "fin": 30.427
+    },
+    {
+      "texto": "encalló",
+      "inicio": 30.527,
+      "fin": 31.067
+    },
+    {
+      "texto": "cerca",
+      "inicio": 31.147,
+      "fin": 31.547
+    },
+    {
+      "texto": "de",
+      "inicio": 31.574,
+      "fin": 31.627
+    },
+    {
+      "texto": "una",
+      "inicio": 31.687,
+      "fin": 31.867
+    },
+    {
+      "texto": "isla",
+      "inicio": 31.947,
+      "fin": 32.347
+    },
+    {
+      "texto": "llamada",
+      "inicio": 32.411,
+      "fin": 32.987
+    },
+    {
+      "texto": "Georgia",
+      "inicio": 33.087,
+      "fin": 33.787
+    },
+    {
+      "texto": "del",
+      "inicio": 33.847,
+      "fin": 34.027
+    },
+    {
+      "texto": "Sur.",
+      "inicio": 34.147,
+      "fin": 34.587
+    },
+    {
+      "texto": "Y",
+      "inicio": 34.947,
+      "fin": 35.307
+    },
+    {
+      "texto": "durante",
+      "inicio": 35.367,
+      "fin": 35.787
+    },
+    {
+      "texto": "ese",
+      "inicio": 35.847,
+      "fin": 36.027
+    },
+    {
+      "texto": "año,",
+      "inicio": 36.127,
+      "fin": 36.907
+    },
+    {
+      "texto": "el",
+      "inicio": 36.96,
+      "fin": 37.067
+    },
+    {
+      "texto": "agua",
+      "inicio": 37.131,
+      "fin": 37.387
+    },
+    {
+      "texto": "tibia",
+      "inicio": 37.467,
+      "fin": 37.867
+    },
+    {
+      "texto": "y",
+      "inicio": 37.907,
+      "fin": 37.947
+    },
+    {
+      "texto": "las",
+      "inicio": 38.007,
+      "fin": 38.187
+    },
+    {
+      "texto": "olas",
+      "inicio": 38.294,
+      "fin": 38.827
+    },
+    {
+      "texto": "lo",
+      "inicio": 38.934,
+      "fin": 39.147
+    },
+    {
+      "texto": "fueron",
+      "inicio": 39.193,
+      "fin": 39.467
+    },
+    {
+      "texto": "rompiendo",
+      "inicio": 39.547,
+      "fin": 40.107
+    },
+    {
+      "texto": "en",
+      "inicio": 40.16,
+      "fin": 40.267
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 40.307,
+      "fin": 40.747
+    },
+    {
+      "texto": "cada",
+      "inicio": 40.827,
+      "fin": 41.147
+    },
+    {
+      "texto": "vez",
+      "inicio": 41.207,
+      "fin": 41.387
+    },
+    {
+      "texto": "más",
+      "inicio": 41.427,
+      "fin": 41.547
+    },
+    {
+      "texto": "pequeños.",
+      "inicio": 41.614,
+      "fin": 42.427
+    },
+    {
+      "texto": "Los",
+      "inicio": 42.627,
+      "fin": 43.227
+    },
+    {
+      "texto": "satélites",
+      "inicio": 43.307,
+      "fin": 43.947
+    },
+    {
+      "texto": "tomaron",
+      "inicio": 44.014,
+      "fin": 44.427
+    },
+    {
+      "texto": "fotos",
+      "inicio": 44.507,
+      "fin": 44.907
+    },
+    {
+      "texto": "de",
+      "inicio": 44.96,
+      "fin": 45.067
+    },
+    {
+      "texto": "todo",
+      "inicio": 45.147,
+      "fin": 45.467
+    },
+    {
+      "texto": "su",
+      "inicio": 45.547,
+      "fin": 45.707
+    },
+    {
+      "texto": "viaje.",
+      "inicio": 45.787,
+      "fin": 46.587
+    },
+    {
+      "texto": "Y",
+      "inicio": 46.747,
+      "fin": 46.907
+    },
+    {
+      "texto": "en",
+      "inicio": 46.934,
+      "fin": 46.987
+    },
+    {
+      "texto": "todas,",
+      "inicio": 47.08,
+      "fin": 47.707
+    },
+    {
+      "texto": "¿sabes",
+      "inicio": 47.747,
+      "fin": 48.027
+    },
+    {
+      "texto": "qué",
+      "inicio": 48.067,
+      "fin": 48.187
+    },
+    {
+      "texto": "hacía?",
+      "inicio": 48.227,
+      "fin": 48.747
+    },
+    {
+      "texto": "Flotar,",
+      "inicio": 48.96,
+      "fin": 50.267
+    },
+    {
+      "texto": "con",
+      "inicio": 50.307,
+      "fin": 50.427
+    },
+    {
+      "texto": "casi",
+      "inicio": 50.507,
+      "fin": 50.827
+    },
+    {
+      "texto": "todo",
+      "inicio": 50.923,
+      "fin": 51.307
+    },
+    {
+      "texto": "su",
+      "inicio": 51.36,
+      "fin": 51.467
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 51.536,
+      "fin": 51.947
+    },
+    {
+      "texto": "escondido",
+      "inicio": 52.0,
+      "fin": 52.587
+    },
+    {
+      "texto": "bajo",
+      "inicio": 52.651,
+      "fin": 52.907
+    },
+    {
+      "texto": "el",
+      "inicio": 52.934,
+      "fin": 52.987
+    },
+    {
+      "texto": "agua.",
+      "inicio": 53.067,
+      "fin": 53.467
+    }
+  ]
+}

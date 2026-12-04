@@ -1,0 +1,610 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el Mundial de las mitades",
+  "texto": "Archivo de dos mil veintiséis: el Mundial de fútbol también usó el poder de dos. ¡Esto le encanta a Mateo! En el Mundial de dos mil veintiséis jugaron cuarenta y ocho selecciones. Y por primera vez hubo una ronda de treinta y dos equipos en eliminación directa. De treinta y dos quedan dieciséis. De dieciséis, ocho. Luego cuatro, dos, y un campeón. Cada ronda deja la mitad. Es el tablero de arroz, pero al revés: en vez de duplicar, divides entre dos. ¿Y por qué treinta y dos? Porque es dos por dos por dos por dos por dos. Así el torneo puede ir partiendo a la mitad, sin que sobre nadie, hasta que queda uno solo.",
+  "texto_tts": "{tempo}Archivo de dos mil veintiséis: el Mundial de fútbol también usó el poder de dos.{/tempo} ¡Esto le encanta a Mateo! En el Mundial de dos mil veintiséis jugaron cuarenta y ocho selecciones. Y por primera vez hubo una ronda de treinta y dos equipos en eliminación directa. De treinta y dos quedan dieciséis. De dieciséis, ocho. Luego cuatro, dos, y un campeón. Cada ronda deja la mitad. Es el tablero de arroz, pero al revés: en vez de duplicar, divides entre dos. ¿Y por qué treinta y dos? Porque es dos por dos por dos por dos por dos. Así el torneo puede ir partiendo a la mitad, sin que sobre nadie, hasta que queda uno solo.",
+  "modelo": "eleven_v3",
+  "duracion": 54.187,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.453,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.62,
+      "fin": 0.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.84,
+      "fin": 0.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis:",
+      "inicio": 1.013,
+      "fin": 2.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 2.453,
+      "fin": 2.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 2.592,
+      "fin": 2.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 2.933,
+      "fin": 3.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "fútbol",
+      "inicio": 3.08,
+      "fin": 3.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "también",
+      "inicio": 3.6,
+      "fin": 4.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "usó",
+      "inicio": 4.24,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 4.507,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "poder",
+      "inicio": 4.64,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.093,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos.",
+      "inicio": 5.3,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡Esto",
+      "inicio": 6.027,
+      "fin": 6.427
+    },
+    {
+      "texto": "le",
+      "inicio": 6.454,
+      "fin": 6.507
+    },
+    {
+      "texto": "encanta",
+      "inicio": 6.587,
+      "fin": 7.227
+    },
+    {
+      "texto": "a",
+      "inicio": 7.267,
+      "fin": 7.307
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 7.387,
+      "fin": 8.027
+    },
+    {
+      "texto": "En",
+      "inicio": 8.187,
+      "fin": 8.507
+    },
+    {
+      "texto": "el",
+      "inicio": 8.534,
+      "fin": 8.587
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 8.651,
+      "fin": 9.067
+    },
+    {
+      "texto": "de",
+      "inicio": 9.094,
+      "fin": 9.147
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.187,
+      "fin": 9.307
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.347,
+      "fin": 9.467
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 9.52,
+      "fin": 10.107
+    },
+    {
+      "texto": "jugaron",
+      "inicio": 10.187,
+      "fin": 10.667
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 10.774,
+      "fin": 11.467
+    },
+    {
+      "texto": "y",
+      "inicio": 11.507,
+      "fin": 11.547
+    },
+    {
+      "texto": "ocho",
+      "inicio": 11.627,
+      "fin": 11.787
+    },
+    {
+      "texto": "selecciones.",
+      "inicio": 11.851,
+      "fin": 12.747
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.147,
+      "fin": 13.547
+    },
+    {
+      "texto": "por",
+      "inicio": 13.587,
+      "fin": 13.707
+    },
+    {
+      "texto": "primera",
+      "inicio": 13.777,
+      "fin": 14.267
+    },
+    {
+      "texto": "vez",
+      "inicio": 14.367,
+      "fin": 14.667
+    },
+    {
+      "texto": "hubo",
+      "inicio": 14.787,
+      "fin": 15.227
+    },
+    {
+      "texto": "una",
+      "inicio": 15.247,
+      "fin": 15.307
+    },
+    {
+      "texto": "ronda",
+      "inicio": 15.387,
+      "fin": 15.707
+    },
+    {
+      "texto": "de",
+      "inicio": 15.76,
+      "fin": 15.867
+    },
+    {
+      "texto": "treinta",
+      "inicio": 15.907,
+      "fin": 16.267
+    },
+    {
+      "texto": "y",
+      "inicio": 16.307,
+      "fin": 16.347
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.387,
+      "fin": 16.507
+    },
+    {
+      "texto": "equipos",
+      "inicio": 16.607,
+      "fin": 17.307
+    },
+    {
+      "texto": "en",
+      "inicio": 17.414,
+      "fin": 17.627
+    },
+    {
+      "texto": "eliminación",
+      "inicio": 17.684,
+      "fin": 18.267
+    },
+    {
+      "texto": "directa.",
+      "inicio": 18.324,
+      "fin": 18.827
+    },
+    {
+      "texto": "De",
+      "inicio": 19.174,
+      "fin": 19.867
+    },
+    {
+      "texto": "treinta",
+      "inicio": 19.927,
+      "fin": 20.267
+    },
+    {
+      "texto": "y",
+      "inicio": 20.307,
+      "fin": 20.347
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.487,
+      "fin": 20.907
+    },
+    {
+      "texto": "quedan",
+      "inicio": 20.987,
+      "fin": 21.387
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 21.447,
+      "fin": 22.347
+    },
+    {
+      "texto": "De",
+      "inicio": 22.667,
+      "fin": 23.307
+    },
+    {
+      "texto": "dieciséis,",
+      "inicio": 23.367,
+      "fin": 24.427
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 24.547,
+      "fin": 24.987
+    },
+    {
+      "texto": "Luego",
+      "inicio": 25.347,
+      "fin": 26.107
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 26.187,
+      "fin": 26.747
+    },
+    {
+      "texto": "dos,",
+      "inicio": 26.947,
+      "fin": 27.787
+    },
+    {
+      "texto": "y",
+      "inicio": 27.907,
+      "fin": 28.027
+    },
+    {
+      "texto": "un",
+      "inicio": 28.054,
+      "fin": 28.107
+    },
+    {
+      "texto": "campeón.",
+      "inicio": 28.187,
+      "fin": 28.827
+    },
+    {
+      "texto": "Cada",
+      "inicio": 29.307,
+      "fin": 30.027
+    },
+    {
+      "texto": "ronda",
+      "inicio": 30.107,
+      "fin": 30.587
+    },
+    {
+      "texto": "deja",
+      "inicio": 30.699,
+      "fin": 31.147
+    },
+    {
+      "texto": "la",
+      "inicio": 31.174,
+      "fin": 31.227
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 31.287,
+      "fin": 31.787
+    },
+    {
+      "texto": "Es",
+      "inicio": 32.107,
+      "fin": 32.747
+    },
+    {
+      "texto": "el",
+      "inicio": 32.8,
+      "fin": 32.907
+    },
+    {
+      "texto": "tablero",
+      "inicio": 32.967,
+      "fin": 33.387
+    },
+    {
+      "texto": "de",
+      "inicio": 33.414,
+      "fin": 33.467
+    },
+    {
+      "texto": "arroz,",
+      "inicio": 33.52,
+      "fin": 34.427
+    },
+    {
+      "texto": "pero",
+      "inicio": 34.459,
+      "fin": 34.587
+    },
+    {
+      "texto": "al",
+      "inicio": 34.64,
+      "fin": 34.747
+    },
+    {
+      "texto": "revés:",
+      "inicio": 34.807,
+      "fin": 36.027
+    },
+    {
+      "texto": "en",
+      "inicio": 36.08,
+      "fin": 36.187
+    },
+    {
+      "texto": "vez",
+      "inicio": 36.247,
+      "fin": 36.427
+    },
+    {
+      "texto": "de",
+      "inicio": 36.454,
+      "fin": 36.507
+    },
+    {
+      "texto": "duplicar,",
+      "inicio": 36.576,
+      "fin": 37.627
+    },
+    {
+      "texto": "divides",
+      "inicio": 37.697,
+      "fin": 38.187
+    },
+    {
+      "texto": "entre",
+      "inicio": 38.24,
+      "fin": 38.507
+    },
+    {
+      "texto": "dos.",
+      "inicio": 38.587,
+      "fin": 38.987
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 39.387,
+      "fin": 39.867
+    },
+    {
+      "texto": "por",
+      "inicio": 39.907,
+      "fin": 40.027
+    },
+    {
+      "texto": "qué",
+      "inicio": 40.067,
+      "fin": 40.187
+    },
+    {
+      "texto": "treinta",
+      "inicio": 40.227,
+      "fin": 40.587
+    },
+    {
+      "texto": "y",
+      "inicio": 40.627,
+      "fin": 40.667
+    },
+    {
+      "texto": "dos?",
+      "inicio": 40.747,
+      "fin": 41.067
+    },
+    {
+      "texto": "Porque",
+      "inicio": 41.347,
+      "fin": 42.267
+    },
+    {
+      "texto": "es",
+      "inicio": 42.374,
+      "fin": 42.587
+    },
+    {
+      "texto": "dos",
+      "inicio": 42.707,
+      "fin": 43.067
+    },
+    {
+      "texto": "por",
+      "inicio": 43.167,
+      "fin": 43.467
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.587,
+      "fin": 43.947
+    },
+    {
+      "texto": "por",
+      "inicio": 44.027,
+      "fin": 44.267
+    },
+    {
+      "texto": "dos",
+      "inicio": 44.387,
+      "fin": 44.747
+    },
+    {
+      "texto": "por",
+      "inicio": 44.827,
+      "fin": 45.067
+    },
+    {
+      "texto": "dos",
+      "inicio": 45.187,
+      "fin": 45.547
+    },
+    {
+      "texto": "por",
+      "inicio": 45.627,
+      "fin": 45.867
+    },
+    {
+      "texto": "dos.",
+      "inicio": 45.987,
+      "fin": 46.427
+    },
+    {
+      "texto": "Así",
+      "inicio": 46.747,
+      "fin": 47.467
+    },
+    {
+      "texto": "el",
+      "inicio": 47.52,
+      "fin": 47.627
+    },
+    {
+      "texto": "torneo",
+      "inicio": 47.687,
+      "fin": 48.187
+    },
+    {
+      "texto": "puede",
+      "inicio": 48.24,
+      "fin": 48.507
+    },
+    {
+      "texto": "ir",
+      "inicio": 48.587,
+      "fin": 48.747
+    },
+    {
+      "texto": "partiendo",
+      "inicio": 48.795,
+      "fin": 49.227
+    },
+    {
+      "texto": "a",
+      "inicio": 49.267,
+      "fin": 49.307
+    },
+    {
+      "texto": "la",
+      "inicio": 49.334,
+      "fin": 49.387
+    },
+    {
+      "texto": "mitad,",
+      "inicio": 49.447,
+      "fin": 50.347
+    },
+    {
+      "texto": "sin",
+      "inicio": 50.407,
+      "fin": 50.587
+    },
+    {
+      "texto": "que",
+      "inicio": 50.627,
+      "fin": 50.747
+    },
+    {
+      "texto": "sobre",
+      "inicio": 50.814,
+      "fin": 51.147
+    },
+    {
+      "texto": "nadie,",
+      "inicio": 51.207,
+      "fin": 52.347
+    },
+    {
+      "texto": "hasta",
+      "inicio": 52.387,
+      "fin": 52.587
+    },
+    {
+      "texto": "que",
+      "inicio": 52.647,
+      "fin": 52.827
+    },
+    {
+      "texto": "queda",
+      "inicio": 52.894,
+      "fin": 53.227
+    },
+    {
+      "texto": "uno",
+      "inicio": 53.347,
+      "fin": 53.707
+    },
+    {
+      "texto": "solo.",
+      "inicio": 53.787,
+      "fin": 54.187
+    }
+  ]
+}

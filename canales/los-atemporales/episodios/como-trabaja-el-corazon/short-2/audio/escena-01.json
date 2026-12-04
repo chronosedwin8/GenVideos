@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Mira tu muñeca. Esas líneas azules… ¿tienen sangre azul?",
+  "texto_tts": "[curious] Mira tu muñeca. Esas líneas azules… ¿tienen sangre azul?",
+  "modelo": "eleven_v3",
+  "duracion": 5.6,
+  "palabras": [
+    {
+      "texto": "Mira",
+      "inicio": 0.07,
+      "fin": 0.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "muñeca.",
+      "inicio": 0.4,
+      "fin": 1.48
+    },
+    {
+      "texto": "Esas",
+      "inicio": 1.627,
+      "fin": 2.08
+    },
+    {
+      "texto": "líneas",
+      "inicio": 2.133,
+      "fin": 2.48
+    },
+    {
+      "texto": "azules…",
+      "inicio": 2.587,
+      "fin": 3.84
+    },
+    {
+      "texto": "¿tienen",
+      "inicio": 4.08,
+      "fin": 4.56
+    },
+    {
+      "texto": "sangre",
+      "inicio": 4.64,
+      "fin": 5.04
+    },
+    {
+      "texto": "azul?",
+      "inicio": 5.12,
+      "fin": 5.6
+    }
+  ]
+}

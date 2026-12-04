@@ -1,0 +1,432 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "¡Sí! El administrador pide que cada huésped se pase a la habitación siguiente: el de la uno a la dos, el de la dos a la tres. Nadie se queda sin cuarto, y la uno queda libre. ¿Y si llega un bus con infinitos pasajeros? Cada huésped se pasa a la habitación del doble de su número, y quedan libres todas las impares. Es el hotel de Hilbert, y muestra lo raro que es el infinito. Lleno, pero siempre con espacio. Paradoja confirmada.",
+  "texto_tts": "¡Sí! El administrador pide que cada huésped se pase a la habitación siguiente: el de la uno a la dos, el de la dos a la tres. Nadie se queda sin cuarto, y la uno queda libre. ¿Y si llega un bus con infinitos pasajeros? Cada huésped se pasa a la habitación del doble de su número, y quedan libres todas las impares. Es el hotel de Hilbert, y muestra lo raro que es el infinito. {tempo}Lleno, pero siempre con espacio. Paradoja confirmada.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 37.13,
+  "palabras": [
+    {
+      "texto": "¡Sí!",
+      "inicio": 0.0,
+      "fin": 0.96
+    },
+    {
+      "texto": "El",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "administrador",
+      "inicio": 1.416,
+      "fin": 2.16
+    },
+    {
+      "texto": "pide",
+      "inicio": 2.24,
+      "fin": 2.56
+    },
+    {
+      "texto": "que",
+      "inicio": 2.64,
+      "fin": 2.88
+    },
+    {
+      "texto": "cada",
+      "inicio": 2.96,
+      "fin": 3.28
+    },
+    {
+      "texto": "huésped",
+      "inicio": 3.333,
+      "fin": 3.92
+    },
+    {
+      "texto": "se",
+      "inicio": 4.053,
+      "fin": 4.32
+    },
+    {
+      "texto": "pase",
+      "inicio": 4.36,
+      "fin": 4.72
+    },
+    {
+      "texto": "a",
+      "inicio": 4.8,
+      "fin": 4.88
+    },
+    {
+      "texto": "la",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "habitación",
+      "inicio": 5.0,
+      "fin": 5.44
+    },
+    {
+      "texto": "siguiente:",
+      "inicio": 5.512,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "de",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "la",
+      "inicio": 7.147,
+      "fin": 7.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.36,
+      "fin": 7.84
+    },
+    {
+      "texto": "a",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "la",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 8.32,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.827,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "la",
+      "inicio": 9.333,
+      "fin": 9.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.56,
+      "fin": 9.92
+    },
+    {
+      "texto": "a",
+      "inicio": 10.08,
+      "fin": 10.24
+    },
+    {
+      "texto": "la",
+      "inicio": 10.267,
+      "fin": 10.32
+    },
+    {
+      "texto": "tres.",
+      "inicio": 10.416,
+      "fin": 10.96
+    },
+    {
+      "texto": "Nadie",
+      "inicio": 11.14,
+      "fin": 11.76
+    },
+    {
+      "texto": "se",
+      "inicio": 11.813,
+      "fin": 11.92
+    },
+    {
+      "texto": "queda",
+      "inicio": 11.973,
+      "fin": 12.24
+    },
+    {
+      "texto": "sin",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "cuarto,",
+      "inicio": 12.48,
+      "fin": 13.04
+    },
+    {
+      "texto": "y",
+      "inicio": 13.28,
+      "fin": 13.52
+    },
+    {
+      "texto": "la",
+      "inicio": 13.573,
+      "fin": 13.68
+    },
+    {
+      "texto": "uno",
+      "inicio": 13.82,
+      "fin": 14.24
+    },
+    {
+      "texto": "queda",
+      "inicio": 14.347,
+      "fin": 14.88
+    },
+    {
+      "texto": "libre.",
+      "inicio": 14.947,
+      "fin": 15.44
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 15.92,
+      "fin": 16.48
+    },
+    {
+      "texto": "si",
+      "inicio": 16.533,
+      "fin": 16.64
+    },
+    {
+      "texto": "llega",
+      "inicio": 16.688,
+      "fin": 16.96
+    },
+    {
+      "texto": "un",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "bus",
+      "inicio": 17.14,
+      "fin": 17.44
+    },
+    {
+      "texto": "con",
+      "inicio": 17.54,
+      "fin": 17.84
+    },
+    {
+      "texto": "infinitos",
+      "inicio": 17.9,
+      "fin": 18.4
+    },
+    {
+      "texto": "pasajeros?",
+      "inicio": 18.46,
+      "fin": 19.28
+    },
+    {
+      "texto": "Cada",
+      "inicio": 19.76,
+      "fin": 20.4
+    },
+    {
+      "texto": "huésped",
+      "inicio": 20.453,
+      "fin": 20.96
+    },
+    {
+      "texto": "se",
+      "inicio": 21.04,
+      "fin": 21.2
+    },
+    {
+      "texto": "pasa",
+      "inicio": 21.248,
+      "fin": 21.44
+    },
+    {
+      "texto": "a",
+      "inicio": 21.46,
+      "fin": 21.48
+    },
+    {
+      "texto": "la",
+      "inicio": 21.493,
+      "fin": 21.52
+    },
+    {
+      "texto": "habitación",
+      "inicio": 21.56,
+      "fin": 22.08
+    },
+    {
+      "texto": "del",
+      "inicio": 22.16,
+      "fin": 22.4
+    },
+    {
+      "texto": "doble",
+      "inicio": 22.507,
+      "fin": 22.96
+    },
+    {
+      "texto": "de",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "su",
+      "inicio": 23.12,
+      "fin": 23.28
+    },
+    {
+      "texto": "número,",
+      "inicio": 23.337,
+      "fin": 24.32
+    },
+    {
+      "texto": "y",
+      "inicio": 24.36,
+      "fin": 24.4
+    },
+    {
+      "texto": "quedan",
+      "inicio": 24.448,
+      "fin": 24.72
+    },
+    {
+      "texto": "libres",
+      "inicio": 24.8,
+      "fin": 25.52
+    },
+    {
+      "texto": "todas",
+      "inicio": 25.587,
+      "fin": 25.92
+    },
+    {
+      "texto": "las",
+      "inicio": 25.96,
+      "fin": 26.08
+    },
+    {
+      "texto": "impares.",
+      "inicio": 26.16,
+      "fin": 26.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 27.147,
+      "fin": 27.84
+    },
+    {
+      "texto": "el",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "hotel",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "de",
+      "inicio": 28.267,
+      "fin": 28.32
+    },
+    {
+      "texto": "Hilbert,",
+      "inicio": 28.4,
+      "fin": 29.36
+    },
+    {
+      "texto": "y",
+      "inicio": 29.4,
+      "fin": 29.44
+    },
+    {
+      "texto": "muestra",
+      "inicio": 29.5,
+      "fin": 29.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.053,
+      "fin": 30.32
+    },
+    {
+      "texto": "raro",
+      "inicio": 30.44,
+      "fin": 30.72
+    },
+    {
+      "texto": "que",
+      "inicio": 30.8,
+      "fin": 31.04
+    },
+    {
+      "texto": "es",
+      "inicio": 31.12,
+      "fin": 31.28
+    },
+    {
+      "texto": "el",
+      "inicio": 31.387,
+      "fin": 31.6
+    },
+    {
+      "texto": "infinito.",
+      "inicio": 31.67,
+      "fin": 32.32
+    },
+    {
+      "texto": "Lleno,",
+      "inicio": 32.57,
+      "fin": 33.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "pero",
+      "inicio": 33.146,
+      "fin": 33.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "siempre",
+      "inicio": 33.59,
+      "fin": 34.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 34.07,
+      "fin": 34.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 34.32,
+      "fin": 34.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Paradoja",
+      "inicio": 35.09,
+      "fin": 36.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "confirmada.",
+      "inicio": 36.25,
+      "fin": 37.13,
+      "voz": "tempo"
+    }
+  ]
+}

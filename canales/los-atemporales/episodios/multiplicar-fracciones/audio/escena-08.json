@@ -1,0 +1,505 @@
+{
+  "num": "08",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo no está convencido. Dice: ¡eso no puede ser! Multiplicar siempre agranda. Tres por cuatro, doce, que es más que tres y más que cuatro. Pero con fracciones pasa algo distinto. Si multiplicas por un número menor que uno, el resultado se achica. Tiene sentido: la mitad de algo es más pequeña que ese algo. En mis clases lo explico con el dinero. Si te doy tres veces diez mil pesos, tienes más. Pero si te doy la mitad de diez mil, tienes menos. Multiplicar por una fracción menor que uno es como repartir: te quedas con una parte.",
+  "texto_tts": "Mateo no está convencido. Dice: ¡eso no puede ser! Multiplicar siempre agranda. Tres por cuatro, doce, que es más que tres y más que cuatro. Pero con fracciones pasa algo distinto. Si multiplicas por un número menor que uno, el resultado se achica. Tiene sentido: la mitad de algo es más pequeña que ese algo.  En mis clases lo explico con el dinero. Si te doy tres veces diez mil pesos, tienes más. Pero si te doy la mitad de diez mil, tienes menos. Multiplicar por una fracción menor que uno es como repartir: te quedas con una parte.",
+  "modelo": "eleven_v3",
+  "duracion": 44.96,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "no",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "está",
+      "inicio": 0.608,
+      "fin": 0.8
+    },
+    {
+      "texto": "convencido.",
+      "inicio": 0.848,
+      "fin": 2.4
+    },
+    {
+      "texto": "Dice:",
+      "inicio": 2.544,
+      "fin": 3.2
+    },
+    {
+      "texto": "¡eso",
+      "inicio": 3.24,
+      "fin": 3.52
+    },
+    {
+      "texto": "no",
+      "inicio": 3.573,
+      "fin": 3.68
+    },
+    {
+      "texto": "puede",
+      "inicio": 3.747,
+      "fin": 4.08
+    },
+    {
+      "texto": "ser!",
+      "inicio": 4.18,
+      "fin": 5.08
+    },
+    {
+      "texto": "Multiplicar",
+      "inicio": 5.166,
+      "fin": 6.16
+    },
+    {
+      "texto": "siempre",
+      "inicio": 6.21,
+      "fin": 6.56
+    },
+    {
+      "texto": "agranda.",
+      "inicio": 6.64,
+      "fin": 7.36
+    },
+    {
+      "texto": "Tres",
+      "inicio": 7.8,
+      "fin": 8.32
+    },
+    {
+      "texto": "por",
+      "inicio": 8.4,
+      "fin": 8.64
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 8.697,
+      "fin": 9.12
+    },
+    {
+      "texto": "doce,",
+      "inicio": 9.227,
+      "fin": 9.68
+    },
+    {
+      "texto": "que",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "es",
+      "inicio": 9.92,
+      "fin": 10.08
+    },
+    {
+      "texto": "más",
+      "inicio": 10.14,
+      "fin": 10.32
+    },
+    {
+      "texto": "que",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.56,
+      "fin": 10.88
+    },
+    {
+      "texto": "y",
+      "inicio": 10.96,
+      "fin": 11.04
+    },
+    {
+      "texto": "más",
+      "inicio": 11.1,
+      "fin": 11.28
+    },
+    {
+      "texto": "que",
+      "inicio": 11.32,
+      "fin": 11.44
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 11.509,
+      "fin": 12.08
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.256,
+      "fin": 12.96
+    },
+    {
+      "texto": "con",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 13.253,
+      "fin": 13.92
+    },
+    {
+      "texto": "pasa",
+      "inicio": 13.984,
+      "fin": 14.24
+    },
+    {
+      "texto": "algo",
+      "inicio": 14.288,
+      "fin": 14.48
+    },
+    {
+      "texto": "distinto.",
+      "inicio": 14.544,
+      "fin": 15.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.653,
+      "fin": 16.4
+    },
+    {
+      "texto": "multiplicas",
+      "inicio": 16.469,
+      "fin": 17.2
+    },
+    {
+      "texto": "por",
+      "inicio": 17.24,
+      "fin": 17.36
+    },
+    {
+      "texto": "un",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "número",
+      "inicio": 17.497,
+      "fin": 17.84
+    },
+    {
+      "texto": "menor",
+      "inicio": 17.907,
+      "fin": 18.24
+    },
+    {
+      "texto": "que",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "uno,",
+      "inicio": 18.58,
+      "fin": 19.04
+    },
+    {
+      "texto": "el",
+      "inicio": 19.173,
+      "fin": 19.44
+    },
+    {
+      "texto": "resultado",
+      "inicio": 19.512,
+      "fin": 20.16
+    },
+    {
+      "texto": "se",
+      "inicio": 20.213,
+      "fin": 20.32
+    },
+    {
+      "texto": "achica.",
+      "inicio": 20.38,
+      "fin": 20.96
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 21.28,
+      "fin": 22.08
+    },
+    {
+      "texto": "sentido:",
+      "inicio": 22.17,
+      "fin": 22.88
+    },
+    {
+      "texto": "la",
+      "inicio": 23.12,
+      "fin": 23.6
+    },
+    {
+      "texto": "mitad",
+      "inicio": 23.66,
+      "fin": 23.92
+    },
+    {
+      "texto": "de",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "algo",
+      "inicio": 24.144,
+      "fin": 24.4
+    },
+    {
+      "texto": "es",
+      "inicio": 24.453,
+      "fin": 24.56
+    },
+    {
+      "texto": "más",
+      "inicio": 24.64,
+      "fin": 24.88
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 24.933,
+      "fin": 25.44
+    },
+    {
+      "texto": "que",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "ese",
+      "inicio": 25.68,
+      "fin": 25.92
+    },
+    {
+      "texto": "algo.",
+      "inicio": 26.0,
+      "fin": 26.747
+    },
+    {
+      "texto": "En",
+      "inicio": 27.316,
+      "fin": 27.6
+    },
+    {
+      "texto": "mis",
+      "inicio": 27.64,
+      "fin": 27.76
+    },
+    {
+      "texto": "clases",
+      "inicio": 27.829,
+      "fin": 28.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.267,
+      "fin": 28.32
+    },
+    {
+      "texto": "explico",
+      "inicio": 28.36,
+      "fin": 28.72
+    },
+    {
+      "texto": "con",
+      "inicio": 28.76,
+      "fin": 28.88
+    },
+    {
+      "texto": "el",
+      "inicio": 28.933,
+      "fin": 29.04
+    },
+    {
+      "texto": "dinero.",
+      "inicio": 29.109,
+      "fin": 30.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 30.213,
+      "fin": 30.56
+    },
+    {
+      "texto": "te",
+      "inicio": 30.613,
+      "fin": 30.72
+    },
+    {
+      "texto": "doy",
+      "inicio": 30.773,
+      "fin": 31.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 31.088,
+      "fin": 31.28
+    },
+    {
+      "texto": "veces",
+      "inicio": 31.36,
+      "fin": 31.76
+    },
+    {
+      "texto": "diez",
+      "inicio": 31.8,
+      "fin": 32.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 32.12,
+      "fin": 32.24
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 32.32,
+      "fin": 32.96
+    },
+    {
+      "texto": "tienes",
+      "inicio": 32.994,
+      "fin": 33.2
+    },
+    {
+      "texto": "más.",
+      "inicio": 33.32,
+      "fin": 33.84
+    },
+    {
+      "texto": "Pero",
+      "inicio": 34.016,
+      "fin": 34.72
+    },
+    {
+      "texto": "si",
+      "inicio": 34.747,
+      "fin": 34.8
+    },
+    {
+      "texto": "te",
+      "inicio": 34.853,
+      "fin": 34.96
+    },
+    {
+      "texto": "doy",
+      "inicio": 35.013,
+      "fin": 35.2
+    },
+    {
+      "texto": "la",
+      "inicio": 35.253,
+      "fin": 35.36
+    },
+    {
+      "texto": "mitad",
+      "inicio": 35.42,
+      "fin": 35.76
+    },
+    {
+      "texto": "de",
+      "inicio": 35.787,
+      "fin": 35.84
+    },
+    {
+      "texto": "diez",
+      "inicio": 35.9,
+      "fin": 36.28
+    },
+    {
+      "texto": "mil,",
+      "inicio": 36.33,
+      "fin": 36.56
+    },
+    {
+      "texto": "tienes",
+      "inicio": 36.651,
+      "fin": 37.2
+    },
+    {
+      "texto": "menos.",
+      "inicio": 37.28,
+      "fin": 38.4
+    },
+    {
+      "texto": "Multiplicar",
+      "inicio": 38.503,
+      "fin": 39.52
+    },
+    {
+      "texto": "por",
+      "inicio": 39.54,
+      "fin": 39.6
+    },
+    {
+      "texto": "una",
+      "inicio": 39.64,
+      "fin": 39.76
+    },
+    {
+      "texto": "fracción",
+      "inicio": 39.84,
+      "fin": 40.4
+    },
+    {
+      "texto": "menor",
+      "inicio": 40.467,
+      "fin": 40.8
+    },
+    {
+      "texto": "que",
+      "inicio": 40.86,
+      "fin": 41.04
+    },
+    {
+      "texto": "uno",
+      "inicio": 41.14,
+      "fin": 41.44
+    },
+    {
+      "texto": "es",
+      "inicio": 41.573,
+      "fin": 41.84
+    },
+    {
+      "texto": "como",
+      "inicio": 41.888,
+      "fin": 42.08
+    },
+    {
+      "texto": "repartir:",
+      "inicio": 42.14,
+      "fin": 43.24
+    },
+    {
+      "texto": "te",
+      "inicio": 43.387,
+      "fin": 43.68
+    },
+    {
+      "texto": "quedas",
+      "inicio": 43.712,
+      "fin": 44.0
+    },
+    {
+      "texto": "con",
+      "inicio": 44.04,
+      "fin": 44.16
+    },
+    {
+      "texto": "una",
+      "inicio": 44.22,
+      "fin": 44.4
+    },
+    {
+      "texto": "parte.",
+      "inicio": 44.48,
+      "fin": 44.96
+    }
+  ]
+}

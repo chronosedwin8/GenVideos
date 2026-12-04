@@ -1,0 +1,430 @@
+{
+  "num": "04",
+  "titulo": "Misión 1: el rectángulo mágico",
+  "texto": "¡Tempo, activa la máquina del tiempo! Misión número uno: el rectángulo mágico. Dibujo un cuadrado, que es la torta completa. Lo divido en cuatro columnas y pinto tres de amarillo. Eso es lo que queda: tres cuartos. Ahora quiero la mitad de eso. Divido el cuadrado en dos filas y rayo una de azul. ¿Dónde se cruzan el amarillo y el azul? En tres cuadritos. ¿Y cuántos cuadritos hay en total? Ocho. Entonces, la mitad de tres cuartos es tres octavos de la torta.",
+  "texto_tts": "[excited] ¡Tempo, activa la máquina del tiempo! Misión número uno: el rectángulo mágico. Dibujo un cuadrado, que es la torta completa. Lo divido en cuatro columnas y pinto tres de amarillo. Eso es lo que queda: tres cuartos. Ahora quiero la mitad de eso. Divido el cuadrado en dos filas y rayo una de azul. ¿Dónde se cruzan el amarillo y el azul? En tres cuadritos. ¿Y cuántos cuadritos hay en total? Ocho. Entonces, la mitad de tres cuartos es tres octavos de la torta.",
+  "modelo": "eleven_v3",
+  "duracion": 33.92,
+  "palabras": [
+    {
+      "texto": "¡Tempo,",
+      "inicio": 0.24,
+      "fin": 0.72
+    },
+    {
+      "texto": "activa",
+      "inicio": 0.827,
+      "fin": 1.44
+    },
+    {
+      "texto": "la",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "máquina",
+      "inicio": 1.573,
+      "fin": 1.92
+    },
+    {
+      "texto": "del",
+      "inicio": 1.96,
+      "fin": 2.08
+    },
+    {
+      "texto": "tiempo!",
+      "inicio": 2.16,
+      "fin": 2.72
+    },
+    {
+      "texto": "Misión",
+      "inicio": 2.82,
+      "fin": 3.36
+    },
+    {
+      "texto": "número",
+      "inicio": 3.406,
+      "fin": 3.68
+    },
+    {
+      "texto": "uno:",
+      "inicio": 3.76,
+      "fin": 4.32
+    },
+    {
+      "texto": "el",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "rectángulo",
+      "inicio": 4.56,
+      "fin": 5.28
+    },
+    {
+      "texto": "mágico.",
+      "inicio": 5.32,
+      "fin": 5.92
+    },
+    {
+      "texto": "Dibujo",
+      "inicio": 6.28,
+      "fin": 6.96
+    },
+    {
+      "texto": "un",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 7.173,
+      "fin": 7.92
+    },
+    {
+      "texto": "que",
+      "inicio": 7.94,
+      "fin": 8.0
+    },
+    {
+      "texto": "es",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "la",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "torta",
+      "inicio": 8.304,
+      "fin": 8.92
+    },
+    {
+      "texto": "completa.",
+      "inicio": 8.96,
+      "fin": 9.6
+    },
+    {
+      "texto": "Lo",
+      "inicio": 9.707,
+      "fin": 9.92
+    },
+    {
+      "texto": "divido",
+      "inicio": 9.98,
+      "fin": 10.32
+    },
+    {
+      "texto": "en",
+      "inicio": 10.373,
+      "fin": 10.48
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.526,
+      "fin": 10.8
+    },
+    {
+      "texto": "columnas",
+      "inicio": 10.869,
+      "fin": 11.44
+    },
+    {
+      "texto": "y",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "pinto",
+      "inicio": 11.76,
+      "fin": 12.16
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.208,
+      "fin": 12.4
+    },
+    {
+      "texto": "de",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "amarillo.",
+      "inicio": 12.533,
+      "fin": 13.12
+    },
+    {
+      "texto": "Eso",
+      "inicio": 13.28,
+      "fin": 13.52
+    },
+    {
+      "texto": "es",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "que",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "queda:",
+      "inicio": 13.973,
+      "fin": 14.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.592,
+      "fin": 14.72
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 14.773,
+      "fin": 15.68
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 15.787,
+      "fin": 16.16
+    },
+    {
+      "texto": "quiero",
+      "inicio": 16.206,
+      "fin": 16.48
+    },
+    {
+      "texto": "la",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "mitad",
+      "inicio": 16.64,
+      "fin": 17.04
+    },
+    {
+      "texto": "de",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "eso.",
+      "inicio": 17.22,
+      "fin": 17.6
+    },
+    {
+      "texto": "Divido",
+      "inicio": 17.76,
+      "fin": 18.4
+    },
+    {
+      "texto": "el",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 18.533,
+      "fin": 18.96
+    },
+    {
+      "texto": "en",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "filas",
+      "inicio": 19.36,
+      "fin": 19.84
+    },
+    {
+      "texto": "y",
+      "inicio": 19.96,
+      "fin": 20.08
+    },
+    {
+      "texto": "rayo",
+      "inicio": 20.16,
+      "fin": 20.48
+    },
+    {
+      "texto": "una",
+      "inicio": 20.58,
+      "fin": 20.88
+    },
+    {
+      "texto": "de",
+      "inicio": 20.907,
+      "fin": 20.96
+    },
+    {
+      "texto": "azul.",
+      "inicio": 21.04,
+      "fin": 21.6
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 21.84,
+      "fin": 22.32
+    },
+    {
+      "texto": "se",
+      "inicio": 22.373,
+      "fin": 22.48
+    },
+    {
+      "texto": "cruzan",
+      "inicio": 22.544,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "amarillo",
+      "inicio": 23.013,
+      "fin": 23.44
+    },
+    {
+      "texto": "y",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "el",
+      "inicio": 23.547,
+      "fin": 23.6
+    },
+    {
+      "texto": "azul?",
+      "inicio": 23.68,
+      "fin": 24.16
+    },
+    {
+      "texto": "En",
+      "inicio": 24.293,
+      "fin": 24.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 24.608,
+      "fin": 24.8
+    },
+    {
+      "texto": "cuadritos.",
+      "inicio": 24.853,
+      "fin": 25.6
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 25.84,
+      "fin": 26.2
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 26.24,
+      "fin": 26.56
+    },
+    {
+      "texto": "cuadritos",
+      "inicio": 26.613,
+      "fin": 27.2
+    },
+    {
+      "texto": "hay",
+      "inicio": 27.26,
+      "fin": 27.44
+    },
+    {
+      "texto": "en",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "total?",
+      "inicio": 27.68,
+      "fin": 28.48
+    },
+    {
+      "texto": "Ocho.",
+      "inicio": 28.68,
+      "fin": 29.2
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 29.36,
+      "fin": 30.24
+    },
+    {
+      "texto": "la",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "mitad",
+      "inicio": 30.38,
+      "fin": 30.72
+    },
+    {
+      "texto": "de",
+      "inicio": 30.747,
+      "fin": 30.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.848,
+      "fin": 31.04
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 31.12,
+      "fin": 31.68
+    },
+    {
+      "texto": "es",
+      "inicio": 31.787,
+      "fin": 32.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 32.08,
+      "fin": 32.4
+    },
+    {
+      "texto": "octavos",
+      "inicio": 32.52,
+      "fin": 33.12
+    },
+    {
+      "texto": "de",
+      "inicio": 33.147,
+      "fin": 33.2
+    },
+    {
+      "texto": "la",
+      "inicio": 33.253,
+      "fin": 33.36
+    },
+    {
+      "texto": "torta.",
+      "inicio": 33.44,
+      "fin": 33.92
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "num": "09",
+  "titulo": "Caso actual: 286 días cayendo",
+  "texto": "Archivo de marzo de dos mil veinticinco: dos astronautas pasaron doscientos ochenta y seis días cayendo. Así es. Los astronautas Butch Wilmore y Suni Williams viajaron a la estación para una misión de ocho días. Por problemas en su nave, se quedaron doscientos ochenta y seis días. Dieron cuatro mil quinientas setenta y seis vueltas a la Tierra. Regresaron el dieciocho de marzo de dos mil veinticinco. Y aquí viene lo interesante: el cuerpo humano está hecho para vivir con peso. Sin la fuerza del piso, los músculos y los huesos trabajan menos y se debilitan. Por eso los astronautas hacen ejercicio unas dos horas al día, y al volver necesitan semanas de rehabilitación.",
+  "texto_tts": "{tempo}Archivo de marzo de dos mil veinticinco: dos astronautas pasaron doscientos ochenta y seis días cayendo.{/tempo} Así es. Los astronautas Butch Wilmore y Suni Williams viajaron a la estación para una misión de ocho días. Por problemas en su nave, se quedaron doscientos ochenta y seis días. Dieron cuatro mil quinientas setenta y seis vueltas a la Tierra. Regresaron el dieciocho de marzo de dos mil veinticinco. Y aquí viene lo interesante: el cuerpo humano está hecho para vivir con peso. Sin la fuerza del piso, los músculos y los huesos trabajan menos y se debilitan. Por eso los astronautas hacen ejercicio unas dos horas al día, y al volver necesitan semanas de rehabilitación.",
+  "modelo": "eleven_v3",
+  "duracion": 49.147,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.453,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "marzo",
+      "inicio": 0.653,
+      "fin": 1.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.2,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.42,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.66,
+      "fin": 1.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.893,
+      "fin": 3.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.72,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 3.896,
+      "fin": 4.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "pasaron",
+      "inicio": 4.7,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 5.3,
+      "fin": 5.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 6.0,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 6.48,
+      "fin": 6.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "seis",
+      "inicio": 6.592,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "días",
+      "inicio": 6.848,
+      "fin": 7.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cayendo.",
+      "inicio": 7.48,
+      "fin": 8.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 8.427,
+      "fin": 8.747
+    },
+    {
+      "texto": "es.",
+      "inicio": 8.8,
+      "fin": 9.227
+    },
+    {
+      "texto": "Los",
+      "inicio": 9.307,
+      "fin": 9.547
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 9.595,
+      "fin": 10.267
+    },
+    {
+      "texto": "Butch",
+      "inicio": 10.347,
+      "fin": 10.667
+    },
+    {
+      "texto": "Wilmore",
+      "inicio": 10.727,
+      "fin": 11.227
+    },
+    {
+      "texto": "y",
+      "inicio": 11.347,
+      "fin": 11.467
+    },
+    {
+      "texto": "Suni",
+      "inicio": 11.527,
+      "fin": 11.787
+    },
+    {
+      "texto": "Williams",
+      "inicio": 11.849,
+      "fin": 12.347
+    },
+    {
+      "texto": "viajaron",
+      "inicio": 12.407,
+      "fin": 12.827
+    },
+    {
+      "texto": "a",
+      "inicio": 12.867,
+      "fin": 12.907
+    },
+    {
+      "texto": "la",
+      "inicio": 12.934,
+      "fin": 12.987
+    },
+    {
+      "texto": "estación",
+      "inicio": 13.027,
+      "fin": 13.467
+    },
+    {
+      "texto": "para",
+      "inicio": 13.499,
+      "fin": 13.627
+    },
+    {
+      "texto": "una",
+      "inicio": 13.687,
+      "fin": 13.867
+    },
+    {
+      "texto": "misión",
+      "inicio": 13.907,
+      "fin": 14.267
+    },
+    {
+      "texto": "de",
+      "inicio": 14.32,
+      "fin": 14.427
+    },
+    {
+      "texto": "ocho",
+      "inicio": 14.587,
+      "fin": 14.907
+    },
+    {
+      "texto": "días.",
+      "inicio": 15.003,
+      "fin": 15.547
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.727,
+      "fin": 16.267
+    },
+    {
+      "texto": "problemas",
+      "inicio": 16.323,
+      "fin": 16.827
+    },
+    {
+      "texto": "en",
+      "inicio": 16.88,
+      "fin": 16.987
+    },
+    {
+      "texto": "su",
+      "inicio": 17.04,
+      "fin": 17.147
+    },
+    {
+      "texto": "nave,",
+      "inicio": 17.211,
+      "fin": 17.867
+    },
+    {
+      "texto": "se",
+      "inicio": 17.92,
+      "fin": 18.027
+    },
+    {
+      "texto": "quedaron",
+      "inicio": 18.059,
+      "fin": 18.427
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 18.487,
+      "fin": 19.067
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 19.107,
+      "fin": 19.467
+    },
+    {
+      "texto": "y",
+      "inicio": 19.507,
+      "fin": 19.547
+    },
+    {
+      "texto": "seis",
+      "inicio": 19.611,
+      "fin": 19.867
+    },
+    {
+      "texto": "días.",
+      "inicio": 19.979,
+      "fin": 20.587
+    },
+    {
+      "texto": "Dieron",
+      "inicio": 20.867,
+      "fin": 21.387
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 21.456,
+      "fin": 21.867
+    },
+    {
+      "texto": "mil",
+      "inicio": 21.927,
+      "fin": 22.107
+    },
+    {
+      "texto": "quinientas",
+      "inicio": 22.187,
+      "fin": 22.827
+    },
+    {
+      "texto": "setenta",
+      "inicio": 22.867,
+      "fin": 23.307
+    },
+    {
+      "texto": "y",
+      "inicio": 23.347,
+      "fin": 23.387
+    },
+    {
+      "texto": "seis",
+      "inicio": 23.451,
+      "fin": 23.707
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 23.787,
+      "fin": 24.267
+    },
+    {
+      "texto": "a",
+      "inicio": 24.307,
+      "fin": 24.347
+    },
+    {
+      "texto": "la",
+      "inicio": 24.374,
+      "fin": 24.427
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 24.48,
+      "fin": 24.907
+    },
+    {
+      "texto": "Regresaron",
+      "inicio": 25.147,
+      "fin": 26.267
+    },
+    {
+      "texto": "el",
+      "inicio": 26.294,
+      "fin": 26.347
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 26.427,
+      "fin": 26.987
+    },
+    {
+      "texto": "de",
+      "inicio": 27.04,
+      "fin": 27.147
+    },
+    {
+      "texto": "marzo",
+      "inicio": 27.2,
+      "fin": 27.467
+    },
+    {
+      "texto": "de",
+      "inicio": 27.52,
+      "fin": 27.627
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.647,
+      "fin": 27.707
+    },
+    {
+      "texto": "mil",
+      "inicio": 27.767,
+      "fin": 27.947
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 27.974,
+      "fin": 28.907
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.187,
+      "fin": 29.467
+    },
+    {
+      "texto": "aquí",
+      "inicio": 29.515,
+      "fin": 29.707
+    },
+    {
+      "texto": "viene",
+      "inicio": 29.734,
+      "fin": 29.867
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.894,
+      "fin": 29.947
+    },
+    {
+      "texto": "interesante:",
+      "inicio": 29.997,
+      "fin": 31.387
+    },
+    {
+      "texto": "el",
+      "inicio": 31.414,
+      "fin": 31.467
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 31.524,
+      "fin": 31.867
+    },
+    {
+      "texto": "humano",
+      "inicio": 31.924,
+      "fin": 32.267
+    },
+    {
+      "texto": "está",
+      "inicio": 32.379,
+      "fin": 32.827
+    },
+    {
+      "texto": "hecho",
+      "inicio": 32.88,
+      "fin": 33.147
+    },
+    {
+      "texto": "para",
+      "inicio": 33.195,
+      "fin": 33.387
+    },
+    {
+      "texto": "vivir",
+      "inicio": 33.427,
+      "fin": 33.707
+    },
+    {
+      "texto": "con",
+      "inicio": 33.747,
+      "fin": 33.867
+    },
+    {
+      "texto": "peso.",
+      "inicio": 33.963,
+      "fin": 34.427
+    },
+    {
+      "texto": "Sin",
+      "inicio": 34.687,
+      "fin": 35.467
+    },
+    {
+      "texto": "la",
+      "inicio": 35.494,
+      "fin": 35.547
+    },
+    {
+      "texto": "fuerza",
+      "inicio": 35.611,
+      "fin": 36.027
+    },
+    {
+      "texto": "del",
+      "inicio": 36.067,
+      "fin": 36.187
+    },
+    {
+      "texto": "piso,",
+      "inicio": 36.267,
+      "fin": 37.067
+    },
+    {
+      "texto": "los",
+      "inicio": 37.107,
+      "fin": 37.227
+    },
+    {
+      "texto": "músculos",
+      "inicio": 37.28,
+      "fin": 37.707
+    },
+    {
+      "texto": "y",
+      "inicio": 37.747,
+      "fin": 37.787
+    },
+    {
+      "texto": "los",
+      "inicio": 37.827,
+      "fin": 37.947
+    },
+    {
+      "texto": "huesos",
+      "inicio": 38.011,
+      "fin": 38.347
+    },
+    {
+      "texto": "trabajan",
+      "inicio": 38.416,
+      "fin": 38.987
+    },
+    {
+      "texto": "menos",
+      "inicio": 39.08,
+      "fin": 39.547
+    },
+    {
+      "texto": "y",
+      "inicio": 39.667,
+      "fin": 39.787
+    },
+    {
+      "texto": "se",
+      "inicio": 39.84,
+      "fin": 39.947
+    },
+    {
+      "texto": "debilitan.",
+      "inicio": 40.007,
+      "fin": 41.147
+    },
+    {
+      "texto": "Por",
+      "inicio": 41.267,
+      "fin": 41.627
+    },
+    {
+      "texto": "eso",
+      "inicio": 41.687,
+      "fin": 41.867
+    },
+    {
+      "texto": "los",
+      "inicio": 41.907,
+      "fin": 42.027
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 42.075,
+      "fin": 42.667
+    },
+    {
+      "texto": "hacen",
+      "inicio": 42.707,
+      "fin": 42.907
+    },
+    {
+      "texto": "ejercicio",
+      "inicio": 42.963,
+      "fin": 43.467
+    },
+    {
+      "texto": "unas",
+      "inicio": 43.515,
+      "fin": 43.707
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.807,
+      "fin": 44.107
+    },
+    {
+      "texto": "horas",
+      "inicio": 44.174,
+      "fin": 44.507
+    },
+    {
+      "texto": "al",
+      "inicio": 44.534,
+      "fin": 44.587
+    },
+    {
+      "texto": "día,",
+      "inicio": 44.687,
+      "fin": 45.467
+    },
+    {
+      "texto": "y",
+      "inicio": 45.507,
+      "fin": 45.547
+    },
+    {
+      "texto": "al",
+      "inicio": 45.6,
+      "fin": 45.707
+    },
+    {
+      "texto": "volver",
+      "inicio": 45.798,
+      "fin": 46.347
+    },
+    {
+      "texto": "necesitan",
+      "inicio": 46.44,
+      "fin": 47.227
+    },
+    {
+      "texto": "semanas",
+      "inicio": 47.317,
+      "fin": 47.947
+    },
+    {
+      "texto": "de",
+      "inicio": 48.027,
+      "fin": 48.187
+    },
+    {
+      "texto": "rehabilitación.",
+      "inicio": 48.235,
+      "fin": 49.147
+    }
+  ]
+}

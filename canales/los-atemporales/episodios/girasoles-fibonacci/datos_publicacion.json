@@ -1,0 +1,78 @@
+{
+  "titulo": "¿Por qué los girasoles forman espirales? Fibonacci y los patrones de la naturaleza (para niños)",
+  "titulos_alternativos": [],
+  "creado_para_ninos": true,
+  "intro": "Sofi mira el centro de un girasol con su lupa, y descubre algo mágico. Las semillas no están puestas al azar. Forman espirales: unas giran hacia la izquierda y otras hacia la derecha. Si las cuentas, casi siempre te salen números como treinta y cuatro y cincuenta y cinco. No son números cualquiera. Un video animado de ciencia para niños y niñas de 4.º a 6.º grado.",
+  "aprenderas": [
+    "¿Qué es una sucesión?",
+    "La sucesión de Fibonacci",
+    "Fibonacci en la naturaleza",
+    "¿Por qué espirales? El ángulo de oro",
+    "El error de Mateo",
+    "Cuenta las espirales"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "¿Qué es una sucesión?",
+    "04": "La sucesión de Fibonacci",
+    "05": "Fibonacci en la naturaleza",
+    "06": "¿Por qué espirales? El ángulo de oro",
+    "07": "El error de Mateo",
+    "08": "Experimento: cuenta las espirales",
+    "09": "Dibuja la espiral de Fibonacci",
+    "10": "Caso actual: espirales de hace millones de años",
+    "11": "Curiosidad histórica: los conejos de Fibonacci",
+    "12": "Reto final",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Los girasoles suelen tener dos familias de espirales, en sentidos opuestos, cuyas cantidades son números de Fibonacci consecutivos (34 y 55, 55 y 89…). Las piñas de pino suelen tener 8 y 13. Fuente: https://www.britannica.com/science/Fibonacci-number",
+    "Cada semilla nueva aparece girada unos 137,5° respecto a la anterior, y así se aprovecha mejor el espacio. Fuente: https://algorithmicbotany.org/papers/GoldenAngle2026.html",
+    "No todos los girasoles cumplen: en el estudio ciudadano «Turing's Sunflowers» (657 girasoles), cerca de 1 de cada 5 no siguió el patrón de Fibonacci. Fuente: Swinton et al. (2016), Royal Society Open Science, https://royalsocietypublishing.org/doi/10.1098/rsos.160091",
+    "Leonardo de Pisa (Fibonacci) presentó la sucesión con el problema de los conejos en Liber Abaci (1202). En ese libro también difundió en Europa los números indoarábigos (0–9). Fuente: https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+    "Caso actual — en 2025, un estudio en Annals of Botany (Howell, Rößler y Gee) analizó con tomografía (CT) piñas fósiles de Araucaria mirabilis del Jurásico Medio para entender cómo se acomodaban sus semillas en espiral. Otros fósiles muestran que estos patrones tienen cientos de millones de años. Fuente: https://www.botany.one/ancient-secrets-of-the-fibonacci-spiral/ (verificar el resultado exacto del artículo original antes de aprobar)."
+  ],
+  "hashtags": [
+    "#ParaNiños",
+    "#Ciencias",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "sucesión de Fibonacci para niños",
+    "espirales del girasol",
+    "ciencias para niños",
+    "patrones en la naturaleza",
+    "ángulo de oro",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Matemáticas curiosas",
+  "programar": "2027-03-27 09:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Cuenta las espirales de un girasol 🌻 #shorts",
+      "descripcion": "Las semillas forman espirales hacia la izquierda y hacia la derecha. Si las cuentas, muchas veces te salen treinta y cuatro y cincuenta y cinco. Son números de la sucesión de Fibonacci, donde cada número es la suma de los dos anteriores. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "sucesión de Fibonacci para niños",
+        "espirales del girasol",
+        "ciencias para niños"
+      ],
+      "programar": "2027-03-28 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "La sucesión de Fibonacci en 40 segundos 🐰 #shorts",
+      "descripcion": "¡Trece! La regla es sumar los dos números anteriores. Cinco más ocho, trece. Ocho más trece, veintiuno. Es la sucesión de Fibonacci, y nació hace más de ochocientos años con un problema de conejos. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "sucesión de Fibonacci para niños",
+        "espirales del girasol",
+        "ciencias para niños"
+      ],
+      "programar": "2027-03-29 18:00"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "num": "07",
+  "titulo": "El error de Mateo: sumar dos",
+  "texto": "Mateo intentó llenar el tablero, y escribió: uno, dos, cuatro, seis, ocho. ¡Casi, Mateo! Ahí estás sumando dos, no duplicando. En clase, este error me lo encuentro muchísimo. Cuando les pido que dupliquen, varios niños suman dos en vez de multiplicar por dos. Entonces saco fichas. Duplicar es hacer otra montañita igual al lado. Si tengo cuatro, pongo otras cuatro: ocho. Si tengo ocho, pongo otras ocho: dieciséis. Mira la diferencia. Sumando dos, en la casilla diez tendrías apenas dieciocho granos. Duplicando, en la casilla diez tienes quinientos doce. ¡Una cosa es caminar de a un paso, y otra es saltar cada vez el doble de lejos!",
+  "texto_tts": "Mateo intentó llenar el tablero, y escribió: uno, dos, cuatro, seis, ocho. ¡Casi, Mateo! Ahí estás sumando dos, no duplicando. En clase, este error me lo encuentro muchísimo. Cuando les pido que dupliquen, varios niños suman dos en vez de multiplicar por dos. Entonces saco fichas. Duplicar es hacer otra montañita igual al lado. Si tengo cuatro, pongo otras cuatro: ocho. Si tengo ocho, pongo otras ocho: dieciséis. Mira la diferencia. Sumando dos, en la casilla diez tendrías apenas dieciocho granos. Duplicando, en la casilla diez tienes quinientos doce. ¡Una cosa es caminar de a un paso, y otra es saltar cada vez el doble de lejos!",
+  "modelo": "eleven_v3",
+  "duracion": 58.08,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "intentó",
+      "inicio": 0.457,
+      "fin": 0.88
+    },
+    {
+      "texto": "llenar",
+      "inicio": 0.912,
+      "fin": 1.2
+    },
+    {
+      "texto": "el",
+      "inicio": 1.253,
+      "fin": 1.36
+    },
+    {
+      "texto": "tablero,",
+      "inicio": 1.4,
+      "fin": 2.24
+    },
+    {
+      "texto": "y",
+      "inicio": 2.28,
+      "fin": 2.32
+    },
+    {
+      "texto": "escribió:",
+      "inicio": 2.373,
+      "fin": 3.12
+    },
+    {
+      "texto": "uno,",
+      "inicio": 3.32,
+      "fin": 4.64
+    },
+    {
+      "texto": "dos,",
+      "inicio": 4.72,
+      "fin": 5.76
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 5.817,
+      "fin": 6.88
+    },
+    {
+      "texto": "seis,",
+      "inicio": 6.992,
+      "fin": 8.08
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 8.2,
+      "fin": 8.64
+    },
+    {
+      "texto": "¡Casi,",
+      "inicio": 9.08,
+      "fin": 10.12
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 10.16,
+      "fin": 10.48
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 10.72,
+      "fin": 11.28
+    },
+    {
+      "texto": "estás",
+      "inicio": 11.32,
+      "fin": 11.52
+    },
+    {
+      "texto": "sumando",
+      "inicio": 11.58,
+      "fin": 12.0
+    },
+    {
+      "texto": "dos,",
+      "inicio": 12.12,
+      "fin": 12.72
+    },
+    {
+      "texto": "no",
+      "inicio": 12.773,
+      "fin": 12.88
+    },
+    {
+      "texto": "duplicando.",
+      "inicio": 12.937,
+      "fin": 13.76
+    },
+    {
+      "texto": "En",
+      "inicio": 14.16,
+      "fin": 14.96
+    },
+    {
+      "texto": "clase,",
+      "inicio": 15.027,
+      "fin": 15.36
+    },
+    {
+      "texto": "este",
+      "inicio": 15.408,
+      "fin": 15.6
+    },
+    {
+      "texto": "error",
+      "inicio": 15.653,
+      "fin": 15.92
+    },
+    {
+      "texto": "me",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 16.027,
+      "fin": 16.08
+    },
+    {
+      "texto": "encuentro",
+      "inicio": 16.12,
+      "fin": 16.56
+    },
+    {
+      "texto": "muchísimo.",
+      "inicio": 16.64,
+      "fin": 17.44
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 17.497,
+      "fin": 17.84
+    },
+    {
+      "texto": "les",
+      "inicio": 17.88,
+      "fin": 18.0
+    },
+    {
+      "texto": "pido",
+      "inicio": 18.04,
+      "fin": 18.24
+    },
+    {
+      "texto": "que",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "dupliquen,",
+      "inicio": 18.46,
+      "fin": 19.6
+    },
+    {
+      "texto": "varios",
+      "inicio": 19.646,
+      "fin": 19.92
+    },
+    {
+      "texto": "niños",
+      "inicio": 19.987,
+      "fin": 20.32
+    },
+    {
+      "texto": "suman",
+      "inicio": 20.44,
+      "fin": 20.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 21.1,
+      "fin": 21.52
+    },
+    {
+      "texto": "en",
+      "inicio": 21.6,
+      "fin": 21.76
+    },
+    {
+      "texto": "vez",
+      "inicio": 21.82,
+      "fin": 22.0
+    },
+    {
+      "texto": "de",
+      "inicio": 22.027,
+      "fin": 22.08
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 22.136,
+      "fin": 22.8
+    },
+    {
+      "texto": "por",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "texto": "dos.",
+      "inicio": 23.06,
+      "fin": 23.44
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 23.66,
+      "fin": 24.56
+    },
+    {
+      "texto": "saco",
+      "inicio": 24.62,
+      "fin": 24.88
+    },
+    {
+      "texto": "fichas.",
+      "inicio": 24.944,
+      "fin": 25.52
+    },
+    {
+      "texto": "Duplicar",
+      "inicio": 25.84,
+      "fin": 26.8
+    },
+    {
+      "texto": "es",
+      "inicio": 26.933,
+      "fin": 27.2
+    },
+    {
+      "texto": "hacer",
+      "inicio": 27.253,
+      "fin": 27.52
+    },
+    {
+      "texto": "otra",
+      "inicio": 27.616,
+      "fin": 28.0
+    },
+    {
+      "texto": "montañita",
+      "inicio": 28.064,
+      "fin": 28.8
+    },
+    {
+      "texto": "igual",
+      "inicio": 28.893,
+      "fin": 29.36
+    },
+    {
+      "texto": "al",
+      "inicio": 29.44,
+      "fin": 29.6
+    },
+    {
+      "texto": "lado.",
+      "inicio": 29.68,
+      "fin": 30.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 30.32,
+      "fin": 30.8
+    },
+    {
+      "texto": "tengo",
+      "inicio": 30.853,
+      "fin": 31.12
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 31.189,
+      "fin": 31.68
+    },
+    {
+      "texto": "pongo",
+      "inicio": 31.84,
+      "fin": 32.24
+    },
+    {
+      "texto": "otras",
+      "inicio": 32.307,
+      "fin": 32.64
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 32.697,
+      "fin": 33.44
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 33.52,
+      "fin": 34.0
+    },
+    {
+      "texto": "Si",
+      "inicio": 34.187,
+      "fin": 34.56
+    },
+    {
+      "texto": "tengo",
+      "inicio": 34.613,
+      "fin": 34.88
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 35.04,
+      "fin": 35.44
+    },
+    {
+      "texto": "pongo",
+      "inicio": 35.6,
+      "fin": 36.0
+    },
+    {
+      "texto": "otras",
+      "inicio": 36.093,
+      "fin": 36.56
+    },
+    {
+      "texto": "ocho:",
+      "inicio": 36.68,
+      "fin": 37.28
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 37.34,
+      "fin": 38.24
+    },
+    {
+      "texto": "Mira",
+      "inicio": 38.6,
+      "fin": 39.12
+    },
+    {
+      "texto": "la",
+      "inicio": 39.147,
+      "fin": 39.2
+    },
+    {
+      "texto": "diferencia.",
+      "inicio": 39.273,
+      "fin": 40.4
+    },
+    {
+      "texto": "Sumando",
+      "inicio": 40.5,
+      "fin": 41.12
+    },
+    {
+      "texto": "dos,",
+      "inicio": 41.22,
+      "fin": 41.6
+    },
+    {
+      "texto": "en",
+      "inicio": 41.707,
+      "fin": 41.92
+    },
+    {
+      "texto": "la",
+      "inicio": 41.973,
+      "fin": 42.08
+    },
+    {
+      "texto": "casilla",
+      "inicio": 42.14,
+      "fin": 42.56
+    },
+    {
+      "texto": "diez",
+      "inicio": 42.64,
+      "fin": 42.96
+    },
+    {
+      "texto": "tendrías",
+      "inicio": 43.053,
+      "fin": 43.76
+    },
+    {
+      "texto": "apenas",
+      "inicio": 43.851,
+      "fin": 44.4
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 44.48,
+      "fin": 45.04
+    },
+    {
+      "texto": "granos.",
+      "inicio": 45.104,
+      "fin": 45.68
+    },
+    {
+      "texto": "Duplicando,",
+      "inicio": 46.08,
+      "fin": 47.6
+    },
+    {
+      "texto": "en",
+      "inicio": 47.653,
+      "fin": 47.76
+    },
+    {
+      "texto": "la",
+      "inicio": 47.787,
+      "fin": 47.84
+    },
+    {
+      "texto": "casilla",
+      "inicio": 47.9,
+      "fin": 48.32
+    },
+    {
+      "texto": "diez",
+      "inicio": 48.4,
+      "fin": 49.04
+    },
+    {
+      "texto": "tienes",
+      "inicio": 49.097,
+      "fin": 49.44
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 49.547,
+      "fin": 50.4
+    },
+    {
+      "texto": "doce.",
+      "inicio": 50.533,
+      "fin": 51.12
+    },
+    {
+      "texto": "¡Una",
+      "inicio": 51.68,
+      "fin": 52.4
+    },
+    {
+      "texto": "cosa",
+      "inicio": 52.464,
+      "fin": 52.72
+    },
+    {
+      "texto": "es",
+      "inicio": 52.747,
+      "fin": 52.8
+    },
+    {
+      "texto": "caminar",
+      "inicio": 52.84,
+      "fin": 53.28
+    },
+    {
+      "texto": "de",
+      "inicio": 53.307,
+      "fin": 53.36
+    },
+    {
+      "texto": "a",
+      "inicio": 53.4,
+      "fin": 53.44
+    },
+    {
+      "texto": "un",
+      "inicio": 53.493,
+      "fin": 53.6
+    },
+    {
+      "texto": "paso,",
+      "inicio": 53.712,
+      "fin": 54.32
+    },
+    {
+      "texto": "y",
+      "inicio": 54.56,
+      "fin": 54.8
+    },
+    {
+      "texto": "otra",
+      "inicio": 54.864,
+      "fin": 55.12
+    },
+    {
+      "texto": "es",
+      "inicio": 55.173,
+      "fin": 55.28
+    },
+    {
+      "texto": "saltar",
+      "inicio": 55.344,
+      "fin": 55.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 55.84,
+      "fin": 56.16
+    },
+    {
+      "texto": "vez",
+      "inicio": 56.24,
+      "fin": 56.48
+    },
+    {
+      "texto": "el",
+      "inicio": 56.587,
+      "fin": 56.8
+    },
+    {
+      "texto": "doble",
+      "inicio": 56.907,
+      "fin": 57.28
+    },
+    {
+      "texto": "de",
+      "inicio": 57.307,
+      "fin": 57.36
+    },
+    {
+      "texto": "lejos!",
+      "inicio": 57.44,
+      "fin": 58.08
+    }
+  ]
+}

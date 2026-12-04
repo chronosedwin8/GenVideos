@@ -1,0 +1,410 @@
+{
+  "num": "07",
+  "titulo": "Paso a paso con otro ejemplo",
+  "texto": "Hagamos otro, paso a paso. Dos tercios más un cuarto. Paso uno: busco el mínimo común múltiplo de tres y cuatro. Tabla del tres: tres, seis, nueve, doce. Tabla del cuatro: cuatro, ocho, doce. Es el doce. Paso dos: convierto. Para pasar de tercios a doceavos, multiplico por cuatro arriba y abajo: dos tercios son ocho doceavos. Para pasar de cuartos a doceavos, multiplico por tres: un cuarto son tres doceavos. Paso tres: sumo. Ocho más tres, once. Once doceavos.",
+  "texto_tts": "Hagamos otro, paso a paso. Dos tercios más un cuarto. Paso uno: busco el mínimo común múltiplo de tres y cuatro. Tabla del tres: tres, seis, nueve, doce. Tabla del cuatro: cuatro, ocho, doce. Es el doce. Paso dos: convierto. Para pasar de tercios a doceavos, multiplico por cuatro arriba y abajo: dos tercios son ocho doceavos. Para pasar de cuartos a doceavos, multiplico por tres: un cuarto son tres doceavos. Paso tres: sumo. Ocho más tres, once. Once doceavos.",
+  "modelo": "eleven_v3",
+  "duracion": 38.88,
+  "palabras": [
+    {
+      "texto": "Hagamos",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "otro,",
+      "inicio": 0.448,
+      "fin": 0.72
+    },
+    {
+      "texto": "paso",
+      "inicio": 0.752,
+      "fin": 0.88
+    },
+    {
+      "texto": "a",
+      "inicio": 0.92,
+      "fin": 0.96
+    },
+    {
+      "texto": "paso.",
+      "inicio": 1.024,
+      "fin": 1.36
+    },
+    {
+      "texto": "Dos",
+      "inicio": 1.44,
+      "fin": 1.68
+    },
+    {
+      "texto": "tercios",
+      "inicio": 1.74,
+      "fin": 2.08
+    },
+    {
+      "texto": "más",
+      "inicio": 2.12,
+      "fin": 2.24
+    },
+    {
+      "texto": "un",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 2.373,
+      "fin": 2.88
+    },
+    {
+      "texto": "Paso",
+      "inicio": 3.04,
+      "fin": 3.68
+    },
+    {
+      "texto": "uno:",
+      "inicio": 3.74,
+      "fin": 4.64
+    },
+    {
+      "texto": "busco",
+      "inicio": 4.68,
+      "fin": 4.88
+    },
+    {
+      "texto": "el",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "mínimo",
+      "inicio": 5.086,
+      "fin": 5.36
+    },
+    {
+      "texto": "común",
+      "inicio": 5.42,
+      "fin": 5.68
+    },
+    {
+      "texto": "múltiplo",
+      "inicio": 5.733,
+      "fin": 6.16
+    },
+    {
+      "texto": "de",
+      "inicio": 6.213,
+      "fin": 6.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.352,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.56,
+      "fin": 6.64
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 6.697,
+      "fin": 7.12
+    },
+    {
+      "texto": "Tabla",
+      "inicio": 7.26,
+      "fin": 7.76
+    },
+    {
+      "texto": "del",
+      "inicio": 7.8,
+      "fin": 7.92
+    },
+    {
+      "texto": "tres:",
+      "inicio": 7.984,
+      "fin": 9.04
+    },
+    {
+      "texto": "tres,",
+      "inicio": 9.072,
+      "fin": 9.36
+    },
+    {
+      "texto": "seis,",
+      "inicio": 9.408,
+      "fin": 9.76
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 9.8,
+      "fin": 10.08
+    },
+    {
+      "texto": "doce.",
+      "inicio": 10.107,
+      "fin": 10.72
+    },
+    {
+      "texto": "Tabla",
+      "inicio": 10.76,
+      "fin": 11.04
+    },
+    {
+      "texto": "del",
+      "inicio": 11.06,
+      "fin": 11.12
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 11.189,
+      "fin": 12.16
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 12.206,
+      "fin": 12.72
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 12.76,
+      "fin": 13.12
+    },
+    {
+      "texto": "doce.",
+      "inicio": 13.173,
+      "fin": 13.6
+    },
+    {
+      "texto": "Es",
+      "inicio": 13.68,
+      "fin": 13.84
+    },
+    {
+      "texto": "el",
+      "inicio": 13.893,
+      "fin": 14.0
+    },
+    {
+      "texto": "doce.",
+      "inicio": 14.053,
+      "fin": 14.64
+    },
+    {
+      "texto": "Paso",
+      "inicio": 14.816,
+      "fin": 15.52
+    },
+    {
+      "texto": "dos:",
+      "inicio": 15.58,
+      "fin": 15.92
+    },
+    {
+      "texto": "convierto.",
+      "inicio": 16.016,
+      "fin": 16.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 17.04,
+      "fin": 17.68
+    },
+    {
+      "texto": "pasar",
+      "inicio": 17.733,
+      "fin": 18.0
+    },
+    {
+      "texto": "de",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "tercios",
+      "inicio": 18.16,
+      "fin": 18.56
+    },
+    {
+      "texto": "a",
+      "inicio": 18.64,
+      "fin": 18.72
+    },
+    {
+      "texto": "doceavos,",
+      "inicio": 18.773,
+      "fin": 19.76
+    },
+    {
+      "texto": "multiplico",
+      "inicio": 19.851,
+      "fin": 20.64
+    },
+    {
+      "texto": "por",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 20.869,
+      "fin": 21.28
+    },
+    {
+      "texto": "arriba",
+      "inicio": 21.387,
+      "fin": 21.76
+    },
+    {
+      "texto": "y",
+      "inicio": 21.8,
+      "fin": 21.84
+    },
+    {
+      "texto": "abajo:",
+      "inicio": 21.893,
+      "fin": 22.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "texto": "tercios",
+      "inicio": 22.8,
+      "fin": 23.28
+    },
+    {
+      "texto": "son",
+      "inicio": 23.38,
+      "fin": 23.68
+    },
+    {
+      "texto": "ocho",
+      "inicio": 23.84,
+      "fin": 24.08
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 24.16,
+      "fin": 25.12
+    },
+    {
+      "texto": "Para",
+      "inicio": 25.28,
+      "fin": 25.92
+    },
+    {
+      "texto": "pasar",
+      "inicio": 25.973,
+      "fin": 26.24
+    },
+    {
+      "texto": "de",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 26.4,
+      "fin": 26.96
+    },
+    {
+      "texto": "a",
+      "inicio": 27.08,
+      "fin": 27.2
+    },
+    {
+      "texto": "doceavos,",
+      "inicio": 27.253,
+      "fin": 28.24
+    },
+    {
+      "texto": "multiplico",
+      "inicio": 28.309,
+      "fin": 28.96
+    },
+    {
+      "texto": "por",
+      "inicio": 29.0,
+      "fin": 29.12
+    },
+    {
+      "texto": "tres:",
+      "inicio": 29.2,
+      "fin": 29.84
+    },
+    {
+      "texto": "un",
+      "inicio": 29.893,
+      "fin": 30.0
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 30.107,
+      "fin": 30.72
+    },
+    {
+      "texto": "son",
+      "inicio": 30.8,
+      "fin": 31.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 31.12,
+      "fin": 31.44
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 31.6,
+      "fin": 32.48
+    },
+    {
+      "texto": "Paso",
+      "inicio": 32.688,
+      "fin": 33.52
+    },
+    {
+      "texto": "tres:",
+      "inicio": 33.584,
+      "fin": 34.08
+    },
+    {
+      "texto": "sumo.",
+      "inicio": 34.16,
+      "fin": 34.8
+    },
+    {
+      "texto": "Ocho",
+      "inicio": 35.0,
+      "fin": 35.28
+    },
+    {
+      "texto": "más",
+      "inicio": 35.36,
+      "fin": 35.6
+    },
+    {
+      "texto": "tres,",
+      "inicio": 35.648,
+      "fin": 36.48
+    },
+    {
+      "texto": "once.",
+      "inicio": 36.592,
+      "fin": 37.2
+    },
+    {
+      "texto": "Once",
+      "inicio": 37.296,
+      "fin": 37.68
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 37.813,
+      "fin": 38.88
+    }
+  ]
+}

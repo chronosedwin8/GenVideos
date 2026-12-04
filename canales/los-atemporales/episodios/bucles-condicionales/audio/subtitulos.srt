@@ -1,0 +1,1083 @@
+1
+00:00:01,104 --> 00:00:03,360
+Mateo quería que su personaje saltara diez
+
+2
+00:00:03,400 --> 00:00:03,680
+veces.
+
+3
+00:00:03,947 --> 00:00:06,480
+Así que puso el mismo bloque diez
+
+4
+00:00:06,560 --> 00:00:08,400
+veces, uno debajo del otro.
+
+5
+00:00:08,680 --> 00:00:10,240
+¡Mira esa torre!
+
+6
+00:00:10,320 --> 00:00:11,840
+Funciona, sí.
+
+7
+00:00:12,000 --> 00:00:14,000
+Pero Sofi le hace una pregunta:
+
+8
+00:00:14,320 --> 00:00:16,800
+¿y si quieres que salte mil veces?
+
+9
+00:00:17,024 --> 00:00:18,960
+Mateo se queda pálido.
+
+10
+00:00:19,152 --> 00:00:20,640
+Tranquilo, Mateo.
+
+11
+00:00:20,700 --> 00:00:23,160
+Los programadores tienen un truco para eso.
+
+12
+00:00:23,380 --> 00:00:25,360
+Y otro truco para que el programa
+
+13
+00:00:25,424 --> 00:00:26,800
+tome decisiones solito.
+
+14
+00:00:26,960 --> 00:00:29,200
+Hoy vas a aprender los dos.
+
+15
+00:00:29,851 --> 00:00:31,080
+¡Hola, atemporales!
+
+16
+00:00:31,120 --> 00:00:33,200
+Bienvenidos al canal donde lo que aprendes
+
+17
+00:00:33,307 --> 00:00:34,400
+no pasa de moda.
+
+18
+00:00:34,540 --> 00:00:36,320
+Soy el profe Edwin.
+
+19
+00:00:36,368 --> 00:00:38,800
+Este video es para niños y niñas
+
+20
+00:00:38,880 --> 00:00:41,120
+de tercero a sexto grado.
+
+21
+00:00:41,520 --> 00:00:44,000
+Hace dos semanas aprendimos qué es
+
+22
+00:00:44,060 --> 00:00:46,400
+programar y qué es un algoritmo.
+
+23
+00:00:46,600 --> 00:00:48,560
+Hoy subimos de nivel.
+
+24
+00:00:48,740 --> 00:00:51,360
+Vas a conocer los bucles, que sirven
+
+25
+00:00:51,392 --> 00:00:54,000
+para repetir, y los condicionales, que
+
+26
+00:00:54,060 --> 00:00:55,600
+sirven para decidir.
+
+27
+00:00:55,760 --> 00:00:58,320
+Con estos dos, ya puedes hacer tus
+
+28
+00:00:58,384 --> 00:00:59,600
+propios juegos.
+
+29
+00:00:59,760 --> 00:01:01,360
+¿Listos para la misión?
+
+30
+00:01:01,760 --> 00:01:03,600
+Primero, un repaso rapidito.
+
+31
+00:01:03,867 --> 00:01:06,400
+Un algoritmo es una lista de pasos
+
+32
+00:01:06,453 --> 00:01:07,040
+en orden.
+
+33
+00:01:07,097 --> 00:01:09,200
+Cuando los pasos van uno detrás del
+
+34
+00:01:09,280 --> 00:01:11,440
+otro, como en una fila, eso se
+
+35
+00:01:11,480 --> 00:01:12,960
+llama secuencia.
+
+36
+00:01:13,093 --> 00:01:15,520
+El computador lee el primero, después el
+
+37
+00:01:15,600 --> 00:01:17,920
+segundo, después el tercero, y así hasta
+
+38
+00:01:17,947 --> 00:01:18,480
+el final.
+
+39
+00:01:18,704 --> 00:01:21,440
+Pero con solo secuencias, los programas
+
+40
+00:01:21,480 --> 00:01:23,600
+serían larguísimos y aburridos.
+
+41
+00:01:23,960 --> 00:01:25,840
+Y siempre harían lo mismo, pase lo
+
+42
+00:01:25,860 --> 00:01:26,400
+que pase.
+
+43
+00:01:26,512 --> 00:01:28,800
+Como un robot que camina hacia adelante
+
+44
+00:01:28,857 --> 00:01:30,480
+aunque tenga una pared enfrente.
+
+45
+00:01:30,736 --> 00:01:33,120
+Para eso existen los bucles.
+
+46
+00:01:33,700 --> 00:01:35,440
+¡Tempo, activa el portal!
+
+47
+00:01:35,580 --> 00:01:37,200
+Misión número uno:
+
+48
+00:01:37,240 --> 00:01:38,440
+los bucles.
+
+49
+00:01:38,613 --> 00:01:41,360
+Un bucle es una instrucción que repite
+
+50
+00:01:41,467 --> 00:01:43,280
+otras instrucciones.
+
+51
+00:01:43,440 --> 00:01:46,000
+Imagina que tu profesor de educación física
+
+52
+00:01:46,053 --> 00:01:46,960
+te dice:
+
+53
+00:01:47,093 --> 00:01:48,880
+da diez vueltas a la cancha.
+
+54
+00:01:49,147 --> 00:01:50,320
+No te dice:
+
+55
+00:01:50,400 --> 00:01:52,880
+da una vuelta, da una vuelta, da
+
+56
+00:01:52,920 --> 00:01:55,120
+una vuelta, diez veces.
+
+57
+00:01:55,333 --> 00:01:56,160
+Te dice:
+
+58
+00:01:56,360 --> 00:01:59,120
+repite diez veces, da una
+
+59
+00:01:59,168 --> 00:01:59,680
+vuelta.
+
+60
+00:02:00,080 --> 00:02:01,760
+Eso es un bucle.
+
+61
+00:02:02,160 --> 00:02:04,480
+Y en tu vida hay bucles por
+
+62
+00:02:04,573 --> 00:02:05,920
+todas partes.
+
+63
+00:02:06,200 --> 00:02:08,480
+Cepillarse los dientes es mover el
+
+64
+00:02:08,560 --> 00:02:11,360
+cepillo, una y otra vez.
+
+65
+00:02:11,760 --> 00:02:13,840
+Y cantar el coro de una canción
+
+66
+00:02:13,940 --> 00:02:15,600
+también es un bucle.
+
+67
+00:02:16,000 --> 00:02:18,080
+En Scratch, el bucle es un bloque
+
+68
+00:02:18,120 --> 00:02:19,920
+naranja que se llama repetir.
+
+69
+00:02:20,360 --> 00:02:22,480
+Mira cómo queda el programa de Mateo.
+
+70
+00:02:22,773 --> 00:02:24,720
+Al hacer clic en la bandera
+
+71
+00:02:24,800 --> 00:02:27,040
+verde, repetir diez:
+
+72
+00:02:27,133 --> 00:02:29,920
+mover diez pasos, esperar un poquito,
+
+73
+00:02:30,160 --> 00:02:31,920
+y cambiar al siguiente disfraz.
+
+74
+00:02:32,213 --> 00:02:34,960
+El bloque repetir abraza a los otros
+
+75
+00:02:35,000 --> 00:02:36,960
+bloques, como una boca abierta.
+
+76
+00:02:37,168 --> 00:02:40,080
+Todo lo que queda adentro, se repite.
+
+77
+00:02:40,640 --> 00:02:42,960
+¿Y si Mateo quiere mil saltos?
+
+78
+00:02:43,280 --> 00:02:44,480
+Fácil.
+
+79
+00:02:44,576 --> 00:02:46,560
+Cambia el diez por mil.
+
+80
+00:02:46,920 --> 00:02:49,200
+¡Una sola cifra, y listo!
+
+81
+00:02:49,600 --> 00:02:51,760
+Scratch tiene dos bucles más.
+
+82
+00:02:52,027 --> 00:02:54,560
+El primero se llama por siempre.
+
+83
+00:02:54,840 --> 00:02:57,520
+Repite y repite, sin parar,
+
+84
+00:02:57,627 --> 00:02:59,440
+hasta que detengas el programa.
+
+85
+00:02:59,733 --> 00:03:02,320
+Es perfecto para los juegos, que tienen
+
+86
+00:03:02,360 --> 00:03:04,840
+que estar atentos todo el tiempo.
+
+87
+00:03:05,140 --> 00:03:07,920
+Y el segundo se llama repetir hasta
+
+88
+00:03:08,000 --> 00:03:08,320
+que.
+
+89
+00:03:08,608 --> 00:03:11,360
+Este repite hasta que pase
+
+90
+00:03:11,440 --> 00:03:12,200
+algo.
+
+91
+00:03:12,310 --> 00:03:13,280
+Por ejemplo:
+
+92
+00:03:13,440 --> 00:03:16,000
+repetir hasta que toques el borde,
+
+93
+00:03:16,133 --> 00:03:17,760
+mover diez pasos.
+
+94
+00:03:18,080 --> 00:03:20,880
+El gato camina, camina,
+
+95
+00:03:20,940 --> 00:03:23,600
+camina… y cuando toca el borde, se
+
+96
+00:03:23,640 --> 00:03:24,160
+detiene.
+
+97
+00:03:24,460 --> 00:03:27,040
+Repetir diez es un número
+
+98
+00:03:27,080 --> 00:03:27,520
+fijo.
+
+99
+00:03:27,800 --> 00:03:30,800
+Repetir hasta que depende de
+
+100
+00:03:30,853 --> 00:03:31,520
+lo que pase.
+
+101
+00:03:31,920 --> 00:03:33,120
+Misión número dos:
+
+102
+00:03:33,300 --> 00:03:35,040
+los condicionales.
+
+103
+00:03:35,440 --> 00:03:38,160
+Un condicional sirve para
+
+104
+00:03:38,227 --> 00:03:39,520
+tomar decisiones.
+
+105
+00:03:39,880 --> 00:03:42,560
+Tú tomas decisiones así todos los días.
+
+106
+00:03:42,780 --> 00:03:45,200
+Sofi mira por la ventana y piensa:
+
+107
+00:03:45,387 --> 00:03:48,240
+si llueve, entonces llevo paraguas.
+
+108
+00:03:48,427 --> 00:03:50,400
+Si no, llevo gorra.
+
+109
+00:03:50,760 --> 00:03:52,560
+Eso es un condicional.
+
+110
+00:03:52,853 --> 00:03:55,360
+Tiene una pregunta que se responde con
+
+111
+00:03:55,493 --> 00:03:56,640
+sí o con no.
+
+112
+00:03:56,960 --> 00:03:59,680
+Y dependiendo de la respuesta, hace una
+
+113
+00:03:59,808 --> 00:04:01,120
+cosa o la otra.
+
+114
+00:04:01,493 --> 00:04:02,960
+Otro ejemplo:
+
+115
+00:04:03,200 --> 00:04:06,000
+si tengo hambre, entonces como
+
+116
+00:04:06,080 --> 00:04:06,560
+algo.
+
+117
+00:04:06,827 --> 00:04:09,280
+Si el semáforo está en rojo,
+
+118
+00:04:09,360 --> 00:04:10,800
+entonces espero.
+
+119
+00:04:11,200 --> 00:04:14,080
+Tu cerebro hace condicionales todo
+
+120
+00:04:14,133 --> 00:04:16,080
+el día, sin darte cuenta.
+
+121
+00:04:16,480 --> 00:04:18,960
+En Scratch, el condicional se llama si,
+
+122
+00:04:19,040 --> 00:04:19,760
+entonces.
+
+123
+00:04:20,053 --> 00:04:22,560
+Tiene un hueco en forma de
+
+124
+00:04:22,660 --> 00:04:25,200
+rombo, para poner la pregunta.
+
+125
+00:04:25,320 --> 00:04:26,320
+Por ejemplo:
+
+126
+00:04:26,613 --> 00:04:29,280
+si la tecla flecha derecha está
+
+127
+00:04:29,328 --> 00:04:32,000
+presionada, entonces mover
+
+128
+00:04:32,080 --> 00:04:33,120
+diez pasos.
+
+129
+00:04:33,493 --> 00:04:35,760
+El computador se pregunta:
+
+130
+00:04:36,080 --> 00:04:38,160
+¿están presionando la flecha?
+
+131
+00:04:38,507 --> 00:04:41,120
+Si la respuesta es sí, el gato
+
+132
+00:04:41,173 --> 00:04:41,760
+avanza.
+
+133
+00:04:42,027 --> 00:04:44,480
+Si la respuesta es no, no hace
+
+134
+00:04:44,560 --> 00:04:45,480
+nada.
+
+135
+00:04:45,630 --> 00:04:48,480
+Las preguntas siempre se responden con sí
+
+136
+00:04:48,600 --> 00:04:49,280
+o con no.
+
+137
+00:04:49,500 --> 00:04:51,840
+Por eso tienen forma de rombo.
+
+138
+00:04:52,240 --> 00:04:54,240
+Y si quieres que pase algo también
+
+139
+00:04:54,297 --> 00:04:57,040
+cuando la respuesta es no, usas el
+
+140
+00:04:57,097 --> 00:04:59,040
+bloque si, entonces, si no.
+
+141
+00:04:59,200 --> 00:05:00,240
+Mira este ejemplo.
+
+142
+00:05:00,427 --> 00:05:02,960
+Si el gato está tocando la manzana,
+
+143
+00:05:03,102 --> 00:05:05,600
+entonces sumar uno a los puntos y
+
+144
+00:05:05,667 --> 00:05:06,480
+decir ñam.
+
+145
+00:05:06,720 --> 00:05:08,400
+Si no, decir:
+
+146
+00:05:08,500 --> 00:05:09,840
+busco manzanas.
+
+147
+00:05:10,027 --> 00:05:12,240
+Es como el paraguas de Sofi:
+
+148
+00:05:12,300 --> 00:05:14,160
+una cosa si es sí, y otra
+
+149
+00:05:14,224 --> 00:05:15,120
+cosa si es no.
+
+150
+00:05:15,400 --> 00:05:17,280
+¡Ya casi tenemos un juego!
+
+151
+00:05:17,680 --> 00:05:19,360
+Ahora, Mateo arma su juego.
+
+152
+00:05:19,760 --> 00:05:20,640
+Pone:
+
+153
+00:05:20,800 --> 00:05:23,280
+al hacer clic en la bandera, si
+
+154
+00:05:23,333 --> 00:05:25,960
+la flecha derecha está presionada, mover diez
+
+155
+00:05:26,010 --> 00:05:26,480
+pasos.
+
+156
+00:05:26,672 --> 00:05:28,480
+Presiona la flecha…
+
+157
+00:05:29,120 --> 00:05:30,240
+y nada.
+
+158
+00:05:32,230 --> 00:05:34,160
+¡Profe, no funciona!
+
+159
+00:05:34,880 --> 00:05:37,200
+Este es el error que más veo
+
+160
+00:05:37,280 --> 00:05:38,720
+en mis clases de Scratch.
+
+161
+00:05:38,987 --> 00:05:41,680
+El programa sí funciona, pero
+
+162
+00:05:41,760 --> 00:05:44,640
+pregunta una sola vez, justo
+
+163
+00:05:44,709 --> 00:05:46,720
+cuando haces clic en la bandera.
+
+164
+00:05:47,040 --> 00:05:49,600
+En ese momento no estabas presionando
+
+165
+00:05:49,680 --> 00:05:51,200
+nada, y ahí se acabó.
+
+166
+00:05:51,520 --> 00:05:53,840
+La solución es meter el si
+
+167
+00:05:53,943 --> 00:05:56,240
+dentro de un por siempre.
+
+168
+00:05:56,533 --> 00:05:59,280
+Así el programa pregunta una y
+
+169
+00:05:59,344 --> 00:06:01,280
+otra vez, todo el tiempo.
+
+170
+00:06:01,520 --> 00:06:04,320
+Un bucle con un condicional adentro.
+
+171
+00:06:04,640 --> 00:06:06,880
+¡Esa es la receta de casi todos
+
+172
+00:06:06,920 --> 00:06:08,000
+los videojuegos!
+
+173
+00:06:08,400 --> 00:06:10,400
+Mira lo que pasa cuando juntamos todo.
+
+174
+00:06:10,773 --> 00:06:13,120
+Al hacer clic en la bandera, por
+
+175
+00:06:13,200 --> 00:06:13,840
+siempre:
+
+176
+00:06:14,187 --> 00:06:16,880
+si la flecha derecha está presionada,
+
+177
+00:06:17,013 --> 00:06:18,560
+mover diez pasos.
+
+178
+00:06:18,960 --> 00:06:21,920
+Y si estás tocando la manzana, sumar
+
+179
+00:06:22,000 --> 00:06:22,880
+un punto.
+
+180
+00:06:23,160 --> 00:06:26,160
+Con un bucle y dos condicionales, ¡ya
+
+181
+00:06:26,210 --> 00:06:27,360
+tenemos un juego!
+
+182
+00:06:27,580 --> 00:06:30,240
+Los videojuegos que juegas en el celular
+
+183
+00:06:30,440 --> 00:06:32,960
+o en la consola funcionan con esta
+
+184
+00:06:33,013 --> 00:06:35,600
+misma idea, pero con muchísimos más
+
+185
+00:06:35,660 --> 00:06:36,240
+bloques.
+
+186
+00:06:36,587 --> 00:06:39,200
+Revisan una y otra vez qué está
+
+187
+00:06:39,260 --> 00:06:41,520
+pasando, y deciden qué hacer.
+
+188
+00:06:41,920 --> 00:06:43,200
+Misión número tres.
+
+189
+00:06:43,320 --> 00:06:45,040
+Tempo nos trae un ejemplo de la
+
+190
+00:06:45,088 --> 00:06:45,840
+vida real.
+
+191
+00:06:46,107 --> 00:06:48,480
+En septiembre de este año empezaron a
+
+192
+00:06:48,530 --> 00:06:51,040
+funcionar unos semáforos nuevos en una glorieta
+
+193
+00:06:51,067 --> 00:06:53,120
+de Bogotá, en la calle sesenta y
+
+194
+00:06:53,136 --> 00:06:55,200
+tres con carrera cincuenta.
+
+195
+00:06:55,260 --> 00:06:58,000
+Tienen semáforos para bicicletas, y pasos peatonales
+
+196
+00:06:58,040 --> 00:06:58,720
+con un botón.
+
+197
+00:06:59,160 --> 00:07:01,520
+¿Ves los bucles y los condicionales?
+
+198
+00:07:01,700 --> 00:07:04,240
+Una idea sencilla de cómo funciona sería
+
+199
+00:07:04,320 --> 00:07:05,000
+esta.
+
+200
+00:07:05,120 --> 00:07:07,600
+El semáforo repite su ciclo de colores,
+
+201
+00:07:07,680 --> 00:07:09,440
+una y otra vez:
+
+202
+00:07:09,520 --> 00:07:10,640
+eso es un bucle.
+
+203
+00:07:10,920 --> 00:07:13,280
+Y si alguien presiona el botón, entonces
+
+204
+00:07:13,307 --> 00:07:15,200
+le llega el turno al peatón:
+
+205
+00:07:15,280 --> 00:07:17,040
+eso es un condicional.
+
+206
+00:07:17,200 --> 00:07:19,680
+Alguien tuvo que programar esas decisiones.
+
+207
+00:07:20,080 --> 00:07:21,120
+Ahora, tu reto.
+
+208
+00:07:21,680 --> 00:07:24,000
+Escribe un programa para
+
+209
+00:07:24,080 --> 00:07:26,880
+personas y juégalo con tu familia o
+
+210
+00:07:26,940 --> 00:07:27,760
+tus amigos.
+
+211
+00:07:27,900 --> 00:07:28,880
+Por ejemplo:
+
+212
+00:07:29,013 --> 00:07:31,920
+repetir tres veces, aplaudir y saltar.
+
+213
+00:07:32,040 --> 00:07:34,880
+Después, si alguien dice ya, entonces
+
+214
+00:07:34,947 --> 00:07:36,080
+todos se sientan.
+
+215
+00:07:36,133 --> 00:07:37,840
+Si no, se quedan de pie.
+
+216
+00:07:38,213 --> 00:07:40,960
+Inventa tus propios bucles y
+
+217
+00:07:41,024 --> 00:07:42,080
+condicionales.
+
+218
+00:07:42,400 --> 00:07:44,640
+Y si tienes un computador, abre
+
+219
+00:07:44,730 --> 00:07:47,440
+Scratch, que es gratis, y arma el
+
+220
+00:07:47,520 --> 00:07:49,760
+juego del gato y la manzana.
+
+221
+00:07:49,960 --> 00:07:52,160
+¡Con la ayuda de un adulto!
+
+222
+00:07:52,560 --> 00:07:53,680
+¡Llegó el quiz!
+
+223
+00:07:54,000 --> 00:07:55,520
+Pregunta uno.
+
+224
+00:07:55,787 --> 00:07:58,320
+Un bucle sirve para… A,
+
+225
+00:07:58,440 --> 00:07:59,360
+decidir.
+
+226
+00:07:59,840 --> 00:08:01,760
+B, repetir.
+
+227
+00:08:02,320 --> 00:08:04,960
+¡Es la B, repetir!
+
+228
+00:08:05,480 --> 00:08:07,120
+Pregunta dos.
+
+229
+00:08:07,320 --> 00:08:09,440
+¿Qué bloque usas para tomar una
+
+230
+00:08:09,507 --> 00:08:10,400
+decisión?
+
+231
+00:08:10,760 --> 00:08:13,040
+A, repetir diez.
+
+232
+00:08:13,320 --> 00:08:15,280
+B, si, entonces.
+
+233
+00:08:15,760 --> 00:08:17,040
+¡La B!
+
+234
+00:08:17,600 --> 00:08:19,120
+Pregunta tres.
+
+235
+00:08:19,440 --> 00:08:21,440
+¿Por qué no funcionaba el juego de
+
+236
+00:08:21,520 --> 00:08:22,240
+Mateo?
+
+237
+00:08:22,560 --> 00:08:25,120
+A, porque faltaba el por siempre.
+
+238
+00:08:25,440 --> 00:08:28,000
+B, porque el gato estaba cansado.
+
+239
+00:08:29,240 --> 00:08:30,160
+¡La A!
+
+240
+00:08:30,320 --> 00:08:31,920
+Faltaba el por siempre.
+
+241
+00:08:32,480 --> 00:08:34,480
+¿Cuántas acertaste?
+
+242
+00:08:34,880 --> 00:08:36,720
+Repasemos en tres ideas.
+
+243
+00:08:36,940 --> 00:08:38,640
+Uno:
+
+244
+00:08:38,700 --> 00:08:41,600
+una secuencia son pasos en orden, uno
+
+245
+00:08:41,712 --> 00:08:43,600
+detrás del otro.
+
+246
+00:08:43,780 --> 00:08:45,200
+Dos:
+
+247
+00:08:45,253 --> 00:08:48,080
+un bucle repite instrucciones, con
+
+248
+00:08:48,147 --> 00:08:51,120
+repetir, por siempre o repetir
+
+249
+00:08:51,213 --> 00:08:52,160
+hasta que.
+
+250
+00:08:52,840 --> 00:08:54,720
+Tres:
+
+251
+00:08:54,747 --> 00:08:57,680
+un condicional toma decisiones con una pregunta
+
+252
+00:08:57,760 --> 00:09:00,160
+de sí o no, con el bloque
+
+253
+00:09:00,347 --> 00:09:02,960
+si, entonces, y si no.
+
+254
+00:09:03,840 --> 00:09:06,400
+Y el secreto de los juegos:
+
+255
+00:09:06,640 --> 00:09:09,280
+un bucle con condicionales
+
+256
+00:09:09,413 --> 00:09:12,240
+adentro.
+
+257
+00:09:12,640 --> 00:09:15,520
+Así termina nuestra serie de programación de
+
+258
+00:09:15,584 --> 00:09:16,760
+este año.
+
+259
+00:09:16,933 --> 00:09:19,440
+Ya sabes qué es un algoritmo, qué
+
+260
+00:09:19,493 --> 00:09:22,240
+es un programa, qué es un bug,
+
+261
+00:09:22,280 --> 00:09:25,120
+y ahora, cómo repetir y cómo
+
+262
+00:09:25,187 --> 00:09:25,760
+decidir.
+
+263
+00:09:26,120 --> 00:09:28,960
+¡Eres todo un programador o programadora!
+
+264
+00:09:29,333 --> 00:09:32,000
+Si te perdiste algún video, búscalo en
+
+265
+00:09:32,027 --> 00:09:34,080
+la lista de programación para niños.
+
+266
+00:09:34,400 --> 00:09:35,840
+Pídele a un adulto que te ayude
+
+267
+00:09:35,880 --> 00:09:38,640
+a suscribirte, que el próximo año vienen
+
+268
+00:09:38,697 --> 00:09:40,000
+muchas más misiones.
+
+269
+00:09:40,748 --> 00:09:41,288
+Recuerda:
+
+270
+00:09:41,501 --> 00:09:44,248
+lo que aprendes hoy, te sirve
+
+271
+00:09:44,378 --> 00:09:45,448
+siempre.

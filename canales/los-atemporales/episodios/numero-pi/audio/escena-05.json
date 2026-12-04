@@ -1,0 +1,570 @@
+{
+  "num": "05",
+  "titulo": "El área también tiene pi",
+  "texto": "Pi no solo aparece en el borde. También aparece en el área. Mira este truco. Cortamos un círculo en muchas porciones, como una pizza. Ahora las acomodamos una con la punta hacia arriba y otra con la punta hacia abajo. Se forma algo muy parecido a un rectángulo. Su altura es el radio. Y su base es la mitad de la circunferencia: pi por el radio. Base por altura: pi por radio por radio. Es decir, el área del círculo es pi por el radio al cuadrado. Cuantas más porciones hagas, más perfecto queda el rectángulo. Esa idea, la de cortar en pedacitos cada vez más pequeños, es el comienzo del cálculo.",
+  "texto_tts": "Pi no solo aparece en el borde. También aparece en el área. Mira este truco. Cortamos un círculo en muchas porciones, como una pizza. Ahora las acomodamos una con la punta hacia arriba y otra con la punta hacia abajo. Se forma algo muy parecido a un rectángulo. Su altura es el radio. Y su base es la mitad de la circunferencia: pi por el radio. Base por altura: pi por radio por radio. Es decir, el área del círculo es pi por el radio al cuadrado. Cuantas más porciones hagas, más perfecto queda el rectángulo. Esa idea, la de cortar en pedacitos cada vez más pequeños, es el comienzo del cálculo.",
+  "modelo": "eleven_v3",
+  "duracion": 45.12,
+  "palabras": [
+    {
+      "texto": "Pi",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "no",
+      "inicio": 0.213,
+      "fin": 0.32
+    },
+    {
+      "texto": "solo",
+      "inicio": 0.368,
+      "fin": 0.56
+    },
+    {
+      "texto": "aparece",
+      "inicio": 0.6,
+      "fin": 0.88
+    },
+    {
+      "texto": "en",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "borde.",
+      "inicio": 1.18,
+      "fin": 1.76
+    },
+    {
+      "texto": "También",
+      "inicio": 1.83,
+      "fin": 2.32
+    },
+    {
+      "texto": "aparece",
+      "inicio": 2.36,
+      "fin": 2.72
+    },
+    {
+      "texto": "en",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "área.",
+      "inicio": 2.944,
+      "fin": 3.28
+    },
+    {
+      "texto": "Mira",
+      "inicio": 3.56,
+      "fin": 3.92
+    },
+    {
+      "texto": "este",
+      "inicio": 3.952,
+      "fin": 4.08
+    },
+    {
+      "texto": "truco.",
+      "inicio": 4.133,
+      "fin": 4.56
+    },
+    {
+      "texto": "Cortamos",
+      "inicio": 4.736,
+      "fin": 5.68
+    },
+    {
+      "texto": "un",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "círculo",
+      "inicio": 5.84,
+      "fin": 6.24
+    },
+    {
+      "texto": "en",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "muchas",
+      "inicio": 6.366,
+      "fin": 6.64
+    },
+    {
+      "texto": "porciones,",
+      "inicio": 6.7,
+      "fin": 7.52
+    },
+    {
+      "texto": "como",
+      "inicio": 7.552,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "pizza.",
+      "inicio": 7.907,
+      "fin": 8.32
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 8.64,
+      "fin": 9.36
+    },
+    {
+      "texto": "las",
+      "inicio": 9.42,
+      "fin": 9.6
+    },
+    {
+      "texto": "acomodamos",
+      "inicio": 9.64,
+      "fin": 10.32
+    },
+    {
+      "texto": "una",
+      "inicio": 10.42,
+      "fin": 10.72
+    },
+    {
+      "texto": "con",
+      "inicio": 10.74,
+      "fin": 10.8
+    },
+    {
+      "texto": "la",
+      "inicio": 10.853,
+      "fin": 10.96
+    },
+    {
+      "texto": "punta",
+      "inicio": 11.0,
+      "fin": 11.2
+    },
+    {
+      "texto": "hacia",
+      "inicio": 11.24,
+      "fin": 11.44
+    },
+    {
+      "texto": "arriba",
+      "inicio": 11.467,
+      "fin": 12.0
+    },
+    {
+      "texto": "y",
+      "inicio": 12.2,
+      "fin": 12.4
+    },
+    {
+      "texto": "otra",
+      "inicio": 12.448,
+      "fin": 12.64
+    },
+    {
+      "texto": "con",
+      "inicio": 12.68,
+      "fin": 12.8
+    },
+    {
+      "texto": "la",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "punta",
+      "inicio": 12.94,
+      "fin": 13.2
+    },
+    {
+      "texto": "hacia",
+      "inicio": 13.227,
+      "fin": 13.36
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 13.413,
+      "fin": 13.84
+    },
+    {
+      "texto": "Se",
+      "inicio": 14.133,
+      "fin": 14.72
+    },
+    {
+      "texto": "forma",
+      "inicio": 14.787,
+      "fin": 15.12
+    },
+    {
+      "texto": "algo",
+      "inicio": 15.168,
+      "fin": 15.36
+    },
+    {
+      "texto": "muy",
+      "inicio": 15.42,
+      "fin": 15.6
+    },
+    {
+      "texto": "parecido",
+      "inicio": 15.664,
+      "fin": 16.16
+    },
+    {
+      "texto": "a",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "texto": "un",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "rectángulo.",
+      "inicio": 16.448,
+      "fin": 17.2
+    },
+    {
+      "texto": "Su",
+      "inicio": 17.44,
+      "fin": 17.92
+    },
+    {
+      "texto": "altura",
+      "inicio": 18.0,
+      "fin": 18.48
+    },
+    {
+      "texto": "es",
+      "inicio": 18.613,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "radio.",
+      "inicio": 19.04,
+      "fin": 19.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.88,
+      "fin": 20.24
+    },
+    {
+      "texto": "su",
+      "inicio": 20.293,
+      "fin": 20.4
+    },
+    {
+      "texto": "base",
+      "inicio": 20.48,
+      "fin": 20.8
+    },
+    {
+      "texto": "es",
+      "inicio": 20.907,
+      "fin": 21.12
+    },
+    {
+      "texto": "la",
+      "inicio": 21.147,
+      "fin": 21.2
+    },
+    {
+      "texto": "mitad",
+      "inicio": 21.28,
+      "fin": 21.6
+    },
+    {
+      "texto": "de",
+      "inicio": 21.627,
+      "fin": 21.68
+    },
+    {
+      "texto": "la",
+      "inicio": 21.707,
+      "fin": 21.76
+    },
+    {
+      "texto": "circunferencia:",
+      "inicio": 21.808,
+      "fin": 23.44
+    },
+    {
+      "texto": "pi",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "texto": "por",
+      "inicio": 23.78,
+      "fin": 24.08
+    },
+    {
+      "texto": "el",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "radio.",
+      "inicio": 24.24,
+      "fin": 24.72
+    },
+    {
+      "texto": "Base",
+      "inicio": 24.96,
+      "fin": 25.92
+    },
+    {
+      "texto": "por",
+      "inicio": 25.94,
+      "fin": 26.0
+    },
+    {
+      "texto": "altura:",
+      "inicio": 26.069,
+      "fin": 26.56
+    },
+    {
+      "texto": "pi",
+      "inicio": 26.8,
+      "fin": 27.28
+    },
+    {
+      "texto": "por",
+      "inicio": 27.32,
+      "fin": 27.44
+    },
+    {
+      "texto": "radio",
+      "inicio": 27.533,
+      "fin": 28.0
+    },
+    {
+      "texto": "por",
+      "inicio": 28.1,
+      "fin": 28.4
+    },
+    {
+      "texto": "radio.",
+      "inicio": 28.48,
+      "fin": 28.96
+    },
+    {
+      "texto": "Es",
+      "inicio": 29.173,
+      "fin": 29.6
+    },
+    {
+      "texto": "decir,",
+      "inicio": 29.667,
+      "fin": 30.24
+    },
+    {
+      "texto": "el",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "área",
+      "inicio": 30.448,
+      "fin": 30.64
+    },
+    {
+      "texto": "del",
+      "inicio": 30.68,
+      "fin": 30.8
+    },
+    {
+      "texto": "círculo",
+      "inicio": 30.853,
+      "fin": 31.28
+    },
+    {
+      "texto": "es",
+      "inicio": 31.413,
+      "fin": 31.68
+    },
+    {
+      "texto": "pi",
+      "inicio": 31.893,
+      "fin": 32.32
+    },
+    {
+      "texto": "por",
+      "inicio": 32.44,
+      "fin": 32.8
+    },
+    {
+      "texto": "el",
+      "inicio": 32.853,
+      "fin": 32.96
+    },
+    {
+      "texto": "radio",
+      "inicio": 33.027,
+      "fin": 33.36
+    },
+    {
+      "texto": "al",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 33.493,
+      "fin": 34.52
+    },
+    {
+      "texto": "Cuantas",
+      "inicio": 34.667,
+      "fin": 35.2
+    },
+    {
+      "texto": "más",
+      "inicio": 35.24,
+      "fin": 35.36
+    },
+    {
+      "texto": "porciones",
+      "inicio": 35.4,
+      "fin": 35.84
+    },
+    {
+      "texto": "hagas,",
+      "inicio": 35.92,
+      "fin": 36.72
+    },
+    {
+      "texto": "más",
+      "inicio": 36.78,
+      "fin": 36.96
+    },
+    {
+      "texto": "perfecto",
+      "inicio": 37.03,
+      "fin": 37.64
+    },
+    {
+      "texto": "queda",
+      "inicio": 37.66,
+      "fin": 37.76
+    },
+    {
+      "texto": "el",
+      "inicio": 37.787,
+      "fin": 37.84
+    },
+    {
+      "texto": "rectángulo.",
+      "inicio": 37.904,
+      "fin": 39.04
+    },
+    {
+      "texto": "Esa",
+      "inicio": 39.28,
+      "fin": 39.68
+    },
+    {
+      "texto": "idea,",
+      "inicio": 39.76,
+      "fin": 40.48
+    },
+    {
+      "texto": "la",
+      "inicio": 40.507,
+      "fin": 40.56
+    },
+    {
+      "texto": "de",
+      "inicio": 40.613,
+      "fin": 40.72
+    },
+    {
+      "texto": "cortar",
+      "inicio": 40.768,
+      "fin": 41.04
+    },
+    {
+      "texto": "en",
+      "inicio": 41.093,
+      "fin": 41.2
+    },
+    {
+      "texto": "pedacitos",
+      "inicio": 41.24,
+      "fin": 41.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 41.808,
+      "fin": 42.0
+    },
+    {
+      "texto": "vez",
+      "inicio": 42.04,
+      "fin": 42.16
+    },
+    {
+      "texto": "más",
+      "inicio": 42.2,
+      "fin": 42.32
+    },
+    {
+      "texto": "pequeños,",
+      "inicio": 42.387,
+      "fin": 43.44
+    },
+    {
+      "texto": "es",
+      "inicio": 43.52,
+      "fin": 43.68
+    },
+    {
+      "texto": "el",
+      "inicio": 43.707,
+      "fin": 43.76
+    },
+    {
+      "texto": "comienzo",
+      "inicio": 43.82,
+      "fin": 44.32
+    },
+    {
+      "texto": "del",
+      "inicio": 44.36,
+      "fin": 44.48
+    },
+    {
+      "texto": "cálculo.",
+      "inicio": 44.56,
+      "fin": 45.12
+    }
+  ]
+}

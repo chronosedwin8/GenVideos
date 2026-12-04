@@ -1,0 +1,390 @@
+{
+  "num": "11",
+  "titulo": "Juntos son poderosos",
+  "texto": "Mira lo que pasa cuando juntamos todo. Al hacer clic en la bandera, por siempre: si la flecha derecha está presionada, mover diez pasos. Y si estás tocando la manzana, sumar un punto. Con un bucle y dos condicionales, ¡ya tenemos un juego! Los videojuegos que juegas en el celular o en la consola funcionan con esta misma idea, pero con muchísimos más bloques. Revisan una y otra vez qué está pasando, y deciden qué hacer.",
+  "texto_tts": "Mira lo que pasa cuando juntamos todo. Al hacer clic en la bandera, por siempre: si la flecha derecha está presionada, mover diez pasos. Y si estás tocando la manzana, sumar un punto. Con un bucle y dos condicionales, ¡ya tenemos un juego! Los videojuegos que juegas en el celular o en la consola funcionan con esta misma idea, pero con muchísimos más bloques. Revisan una y otra vez qué está pasando, y deciden qué hacer.",
+  "modelo": "eleven_v3",
+  "duracion": 33.12,
+  "palabras": [
+    {
+      "texto": "Mira",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "que",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "pasa",
+      "inicio": 0.464,
+      "fin": 0.72
+    },
+    {
+      "texto": "cuando",
+      "inicio": 0.766,
+      "fin": 1.04
+    },
+    {
+      "texto": "juntamos",
+      "inicio": 1.08,
+      "fin": 1.52
+    },
+    {
+      "texto": "todo.",
+      "inicio": 1.6,
+      "fin": 2.0
+    },
+    {
+      "texto": "Al",
+      "inicio": 2.373,
+      "fin": 3.12
+    },
+    {
+      "texto": "hacer",
+      "inicio": 3.173,
+      "fin": 3.44
+    },
+    {
+      "texto": "clic",
+      "inicio": 3.504,
+      "fin": 3.76
+    },
+    {
+      "texto": "en",
+      "inicio": 3.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "la",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "bandera,",
+      "inicio": 4.144,
+      "fin": 4.64
+    },
+    {
+      "texto": "por",
+      "inicio": 4.66,
+      "fin": 4.72
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 4.8,
+      "fin": 5.44
+    },
+    {
+      "texto": "si",
+      "inicio": 5.787,
+      "fin": 6.48
+    },
+    {
+      "texto": "la",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "flecha",
+      "inicio": 6.7,
+      "fin": 6.96
+    },
+    {
+      "texto": "derecha",
+      "inicio": 7.024,
+      "fin": 7.44
+    },
+    {
+      "texto": "está",
+      "inicio": 7.472,
+      "fin": 7.6
+    },
+    {
+      "texto": "presionada,",
+      "inicio": 7.664,
+      "fin": 8.48
+    },
+    {
+      "texto": "mover",
+      "inicio": 8.613,
+      "fin": 9.28
+    },
+    {
+      "texto": "diez",
+      "inicio": 9.34,
+      "fin": 9.68
+    },
+    {
+      "texto": "pasos.",
+      "inicio": 9.72,
+      "fin": 10.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.56,
+      "fin": 10.96
+    },
+    {
+      "texto": "si",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "estás",
+      "inicio": 11.16,
+      "fin": 11.44
+    },
+    {
+      "texto": "tocando",
+      "inicio": 11.48,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "manzana,",
+      "inicio": 12.0,
+      "fin": 12.72
+    },
+    {
+      "texto": "sumar",
+      "inicio": 12.88,
+      "fin": 13.52
+    },
+    {
+      "texto": "un",
+      "inicio": 13.6,
+      "fin": 13.76
+    },
+    {
+      "texto": "punto.",
+      "inicio": 13.853,
+      "fin": 14.48
+    },
+    {
+      "texto": "Con",
+      "inicio": 14.76,
+      "fin": 15.6
+    },
+    {
+      "texto": "un",
+      "inicio": 15.653,
+      "fin": 15.76
+    },
+    {
+      "texto": "bucle",
+      "inicio": 15.84,
+      "fin": 16.16
+    },
+    {
+      "texto": "y",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.28,
+      "fin": 16.4
+    },
+    {
+      "texto": "condicionales,",
+      "inicio": 16.448,
+      "fin": 17.599
+    },
+    {
+      "texto": "¡ya",
+      "inicio": 17.6,
+      "fin": 17.76
+    },
+    {
+      "texto": "tenemos",
+      "inicio": 17.81,
+      "fin": 18.16
+    },
+    {
+      "texto": "un",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "juego!",
+      "inicio": 18.4,
+      "fin": 18.96
+    },
+    {
+      "texto": "Los",
+      "inicio": 19.18,
+      "fin": 19.84
+    },
+    {
+      "texto": "videojuegos",
+      "inicio": 19.893,
+      "fin": 20.48
+    },
+    {
+      "texto": "que",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "juegas",
+      "inicio": 20.68,
+      "fin": 20.96
+    },
+    {
+      "texto": "en",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "el",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "celular",
+      "inicio": 21.28,
+      "fin": 21.84
+    },
+    {
+      "texto": "o",
+      "inicio": 22.04,
+      "fin": 22.24
+    },
+    {
+      "texto": "en",
+      "inicio": 22.267,
+      "fin": 22.32
+    },
+    {
+      "texto": "la",
+      "inicio": 22.347,
+      "fin": 22.4
+    },
+    {
+      "texto": "consola",
+      "inicio": 22.48,
+      "fin": 23.12
+    },
+    {
+      "texto": "funcionan",
+      "inicio": 23.23,
+      "fin": 24.08
+    },
+    {
+      "texto": "con",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "esta",
+      "inicio": 24.304,
+      "fin": 24.56
+    },
+    {
+      "texto": "misma",
+      "inicio": 24.613,
+      "fin": 24.88
+    },
+    {
+      "texto": "idea,",
+      "inicio": 24.96,
+      "fin": 25.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 25.888,
+      "fin": 26.08
+    },
+    {
+      "texto": "con",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "muchísimos",
+      "inicio": 26.304,
+      "fin": 27.04
+    },
+    {
+      "texto": "más",
+      "inicio": 27.08,
+      "fin": 27.2
+    },
+    {
+      "texto": "bloques.",
+      "inicio": 27.26,
+      "fin": 27.84
+    },
+    {
+      "texto": "Revisan",
+      "inicio": 28.187,
+      "fin": 29.28
+    },
+    {
+      "texto": "una",
+      "inicio": 29.4,
+      "fin": 29.76
+    },
+    {
+      "texto": "y",
+      "inicio": 29.8,
+      "fin": 29.84
+    },
+    {
+      "texto": "otra",
+      "inicio": 29.888,
+      "fin": 30.08
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.14,
+      "fin": 30.32
+    },
+    {
+      "texto": "qué",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "texto": "está",
+      "inicio": 30.544,
+      "fin": 30.8
+    },
+    {
+      "texto": "pasando,",
+      "inicio": 30.86,
+      "fin": 31.44
+    },
+    {
+      "texto": "y",
+      "inicio": 31.64,
+      "fin": 31.84
+    },
+    {
+      "texto": "deciden",
+      "inicio": 31.9,
+      "fin": 32.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 32.46,
+      "fin": 32.64
+    },
+    {
+      "texto": "hacer.",
+      "inicio": 32.707,
+      "fin": 33.12
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Entre el cero y el uno hay infinitas fracciones. ¿Hay más fracciones entre cero y uno que números naturales? A: sí, muchísimas más. B: no, es el mismo tamaño de infinito. C: hay menos fracciones. Cinco segundos. ¡La respuesta es la B! Con el recorrido en zigzag de Cantor, se pueden poner todas en una lista, así que son numerables, como los naturales. Ahora la pregunta trampa: ¿y si en vez de fracciones tomas todos los números decimales entre cero y uno? Ahí sí hay más: el argumento diagonal demuestra que no caben en ninguna lista. Cuéntame en los comentarios qué fue lo que más te sorprendió.",
+  "texto_tts": "Tu reto. Entre el cero y el uno hay infinitas fracciones. ¿Hay más fracciones entre cero y uno que números naturales? A: sí, muchísimas más. B: no, es el mismo tamaño de infinito. C: hay menos fracciones. Cinco segundos. ¡La respuesta es la B! Con el recorrido en zigzag de Cantor, se pueden poner todas en una lista, así que son numerables, como los naturales. Ahora la pregunta trampa: ¿y si en vez de fracciones tomas todos los números decimales entre cero y uno? Ahí sí hay más: el argumento diagonal demuestra que no caben en ninguna lista. Cuéntame en los comentarios qué fue lo que más te sorprendió.",
+  "modelo": "eleven_v3",
+  "duracion": 48.48,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.133,
+      "fin": 1.12
+    },
+    {
+      "texto": "Entre",
+      "inicio": 1.213,
+      "fin": 1.68
+    },
+    {
+      "texto": "el",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "cero",
+      "inicio": 1.84,
+      "fin": 2.08
+    },
+    {
+      "texto": "y",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "texto": "el",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 2.36,
+      "fin": 2.72
+    },
+    {
+      "texto": "hay",
+      "inicio": 2.84,
+      "fin": 3.2
+    },
+    {
+      "texto": "infinitas",
+      "inicio": 3.25,
+      "fin": 3.68
+    },
+    {
+      "texto": "fracciones.",
+      "inicio": 3.733,
+      "fin": 4.48
+    },
+    {
+      "texto": "¿Hay",
+      "inicio": 5.08,
+      "fin": 5.84
+    },
+    {
+      "texto": "más",
+      "inicio": 5.88,
+      "fin": 6.0
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 6.053,
+      "fin": 6.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 6.68,
+      "fin": 6.88
+    },
+    {
+      "texto": "cero",
+      "inicio": 6.96,
+      "fin": 7.2
+    },
+    {
+      "texto": "y",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "que",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "números",
+      "inicio": 7.73,
+      "fin": 8.08
+    },
+    {
+      "texto": "naturales?",
+      "inicio": 8.133,
+      "fin": 8.96
+    },
+    {
+      "texto": "A:",
+      "inicio": 9.4,
+      "fin": 9.92
+    },
+    {
+      "texto": "sí,",
+      "inicio": 10.053,
+      "fin": 10.56
+    },
+    {
+      "texto": "muchísimas",
+      "inicio": 10.624,
+      "fin": 11.28
+    },
+    {
+      "texto": "más.",
+      "inicio": 11.36,
+      "fin": 11.68
+    },
+    {
+      "texto": "B:",
+      "inicio": 12.16,
+      "fin": 12.72
+    },
+    {
+      "texto": "no,",
+      "inicio": 12.88,
+      "fin": 13.28
+    },
+    {
+      "texto": "es",
+      "inicio": 13.413,
+      "fin": 13.68
+    },
+    {
+      "texto": "el",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "mismo",
+      "inicio": 13.813,
+      "fin": 14.08
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 14.137,
+      "fin": 14.48
+    },
+    {
+      "texto": "de",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "infinito.",
+      "inicio": 14.63,
+      "fin": 15.28
+    },
+    {
+      "texto": "C:",
+      "inicio": 15.84,
+      "fin": 16.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 16.6,
+      "fin": 16.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.013,
+      "fin": 17.28
+    },
+    {
+      "texto": "fracciones.",
+      "inicio": 17.307,
+      "fin": 18.08
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 18.44,
+      "fin": 19.6
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 19.671,
+      "fin": 20.4
+    },
+    {
+      "texto": "¡La",
+      "inicio": 21.2,
+      "fin": 22.08
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 22.128,
+      "fin": 22.56
+    },
+    {
+      "texto": "es",
+      "inicio": 22.587,
+      "fin": 22.64
+    },
+    {
+      "texto": "la",
+      "inicio": 22.693,
+      "fin": 22.8
+    },
+    {
+      "texto": "B!",
+      "inicio": 22.92,
+      "fin": 23.2
+    },
+    {
+      "texto": "Con",
+      "inicio": 23.48,
+      "fin": 24.32
+    },
+    {
+      "texto": "el",
+      "inicio": 24.347,
+      "fin": 24.4
+    },
+    {
+      "texto": "recorrido",
+      "inicio": 24.46,
+      "fin": 24.88
+    },
+    {
+      "texto": "en",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "zigzag",
+      "inicio": 25.02,
+      "fin": 25.44
+    },
+    {
+      "texto": "de",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "Cantor,",
+      "inicio": 25.6,
+      "fin": 26.4
+    },
+    {
+      "texto": "se",
+      "inicio": 26.453,
+      "fin": 26.56
+    },
+    {
+      "texto": "pueden",
+      "inicio": 26.606,
+      "fin": 26.88
+    },
+    {
+      "texto": "poner",
+      "inicio": 26.933,
+      "fin": 27.2
+    },
+    {
+      "texto": "todas",
+      "inicio": 27.28,
+      "fin": 27.68
+    },
+    {
+      "texto": "en",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "una",
+      "inicio": 27.82,
+      "fin": 28.0
+    },
+    {
+      "texto": "lista,",
+      "inicio": 28.067,
+      "fin": 28.88
+    },
+    {
+      "texto": "así",
+      "inicio": 28.94,
+      "fin": 29.12
+    },
+    {
+      "texto": "que",
+      "inicio": 29.16,
+      "fin": 29.28
+    },
+    {
+      "texto": "son",
+      "inicio": 29.32,
+      "fin": 29.44
+    },
+    {
+      "texto": "numerables,",
+      "inicio": 29.48,
+      "fin": 30.4
+    },
+    {
+      "texto": "como",
+      "inicio": 30.448,
+      "fin": 30.64
+    },
+    {
+      "texto": "los",
+      "inicio": 30.68,
+      "fin": 30.8
+    },
+    {
+      "texto": "naturales.",
+      "inicio": 30.853,
+      "fin": 31.6
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 31.867,
+      "fin": 32.48
+    },
+    {
+      "texto": "la",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 32.684,
+      "fin": 33.04
+    },
+    {
+      "texto": "trampa:",
+      "inicio": 33.093,
+      "fin": 33.6
+    },
+    {
+      "texto": "¿y",
+      "inicio": 33.96,
+      "fin": 34.4
+    },
+    {
+      "texto": "si",
+      "inicio": 34.427,
+      "fin": 34.48
+    },
+    {
+      "texto": "en",
+      "inicio": 34.507,
+      "fin": 34.56
+    },
+    {
+      "texto": "vez",
+      "inicio": 34.62,
+      "fin": 34.8
+    },
+    {
+      "texto": "de",
+      "inicio": 34.827,
+      "fin": 34.88
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 34.907,
+      "fin": 35.52
+    },
+    {
+      "texto": "tomas",
+      "inicio": 35.573,
+      "fin": 35.84
+    },
+    {
+      "texto": "todos",
+      "inicio": 35.907,
+      "fin": 36.24
+    },
+    {
+      "texto": "los",
+      "inicio": 36.28,
+      "fin": 36.4
+    },
+    {
+      "texto": "números",
+      "inicio": 36.44,
+      "fin": 36.72
+    },
+    {
+      "texto": "decimales",
+      "inicio": 36.78,
+      "fin": 37.36
+    },
+    {
+      "texto": "entre",
+      "inicio": 37.413,
+      "fin": 37.68
+    },
+    {
+      "texto": "cero",
+      "inicio": 37.72,
+      "fin": 37.92
+    },
+    {
+      "texto": "y",
+      "inicio": 38.0,
+      "fin": 38.08
+    },
+    {
+      "texto": "uno?",
+      "inicio": 38.12,
+      "fin": 38.4
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 38.773,
+      "fin": 39.64
+    },
+    {
+      "texto": "sí",
+      "inicio": 39.68,
+      "fin": 39.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 39.8,
+      "fin": 39.92
+    },
+    {
+      "texto": "más:",
+      "inicio": 40.02,
+      "fin": 40.96
+    },
+    {
+      "texto": "el",
+      "inicio": 41.013,
+      "fin": 41.12
+    },
+    {
+      "texto": "argumento",
+      "inicio": 41.182,
+      "fin": 41.92
+    },
+    {
+      "texto": "diagonal",
+      "inicio": 41.947,
+      "fin": 42.16
+    },
+    {
+      "texto": "demuestra",
+      "inicio": 42.22,
+      "fin": 42.72
+    },
+    {
+      "texto": "que",
+      "inicio": 42.76,
+      "fin": 42.88
+    },
+    {
+      "texto": "no",
+      "inicio": 42.933,
+      "fin": 43.04
+    },
+    {
+      "texto": "caben",
+      "inicio": 43.1,
+      "fin": 43.36
+    },
+    {
+      "texto": "en",
+      "inicio": 43.413,
+      "fin": 43.52
+    },
+    {
+      "texto": "ninguna",
+      "inicio": 43.57,
+      "fin": 43.92
+    },
+    {
+      "texto": "lista.",
+      "inicio": 43.987,
+      "fin": 44.4
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 44.8,
+      "fin": 45.84
+    },
+    {
+      "texto": "en",
+      "inicio": 45.867,
+      "fin": 45.92
+    },
+    {
+      "texto": "los",
+      "inicio": 45.94,
+      "fin": 46.0
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 46.067,
+      "fin": 46.8
+    },
+    {
+      "texto": "qué",
+      "inicio": 46.86,
+      "fin": 47.04
+    },
+    {
+      "texto": "fue",
+      "inicio": 47.08,
+      "fin": 47.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 47.253,
+      "fin": 47.36
+    },
+    {
+      "texto": "que",
+      "inicio": 47.38,
+      "fin": 47.44
+    },
+    {
+      "texto": "más",
+      "inicio": 47.5,
+      "fin": 47.68
+    },
+    {
+      "texto": "te",
+      "inicio": 47.707,
+      "fin": 47.76
+    },
+    {
+      "texto": "sorprendió.",
+      "inicio": 47.82,
+      "fin": 48.48
+    }
+  ]
+}

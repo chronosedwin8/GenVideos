@@ -1,0 +1,737 @@
+{
+  "num": "09",
+  "titulo": "Caso actual: el rayo más largo del mundo",
+  "texto": "Dato del archivo: en julio de dos mil veinticinco se certificó el rayo más largo jamás medido. Así es. La Organización Meteorológica Mundial confirmó un récord: un rayo de ochocientos veintinueve kilómetros. Cruzó el cielo de Estados Unidos, desde Texas hasta cerca de Kansas City. Para que te hagas una idea, es más largo que la distancia entre Barranquilla y Bogotá. ¿Y cómo lo midieron? Con satélites que vigilan los rayos desde el espacio. Ese rayo ocurrió en dos mil diecisiete, pero lo descubrieron años después, revisando los datos guardados. A estos rayos tan largos se les llama megarrayos. Y en nuestra región hay otro récord. En el lago de Maracaibo, en Venezuela, está el relámpago del Catatumbo. Es el lugar del mundo donde más rayos caen. Allí hay tormentas casi todas las noches del año. ¡Los marineros lo usaban como faro!",
+  "texto_tts": "{tempo}Dato del archivo: en julio de dos mil veinticinco se certificó el rayo más largo jamás medido.{/tempo} Así es. La Organización Meteorológica Mundial confirmó un récord: un rayo de ochocientos veintinueve kilómetros. Cruzó el cielo de Estados Unidos, desde Texas hasta cerca de Kansas City. Para que te hagas una idea, es más largo que la distancia entre Barranquilla y Bogotá. ¿Y cómo lo midieron? Con satélites que vigilan los rayos desde el espacio. Ese rayo ocurrió en dos mil diecisiete, pero lo descubrieron años después, revisando los datos guardados. A estos rayos tan largos se les llama megarrayos. Y en nuestra región hay otro récord. En el lago de Maracaibo, en Venezuela, está el relámpago del Catatumbo. Es el lugar del mundo donde más rayos caen. Allí hay tormentas casi todas las noches del año. ¡Los marineros lo usaban como faro!",
+  "modelo": "eleven_v3",
+  "duracion": 63.147,
+  "palabras": [
+    {
+      "texto": "Dato",
+      "inicio": 0.0,
+      "fin": 0.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.38,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "archivo:",
+      "inicio": 0.61,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 1.653,
+      "fin": 1.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "julio",
+      "inicio": 1.84,
+      "fin": 2.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 2.213,
+      "fin": 2.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.36,
+      "fin": 2.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.52,
+      "fin": 2.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 2.693,
+      "fin": 3.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "se",
+      "inicio": 3.52,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "certificó",
+      "inicio": 3.904,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 4.587,
+      "fin": 4.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "rayo",
+      "inicio": 4.72,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 5.14,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "largo",
+      "inicio": 5.52,
+      "fin": 5.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "jamás",
+      "inicio": 6.0,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "medido.",
+      "inicio": 6.44,
+      "fin": 6.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 7.147,
+      "fin": 7.507
+    },
+    {
+      "texto": "es.",
+      "inicio": 7.574,
+      "fin": 7.827
+    },
+    {
+      "texto": "La",
+      "inicio": 7.867,
+      "fin": 7.947
+    },
+    {
+      "texto": "Organización",
+      "inicio": 8.0,
+      "fin": 8.667
+    },
+    {
+      "texto": "Meteorológica",
+      "inicio": 8.713,
+      "fin": 9.387
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 9.467,
+      "fin": 10.107
+    },
+    {
+      "texto": "confirmó",
+      "inicio": 10.207,
+      "fin": 10.987
+    },
+    {
+      "texto": "un",
+      "inicio": 11.04,
+      "fin": 11.147
+    },
+    {
+      "texto": "récord:",
+      "inicio": 11.2,
+      "fin": 11.707
+    },
+    {
+      "texto": "un",
+      "inicio": 11.947,
+      "fin": 12.427
+    },
+    {
+      "texto": "rayo",
+      "inicio": 12.527,
+      "fin": 12.907
+    },
+    {
+      "texto": "de",
+      "inicio": 12.987,
+      "fin": 13.147
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 13.207,
+      "fin": 14.027
+    },
+    {
+      "texto": "veintinueve",
+      "inicio": 14.054,
+      "fin": 14.667
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 14.747,
+      "fin": 15.707
+    },
+    {
+      "texto": "Cruzó",
+      "inicio": 15.851,
+      "fin": 16.507
+    },
+    {
+      "texto": "el",
+      "inicio": 16.534,
+      "fin": 16.587
+    },
+    {
+      "texto": "cielo",
+      "inicio": 16.667,
+      "fin": 16.987
+    },
+    {
+      "texto": "de",
+      "inicio": 17.014,
+      "fin": 17.067
+    },
+    {
+      "texto": "Estados",
+      "inicio": 17.117,
+      "fin": 17.467
+    },
+    {
+      "texto": "Unidos,",
+      "inicio": 17.547,
+      "fin": 18.187
+    },
+    {
+      "texto": "desde",
+      "inicio": 18.294,
+      "fin": 18.827
+    },
+    {
+      "texto": "Texas",
+      "inicio": 18.96,
+      "fin": 19.627
+    },
+    {
+      "texto": "hasta",
+      "inicio": 19.694,
+      "fin": 20.027
+    },
+    {
+      "texto": "cerca",
+      "inicio": 20.094,
+      "fin": 20.427
+    },
+    {
+      "texto": "de",
+      "inicio": 20.48,
+      "fin": 20.587
+    },
+    {
+      "texto": "Kansas",
+      "inicio": 20.644,
+      "fin": 20.987
+    },
+    {
+      "texto": "City.",
+      "inicio": 21.067,
+      "fin": 21.547
+    },
+    {
+      "texto": "Para",
+      "inicio": 21.691,
+      "fin": 22.267
+    },
+    {
+      "texto": "que",
+      "inicio": 22.287,
+      "fin": 22.347
+    },
+    {
+      "texto": "te",
+      "inicio": 22.374,
+      "fin": 22.427
+    },
+    {
+      "texto": "hagas",
+      "inicio": 22.467,
+      "fin": 22.667
+    },
+    {
+      "texto": "una",
+      "inicio": 22.707,
+      "fin": 22.827
+    },
+    {
+      "texto": "idea,",
+      "inicio": 22.907,
+      "fin": 23.627
+    },
+    {
+      "texto": "es",
+      "inicio": 23.68,
+      "fin": 23.787
+    },
+    {
+      "texto": "más",
+      "inicio": 23.847,
+      "fin": 24.027
+    },
+    {
+      "texto": "largo",
+      "inicio": 24.08,
+      "fin": 24.347
+    },
+    {
+      "texto": "que",
+      "inicio": 24.387,
+      "fin": 24.507
+    },
+    {
+      "texto": "la",
+      "inicio": 24.534,
+      "fin": 24.587
+    },
+    {
+      "texto": "distancia",
+      "inicio": 24.643,
+      "fin": 25.147
+    },
+    {
+      "texto": "entre",
+      "inicio": 25.187,
+      "fin": 25.387
+    },
+    {
+      "texto": "Barranquilla",
+      "inicio": 25.435,
+      "fin": 26.027
+    },
+    {
+      "texto": "y",
+      "inicio": 26.067,
+      "fin": 26.107
+    },
+    {
+      "texto": "Bogotá.",
+      "inicio": 26.167,
+      "fin": 26.747
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 27.067,
+      "fin": 27.467
+    },
+    {
+      "texto": "cómo",
+      "inicio": 27.515,
+      "fin": 27.707
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.734,
+      "fin": 27.787
+    },
+    {
+      "texto": "midieron?",
+      "inicio": 27.847,
+      "fin": 28.427
+    },
+    {
+      "texto": "Con",
+      "inicio": 28.587,
+      "fin": 29.067
+    },
+    {
+      "texto": "satélites",
+      "inicio": 29.127,
+      "fin": 29.707
+    },
+    {
+      "texto": "que",
+      "inicio": 29.747,
+      "fin": 29.867
+    },
+    {
+      "texto": "vigilan",
+      "inicio": 29.92,
+      "fin": 30.267
+    },
+    {
+      "texto": "los",
+      "inicio": 30.307,
+      "fin": 30.427
+    },
+    {
+      "texto": "rayos",
+      "inicio": 30.487,
+      "fin": 30.827
+    },
+    {
+      "texto": "desde",
+      "inicio": 30.867,
+      "fin": 31.067
+    },
+    {
+      "texto": "el",
+      "inicio": 31.174,
+      "fin": 31.387
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 31.427,
+      "fin": 32.227
+    },
+    {
+      "texto": "Ese",
+      "inicio": 32.487,
+      "fin": 32.907
+    },
+    {
+      "texto": "rayo",
+      "inicio": 32.987,
+      "fin": 33.387
+    },
+    {
+      "texto": "ocurrió",
+      "inicio": 33.467,
+      "fin": 33.867
+    },
+    {
+      "texto": "en",
+      "inicio": 33.894,
+      "fin": 33.947
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.987,
+      "fin": 34.107
+    },
+    {
+      "texto": "mil",
+      "inicio": 34.167,
+      "fin": 34.347
+    },
+    {
+      "texto": "diecisiete,",
+      "inicio": 34.407,
+      "fin": 35.627
+    },
+    {
+      "texto": "pero",
+      "inicio": 35.675,
+      "fin": 35.867
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.894,
+      "fin": 35.947
+    },
+    {
+      "texto": "descubrieron",
+      "inicio": 35.995,
+      "fin": 36.667
+    },
+    {
+      "texto": "años",
+      "inicio": 36.763,
+      "fin": 37.147
+    },
+    {
+      "texto": "después,",
+      "inicio": 37.207,
+      "fin": 38.027
+    },
+    {
+      "texto": "revisando",
+      "inicio": 38.094,
+      "fin": 38.667
+    },
+    {
+      "texto": "los",
+      "inicio": 38.707,
+      "fin": 38.827
+    },
+    {
+      "texto": "datos",
+      "inicio": 38.88,
+      "fin": 39.147
+    },
+    {
+      "texto": "guardados.",
+      "inicio": 39.2,
+      "fin": 40.027
+    },
+    {
+      "texto": "A",
+      "inicio": 40.347,
+      "fin": 40.667
+    },
+    {
+      "texto": "estos",
+      "inicio": 40.72,
+      "fin": 40.987
+    },
+    {
+      "texto": "rayos",
+      "inicio": 41.047,
+      "fin": 41.387
+    },
+    {
+      "texto": "tan",
+      "inicio": 41.427,
+      "fin": 41.547
+    },
+    {
+      "texto": "largos",
+      "inicio": 41.627,
+      "fin": 42.107
+    },
+    {
+      "texto": "se",
+      "inicio": 42.214,
+      "fin": 42.427
+    },
+    {
+      "texto": "les",
+      "inicio": 42.467,
+      "fin": 42.587
+    },
+    {
+      "texto": "llama",
+      "inicio": 42.64,
+      "fin": 42.907
+    },
+    {
+      "texto": "megarrayos.",
+      "inicio": 43.027,
+      "fin": 44.107
+    },
+    {
+      "texto": "Y",
+      "inicio": 44.467,
+      "fin": 44.827
+    },
+    {
+      "texto": "en",
+      "inicio": 44.854,
+      "fin": 44.907
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 44.947,
+      "fin": 45.227
+    },
+    {
+      "texto": "región",
+      "inicio": 45.287,
+      "fin": 45.707
+    },
+    {
+      "texto": "hay",
+      "inicio": 45.867,
+      "fin": 46.347
+    },
+    {
+      "texto": "otro",
+      "inicio": 46.411,
+      "fin": 46.667
+    },
+    {
+      "texto": "récord.",
+      "inicio": 46.747,
+      "fin": 47.587
+    },
+    {
+      "texto": "En",
+      "inicio": 47.734,
+      "fin": 48.027
+    },
+    {
+      "texto": "el",
+      "inicio": 48.054,
+      "fin": 48.107
+    },
+    {
+      "texto": "lago",
+      "inicio": 48.187,
+      "fin": 48.427
+    },
+    {
+      "texto": "de",
+      "inicio": 48.454,
+      "fin": 48.507
+    },
+    {
+      "texto": "Maracaibo,",
+      "inicio": 48.567,
+      "fin": 49.387
+    },
+    {
+      "texto": "en",
+      "inicio": 49.414,
+      "fin": 49.467
+    },
+    {
+      "texto": "Venezuela,",
+      "inicio": 49.531,
+      "fin": 50.507
+    },
+    {
+      "texto": "está",
+      "inicio": 50.571,
+      "fin": 50.827
+    },
+    {
+      "texto": "el",
+      "inicio": 50.854,
+      "fin": 50.907
+    },
+    {
+      "texto": "relámpago",
+      "inicio": 50.967,
+      "fin": 51.627
+    },
+    {
+      "texto": "del",
+      "inicio": 51.667,
+      "fin": 51.787
+    },
+    {
+      "texto": "Catatumbo.",
+      "inicio": 51.847,
+      "fin": 52.667
+    },
+    {
+      "texto": "Es",
+      "inicio": 52.907,
+      "fin": 53.387
+    },
+    {
+      "texto": "el",
+      "inicio": 53.44,
+      "fin": 53.547
+    },
+    {
+      "texto": "lugar",
+      "inicio": 53.6,
+      "fin": 53.867
+    },
+    {
+      "texto": "del",
+      "inicio": 53.907,
+      "fin": 54.027
+    },
+    {
+      "texto": "mundo",
+      "inicio": 54.12,
+      "fin": 54.587
+    },
+    {
+      "texto": "donde",
+      "inicio": 54.694,
+      "fin": 55.227
+    },
+    {
+      "texto": "más",
+      "inicio": 55.307,
+      "fin": 55.547
+    },
+    {
+      "texto": "rayos",
+      "inicio": 55.627,
+      "fin": 56.027
+    },
+    {
+      "texto": "caen.",
+      "inicio": 56.107,
+      "fin": 56.507
+    },
+    {
+      "texto": "Allí",
+      "inicio": 56.727,
+      "fin": 57.547
+    },
+    {
+      "texto": "hay",
+      "inicio": 57.667,
+      "fin": 58.027
+    },
+    {
+      "texto": "tormentas",
+      "inicio": 58.097,
+      "fin": 58.667
+    },
+    {
+      "texto": "casi",
+      "inicio": 58.747,
+      "fin": 59.067
+    },
+    {
+      "texto": "todas",
+      "inicio": 59.12,
+      "fin": 59.387
+    },
+    {
+      "texto": "las",
+      "inicio": 59.427,
+      "fin": 59.547
+    },
+    {
+      "texto": "noches",
+      "inicio": 59.6,
+      "fin": 59.867
+    },
+    {
+      "texto": "del",
+      "inicio": 59.907,
+      "fin": 60.027
+    },
+    {
+      "texto": "año.",
+      "inicio": 60.107,
+      "fin": 60.427
+    },
+    {
+      "texto": "¡Los",
+      "inicio": 60.707,
+      "fin": 61.067
+    },
+    {
+      "texto": "marineros",
+      "inicio": 61.12,
+      "fin": 61.707
+    },
+    {
+      "texto": "lo",
+      "inicio": 61.787,
+      "fin": 61.947
+    },
+    {
+      "texto": "usaban",
+      "inicio": 62.0,
+      "fin": 62.347
+    },
+    {
+      "texto": "como",
+      "inicio": 62.411,
+      "fin": 62.667
+    },
+    {
+      "texto": "faro!",
+      "inicio": 62.727,
+      "fin": 63.147
+    }
+  ]
+}

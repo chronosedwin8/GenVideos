@@ -1,0 +1,305 @@
+{
+  "num": "04",
+  "titulo": "Pregunta de Tempo",
+  "texto": "Una pregunta de Tempo para empezar. ¿Qué es más largo: un metro o noventa centímetros? Muchos se confunden porque noventa es un número más grande que uno. Pausa y piénsalo. ¿Listo? Un metro son cien centímetros, y cien es más que noventa. ¡El metro es más largo, por diez centímetros! Antes de comparar medidas, ponlas en la misma unidad.",
+  "texto_tts": "Una pregunta de Tempo para empezar. ¿Qué es más largo: un metro o noventa centímetros? Muchos se confunden porque noventa es un número más grande que uno. Pausa y piénsalo. ¿Listo? Un metro son cien centímetros, y cien es más que noventa. ¡El metro es más largo, por diez centímetros! Antes de comparar medidas, ponlas en la misma unidad.",
+  "modelo": "eleven_v3",
+  "duracion": 28.72,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.204,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 0.707,
+      "fin": 1.04
+    },
+    {
+      "texto": "para",
+      "inicio": 1.088,
+      "fin": 1.28
+    },
+    {
+      "texto": "empezar.",
+      "inicio": 1.333,
+      "fin": 1.84
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 1.96,
+      "fin": 2.16
+    },
+    {
+      "texto": "es",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "más",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "largo:",
+      "inicio": 2.573,
+      "fin": 3.6
+    },
+    {
+      "texto": "un",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "metro",
+      "inicio": 3.88,
+      "fin": 4.48
+    },
+    {
+      "texto": "o",
+      "inicio": 4.68,
+      "fin": 4.88
+    },
+    {
+      "texto": "noventa",
+      "inicio": 4.96,
+      "fin": 5.36
+    },
+    {
+      "texto": "centímetros?",
+      "inicio": 5.44,
+      "fin": 6.4
+    },
+    {
+      "texto": "Muchos",
+      "inicio": 6.576,
+      "fin": 7.36
+    },
+    {
+      "texto": "se",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "confunden",
+      "inicio": 7.52,
+      "fin": 8.16
+    },
+    {
+      "texto": "porque",
+      "inicio": 8.217,
+      "fin": 8.56
+    },
+    {
+      "texto": "noventa",
+      "inicio": 8.64,
+      "fin": 9.12
+    },
+    {
+      "texto": "es",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "un",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "número",
+      "inicio": 9.726,
+      "fin": 10.0
+    },
+    {
+      "texto": "más",
+      "inicio": 10.06,
+      "fin": 10.24
+    },
+    {
+      "texto": "grande",
+      "inicio": 10.286,
+      "fin": 10.56
+    },
+    {
+      "texto": "que",
+      "inicio": 10.6,
+      "fin": 10.72
+    },
+    {
+      "texto": "uno.",
+      "inicio": 10.82,
+      "fin": 11.2
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 11.64,
+      "fin": 12.4
+    },
+    {
+      "texto": "y",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "texto": "piénsalo.",
+      "inicio": 12.533,
+      "fin": 13.2
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 13.6,
+      "fin": 14.56
+    },
+    {
+      "texto": "Un",
+      "inicio": 14.96,
+      "fin": 15.76
+    },
+    {
+      "texto": "metro",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "texto": "son",
+      "inicio": 16.34,
+      "fin": 16.64
+    },
+    {
+      "texto": "cien",
+      "inicio": 16.76,
+      "fin": 16.96
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 17.04,
+      "fin": 18.32
+    },
+    {
+      "texto": "y",
+      "inicio": 18.36,
+      "fin": 18.4
+    },
+    {
+      "texto": "cien",
+      "inicio": 18.52,
+      "fin": 19.12
+    },
+    {
+      "texto": "es",
+      "inicio": 19.227,
+      "fin": 19.44
+    },
+    {
+      "texto": "más",
+      "inicio": 19.52,
+      "fin": 19.76
+    },
+    {
+      "texto": "que",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "noventa.",
+      "inicio": 19.973,
+      "fin": 20.64
+    },
+    {
+      "texto": "¡El",
+      "inicio": 20.96,
+      "fin": 21.36
+    },
+    {
+      "texto": "metro",
+      "inicio": 21.413,
+      "fin": 21.68
+    },
+    {
+      "texto": "es",
+      "inicio": 21.733,
+      "fin": 21.84
+    },
+    {
+      "texto": "más",
+      "inicio": 21.88,
+      "fin": 22.0
+    },
+    {
+      "texto": "largo,",
+      "inicio": 22.08,
+      "fin": 22.64
+    },
+    {
+      "texto": "por",
+      "inicio": 22.74,
+      "fin": 23.04
+    },
+    {
+      "texto": "diez",
+      "inicio": 23.12,
+      "fin": 23.56
+    },
+    {
+      "texto": "centímetros!",
+      "inicio": 23.6,
+      "fin": 24.48
+    },
+    {
+      "texto": "Antes",
+      "inicio": 24.74,
+      "fin": 25.56
+    },
+    {
+      "texto": "de",
+      "inicio": 25.573,
+      "fin": 25.6
+    },
+    {
+      "texto": "comparar",
+      "inicio": 25.657,
+      "fin": 26.08
+    },
+    {
+      "texto": "medidas,",
+      "inicio": 26.15,
+      "fin": 27.2
+    },
+    {
+      "texto": "ponlas",
+      "inicio": 27.28,
+      "fin": 27.68
+    },
+    {
+      "texto": "en",
+      "inicio": 27.733,
+      "fin": 27.84
+    },
+    {
+      "texto": "la",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "misma",
+      "inicio": 27.973,
+      "fin": 28.24
+    },
+    {
+      "texto": "unidad.",
+      "inicio": 28.297,
+      "fin": 28.72
+    }
+  ]
+}

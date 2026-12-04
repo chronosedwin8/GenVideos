@@ -1,0 +1,75 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Con cuál de estos objetos se enciende el LED? Adivina antes de verlo.",
+  "texto_tts": "[curious] ¿Con cuál de estos objetos se enciende el LED? Adivina antes de verlo.",
+  "modelo": "eleven_v3",
+  "duracion": 5.12,
+  "palabras": [
+    {
+      "texto": "¿Con",
+      "inicio": 0.13,
+      "fin": 0.16
+    },
+    {
+      "texto": "cuál",
+      "inicio": 0.24,
+      "fin": 0.48
+    },
+    {
+      "texto": "de",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "estos",
+      "inicio": 0.693,
+      "fin": 0.96
+    },
+    {
+      "texto": "objetos",
+      "inicio": 1.03,
+      "fin": 1.52
+    },
+    {
+      "texto": "se",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "enciende",
+      "inicio": 1.66,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "LED?",
+      "inicio": 2.26,
+      "fin": 2.64
+    },
+    {
+      "texto": "Adivina",
+      "inicio": 2.92,
+      "fin": 3.68
+    },
+    {
+      "texto": "antes",
+      "inicio": 3.787,
+      "fin": 4.32
+    },
+    {
+      "texto": "de",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "verlo.",
+      "inicio": 4.48,
+      "fin": 5.12
+    }
+  ]
+}

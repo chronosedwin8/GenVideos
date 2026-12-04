@@ -1,0 +1,78 @@
+{
+  "titulo": "¿Por qué los astronautas flotan en el espacio si la gravedad sigue existiendo?",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "Imagina una torre de cuatrocientos kilómetros de altura, justo donde vuela la Estación Espacial Internacional. Subes hasta arriba, te paras en una báscula y… marca casi el noventa por ciento de tu peso. La gravedad sigue ahí, casi completa. Entonces, ¿por qué los astronautas flotan? Un video animado de ciencia para estudiantes de bachillerato (8.º a 11.º).",
+  "aprenderas": [
+    "La gravedad no se apaga",
+    "Lo que mide la báscula",
+    "El cañón de Newton",
+    "El error típico",
+    "La botella que deja de gotear",
+    "Ingravidez sin ir al espacio"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "La gravedad no se apaga",
+    "04": "Lo que mide la báscula",
+    "05": "El cañón de Newton",
+    "06": "El error típico",
+    "07": "Experimento: la botella que deja de gotear",
+    "08": "Ingravidez sin ir al espacio",
+    "09": "Caso actual: 286 días cayendo",
+    "10": "Curiosidad histórica: Newton y su cañón",
+    "11": "Reto final",
+    "12": "Resumen"
+  },
+  "fuentes": [
+    "La EEI orbita a unos 400 km. Allí g ≈ 9,81 × (6371/6771)² ≈ 8,7 m/s², que es el 88–89 % de la gravedad en la superficie (Python, 30 nov 2026). Da una vuelta cada ~92 min a ~27.600 km/h, es decir, unas 15,5 vueltas por día. Fuentes: https://www.nasa.gov/international-space-station/ · https://spaceplace.nasa.gov/review/dr-marc-space/weightlessness.html",
+    "La ingravidez es aparente: la estación y los astronautas caen juntos (caída libre), así que no hay fuerza normal del piso. La NASA usa el término «microgravedad». Fuente: https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+    "Caso actual — Butch Wilmore y Suni Williams volvieron a la Tierra el 18 mar 2025 después de 286 días en el espacio (la misión iba a durar 8), con 4.576 órbitas. Fuentes: https://www.nasa.gov/news-release/welcome-home-nasas-spacex-crew-9-back-on-earth-after-science-mission/ · https://www.scientificamerican.com/article/after-286-days-in-space-nasa-astronauts-return-to-earth-with-a-splash/",
+    "Cañón de Newton: aparece en A Treatise of the System of the World (1728), basado en los Principia (1687). Fuente: https://www.britannica.com/science/Newtons-cannon",
+    "Vuelos parabólicos: unos 20–25 s de ingravidez por parábola (ESA, «Parabolic flights»). La torre de caída de Bremen (ZARM) mide 146 m y da unos 4,7 s de caída libre. Fuentes: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Parabolic_flights · https://www.zarm.uni-bremen.de/en/drop-tower-operation-and-service-company/drop-tower.html"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Física",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "por qué flotan los astronautas",
+    "ingravidez",
+    "gravedad en la estación espacial",
+    "caída libre",
+    "cañón de Newton",
+    "órbita",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Física en la vida diaria",
+  "programar": "2027-02-03 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Los astronautas no flotan: ¡están cayendo! #shorts",
+      "descripcion": "Allá arriba, a cuatrocientos kilómetros, la gravedad sigue siendo casi del noventa por ciento. Lo que pasa es que la estación va a veintisiete mil seiscientos kilómetros por hora. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "por qué flotan los astronautas",
+        "ingravidez",
+        "gravedad en la estación espacial"
+      ],
+      "programar": "2027-02-04 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "La botella que deja de gotear al caer #shorts",
+      "descripcion": "Quieta, el agua sale en chorros, porque el agua de arriba empuja a la de abajo. Pero mientras cae, los chorros se detienen. La botella y el agua caen juntas, así que el agua ya no empuja. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "por qué flotan los astronautas",
+        "ingravidez",
+        "gravedad en la estación espacial"
+      ],
+      "programar": "2027-02-05 18:00"
+    }
+  ]
+}

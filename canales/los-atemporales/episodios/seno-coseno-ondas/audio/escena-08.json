@@ -1,0 +1,575 @@
+{
+  "num": "08",
+  "titulo": "Experimento: mira tu voz en el celular",
+  "texto": "Puedes ver todo esto con tu celular. Instala una aplicación de laboratorio, como phyphox, que es gratuita y fue creada por una universidad alemana. Tiene un generador de tonos y un osciloscopio de audio. Primero, genera un tono de cuatrocientos cuarenta hercios y míralo: es una senoide limpia. Ahora sube a ochocientos ochenta: las ondas se aprietan al doble, y el sonido sube una octava. Después, canta una vocal larga, como aaa. La onda se repite, pero tiene una forma rara, con picos. Y si silbas, verás algo muy parecido a una senoide. ¿Por qué tu voz no es una senoide perfecta? Esa pregunta la respondió un matemático francés. Ya llegamos a él.",
+  "texto_tts": "Puedes ver todo esto con tu celular. Instala una aplicación de laboratorio, como phyphox, que es gratuita y fue creada por una universidad alemana. Tiene un generador de tonos y un osciloscopio de audio. Primero, genera un tono de cuatrocientos cuarenta hercios y míralo: es una senoide limpia. Ahora sube a ochocientos ochenta: las ondas se aprietan al doble, y el sonido sube una octava. Después, canta una vocal larga, como aaa. La onda se repite, pero tiene una forma rara, con picos. Y si silbas, verás algo muy parecido a una senoide. ¿Por qué tu voz no es una senoide perfecta? Esa pregunta la respondió un matemático francés. Ya llegamos a él.",
+  "modelo": "eleven_v3",
+  "duracion": 45.2,
+  "palabras": [
+    {
+      "texto": "Puedes",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "ver",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "todo",
+      "inicio": 0.432,
+      "fin": 0.56
+    },
+    {
+      "texto": "esto",
+      "inicio": 0.608,
+      "fin": 0.8
+    },
+    {
+      "texto": "con",
+      "inicio": 0.84,
+      "fin": 0.96
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "celular.",
+      "inicio": 1.18,
+      "fin": 1.68
+    },
+    {
+      "texto": "Instala",
+      "inicio": 1.792,
+      "fin": 2.4
+    },
+    {
+      "texto": "una",
+      "inicio": 2.42,
+      "fin": 2.48
+    },
+    {
+      "texto": "aplicación",
+      "inicio": 2.524,
+      "fin": 2.96
+    },
+    {
+      "texto": "de",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "laboratorio,",
+      "inicio": 3.093,
+      "fin": 4.08
+    },
+    {
+      "texto": "como",
+      "inicio": 4.128,
+      "fin": 4.32
+    },
+    {
+      "texto": "phyphox,",
+      "inicio": 4.4,
+      "fin": 5.04
+    },
+    {
+      "texto": "que",
+      "inicio": 5.06,
+      "fin": 5.12
+    },
+    {
+      "texto": "es",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "gratuita",
+      "inicio": 5.298,
+      "fin": 6.08
+    },
+    {
+      "texto": "y",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "fue",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "creada",
+      "inicio": 6.533,
+      "fin": 6.92
+    },
+    {
+      "texto": "por",
+      "inicio": 6.95,
+      "fin": 7.04
+    },
+    {
+      "texto": "una",
+      "inicio": 7.06,
+      "fin": 7.12
+    },
+    {
+      "texto": "universidad",
+      "inicio": 7.17,
+      "fin": 7.68
+    },
+    {
+      "texto": "alemana.",
+      "inicio": 7.74,
+      "fin": 8.4
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 8.533,
+      "fin": 8.88
+    },
+    {
+      "texto": "un",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "generador",
+      "inicio": 9.013,
+      "fin": 9.44
+    },
+    {
+      "texto": "de",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "tonos",
+      "inicio": 9.68,
+      "fin": 10.08
+    },
+    {
+      "texto": "y",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "un",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "osciloscopio",
+      "inicio": 10.44,
+      "fin": 11.04
+    },
+    {
+      "texto": "de",
+      "inicio": 11.093,
+      "fin": 11.2
+    },
+    {
+      "texto": "audio.",
+      "inicio": 11.253,
+      "fin": 11.6
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 11.776,
+      "fin": 13.04
+    },
+    {
+      "texto": "genera",
+      "inicio": 13.086,
+      "fin": 13.36
+    },
+    {
+      "texto": "un",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "tono",
+      "inicio": 13.5,
+      "fin": 13.76
+    },
+    {
+      "texto": "de",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 13.897,
+      "fin": 14.56
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 14.613,
+      "fin": 15.12
+    },
+    {
+      "texto": "hercios",
+      "inicio": 15.16,
+      "fin": 15.6
+    },
+    {
+      "texto": "y",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "míralo:",
+      "inicio": 15.893,
+      "fin": 16.48
+    },
+    {
+      "texto": "es",
+      "inicio": 16.667,
+      "fin": 17.04
+    },
+    {
+      "texto": "una",
+      "inicio": 17.1,
+      "fin": 17.28
+    },
+    {
+      "texto": "senoide",
+      "inicio": 17.34,
+      "fin": 17.84
+    },
+    {
+      "texto": "limpia.",
+      "inicio": 17.936,
+      "fin": 18.92
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 19.067,
+      "fin": 19.52
+    },
+    {
+      "texto": "sube",
+      "inicio": 19.56,
+      "fin": 19.76
+    },
+    {
+      "texto": "a",
+      "inicio": 19.8,
+      "fin": 19.84
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 19.86,
+      "fin": 20.4
+    },
+    {
+      "texto": "ochenta:",
+      "inicio": 20.44,
+      "fin": 21.36
+    },
+    {
+      "texto": "las",
+      "inicio": 21.4,
+      "fin": 21.52
+    },
+    {
+      "texto": "ondas",
+      "inicio": 21.573,
+      "fin": 21.84
+    },
+    {
+      "texto": "se",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "aprietan",
+      "inicio": 21.973,
+      "fin": 22.32
+    },
+    {
+      "texto": "al",
+      "inicio": 22.373,
+      "fin": 22.48
+    },
+    {
+      "texto": "doble,",
+      "inicio": 22.56,
+      "fin": 23.28
+    },
+    {
+      "texto": "y",
+      "inicio": 23.32,
+      "fin": 23.36
+    },
+    {
+      "texto": "el",
+      "inicio": 23.413,
+      "fin": 23.52
+    },
+    {
+      "texto": "sonido",
+      "inicio": 23.56,
+      "fin": 23.92
+    },
+    {
+      "texto": "sube",
+      "inicio": 24.0,
+      "fin": 24.32
+    },
+    {
+      "texto": "una",
+      "inicio": 24.34,
+      "fin": 24.4
+    },
+    {
+      "texto": "octava.",
+      "inicio": 24.46,
+      "fin": 24.96
+    },
+    {
+      "texto": "Después,",
+      "inicio": 25.22,
+      "fin": 26.24
+    },
+    {
+      "texto": "canta",
+      "inicio": 26.28,
+      "fin": 26.56
+    },
+    {
+      "texto": "una",
+      "inicio": 26.6,
+      "fin": 26.72
+    },
+    {
+      "texto": "vocal",
+      "inicio": 26.773,
+      "fin": 27.04
+    },
+    {
+      "texto": "larga,",
+      "inicio": 27.104,
+      "fin": 27.52
+    },
+    {
+      "texto": "como",
+      "inicio": 27.568,
+      "fin": 27.76
+    },
+    {
+      "texto": "aaa.",
+      "inicio": 27.96,
+      "fin": 29.2
+    },
+    {
+      "texto": "La",
+      "inicio": 29.44,
+      "fin": 29.92
+    },
+    {
+      "texto": "onda",
+      "inicio": 29.973,
+      "fin": 30.16
+    },
+    {
+      "texto": "se",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "repite,",
+      "inicio": 30.38,
+      "fin": 30.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 30.992,
+      "fin": 31.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 31.467,
+      "fin": 31.6
+    },
+    {
+      "texto": "una",
+      "inicio": 31.66,
+      "fin": 31.84
+    },
+    {
+      "texto": "forma",
+      "inicio": 31.88,
+      "fin": 32.08
+    },
+    {
+      "texto": "rara,",
+      "inicio": 32.16,
+      "fin": 32.72
+    },
+    {
+      "texto": "con",
+      "inicio": 32.76,
+      "fin": 32.88
+    },
+    {
+      "texto": "picos.",
+      "inicio": 32.96,
+      "fin": 33.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "si",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "silbas,",
+      "inicio": 34.34,
+      "fin": 34.96
+    },
+    {
+      "texto": "verás",
+      "inicio": 35.08,
+      "fin": 35.6
+    },
+    {
+      "texto": "algo",
+      "inicio": 35.648,
+      "fin": 35.84
+    },
+    {
+      "texto": "muy",
+      "inicio": 35.88,
+      "fin": 36.0
+    },
+    {
+      "texto": "parecido",
+      "inicio": 36.048,
+      "fin": 36.48
+    },
+    {
+      "texto": "a",
+      "inicio": 36.52,
+      "fin": 36.56
+    },
+    {
+      "texto": "una",
+      "inicio": 36.6,
+      "fin": 36.72
+    },
+    {
+      "texto": "senoide.",
+      "inicio": 36.78,
+      "fin": 37.76
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 38.0,
+      "fin": 38.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 38.42,
+      "fin": 38.48
+    },
+    {
+      "texto": "tu",
+      "inicio": 38.533,
+      "fin": 38.64
+    },
+    {
+      "texto": "voz",
+      "inicio": 38.7,
+      "fin": 38.88
+    },
+    {
+      "texto": "no",
+      "inicio": 38.907,
+      "fin": 38.96
+    },
+    {
+      "texto": "es",
+      "inicio": 39.013,
+      "fin": 39.12
+    },
+    {
+      "texto": "una",
+      "inicio": 39.16,
+      "fin": 39.28
+    },
+    {
+      "texto": "senoide",
+      "inicio": 39.34,
+      "fin": 39.76
+    },
+    {
+      "texto": "perfecta?",
+      "inicio": 39.83,
+      "fin": 40.48
+    },
+    {
+      "texto": "Esa",
+      "inicio": 40.84,
+      "fin": 41.28
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 41.342,
+      "fin": 41.84
+    },
+    {
+      "texto": "la",
+      "inicio": 41.867,
+      "fin": 41.92
+    },
+    {
+      "texto": "respondió",
+      "inicio": 41.97,
+      "fin": 42.4
+    },
+    {
+      "texto": "un",
+      "inicio": 42.427,
+      "fin": 42.48
+    },
+    {
+      "texto": "matemático",
+      "inicio": 42.54,
+      "fin": 43.12
+    },
+    {
+      "texto": "francés.",
+      "inicio": 43.187,
+      "fin": 43.84
+    },
+    {
+      "texto": "Ya",
+      "inicio": 44.0,
+      "fin": 44.32
+    },
+    {
+      "texto": "llegamos",
+      "inicio": 44.352,
+      "fin": 44.8
+    },
+    {
+      "texto": "a",
+      "inicio": 44.84,
+      "fin": 44.88
+    },
+    {
+      "texto": "él.",
+      "inicio": 44.96,
+      "fin": 45.2
+    }
+  ]
+}

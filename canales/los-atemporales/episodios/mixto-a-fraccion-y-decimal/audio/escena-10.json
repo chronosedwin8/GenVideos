@@ -1,0 +1,350 @@
+{
+  "num": "10",
+  "titulo": "¿Y si no me la sé de memoria?",
+  "texto": "¿Y si la fracción no está en tu lista? Divides el numerador entre el denominador. Tres y dos quintos: dos dividido entre cinco da cero coma cuatro. Entonces el mixto es tres coma cuatro. También puedes hacerlo desde la fracción impropia: diecisiete entre cinco, tres coma cuatro. ¡El mismo resultado! Y uno y tres cuartos: tres entre cuatro, cero coma setenta y cinco. Uno coma setenta y cinco.",
+  "texto_tts": "¿Y si la fracción no está en tu lista? Divides el numerador entre el denominador. Tres y dos quintos: dos dividido entre cinco da cero coma cuatro. Entonces el mixto es tres coma cuatro. También puedes hacerlo desde la fracción impropia: diecisiete entre cinco, tres coma cuatro. ¡El mismo resultado! Y uno y tres cuartos: tres entre cuatro, cero coma setenta y cinco. Uno coma setenta y cinco.",
+  "modelo": "eleven_v3",
+  "duracion": 36.8,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.2
+    },
+    {
+      "texto": "si",
+      "inicio": 0.24,
+      "fin": 0.32
+    },
+    {
+      "texto": "la",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "fracción",
+      "inicio": 0.453,
+      "fin": 0.96
+    },
+    {
+      "texto": "no",
+      "inicio": 1.067,
+      "fin": 1.28
+    },
+    {
+      "texto": "está",
+      "inicio": 1.328,
+      "fin": 1.52
+    },
+    {
+      "texto": "en",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "lista?",
+      "inicio": 1.84,
+      "fin": 2.32
+    },
+    {
+      "texto": "Divides",
+      "inicio": 2.52,
+      "fin": 3.44
+    },
+    {
+      "texto": "el",
+      "inicio": 3.493,
+      "fin": 3.6
+    },
+    {
+      "texto": "numerador",
+      "inicio": 3.653,
+      "fin": 4.24
+    },
+    {
+      "texto": "entre",
+      "inicio": 4.333,
+      "fin": 4.8
+    },
+    {
+      "texto": "el",
+      "inicio": 4.827,
+      "fin": 4.88
+    },
+    {
+      "texto": "denominador.",
+      "inicio": 4.93,
+      "fin": 5.68
+    },
+    {
+      "texto": "Tres",
+      "inicio": 6.12,
+      "fin": 6.88
+    },
+    {
+      "texto": "y",
+      "inicio": 7.0,
+      "fin": 7.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.16,
+      "fin": 7.28
+    },
+    {
+      "texto": "quintos:",
+      "inicio": 7.36,
+      "fin": 8.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.86,
+      "fin": 9.04
+    },
+    {
+      "texto": "dividido",
+      "inicio": 9.107,
+      "fin": 9.6
+    },
+    {
+      "texto": "entre",
+      "inicio": 9.653,
+      "fin": 9.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 10.013,
+      "fin": 10.48
+    },
+    {
+      "texto": "da",
+      "inicio": 10.667,
+      "fin": 11.04
+    },
+    {
+      "texto": "cero",
+      "inicio": 11.24,
+      "fin": 11.6
+    },
+    {
+      "texto": "coma",
+      "inicio": 11.664,
+      "fin": 11.92
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 11.977,
+      "fin": 12.321
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 12.62,
+      "fin": 13.92
+    },
+    {
+      "texto": "el",
+      "inicio": 14.027,
+      "fin": 14.24
+    },
+    {
+      "texto": "mixto",
+      "inicio": 14.34,
+      "fin": 14.8
+    },
+    {
+      "texto": "es",
+      "inicio": 14.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.36,
+      "fin": 15.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.776,
+      "fin": 16.16
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 16.206,
+      "fin": 16.72
+    },
+    {
+      "texto": "También",
+      "inicio": 16.91,
+      "fin": 18.24
+    },
+    {
+      "texto": "puedes",
+      "inicio": 18.297,
+      "fin": 18.64
+    },
+    {
+      "texto": "hacerlo",
+      "inicio": 18.707,
+      "fin": 19.2
+    },
+    {
+      "texto": "desde",
+      "inicio": 19.24,
+      "fin": 19.44
+    },
+    {
+      "texto": "la",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "fracción",
+      "inicio": 19.573,
+      "fin": 20.0
+    },
+    {
+      "texto": "impropia:",
+      "inicio": 20.053,
+      "fin": 21.44
+    },
+    {
+      "texto": "diecisiete",
+      "inicio": 21.48,
+      "fin": 22.0
+    },
+    {
+      "texto": "entre",
+      "inicio": 22.067,
+      "fin": 22.4
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 22.48,
+      "fin": 23.44
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.488,
+      "fin": 23.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 23.744,
+      "fin": 24.0
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 24.057,
+      "fin": 24.64
+    },
+    {
+      "texto": "¡El",
+      "inicio": 24.84,
+      "fin": 25.2
+    },
+    {
+      "texto": "mismo",
+      "inicio": 25.253,
+      "fin": 25.52
+    },
+    {
+      "texto": "resultado!",
+      "inicio": 25.592,
+      "fin": 26.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 26.92,
+      "fin": 27.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 27.54,
+      "fin": 27.84
+    },
+    {
+      "texto": "y",
+      "inicio": 28.0,
+      "fin": 28.16
+    },
+    {
+      "texto": "tres",
+      "inicio": 28.208,
+      "fin": 28.4
+    },
+    {
+      "texto": "cuartos:",
+      "inicio": 28.48,
+      "fin": 30.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.144,
+      "fin": 30.4
+    },
+    {
+      "texto": "entre",
+      "inicio": 30.48,
+      "fin": 30.88
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 30.96,
+      "fin": 32.08
+    },
+    {
+      "texto": "cero",
+      "inicio": 32.16,
+      "fin": 32.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 32.544,
+      "fin": 32.8
+    },
+    {
+      "texto": "setenta",
+      "inicio": 32.86,
+      "fin": 33.28
+    },
+    {
+      "texto": "y",
+      "inicio": 33.36,
+      "fin": 33.44
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 33.507,
+      "fin": 34.72
+    },
+    {
+      "texto": "Uno",
+      "inicio": 34.8,
+      "fin": 35.04
+    },
+    {
+      "texto": "coma",
+      "inicio": 35.168,
+      "fin": 35.68
+    },
+    {
+      "texto": "setenta",
+      "inicio": 35.72,
+      "fin": 36.08
+    },
+    {
+      "texto": "y",
+      "inicio": 36.16,
+      "fin": 36.24
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 36.307,
+      "fin": 36.8
+    }
+  ]
+}

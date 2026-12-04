@@ -1,0 +1,651 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: baterías de sal",
+  "texto": "Archivo de dos mil veinticinco: una batería fabricada con un elemento de la sal de cocina. Así es. Las baterías de tu celular son de ion de litio, que en Sudamérica conocemos bien, porque Argentina, Bolivia y Chile tienen gran parte del litio del mundo. Pero el litio es escaso. En abril de dos mil veinticinco, la empresa china CATL presentó baterías de ion de sodio para carros. El sodio es abundante: es uno de los elementos de la sal de cocina. En septiembre pasaron las pruebas de seguridad de China, y a comienzos de dos mil veintiséis empezaron a llegar a autos de pasajeros. El principio es el mismo de la pila de Volta: dos materiales, un electrolito y electrones que viajan por afuera.",
+  "texto_tts": "{tempo}Archivo de dos mil veinticinco: una batería fabricada con un elemento de la sal de cocina.{/tempo} Así es. Las baterías de tu celular son de ion de litio, que en Sudamérica conocemos bien, porque Argentina, Bolivia y Chile tienen gran parte del litio del mundo. Pero el litio es escaso. En abril de dos mil veinticinco, la empresa china CATL presentó baterías de ion de sodio para carros. El sodio es abundante: es uno de los elementos de la sal de cocina. En septiembre pasaron las pruebas de seguridad de China, y a comienzos de dos mil veintiséis empezaron a llegar a autos de pasajeros. El principio es el mismo de la pila de Volta: dos materiales, un electrolito y electrones que viajan por afuera.",
+  "modelo": "eleven_v3",
+  "duracion": 54.187,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.533,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.68,
+      "fin": 0.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.86,
+      "fin": 1.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.093,
+      "fin": 2.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 2.62,
+      "fin": 2.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "batería",
+      "inicio": 2.84,
+      "fin": 3.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "fabricada",
+      "inicio": 3.429,
+      "fin": 4.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 4.14,
+      "fin": 4.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 4.373,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "elemento",
+      "inicio": 4.551,
+      "fin": 5.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.147,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "la",
+      "inicio": 5.28,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "sal",
+      "inicio": 5.52,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 5.787,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cocina.",
+      "inicio": 5.909,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 6.667,
+      "fin": 6.987
+    },
+    {
+      "texto": "es.",
+      "inicio": 7.04,
+      "fin": 7.227
+    },
+    {
+      "texto": "Las",
+      "inicio": 7.367,
+      "fin": 7.787
+    },
+    {
+      "texto": "baterías",
+      "inicio": 7.827,
+      "fin": 8.267
+    },
+    {
+      "texto": "de",
+      "inicio": 8.294,
+      "fin": 8.347
+    },
+    {
+      "texto": "tu",
+      "inicio": 8.427,
+      "fin": 8.587
+    },
+    {
+      "texto": "celular",
+      "inicio": 8.677,
+      "fin": 9.307
+    },
+    {
+      "texto": "son",
+      "inicio": 9.467,
+      "fin": 9.947
+    },
+    {
+      "texto": "de",
+      "inicio": 10.0,
+      "fin": 10.107
+    },
+    {
+      "texto": "ion",
+      "inicio": 10.167,
+      "fin": 10.347
+    },
+    {
+      "texto": "de",
+      "inicio": 10.4,
+      "fin": 10.507
+    },
+    {
+      "texto": "litio,",
+      "inicio": 10.567,
+      "fin": 11.547
+    },
+    {
+      "texto": "que",
+      "inicio": 11.587,
+      "fin": 11.707
+    },
+    {
+      "texto": "en",
+      "inicio": 11.734,
+      "fin": 11.787
+    },
+    {
+      "texto": "Sudamérica",
+      "inicio": 11.847,
+      "fin": 12.507
+    },
+    {
+      "texto": "conocemos",
+      "inicio": 12.56,
+      "fin": 13.147
+    },
+    {
+      "texto": "bien,",
+      "inicio": 13.195,
+      "fin": 13.947
+    },
+    {
+      "texto": "porque",
+      "inicio": 14.016,
+      "fin": 14.427
+    },
+    {
+      "texto": "Argentina,",
+      "inicio": 14.515,
+      "fin": 15.387
+    },
+    {
+      "texto": "Bolivia",
+      "inicio": 15.447,
+      "fin": 15.867
+    },
+    {
+      "texto": "y",
+      "inicio": 15.907,
+      "fin": 15.947
+    },
+    {
+      "texto": "Chile",
+      "inicio": 16.014,
+      "fin": 16.347
+    },
+    {
+      "texto": "tienen",
+      "inicio": 16.404,
+      "fin": 16.747
+    },
+    {
+      "texto": "gran",
+      "inicio": 16.795,
+      "fin": 16.987
+    },
+    {
+      "texto": "parte",
+      "inicio": 17.054,
+      "fin": 17.387
+    },
+    {
+      "texto": "del",
+      "inicio": 17.427,
+      "fin": 17.547
+    },
+    {
+      "texto": "litio",
+      "inicio": 17.607,
+      "fin": 17.947
+    },
+    {
+      "texto": "del",
+      "inicio": 17.987,
+      "fin": 18.107
+    },
+    {
+      "texto": "mundo.",
+      "inicio": 18.174,
+      "fin": 18.667
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.859,
+      "fin": 19.627
+    },
+    {
+      "texto": "el",
+      "inicio": 19.654,
+      "fin": 19.707
+    },
+    {
+      "texto": "litio",
+      "inicio": 19.747,
+      "fin": 19.947
+    },
+    {
+      "texto": "es",
+      "inicio": 20.0,
+      "fin": 20.107
+    },
+    {
+      "texto": "escaso.",
+      "inicio": 20.167,
+      "fin": 20.747
+    },
+    {
+      "texto": "En",
+      "inicio": 21.04,
+      "fin": 21.627
+    },
+    {
+      "texto": "abril",
+      "inicio": 21.694,
+      "fin": 22.027
+    },
+    {
+      "texto": "de",
+      "inicio": 22.054,
+      "fin": 22.107
+    },
+    {
+      "texto": "dos",
+      "inicio": 22.147,
+      "fin": 22.267
+    },
+    {
+      "texto": "mil",
+      "inicio": 22.327,
+      "fin": 22.507
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 22.56,
+      "fin": 23.547
+    },
+    {
+      "texto": "la",
+      "inicio": 23.814,
+      "fin": 24.347
+    },
+    {
+      "texto": "empresa",
+      "inicio": 24.397,
+      "fin": 24.747
+    },
+    {
+      "texto": "china",
+      "inicio": 24.814,
+      "fin": 25.147
+    },
+    {
+      "texto": "CATL",
+      "inicio": 25.267,
+      "fin": 25.947
+    },
+    {
+      "texto": "presentó",
+      "inicio": 26.087,
+      "fin": 27.147
+    },
+    {
+      "texto": "baterías",
+      "inicio": 27.187,
+      "fin": 27.867
+    },
+    {
+      "texto": "de",
+      "inicio": 27.947,
+      "fin": 28.107
+    },
+    {
+      "texto": "ion",
+      "inicio": 28.187,
+      "fin": 28.427
+    },
+    {
+      "texto": "de",
+      "inicio": 28.48,
+      "fin": 28.587
+    },
+    {
+      "texto": "sodio",
+      "inicio": 28.687,
+      "fin": 29.227
+    },
+    {
+      "texto": "para",
+      "inicio": 29.339,
+      "fin": 29.787
+    },
+    {
+      "texto": "carros.",
+      "inicio": 29.867,
+      "fin": 30.507
+    },
+    {
+      "texto": "El",
+      "inicio": 30.88,
+      "fin": 31.627
+    },
+    {
+      "texto": "sodio",
+      "inicio": 31.687,
+      "fin": 31.947
+    },
+    {
+      "texto": "es",
+      "inicio": 31.974,
+      "fin": 32.027
+    },
+    {
+      "texto": "abundante:",
+      "inicio": 32.094,
+      "fin": 32.987
+    },
+    {
+      "texto": "es",
+      "inicio": 33.04,
+      "fin": 33.147
+    },
+    {
+      "texto": "uno",
+      "inicio": 33.187,
+      "fin": 33.307
+    },
+    {
+      "texto": "de",
+      "inicio": 33.36,
+      "fin": 33.467
+    },
+    {
+      "texto": "los",
+      "inicio": 33.507,
+      "fin": 33.627
+    },
+    {
+      "texto": "elementos",
+      "inicio": 33.691,
+      "fin": 34.267
+    },
+    {
+      "texto": "de",
+      "inicio": 34.32,
+      "fin": 34.427
+    },
+    {
+      "texto": "la",
+      "inicio": 34.48,
+      "fin": 34.587
+    },
+    {
+      "texto": "sal",
+      "inicio": 34.667,
+      "fin": 34.907
+    },
+    {
+      "texto": "de",
+      "inicio": 34.934,
+      "fin": 34.987
+    },
+    {
+      "texto": "cocina.",
+      "inicio": 35.067,
+      "fin": 35.627
+    },
+    {
+      "texto": "En",
+      "inicio": 36.027,
+      "fin": 36.827
+    },
+    {
+      "texto": "septiembre",
+      "inicio": 36.891,
+      "fin": 37.467
+    },
+    {
+      "texto": "pasaron",
+      "inicio": 37.507,
+      "fin": 37.867
+    },
+    {
+      "texto": "las",
+      "inicio": 37.887,
+      "fin": 37.947
+    },
+    {
+      "texto": "pruebas",
+      "inicio": 38.0,
+      "fin": 38.347
+    },
+    {
+      "texto": "de",
+      "inicio": 38.374,
+      "fin": 38.427
+    },
+    {
+      "texto": "seguridad",
+      "inicio": 38.483,
+      "fin": 38.987
+    },
+    {
+      "texto": "de",
+      "inicio": 39.014,
+      "fin": 39.067
+    },
+    {
+      "texto": "China,",
+      "inicio": 39.134,
+      "fin": 40.107
+    },
+    {
+      "texto": "y",
+      "inicio": 40.187,
+      "fin": 40.267
+    },
+    {
+      "texto": "a",
+      "inicio": 40.327,
+      "fin": 40.387
+    },
+    {
+      "texto": "comienzos",
+      "inicio": 40.417,
+      "fin": 40.907
+    },
+    {
+      "texto": "de",
+      "inicio": 40.934,
+      "fin": 40.987
+    },
+    {
+      "texto": "dos",
+      "inicio": 41.027,
+      "fin": 41.147
+    },
+    {
+      "texto": "mil",
+      "inicio": 41.187,
+      "fin": 41.307
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 41.36,
+      "fin": 42.267
+    },
+    {
+      "texto": "empezaron",
+      "inicio": 42.32,
+      "fin": 42.827
+    },
+    {
+      "texto": "a",
+      "inicio": 42.867,
+      "fin": 42.907
+    },
+    {
+      "texto": "llegar",
+      "inicio": 42.953,
+      "fin": 43.227
+    },
+    {
+      "texto": "a",
+      "inicio": 43.267,
+      "fin": 43.307
+    },
+    {
+      "texto": "autos",
+      "inicio": 43.374,
+      "fin": 43.707
+    },
+    {
+      "texto": "de",
+      "inicio": 43.734,
+      "fin": 43.787
+    },
+    {
+      "texto": "pasajeros.",
+      "inicio": 43.847,
+      "fin": 44.667
+    },
+    {
+      "texto": "El",
+      "inicio": 45.067,
+      "fin": 45.867
+    },
+    {
+      "texto": "principio",
+      "inicio": 45.915,
+      "fin": 46.347
+    },
+    {
+      "texto": "es",
+      "inicio": 46.4,
+      "fin": 46.507
+    },
+    {
+      "texto": "el",
+      "inicio": 46.534,
+      "fin": 46.587
+    },
+    {
+      "texto": "mismo",
+      "inicio": 46.667,
+      "fin": 47.067
+    },
+    {
+      "texto": "de",
+      "inicio": 47.12,
+      "fin": 47.227
+    },
+    {
+      "texto": "la",
+      "inicio": 47.254,
+      "fin": 47.307
+    },
+    {
+      "texto": "pila",
+      "inicio": 47.387,
+      "fin": 47.627
+    },
+    {
+      "texto": "de",
+      "inicio": 47.654,
+      "fin": 47.707
+    },
+    {
+      "texto": "Volta:",
+      "inicio": 47.807,
+      "fin": 48.907
+    },
+    {
+      "texto": "dos",
+      "inicio": 48.967,
+      "fin": 49.147
+    },
+    {
+      "texto": "materiales,",
+      "inicio": 49.207,
+      "fin": 50.107
+    },
+    {
+      "texto": "un",
+      "inicio": 50.32,
+      "fin": 50.747
+    },
+    {
+      "texto": "electrolito",
+      "inicio": 50.8,
+      "fin": 51.627
+    },
+    {
+      "texto": "y",
+      "inicio": 51.907,
+      "fin": 52.187
+    },
+    {
+      "texto": "electrones",
+      "inicio": 52.258,
+      "fin": 52.907
+    },
+    {
+      "texto": "que",
+      "inicio": 52.947,
+      "fin": 53.067
+    },
+    {
+      "texto": "viajan",
+      "inicio": 53.127,
+      "fin": 53.467
+    },
+    {
+      "texto": "por",
+      "inicio": 53.507,
+      "fin": 53.627
+    },
+    {
+      "texto": "afuera.",
+      "inicio": 53.707,
+      "fin": 54.187
+    }
+  ]
+}

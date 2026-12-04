@@ -1,0 +1,285 @@
+{
+  "num": "05",
+  "titulo": "Misión 1: el robot que obedece todo",
+  "texto": "¡Tempo, activa el portal! Misión número uno: programar a Tempo. Mateo le da una sola instrucción: lávate los dientes. Y Tempo se queda quieto. No sabe por dónde empezar. Para un robot, lavarse los dientes no es una sola cosa. Son muchos pasos pequeños. Así que Mateo lo intenta otra vez, ahora con una lista.",
+  "texto_tts": "[excited] ¡Tempo, activa el portal! Misión número uno: programar a Tempo. Mateo le da una sola instrucción: lávate los dientes. Y Tempo se queda quieto. No sabe por dónde empezar. Para un robot, lavarse los dientes no es una sola cosa. Son muchos pasos pequeños. Así que Mateo lo intenta otra vez, ahora con una lista.",
+  "modelo": "eleven_v3",
+  "duracion": 23.68,
+  "palabras": [
+    {
+      "texto": "¡Tempo,",
+      "inicio": 0.24,
+      "fin": 0.88
+    },
+    {
+      "texto": "activa",
+      "inicio": 0.96,
+      "fin": 1.44
+    },
+    {
+      "texto": "el",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "portal!",
+      "inicio": 1.589,
+      "fin": 2.08
+    },
+    {
+      "texto": "Misión",
+      "inicio": 2.28,
+      "fin": 3.04
+    },
+    {
+      "texto": "número",
+      "inicio": 3.086,
+      "fin": 3.36
+    },
+    {
+      "texto": "uno:",
+      "inicio": 3.44,
+      "fin": 4.16
+    },
+    {
+      "texto": "programar",
+      "inicio": 4.21,
+      "fin": 4.72
+    },
+    {
+      "texto": "a",
+      "inicio": 4.76,
+      "fin": 4.8
+    },
+    {
+      "texto": "Tempo.",
+      "inicio": 4.867,
+      "fin": 6.0
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 6.064,
+      "fin": 6.4
+    },
+    {
+      "texto": "le",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "da",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "una",
+      "inicio": 6.7,
+      "fin": 6.88
+    },
+    {
+      "texto": "sola",
+      "inicio": 6.928,
+      "fin": 7.12
+    },
+    {
+      "texto": "instrucción:",
+      "inicio": 7.173,
+      "fin": 8.24
+    },
+    {
+      "texto": "lávate",
+      "inicio": 8.32,
+      "fin": 8.72
+    },
+    {
+      "texto": "los",
+      "inicio": 8.76,
+      "fin": 8.88
+    },
+    {
+      "texto": "dientes.",
+      "inicio": 8.92,
+      "fin": 9.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 9.8,
+      "fin": 9.92
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 10.0,
+      "fin": 10.4
+    },
+    {
+      "texto": "se",
+      "inicio": 10.533,
+      "fin": 10.8
+    },
+    {
+      "texto": "queda",
+      "inicio": 10.84,
+      "fin": 11.04
+    },
+    {
+      "texto": "quieto.",
+      "inicio": 11.093,
+      "fin": 11.92
+    },
+    {
+      "texto": "No",
+      "inicio": 12.053,
+      "fin": 12.32
+    },
+    {
+      "texto": "sabe",
+      "inicio": 12.384,
+      "fin": 12.64
+    },
+    {
+      "texto": "por",
+      "inicio": 12.68,
+      "fin": 12.8
+    },
+    {
+      "texto": "dónde",
+      "inicio": 12.853,
+      "fin": 13.04
+    },
+    {
+      "texto": "empezar.",
+      "inicio": 13.093,
+      "fin": 13.92
+    },
+    {
+      "texto": "Para",
+      "inicio": 14.0,
+      "fin": 14.32
+    },
+    {
+      "texto": "un",
+      "inicio": 14.347,
+      "fin": 14.4
+    },
+    {
+      "texto": "robot,",
+      "inicio": 14.467,
+      "fin": 15.04
+    },
+    {
+      "texto": "lavarse",
+      "inicio": 15.08,
+      "fin": 15.44
+    },
+    {
+      "texto": "los",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "dientes",
+      "inicio": 15.64,
+      "fin": 16.16
+    },
+    {
+      "texto": "no",
+      "inicio": 16.267,
+      "fin": 16.48
+    },
+    {
+      "texto": "es",
+      "inicio": 16.56,
+      "fin": 16.72
+    },
+    {
+      "texto": "una",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "sola",
+      "inicio": 16.928,
+      "fin": 17.12
+    },
+    {
+      "texto": "cosa.",
+      "inicio": 17.2,
+      "fin": 17.92
+    },
+    {
+      "texto": "Son",
+      "inicio": 18.0,
+      "fin": 18.24
+    },
+    {
+      "texto": "muchos",
+      "inicio": 18.309,
+      "fin": 18.72
+    },
+    {
+      "texto": "pasos",
+      "inicio": 18.8,
+      "fin": 19.12
+    },
+    {
+      "texto": "pequeños.",
+      "inicio": 19.173,
+      "fin": 19.84
+    },
+    {
+      "texto": "Así",
+      "inicio": 20.053,
+      "fin": 20.56
+    },
+    {
+      "texto": "que",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 20.768,
+      "fin": 21.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.067,
+      "fin": 21.12
+    },
+    {
+      "texto": "intenta",
+      "inicio": 21.177,
+      "fin": 21.64
+    },
+    {
+      "texto": "otra",
+      "inicio": 21.664,
+      "fin": 21.76
+    },
+    {
+      "texto": "vez,",
+      "inicio": 21.84,
+      "fin": 22.32
+    },
+    {
+      "texto": "ahora",
+      "inicio": 22.373,
+      "fin": 22.64
+    },
+    {
+      "texto": "con",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "una",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "texto": "lista.",
+      "inicio": 23.027,
+      "fin": 23.68
+    }
+  ]
+}

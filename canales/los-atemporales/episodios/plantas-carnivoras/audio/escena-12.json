@@ -1,0 +1,520 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Cuántas veces hay que tocar los pelitos de la Venus atrapamoscas para que la trampa se cierre? A: una vez. B: dos veces, en poco tiempo. C: diez veces. Mateo dice: ¡una vez, porque es muy rápida! ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! Dos toques en menos de unos treinta segundos. Es rápida cerrándose, Mateo, pero es cuidadosa para decidir. Pregunta extra: ¿por qué no se cierra con un solo toque? Para no gastar energía con una gota de lluvia o una hojita. Anota las cuatro trampas en tu libreta: cepo, jarra, pegajosa y aspiradora.",
+  "texto_tts": "¡Llegó el reto! ¿Cuántas veces hay que tocar los pelitos de la Venus atrapamoscas para que la trampa se cierre? A: una vez. B: dos veces, en poco tiempo. C: diez veces. Mateo dice: ¡una vez, porque es muy rápida! ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! Dos toques en menos de unos treinta segundos. Es rápida cerrándose, Mateo, pero es cuidadosa para decidir. Pregunta extra: ¿por qué no se cierra con un solo toque? Para no gastar energía con una gota de lluvia o una hojita. Anota las cuatro trampas en tu libreta: cepo, jarra, pegajosa y aspiradora.",
+  "modelo": "eleven_v3",
+  "duracion": 46.24,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.373,
+      "fin": 0.48
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.533,
+      "fin": 1.04
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 1.44,
+      "fin": 2.16
+    },
+    {
+      "texto": "veces",
+      "inicio": 2.213,
+      "fin": 2.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "que",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "tocar",
+      "inicio": 2.853,
+      "fin": 3.12
+    },
+    {
+      "texto": "los",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "pelitos",
+      "inicio": 3.32,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "la",
+      "inicio": 3.893,
+      "fin": 4.0
+    },
+    {
+      "texto": "Venus",
+      "inicio": 4.04,
+      "fin": 4.24
+    },
+    {
+      "texto": "atrapamoscas",
+      "inicio": 4.3,
+      "fin": 5.12
+    },
+    {
+      "texto": "para",
+      "inicio": 5.184,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.46,
+      "fin": 5.52
+    },
+    {
+      "texto": "la",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "trampa",
+      "inicio": 5.653,
+      "fin": 6.08
+    },
+    {
+      "texto": "se",
+      "inicio": 6.107,
+      "fin": 6.16
+    },
+    {
+      "texto": "cierre?",
+      "inicio": 6.24,
+      "fin": 7.36
+    },
+    {
+      "texto": "A:",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.78,
+      "fin": 8.08
+    },
+    {
+      "texto": "vez.",
+      "inicio": 8.18,
+      "fin": 8.8
+    },
+    {
+      "texto": "B:",
+      "inicio": 9.08,
+      "fin": 9.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.62,
+      "fin": 10.16
+    },
+    {
+      "texto": "veces,",
+      "inicio": 10.24,
+      "fin": 10.72
+    },
+    {
+      "texto": "en",
+      "inicio": 10.8,
+      "fin": 10.96
+    },
+    {
+      "texto": "poco",
+      "inicio": 11.008,
+      "fin": 11.2
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 11.269,
+      "fin": 11.84
+    },
+    {
+      "texto": "C:",
+      "inicio": 12.16,
+      "fin": 12.56
+    },
+    {
+      "texto": "diez",
+      "inicio": 12.72,
+      "fin": 13.52
+    },
+    {
+      "texto": "veces.",
+      "inicio": 13.573,
+      "fin": 13.92
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 14.08,
+      "fin": 14.8
+    },
+    {
+      "texto": "dice:",
+      "inicio": 14.88,
+      "fin": 15.28
+    },
+    {
+      "texto": "¡una",
+      "inicio": 15.44,
+      "fin": 15.76
+    },
+    {
+      "texto": "vez,",
+      "inicio": 15.86,
+      "fin": 16.24
+    },
+    {
+      "texto": "porque",
+      "inicio": 16.297,
+      "fin": 16.64
+    },
+    {
+      "texto": "es",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "muy",
+      "inicio": 16.88,
+      "fin": 17.12
+    },
+    {
+      "texto": "rápida!",
+      "inicio": 17.22,
+      "fin": 18.0
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 18.16,
+      "fin": 18.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 18.42,
+      "fin": 18.48
+    },
+    {
+      "texto": "opinas?",
+      "inicio": 18.544,
+      "fin": 19.12
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 19.3,
+      "fin": 19.92
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 20.0,
+      "fin": 20.88
+    },
+    {
+      "texto": "¡La",
+      "inicio": 21.16,
+      "fin": 21.52
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 21.576,
+      "fin": 22.08
+    },
+    {
+      "texto": "es",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "la",
+      "inicio": 22.293,
+      "fin": 22.4
+    },
+    {
+      "texto": "B!",
+      "inicio": 22.6,
+      "fin": 22.88
+    },
+    {
+      "texto": "Dos",
+      "inicio": 23.1,
+      "fin": 23.76
+    },
+    {
+      "texto": "toques",
+      "inicio": 23.84,
+      "fin": 24.24
+    },
+    {
+      "texto": "en",
+      "inicio": 24.32,
+      "fin": 24.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.533,
+      "fin": 24.8
+    },
+    {
+      "texto": "de",
+      "inicio": 24.827,
+      "fin": 24.88
+    },
+    {
+      "texto": "unos",
+      "inicio": 24.928,
+      "fin": 25.12
+    },
+    {
+      "texto": "treinta",
+      "inicio": 25.18,
+      "fin": 25.6
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 25.68,
+      "fin": 26.4
+    },
+    {
+      "texto": "Es",
+      "inicio": 26.613,
+      "fin": 27.04
+    },
+    {
+      "texto": "rápida",
+      "inicio": 27.1,
+      "fin": 27.44
+    },
+    {
+      "texto": "cerrándose,",
+      "inicio": 27.488,
+      "fin": 28.08
+    },
+    {
+      "texto": "Mateo,",
+      "inicio": 28.128,
+      "fin": 28.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 28.912,
+      "fin": 29.04
+    },
+    {
+      "texto": "es",
+      "inicio": 29.093,
+      "fin": 29.2
+    },
+    {
+      "texto": "cuidadosa",
+      "inicio": 29.232,
+      "fin": 29.84
+    },
+    {
+      "texto": "para",
+      "inicio": 29.904,
+      "fin": 30.16
+    },
+    {
+      "texto": "decidir.",
+      "inicio": 30.227,
+      "fin": 31.04
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 31.28,
+      "fin": 31.92
+    },
+    {
+      "texto": "extra:",
+      "inicio": 32.0,
+      "fin": 32.48
+    },
+    {
+      "texto": "¿por",
+      "inicio": 32.72,
+      "fin": 33.04
+    },
+    {
+      "texto": "qué",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "texto": "no",
+      "inicio": 33.227,
+      "fin": 33.28
+    },
+    {
+      "texto": "se",
+      "inicio": 33.333,
+      "fin": 33.44
+    },
+    {
+      "texto": "cierra",
+      "inicio": 33.493,
+      "fin": 33.76
+    },
+    {
+      "texto": "con",
+      "inicio": 33.8,
+      "fin": 33.92
+    },
+    {
+      "texto": "un",
+      "inicio": 33.973,
+      "fin": 34.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 34.16,
+      "fin": 34.48
+    },
+    {
+      "texto": "toque?",
+      "inicio": 34.533,
+      "fin": 34.96
+    },
+    {
+      "texto": "Para",
+      "inicio": 35.136,
+      "fin": 35.84
+    },
+    {
+      "texto": "no",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "gastar",
+      "inicio": 36.032,
+      "fin": 36.32
+    },
+    {
+      "texto": "energía",
+      "inicio": 36.373,
+      "fin": 36.96
+    },
+    {
+      "texto": "con",
+      "inicio": 37.02,
+      "fin": 37.2
+    },
+    {
+      "texto": "una",
+      "inicio": 37.24,
+      "fin": 37.36
+    },
+    {
+      "texto": "gota",
+      "inicio": 37.42,
+      "fin": 37.68
+    },
+    {
+      "texto": "de",
+      "inicio": 37.707,
+      "fin": 37.76
+    },
+    {
+      "texto": "lluvia",
+      "inicio": 37.813,
+      "fin": 38.24
+    },
+    {
+      "texto": "o",
+      "inicio": 38.36,
+      "fin": 38.48
+    },
+    {
+      "texto": "una",
+      "inicio": 38.52,
+      "fin": 38.64
+    },
+    {
+      "texto": "hojita.",
+      "inicio": 38.693,
+      "fin": 39.36
+    },
+    {
+      "texto": "Anota",
+      "inicio": 39.573,
+      "fin": 40.16
+    },
+    {
+      "texto": "las",
+      "inicio": 40.18,
+      "fin": 40.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 40.297,
+      "fin": 40.64
+    },
+    {
+      "texto": "trampas",
+      "inicio": 40.693,
+      "fin": 41.04
+    },
+    {
+      "texto": "en",
+      "inicio": 41.093,
+      "fin": 41.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 41.227,
+      "fin": 41.28
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 41.34,
+      "fin": 42.4
+    },
+    {
+      "texto": "cepo,",
+      "inicio": 42.5,
+      "fin": 43.36
+    },
+    {
+      "texto": "jarra,",
+      "inicio": 43.42,
+      "fin": 43.84
+    },
+    {
+      "texto": "pegajosa",
+      "inicio": 43.96,
+      "fin": 44.8
+    },
+    {
+      "texto": "y",
+      "inicio": 45.0,
+      "fin": 45.2
+    },
+    {
+      "texto": "aspiradora.",
+      "inicio": 45.267,
+      "fin": 46.24
+    }
+  ]
+}

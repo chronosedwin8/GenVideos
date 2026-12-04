@@ -1,0 +1,50 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Las plantas carnívoras viven solo de comer insectos?",
+  "texto_tts": "[curious] ¿Las plantas carnívoras viven solo de comer insectos?",
+  "modelo": "eleven_v3",
+  "duracion": 3.2,
+  "palabras": [
+    {
+      "texto": "¿Las",
+      "inicio": 0.112,
+      "fin": 0.16
+    },
+    {
+      "texto": "plantas",
+      "inicio": 0.2,
+      "fin": 0.48
+    },
+    {
+      "texto": "carnívoras",
+      "inicio": 0.528,
+      "fin": 1.04
+    },
+    {
+      "texto": "viven",
+      "inicio": 1.08,
+      "fin": 1.36
+    },
+    {
+      "texto": "solo",
+      "inicio": 1.44,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "comer",
+      "inicio": 1.973,
+      "fin": 2.24
+    },
+    {
+      "texto": "insectos?",
+      "inicio": 2.309,
+      "fin": 3.2
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Llena un vaso de plástico con agua hasta el borde, marca el nivel y déjalo en el congelador toda la noche. Al otro día, el hielo sobresale. Es la misma agua, pero al congelarse ocupa casi un diez por ciento más de espacio. Por eso el hielo es menos denso y flota. Y por eso nunca debes congelar una botella de vidrio llena. Experimento completado. Ahora, ¡a la limonada!",
+  "texto_tts": "Llena un vaso de plástico con agua hasta el borde, marca el nivel y déjalo en el congelador toda la noche. Al otro día, el hielo sobresale. Es la misma agua, pero al congelarse ocupa casi un diez por ciento más de espacio. Por eso el hielo es menos denso y flota. Y por eso nunca debes congelar una botella de vidrio llena. {tempo}Experimento completado. Ahora, ¡a la limonada!{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 31.21,
+  "palabras": [
+    {
+      "texto": "Llena",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "un",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "vaso",
+      "inicio": 0.44,
+      "fin": 0.72
+    },
+    {
+      "texto": "de",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "plástico",
+      "inicio": 0.933,
+      "fin": 1.44
+    },
+    {
+      "texto": "con",
+      "inicio": 1.5,
+      "fin": 1.68
+    },
+    {
+      "texto": "agua",
+      "inicio": 1.76,
+      "fin": 2.08
+    },
+    {
+      "texto": "hasta",
+      "inicio": 2.147,
+      "fin": 2.48
+    },
+    {
+      "texto": "el",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "borde,",
+      "inicio": 2.62,
+      "fin": 3.68
+    },
+    {
+      "texto": "marca",
+      "inicio": 3.76,
+      "fin": 4.16
+    },
+    {
+      "texto": "el",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "nivel",
+      "inicio": 4.347,
+      "fin": 4.88
+    },
+    {
+      "texto": "y",
+      "inicio": 5.04,
+      "fin": 5.2
+    },
+    {
+      "texto": "déjalo",
+      "inicio": 5.28,
+      "fin": 5.6
+    },
+    {
+      "texto": "en",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "el",
+      "inicio": 5.733,
+      "fin": 5.84
+    },
+    {
+      "texto": "congelador",
+      "inicio": 5.9,
+      "fin": 6.56
+    },
+    {
+      "texto": "toda",
+      "inicio": 6.656,
+      "fin": 7.04
+    },
+    {
+      "texto": "la",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "noche.",
+      "inicio": 7.187,
+      "fin": 7.6
+    },
+    {
+      "texto": "Al",
+      "inicio": 7.947,
+      "fin": 8.64
+    },
+    {
+      "texto": "otro",
+      "inicio": 8.688,
+      "fin": 8.88
+    },
+    {
+      "texto": "día,",
+      "inicio": 8.96,
+      "fin": 9.52
+    },
+    {
+      "texto": "el",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "hielo",
+      "inicio": 9.76,
+      "fin": 10.08
+    },
+    {
+      "texto": "sobresale.",
+      "inicio": 10.14,
+      "fin": 10.88
+    },
+    {
+      "texto": "Es",
+      "inicio": 11.173,
+      "fin": 11.76
+    },
+    {
+      "texto": "la",
+      "inicio": 11.787,
+      "fin": 11.84
+    },
+    {
+      "texto": "misma",
+      "inicio": 11.907,
+      "fin": 12.24
+    },
+    {
+      "texto": "agua,",
+      "inicio": 12.32,
+      "fin": 13.12
+    },
+    {
+      "texto": "pero",
+      "inicio": 13.152,
+      "fin": 13.28
+    },
+    {
+      "texto": "al",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "congelarse",
+      "inicio": 13.52,
+      "fin": 14.32
+    },
+    {
+      "texto": "ocupa",
+      "inicio": 14.453,
+      "fin": 14.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 15.024,
+      "fin": 15.28
+    },
+    {
+      "texto": "un",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "diez",
+      "inicio": 15.52,
+      "fin": 15.761
+    },
+    {
+      "texto": "por",
+      "inicio": 15.86,
+      "fin": 16.16
+    },
+    {
+      "texto": "ciento",
+      "inicio": 16.2,
+      "fin": 16.48
+    },
+    {
+      "texto": "más",
+      "inicio": 16.54,
+      "fin": 16.72
+    },
+    {
+      "texto": "de",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 16.87,
+      "fin": 17.44
+    },
+    {
+      "texto": "Por",
+      "inicio": 17.7,
+      "fin": 18.48
+    },
+    {
+      "texto": "eso",
+      "inicio": 18.54,
+      "fin": 18.72
+    },
+    {
+      "texto": "el",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "hielo",
+      "inicio": 18.88,
+      "fin": 19.28
+    },
+    {
+      "texto": "es",
+      "inicio": 19.387,
+      "fin": 19.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "denso",
+      "inicio": 20.02,
+      "fin": 20.48
+    },
+    {
+      "texto": "y",
+      "inicio": 20.64,
+      "fin": 20.8
+    },
+    {
+      "texto": "flota.",
+      "inicio": 20.88,
+      "fin": 21.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.8,
+      "fin": 22.16
+    },
+    {
+      "texto": "por",
+      "inicio": 22.2,
+      "fin": 22.32
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.4,
+      "fin": 22.64
+    },
+    {
+      "texto": "nunca",
+      "inicio": 22.747,
+      "fin": 23.28
+    },
+    {
+      "texto": "debes",
+      "inicio": 23.38,
+      "fin": 23.76
+    },
+    {
+      "texto": "congelar",
+      "inicio": 23.84,
+      "fin": 24.4
+    },
+    {
+      "texto": "una",
+      "inicio": 24.5,
+      "fin": 24.8
+    },
+    {
+      "texto": "botella",
+      "inicio": 24.86,
+      "fin": 25.28
+    },
+    {
+      "texto": "de",
+      "inicio": 25.307,
+      "fin": 25.36
+    },
+    {
+      "texto": "vidrio",
+      "inicio": 25.44,
+      "fin": 25.92
+    },
+    {
+      "texto": "llena.",
+      "inicio": 26.08,
+      "fin": 26.64
+    },
+    {
+      "texto": "Experimento",
+      "inicio": 26.89,
+      "fin": 27.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "completado.",
+      "inicio": 27.84,
+      "fin": 28.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 28.863,
+      "fin": 29.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡a",
+      "inicio": 29.85,
+      "fin": 30.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "la",
+      "inicio": 30.303,
+      "fin": 30.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "limonada!",
+      "inicio": 30.47,
+      "fin": 31.21,
+      "voz": "tempo"
+    }
+  ]
+}

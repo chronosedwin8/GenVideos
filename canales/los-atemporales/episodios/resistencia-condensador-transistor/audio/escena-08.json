@@ -1,0 +1,555 @@
+{
+  "num": "08",
+  "titulo": "Experimento: el LED que se apaga despacio",
+  "texto": "Este experimento lo puedes armar con ayuda de tu profesor en el laboratorio. Conecta una pila de nueve voltios, una resistencia de cuatrocientos setenta ohmios y un LED. Ahora pon un condensador grande, de mil microfaradios, conectado en paralelo con el LED, respetando su polaridad, porque estos condensadores también tienen un lado positivo. Cuando desconectas la pila, ¡el LED no se apaga de golpe! Se va apagando poco a poco, en unos segundos. El condensador está soltando la energía que guardó. El tiempo de carga y descarga depende de la resistencia y del condensador. Por ejemplo, diez mil ohmios por cien microfaradios da un segundo. Así funcionan muchos temporizadores.",
+  "texto_tts": "Este experimento lo puedes armar con ayuda de tu profesor en el laboratorio. Conecta una pila de nueve voltios, una resistencia de cuatrocientos setenta ohmios y un LED. Ahora pon un condensador grande, de mil microfaradios, conectado en paralelo con el LED, respetando su polaridad, porque estos condensadores también tienen un lado positivo. Cuando desconectas la pila, ¡el LED no se apaga de golpe! Se va apagando poco a poco, en unos segundos. El condensador está soltando la energía que guardó. El tiempo de carga y descarga depende de la resistencia y del condensador. Por ejemplo, diez mil ohmios por cien microfaradios da un segundo. Así funcionan muchos temporizadores.",
+  "modelo": "eleven_v3",
+  "duracion": 51.2,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "experimento",
+      "inicio": 0.291,
+      "fin": 0.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.907,
+      "fin": 0.96
+    },
+    {
+      "texto": "puedes",
+      "inicio": 1.006,
+      "fin": 1.28
+    },
+    {
+      "texto": "armar",
+      "inicio": 1.333,
+      "fin": 1.68
+    },
+    {
+      "texto": "con",
+      "inicio": 1.78,
+      "fin": 2.08
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "profesor",
+      "inicio": 2.686,
+      "fin": 3.12
+    },
+    {
+      "texto": "en",
+      "inicio": 3.173,
+      "fin": 3.28
+    },
+    {
+      "texto": "el",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "laboratorio.",
+      "inicio": 3.413,
+      "fin": 4.24
+    },
+    {
+      "texto": "Conecta",
+      "inicio": 4.5,
+      "fin": 5.44
+    },
+    {
+      "texto": "una",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "pila",
+      "inicio": 5.68,
+      "fin": 5.92
+    },
+    {
+      "texto": "de",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "nueve",
+      "inicio": 6.06,
+      "fin": 6.32
+    },
+    {
+      "texto": "voltios,",
+      "inicio": 6.416,
+      "fin": 7.28
+    },
+    {
+      "texto": "una",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 7.509,
+      "fin": 8.24
+    },
+    {
+      "texto": "de",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 8.389,
+      "fin": 9.12
+    },
+    {
+      "texto": "setenta",
+      "inicio": 9.16,
+      "fin": 9.52
+    },
+    {
+      "texto": "ohmios",
+      "inicio": 9.627,
+      "fin": 10.24
+    },
+    {
+      "texto": "y",
+      "inicio": 10.4,
+      "fin": 10.56
+    },
+    {
+      "texto": "un",
+      "inicio": 10.613,
+      "fin": 10.72
+    },
+    {
+      "texto": "LED.",
+      "inicio": 10.82,
+      "fin": 11.36
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 11.707,
+      "fin": 12.48
+    },
+    {
+      "texto": "pon",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "un",
+      "inicio": 12.773,
+      "fin": 12.88
+    },
+    {
+      "texto": "condensador",
+      "inicio": 12.928,
+      "fin": 13.68
+    },
+    {
+      "texto": "grande,",
+      "inicio": 13.749,
+      "fin": 14.4
+    },
+    {
+      "texto": "de",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "mil",
+      "inicio": 14.54,
+      "fin": 14.72
+    },
+    {
+      "texto": "microfaradios,",
+      "inicio": 14.787,
+      "fin": 16.32
+    },
+    {
+      "texto": "conectado",
+      "inicio": 16.377,
+      "fin": 16.88
+    },
+    {
+      "texto": "en",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "paralelo",
+      "inicio": 17.02,
+      "fin": 17.44
+    },
+    {
+      "texto": "con",
+      "inicio": 17.48,
+      "fin": 17.6
+    },
+    {
+      "texto": "el",
+      "inicio": 17.653,
+      "fin": 17.76
+    },
+    {
+      "texto": "LED,",
+      "inicio": 17.84,
+      "fin": 18.32
+    },
+    {
+      "texto": "respetando",
+      "inicio": 18.38,
+      "fin": 18.96
+    },
+    {
+      "texto": "su",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "polaridad,",
+      "inicio": 19.173,
+      "fin": 20.4
+    },
+    {
+      "texto": "porque",
+      "inicio": 20.446,
+      "fin": 20.72
+    },
+    {
+      "texto": "estos",
+      "inicio": 20.76,
+      "fin": 20.96
+    },
+    {
+      "texto": "condensadores",
+      "inicio": 20.992,
+      "fin": 21.76
+    },
+    {
+      "texto": "también",
+      "inicio": 21.82,
+      "fin": 22.24
+    },
+    {
+      "texto": "tienen",
+      "inicio": 22.297,
+      "fin": 22.64
+    },
+    {
+      "texto": "un",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "lado",
+      "inicio": 22.784,
+      "fin": 23.04
+    },
+    {
+      "texto": "positivo.",
+      "inicio": 23.107,
+      "fin": 23.76
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 23.954,
+      "fin": 25.12
+    },
+    {
+      "texto": "desconectas",
+      "inicio": 25.177,
+      "fin": 25.76
+    },
+    {
+      "texto": "la",
+      "inicio": 25.813,
+      "fin": 25.92
+    },
+    {
+      "texto": "pila,",
+      "inicio": 25.96,
+      "fin": 26.88
+    },
+    {
+      "texto": "¡el",
+      "inicio": 26.9,
+      "fin": 26.96
+    },
+    {
+      "texto": "LED",
+      "inicio": 27.04,
+      "fin": 27.28
+    },
+    {
+      "texto": "no",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "se",
+      "inicio": 27.413,
+      "fin": 27.52
+    },
+    {
+      "texto": "apaga",
+      "inicio": 27.573,
+      "fin": 27.84
+    },
+    {
+      "texto": "de",
+      "inicio": 27.893,
+      "fin": 28.0
+    },
+    {
+      "texto": "golpe!",
+      "inicio": 28.08,
+      "fin": 28.64
+    },
+    {
+      "texto": "Se",
+      "inicio": 28.827,
+      "fin": 29.2
+    },
+    {
+      "texto": "va",
+      "inicio": 29.227,
+      "fin": 29.28
+    },
+    {
+      "texto": "apagando",
+      "inicio": 29.333,
+      "fin": 29.84
+    },
+    {
+      "texto": "poco",
+      "inicio": 29.904,
+      "fin": 30.16
+    },
+    {
+      "texto": "a",
+      "inicio": 30.2,
+      "fin": 30.24
+    },
+    {
+      "texto": "poco,",
+      "inicio": 30.336,
+      "fin": 30.96
+    },
+    {
+      "texto": "en",
+      "inicio": 31.013,
+      "fin": 31.12
+    },
+    {
+      "texto": "unos",
+      "inicio": 31.168,
+      "fin": 31.36
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 31.44,
+      "fin": 32.16
+    },
+    {
+      "texto": "El",
+      "inicio": 32.453,
+      "fin": 33.04
+    },
+    {
+      "texto": "condensador",
+      "inicio": 33.088,
+      "fin": 33.76
+    },
+    {
+      "texto": "está",
+      "inicio": 33.808,
+      "fin": 34.0
+    },
+    {
+      "texto": "soltando",
+      "inicio": 34.06,
+      "fin": 34.72
+    },
+    {
+      "texto": "la",
+      "inicio": 34.747,
+      "fin": 34.8
+    },
+    {
+      "texto": "energía",
+      "inicio": 34.853,
+      "fin": 35.28
+    },
+    {
+      "texto": "que",
+      "inicio": 35.32,
+      "fin": 35.44
+    },
+    {
+      "texto": "guardó.",
+      "inicio": 35.493,
+      "fin": 36.0
+    },
+    {
+      "texto": "El",
+      "inicio": 36.293,
+      "fin": 36.88
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 36.949,
+      "fin": 37.36
+    },
+    {
+      "texto": "de",
+      "inicio": 37.387,
+      "fin": 37.44
+    },
+    {
+      "texto": "carga",
+      "inicio": 37.507,
+      "fin": 37.84
+    },
+    {
+      "texto": "y",
+      "inicio": 37.88,
+      "fin": 37.92
+    },
+    {
+      "texto": "descarga",
+      "inicio": 37.984,
+      "fin": 38.56
+    },
+    {
+      "texto": "depende",
+      "inicio": 38.663,
+      "fin": 39.36
+    },
+    {
+      "texto": "de",
+      "inicio": 39.387,
+      "fin": 39.44
+    },
+    {
+      "texto": "la",
+      "inicio": 39.493,
+      "fin": 39.6
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 39.669,
+      "fin": 40.48
+    },
+    {
+      "texto": "y",
+      "inicio": 40.6,
+      "fin": 40.72
+    },
+    {
+      "texto": "del",
+      "inicio": 40.76,
+      "fin": 40.88
+    },
+    {
+      "texto": "condensador.",
+      "inicio": 40.944,
+      "fin": 41.84
+    },
+    {
+      "texto": "Por",
+      "inicio": 42.08,
+      "fin": 42.8
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 42.87,
+      "fin": 43.76
+    },
+    {
+      "texto": "diez",
+      "inicio": 43.8,
+      "fin": 44.08
+    },
+    {
+      "texto": "mil",
+      "inicio": 44.12,
+      "fin": 44.24
+    },
+    {
+      "texto": "ohmios",
+      "inicio": 44.293,
+      "fin": 44.8
+    },
+    {
+      "texto": "por",
+      "inicio": 44.88,
+      "fin": 45.12
+    },
+    {
+      "texto": "cien",
+      "inicio": 45.2,
+      "fin": 45.36
+    },
+    {
+      "texto": "microfaradios",
+      "inicio": 45.427,
+      "fin": 46.48
+    },
+    {
+      "texto": "da",
+      "inicio": 46.613,
+      "fin": 46.88
+    },
+    {
+      "texto": "un",
+      "inicio": 47.013,
+      "fin": 47.28
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 47.37,
+      "fin": 48.56
+    },
+    {
+      "texto": "Así",
+      "inicio": 48.747,
+      "fin": 49.2
+    },
+    {
+      "texto": "funcionan",
+      "inicio": 49.25,
+      "fin": 49.68
+    },
+    {
+      "texto": "muchos",
+      "inicio": 49.737,
+      "fin": 50.08
+    },
+    {
+      "texto": "temporizadores.",
+      "inicio": 50.126,
+      "fin": 51.2
+    }
+  ]
+}

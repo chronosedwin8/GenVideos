@@ -1,0 +1,530 @@
+{
+  "num": "07",
+  "titulo": "El volumen: un tercio del prisma",
+  "texto": "¿Y cuánta piedra cabe en la pirámide? Para eso calculamos su volumen. Imagina una caja con la misma base cuadrada y la misma altura que la pirámide. Si llenas la pirámide de arena y la vacías en la caja, ¡necesitas exactamente tres pirámides para llenarla! Por eso, el volumen de una pirámide es un tercio del área de la base por la altura. En la Gran Pirámide: un tercio por doscientos treinta coma tres al cuadrado, por ciento cuarenta y seis coma seis. Unos dos millones seiscientos mil metros cúbicos. Para que te hagas una idea, alcanzaría para llenar más de mil piscinas olímpicas.",
+  "texto_tts": "¿Y cuánta piedra cabe en la pirámide? Para eso calculamos su volumen. Imagina una caja con la misma base cuadrada y la misma altura que la pirámide. Si llenas la pirámide de arena y la vacías en la caja, ¡necesitas exactamente tres pirámides para llenarla! Por eso, el volumen de una pirámide es un tercio del área de la base por la altura. En la Gran Pirámide: un tercio por doscientos treinta coma tres al cuadrado, por ciento cuarenta y seis coma seis. Unos dos millones seiscientos mil metros cúbicos. Para que te hagas una idea, alcanzaría para llenar más de mil piscinas olímpicas.",
+  "modelo": "eleven_v3",
+  "duracion": 45.6,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "cuánta",
+      "inicio": 0.267,
+      "fin": 0.72
+    },
+    {
+      "texto": "piedra",
+      "inicio": 0.784,
+      "fin": 1.2
+    },
+    {
+      "texto": "cabe",
+      "inicio": 1.248,
+      "fin": 1.44
+    },
+    {
+      "texto": "en",
+      "inicio": 1.493,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "pirámide?",
+      "inicio": 1.74,
+      "fin": 2.48
+    },
+    {
+      "texto": "Para",
+      "inicio": 2.512,
+      "fin": 2.64
+    },
+    {
+      "texto": "eso",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "calculamos",
+      "inicio": 3.006,
+      "fin": 3.6
+    },
+    {
+      "texto": "su",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "volumen.",
+      "inicio": 3.76,
+      "fin": 4.32
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 4.4,
+      "fin": 4.96
+    },
+    {
+      "texto": "una",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "caja",
+      "inicio": 5.2,
+      "fin": 5.76
+    },
+    {
+      "texto": "con",
+      "inicio": 5.9,
+      "fin": 6.32
+    },
+    {
+      "texto": "la",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "misma",
+      "inicio": 6.467,
+      "fin": 6.8
+    },
+    {
+      "texto": "base",
+      "inicio": 6.864,
+      "fin": 7.12
+    },
+    {
+      "texto": "cuadrada",
+      "inicio": 7.173,
+      "fin": 7.68
+    },
+    {
+      "texto": "y",
+      "inicio": 7.72,
+      "fin": 7.76
+    },
+    {
+      "texto": "la",
+      "inicio": 7.787,
+      "fin": 7.84
+    },
+    {
+      "texto": "misma",
+      "inicio": 7.907,
+      "fin": 8.24
+    },
+    {
+      "texto": "altura",
+      "inicio": 8.297,
+      "fin": 8.64
+    },
+    {
+      "texto": "que",
+      "inicio": 8.68,
+      "fin": 8.8
+    },
+    {
+      "texto": "la",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "pirámide.",
+      "inicio": 9.02,
+      "fin": 9.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 9.893,
+      "fin": 10.32
+    },
+    {
+      "texto": "llenas",
+      "inicio": 10.368,
+      "fin": 10.72
+    },
+    {
+      "texto": "la",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 10.86,
+      "fin": 11.36
+    },
+    {
+      "texto": "de",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "arena",
+      "inicio": 11.587,
+      "fin": 11.92
+    },
+    {
+      "texto": "y",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "la",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "vacías",
+      "inicio": 12.38,
+      "fin": 12.88
+    },
+    {
+      "texto": "en",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "la",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "caja,",
+      "inicio": 13.2,
+      "fin": 14.16
+    },
+    {
+      "texto": "¡necesitas",
+      "inicio": 14.2,
+      "fin": 15.04
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 15.133,
+      "fin": 16.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 16.176,
+      "fin": 16.56
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 16.64,
+      "fin": 17.28
+    },
+    {
+      "texto": "para",
+      "inicio": 17.312,
+      "fin": 17.44
+    },
+    {
+      "texto": "llenarla!",
+      "inicio": 17.504,
+      "fin": 18.24
+    },
+    {
+      "texto": "Por",
+      "inicio": 18.46,
+      "fin": 19.12
+    },
+    {
+      "texto": "eso,",
+      "inicio": 19.2,
+      "fin": 19.68
+    },
+    {
+      "texto": "el",
+      "inicio": 19.733,
+      "fin": 19.84
+    },
+    {
+      "texto": "volumen",
+      "inicio": 19.907,
+      "fin": 20.32
+    },
+    {
+      "texto": "de",
+      "inicio": 20.373,
+      "fin": 20.48
+    },
+    {
+      "texto": "una",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 20.7,
+      "fin": 21.28
+    },
+    {
+      "texto": "es",
+      "inicio": 21.387,
+      "fin": 21.6
+    },
+    {
+      "texto": "un",
+      "inicio": 21.68,
+      "fin": 21.84
+    },
+    {
+      "texto": "tercio",
+      "inicio": 21.92,
+      "fin": 22.48
+    },
+    {
+      "texto": "del",
+      "inicio": 22.54,
+      "fin": 22.72
+    },
+    {
+      "texto": "área",
+      "inicio": 22.8,
+      "fin": 23.12
+    },
+    {
+      "texto": "de",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "la",
+      "inicio": 23.307,
+      "fin": 23.36
+    },
+    {
+      "texto": "base",
+      "inicio": 23.44,
+      "fin": 23.76
+    },
+    {
+      "texto": "por",
+      "inicio": 23.82,
+      "fin": 24.0
+    },
+    {
+      "texto": "la",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "altura.",
+      "inicio": 24.16,
+      "fin": 24.72
+    },
+    {
+      "texto": "En",
+      "inicio": 25.067,
+      "fin": 25.76
+    },
+    {
+      "texto": "la",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "Gran",
+      "inicio": 25.904,
+      "fin": 26.16
+    },
+    {
+      "texto": "Pirámide:",
+      "inicio": 26.22,
+      "fin": 27.52
+    },
+    {
+      "texto": "un",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "tercio",
+      "inicio": 27.78,
+      "fin": 28.32
+    },
+    {
+      "texto": "por",
+      "inicio": 28.36,
+      "fin": 28.48
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 28.56,
+      "fin": 29.12
+    },
+    {
+      "texto": "treinta",
+      "inicio": 29.2,
+      "fin": 29.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 29.744,
+      "fin": 30.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.064,
+      "fin": 30.32
+    },
+    {
+      "texto": "al",
+      "inicio": 30.4,
+      "fin": 30.56
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 30.613,
+      "fin": 31.36
+    },
+    {
+      "texto": "por",
+      "inicio": 31.48,
+      "fin": 31.84
+    },
+    {
+      "texto": "ciento",
+      "inicio": 31.92,
+      "fin": 32.24
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 32.32,
+      "fin": 32.8
+    },
+    {
+      "texto": "y",
+      "inicio": 32.84,
+      "fin": 32.88
+    },
+    {
+      "texto": "seis",
+      "inicio": 32.912,
+      "fin": 33.04
+    },
+    {
+      "texto": "coma",
+      "inicio": 33.104,
+      "fin": 33.36
+    },
+    {
+      "texto": "seis.",
+      "inicio": 33.44,
+      "fin": 34.0
+    },
+    {
+      "texto": "Unos",
+      "inicio": 34.267,
+      "fin": 34.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.04,
+      "fin": 35.28
+    },
+    {
+      "texto": "millones",
+      "inicio": 35.378,
+      "fin": 36.16
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 36.213,
+      "fin": 36.96
+    },
+    {
+      "texto": "mil",
+      "inicio": 37.04,
+      "fin": 37.28
+    },
+    {
+      "texto": "metros",
+      "inicio": 37.36,
+      "fin": 37.84
+    },
+    {
+      "texto": "cúbicos.",
+      "inicio": 37.96,
+      "fin": 38.8
+    },
+    {
+      "texto": "Para",
+      "inicio": 38.976,
+      "fin": 39.68
+    },
+    {
+      "texto": "que",
+      "inicio": 39.72,
+      "fin": 39.84
+    },
+    {
+      "texto": "te",
+      "inicio": 39.867,
+      "fin": 39.92
+    },
+    {
+      "texto": "hagas",
+      "inicio": 39.96,
+      "fin": 40.24
+    },
+    {
+      "texto": "una",
+      "inicio": 40.28,
+      "fin": 40.4
+    },
+    {
+      "texto": "idea,",
+      "inicio": 40.496,
+      "fin": 41.36
+    },
+    {
+      "texto": "alcanzaría",
+      "inicio": 41.44,
+      "fin": 42.16
+    },
+    {
+      "texto": "para",
+      "inicio": 42.208,
+      "fin": 42.4
+    },
+    {
+      "texto": "llenar",
+      "inicio": 42.464,
+      "fin": 42.88
+    },
+    {
+      "texto": "más",
+      "inicio": 42.96,
+      "fin": 43.2
+    },
+    {
+      "texto": "de",
+      "inicio": 43.28,
+      "fin": 43.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 43.54,
+      "fin": 43.84
+    },
+    {
+      "texto": "piscinas",
+      "inicio": 43.936,
+      "fin": 44.56
+    },
+    {
+      "texto": "olímpicas.",
+      "inicio": 44.64,
+      "fin": 45.6
+    }
+  ]
+}

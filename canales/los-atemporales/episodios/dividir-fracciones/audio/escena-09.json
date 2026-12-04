@@ -1,0 +1,400 @@
+{
+  "num": "09",
+  "titulo": "Misión 2: el camino de los productos cruzados",
+  "texto": "Misión número dos: otro camino que se usa mucho en nuestros colegios, los productos cruzados. Dos tercios dividido entre cuatro quintos. El numerador de la primera por el denominador de la segunda: dos por cinco, diez. Eso va arriba. El denominador de la primera por el numerador de la segunda: tres por cuatro, doce. Eso va abajo. Diez doceavos, o sea, cinco sextos. ¡Igual que voltear la segunda! Los dos caminos son lo mismo, escrito de otra forma.",
+  "texto_tts": "Misión número dos: otro camino que se usa mucho en nuestros colegios, los productos cruzados. Dos tercios dividido entre cuatro quintos. El numerador de la primera por el denominador de la segunda: dos por cinco, diez. Eso va arriba. El denominador de la primera por el numerador de la segunda: tres por cuatro, doce. Eso va abajo. Diez doceavos, o sea, cinco sextos. ¡Igual que voltear la segunda! Los dos caminos son lo mismo, escrito de otra forma.",
+  "modelo": "eleven_v3",
+  "duracion": 32.96,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "número",
+      "inicio": 0.366,
+      "fin": 0.64
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.72,
+      "fin": 1.04
+    },
+    {
+      "texto": "otro",
+      "inicio": 1.152,
+      "fin": 1.6
+    },
+    {
+      "texto": "camino",
+      "inicio": 1.657,
+      "fin": 2.0
+    },
+    {
+      "texto": "que",
+      "inicio": 2.04,
+      "fin": 2.16
+    },
+    {
+      "texto": "se",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "usa",
+      "inicio": 2.38,
+      "fin": 2.56
+    },
+    {
+      "texto": "mucho",
+      "inicio": 2.6,
+      "fin": 2.8
+    },
+    {
+      "texto": "en",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "nuestros",
+      "inicio": 2.907,
+      "fin": 3.12
+    },
+    {
+      "texto": "colegios,",
+      "inicio": 3.187,
+      "fin": 3.76
+    },
+    {
+      "texto": "los",
+      "inicio": 3.82,
+      "fin": 4.0
+    },
+    {
+      "texto": "productos",
+      "inicio": 4.048,
+      "fin": 4.48
+    },
+    {
+      "texto": "cruzados.",
+      "inicio": 4.528,
+      "fin": 5.28
+    },
+    {
+      "texto": "Dos",
+      "inicio": 5.46,
+      "fin": 6.0
+    },
+    {
+      "texto": "tercios",
+      "inicio": 6.06,
+      "fin": 6.64
+    },
+    {
+      "texto": "dividido",
+      "inicio": 6.72,
+      "fin": 7.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.24,
+      "fin": 7.44
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 7.486,
+      "fin": 7.76
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 7.827,
+      "fin": 8.56
+    },
+    {
+      "texto": "El",
+      "inicio": 8.827,
+      "fin": 9.36
+    },
+    {
+      "texto": "numerador",
+      "inicio": 9.413,
+      "fin": 9.92
+    },
+    {
+      "texto": "de",
+      "inicio": 9.947,
+      "fin": 10.0
+    },
+    {
+      "texto": "la",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "primera",
+      "inicio": 10.15,
+      "fin": 10.64
+    },
+    {
+      "texto": "por",
+      "inicio": 10.72,
+      "fin": 10.96
+    },
+    {
+      "texto": "el",
+      "inicio": 10.987,
+      "fin": 11.04
+    },
+    {
+      "texto": "denominador",
+      "inicio": 11.1,
+      "fin": 11.76
+    },
+    {
+      "texto": "de",
+      "inicio": 11.787,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "segunda:",
+      "inicio": 11.99,
+      "fin": 12.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.9,
+      "fin": 12.96
+    },
+    {
+      "texto": "por",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 13.267,
+      "fin": 14.0
+    },
+    {
+      "texto": "diez.",
+      "inicio": 14.06,
+      "fin": 14.56
+    },
+    {
+      "texto": "Eso",
+      "inicio": 14.72,
+      "fin": 15.04
+    },
+    {
+      "texto": "va",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 15.147,
+      "fin": 15.6
+    },
+    {
+      "texto": "El",
+      "inicio": 15.92,
+      "fin": 16.56
+    },
+    {
+      "texto": "denominador",
+      "inicio": 16.61,
+      "fin": 17.2
+    },
+    {
+      "texto": "de",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "la",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "primera",
+      "inicio": 17.42,
+      "fin": 17.84
+    },
+    {
+      "texto": "por",
+      "inicio": 17.92,
+      "fin": 18.16
+    },
+    {
+      "texto": "el",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "numerador",
+      "inicio": 18.373,
+      "fin": 18.88
+    },
+    {
+      "texto": "de",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "la",
+      "inicio": 18.987,
+      "fin": 19.04
+    },
+    {
+      "texto": "segunda:",
+      "inicio": 19.11,
+      "fin": 20.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 20.032,
+      "fin": 20.16
+    },
+    {
+      "texto": "por",
+      "inicio": 20.22,
+      "fin": 20.4
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 20.457,
+      "fin": 21.2
+    },
+    {
+      "texto": "doce.",
+      "inicio": 21.28,
+      "fin": 21.76
+    },
+    {
+      "texto": "Eso",
+      "inicio": 21.92,
+      "fin": 22.24
+    },
+    {
+      "texto": "va",
+      "inicio": 22.267,
+      "fin": 22.32
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 22.4,
+      "fin": 22.88
+    },
+    {
+      "texto": "Diez",
+      "inicio": 23.14,
+      "fin": 23.92
+    },
+    {
+      "texto": "doceavos,",
+      "inicio": 24.0,
+      "fin": 24.96
+    },
+    {
+      "texto": "o",
+      "inicio": 25.0,
+      "fin": 25.04
+    },
+    {
+      "texto": "sea,",
+      "inicio": 25.12,
+      "fin": 25.44
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25.56,
+      "fin": 26.16
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 26.24,
+      "fin": 26.96
+    },
+    {
+      "texto": "¡Igual",
+      "inicio": 27.28,
+      "fin": 27.84
+    },
+    {
+      "texto": "que",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "voltear",
+      "inicio": 28.053,
+      "fin": 28.4
+    },
+    {
+      "texto": "la",
+      "inicio": 28.427,
+      "fin": 28.48
+    },
+    {
+      "texto": "segunda!",
+      "inicio": 28.55,
+      "fin": 29.2
+    },
+    {
+      "texto": "Los",
+      "inicio": 29.36,
+      "fin": 29.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.9,
+      "fin": 30.08
+    },
+    {
+      "texto": "caminos",
+      "inicio": 30.14,
+      "fin": 30.56
+    },
+    {
+      "texto": "son",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.747,
+      "fin": 30.8
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 30.88,
+      "fin": 31.52
+    },
+    {
+      "texto": "escrito",
+      "inicio": 31.6,
+      "fin": 32.08
+    },
+    {
+      "texto": "de",
+      "inicio": 32.107,
+      "fin": 32.16
+    },
+    {
+      "texto": "otra",
+      "inicio": 32.208,
+      "fin": 32.4
+    },
+    {
+      "texto": "forma.",
+      "inicio": 32.48,
+      "fin": 32.96
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "num": "09",
+  "titulo": "Caso actual: la IA también cae",
+  "texto": "Archivo de febrero de dos mil veinticinco: hasta las máquinas se equivocan con este acertijo. Es cierto. En febrero de dos mil veinticinco, una empresa llamada Vellum probó modelos de inteligencia artificial con razonamiento. Les dieron acertijos famosos, pero con las reglas cambiadas. En una versión de Monty Hall, el presentador no abría ninguna puerta. Aun así, uno de los modelos respondió lo de siempre: cambia de puerta. Había memorizado la respuesta famosa, pero no leyó las condiciones nuevas. Es el mismo error que cometemos las personas cuando respondemos de memoria. Por eso, cuando uses una inteligencia artificial para tus tareas, revisa siempre si entendió bien la pregunta.",
+  "texto_tts": "{tempo}Archivo de febrero de dos mil veinticinco: hasta las máquinas se equivocan con este acertijo.{/tempo} Es cierto. En febrero de dos mil veinticinco, una empresa llamada Vellum probó modelos de inteligencia artificial con razonamiento. Les dieron acertijos famosos, pero con las reglas cambiadas. En una versión de Monty Hall, el presentador no abría ninguna puerta. Aun así, uno de los modelos respondió lo de siempre: cambia de puerta. Había memorizado la respuesta famosa, pero no leyó las condiciones nuevas. Es el mismo error que cometemos las personas cuando respondemos de memoria. Por eso, cuando uses una inteligencia artificial para tus tareas, revisa siempre si entendió bien la pregunta.",
+  "modelo": "eleven_v3",
+  "duracion": 53.067,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.507,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "febrero",
+      "inicio": 0.64,
+      "fin": 1.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.2,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.42,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.66,
+      "fin": 1.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.893,
+      "fin": 3.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hasta",
+      "inicio": 3.253,
+      "fin": 3.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "las",
+      "inicio": 3.58,
+      "fin": 3.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "máquinas",
+      "inicio": 3.84,
+      "fin": 4.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "se",
+      "inicio": 4.48,
+      "fin": 4.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "equivocan",
+      "inicio": 4.693,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 5.34,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "este",
+      "inicio": 5.552,
+      "fin": 5.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "acertijo.",
+      "inicio": 5.733,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Es",
+      "inicio": 6.667,
+      "fin": 6.827
+    },
+    {
+      "texto": "cierto.",
+      "inicio": 6.88,
+      "fin": 7.387
+    },
+    {
+      "texto": "En",
+      "inicio": 7.52,
+      "fin": 7.787
+    },
+    {
+      "texto": "febrero",
+      "inicio": 7.867,
+      "fin": 8.267
+    },
+    {
+      "texto": "de",
+      "inicio": 8.294,
+      "fin": 8.347
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.387,
+      "fin": 8.507
+    },
+    {
+      "texto": "mil",
+      "inicio": 8.547,
+      "fin": 8.667
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 8.72,
+      "fin": 9.787
+    },
+    {
+      "texto": "una",
+      "inicio": 9.967,
+      "fin": 10.507
+    },
+    {
+      "texto": "empresa",
+      "inicio": 10.557,
+      "fin": 10.907
+    },
+    {
+      "texto": "llamada",
+      "inicio": 10.955,
+      "fin": 11.387
+    },
+    {
+      "texto": "Vellum",
+      "inicio": 11.507,
+      "fin": 11.947
+    },
+    {
+      "texto": "probó",
+      "inicio": 12.107,
+      "fin": 12.827
+    },
+    {
+      "texto": "modelos",
+      "inicio": 12.887,
+      "fin": 13.307
+    },
+    {
+      "texto": "de",
+      "inicio": 13.334,
+      "fin": 13.387
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 13.437,
+      "fin": 14.027
+    },
+    {
+      "texto": "artificial",
+      "inicio": 14.114,
+      "fin": 14.987
+    },
+    {
+      "texto": "con",
+      "inicio": 15.067,
+      "fin": 15.307
+    },
+    {
+      "texto": "razonamiento.",
+      "inicio": 15.387,
+      "fin": 16.507
+    },
+    {
+      "texto": "Les",
+      "inicio": 16.647,
+      "fin": 17.067
+    },
+    {
+      "texto": "dieron",
+      "inicio": 17.107,
+      "fin": 17.947
+    },
+    {
+      "texto": "acertijos",
+      "inicio": 18.107,
+      "fin": 19.067
+    },
+    {
+      "texto": "famosos,",
+      "inicio": 19.127,
+      "fin": 20.427
+    },
+    {
+      "texto": "pero",
+      "inicio": 20.475,
+      "fin": 20.667
+    },
+    {
+      "texto": "con",
+      "inicio": 20.707,
+      "fin": 20.827
+    },
+    {
+      "texto": "las",
+      "inicio": 20.847,
+      "fin": 20.907
+    },
+    {
+      "texto": "reglas",
+      "inicio": 20.967,
+      "fin": 21.307
+    },
+    {
+      "texto": "cambiadas.",
+      "inicio": 21.36,
+      "fin": 22.267
+    },
+    {
+      "texto": "En",
+      "inicio": 22.347,
+      "fin": 22.507
+    },
+    {
+      "texto": "una",
+      "inicio": 22.547,
+      "fin": 22.667
+    },
+    {
+      "texto": "versión",
+      "inicio": 22.727,
+      "fin": 23.147
+    },
+    {
+      "texto": "de",
+      "inicio": 23.2,
+      "fin": 23.307
+    },
+    {
+      "texto": "Monty",
+      "inicio": 23.371,
+      "fin": 23.707
+    },
+    {
+      "texto": "Hall,",
+      "inicio": 23.787,
+      "fin": 24.667
+    },
+    {
+      "texto": "el",
+      "inicio": 24.694,
+      "fin": 24.747
+    },
+    {
+      "texto": "presentador",
+      "inicio": 24.817,
+      "fin": 25.627
+    },
+    {
+      "texto": "no",
+      "inicio": 25.76,
+      "fin": 26.027
+    },
+    {
+      "texto": "abría",
+      "inicio": 26.08,
+      "fin": 26.427
+    },
+    {
+      "texto": "ninguna",
+      "inicio": 26.477,
+      "fin": 26.827
+    },
+    {
+      "texto": "puerta.",
+      "inicio": 26.88,
+      "fin": 27.667
+    },
+    {
+      "texto": "Aun",
+      "inicio": 27.807,
+      "fin": 28.107
+    },
+    {
+      "texto": "así,",
+      "inicio": 28.187,
+      "fin": 29.067
+    },
+    {
+      "texto": "uno",
+      "inicio": 29.127,
+      "fin": 29.307
+    },
+    {
+      "texto": "de",
+      "inicio": 29.334,
+      "fin": 29.387
+    },
+    {
+      "texto": "los",
+      "inicio": 29.427,
+      "fin": 29.547
+    },
+    {
+      "texto": "modelos",
+      "inicio": 29.627,
+      "fin": 30.187
+    },
+    {
+      "texto": "respondió",
+      "inicio": 30.267,
+      "fin": 30.987
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.094,
+      "fin": 31.307
+    },
+    {
+      "texto": "de",
+      "inicio": 31.36,
+      "fin": 31.467
+    },
+    {
+      "texto": "siempre:",
+      "inicio": 31.527,
+      "fin": 32.107
+    },
+    {
+      "texto": "cambia",
+      "inicio": 32.251,
+      "fin": 32.907
+    },
+    {
+      "texto": "de",
+      "inicio": 32.96,
+      "fin": 33.067
+    },
+    {
+      "texto": "puerta.",
+      "inicio": 33.094,
+      "fin": 33.627
+    },
+    {
+      "texto": "Había",
+      "inicio": 33.847,
+      "fin": 34.587
+    },
+    {
+      "texto": "memorizado",
+      "inicio": 34.64,
+      "fin": 35.307
+    },
+    {
+      "texto": "la",
+      "inicio": 35.334,
+      "fin": 35.387
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 35.451,
+      "fin": 36.027
+    },
+    {
+      "texto": "famosa,",
+      "inicio": 36.107,
+      "fin": 37.147
+    },
+    {
+      "texto": "pero",
+      "inicio": 37.195,
+      "fin": 37.387
+    },
+    {
+      "texto": "no",
+      "inicio": 37.467,
+      "fin": 37.627
+    },
+    {
+      "texto": "leyó",
+      "inicio": 37.727,
+      "fin": 38.107
+    },
+    {
+      "texto": "las",
+      "inicio": 38.147,
+      "fin": 38.267
+    },
+    {
+      "texto": "condiciones",
+      "inicio": 38.32,
+      "fin": 38.907
+    },
+    {
+      "texto": "nuevas.",
+      "inicio": 38.987,
+      "fin": 39.627
+    },
+    {
+      "texto": "Es",
+      "inicio": 39.867,
+      "fin": 40.347
+    },
+    {
+      "texto": "el",
+      "inicio": 40.4,
+      "fin": 40.507
+    },
+    {
+      "texto": "mismo",
+      "inicio": 40.56,
+      "fin": 40.827
+    },
+    {
+      "texto": "error",
+      "inicio": 40.88,
+      "fin": 41.147
+    },
+    {
+      "texto": "que",
+      "inicio": 41.187,
+      "fin": 41.307
+    },
+    {
+      "texto": "cometemos",
+      "inicio": 41.36,
+      "fin": 41.787
+    },
+    {
+      "texto": "las",
+      "inicio": 41.847,
+      "fin": 42.027
+    },
+    {
+      "texto": "personas",
+      "inicio": 42.08,
+      "fin": 42.507
+    },
+    {
+      "texto": "cuando",
+      "inicio": 42.553,
+      "fin": 42.827
+    },
+    {
+      "texto": "respondemos",
+      "inicio": 42.887,
+      "fin": 43.627
+    },
+    {
+      "texto": "de",
+      "inicio": 43.654,
+      "fin": 43.707
+    },
+    {
+      "texto": "memoria.",
+      "inicio": 43.777,
+      "fin": 44.747
+    },
+    {
+      "texto": "Por",
+      "inicio": 44.867,
+      "fin": 45.227
+    },
+    {
+      "texto": "eso,",
+      "inicio": 45.307,
+      "fin": 46.027
+    },
+    {
+      "texto": "cuando",
+      "inicio": 46.073,
+      "fin": 46.347
+    },
+    {
+      "texto": "uses",
+      "inicio": 46.459,
+      "fin": 46.907
+    },
+    {
+      "texto": "una",
+      "inicio": 46.967,
+      "fin": 47.147
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 47.207,
+      "fin": 47.867
+    },
+    {
+      "texto": "artificial",
+      "inicio": 47.918,
+      "fin": 48.427
+    },
+    {
+      "texto": "para",
+      "inicio": 48.475,
+      "fin": 48.667
+    },
+    {
+      "texto": "tus",
+      "inicio": 48.727,
+      "fin": 48.907
+    },
+    {
+      "texto": "tareas,",
+      "inicio": 48.947,
+      "fin": 50.027
+    },
+    {
+      "texto": "revisa",
+      "inicio": 50.107,
+      "fin": 50.587
+    },
+    {
+      "texto": "siempre",
+      "inicio": 50.667,
+      "fin": 51.227
+    },
+    {
+      "texto": "si",
+      "inicio": 51.307,
+      "fin": 51.467
+    },
+    {
+      "texto": "entendió",
+      "inicio": 51.524,
+      "fin": 52.027
+    },
+    {
+      "texto": "bien",
+      "inicio": 52.075,
+      "fin": 52.267
+    },
+    {
+      "texto": "la",
+      "inicio": 52.32,
+      "fin": 52.427
+    },
+    {
+      "texto": "pregunta.",
+      "inicio": 52.48,
+      "fin": 53.067
+    }
+  ]
+}

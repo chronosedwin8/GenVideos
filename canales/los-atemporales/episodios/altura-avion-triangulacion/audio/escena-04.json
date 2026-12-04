@@ -1,0 +1,490 @@
+{
+  "num": "04",
+  "titulo": "Dos observadores, un triángulo",
+  "texto": "Ahora pongamos dos observadores, A y B, separados por una distancia conocida en el suelo. A esa distancia la llamamos la base. El avión pasa por encima, entre los dos. Al mismo tiempo, A mide su ángulo de elevación, alfa, y B mide el suyo, beta. Ahora imagina un punto en el suelo justo debajo del avión. Ese punto divide la base en dos pedazos: uno desde A y otro desde B. Y la altura del avión forma, con cada pedazo, un triángulo rectángulo. Tenemos dos triángulos que comparten la misma altura. Ese es el truco.",
+  "texto_tts": "Ahora pongamos dos observadores, A y B, separados por una distancia conocida en el suelo. A esa distancia la llamamos la base. El avión pasa por encima, entre los dos. Al mismo tiempo, A mide su ángulo de elevación, alfa, y B mide el suyo, beta. Ahora imagina un punto en el suelo justo debajo del avión. Ese punto divide la base en dos pedazos: uno desde A y otro desde B. Y la altura del avión forma, con cada pedazo, un triángulo rectángulo. Tenemos dos triángulos que comparten la misma altura. Ese es el truco.",
+  "modelo": "eleven_v3",
+  "duracion": 40.8,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "pongamos",
+      "inicio": 0.272,
+      "fin": 0.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "observadores,",
+      "inicio": 0.857,
+      "fin": 1.6
+    },
+    {
+      "texto": "A",
+      "inicio": 1.68,
+      "fin": 1.76
+    },
+    {
+      "texto": "y",
+      "inicio": 1.8,
+      "fin": 1.84
+    },
+    {
+      "texto": "B,",
+      "inicio": 2.0,
+      "fin": 2.32
+    },
+    {
+      "texto": "separados",
+      "inicio": 2.48,
+      "fin": 3.52
+    },
+    {
+      "texto": "por",
+      "inicio": 3.56,
+      "fin": 3.68
+    },
+    {
+      "texto": "una",
+      "inicio": 3.72,
+      "fin": 3.84
+    },
+    {
+      "texto": "distancia",
+      "inicio": 3.904,
+      "fin": 4.48
+    },
+    {
+      "texto": "conocida",
+      "inicio": 4.547,
+      "fin": 4.96
+    },
+    {
+      "texto": "en",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "el",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "texto": "A",
+      "inicio": 5.84,
+      "fin": 6.08
+    },
+    {
+      "texto": "esa",
+      "inicio": 6.14,
+      "fin": 6.32
+    },
+    {
+      "texto": "distancia",
+      "inicio": 6.368,
+      "fin": 6.8
+    },
+    {
+      "texto": "la",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "llamamos",
+      "inicio": 6.992,
+      "fin": 7.36
+    },
+    {
+      "texto": "la",
+      "inicio": 7.467,
+      "fin": 7.68
+    },
+    {
+      "texto": "base.",
+      "inicio": 7.776,
+      "fin": 8.16
+    },
+    {
+      "texto": "El",
+      "inicio": 8.507,
+      "fin": 9.2
+    },
+    {
+      "texto": "avión",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "pasa",
+      "inicio": 9.568,
+      "fin": 9.76
+    },
+    {
+      "texto": "por",
+      "inicio": 9.82,
+      "fin": 10.0
+    },
+    {
+      "texto": "encima,",
+      "inicio": 10.08,
+      "fin": 10.72
+    },
+    {
+      "texto": "entre",
+      "inicio": 10.773,
+      "fin": 11.04
+    },
+    {
+      "texto": "los",
+      "inicio": 11.08,
+      "fin": 11.2
+    },
+    {
+      "texto": "dos.",
+      "inicio": 11.28,
+      "fin": 11.68
+    },
+    {
+      "texto": "Al",
+      "inicio": 11.947,
+      "fin": 12.48
+    },
+    {
+      "texto": "mismo",
+      "inicio": 12.52,
+      "fin": 12.72
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 12.777,
+      "fin": 13.36
+    },
+    {
+      "texto": "A",
+      "inicio": 13.48,
+      "fin": 13.6
+    },
+    {
+      "texto": "mide",
+      "inicio": 13.68,
+      "fin": 14.0
+    },
+    {
+      "texto": "su",
+      "inicio": 14.053,
+      "fin": 14.16
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 14.2,
+      "fin": 14.48
+    },
+    {
+      "texto": "de",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "elevación,",
+      "inicio": 14.592,
+      "fin": 15.2
+    },
+    {
+      "texto": "alfa,",
+      "inicio": 15.28,
+      "fin": 15.68
+    },
+    {
+      "texto": "y",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "B",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "mide",
+      "inicio": 16.28,
+      "fin": 16.56
+    },
+    {
+      "texto": "el",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "suyo,",
+      "inicio": 16.72,
+      "fin": 17.28
+    },
+    {
+      "texto": "beta.",
+      "inicio": 17.36,
+      "fin": 17.76
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 18.16,
+      "fin": 19.04
+    },
+    {
+      "texto": "imagina",
+      "inicio": 19.088,
+      "fin": 19.44
+    },
+    {
+      "texto": "un",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.573,
+      "fin": 19.84
+    },
+    {
+      "texto": "en",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "el",
+      "inicio": 20.027,
+      "fin": 20.08
+    },
+    {
+      "texto": "suelo",
+      "inicio": 20.133,
+      "fin": 20.48
+    },
+    {
+      "texto": "justo",
+      "inicio": 20.587,
+      "fin": 21.12
+    },
+    {
+      "texto": "debajo",
+      "inicio": 21.16,
+      "fin": 21.52
+    },
+    {
+      "texto": "del",
+      "inicio": 21.56,
+      "fin": 21.68
+    },
+    {
+      "texto": "avión.",
+      "inicio": 21.733,
+      "fin": 22.56
+    },
+    {
+      "texto": "Ese",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "texto": "punto",
+      "inicio": 23.28,
+      "fin": 23.68
+    },
+    {
+      "texto": "divide",
+      "inicio": 23.749,
+      "fin": 24.16
+    },
+    {
+      "texto": "la",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "base",
+      "inicio": 24.304,
+      "fin": 24.56
+    },
+    {
+      "texto": "en",
+      "inicio": 24.64,
+      "fin": 24.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 24.86,
+      "fin": 25.04
+    },
+    {
+      "texto": "pedazos:",
+      "inicio": 25.1,
+      "fin": 26.4
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.46,
+      "fin": 26.64
+    },
+    {
+      "texto": "desde",
+      "inicio": 26.693,
+      "fin": 26.96
+    },
+    {
+      "texto": "A",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "y",
+      "inicio": 27.52,
+      "fin": 27.76
+    },
+    {
+      "texto": "otro",
+      "inicio": 27.84,
+      "fin": 28.16
+    },
+    {
+      "texto": "desde",
+      "inicio": 28.227,
+      "fin": 28.56
+    },
+    {
+      "texto": "B.",
+      "inicio": 28.68,
+      "fin": 28.96
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.4,
+      "fin": 29.84
+    },
+    {
+      "texto": "la",
+      "inicio": 29.867,
+      "fin": 29.92
+    },
+    {
+      "texto": "altura",
+      "inicio": 29.977,
+      "fin": 30.32
+    },
+    {
+      "texto": "del",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "texto": "avión",
+      "inicio": 30.533,
+      "fin": 30.8
+    },
+    {
+      "texto": "forma,",
+      "inicio": 30.893,
+      "fin": 31.44
+    },
+    {
+      "texto": "con",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "cada",
+      "inicio": 31.664,
+      "fin": 31.92
+    },
+    {
+      "texto": "pedazo,",
+      "inicio": 31.98,
+      "fin": 32.64
+    },
+    {
+      "texto": "un",
+      "inicio": 32.8,
+      "fin": 33.12
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 33.18,
+      "fin": 33.68
+    },
+    {
+      "texto": "rectángulo.",
+      "inicio": 33.744,
+      "fin": 34.56
+    },
+    {
+      "texto": "Tenemos",
+      "inicio": 34.8,
+      "fin": 35.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.82,
+      "fin": 36.0
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 36.04,
+      "fin": 36.72
+    },
+    {
+      "texto": "que",
+      "inicio": 36.78,
+      "fin": 36.96
+    },
+    {
+      "texto": "comparten",
+      "inicio": 37.024,
+      "fin": 37.6
+    },
+    {
+      "texto": "la",
+      "inicio": 37.627,
+      "fin": 37.68
+    },
+    {
+      "texto": "misma",
+      "inicio": 37.733,
+      "fin": 38.0
+    },
+    {
+      "texto": "altura.",
+      "inicio": 38.069,
+      "fin": 38.56
+    },
+    {
+      "texto": "Ese",
+      "inicio": 39.0,
+      "fin": 39.6
+    },
+    {
+      "texto": "es",
+      "inicio": 39.627,
+      "fin": 39.68
+    },
+    {
+      "texto": "el",
+      "inicio": 39.733,
+      "fin": 39.84
+    },
+    {
+      "texto": "truco.",
+      "inicio": 39.893,
+      "fin": 40.8
+    }
+  ]
+}

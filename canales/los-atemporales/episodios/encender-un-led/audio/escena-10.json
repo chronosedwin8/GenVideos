@@ -1,0 +1,612 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el mundo cambió sus bombillos",
+  "texto": "Archivo de dos mil veinticinco: el mundo gasta mucha menos electricidad en luz gracias a los LED. Así es. Los bombillos antiguos se calentaban muchísimo. La mayor parte de su energía se volvía calor, no luz. Los LED, en cambio, gastan al menos un setenta y cinco por ciento menos de energía para dar la misma luz. Por eso, en todo el mundo, la gente fue cambiando sus bombillos. Según un informe de dos mil veinticinco, en el año dos mil la iluminación usaba casi la quinta parte de toda la electricidad del mundo. Ahora usa mucho menos, gracias en gran parte a los LED. Una lucecita pequeña como la tuya está ayudando a cuidar el planeta.",
+  "texto_tts": "{tempo}Archivo de dos mil veinticinco: el mundo gasta mucha menos electricidad en luz gracias a los LED.{/tempo} Así es. Los bombillos antiguos se calentaban muchísimo. La mayor parte de su energía se volvía calor, no luz. Los LED, en cambio, gastan al menos un setenta y cinco por ciento menos de energía para dar la misma luz. Por eso, en todo el mundo, la gente fue cambiando sus bombillos. Según un informe de dos mil veinticinco, en el año dos mil la iluminación usaba casi la quinta parte de toda la electricidad del mundo. Ahora usa mucho menos, gracias en gran parte a los LED. Una lucecita pequeña como la tuya está ayudando a cuidar el planeta.",
+  "modelo": "eleven_v3",
+  "duracion": 44.427,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.453,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.62,
+      "fin": 0.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.84,
+      "fin": 0.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.013,
+      "fin": 2.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 2.533,
+      "fin": 2.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mundo",
+      "inicio": 2.707,
+      "fin": 3.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "gasta",
+      "inicio": 3.08,
+      "fin": 3.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mucha",
+      "inicio": 3.504,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "menos",
+      "inicio": 3.907,
+      "fin": 4.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 4.302,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 5.067,
+      "fin": 5.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "luz",
+      "inicio": 5.2,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "gracias",
+      "inicio": 5.56,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "a",
+      "inicio": 6.44,
+      "fin": 6.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "los",
+      "inicio": 6.52,
+      "fin": 6.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "LED.",
+      "inicio": 6.76,
+      "fin": 8.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 8.667,
+      "fin": 8.947
+    },
+    {
+      "texto": "es.",
+      "inicio": 8.987,
+      "fin": 9.147
+    },
+    {
+      "texto": "Los",
+      "inicio": 9.227,
+      "fin": 9.467
+    },
+    {
+      "texto": "bombillos",
+      "inicio": 9.515,
+      "fin": 9.867
+    },
+    {
+      "texto": "antiguos",
+      "inicio": 9.927,
+      "fin": 10.347
+    },
+    {
+      "texto": "se",
+      "inicio": 10.4,
+      "fin": 10.507
+    },
+    {
+      "texto": "calentaban",
+      "inicio": 10.547,
+      "fin": 11.147
+    },
+    {
+      "texto": "muchísimo.",
+      "inicio": 11.195,
+      "fin": 12.267
+    },
+    {
+      "texto": "La",
+      "inicio": 12.294,
+      "fin": 12.347
+    },
+    {
+      "texto": "mayor",
+      "inicio": 12.4,
+      "fin": 12.667
+    },
+    {
+      "texto": "parte",
+      "inicio": 12.734,
+      "fin": 13.067
+    },
+    {
+      "texto": "de",
+      "inicio": 13.12,
+      "fin": 13.227
+    },
+    {
+      "texto": "su",
+      "inicio": 13.307,
+      "fin": 13.467
+    },
+    {
+      "texto": "energía",
+      "inicio": 13.547,
+      "fin": 14.187
+    },
+    {
+      "texto": "se",
+      "inicio": 14.267,
+      "fin": 14.427
+    },
+    {
+      "texto": "volvía",
+      "inicio": 14.467,
+      "fin": 14.747
+    },
+    {
+      "texto": "calor,",
+      "inicio": 14.84,
+      "fin": 15.627
+    },
+    {
+      "texto": "no",
+      "inicio": 15.707,
+      "fin": 15.867
+    },
+    {
+      "texto": "luz.",
+      "inicio": 15.967,
+      "fin": 16.427
+    },
+    {
+      "texto": "Los",
+      "inicio": 16.587,
+      "fin": 17.067
+    },
+    {
+      "texto": "LED,",
+      "inicio": 17.127,
+      "fin": 17.387
+    },
+    {
+      "texto": "en",
+      "inicio": 17.414,
+      "fin": 17.467
+    },
+    {
+      "texto": "cambio,",
+      "inicio": 17.513,
+      "fin": 17.867
+    },
+    {
+      "texto": "gastan",
+      "inicio": 17.915,
+      "fin": 18.187
+    },
+    {
+      "texto": "al",
+      "inicio": 18.24,
+      "fin": 18.347
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.387,
+      "fin": 18.587
+    },
+    {
+      "texto": "un",
+      "inicio": 18.64,
+      "fin": 18.747
+    },
+    {
+      "texto": "setenta",
+      "inicio": 18.807,
+      "fin": 19.227
+    },
+    {
+      "texto": "y",
+      "inicio": 19.307,
+      "fin": 19.387
+    },
+    {
+      "texto": "cinco",
+      "inicio": 19.427,
+      "fin": 19.627
+    },
+    {
+      "texto": "por",
+      "inicio": 19.687,
+      "fin": 19.867
+    },
+    {
+      "texto": "ciento",
+      "inicio": 19.907,
+      "fin": 20.187
+    },
+    {
+      "texto": "menos",
+      "inicio": 20.24,
+      "fin": 20.507
+    },
+    {
+      "texto": "de",
+      "inicio": 20.534,
+      "fin": 20.587
+    },
+    {
+      "texto": "energía",
+      "inicio": 20.64,
+      "fin": 21.307
+    },
+    {
+      "texto": "para",
+      "inicio": 21.387,
+      "fin": 21.707
+    },
+    {
+      "texto": "dar",
+      "inicio": 21.747,
+      "fin": 21.867
+    },
+    {
+      "texto": "la",
+      "inicio": 21.92,
+      "fin": 22.027
+    },
+    {
+      "texto": "misma",
+      "inicio": 22.067,
+      "fin": 22.267
+    },
+    {
+      "texto": "luz.",
+      "inicio": 22.367,
+      "fin": 22.747
+    },
+    {
+      "texto": "Por",
+      "inicio": 22.887,
+      "fin": 23.307
+    },
+    {
+      "texto": "eso,",
+      "inicio": 23.387,
+      "fin": 23.867
+    },
+    {
+      "texto": "en",
+      "inicio": 23.92,
+      "fin": 24.027
+    },
+    {
+      "texto": "todo",
+      "inicio": 24.059,
+      "fin": 24.187
+    },
+    {
+      "texto": "el",
+      "inicio": 24.24,
+      "fin": 24.347
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 24.4,
+      "fin": 24.827
+    },
+    {
+      "texto": "la",
+      "inicio": 24.854,
+      "fin": 24.907
+    },
+    {
+      "texto": "gente",
+      "inicio": 24.974,
+      "fin": 25.307
+    },
+    {
+      "texto": "fue",
+      "inicio": 25.347,
+      "fin": 25.467
+    },
+    {
+      "texto": "cambiando",
+      "inicio": 25.52,
+      "fin": 25.947
+    },
+    {
+      "texto": "sus",
+      "inicio": 25.987,
+      "fin": 26.107
+    },
+    {
+      "texto": "bombillos.",
+      "inicio": 26.171,
+      "fin": 26.907
+    },
+    {
+      "texto": "Según",
+      "inicio": 27.067,
+      "fin": 27.707
+    },
+    {
+      "texto": "un",
+      "inicio": 27.734,
+      "fin": 27.787
+    },
+    {
+      "texto": "informe",
+      "inicio": 27.856,
+      "fin": 28.307
+    },
+    {
+      "texto": "de",
+      "inicio": 28.32,
+      "fin": 28.347
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.387,
+      "fin": 28.507
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.567,
+      "fin": 28.747
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 28.774,
+      "fin": 29.947
+    },
+    {
+      "texto": "en",
+      "inicio": 29.974,
+      "fin": 30.027
+    },
+    {
+      "texto": "el",
+      "inicio": 30.08,
+      "fin": 30.187
+    },
+    {
+      "texto": "año",
+      "inicio": 30.247,
+      "fin": 30.427
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.487,
+      "fin": 30.667
+    },
+    {
+      "texto": "mil",
+      "inicio": 30.807,
+      "fin": 31.227
+    },
+    {
+      "texto": "la",
+      "inicio": 31.334,
+      "fin": 31.547
+    },
+    {
+      "texto": "iluminación",
+      "inicio": 31.574,
+      "fin": 32.107
+    },
+    {
+      "texto": "usaba",
+      "inicio": 32.187,
+      "fin": 32.507
+    },
+    {
+      "texto": "casi",
+      "inicio": 32.571,
+      "fin": 32.827
+    },
+    {
+      "texto": "la",
+      "inicio": 32.88,
+      "fin": 32.987
+    },
+    {
+      "texto": "quinta",
+      "inicio": 33.067,
+      "fin": 33.467
+    },
+    {
+      "texto": "parte",
+      "inicio": 33.547,
+      "fin": 33.947
+    },
+    {
+      "texto": "de",
+      "inicio": 34.0,
+      "fin": 34.107
+    },
+    {
+      "texto": "toda",
+      "inicio": 34.171,
+      "fin": 34.427
+    },
+    {
+      "texto": "la",
+      "inicio": 34.454,
+      "fin": 34.507
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 34.56,
+      "fin": 35.147
+    },
+    {
+      "texto": "del",
+      "inicio": 35.187,
+      "fin": 35.307
+    },
+    {
+      "texto": "mundo.",
+      "inicio": 35.374,
+      "fin": 35.787
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 36.0,
+      "fin": 36.587
+    },
+    {
+      "texto": "usa",
+      "inicio": 36.707,
+      "fin": 37.067
+    },
+    {
+      "texto": "mucho",
+      "inicio": 37.12,
+      "fin": 37.387
+    },
+    {
+      "texto": "menos,",
+      "inicio": 37.467,
+      "fin": 38.187
+    },
+    {
+      "texto": "gracias",
+      "inicio": 38.237,
+      "fin": 38.587
+    },
+    {
+      "texto": "en",
+      "inicio": 38.614,
+      "fin": 38.667
+    },
+    {
+      "texto": "gran",
+      "inicio": 38.715,
+      "fin": 38.907
+    },
+    {
+      "texto": "parte",
+      "inicio": 38.96,
+      "fin": 39.227
+    },
+    {
+      "texto": "a",
+      "inicio": 39.287,
+      "fin": 39.347
+    },
+    {
+      "texto": "los",
+      "inicio": 39.377,
+      "fin": 39.467
+    },
+    {
+      "texto": "LED.",
+      "inicio": 39.547,
+      "fin": 40.187
+    },
+    {
+      "texto": "Una",
+      "inicio": 40.287,
+      "fin": 40.587
+    },
+    {
+      "texto": "lucecita",
+      "inicio": 40.627,
+      "fin": 41.147
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 41.2,
+      "fin": 41.627
+    },
+    {
+      "texto": "como",
+      "inicio": 41.659,
+      "fin": 41.787
+    },
+    {
+      "texto": "la",
+      "inicio": 41.84,
+      "fin": 41.947
+    },
+    {
+      "texto": "tuya",
+      "inicio": 42.027,
+      "fin": 42.427
+    },
+    {
+      "texto": "está",
+      "inicio": 42.507,
+      "fin": 42.827
+    },
+    {
+      "texto": "ayudando",
+      "inicio": 42.875,
+      "fin": 43.227
+    },
+    {
+      "texto": "a",
+      "inicio": 43.267,
+      "fin": 43.307
+    },
+    {
+      "texto": "cuidar",
+      "inicio": 43.355,
+      "fin": 43.627
+    },
+    {
+      "texto": "el",
+      "inicio": 43.68,
+      "fin": 43.787
+    },
+    {
+      "texto": "planeta.",
+      "inicio": 43.835,
+      "fin": 44.427
+    }
+  ]
+}

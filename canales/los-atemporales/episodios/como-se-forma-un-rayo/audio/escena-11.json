@@ -1,0 +1,570 @@
+{
+  "num": "11",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! Estás en el parque y empieza una tormenta. ¿Dónde te proteges? A: debajo de un árbol grande. B: dentro de una casa o de un carro cerrado. C: en medio de la cancha. Mateo dice que bajo el árbol. ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! Los árboles atraen los rayos porque son altos. Y la cancha abierta tampoco es segura. Pregunta extra: ¿un rayo puede caer dos veces en el mismo lugar? ¡Sí! Al edificio Empire State, en Nueva York, le caen unos veinte rayos cada año. Y tiene pararrayos, así que la gente adentro está segura. Anota las respuestas en tu libreta de descubrimientos.",
+  "texto_tts": "¡Llegó el reto! Estás en el parque y empieza una tormenta. ¿Dónde te proteges? A: debajo de un árbol grande. B: dentro de una casa o de un carro cerrado. C: en medio de la cancha. Mateo dice que bajo el árbol. ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! Los árboles atraen los rayos porque son altos. Y la cancha abierta tampoco es segura. Pregunta extra: ¿un rayo puede caer dos veces en el mismo lugar? ¡Sí! Al edificio Empire State, en Nueva York, le caen unos veinte rayos cada año. Y tiene pararrayos, así que la gente adentro está segura. Anota las respuestas en tu libreta de descubrimientos.",
+  "modelo": "eleven_v3",
+  "duracion": 56.8,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.533,
+      "fin": 1.12
+    },
+    {
+      "texto": "Estás",
+      "inicio": 1.26,
+      "fin": 1.84
+    },
+    {
+      "texto": "en",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "el",
+      "inicio": 2.027,
+      "fin": 2.08
+    },
+    {
+      "texto": "parque",
+      "inicio": 2.16,
+      "fin": 2.64
+    },
+    {
+      "texto": "y",
+      "inicio": 2.72,
+      "fin": 2.8
+    },
+    {
+      "texto": "empieza",
+      "inicio": 2.88,
+      "fin": 3.44
+    },
+    {
+      "texto": "una",
+      "inicio": 3.5,
+      "fin": 3.68
+    },
+    {
+      "texto": "tormenta.",
+      "inicio": 3.75,
+      "fin": 4.48
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 4.72,
+      "fin": 5.36
+    },
+    {
+      "texto": "te",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "proteges?",
+      "inicio": 5.573,
+      "fin": 6.32
+    },
+    {
+      "texto": "A:",
+      "inicio": 6.6,
+      "fin": 7.28
+    },
+    {
+      "texto": "debajo",
+      "inicio": 7.4,
+      "fin": 7.92
+    },
+    {
+      "texto": "de",
+      "inicio": 7.973,
+      "fin": 8.08
+    },
+    {
+      "texto": "un",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "árbol",
+      "inicio": 8.2,
+      "fin": 8.48
+    },
+    {
+      "texto": "grande.",
+      "inicio": 8.549,
+      "fin": 9.12
+    },
+    {
+      "texto": "B:",
+      "inicio": 9.52,
+      "fin": 10.0
+    },
+    {
+      "texto": "dentro",
+      "inicio": 10.137,
+      "fin": 10.96
+    },
+    {
+      "texto": "de",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "una",
+      "inicio": 11.16,
+      "fin": 11.28
+    },
+    {
+      "texto": "casa",
+      "inicio": 11.36,
+      "fin": 11.68
+    },
+    {
+      "texto": "o",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "un",
+      "inicio": 12.053,
+      "fin": 12.16
+    },
+    {
+      "texto": "carro",
+      "inicio": 12.213,
+      "fin": 12.48
+    },
+    {
+      "texto": "cerrado.",
+      "inicio": 12.544,
+      "fin": 13.44
+    },
+    {
+      "texto": "C:",
+      "inicio": 13.72,
+      "fin": 14.08
+    },
+    {
+      "texto": "en",
+      "inicio": 14.32,
+      "fin": 14.8
+    },
+    {
+      "texto": "medio",
+      "inicio": 14.867,
+      "fin": 15.2
+    },
+    {
+      "texto": "de",
+      "inicio": 15.253,
+      "fin": 15.36
+    },
+    {
+      "texto": "la",
+      "inicio": 15.387,
+      "fin": 15.44
+    },
+    {
+      "texto": "cancha.",
+      "inicio": 15.54,
+      "fin": 16.32
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 16.528,
+      "fin": 17.44
+    },
+    {
+      "texto": "dice",
+      "inicio": 17.52,
+      "fin": 17.84
+    },
+    {
+      "texto": "que",
+      "inicio": 17.92,
+      "fin": 18.16
+    },
+    {
+      "texto": "bajo",
+      "inicio": 18.208,
+      "fin": 18.4
+    },
+    {
+      "texto": "el",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "árbol.",
+      "inicio": 18.56,
+      "fin": 19.2
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 19.4,
+      "fin": 19.68
+    },
+    {
+      "texto": "qué",
+      "inicio": 19.7,
+      "fin": 19.76
+    },
+    {
+      "texto": "opinas?",
+      "inicio": 19.824,
+      "fin": 20.48
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 20.72,
+      "fin": 21.6
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 21.68,
+      "fin": 22.72
+    },
+    {
+      "texto": "¡La",
+      "inicio": 23.16,
+      "fin": 23.92
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 23.952,
+      "fin": 24.24
+    },
+    {
+      "texto": "es",
+      "inicio": 24.373,
+      "fin": 24.64
+    },
+    {
+      "texto": "la",
+      "inicio": 24.88,
+      "fin": 25.36
+    },
+    {
+      "texto": "B!",
+      "inicio": 25.6,
+      "fin": 26.24
+    },
+    {
+      "texto": "Los",
+      "inicio": 26.38,
+      "fin": 26.8
+    },
+    {
+      "texto": "árboles",
+      "inicio": 26.92,
+      "fin": 27.52
+    },
+    {
+      "texto": "atraen",
+      "inicio": 27.64,
+      "fin": 28.0
+    },
+    {
+      "texto": "los",
+      "inicio": 28.04,
+      "fin": 28.16
+    },
+    {
+      "texto": "rayos",
+      "inicio": 28.24,
+      "fin": 28.64
+    },
+    {
+      "texto": "porque",
+      "inicio": 28.686,
+      "fin": 28.96
+    },
+    {
+      "texto": "son",
+      "inicio": 29.0,
+      "fin": 29.12
+    },
+    {
+      "texto": "altos.",
+      "inicio": 29.22,
+      "fin": 30.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.12,
+      "fin": 30.24
+    },
+    {
+      "texto": "la",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "cancha",
+      "inicio": 30.48,
+      "fin": 30.8
+    },
+    {
+      "texto": "abierta",
+      "inicio": 30.853,
+      "fin": 31.44
+    },
+    {
+      "texto": "tampoco",
+      "inicio": 31.568,
+      "fin": 32.16
+    },
+    {
+      "texto": "es",
+      "inicio": 32.213,
+      "fin": 32.32
+    },
+    {
+      "texto": "segura.",
+      "inicio": 32.38,
+      "fin": 33.12
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 33.52,
+      "fin": 34.32
+    },
+    {
+      "texto": "extra:",
+      "inicio": 34.4,
+      "fin": 34.88
+    },
+    {
+      "texto": "¿un",
+      "inicio": 35.2,
+      "fin": 35.68
+    },
+    {
+      "texto": "rayo",
+      "inicio": 35.76,
+      "fin": 36.08
+    },
+    {
+      "texto": "puede",
+      "inicio": 36.147,
+      "fin": 36.48
+    },
+    {
+      "texto": "caer",
+      "inicio": 36.56,
+      "fin": 36.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 37.06,
+      "fin": 37.36
+    },
+    {
+      "texto": "veces",
+      "inicio": 37.453,
+      "fin": 37.92
+    },
+    {
+      "texto": "en",
+      "inicio": 38.0,
+      "fin": 38.16
+    },
+    {
+      "texto": "el",
+      "inicio": 38.213,
+      "fin": 38.32
+    },
+    {
+      "texto": "mismo",
+      "inicio": 38.373,
+      "fin": 38.64
+    },
+    {
+      "texto": "lugar?",
+      "inicio": 38.707,
+      "fin": 39.12
+    },
+    {
+      "texto": "¡Sí!",
+      "inicio": 39.68,
+      "fin": 40.64
+    },
+    {
+      "texto": "Al",
+      "inicio": 40.907,
+      "fin": 41.44
+    },
+    {
+      "texto": "edificio",
+      "inicio": 41.493,
+      "fin": 42.08
+    },
+    {
+      "texto": "Empire",
+      "inicio": 42.171,
+      "fin": 42.72
+    },
+    {
+      "texto": "State,",
+      "inicio": 42.813,
+      "fin": 43.36
+    },
+    {
+      "texto": "en",
+      "inicio": 43.387,
+      "fin": 43.44
+    },
+    {
+      "texto": "Nueva",
+      "inicio": 43.48,
+      "fin": 43.68
+    },
+    {
+      "texto": "York,",
+      "inicio": 43.76,
+      "fin": 44.48
+    },
+    {
+      "texto": "le",
+      "inicio": 44.533,
+      "fin": 44.64
+    },
+    {
+      "texto": "caen",
+      "inicio": 44.72,
+      "fin": 45.12
+    },
+    {
+      "texto": "unos",
+      "inicio": 45.2,
+      "fin": 45.52
+    },
+    {
+      "texto": "veinte",
+      "inicio": 45.627,
+      "fin": 46.16
+    },
+    {
+      "texto": "rayos",
+      "inicio": 46.26,
+      "fin": 46.72
+    },
+    {
+      "texto": "cada",
+      "inicio": 46.8,
+      "fin": 47.12
+    },
+    {
+      "texto": "año.",
+      "inicio": 47.22,
+      "fin": 47.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 48.08,
+      "fin": 48.4
+    },
+    {
+      "texto": "tiene",
+      "inicio": 48.467,
+      "fin": 48.8
+    },
+    {
+      "texto": "pararrayos,",
+      "inicio": 48.84,
+      "fin": 49.92
+    },
+    {
+      "texto": "así",
+      "inicio": 49.98,
+      "fin": 50.16
+    },
+    {
+      "texto": "que",
+      "inicio": 50.18,
+      "fin": 50.24
+    },
+    {
+      "texto": "la",
+      "inicio": 50.293,
+      "fin": 50.4
+    },
+    {
+      "texto": "gente",
+      "inicio": 50.467,
+      "fin": 50.8
+    },
+    {
+      "texto": "adentro",
+      "inicio": 50.853,
+      "fin": 51.36
+    },
+    {
+      "texto": "está",
+      "inicio": 51.44,
+      "fin": 51.76
+    },
+    {
+      "texto": "segura.",
+      "inicio": 51.82,
+      "fin": 52.56
+    },
+    {
+      "texto": "Anota",
+      "inicio": 52.8,
+      "fin": 53.52
+    },
+    {
+      "texto": "las",
+      "inicio": 53.54,
+      "fin": 53.6
+    },
+    {
+      "texto": "respuestas",
+      "inicio": 53.664,
+      "fin": 54.32
+    },
+    {
+      "texto": "en",
+      "inicio": 54.4,
+      "fin": 54.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 54.613,
+      "fin": 54.72
+    },
+    {
+      "texto": "libreta",
+      "inicio": 54.76,
+      "fin": 55.2
+    },
+    {
+      "texto": "de",
+      "inicio": 55.227,
+      "fin": 55.28
+    },
+    {
+      "texto": "descubrimientos.",
+      "inicio": 55.344,
+      "fin": 56.8
+    }
+  ]
+}

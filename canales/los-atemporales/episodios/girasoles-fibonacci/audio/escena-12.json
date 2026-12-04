@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Qué número sigue? Uno, uno, dos, tres, cinco, ocho, trece, veintiuno… A: veintinueve. B: treinta y cuatro. C: cuarenta y dos. Mateo dice: veintiuno más ocho, veintinueve. ¡Cuidado, Mateo! Hay que sumar los dos últimos, no el último con uno de antes. Cinco segundos. ¡La respuesta es la B! Trece más veintiuno, treinta y cuatro. Quien eligió cuarenta y dos duplicó el veintiuno, y eso era otra regla. Reto extra para tu libreta: ¿qué número sigue después del treinta y cuatro? Y busca en tu casa o en el parque una flor o una fruta con espirales. ¡Cuéntalas!",
+  "texto_tts": "¡Llegó el reto! ¿Qué número sigue? Uno, uno, dos, tres, cinco, ocho, trece, veintiuno… A: veintinueve. B: treinta y cuatro. C: cuarenta y dos. Mateo dice: veintiuno más ocho, veintinueve. ¡Cuidado, Mateo! Hay que sumar los dos últimos, no el último con uno de antes. Cinco segundos. ¡La respuesta es la B! Trece más veintiuno, treinta y cuatro. Quien eligió cuarenta y dos duplicó el veintiuno, y eso era otra regla. Reto extra para tu libreta: ¿qué número sigue después del treinta y cuatro? Y busca en tu casa o en el parque una flor o una fruta con espirales. ¡Cuéntalas!",
+  "modelo": "eleven_v3",
+  "duracion": 54.72,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.613,
+      "fin": 1.36
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 1.6,
+      "fin": 1.92
+    },
+    {
+      "texto": "número",
+      "inicio": 1.977,
+      "fin": 2.32
+    },
+    {
+      "texto": "sigue?",
+      "inicio": 2.387,
+      "fin": 2.8
+    },
+    {
+      "texto": "Uno,",
+      "inicio": 2.92,
+      "fin": 3.6
+    },
+    {
+      "texto": "uno,",
+      "inicio": 3.7,
+      "fin": 4.4
+    },
+    {
+      "texto": "dos,",
+      "inicio": 4.52,
+      "fin": 5.2
+    },
+    {
+      "texto": "tres,",
+      "inicio": 5.28,
+      "fin": 6.16
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 6.253,
+      "fin": 6.96
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 7.04,
+      "fin": 7.76
+    },
+    {
+      "texto": "trece,",
+      "inicio": 7.84,
+      "fin": 8.48
+    },
+    {
+      "texto": "veintiuno…",
+      "inicio": 8.507,
+      "fin": 9.92
+    },
+    {
+      "texto": "A:",
+      "inicio": 10.04,
+      "fin": 10.24
+    },
+    {
+      "texto": "veintinueve.",
+      "inicio": 10.373,
+      "fin": 11.6
+    },
+    {
+      "texto": "B:",
+      "inicio": 11.92,
+      "fin": 12.4
+    },
+    {
+      "texto": "treinta",
+      "inicio": 12.46,
+      "fin": 12.88
+    },
+    {
+      "texto": "y",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 13.04,
+      "fin": 13.68
+    },
+    {
+      "texto": "C:",
+      "inicio": 14.04,
+      "fin": 14.64
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 14.667,
+      "fin": 15.12
+    },
+    {
+      "texto": "y",
+      "inicio": 15.2,
+      "fin": 15.28
+    },
+    {
+      "texto": "dos.",
+      "inicio": 15.38,
+      "fin": 15.76
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 15.936,
+      "fin": 16.72
+    },
+    {
+      "texto": "dice:",
+      "inicio": 16.8,
+      "fin": 17.2
+    },
+    {
+      "texto": "veintiuno",
+      "inicio": 17.333,
+      "fin": 18.08
+    },
+    {
+      "texto": "más",
+      "inicio": 18.18,
+      "fin": 18.48
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 18.68,
+      "fin": 19.44
+    },
+    {
+      "texto": "veintinueve.",
+      "inicio": 19.467,
+      "fin": 20.64
+    },
+    {
+      "texto": "¡Cuidado,",
+      "inicio": 20.72,
+      "fin": 21.36
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 21.44,
+      "fin": 21.92
+    },
+    {
+      "texto": "Hay",
+      "inicio": 22.02,
+      "fin": 22.32
+    },
+    {
+      "texto": "que",
+      "inicio": 22.38,
+      "fin": 22.56
+    },
+    {
+      "texto": "sumar",
+      "inicio": 22.62,
+      "fin": 22.96
+    },
+    {
+      "texto": "los",
+      "inicio": 23.04,
+      "fin": 23.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.36,
+      "fin": 23.6
+    },
+    {
+      "texto": "últimos,",
+      "inicio": 23.7,
+      "fin": 24.96
+    },
+    {
+      "texto": "no",
+      "inicio": 25.04,
+      "fin": 25.2
+    },
+    {
+      "texto": "el",
+      "inicio": 25.253,
+      "fin": 25.36
+    },
+    {
+      "texto": "último",
+      "inicio": 25.44,
+      "fin": 25.92
+    },
+    {
+      "texto": "con",
+      "inicio": 25.98,
+      "fin": 26.16
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.2,
+      "fin": 26.32
+    },
+    {
+      "texto": "de",
+      "inicio": 26.4,
+      "fin": 26.56
+    },
+    {
+      "texto": "antes.",
+      "inicio": 26.653,
+      "fin": 27.44
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 27.56,
+      "fin": 28.08
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 28.169,
+      "fin": 29.04
+    },
+    {
+      "texto": "¡La",
+      "inicio": 29.4,
+      "fin": 29.84
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 29.904,
+      "fin": 30.48
+    },
+    {
+      "texto": "es",
+      "inicio": 30.507,
+      "fin": 30.56
+    },
+    {
+      "texto": "la",
+      "inicio": 30.613,
+      "fin": 30.72
+    },
+    {
+      "texto": "B!",
+      "inicio": 30.96,
+      "fin": 31.6
+    },
+    {
+      "texto": "Trece",
+      "inicio": 31.72,
+      "fin": 32.32
+    },
+    {
+      "texto": "más",
+      "inicio": 32.38,
+      "fin": 32.56
+    },
+    {
+      "texto": "veintiuno,",
+      "inicio": 32.613,
+      "fin": 33.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 33.64,
+      "fin": 34.0
+    },
+    {
+      "texto": "y",
+      "inicio": 34.08,
+      "fin": 34.16
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 34.217,
+      "fin": 34.96
+    },
+    {
+      "texto": "Quien",
+      "inicio": 35.06,
+      "fin": 35.44
+    },
+    {
+      "texto": "eligió",
+      "inicio": 35.488,
+      "fin": 35.84
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 35.867,
+      "fin": 36.4
+    },
+    {
+      "texto": "y",
+      "inicio": 36.44,
+      "fin": 36.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 36.54,
+      "fin": 36.72
+    },
+    {
+      "texto": "duplicó",
+      "inicio": 36.869,
+      "fin": 37.84
+    },
+    {
+      "texto": "el",
+      "inicio": 37.893,
+      "fin": 38.0
+    },
+    {
+      "texto": "veintiuno,",
+      "inicio": 38.053,
+      "fin": 39.12
+    },
+    {
+      "texto": "y",
+      "inicio": 39.16,
+      "fin": 39.2
+    },
+    {
+      "texto": "eso",
+      "inicio": 39.3,
+      "fin": 39.6
+    },
+    {
+      "texto": "era",
+      "inicio": 39.7,
+      "fin": 40.0
+    },
+    {
+      "texto": "otra",
+      "inicio": 40.08,
+      "fin": 40.4
+    },
+    {
+      "texto": "regla.",
+      "inicio": 40.5,
+      "fin": 41.28
+    },
+    {
+      "texto": "Reto",
+      "inicio": 41.48,
+      "fin": 42.16
+    },
+    {
+      "texto": "extra",
+      "inicio": 42.227,
+      "fin": 42.56
+    },
+    {
+      "texto": "para",
+      "inicio": 42.608,
+      "fin": 42.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 42.853,
+      "fin": 42.96
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 43.0,
+      "fin": 43.6
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 43.88,
+      "fin": 44.24
+    },
+    {
+      "texto": "número",
+      "inicio": 44.309,
+      "fin": 44.72
+    },
+    {
+      "texto": "sigue",
+      "inicio": 44.787,
+      "fin": 45.12
+    },
+    {
+      "texto": "después",
+      "inicio": 45.19,
+      "fin": 45.68
+    },
+    {
+      "texto": "del",
+      "inicio": 45.72,
+      "fin": 45.84
+    },
+    {
+      "texto": "treinta",
+      "inicio": 45.9,
+      "fin": 46.32
+    },
+    {
+      "texto": "y",
+      "inicio": 46.36,
+      "fin": 46.4
+    },
+    {
+      "texto": "cuatro?",
+      "inicio": 46.48,
+      "fin": 47.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 47.48,
+      "fin": 47.68
+    },
+    {
+      "texto": "busca",
+      "inicio": 47.733,
+      "fin": 48.0
+    },
+    {
+      "texto": "en",
+      "inicio": 48.027,
+      "fin": 48.08
+    },
+    {
+      "texto": "tu",
+      "inicio": 48.133,
+      "fin": 48.24
+    },
+    {
+      "texto": "casa",
+      "inicio": 48.336,
+      "fin": 48.72
+    },
+    {
+      "texto": "o",
+      "inicio": 48.84,
+      "fin": 48.96
+    },
+    {
+      "texto": "en",
+      "inicio": 49.013,
+      "fin": 49.12
+    },
+    {
+      "texto": "el",
+      "inicio": 49.147,
+      "fin": 49.2
+    },
+    {
+      "texto": "parque",
+      "inicio": 49.3,
+      "fin": 49.84
+    },
+    {
+      "texto": "una",
+      "inicio": 50.0,
+      "fin": 50.48
+    },
+    {
+      "texto": "flor",
+      "inicio": 50.576,
+      "fin": 50.96
+    },
+    {
+      "texto": "o",
+      "inicio": 51.08,
+      "fin": 51.2
+    },
+    {
+      "texto": "una",
+      "inicio": 51.26,
+      "fin": 51.44
+    },
+    {
+      "texto": "fruta",
+      "inicio": 51.52,
+      "fin": 51.92
+    },
+    {
+      "texto": "con",
+      "inicio": 51.98,
+      "fin": 52.16
+    },
+    {
+      "texto": "espirales.",
+      "inicio": 52.213,
+      "fin": 53.04
+    },
+    {
+      "texto": "¡Cuéntalas!",
+      "inicio": 53.28,
+      "fin": 54.72
+    }
+  ]
+}

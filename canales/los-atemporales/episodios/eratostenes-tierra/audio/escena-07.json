@@ -1,0 +1,580 @@
+{
+  "num": "07",
+  "titulo": "El error típico: «antes creían que era plana»",
+  "texto": "Hay un mito muy repetido: que en la Antigüedad todo el mundo creía que la Tierra era plana. No es así. Los sabios griegos ya sabían que era redonda. Lo veían en la sombra curva de la Tierra sobre la Luna durante los eclipses, y en los barcos que se ocultan de abajo hacia arriba en el horizonte. Eratóstenes no descubrió que era redonda. Midió qué tan grande era. El otro error típico es matemático. Cuando hacemos esta medición en clase, muchos estudiantes miden el ángulo entre el rayo de Sol y el suelo, y no entre el rayo y la vara. Ese es el ángulo complementario. Siempre les digo: dibuja primero, calcula después.",
+  "texto_tts": "Hay un mito muy repetido: que en la Antigüedad todo el mundo creía que la Tierra era plana. No es así. Los sabios griegos ya sabían que era redonda. Lo veían en la sombra curva de la Tierra sobre la Luna durante los eclipses, y en los barcos que se ocultan de abajo hacia arriba en el horizonte. Eratóstenes no descubrió que era redonda. Midió qué tan grande era. El otro error típico es matemático. Cuando hacemos esta medición en clase, muchos estudiantes miden el ángulo entre el rayo de Sol y el suelo, y no entre el rayo y la vara. Ese es el ángulo complementario. Siempre les digo: dibuja primero, calcula después.",
+  "modelo": "eleven_v3",
+  "duracion": 58.32,
+  "palabras": [
+    {
+      "texto": "Hay",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "un",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "mito",
+      "inicio": 0.32,
+      "fin": 0.64
+    },
+    {
+      "texto": "muy",
+      "inicio": 0.7,
+      "fin": 0.88
+    },
+    {
+      "texto": "repetido:",
+      "inicio": 0.947,
+      "fin": 1.76
+    },
+    {
+      "texto": "que",
+      "inicio": 1.98,
+      "fin": 2.64
+    },
+    {
+      "texto": "en",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "la",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "Antigüedad",
+      "inicio": 2.86,
+      "fin": 3.52
+    },
+    {
+      "texto": "todo",
+      "inicio": 3.584,
+      "fin": 3.84
+    },
+    {
+      "texto": "el",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "mundo",
+      "inicio": 3.973,
+      "fin": 4.24
+    },
+    {
+      "texto": "creía",
+      "inicio": 4.32,
+      "fin": 4.8
+    },
+    {
+      "texto": "que",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "la",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 5.12,
+      "fin": 5.44
+    },
+    {
+      "texto": "era",
+      "inicio": 5.5,
+      "fin": 5.68
+    },
+    {
+      "texto": "plana.",
+      "inicio": 5.744,
+      "fin": 6.24
+    },
+    {
+      "texto": "No",
+      "inicio": 6.533,
+      "fin": 7.12
+    },
+    {
+      "texto": "es",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "así.",
+      "inicio": 7.36,
+      "fin": 7.68
+    },
+    {
+      "texto": "Los",
+      "inicio": 7.98,
+      "fin": 8.88
+    },
+    {
+      "texto": "sabios",
+      "inicio": 8.94,
+      "fin": 9.28
+    },
+    {
+      "texto": "griegos",
+      "inicio": 9.34,
+      "fin": 10.08
+    },
+    {
+      "texto": "ya",
+      "inicio": 10.187,
+      "fin": 10.4
+    },
+    {
+      "texto": "sabían",
+      "inicio": 10.48,
+      "fin": 11.04
+    },
+    {
+      "texto": "que",
+      "inicio": 11.1,
+      "fin": 11.28
+    },
+    {
+      "texto": "era",
+      "inicio": 11.34,
+      "fin": 11.52
+    },
+    {
+      "texto": "redonda.",
+      "inicio": 11.58,
+      "fin": 12.24
+    },
+    {
+      "texto": "Lo",
+      "inicio": 12.507,
+      "fin": 13.04
+    },
+    {
+      "texto": "veían",
+      "inicio": 13.093,
+      "fin": 13.6
+    },
+    {
+      "texto": "en",
+      "inicio": 13.68,
+      "fin": 13.84
+    },
+    {
+      "texto": "la",
+      "inicio": 13.893,
+      "fin": 14.0
+    },
+    {
+      "texto": "sombra",
+      "inicio": 14.1,
+      "fin": 14.56
+    },
+    {
+      "texto": "curva",
+      "inicio": 14.66,
+      "fin": 15.2
+    },
+    {
+      "texto": "de",
+      "inicio": 15.307,
+      "fin": 15.52
+    },
+    {
+      "texto": "la",
+      "inicio": 15.573,
+      "fin": 15.68
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 15.76,
+      "fin": 16.24
+    },
+    {
+      "texto": "sobre",
+      "inicio": 16.307,
+      "fin": 16.64
+    },
+    {
+      "texto": "la",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "Luna",
+      "inicio": 16.944,
+      "fin": 17.52
+    },
+    {
+      "texto": "durante",
+      "inicio": 17.58,
+      "fin": 18.0
+    },
+    {
+      "texto": "los",
+      "inicio": 18.06,
+      "fin": 18.24
+    },
+    {
+      "texto": "eclipses,",
+      "inicio": 18.309,
+      "fin": 19.84
+    },
+    {
+      "texto": "y",
+      "inicio": 19.88,
+      "fin": 19.92
+    },
+    {
+      "texto": "en",
+      "inicio": 19.947,
+      "fin": 20.0
+    },
+    {
+      "texto": "los",
+      "inicio": 20.06,
+      "fin": 20.24
+    },
+    {
+      "texto": "barcos",
+      "inicio": 20.32,
+      "fin": 20.88
+    },
+    {
+      "texto": "que",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "texto": "se",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "ocultan",
+      "inicio": 21.36,
+      "fin": 22.0
+    },
+    {
+      "texto": "de",
+      "inicio": 22.08,
+      "fin": 22.24
+    },
+    {
+      "texto": "abajo",
+      "inicio": 22.293,
+      "fin": 22.72
+    },
+    {
+      "texto": "hacia",
+      "inicio": 22.787,
+      "fin": 23.12
+    },
+    {
+      "texto": "arriba",
+      "inicio": 23.2,
+      "fin": 23.68
+    },
+    {
+      "texto": "en",
+      "inicio": 23.76,
+      "fin": 23.92
+    },
+    {
+      "texto": "el",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "horizonte.",
+      "inicio": 24.12,
+      "fin": 24.96
+    },
+    {
+      "texto": "Eratóstenes",
+      "inicio": 25.413,
+      "fin": 27.2
+    },
+    {
+      "texto": "no",
+      "inicio": 27.28,
+      "fin": 27.44
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 27.488,
+      "fin": 28.16
+    },
+    {
+      "texto": "que",
+      "inicio": 28.24,
+      "fin": 28.48
+    },
+    {
+      "texto": "era",
+      "inicio": 28.52,
+      "fin": 28.64
+    },
+    {
+      "texto": "redonda.",
+      "inicio": 28.7,
+      "fin": 29.36
+    },
+    {
+      "texto": "Midió",
+      "inicio": 29.584,
+      "fin": 30.56
+    },
+    {
+      "texto": "qué",
+      "inicio": 30.66,
+      "fin": 30.96
+    },
+    {
+      "texto": "tan",
+      "inicio": 31.04,
+      "fin": 31.28
+    },
+    {
+      "texto": "grande",
+      "inicio": 31.349,
+      "fin": 31.76
+    },
+    {
+      "texto": "era.",
+      "inicio": 31.86,
+      "fin": 32.24
+    },
+    {
+      "texto": "El",
+      "inicio": 32.827,
+      "fin": 34.0
+    },
+    {
+      "texto": "otro",
+      "inicio": 34.064,
+      "fin": 34.32
+    },
+    {
+      "texto": "error",
+      "inicio": 34.373,
+      "fin": 34.64
+    },
+    {
+      "texto": "típico",
+      "inicio": 34.747,
+      "fin": 35.36
+    },
+    {
+      "texto": "es",
+      "inicio": 35.467,
+      "fin": 35.68
+    },
+    {
+      "texto": "matemático.",
+      "inicio": 35.74,
+      "fin": 36.64
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 36.8,
+      "fin": 37.76
+    },
+    {
+      "texto": "hacemos",
+      "inicio": 37.8,
+      "fin": 38.32
+    },
+    {
+      "texto": "esta",
+      "inicio": 38.384,
+      "fin": 38.64
+    },
+    {
+      "texto": "medición",
+      "inicio": 38.68,
+      "fin": 39.2
+    },
+    {
+      "texto": "en",
+      "inicio": 39.227,
+      "fin": 39.28
+    },
+    {
+      "texto": "clase,",
+      "inicio": 39.387,
+      "fin": 40.56
+    },
+    {
+      "texto": "muchos",
+      "inicio": 40.606,
+      "fin": 40.88
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 40.947,
+      "fin": 41.68
+    },
+    {
+      "texto": "miden",
+      "inicio": 41.78,
+      "fin": 42.24
+    },
+    {
+      "texto": "el",
+      "inicio": 42.347,
+      "fin": 42.56
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 42.64,
+      "fin": 43.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 43.267,
+      "fin": 43.6
+    },
+    {
+      "texto": "el",
+      "inicio": 43.653,
+      "fin": 43.76
+    },
+    {
+      "texto": "rayo",
+      "inicio": 43.84,
+      "fin": 44.16
+    },
+    {
+      "texto": "de",
+      "inicio": 44.213,
+      "fin": 44.32
+    },
+    {
+      "texto": "Sol",
+      "inicio": 44.42,
+      "fin": 44.72
+    },
+    {
+      "texto": "y",
+      "inicio": 44.84,
+      "fin": 44.96
+    },
+    {
+      "texto": "el",
+      "inicio": 45.013,
+      "fin": 45.12
+    },
+    {
+      "texto": "suelo,",
+      "inicio": 45.2,
+      "fin": 46.48
+    },
+    {
+      "texto": "y",
+      "inicio": 46.56,
+      "fin": 46.64
+    },
+    {
+      "texto": "no",
+      "inicio": 46.747,
+      "fin": 46.96
+    },
+    {
+      "texto": "entre",
+      "inicio": 47.053,
+      "fin": 47.52
+    },
+    {
+      "texto": "el",
+      "inicio": 47.573,
+      "fin": 47.68
+    },
+    {
+      "texto": "rayo",
+      "inicio": 47.78,
+      "fin": 48.16
+    },
+    {
+      "texto": "y",
+      "inicio": 48.36,
+      "fin": 48.56
+    },
+    {
+      "texto": "la",
+      "inicio": 48.613,
+      "fin": 48.72
+    },
+    {
+      "texto": "vara.",
+      "inicio": 48.8,
+      "fin": 49.2
+    },
+    {
+      "texto": "Ese",
+      "inicio": 49.8,
+      "fin": 50.64
+    },
+    {
+      "texto": "es",
+      "inicio": 50.747,
+      "fin": 50.96
+    },
+    {
+      "texto": "el",
+      "inicio": 51.013,
+      "fin": 51.12
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 51.16,
+      "fin": 51.52
+    },
+    {
+      "texto": "complementario.",
+      "inicio": 51.593,
+      "fin": 53.32
+    },
+    {
+      "texto": "Siempre",
+      "inicio": 53.52,
+      "fin": 54.16
+    },
+    {
+      "texto": "les",
+      "inicio": 54.2,
+      "fin": 54.32
+    },
+    {
+      "texto": "digo:",
+      "inicio": 54.4,
+      "fin": 54.8
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 54.98,
+      "fin": 55.84
+    },
+    {
+      "texto": "primero,",
+      "inicio": 55.91,
+      "fin": 56.48
+    },
+    {
+      "texto": "calcula",
+      "inicio": 56.617,
+      "fin": 57.52
+    },
+    {
+      "texto": "después.",
+      "inicio": 57.6,
+      "fin": 58.32
+    }
+  ]
+}

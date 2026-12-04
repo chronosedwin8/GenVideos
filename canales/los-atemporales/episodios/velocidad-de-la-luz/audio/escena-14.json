@@ -1,0 +1,395 @@
+{
+  "num": "14",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. La velocidad de la luz es de unos… A, trescientos mil kilómetros por segundo. B, trescientos kilómetros por hora. Cinco segundos. ¡Es la A! Pregunta dos. La luz del Sol tarda en llegar a la Tierra… A, unos ocho minutos. B, un segundo. ¡La A! Pregunta tres. Si cuentas seis segundos entre el rayo y el trueno, la tormenta está a unos… A, dos kilómetros. B, veinte kilómetros. ¡La A! ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. La velocidad de la luz es de unos… A, trescientos mil kilómetros por segundo. B, trescientos kilómetros por hora. Cinco segundos. ¡Es la A! Pregunta dos. La luz del Sol tarda en llegar a la Tierra… A, unos ocho minutos. B, un segundo. ¡La A! Pregunta tres. Si cuentas seis segundos entre el rayo y el trueno, la tormenta está a unos… A, dos kilómetros. B, veinte kilómetros. ¡La A! ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 46.56,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.608,
+      "fin": 1.2
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.44,
+      "fin": 2.16
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.24,
+      "fin": 2.56
+    },
+    {
+      "texto": "La",
+      "inicio": 2.747,
+      "fin": 3.12
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 3.184,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "la",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "luz",
+      "inicio": 4.18,
+      "fin": 4.48
+    },
+    {
+      "texto": "es",
+      "inicio": 4.587,
+      "fin": 4.8
+    },
+    {
+      "texto": "de",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "unos…",
+      "inicio": 5.152,
+      "fin": 6.08
+    },
+    {
+      "texto": "A,",
+      "inicio": 6.12,
+      "fin": 6.4
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 6.544,
+      "fin": 7.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.6,
+      "fin": 7.84
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 7.92,
+      "fin": 8.56
+    },
+    {
+      "texto": "por",
+      "inicio": 8.62,
+      "fin": 8.8
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 8.87,
+      "fin": 9.44
+    },
+    {
+      "texto": "B,",
+      "inicio": 9.96,
+      "fin": 10.56
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 10.72,
+      "fin": 11.84
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 11.9,
+      "fin": 12.56
+    },
+    {
+      "texto": "por",
+      "inicio": 12.6,
+      "fin": 12.72
+    },
+    {
+      "texto": "hora.",
+      "inicio": 12.784,
+      "fin": 13.2
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 13.38,
+      "fin": 14.0
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 14.089,
+      "fin": 14.96
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 15.44,
+      "fin": 16.16
+    },
+    {
+      "texto": "la",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "A!",
+      "inicio": 16.52,
+      "fin": 16.88
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 17.2,
+      "fin": 17.92
+    },
+    {
+      "texto": "dos.",
+      "inicio": 18.04,
+      "fin": 18.48
+    },
+    {
+      "texto": "La",
+      "inicio": 18.667,
+      "fin": 19.04
+    },
+    {
+      "texto": "luz",
+      "inicio": 19.12,
+      "fin": 19.36
+    },
+    {
+      "texto": "del",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "Sol",
+      "inicio": 19.62,
+      "fin": 19.92
+    },
+    {
+      "texto": "tarda",
+      "inicio": 20.016,
+      "fin": 20.48
+    },
+    {
+      "texto": "en",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "llegar",
+      "inicio": 20.606,
+      "fin": 20.88
+    },
+    {
+      "texto": "a",
+      "inicio": 20.92,
+      "fin": 20.96
+    },
+    {
+      "texto": "la",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "Tierra…",
+      "inicio": 21.093,
+      "fin": 22.08
+    },
+    {
+      "texto": "A,",
+      "inicio": 22.2,
+      "fin": 22.48
+    },
+    {
+      "texto": "unos",
+      "inicio": 22.64,
+      "fin": 23.28
+    },
+    {
+      "texto": "ocho",
+      "inicio": 23.48,
+      "fin": 23.76
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 23.86,
+      "fin": 24.64
+    },
+    {
+      "texto": "B,",
+      "inicio": 25.12,
+      "fin": 25.76
+    },
+    {
+      "texto": "un",
+      "inicio": 25.973,
+      "fin": 26.4
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 26.49,
+      "fin": 27.2
+    },
+    {
+      "texto": "¡La",
+      "inicio": 27.8,
+      "fin": 28.56
+    },
+    {
+      "texto": "A!",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 29.56,
+      "fin": 30.24
+    },
+    {
+      "texto": "tres.",
+      "inicio": 30.32,
+      "fin": 30.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 30.96,
+      "fin": 31.28
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 31.347,
+      "fin": 31.92
+    },
+    {
+      "texto": "seis",
+      "inicio": 32.016,
+      "fin": 32.4
+    },
+    {
+      "texto": "segundos",
+      "inicio": 32.48,
+      "fin": 33.12
+    },
+    {
+      "texto": "entre",
+      "inicio": 33.213,
+      "fin": 33.68
+    },
+    {
+      "texto": "el",
+      "inicio": 33.733,
+      "fin": 33.84
+    },
+    {
+      "texto": "rayo",
+      "inicio": 33.92,
+      "fin": 34.24
+    },
+    {
+      "texto": "y",
+      "inicio": 34.28,
+      "fin": 34.32
+    },
+    {
+      "texto": "el",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "trueno,",
+      "inicio": 34.56,
+      "fin": 35.44
+    },
+    {
+      "texto": "la",
+      "inicio": 35.467,
+      "fin": 35.52
+    },
+    {
+      "texto": "tormenta",
+      "inicio": 35.6,
+      "fin": 36.36
+    },
+    {
+      "texto": "está",
+      "inicio": 36.4,
+      "fin": 36.56
+    },
+    {
+      "texto": "a",
+      "inicio": 36.72,
+      "fin": 36.88
+    },
+    {
+      "texto": "unos…",
+      "inicio": 36.992,
+      "fin": 38.16
+    },
+    {
+      "texto": "A,",
+      "inicio": 38.28,
+      "fin": 38.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 38.62,
+      "fin": 39.04
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 39.1,
+      "fin": 40.08
+    },
+    {
+      "texto": "B,",
+      "inicio": 40.48,
+      "fin": 41.12
+    },
+    {
+      "texto": "veinte",
+      "inicio": 41.253,
+      "fin": 41.76
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 41.82,
+      "fin": 42.72
+    },
+    {
+      "texto": "¡La",
+      "inicio": 43.28,
+      "fin": 43.92
+    },
+    {
+      "texto": "A!",
+      "inicio": 44.2,
+      "fin": 44.72
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 45.0,
+      "fin": 45.6
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 45.68,
+      "fin": 46.56
+    }
+  ]
+}

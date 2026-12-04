@@ -1,0 +1,1155 @@
+1
+00:00:00,000 --> 00:00:01,680
+Súbete a una rueda de la fortuna
+
+2
+00:00:02,040 --> 00:00:04,400
+y anota tu altura cada segundo.
+
+3
+00:00:04,747 --> 00:00:07,520
+Si haces la gráfica, aparece una
+
+4
+00:00:07,580 --> 00:00:10,400
+curva suave que sube, baja, y se
+
+5
+00:00:10,460 --> 00:00:11,040
+repite.
+
+6
+00:00:11,493 --> 00:00:14,160
+Ahora toca una nota en una flauta
+
+7
+00:00:14,360 --> 00:00:16,640
+y mírala en un osciloscopio:
+
+8
+00:00:16,707 --> 00:00:18,960
+aparece una curva muy parecida.
+
+9
+00:00:19,307 --> 00:00:22,240
+Un péndulo, un resorte,
+
+10
+00:00:22,293 --> 00:00:23,680
+la corriente de tu casa:
+
+11
+00:00:23,840 --> 00:00:26,000
+todos dibujan la misma
+
+12
+00:00:26,080 --> 00:00:26,960
+forma.
+
+13
+00:00:27,200 --> 00:00:29,200
+Esa curva tiene nombre propio.
+
+14
+00:00:29,440 --> 00:00:31,440
+Es la función seno.
+
+15
+00:00:31,880 --> 00:00:34,000
+Y hoy vas a descubrir por qué
+
+16
+00:00:34,053 --> 00:00:36,160
+aparece en tantas partes.
+
+17
+00:00:36,820 --> 00:00:37,680
+¡Hola, atemporales!
+
+18
+00:00:37,760 --> 00:00:39,920
+Bienvenidos al canal donde lo que aprendes
+
+19
+00:00:40,000 --> 00:00:41,040
+no pasa de moda.
+
+20
+00:00:41,200 --> 00:00:43,440
+Soy el profe Edwin, y este video
+
+21
+00:00:43,467 --> 00:00:46,080
+es para estudiantes de décimo y once.
+
+22
+00:00:46,133 --> 00:00:47,600
+Es el último de nuestra serie de
+
+23
+00:00:47,648 --> 00:00:48,480
+trigonometría.
+
+24
+00:00:48,720 --> 00:00:51,040
+Ya usamos la tangente para medir un
+
+25
+00:00:51,080 --> 00:00:53,760
+árbol, la Tierra y un avión.
+
+26
+00:00:53,820 --> 00:00:56,000
+Hoy, el seno y el coseno dejan
+
+27
+00:00:56,020 --> 00:00:58,960
+los triángulos y se convierten en ondas.
+
+28
+00:00:59,210 --> 00:01:01,690
+Mi pitido es una onda senoidal de
+
+29
+00:01:01,770 --> 00:01:02,730
+mil hercios.
+
+30
+00:01:03,010 --> 00:01:04,250
+Muy elegante.
+
+31
+00:01:04,517 --> 00:01:06,117
+Lo comprobaremos, Tempo.
+
+32
+00:01:06,170 --> 00:01:07,797
+Al final te dejo un reto con
+
+33
+00:01:07,850 --> 00:01:08,757
+la nota la.
+
+34
+00:01:09,157 --> 00:01:11,077
+Empecemos con algo que ya conoces.
+
+35
+00:01:11,290 --> 00:01:14,197
+En un triángulo rectángulo, el seno
+
+36
+00:01:14,304 --> 00:01:16,837
+de un ángulo es el cateto
+
+37
+00:01:16,890 --> 00:01:19,877
+opuesto sobre la hipotenusa, y el
+
+38
+00:01:19,977 --> 00:01:22,597
+coseno es el cateto adyacente
+
+39
+00:01:22,677 --> 00:01:24,197
+sobre la hipotenusa.
+
+40
+00:01:24,544 --> 00:01:27,477
+Ahora pongamos ese triángulo dentro de
+
+41
+00:01:27,530 --> 00:01:30,277
+un círculo de radio uno, llamado
+
+42
+00:01:30,437 --> 00:01:32,037
+círculo unitario.
+
+43
+00:01:32,437 --> 00:01:34,677
+Un punto gira por el
+
+44
+00:01:34,757 --> 00:01:35,637
+borde.
+
+45
+00:01:35,797 --> 00:01:38,357
+En cada momento, se forma un triángulo
+
+46
+00:01:38,437 --> 00:01:40,997
+rectángulo con hipotenusa uno.
+
+47
+00:01:41,217 --> 00:01:44,117
+Entonces, la altura del punto
+
+48
+00:01:44,277 --> 00:01:46,757
+es exactamente el seno del
+
+49
+00:01:46,797 --> 00:01:47,477
+ángulo.
+
+50
+00:01:47,797 --> 00:01:50,677
+Y su distancia horizontal al centro
+
+51
+00:01:50,837 --> 00:01:51,957
+es el coseno.
+
+52
+00:01:52,330 --> 00:01:55,237
+Así, el seno y el coseno
+
+53
+00:01:55,424 --> 00:01:57,557
+ya no dependen de un triángulo
+
+54
+00:01:57,637 --> 00:01:58,597
+fijo:
+
+55
+00:01:58,677 --> 00:02:01,637
+sirven para cualquier ángulo, incluso más
+
+56
+00:02:01,690 --> 00:02:04,677
+de noventa grados, y hasta más de
+
+57
+00:02:04,737 --> 00:02:05,717
+una vuelta.
+
+58
+00:02:06,117 --> 00:02:07,277
+Ahora, la magia.
+
+59
+00:02:07,417 --> 00:02:10,117
+Mientras el punto gira, dibujamos su altura
+
+60
+00:02:10,144 --> 00:02:12,637
+en una gráfica, ángulo por ángulo.
+
+61
+00:02:12,784 --> 00:02:14,677
+En cero grados, la altura es cero.
+
+62
+00:02:14,944 --> 00:02:17,637
+En noventa grados, el punto está arriba:
+
+63
+00:02:17,664 --> 00:02:18,677
+la altura es uno.
+
+64
+00:02:18,944 --> 00:02:21,397
+En ciento ochenta, vuelve a cero.
+
+65
+00:02:21,637 --> 00:02:24,277
+En doscientos setenta, está abajo:
+
+66
+00:02:24,330 --> 00:02:25,277
+menos uno.
+
+67
+00:02:25,457 --> 00:02:27,957
+Y en trescientos sesenta, completa la vuelta
+
+68
+00:02:28,077 --> 00:02:28,997
+y vuelve a cero.
+
+69
+00:02:29,344 --> 00:02:32,197
+Si unes los puntos, aparece una curva
+
+70
+00:02:32,277 --> 00:02:34,437
+suave que sube y baja:
+
+71
+00:02:34,490 --> 00:02:35,637
+la onda senoidal.
+
+72
+00:02:36,117 --> 00:02:37,797
+Y si haces lo mismo con la
+
+73
+00:02:37,845 --> 00:02:40,117
+distancia horizontal, obtienes el
+
+74
+00:02:40,197 --> 00:02:42,757
+coseno, que es la misma curva, pero
+
+75
+00:02:42,814 --> 00:02:44,757
+corrida un cuarto de vuelta.
+
+76
+00:02:45,050 --> 00:02:47,757
+El coseno empieza arriba, y el seno
+
+77
+00:02:47,787 --> 00:02:49,237
+empieza en el centro.
+
+78
+00:02:49,637 --> 00:02:52,437
+Toda onda senoidal se describe con tres
+
+79
+00:02:52,517 --> 00:02:53,237
+medidas.
+
+80
+00:02:53,530 --> 00:02:56,037
+La primera es la amplitud:
+
+81
+00:02:56,137 --> 00:02:58,517
+qué tan alta sube la onda desde
+
+82
+00:02:58,544 --> 00:02:59,237
+el centro.
+
+83
+00:02:59,664 --> 00:03:02,517
+La segunda es el período:
+
+84
+00:03:02,810 --> 00:03:05,717
+cuánto tiempo tarda en completar un
+
+85
+00:03:05,810 --> 00:03:08,597
+ciclo, una subida y una bajada.
+
+86
+00:03:09,157 --> 00:03:11,957
+Y la tercera es la frecuencia:
+
+87
+00:03:12,250 --> 00:03:14,917
+cuántos ciclos completa en un
+
+88
+00:03:14,997 --> 00:03:16,037
+segundo.
+
+89
+00:03:16,197 --> 00:03:18,437
+Se mide en hercios.
+
+90
+00:03:18,737 --> 00:03:21,557
+Período y frecuencia son
+
+91
+00:03:21,614 --> 00:03:22,997
+inversos:
+
+92
+00:03:23,050 --> 00:03:25,397
+si una onda hace cien ciclos por
+
+93
+00:03:25,477 --> 00:03:28,117
+segundo, cada ciclo dura
+
+94
+00:03:28,217 --> 00:03:29,957
+una centésima de segundo.
+
+95
+00:03:30,437 --> 00:03:32,837
+La fórmula general es:
+
+96
+00:03:32,986 --> 00:03:35,637
+altura igual a la amplitud
+
+97
+00:03:35,857 --> 00:03:38,357
+por el seno de dos pi
+
+98
+00:03:38,537 --> 00:03:41,317
+por la frecuencia por el tiempo.
+
+99
+00:03:41,657 --> 00:03:44,277
+Con esos tres números puedes
+
+100
+00:03:44,323 --> 00:03:46,517
+describir un tono, una
+
+101
+00:03:46,597 --> 00:03:48,757
+vibración o una señal
+
+102
+00:03:48,877 --> 00:03:49,717
+eléctrica.
+
+103
+00:03:50,117 --> 00:03:50,917
+Ahora el sonido.
+
+104
+00:03:51,066 --> 00:03:54,037
+Cuando golpeas un diapasón, sus brazos
+
+105
+00:03:54,117 --> 00:03:56,437
+vibran y empujan el aire, que se
+
+106
+00:03:56,490 --> 00:03:58,517
+aprieta y se suelta, una y otra
+
+107
+00:03:58,597 --> 00:03:58,997
+vez.
+
+108
+00:03:59,264 --> 00:04:02,037
+Esas variaciones de presión viajan hasta tu
+
+109
+00:04:02,077 --> 00:04:02,917
+oído.
+
+110
+00:04:03,077 --> 00:04:05,557
+Si las mides con un micrófono, ¡aparece
+
+111
+00:04:05,617 --> 00:04:08,197
+una onda senoidal casi perfecta!
+
+112
+00:04:08,570 --> 00:04:10,997
+La amplitud de esa onda es el
+
+113
+00:04:11,050 --> 00:04:12,037
+volumen:
+
+114
+00:04:12,077 --> 00:04:14,357
+a más amplitud, más fuerte suena.
+
+115
+00:04:14,717 --> 00:04:17,397
+Y la frecuencia es el tono:
+
+116
+00:04:17,437 --> 00:04:19,397
+a más frecuencia, más agudo.
+
+117
+00:04:19,744 --> 00:04:22,597
+La nota la, que usan los músicos
+
+118
+00:04:22,645 --> 00:04:25,277
+para afinar, vibra cuatrocientas
+
+119
+00:04:25,317 --> 00:04:27,397
+cuarenta veces por segundo:
+
+120
+00:04:27,443 --> 00:04:29,797
+cuatrocientos cuarenta hercios.
+
+121
+00:04:30,197 --> 00:04:32,757
+Y el oído humano puede escuchar, más
+
+122
+00:04:32,797 --> 00:04:35,557
+o menos, desde veinte hasta veinte
+
+123
+00:04:35,637 --> 00:04:36,997
+mil hercios.
+
+124
+00:04:37,397 --> 00:04:39,077
+Aquí hay dos errores típicos.
+
+125
+00:04:39,370 --> 00:04:41,957
+El primero me lo encuentro siempre.
+
+126
+00:04:42,064 --> 00:04:44,997
+En español decimos más alto para dos
+
+127
+00:04:45,050 --> 00:04:46,757
+cosas distintas:
+
+128
+00:04:46,817 --> 00:04:48,997
+más volumen y más agudo.
+
+129
+00:04:49,357 --> 00:04:51,717
+Y mis estudiantes las confunden.
+
+130
+00:04:51,797 --> 00:04:53,397
+Por eso, con el generador de tonos
+
+131
+00:04:53,437 --> 00:04:56,037
+del celular hacemos dos pruebas:
+
+132
+00:04:56,117 --> 00:04:58,997
+primero subimos el volumen, y la onda
+
+133
+00:04:59,097 --> 00:05:00,197
+crece en altura.
+
+134
+00:05:00,557 --> 00:05:03,237
+Luego subimos el tono, y la
+
+135
+00:05:03,290 --> 00:05:04,437
+onda se aprieta.
+
+136
+00:05:04,704 --> 00:05:06,037
+Ahí lo entienden.
+
+137
+00:05:06,330 --> 00:05:09,157
+El segundo error es pensar que todas
+
+138
+00:05:09,217 --> 00:05:11,637
+las ondas son senoides perfectas.
+
+139
+00:05:11,857 --> 00:05:14,197
+Las olas del mar, por ejemplo, no
+
+140
+00:05:14,250 --> 00:05:15,237
+lo son:
+
+141
+00:05:15,283 --> 00:05:17,717
+tienen las crestas más puntiagudas y los
+
+142
+00:05:17,777 --> 00:05:20,277
+valles más planos, y en el mar
+
+143
+00:05:20,384 --> 00:05:22,917
+se mezclan muchas olas distintas.
+
+144
+00:05:23,210 --> 00:05:25,237
+La senoide es un modelo
+
+145
+00:05:25,344 --> 00:05:26,357
+ideal:
+
+146
+00:05:26,437 --> 00:05:28,997
+muy útil, pero no es la realidad
+
+147
+00:05:29,090 --> 00:05:29,717
+exacta.
+
+148
+00:05:30,117 --> 00:05:31,797
+Puedes ver todo esto con tu celular.
+
+149
+00:05:31,909 --> 00:05:34,437
+Instala una aplicación de laboratorio, como
+
+150
+00:05:34,517 --> 00:05:37,037
+phyphox, que es gratuita y fue creada
+
+151
+00:05:37,067 --> 00:05:38,517
+por una universidad alemana.
+
+152
+00:05:38,650 --> 00:05:40,517
+Tiene un generador de tonos y un
+
+153
+00:05:40,557 --> 00:05:41,717
+osciloscopio de audio.
+
+154
+00:05:41,893 --> 00:05:44,677
+Primero, genera un tono de cuatrocientos
+
+155
+00:05:44,730 --> 00:05:46,597
+cuarenta hercios y míralo:
+
+156
+00:05:46,784 --> 00:05:49,037
+es una senoide limpia.
+
+157
+00:05:49,184 --> 00:05:51,477
+Ahora sube a ochocientos ochenta:
+
+158
+00:05:51,517 --> 00:05:53,477
+las ondas se aprietan al doble, y
+
+159
+00:05:53,530 --> 00:05:55,077
+el sonido sube una octava.
+
+160
+00:05:55,337 --> 00:05:57,877
+Después, canta una vocal larga, como
+
+161
+00:05:58,077 --> 00:05:59,317
+aaa.
+
+162
+00:05:59,557 --> 00:06:01,957
+La onda se repite, pero tiene una
+
+163
+00:06:01,997 --> 00:06:03,717
+forma rara, con picos.
+
+164
+00:06:03,957 --> 00:06:06,597
+Y si silbas, verás algo muy parecido
+
+165
+00:06:06,637 --> 00:06:07,877
+a una senoide.
+
+166
+00:06:08,117 --> 00:06:09,397
+¿Por qué tu voz no es una
+
+167
+00:06:09,457 --> 00:06:10,597
+senoide perfecta?
+
+168
+00:06:10,957 --> 00:06:13,957
+Esa pregunta la respondió un matemático francés.
+
+169
+00:06:14,117 --> 00:06:15,317
+Ya llegamos a él.
+
+170
+00:06:15,717 --> 00:06:17,797
+La clave es que las ondas se
+
+171
+00:06:17,854 --> 00:06:18,757
+pueden sumar.
+
+172
+00:06:19,057 --> 00:06:21,637
+Una nota de guitarra no es una
+
+173
+00:06:21,717 --> 00:06:23,477
+sola senoide:
+
+174
+00:06:23,530 --> 00:06:26,437
+es una frecuencia principal, más otras
+
+175
+00:06:26,497 --> 00:06:28,837
+que son sus múltiplos, llamadas
+
+176
+00:06:28,897 --> 00:06:31,797
+armónicos, cada una con su propia
+
+177
+00:06:31,850 --> 00:06:32,437
+amplitud.
+
+178
+00:06:32,957 --> 00:06:35,237
+Esa mezcla es el timbre.
+
+179
+00:06:35,497 --> 00:06:38,437
+Por eso una guitarra y un piano
+
+180
+00:06:38,557 --> 00:06:41,557
+tocando la misma nota suenan diferente.
+
+181
+00:06:42,157 --> 00:06:44,677
+Y esta idea sirve mucho más allá
+
+182
+00:06:44,704 --> 00:06:45,477
+de la música.
+
+183
+00:06:45,697 --> 00:06:48,597
+Las mareas, por ejemplo, suben y
+
+184
+00:06:48,657 --> 00:06:50,757
+bajan más o menos cada doce horas
+
+185
+00:06:50,877 --> 00:06:53,397
+y veinticinco minutos, por la Luna y
+
+186
+00:06:53,424 --> 00:06:53,957
+el Sol.
+
+187
+00:06:54,197 --> 00:06:56,357
+Para predecirlas, los
+
+188
+00:06:56,424 --> 00:06:59,237
+oceanógrafos las tratan como una suma
+
+189
+00:06:59,397 --> 00:07:02,117
+de varias ondas de distintos períodos.
+
+190
+00:07:02,337 --> 00:07:05,077
+Sumando senos y cosenos, se
+
+191
+00:07:05,123 --> 00:07:08,037
+pueden describir señales muy complicadas.
+
+192
+00:07:08,437 --> 00:07:10,917
+Archivo de dos mil veinticinco:
+
+193
+00:07:10,957 --> 00:07:13,797
+los detectores captaron la onda más clara
+
+194
+00:07:13,837 --> 00:07:15,877
+del espacio jamás registrada.
+
+195
+00:07:16,144 --> 00:07:16,704
+Así es.
+
+196
+00:07:16,917 --> 00:07:18,864
+El catorce de enero de dos mil
+
+197
+00:07:18,917 --> 00:07:21,584
+veinticinco, los detectores LIGO
+
+198
+00:07:21,664 --> 00:07:24,544
+registraron una onda gravitacional:
+
+199
+00:07:24,604 --> 00:07:27,344
+una vibración del propio espacio,
+
+200
+00:07:27,384 --> 00:07:30,384
+producida cuando dos agujeros negros chocaron
+
+201
+00:07:30,424 --> 00:07:32,944
+y se fusionaron, muy lejos de aquí.
+
+202
+00:07:33,344 --> 00:07:35,344
+Fue la señal más clara de la
+
+203
+00:07:35,397 --> 00:07:38,304
+historia, y se anunció en septiembre.
+
+204
+00:07:38,784 --> 00:07:40,384
+¿Y cómo es esa onda?
+
+205
+00:07:40,731 --> 00:07:43,664
+Al principio, una onda que se aprieta
+
+206
+00:07:43,704 --> 00:07:45,424
+y crece, como un chirrido.
+
+207
+00:07:45,784 --> 00:07:47,904
+Y al final, cuando el nuevo agujero
+
+208
+00:07:47,971 --> 00:07:50,784
+negro se calma, unas oscilaciones que se
+
+209
+00:07:50,824 --> 00:07:52,784
+van apagando, como una campana.
+
+210
+00:07:53,024 --> 00:07:55,904
+Midiendo esas oscilaciones, los
+
+211
+00:07:55,957 --> 00:07:58,624
+científicos confirmaron una predicción de Stephen
+
+212
+00:07:58,704 --> 00:07:59,264
+Hawking.
+
+213
+00:07:59,504 --> 00:08:02,464
+Senos y cosenos, escuchando
+
+214
+00:08:02,491 --> 00:08:03,344
+el universo.
+
+215
+00:08:03,744 --> 00:08:05,984
+¡Portal del tiempo, activado!
+
+216
+00:08:06,204 --> 00:08:08,224
+Dos paradas:
+
+217
+00:08:08,291 --> 00:08:10,864
+India, año cuatrocientos noventa y nueve,
+
+218
+00:08:11,304 --> 00:08:14,064
+y Francia, mil ochocientos
+
+219
+00:08:14,144 --> 00:08:15,104
+veintidós.
+
+220
+00:08:15,371 --> 00:08:17,691
+¿Sabías que la palabra seno nació de
+
+221
+00:08:17,718 --> 00:08:19,051
+un error de traducción?
+
+222
+00:08:19,398 --> 00:08:21,371
+El astrónomo indio
+
+223
+00:08:21,471 --> 00:08:24,411
+Aryabhata usaba una palabra para media
+
+224
+00:08:24,475 --> 00:08:26,331
+cuerda de un círculo.
+
+225
+00:08:26,371 --> 00:08:28,491
+Los traductores árabes la escribieron sin
+
+226
+00:08:28,551 --> 00:08:31,371
+vocales, y más tarde alguien la leyó
+
+227
+00:08:31,403 --> 00:08:33,691
+como otra palabra que significaba
+
+228
+00:08:33,787 --> 00:08:35,371
+bolsillo o pliegue.
+
+229
+00:08:35,664 --> 00:08:37,851
+Al traducirla al latín, quedó
+
+230
+00:08:37,971 --> 00:08:40,171
+sinus, que quiere decir lo mismo.
+
+231
+00:08:40,451 --> 00:08:42,091
+¡De ahí viene seno!
+
+232
+00:08:42,371 --> 00:08:44,971
+Siglos después, el francés
+
+233
+00:08:45,040 --> 00:08:48,011
+Joseph Fourier, estudiando cómo se mueve
+
+234
+00:08:48,038 --> 00:08:50,891
+el calor, descubrió algo enorme:
+
+235
+00:08:50,939 --> 00:08:53,291
+cualquier señal que se repite se puede
+
+236
+00:08:53,331 --> 00:08:55,611
+escribir como una suma de senos y
+
+237
+00:08:55,691 --> 00:08:56,491
+cosenos.
+
+238
+00:08:56,758 --> 00:08:59,451
+Gracias a esa idea existen el
+
+239
+00:08:59,584 --> 00:09:02,411
+MP3, las fotos digitales y el
+
+240
+00:09:02,475 --> 00:09:04,731
+análisis de ondas gravitacionales.
+
+241
+00:09:05,131 --> 00:09:05,851
+Tu reto.
+
+242
+00:09:06,038 --> 00:09:08,891
+La nota la vibra a cuatrocientos cuarenta
+
+243
+00:09:08,931 --> 00:09:09,531
+hercios.
+
+244
+00:09:09,731 --> 00:09:12,091
+¿Cuánto dura cada ciclo de su onda?
+
+245
+00:09:12,491 --> 00:09:13,331
+A:
+
+246
+00:09:13,394 --> 00:09:15,291
+cuatrocientos cuarenta segundos.
+
+247
+00:09:15,531 --> 00:09:15,931
+B:
+
+248
+00:09:16,071 --> 00:09:17,931
+más o menos dos coma tres
+
+249
+00:09:18,011 --> 00:09:19,131
+milisegundos.
+
+250
+00:09:19,411 --> 00:09:19,851
+C:
+
+251
+00:09:20,091 --> 00:09:21,531
+cero coma cuarenta y cuatro
+
+252
+00:09:21,620 --> 00:09:23,371
+segundos.
+
+253
+00:09:23,631 --> 00:09:25,291
+Cinco segundos.
+
+254
+00:09:25,531 --> 00:09:27,371
+¡La respuesta es la B!
+
+255
+00:09:27,558 --> 00:09:29,291
+El período es el inverso de la
+
+256
+00:09:29,355 --> 00:09:30,571
+frecuencia:
+
+257
+00:09:30,611 --> 00:09:33,371
+uno entre cuatrocientos cuarenta, más o
+
+258
+00:09:33,451 --> 00:09:36,251
+menos dos coma tres milésimas
+
+259
+00:09:36,358 --> 00:09:37,731
+de segundo.
+
+260
+00:09:38,031 --> 00:09:39,291
+Pregunta extra:
+
+261
+00:09:39,504 --> 00:09:42,171
+si la frecuencia se duplica, a
+
+262
+00:09:42,231 --> 00:09:45,211
+ochocientos ochenta hercios, ¿qué pasa con el
+
+263
+00:09:45,281 --> 00:09:45,851
+período?
+
+264
+00:09:46,198 --> 00:09:48,731
+Se reduce a la mitad, y la
+
+265
+00:09:48,795 --> 00:09:50,571
+nota sube una octava.
+
+266
+00:09:50,891 --> 00:09:53,531
+Cuéntame en los comentarios qué onda mediste
+
+267
+00:09:53,571 --> 00:09:54,491
+con tu celular.
+
+268
+00:09:54,891 --> 00:09:55,931
+Repasemos.
+
+269
+00:09:55,991 --> 00:09:56,251
+Uno:
+
+270
+00:09:56,544 --> 00:09:59,371
+en el círculo unitario, el seno
+
+271
+00:09:59,531 --> 00:10:01,531
+es la altura del punto que gira
+
+272
+00:10:01,971 --> 00:10:04,251
+y el coseno es su distancia
+
+273
+00:10:04,309 --> 00:10:07,051
+horizontal, y al desenrollarlos
+
+274
+00:10:07,144 --> 00:10:08,731
+aparecen las ondas.
+
+275
+00:10:09,071 --> 00:10:10,171
+Dos:
+
+276
+00:10:10,391 --> 00:10:12,891
+una onda senoidal tiene
+
+277
+00:10:13,024 --> 00:10:15,851
+amplitud, frecuencia y período;
+
+278
+00:10:16,118 --> 00:10:18,491
+en el sonido, la amplitud es el
+
+279
+00:10:18,558 --> 00:10:21,291
+volumen y la frecuencia, el tono.
+
+280
+00:10:21,971 --> 00:10:23,291
+Tres:
+
+281
+00:10:23,504 --> 00:10:26,411
+la senoide es un modelo ideal,
+
+282
+00:10:26,611 --> 00:10:28,891
+y las ondas reales se describen
+
+283
+00:10:28,991 --> 00:10:31,531
+sumando muchas senoides.
+
+284
+00:10:32,064 --> 00:10:34,491
+Así terminamos nuestra serie de
+
+285
+00:10:34,555 --> 00:10:35,691
+trigonometría:
+
+286
+00:10:35,791 --> 00:10:38,091
+del árbol del colegio a las ondas
+
+287
+00:10:38,131 --> 00:10:39,131
+del universo.
+
+288
+00:10:40,054 --> 00:10:40,574
+Recuerda:
+
+289
+00:10:40,707 --> 00:10:43,374
+lo que aprendes hoy, te sirve siempre.

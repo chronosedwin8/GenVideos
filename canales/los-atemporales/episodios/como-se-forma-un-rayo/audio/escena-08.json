@@ -1,0 +1,545 @@
+{
+  "num": "08",
+  "titulo": "¿Qué tan lejos está la tormenta?",
+  "texto": "¿Recuerdas el video de la velocidad de la luz? La luz del relámpago llega casi al instante. El sonido del trueno viaja mucho más despacio, a unos trescientos cuarenta metros por segundo. Por eso primero ves la luz y después oyes el trueno. Si cuentas los segundos entre los dos y divides entre tres, sabes más o menos a cuántos kilómetros está la tormenta. Y aquí va la regla más importante del video: si puedes oír un trueno, estás lo bastante cerca para que te alcance un rayo. Entra a una casa o a un carro cerrado. Y quédate adentro hasta que pasen treinta minutos sin truenos.",
+  "texto_tts": "¿Recuerdas el video de la velocidad de la luz? La luz del relámpago llega casi al instante. El sonido del trueno viaja mucho más despacio, a unos trescientos cuarenta metros por segundo. Por eso primero ves la luz y después oyes el trueno. Si cuentas los segundos entre los dos y divides entre tres, sabes más o menos a cuántos kilómetros está la tormenta. Y aquí va la regla más importante del video: si puedes oír un trueno, estás lo bastante cerca para que te alcance un rayo. Entra a una casa o a un carro cerrado. Y quédate adentro hasta que pasen treinta minutos sin truenos.",
+  "modelo": "eleven_v3",
+  "duracion": 46.56,
+  "palabras": [
+    {
+      "texto": "¿Recuerdas",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "el",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "video",
+      "inicio": 0.693,
+      "fin": 0.96
+    },
+    {
+      "texto": "de",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "la",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "velocidad",
+      "inicio": 1.256,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "la",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "luz?",
+      "inicio": 2.04,
+      "fin": 2.56
+    },
+    {
+      "texto": "La",
+      "inicio": 2.96,
+      "fin": 3.76
+    },
+    {
+      "texto": "luz",
+      "inicio": 3.82,
+      "fin": 4.0
+    },
+    {
+      "texto": "del",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "relámpago",
+      "inicio": 4.22,
+      "fin": 4.96
+    },
+    {
+      "texto": "llega",
+      "inicio": 5.056,
+      "fin": 5.52
+    },
+    {
+      "texto": "casi",
+      "inicio": 5.6,
+      "fin": 5.92
+    },
+    {
+      "texto": "al",
+      "inicio": 5.973,
+      "fin": 6.08
+    },
+    {
+      "texto": "instante.",
+      "inicio": 6.128,
+      "fin": 6.8
+    },
+    {
+      "texto": "El",
+      "inicio": 7.093,
+      "fin": 7.68
+    },
+    {
+      "texto": "sonido",
+      "inicio": 7.76,
+      "fin": 8.16
+    },
+    {
+      "texto": "del",
+      "inicio": 8.2,
+      "fin": 8.32
+    },
+    {
+      "texto": "trueno",
+      "inicio": 8.373,
+      "fin": 8.8
+    },
+    {
+      "texto": "viaja",
+      "inicio": 8.92,
+      "fin": 9.36
+    },
+    {
+      "texto": "mucho",
+      "inicio": 9.413,
+      "fin": 9.68
+    },
+    {
+      "texto": "más",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "despacio,",
+      "inicio": 9.904,
+      "fin": 11.2
+    },
+    {
+      "texto": "a",
+      "inicio": 11.24,
+      "fin": 11.28
+    },
+    {
+      "texto": "unos",
+      "inicio": 11.328,
+      "fin": 11.52
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 11.568,
+      "fin": 12.08
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 12.133,
+      "fin": 12.76
+    },
+    {
+      "texto": "metros",
+      "inicio": 12.789,
+      "fin": 12.96
+    },
+    {
+      "texto": "por",
+      "inicio": 12.98,
+      "fin": 13.04
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 13.11,
+      "fin": 13.68
+    },
+    {
+      "texto": "Por",
+      "inicio": 13.96,
+      "fin": 14.8
+    },
+    {
+      "texto": "eso",
+      "inicio": 14.86,
+      "fin": 15.04
+    },
+    {
+      "texto": "primero",
+      "inicio": 15.09,
+      "fin": 15.44
+    },
+    {
+      "texto": "ves",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "la",
+      "inicio": 15.653,
+      "fin": 15.76
+    },
+    {
+      "texto": "luz",
+      "inicio": 15.88,
+      "fin": 16.24
+    },
+    {
+      "texto": "y",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "texto": "después",
+      "inicio": 16.62,
+      "fin": 17.04
+    },
+    {
+      "texto": "oyes",
+      "inicio": 17.2,
+      "fin": 17.52
+    },
+    {
+      "texto": "el",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "trueno.",
+      "inicio": 17.68,
+      "fin": 18.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.587,
+      "fin": 19.44
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 19.493,
+      "fin": 19.84
+    },
+    {
+      "texto": "los",
+      "inicio": 19.88,
+      "fin": 20.0
+    },
+    {
+      "texto": "segundos",
+      "inicio": 20.062,
+      "fin": 20.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 20.6,
+      "fin": 20.8
+    },
+    {
+      "texto": "los",
+      "inicio": 20.84,
+      "fin": 20.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 21.1,
+      "fin": 21.52
+    },
+    {
+      "texto": "y",
+      "inicio": 21.68,
+      "fin": 21.84
+    },
+    {
+      "texto": "divides",
+      "inicio": 21.91,
+      "fin": 22.4
+    },
+    {
+      "texto": "entre",
+      "inicio": 22.44,
+      "fin": 22.64
+    },
+    {
+      "texto": "tres,",
+      "inicio": 22.736,
+      "fin": 23.84
+    },
+    {
+      "texto": "sabes",
+      "inicio": 23.92,
+      "fin": 24.24
+    },
+    {
+      "texto": "más",
+      "inicio": 24.3,
+      "fin": 24.48
+    },
+    {
+      "texto": "o",
+      "inicio": 24.52,
+      "fin": 24.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.627,
+      "fin": 24.96
+    },
+    {
+      "texto": "a",
+      "inicio": 25.12,
+      "fin": 25.28
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 25.36,
+      "fin": 25.76
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 25.82,
+      "fin": 26.4
+    },
+    {
+      "texto": "está",
+      "inicio": 26.448,
+      "fin": 26.64
+    },
+    {
+      "texto": "la",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "tormenta.",
+      "inicio": 26.79,
+      "fin": 27.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.04,
+      "fin": 28.64
+    },
+    {
+      "texto": "aquí",
+      "inicio": 28.688,
+      "fin": 28.88
+    },
+    {
+      "texto": "va",
+      "inicio": 28.933,
+      "fin": 29.04
+    },
+    {
+      "texto": "la",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "regla",
+      "inicio": 29.18,
+      "fin": 29.52
+    },
+    {
+      "texto": "más",
+      "inicio": 29.62,
+      "fin": 29.92
+    },
+    {
+      "texto": "importante",
+      "inicio": 29.985,
+      "fin": 30.64
+    },
+    {
+      "texto": "del",
+      "inicio": 30.68,
+      "fin": 30.8
+    },
+    {
+      "texto": "video:",
+      "inicio": 30.88,
+      "fin": 32.32
+    },
+    {
+      "texto": "si",
+      "inicio": 32.373,
+      "fin": 32.48
+    },
+    {
+      "texto": "puedes",
+      "inicio": 32.56,
+      "fin": 33.04
+    },
+    {
+      "texto": "oír",
+      "inicio": 33.16,
+      "fin": 33.44
+    },
+    {
+      "texto": "un",
+      "inicio": 33.467,
+      "fin": 33.52
+    },
+    {
+      "texto": "trueno,",
+      "inicio": 33.6,
+      "fin": 34.64
+    },
+    {
+      "texto": "estás",
+      "inicio": 34.7,
+      "fin": 34.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "bastante",
+      "inicio": 35.173,
+      "fin": 35.6
+    },
+    {
+      "texto": "cerca",
+      "inicio": 35.72,
+      "fin": 36.32
+    },
+    {
+      "texto": "para",
+      "inicio": 36.384,
+      "fin": 36.64
+    },
+    {
+      "texto": "que",
+      "inicio": 36.66,
+      "fin": 36.72
+    },
+    {
+      "texto": "te",
+      "inicio": 36.773,
+      "fin": 36.88
+    },
+    {
+      "texto": "alcance",
+      "inicio": 36.92,
+      "fin": 37.28
+    },
+    {
+      "texto": "un",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "rayo.",
+      "inicio": 37.44,
+      "fin": 37.92
+    },
+    {
+      "texto": "Entra",
+      "inicio": 38.293,
+      "fin": 39.12
+    },
+    {
+      "texto": "a",
+      "inicio": 39.16,
+      "fin": 39.2
+    },
+    {
+      "texto": "una",
+      "inicio": 39.24,
+      "fin": 39.36
+    },
+    {
+      "texto": "casa",
+      "inicio": 39.456,
+      "fin": 39.84
+    },
+    {
+      "texto": "o",
+      "inicio": 40.0,
+      "fin": 40.16
+    },
+    {
+      "texto": "a",
+      "inicio": 40.2,
+      "fin": 40.24
+    },
+    {
+      "texto": "un",
+      "inicio": 40.267,
+      "fin": 40.32
+    },
+    {
+      "texto": "carro",
+      "inicio": 40.373,
+      "fin": 40.64
+    },
+    {
+      "texto": "cerrado.",
+      "inicio": 40.688,
+      "fin": 41.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.68,
+      "fin": 42.16
+    },
+    {
+      "texto": "quédate",
+      "inicio": 42.22,
+      "fin": 42.64
+    },
+    {
+      "texto": "adentro",
+      "inicio": 42.693,
+      "fin": 43.2
+    },
+    {
+      "texto": "hasta",
+      "inicio": 43.253,
+      "fin": 43.52
+    },
+    {
+      "texto": "que",
+      "inicio": 43.56,
+      "fin": 43.68
+    },
+    {
+      "texto": "pasen",
+      "inicio": 43.74,
+      "fin": 44.08
+    },
+    {
+      "texto": "treinta",
+      "inicio": 44.16,
+      "fin": 44.64
+    },
+    {
+      "texto": "minutos",
+      "inicio": 44.72,
+      "fin": 45.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 45.4,
+      "fin": 45.76
+    },
+    {
+      "texto": "truenos.",
+      "inicio": 45.813,
+      "fin": 46.56
+    }
+  ]
+}

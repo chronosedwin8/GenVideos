@@ -1,0 +1,340 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "En la nevera quedan tres cuartos de una torta. Y la nota dice: pueden comerse la mitad de lo que queda. Mateo y Sofi se preguntan: ¿qué parte de la torta completa es la mitad de tres cuartos? ¿Un medio? ¿Tres octavos? Para saberlo hay que multiplicar fracciones. Y te adelanto algo: es la operación más fácil de todas. Al final te reto con un quiz.",
+  "texto_tts": "En la nevera quedan tres cuartos de una torta. Y la nota dice: pueden comerse la mitad de lo que queda. Mateo y Sofi se preguntan: ¿qué parte de la torta completa es la mitad de tres cuartos? ¿Un medio? ¿Tres octavos? Para saberlo hay que multiplicar fracciones. Y te adelanto algo: es la operación más fácil de todas. Al final te reto con un quiz.",
+  "modelo": "eleven_v3",
+  "duracion": 31.92,
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "la",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "nevera",
+      "inicio": 0.293,
+      "fin": 0.68
+    },
+    {
+      "texto": "quedan",
+      "inicio": 0.704,
+      "fin": 1.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.088,
+      "fin": 1.28
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 1.333,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "una",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "torta.",
+      "inicio": 2.064,
+      "fin": 2.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 3.08,
+      "fin": 3.6
+    },
+    {
+      "texto": "la",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "nota",
+      "inicio": 3.744,
+      "fin": 4.0
+    },
+    {
+      "texto": "dice:",
+      "inicio": 4.08,
+      "fin": 4.48
+    },
+    {
+      "texto": "pueden",
+      "inicio": 4.64,
+      "fin": 5.6
+    },
+    {
+      "texto": "comerse",
+      "inicio": 5.667,
+      "fin": 6.08
+    },
+    {
+      "texto": "la",
+      "inicio": 6.133,
+      "fin": 6.24
+    },
+    {
+      "texto": "mitad",
+      "inicio": 6.3,
+      "fin": 6.64
+    },
+    {
+      "texto": "de",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.84,
+      "fin": 6.96
+    },
+    {
+      "texto": "queda.",
+      "inicio": 7.027,
+      "fin": 7.44
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 7.792,
+      "fin": 9.28
+    },
+    {
+      "texto": "y",
+      "inicio": 9.32,
+      "fin": 9.36
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 9.42,
+      "fin": 9.76
+    },
+    {
+      "texto": "se",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "preguntan:",
+      "inicio": 9.888,
+      "fin": 10.56
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 10.96,
+      "fin": 11.44
+    },
+    {
+      "texto": "parte",
+      "inicio": 11.507,
+      "fin": 11.84
+    },
+    {
+      "texto": "de",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "la",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "torta",
+      "inicio": 12.144,
+      "fin": 12.48
+    },
+    {
+      "texto": "completa",
+      "inicio": 12.587,
+      "fin": 13.44
+    },
+    {
+      "texto": "es",
+      "inicio": 13.573,
+      "fin": 13.84
+    },
+    {
+      "texto": "la",
+      "inicio": 13.867,
+      "fin": 13.92
+    },
+    {
+      "texto": "mitad",
+      "inicio": 14.0,
+      "fin": 14.4
+    },
+    {
+      "texto": "de",
+      "inicio": 14.453,
+      "fin": 14.56
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.608,
+      "fin": 14.8
+    },
+    {
+      "texto": "cuartos?",
+      "inicio": 14.853,
+      "fin": 15.6
+    },
+    {
+      "texto": "¿Un",
+      "inicio": 16.16,
+      "fin": 16.88
+    },
+    {
+      "texto": "medio?",
+      "inicio": 16.96,
+      "fin": 17.52
+    },
+    {
+      "texto": "¿Tres",
+      "inicio": 18.04,
+      "fin": 18.8
+    },
+    {
+      "texto": "octavos?",
+      "inicio": 18.88,
+      "fin": 19.6
+    },
+    {
+      "texto": "Para",
+      "inicio": 19.888,
+      "fin": 21.04
+    },
+    {
+      "texto": "saberlo",
+      "inicio": 21.107,
+      "fin": 21.6
+    },
+    {
+      "texto": "hay",
+      "inicio": 21.7,
+      "fin": 22.0
+    },
+    {
+      "texto": "que",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 22.208,
+      "fin": 22.8
+    },
+    {
+      "texto": "fracciones.",
+      "inicio": 22.853,
+      "fin": 23.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.08,
+      "fin": 24.48
+    },
+    {
+      "texto": "te",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "adelanto",
+      "inicio": 24.608,
+      "fin": 25.04
+    },
+    {
+      "texto": "algo:",
+      "inicio": 25.12,
+      "fin": 25.52
+    },
+    {
+      "texto": "es",
+      "inicio": 25.813,
+      "fin": 26.4
+    },
+    {
+      "texto": "la",
+      "inicio": 26.427,
+      "fin": 26.48
+    },
+    {
+      "texto": "operación",
+      "inicio": 26.528,
+      "fin": 27.36
+    },
+    {
+      "texto": "más",
+      "inicio": 27.48,
+      "fin": 27.84
+    },
+    {
+      "texto": "fácil",
+      "inicio": 27.907,
+      "fin": 28.24
+    },
+    {
+      "texto": "de",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "todas.",
+      "inicio": 28.493,
+      "fin": 29.48
+    },
+    {
+      "texto": "Al",
+      "inicio": 29.653,
+      "fin": 30.0
+    },
+    {
+      "texto": "final",
+      "inicio": 30.067,
+      "fin": 30.4
+    },
+    {
+      "texto": "te",
+      "inicio": 30.533,
+      "fin": 30.8
+    },
+    {
+      "texto": "reto",
+      "inicio": 30.853,
+      "fin": 31.12
+    },
+    {
+      "texto": "con",
+      "inicio": 31.16,
+      "fin": 31.28
+    },
+    {
+      "texto": "un",
+      "inicio": 31.333,
+      "fin": 31.44
+    },
+    {
+      "texto": "quiz.",
+      "inicio": 31.52,
+      "fin": 31.92
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "num": "13",
+  "titulo": "Misión 3: a 6545 kilómetros de la Luna",
+  "texto": "¡Misión número tres! Tempo nos lleva al seis de abril de dos mil veintiséis. La nave Orion, de la misión Artemis dos, pasó por detrás de la Luna con cuatro astronautas. Su punto más cercano estuvo a unos seis mil quinientos cuarenta y cinco kilómetros de la superficie lunar. ¿Cuántos metros son? Bajamos tres escalones, multiplicamos por mil: ¡seis millones quinientos cuarenta y cinco mil metros! Para distancias así, el kilómetro es mucho más cómodo.",
+  "texto_tts": "[surprised] ¡Misión número tres! Tempo nos lleva al seis de abril de dos mil veintiséis. La nave Orion, de la misión Artemis dos, pasó por detrás de la Luna con cuatro astronautas. Su punto más cercano estuvo a unos seis mil quinientos cuarenta y cinco kilómetros de la superficie lunar. ¿Cuántos metros son? Bajamos tres escalones, multiplicamos por mil: ¡seis millones quinientos cuarenta y cinco mil metros! Para distancias así, el kilómetro es mucho más cómodo.",
+  "modelo": "eleven_v3",
+  "duracion": 35.44,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.337,
+      "fin": 0.48
+    },
+    {
+      "texto": "número",
+      "inicio": 0.526,
+      "fin": 0.8
+    },
+    {
+      "texto": "tres!",
+      "inicio": 0.896,
+      "fin": 1.44
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.587,
+      "fin": 2.32
+    },
+    {
+      "texto": "nos",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "lleva",
+      "inicio": 2.528,
+      "fin": 2.8
+    },
+    {
+      "texto": "al",
+      "inicio": 2.907,
+      "fin": 3.12
+    },
+    {
+      "texto": "seis",
+      "inicio": 3.184,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "abril",
+      "inicio": 3.587,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.12,
+      "fin": 4.24
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 4.56,
+      "fin": 5.76
+    },
+    {
+      "texto": "La",
+      "inicio": 6.0,
+      "fin": 6.48
+    },
+    {
+      "texto": "nave",
+      "inicio": 6.528,
+      "fin": 6.72
+    },
+    {
+      "texto": "Orion,",
+      "inicio": 6.813,
+      "fin": 7.6
+    },
+    {
+      "texto": "de",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "la",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "misión",
+      "inicio": 7.82,
+      "fin": 8.16
+    },
+    {
+      "texto": "Artemis",
+      "inicio": 8.253,
+      "fin": 8.8
+    },
+    {
+      "texto": "dos,",
+      "inicio": 8.92,
+      "fin": 9.76
+    },
+    {
+      "texto": "pasó",
+      "inicio": 9.82,
+      "fin": 10.08
+    },
+    {
+      "texto": "por",
+      "inicio": 10.12,
+      "fin": 10.24
+    },
+    {
+      "texto": "detrás",
+      "inicio": 10.304,
+      "fin": 10.64
+    },
+    {
+      "texto": "de",
+      "inicio": 10.667,
+      "fin": 10.72
+    },
+    {
+      "texto": "la",
+      "inicio": 10.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "Luna",
+      "inicio": 10.944,
+      "fin": 11.2
+    },
+    {
+      "texto": "con",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 11.497,
+      "fin": 11.84
+    },
+    {
+      "texto": "astronautas.",
+      "inicio": 11.912,
+      "fin": 12.96
+    },
+    {
+      "texto": "Su",
+      "inicio": 13.147,
+      "fin": 13.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 13.587,
+      "fin": 13.92
+    },
+    {
+      "texto": "más",
+      "inicio": 13.96,
+      "fin": 14.08
+    },
+    {
+      "texto": "cercano",
+      "inicio": 14.16,
+      "fin": 14.72
+    },
+    {
+      "texto": "estuvo",
+      "inicio": 14.82,
+      "fin": 15.28
+    },
+    {
+      "texto": "a",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "texto": "unos",
+      "inicio": 15.408,
+      "fin": 15.6
+    },
+    {
+      "texto": "seis",
+      "inicio": 15.68,
+      "fin": 16.0
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.08,
+      "fin": 16.32
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 16.4,
+      "fin": 17.12
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 17.173,
+      "fin": 17.64
+    },
+    {
+      "texto": "y",
+      "inicio": 17.7,
+      "fin": 17.76
+    },
+    {
+      "texto": "cinco",
+      "inicio": 17.8,
+      "fin": 18.0
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 18.08,
+      "fin": 18.8
+    },
+    {
+      "texto": "de",
+      "inicio": 18.827,
+      "fin": 18.88
+    },
+    {
+      "texto": "la",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "superficie",
+      "inicio": 19.017,
+      "fin": 19.6
+    },
+    {
+      "texto": "lunar.",
+      "inicio": 19.667,
+      "fin": 20.08
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 20.48,
+      "fin": 21.12
+    },
+    {
+      "texto": "metros",
+      "inicio": 21.177,
+      "fin": 21.52
+    },
+    {
+      "texto": "son?",
+      "inicio": 21.6,
+      "fin": 21.92
+    },
+    {
+      "texto": "Bajamos",
+      "inicio": 22.36,
+      "fin": 23.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.408,
+      "fin": 23.6
+    },
+    {
+      "texto": "escalones,",
+      "inicio": 23.653,
+      "fin": 24.4
+    },
+    {
+      "texto": "multiplicamos",
+      "inicio": 24.456,
+      "fin": 25.2
+    },
+    {
+      "texto": "por",
+      "inicio": 25.26,
+      "fin": 25.44
+    },
+    {
+      "texto": "mil:",
+      "inicio": 25.56,
+      "fin": 26.72
+    },
+    {
+      "texto": "¡seis",
+      "inicio": 26.76,
+      "fin": 27.12
+    },
+    {
+      "texto": "millones",
+      "inicio": 27.2,
+      "fin": 27.84
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 27.92,
+      "fin": 28.64
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 28.693,
+      "fin": 29.16
+    },
+    {
+      "texto": "y",
+      "inicio": 29.18,
+      "fin": 29.2
+    },
+    {
+      "texto": "cinco",
+      "inicio": 29.267,
+      "fin": 29.6
+    },
+    {
+      "texto": "mil",
+      "inicio": 29.68,
+      "fin": 29.92
+    },
+    {
+      "texto": "metros!",
+      "inicio": 30.034,
+      "fin": 30.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 31.056,
+      "fin": 31.76
+    },
+    {
+      "texto": "distancias",
+      "inicio": 31.824,
+      "fin": 32.4
+    },
+    {
+      "texto": "así,",
+      "inicio": 32.5,
+      "fin": 33.28
+    },
+    {
+      "texto": "el",
+      "inicio": 33.307,
+      "fin": 33.36
+    },
+    {
+      "texto": "kilómetro",
+      "inicio": 33.44,
+      "fin": 34.08
+    },
+    {
+      "texto": "es",
+      "inicio": 34.187,
+      "fin": 34.4
+    },
+    {
+      "texto": "mucho",
+      "inicio": 34.467,
+      "fin": 34.8
+    },
+    {
+      "texto": "más",
+      "inicio": 34.84,
+      "fin": 34.96
+    },
+    {
+      "texto": "cómodo.",
+      "inicio": 35.04,
+      "fin": 35.44
+    }
+  ]
+}

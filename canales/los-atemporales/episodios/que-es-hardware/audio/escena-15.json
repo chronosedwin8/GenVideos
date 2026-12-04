@@ -1,0 +1,415 @@
+{
+  "num": "15",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. ¿Qué es el hardware? A, los juegos. B, lo que se puede tocar. C, el internet. Cinco segundos. La respuesta es B. Pregunta dos. La impresora, ¿es de entrada o de salida? Es de salida, porque nos entrega el trabajo en papel. Pregunta tres, la de Mateo. ¿Dónde está la CPU? ¿Es toda la torre, o es un chip dentro de la torre? ¡Es un chip dentro de la torre! Muy bien, Mateo. ¿Cuántas acertaste tú?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. ¿Qué es el hardware? A, los juegos. B, lo que se puede tocar. C, el internet. Cinco segundos. La respuesta es B. Pregunta dos. La impresora, ¿es de entrada o de salida? Es de salida, porque nos entrega el trabajo en papel. Pregunta tres, la de Mateo. ¿Dónde está la CPU? ¿Es toda la torre, o es un chip dentro de la torre? [cheerfully] ¡Es un chip dentro de la torre! Muy bien, Mateo. ¿Cuántas acertaste tú?",
+  "modelo": "eleven_v3",
+  "duracion": 40.48,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.512,
+      "fin": 1.12
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.28,
+      "fin": 1.84
+    },
+    {
+      "texto": "uno.",
+      "inicio": 1.92,
+      "fin": 2.32
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 2.64,
+      "fin": 3.04
+    },
+    {
+      "texto": "es",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "el",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "hardware?",
+      "inicio": 3.431,
+      "fin": 4.08
+    },
+    {
+      "texto": "A,",
+      "inicio": 4.36,
+      "fin": 4.8
+    },
+    {
+      "texto": "los",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "juegos.",
+      "inicio": 5.223,
+      "fin": 6.0
+    },
+    {
+      "texto": "B,",
+      "inicio": 6.32,
+      "fin": 6.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 6.853,
+      "fin": 7.12
+    },
+    {
+      "texto": "que",
+      "inicio": 7.16,
+      "fin": 7.28
+    },
+    {
+      "texto": "se",
+      "inicio": 7.333,
+      "fin": 7.44
+    },
+    {
+      "texto": "puede",
+      "inicio": 7.493,
+      "fin": 7.76
+    },
+    {
+      "texto": "tocar.",
+      "inicio": 7.813,
+      "fin": 8.4
+    },
+    {
+      "texto": "C,",
+      "inicio": 8.76,
+      "fin": 9.28
+    },
+    {
+      "texto": "el",
+      "inicio": 9.387,
+      "fin": 9.6
+    },
+    {
+      "texto": "internet.",
+      "inicio": 9.68,
+      "fin": 10.4
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 10.56,
+      "fin": 11.12
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 11.218,
+      "fin": 12.16
+    },
+    {
+      "texto": "La",
+      "inicio": 12.56,
+      "fin": 13.36
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 13.424,
+      "fin": 14.0
+    },
+    {
+      "texto": "es",
+      "inicio": 14.16,
+      "fin": 14.48
+    },
+    {
+      "texto": "B.",
+      "inicio": 14.88,
+      "fin": 15.44
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 15.88,
+      "fin": 16.72
+    },
+    {
+      "texto": "dos.",
+      "inicio": 16.84,
+      "fin": 17.28
+    },
+    {
+      "texto": "La",
+      "inicio": 17.493,
+      "fin": 17.92
+    },
+    {
+      "texto": "impresora,",
+      "inicio": 17.977,
+      "fin": 18.72
+    },
+    {
+      "texto": "¿es",
+      "inicio": 18.84,
+      "fin": 19.12
+    },
+    {
+      "texto": "de",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "entrada",
+      "inicio": 19.29,
+      "fin": 19.92
+    },
+    {
+      "texto": "o",
+      "inicio": 20.08,
+      "fin": 20.24
+    },
+    {
+      "texto": "de",
+      "inicio": 20.293,
+      "fin": 20.4
+    },
+    {
+      "texto": "salida?",
+      "inicio": 20.48,
+      "fin": 21.12
+    },
+    {
+      "texto": "Es",
+      "inicio": 21.44,
+      "fin": 22.08
+    },
+    {
+      "texto": "de",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "salida,",
+      "inicio": 22.24,
+      "fin": 22.92
+    },
+    {
+      "texto": "porque",
+      "inicio": 22.949,
+      "fin": 23.12
+    },
+    {
+      "texto": "nos",
+      "inicio": 23.18,
+      "fin": 23.36
+    },
+    {
+      "texto": "entrega",
+      "inicio": 23.42,
+      "fin": 23.84
+    },
+    {
+      "texto": "el",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "trabajo",
+      "inicio": 23.98,
+      "fin": 24.4
+    },
+    {
+      "texto": "en",
+      "inicio": 24.427,
+      "fin": 24.48
+    },
+    {
+      "texto": "papel.",
+      "inicio": 24.56,
+      "fin": 25.52
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 25.8,
+      "fin": 26.48
+    },
+    {
+      "texto": "tres,",
+      "inicio": 26.544,
+      "fin": 27.2
+    },
+    {
+      "texto": "la",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "de",
+      "inicio": 27.333,
+      "fin": 27.44
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 27.52,
+      "fin": 28.08
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 28.48,
+      "fin": 29.12
+    },
+    {
+      "texto": "está",
+      "inicio": 29.168,
+      "fin": 29.36
+    },
+    {
+      "texto": "la",
+      "inicio": 29.413,
+      "fin": 29.52
+    },
+    {
+      "texto": "CPU?",
+      "inicio": 29.64,
+      "fin": 30.08
+    },
+    {
+      "texto": "¿Es",
+      "inicio": 30.48,
+      "fin": 31.04
+    },
+    {
+      "texto": "toda",
+      "inicio": 31.104,
+      "fin": 31.36
+    },
+    {
+      "texto": "la",
+      "inicio": 31.413,
+      "fin": 31.52
+    },
+    {
+      "texto": "torre,",
+      "inicio": 31.58,
+      "fin": 32.24
+    },
+    {
+      "texto": "o",
+      "inicio": 32.28,
+      "fin": 32.32
+    },
+    {
+      "texto": "es",
+      "inicio": 32.373,
+      "fin": 32.48
+    },
+    {
+      "texto": "un",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "chip",
+      "inicio": 32.752,
+      "fin": 33.2
+    },
+    {
+      "texto": "dentro",
+      "inicio": 33.269,
+      "fin": 33.68
+    },
+    {
+      "texto": "de",
+      "inicio": 33.707,
+      "fin": 33.76
+    },
+    {
+      "texto": "la",
+      "inicio": 33.813,
+      "fin": 33.92
+    },
+    {
+      "texto": "torre?",
+      "inicio": 33.96,
+      "fin": 34.48
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 35.56,
+      "fin": 35.6
+    },
+    {
+      "texto": "un",
+      "inicio": 35.627,
+      "fin": 35.68
+    },
+    {
+      "texto": "chip",
+      "inicio": 35.76,
+      "fin": 36.08
+    },
+    {
+      "texto": "dentro",
+      "inicio": 36.149,
+      "fin": 36.56
+    },
+    {
+      "texto": "de",
+      "inicio": 36.587,
+      "fin": 36.64
+    },
+    {
+      "texto": "la",
+      "inicio": 36.667,
+      "fin": 36.72
+    },
+    {
+      "texto": "torre!",
+      "inicio": 36.78,
+      "fin": 37.2
+    },
+    {
+      "texto": "Muy",
+      "inicio": 37.32,
+      "fin": 37.6
+    },
+    {
+      "texto": "bien,",
+      "inicio": 37.648,
+      "fin": 37.92
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 37.984,
+      "fin": 38.48
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 38.84,
+      "fin": 39.52
+    },
+    {
+      "texto": "acertaste",
+      "inicio": 39.573,
+      "fin": 40.08
+    },
+    {
+      "texto": "tú?",
+      "inicio": 40.16,
+      "fin": 40.48
+    }
+  ]
+}

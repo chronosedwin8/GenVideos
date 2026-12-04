@@ -1,0 +1,485 @@
+{
+  "num": "03",
+  "titulo": "¿Qué es una sucesión?",
+  "texto": "Primero, una palabra nueva: sucesión. Una sucesión es una fila de números, en orden, que siguen una regla. Por ejemplo: dos, cuatro, seis, ocho. ¿Cuál es la regla? Sumar dos. ¿Y esta? Uno, dos, cuatro, ocho. ¡Duplicar! Como en el video del grano de arroz. Las sucesiones son como un juego de detectives. Miras los números, buscas la regla, y así puedes adivinar los que siguen. Hoy vamos a conocer una sucesión muy especial, con una regla un poco diferente. Prepárate, porque esta sucesión aparece en flores, en frutas, en caracoles ¡y hasta en piñas!",
+  "texto_tts": "Primero, una palabra nueva: sucesión. Una sucesión es una fila de números, en orden, que siguen una regla. Por ejemplo: dos, cuatro, seis, ocho. ¿Cuál es la regla? Sumar dos. ¿Y esta? Uno, dos, cuatro, ocho. ¡Duplicar! Como en el video del grano de arroz. Las sucesiones son como un juego de detectives. Miras los números, buscas la regla, y así puedes adivinar los que siguen. Hoy vamos a conocer una sucesión muy especial, con una regla un poco diferente. Prepárate, porque esta sucesión aparece en flores, en frutas, en caracoles ¡y hasta en piñas!",
+  "modelo": "eleven_v3",
+  "duracion": 53.6,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "una",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "palabra",
+      "inicio": 0.7,
+      "fin": 1.12
+    },
+    {
+      "texto": "nueva:",
+      "inicio": 1.187,
+      "fin": 1.6
+    },
+    {
+      "texto": "sucesión.",
+      "inicio": 1.787,
+      "fin": 3.48
+    },
+    {
+      "texto": "Una",
+      "inicio": 3.65,
+      "fin": 4.16
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 4.24,
+      "fin": 4.88
+    },
+    {
+      "texto": "es",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "una",
+      "inicio": 5.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "fila",
+      "inicio": 5.616,
+      "fin": 6.0
+    },
+    {
+      "texto": "de",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "números,",
+      "inicio": 6.16,
+      "fin": 6.88
+    },
+    {
+      "texto": "en",
+      "inicio": 6.987,
+      "fin": 7.2
+    },
+    {
+      "texto": "orden,",
+      "inicio": 7.28,
+      "fin": 7.76
+    },
+    {
+      "texto": "que",
+      "inicio": 7.96,
+      "fin": 8.56
+    },
+    {
+      "texto": "siguen",
+      "inicio": 8.62,
+      "fin": 8.96
+    },
+    {
+      "texto": "una",
+      "inicio": 9.04,
+      "fin": 9.28
+    },
+    {
+      "texto": "regla.",
+      "inicio": 9.36,
+      "fin": 9.84
+    },
+    {
+      "texto": "Por",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 10.24,
+      "fin": 10.96
+    },
+    {
+      "texto": "dos,",
+      "inicio": 11.1,
+      "fin": 11.76
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 11.817,
+      "fin": 12.4
+    },
+    {
+      "texto": "seis,",
+      "inicio": 12.48,
+      "fin": 13.04
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 13.12,
+      "fin": 13.44
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 13.92,
+      "fin": 14.56
+    },
+    {
+      "texto": "es",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "la",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "regla?",
+      "inicio": 14.88,
+      "fin": 15.36
+    },
+    {
+      "texto": "Sumar",
+      "inicio": 15.48,
+      "fin": 16.0
+    },
+    {
+      "texto": "dos.",
+      "inicio": 16.1,
+      "fin": 16.48
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 16.92,
+      "fin": 17.6
+    },
+    {
+      "texto": "esta?",
+      "inicio": 17.648,
+      "fin": 17.92
+    },
+    {
+      "texto": "Uno,",
+      "inicio": 18.08,
+      "fin": 18.96
+    },
+    {
+      "texto": "dos,",
+      "inicio": 19.04,
+      "fin": 19.6
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 19.657,
+      "fin": 20.32
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 20.4,
+      "fin": 20.8
+    },
+    {
+      "texto": "¡Duplicar!",
+      "inicio": 21.12,
+      "fin": 22.16
+    },
+    {
+      "texto": "Como",
+      "inicio": 22.32,
+      "fin": 22.96
+    },
+    {
+      "texto": "en",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "el",
+      "inicio": 23.093,
+      "fin": 23.2
+    },
+    {
+      "texto": "video",
+      "inicio": 23.267,
+      "fin": 23.6
+    },
+    {
+      "texto": "del",
+      "inicio": 23.66,
+      "fin": 23.84
+    },
+    {
+      "texto": "grano",
+      "inicio": 23.893,
+      "fin": 24.16
+    },
+    {
+      "texto": "de",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "arroz.",
+      "inicio": 24.293,
+      "fin": 24.8
+    },
+    {
+      "texto": "Las",
+      "inicio": 25.06,
+      "fin": 25.84
+    },
+    {
+      "texto": "sucesiones",
+      "inicio": 25.893,
+      "fin": 26.48
+    },
+    {
+      "texto": "son",
+      "inicio": 26.52,
+      "fin": 26.64
+    },
+    {
+      "texto": "como",
+      "inicio": 26.688,
+      "fin": 26.88
+    },
+    {
+      "texto": "un",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "juego",
+      "inicio": 27.107,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "detectives.",
+      "inicio": 27.68,
+      "fin": 28.64
+    },
+    {
+      "texto": "Miras",
+      "inicio": 28.84,
+      "fin": 29.6
+    },
+    {
+      "texto": "los",
+      "inicio": 29.64,
+      "fin": 29.76
+    },
+    {
+      "texto": "números,",
+      "inicio": 29.83,
+      "fin": 30.88
+    },
+    {
+      "texto": "buscas",
+      "inicio": 30.94,
+      "fin": 31.28
+    },
+    {
+      "texto": "la",
+      "inicio": 31.333,
+      "fin": 31.44
+    },
+    {
+      "texto": "regla,",
+      "inicio": 31.52,
+      "fin": 32.16
+    },
+    {
+      "texto": "y",
+      "inicio": 32.44,
+      "fin": 32.72
+    },
+    {
+      "texto": "así",
+      "inicio": 32.78,
+      "fin": 32.96
+    },
+    {
+      "texto": "puedes",
+      "inicio": 33.029,
+      "fin": 33.44
+    },
+    {
+      "texto": "adivinar",
+      "inicio": 33.48,
+      "fin": 34.08
+    },
+    {
+      "texto": "los",
+      "inicio": 34.18,
+      "fin": 34.48
+    },
+    {
+      "texto": "que",
+      "inicio": 34.52,
+      "fin": 34.64
+    },
+    {
+      "texto": "siguen.",
+      "inicio": 34.72,
+      "fin": 35.84
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 36.02,
+      "fin": 36.56
+    },
+    {
+      "texto": "vamos",
+      "inicio": 36.64,
+      "fin": 37.04
+    },
+    {
+      "texto": "a",
+      "inicio": 37.08,
+      "fin": 37.12
+    },
+    {
+      "texto": "conocer",
+      "inicio": 37.19,
+      "fin": 37.68
+    },
+    {
+      "texto": "una",
+      "inicio": 37.78,
+      "fin": 38.08
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 38.16,
+      "fin": 38.72
+    },
+    {
+      "texto": "muy",
+      "inicio": 38.84,
+      "fin": 39.2
+    },
+    {
+      "texto": "especial,",
+      "inicio": 39.271,
+      "fin": 39.92
+    },
+    {
+      "texto": "con",
+      "inicio": 40.1,
+      "fin": 40.64
+    },
+    {
+      "texto": "una",
+      "inicio": 40.7,
+      "fin": 40.88
+    },
+    {
+      "texto": "regla",
+      "inicio": 40.98,
+      "fin": 41.44
+    },
+    {
+      "texto": "un",
+      "inicio": 41.52,
+      "fin": 41.68
+    },
+    {
+      "texto": "poco",
+      "inicio": 41.76,
+      "fin": 42.08
+    },
+    {
+      "texto": "diferente.",
+      "inicio": 42.144,
+      "fin": 43.36
+    },
+    {
+      "texto": "Prepárate,",
+      "inicio": 43.488,
+      "fin": 44.88
+    },
+    {
+      "texto": "porque",
+      "inicio": 44.937,
+      "fin": 45.28
+    },
+    {
+      "texto": "esta",
+      "inicio": 45.344,
+      "fin": 45.6
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 45.653,
+      "fin": 46.24
+    },
+    {
+      "texto": "aparece",
+      "inicio": 46.32,
+      "fin": 46.96
+    },
+    {
+      "texto": "en",
+      "inicio": 47.067,
+      "fin": 47.28
+    },
+    {
+      "texto": "flores,",
+      "inicio": 47.38,
+      "fin": 48.56
+    },
+    {
+      "texto": "en",
+      "inicio": 48.613,
+      "fin": 48.72
+    },
+    {
+      "texto": "frutas,",
+      "inicio": 48.827,
+      "fin": 50.08
+    },
+    {
+      "texto": "en",
+      "inicio": 50.133,
+      "fin": 50.24
+    },
+    {
+      "texto": "caracoles",
+      "inicio": 50.3,
+      "fin": 51.28
+    },
+    {
+      "texto": "¡y",
+      "inicio": 51.48,
+      "fin": 51.76
+    },
+    {
+      "texto": "hasta",
+      "inicio": 51.827,
+      "fin": 52.16
+    },
+    {
+      "texto": "en",
+      "inicio": 52.293,
+      "fin": 52.56
+    },
+    {
+      "texto": "piñas!",
+      "inicio": 52.667,
+      "fin": 53.6
+    }
+  ]
+}

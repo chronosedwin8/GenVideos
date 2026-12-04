@@ -1,0 +1,321 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Pon un grano en la primera casilla de un tablero de ajedrez, y el doble en cada casilla siguiente. Uno, dos, cuatro, ocho. En la casilla once ya hay más de mil. En la veintiuno, más de un millón. Y en la última, más de nueve trillones. ¡No alcanzaría el arroz de todo el mundo! Duplicar parece lento… hasta que no.",
+  "texto_tts": "Pon un grano en la primera casilla de un tablero de ajedrez, y el doble en cada casilla siguiente. Uno, dos, cuatro, ocho. En la casilla once ya hay más de mil. En la veintiuno, más de un millón. Y en la última, más de nueve trillones. ¡No alcanzaría el arroz de todo el mundo! {tempo}Duplicar parece lento… hasta que no.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 26.81,
+  "palabras": [
+    {
+      "texto": "Pon",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "un",
+      "inicio": 0.213,
+      "fin": 0.32
+    },
+    {
+      "texto": "grano",
+      "inicio": 0.373,
+      "fin": 0.72
+    },
+    {
+      "texto": "en",
+      "inicio": 0.8,
+      "fin": 0.96
+    },
+    {
+      "texto": "la",
+      "inicio": 1.013,
+      "fin": 1.12
+    },
+    {
+      "texto": "primera",
+      "inicio": 1.17,
+      "fin": 1.52
+    },
+    {
+      "texto": "casilla",
+      "inicio": 1.6,
+      "fin": 2.08
+    },
+    {
+      "texto": "de",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "un",
+      "inicio": 2.187,
+      "fin": 2.24
+    },
+    {
+      "texto": "tablero",
+      "inicio": 2.3,
+      "fin": 2.72
+    },
+    {
+      "texto": "de",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "ajedrez,",
+      "inicio": 2.853,
+      "fin": 3.52
+    },
+    {
+      "texto": "y",
+      "inicio": 3.96,
+      "fin": 4.4
+    },
+    {
+      "texto": "el",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "doble",
+      "inicio": 4.587,
+      "fin": 5.04
+    },
+    {
+      "texto": "en",
+      "inicio": 5.147,
+      "fin": 5.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.44,
+      "fin": 5.76
+    },
+    {
+      "texto": "casilla",
+      "inicio": 5.82,
+      "fin": 6.24
+    },
+    {
+      "texto": "siguiente.",
+      "inicio": 6.304,
+      "fin": 6.96
+    },
+    {
+      "texto": "Uno,",
+      "inicio": 7.22,
+      "fin": 8.32
+    },
+    {
+      "texto": "dos,",
+      "inicio": 8.46,
+      "fin": 9.12
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 9.177,
+      "fin": 9.92
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 10.04,
+      "fin": 10.48
+    },
+    {
+      "texto": "En",
+      "inicio": 10.773,
+      "fin": 11.36
+    },
+    {
+      "texto": "la",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "casilla",
+      "inicio": 11.5,
+      "fin": 11.92
+    },
+    {
+      "texto": "once",
+      "inicio": 12.0,
+      "fin": 12.32
+    },
+    {
+      "texto": "ya",
+      "inicio": 12.48,
+      "fin": 12.8
+    },
+    {
+      "texto": "hay",
+      "inicio": 12.82,
+      "fin": 12.88
+    },
+    {
+      "texto": "más",
+      "inicio": 12.94,
+      "fin": 13.12
+    },
+    {
+      "texto": "de",
+      "inicio": 13.147,
+      "fin": 13.2
+    },
+    {
+      "texto": "mil.",
+      "inicio": 13.3,
+      "fin": 13.68
+    },
+    {
+      "texto": "En",
+      "inicio": 13.893,
+      "fin": 14.32
+    },
+    {
+      "texto": "la",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "veintiuno,",
+      "inicio": 14.507,
+      "fin": 15.12
+    },
+    {
+      "texto": "más",
+      "inicio": 15.26,
+      "fin": 15.68
+    },
+    {
+      "texto": "de",
+      "inicio": 15.707,
+      "fin": 15.76
+    },
+    {
+      "texto": "un",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "millón.",
+      "inicio": 15.968,
+      "fin": 16.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.88,
+      "fin": 17.2
+    },
+    {
+      "texto": "en",
+      "inicio": 17.253,
+      "fin": 17.36
+    },
+    {
+      "texto": "la",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "última,",
+      "inicio": 17.52,
+      "fin": 18.4
+    },
+    {
+      "texto": "más",
+      "inicio": 18.46,
+      "fin": 18.64
+    },
+    {
+      "texto": "de",
+      "inicio": 18.693,
+      "fin": 18.8
+    },
+    {
+      "texto": "nueve",
+      "inicio": 18.9,
+      "fin": 19.36
+    },
+    {
+      "texto": "trillones.",
+      "inicio": 19.493,
+      "fin": 20.64
+    },
+    {
+      "texto": "¡No",
+      "inicio": 20.96,
+      "fin": 21.52
+    },
+    {
+      "texto": "alcanzaría",
+      "inicio": 21.56,
+      "fin": 22.08
+    },
+    {
+      "texto": "el",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "arroz",
+      "inicio": 22.213,
+      "fin": 22.48
+    },
+    {
+      "texto": "de",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "todo",
+      "inicio": 22.608,
+      "fin": 22.8
+    },
+    {
+      "texto": "el",
+      "inicio": 22.827,
+      "fin": 22.88
+    },
+    {
+      "texto": "mundo!",
+      "inicio": 22.96,
+      "fin": 23.44
+    },
+    {
+      "texto": "Duplicar",
+      "inicio": 23.69,
+      "fin": 24.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "parece",
+      "inicio": 24.399,
+      "fin": 24.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "lento…",
+      "inicio": 24.89,
+      "fin": 25.93,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hasta",
+      "inicio": 25.997,
+      "fin": 26.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "que",
+      "inicio": 26.37,
+      "fin": 26.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "no.",
+      "inicio": 26.57,
+      "fin": 26.81,
+      "voz": "tempo"
+    }
+  ]
+}

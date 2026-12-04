@@ -1,0 +1,535 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Qué pasa si conectas el LED al revés? A: brilla más fuerte. B: no se enciende. C: cambia de color. Mateo dice: ¡esta me la sé! ¿Y tú? Cinco segundos. ¡La respuesta es la B! El LED es una calle de un solo sentido, así que al revés no deja pasar la electricidad. Pero no se daña: le das la vuelta y listo. Pregunta extra: si tienes un clip y una goma de borrar, ¿con cuál cierras el circuito? ¡Con el clip, porque es de metal! Dibuja en tu libreta el plano de tu circuito, con sus símbolos, como un verdadero ingeniero.",
+  "texto_tts": "¡Llegó el reto! ¿Qué pasa si conectas el LED al revés? A: brilla más fuerte. B: no se enciende. C: cambia de color. Mateo dice: ¡esta me la sé! ¿Y tú? Cinco segundos. ¡La respuesta es la B! El LED es una calle de un solo sentido, así que al revés no deja pasar la electricidad. Pero no se daña: le das la vuelta y listo. Pregunta extra: si tienes un clip y una goma de borrar, ¿con cuál cierras el circuito? ¡Con el clip, porque es de metal! Dibuja en tu libreta el plano de tu circuito, con sus símbolos, como un verdadero ingeniero.",
+  "modelo": "eleven_v3",
+  "duracion": 45.68,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.64,
+      "fin": 1.2
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 1.52,
+      "fin": 1.92
+    },
+    {
+      "texto": "pasa",
+      "inicio": 2.0,
+      "fin": 2.32
+    },
+    {
+      "texto": "si",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "conectas",
+      "inicio": 2.549,
+      "fin": 3.12
+    },
+    {
+      "texto": "el",
+      "inicio": 3.227,
+      "fin": 3.44
+    },
+    {
+      "texto": "LED",
+      "inicio": 3.54,
+      "fin": 3.84
+    },
+    {
+      "texto": "al",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "texto": "revés?",
+      "inicio": 4.16,
+      "fin": 5.04
+    },
+    {
+      "texto": "A:",
+      "inicio": 5.32,
+      "fin": 5.76
+    },
+    {
+      "texto": "brilla",
+      "inicio": 5.893,
+      "fin": 6.32
+    },
+    {
+      "texto": "más",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "fuerte.",
+      "inicio": 6.533,
+      "fin": 7.48
+    },
+    {
+      "texto": "B:",
+      "inicio": 7.7,
+      "fin": 8.0
+    },
+    {
+      "texto": "no",
+      "inicio": 8.107,
+      "fin": 8.32
+    },
+    {
+      "texto": "se",
+      "inicio": 8.373,
+      "fin": 8.48
+    },
+    {
+      "texto": "enciende.",
+      "inicio": 8.54,
+      "fin": 9.2
+    },
+    {
+      "texto": "C:",
+      "inicio": 9.56,
+      "fin": 10.0
+    },
+    {
+      "texto": "cambia",
+      "inicio": 10.112,
+      "fin": 10.72
+    },
+    {
+      "texto": "de",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "color.",
+      "inicio": 10.88,
+      "fin": 11.36
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 11.568,
+      "fin": 12.48
+    },
+    {
+      "texto": "dice:",
+      "inicio": 12.544,
+      "fin": 12.88
+    },
+    {
+      "texto": "¡esta",
+      "inicio": 13.0,
+      "fin": 13.44
+    },
+    {
+      "texto": "me",
+      "inicio": 13.493,
+      "fin": 13.6
+    },
+    {
+      "texto": "la",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "sé!",
+      "inicio": 13.867,
+      "fin": 14.16
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 14.28,
+      "fin": 14.48
+    },
+    {
+      "texto": "tú?",
+      "inicio": 14.587,
+      "fin": 14.88
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 15.06,
+      "fin": 15.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 15.769,
+      "fin": 16.56
+    },
+    {
+      "texto": "¡La",
+      "inicio": 17.2,
+      "fin": 17.92
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 17.984,
+      "fin": 18.56
+    },
+    {
+      "texto": "es",
+      "inicio": 18.613,
+      "fin": 18.72
+    },
+    {
+      "texto": "la",
+      "inicio": 18.827,
+      "fin": 19.04
+    },
+    {
+      "texto": "B!",
+      "inicio": 19.24,
+      "fin": 19.6
+    },
+    {
+      "texto": "El",
+      "inicio": 19.787,
+      "fin": 20.16
+    },
+    {
+      "texto": "LED",
+      "inicio": 20.22,
+      "fin": 20.4
+    },
+    {
+      "texto": "es",
+      "inicio": 20.453,
+      "fin": 20.56
+    },
+    {
+      "texto": "una",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "calle",
+      "inicio": 20.773,
+      "fin": 21.04
+    },
+    {
+      "texto": "de",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "un",
+      "inicio": 21.28,
+      "fin": 21.44
+    },
+    {
+      "texto": "solo",
+      "inicio": 21.504,
+      "fin": 21.76
+    },
+    {
+      "texto": "sentido,",
+      "inicio": 21.83,
+      "fin": 22.48
+    },
+    {
+      "texto": "así",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "texto": "que",
+      "inicio": 22.82,
+      "fin": 22.88
+    },
+    {
+      "texto": "al",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "revés",
+      "inicio": 23.04,
+      "fin": 23.44
+    },
+    {
+      "texto": "no",
+      "inicio": 23.573,
+      "fin": 23.84
+    },
+    {
+      "texto": "deja",
+      "inicio": 23.904,
+      "fin": 24.16
+    },
+    {
+      "texto": "pasar",
+      "inicio": 24.227,
+      "fin": 24.56
+    },
+    {
+      "texto": "la",
+      "inicio": 24.587,
+      "fin": 24.64
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 24.693,
+      "fin": 25.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 25.792,
+      "fin": 26.24
+    },
+    {
+      "texto": "no",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "se",
+      "inicio": 26.4,
+      "fin": 26.56
+    },
+    {
+      "texto": "daña:",
+      "inicio": 26.613,
+      "fin": 27.36
+    },
+    {
+      "texto": "le",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "das",
+      "inicio": 27.5,
+      "fin": 27.68
+    },
+    {
+      "texto": "la",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 27.808,
+      "fin": 28.24
+    },
+    {
+      "texto": "y",
+      "inicio": 28.4,
+      "fin": 28.56
+    },
+    {
+      "texto": "listo.",
+      "inicio": 28.656,
+      "fin": 29.44
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 29.84,
+      "fin": 30.64
+    },
+    {
+      "texto": "extra:",
+      "inicio": 30.733,
+      "fin": 31.28
+    },
+    {
+      "texto": "si",
+      "inicio": 31.467,
+      "fin": 31.84
+    },
+    {
+      "texto": "tienes",
+      "inicio": 31.886,
+      "fin": 32.16
+    },
+    {
+      "texto": "un",
+      "inicio": 32.213,
+      "fin": 32.32
+    },
+    {
+      "texto": "clip",
+      "inicio": 32.416,
+      "fin": 32.8
+    },
+    {
+      "texto": "y",
+      "inicio": 32.92,
+      "fin": 33.04
+    },
+    {
+      "texto": "una",
+      "inicio": 33.1,
+      "fin": 33.28
+    },
+    {
+      "texto": "goma",
+      "inicio": 33.32,
+      "fin": 33.6
+    },
+    {
+      "texto": "de",
+      "inicio": 33.627,
+      "fin": 33.68
+    },
+    {
+      "texto": "borrar,",
+      "inicio": 33.72,
+      "fin": 34.24
+    },
+    {
+      "texto": "¿con",
+      "inicio": 34.44,
+      "fin": 34.72
+    },
+    {
+      "texto": "cuál",
+      "inicio": 34.8,
+      "fin": 35.04
+    },
+    {
+      "texto": "cierras",
+      "inicio": 35.12,
+      "fin": 35.52
+    },
+    {
+      "texto": "el",
+      "inicio": 35.547,
+      "fin": 35.6
+    },
+    {
+      "texto": "circuito?",
+      "inicio": 35.66,
+      "fin": 36.32
+    },
+    {
+      "texto": "¡Con",
+      "inicio": 36.76,
+      "fin": 37.36
+    },
+    {
+      "texto": "el",
+      "inicio": 37.413,
+      "fin": 37.52
+    },
+    {
+      "texto": "clip,",
+      "inicio": 37.616,
+      "fin": 38.28
+    },
+    {
+      "texto": "porque",
+      "inicio": 38.32,
+      "fin": 38.56
+    },
+    {
+      "texto": "es",
+      "inicio": 38.587,
+      "fin": 38.64
+    },
+    {
+      "texto": "de",
+      "inicio": 38.667,
+      "fin": 38.72
+    },
+    {
+      "texto": "metal!",
+      "inicio": 38.813,
+      "fin": 39.68
+    },
+    {
+      "texto": "Dibuja",
+      "inicio": 39.88,
+      "fin": 40.4
+    },
+    {
+      "texto": "en",
+      "inicio": 40.427,
+      "fin": 40.48
+    },
+    {
+      "texto": "tu",
+      "inicio": 40.507,
+      "fin": 40.56
+    },
+    {
+      "texto": "libreta",
+      "inicio": 40.62,
+      "fin": 41.04
+    },
+    {
+      "texto": "el",
+      "inicio": 41.093,
+      "fin": 41.2
+    },
+    {
+      "texto": "plano",
+      "inicio": 41.28,
+      "fin": 41.68
+    },
+    {
+      "texto": "de",
+      "inicio": 41.707,
+      "fin": 41.76
+    },
+    {
+      "texto": "tu",
+      "inicio": 41.813,
+      "fin": 41.92
+    },
+    {
+      "texto": "circuito,",
+      "inicio": 41.98,
+      "fin": 42.64
+    },
+    {
+      "texto": "con",
+      "inicio": 42.68,
+      "fin": 42.8
+    },
+    {
+      "texto": "sus",
+      "inicio": 42.84,
+      "fin": 42.96
+    },
+    {
+      "texto": "símbolos,",
+      "inicio": 43.04,
+      "fin": 43.84
+    },
+    {
+      "texto": "como",
+      "inicio": 43.888,
+      "fin": 44.08
+    },
+    {
+      "texto": "un",
+      "inicio": 44.133,
+      "fin": 44.24
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 44.304,
+      "fin": 44.88
+    },
+    {
+      "texto": "ingeniero.",
+      "inicio": 44.933,
+      "fin": 45.68
+    }
+  ]
+}

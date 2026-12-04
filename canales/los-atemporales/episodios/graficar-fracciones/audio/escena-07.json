@@ -1,0 +1,405 @@
+{
+  "num": "07",
+  "titulo": "Bloques con más de un entero",
+  "texto": "Ahora, un reto para Tempo: graficar cinco cuartos. Tempo divide la barra en cuatro… y se da cuenta de que solo hay cuatro bloques. ¡No alcanzan! Cuando el numerador es más grande que el denominador, necesitamos más de un entero. Así que Tempo dibuja otra barra igualita, también dividida en cuatro. Pinta los cuatro bloques de la primera y uno de la segunda. Uno, dos, tres, cuatro… y cinco. Eso son cinco cuartos: un entero y un cuarto más.",
+  "texto_tts": "Ahora, un reto para Tempo: graficar cinco cuartos. Tempo divide la barra en cuatro… y se da cuenta de que solo hay cuatro bloques. ¡No alcanzan! Cuando el numerador es más grande que el denominador, necesitamos más de un entero. Así que Tempo dibuja otra barra igualita, también dividida en cuatro. Pinta los cuatro bloques de la primera y uno de la segunda. Uno, dos, tres, cuatro… y cinco. Eso son cinco cuartos: un entero y un cuarto más.",
+  "modelo": "eleven_v3",
+  "duracion": 31.68,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "un",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "reto",
+      "inicio": 0.453,
+      "fin": 0.72
+    },
+    {
+      "texto": "para",
+      "inicio": 0.752,
+      "fin": 0.88
+    },
+    {
+      "texto": "Tempo:",
+      "inicio": 0.947,
+      "fin": 1.36
+    },
+    {
+      "texto": "graficar",
+      "inicio": 1.408,
+      "fin": 1.84
+    },
+    {
+      "texto": "cinco",
+      "inicio": 1.907,
+      "fin": 2.24
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 2.293,
+      "fin": 3.04
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 3.133,
+      "fin": 3.6
+    },
+    {
+      "texto": "divide",
+      "inicio": 3.646,
+      "fin": 3.92
+    },
+    {
+      "texto": "la",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "barra",
+      "inicio": 4.04,
+      "fin": 4.24
+    },
+    {
+      "texto": "en",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "cuatro…",
+      "inicio": 4.377,
+      "fin": 4.88
+    },
+    {
+      "texto": "y",
+      "inicio": 5.12,
+      "fin": 5.36
+    },
+    {
+      "texto": "se",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "da",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 5.657,
+      "fin": 6.0
+    },
+    {
+      "texto": "de",
+      "inicio": 6.053,
+      "fin": 6.16
+    },
+    {
+      "texto": "que",
+      "inicio": 6.18,
+      "fin": 6.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 6.288,
+      "fin": 6.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 6.674,
+      "fin": 6.88
+    },
+    {
+      "texto": "bloques.",
+      "inicio": 6.94,
+      "fin": 7.44
+    },
+    {
+      "texto": "¡No",
+      "inicio": 7.52,
+      "fin": 7.68
+    },
+    {
+      "texto": "alcanzan!",
+      "inicio": 7.76,
+      "fin": 8.64
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 8.766,
+      "fin": 9.52
+    },
+    {
+      "texto": "el",
+      "inicio": 9.547,
+      "fin": 9.6
+    },
+    {
+      "texto": "numerador",
+      "inicio": 9.653,
+      "fin": 10.16
+    },
+    {
+      "texto": "es",
+      "inicio": 10.267,
+      "fin": 10.48
+    },
+    {
+      "texto": "más",
+      "inicio": 10.54,
+      "fin": 10.72
+    },
+    {
+      "texto": "grande",
+      "inicio": 10.766,
+      "fin": 11.04
+    },
+    {
+      "texto": "que",
+      "inicio": 11.08,
+      "fin": 11.2
+    },
+    {
+      "texto": "el",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "denominador,",
+      "inicio": 11.33,
+      "fin": 12.24
+    },
+    {
+      "texto": "necesitamos",
+      "inicio": 12.293,
+      "fin": 13.12
+    },
+    {
+      "texto": "más",
+      "inicio": 13.18,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "un",
+      "inicio": 13.493,
+      "fin": 13.6
+    },
+    {
+      "texto": "entero.",
+      "inicio": 13.66,
+      "fin": 14.24
+    },
+    {
+      "texto": "Así",
+      "inicio": 14.453,
+      "fin": 14.96
+    },
+    {
+      "texto": "que",
+      "inicio": 14.98,
+      "fin": 15.04
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 15.093,
+      "fin": 15.36
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 15.42,
+      "fin": 15.84
+    },
+    {
+      "texto": "otra",
+      "inicio": 15.92,
+      "fin": 16.24
+    },
+    {
+      "texto": "barra",
+      "inicio": 16.28,
+      "fin": 16.48
+    },
+    {
+      "texto": "igualita,",
+      "inicio": 16.533,
+      "fin": 17.36
+    },
+    {
+      "texto": "también",
+      "inicio": 17.42,
+      "fin": 17.84
+    },
+    {
+      "texto": "dividida",
+      "inicio": 17.88,
+      "fin": 18.24
+    },
+    {
+      "texto": "en",
+      "inicio": 18.267,
+      "fin": 18.32
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 18.377,
+      "fin": 18.8
+    },
+    {
+      "texto": "Pinta",
+      "inicio": 19.16,
+      "fin": 19.76
+    },
+    {
+      "texto": "los",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 19.966,
+      "fin": 20.24
+    },
+    {
+      "texto": "bloques",
+      "inicio": 20.28,
+      "fin": 20.56
+    },
+    {
+      "texto": "de",
+      "inicio": 20.587,
+      "fin": 20.64
+    },
+    {
+      "texto": "la",
+      "inicio": 20.667,
+      "fin": 20.72
+    },
+    {
+      "texto": "primera",
+      "inicio": 20.77,
+      "fin": 21.12
+    },
+    {
+      "texto": "y",
+      "inicio": 21.32,
+      "fin": 21.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 21.58,
+      "fin": 21.76
+    },
+    {
+      "texto": "de",
+      "inicio": 21.787,
+      "fin": 21.84
+    },
+    {
+      "texto": "la",
+      "inicio": 21.867,
+      "fin": 21.92
+    },
+    {
+      "texto": "segunda.",
+      "inicio": 21.99,
+      "fin": 22.64
+    },
+    {
+      "texto": "Uno,",
+      "inicio": 22.86,
+      "fin": 24.0
+    },
+    {
+      "texto": "dos,",
+      "inicio": 24.12,
+      "fin": 24.8
+    },
+    {
+      "texto": "tres,",
+      "inicio": 24.88,
+      "fin": 25.6
+    },
+    {
+      "texto": "cuatro…",
+      "inicio": 25.669,
+      "fin": 26.64
+    },
+    {
+      "texto": "y",
+      "inicio": 26.8,
+      "fin": 26.96
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 27.013,
+      "fin": 27.52
+    },
+    {
+      "texto": "Eso",
+      "inicio": 27.8,
+      "fin": 28.16
+    },
+    {
+      "texto": "son",
+      "inicio": 28.22,
+      "fin": 28.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.453,
+      "fin": 28.72
+    },
+    {
+      "texto": "cuartos:",
+      "inicio": 28.8,
+      "fin": 29.6
+    },
+    {
+      "texto": "un",
+      "inicio": 29.627,
+      "fin": 29.68
+    },
+    {
+      "texto": "entero",
+      "inicio": 29.76,
+      "fin": 30.24
+    },
+    {
+      "texto": "y",
+      "inicio": 30.4,
+      "fin": 30.56
+    },
+    {
+      "texto": "un",
+      "inicio": 30.587,
+      "fin": 30.64
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 30.72,
+      "fin": 31.12
+    },
+    {
+      "texto": "más.",
+      "inicio": 31.2,
+      "fin": 31.68
+    }
+  ]
+}

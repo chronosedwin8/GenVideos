@@ -1,0 +1,613 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: el loop en forma de lágrima",
+  "texto": "¡Portal del tiempo, activado! Destino: Nueva York, año mil ochocientos noventa y cinco. Aquí está una de las primeras montañas rusas con loop, llamada Flip Flap Railway. Su loop era un círculo perfecto. ¿Y sabes qué pasaba? Que el carrito tenía que entrar tan rápido que, en la parte de abajo, los pasajeros sentían un apretón muy fuerte, y algunos se lastimaban el cuello. Muchos años después, un ingeniero alemán llamado Werner Stengel ayudó a diseñar loops con otra forma: más cerrados arriba y más abiertos abajo, como una gota de agua al revés. Así, el viaje es más suave. Sofi, por eso los loops modernos no son círculos. ¡Fíjate la próxima vez que vayas a un parque!",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Nueva York, año mil ochocientos noventa y cinco.{/tempo} Aquí está una de las primeras montañas rusas con loop, llamada Flip Flap Railway. Su loop era un círculo perfecto. ¿Y sabes qué pasaba? Que el carrito tenía que entrar tan rápido que, en la parte de abajo, los pasajeros sentían un apretón muy fuerte, y algunos se lastimaban el cuello. Muchos años después, un ingeniero alemán llamado Werner Stengel ayudó a diseñar loops con otra forma: más cerrados arriba y más abiertos abajo, como una gota de agua al revés. Así, el viaje es más suave. Sofi, por eso los loops modernos no son círculos. ¡Fíjate la próxima vez que vayas a un parque!",
+  "modelo": "eleven_v3",
+  "duracion": 49.867,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.44,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.64,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.427,
+      "fin": 2.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.336,
+      "fin": 3.361,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Nueva",
+      "inicio": 3.56,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "York,",
+      "inicio": 4.0,
+      "fin": 4.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 4.82,
+      "fin": 5.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.22,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 5.58,
+      "fin": 6.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "noventa",
+      "inicio": 6.373,
+      "fin": 6.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 6.84,
+      "fin": 6.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 6.933,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.547,
+      "fin": 7.907
+    },
+    {
+      "texto": "está",
+      "inicio": 7.931,
+      "fin": 8.027
+    },
+    {
+      "texto": "una",
+      "inicio": 8.087,
+      "fin": 8.267
+    },
+    {
+      "texto": "de",
+      "inicio": 8.294,
+      "fin": 8.347
+    },
+    {
+      "texto": "las",
+      "inicio": 8.387,
+      "fin": 8.507
+    },
+    {
+      "texto": "primeras",
+      "inicio": 8.553,
+      "fin": 8.907
+    },
+    {
+      "texto": "montañas",
+      "inicio": 8.971,
+      "fin": 9.467
+    },
+    {
+      "texto": "rusas",
+      "inicio": 9.527,
+      "fin": 9.867
+    },
+    {
+      "texto": "con",
+      "inicio": 9.907,
+      "fin": 10.027
+    },
+    {
+      "texto": "loop,",
+      "inicio": 10.107,
+      "fin": 10.747
+    },
+    {
+      "texto": "llamada",
+      "inicio": 10.779,
+      "fin": 11.147
+    },
+    {
+      "texto": "Flip",
+      "inicio": 11.227,
+      "fin": 11.547
+    },
+    {
+      "texto": "Flap",
+      "inicio": 11.627,
+      "fin": 11.947
+    },
+    {
+      "texto": "Railway.",
+      "inicio": 12.017,
+      "fin": 12.587
+    },
+    {
+      "texto": "Su",
+      "inicio": 12.827,
+      "fin": 13.307
+    },
+    {
+      "texto": "loop",
+      "inicio": 13.371,
+      "fin": 13.627
+    },
+    {
+      "texto": "era",
+      "inicio": 13.687,
+      "fin": 13.867
+    },
+    {
+      "texto": "un",
+      "inicio": 13.894,
+      "fin": 13.947
+    },
+    {
+      "texto": "círculo",
+      "inicio": 14.0,
+      "fin": 14.427
+    },
+    {
+      "texto": "perfecto.",
+      "inicio": 14.507,
+      "fin": 15.307
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 15.547,
+      "fin": 15.907
+    },
+    {
+      "texto": "sabes",
+      "inicio": 15.937,
+      "fin": 16.107
+    },
+    {
+      "texto": "qué",
+      "inicio": 16.147,
+      "fin": 16.267
+    },
+    {
+      "texto": "pasaba?",
+      "inicio": 16.327,
+      "fin": 16.827
+    },
+    {
+      "texto": "Que",
+      "inicio": 16.967,
+      "fin": 17.387
+    },
+    {
+      "texto": "el",
+      "inicio": 17.414,
+      "fin": 17.467
+    },
+    {
+      "texto": "carrito",
+      "inicio": 17.507,
+      "fin": 17.947
+    },
+    {
+      "texto": "tenía",
+      "inicio": 17.987,
+      "fin": 18.187
+    },
+    {
+      "texto": "que",
+      "inicio": 18.227,
+      "fin": 18.347
+    },
+    {
+      "texto": "entrar",
+      "inicio": 18.404,
+      "fin": 18.747
+    },
+    {
+      "texto": "tan",
+      "inicio": 18.847,
+      "fin": 19.147
+    },
+    {
+      "texto": "rápido",
+      "inicio": 19.227,
+      "fin": 19.707
+    },
+    {
+      "texto": "que,",
+      "inicio": 19.807,
+      "fin": 20.147
+    },
+    {
+      "texto": "en",
+      "inicio": 20.16,
+      "fin": 20.187
+    },
+    {
+      "texto": "la",
+      "inicio": 20.24,
+      "fin": 20.347
+    },
+    {
+      "texto": "parte",
+      "inicio": 20.4,
+      "fin": 20.667
+    },
+    {
+      "texto": "de",
+      "inicio": 20.694,
+      "fin": 20.747
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 20.8,
+      "fin": 21.707
+    },
+    {
+      "texto": "los",
+      "inicio": 21.747,
+      "fin": 21.867
+    },
+    {
+      "texto": "pasajeros",
+      "inicio": 21.927,
+      "fin": 22.427
+    },
+    {
+      "texto": "sentían",
+      "inicio": 22.491,
+      "fin": 22.907
+    },
+    {
+      "texto": "un",
+      "inicio": 22.934,
+      "fin": 22.987
+    },
+    {
+      "texto": "apretón",
+      "inicio": 23.04,
+      "fin": 23.547
+    },
+    {
+      "texto": "muy",
+      "inicio": 23.607,
+      "fin": 23.787
+    },
+    {
+      "texto": "fuerte,",
+      "inicio": 23.867,
+      "fin": 24.827
+    },
+    {
+      "texto": "y",
+      "inicio": 24.867,
+      "fin": 24.907
+    },
+    {
+      "texto": "algunos",
+      "inicio": 24.967,
+      "fin": 25.387
+    },
+    {
+      "texto": "se",
+      "inicio": 25.414,
+      "fin": 25.467
+    },
+    {
+      "texto": "lastimaban",
+      "inicio": 25.515,
+      "fin": 26.027
+    },
+    {
+      "texto": "el",
+      "inicio": 26.054,
+      "fin": 26.107
+    },
+    {
+      "texto": "cuello.",
+      "inicio": 26.187,
+      "fin": 26.667
+    },
+    {
+      "texto": "Muchos",
+      "inicio": 26.875,
+      "fin": 27.867
+    },
+    {
+      "texto": "años",
+      "inicio": 27.915,
+      "fin": 28.107
+    },
+    {
+      "texto": "después,",
+      "inicio": 28.177,
+      "fin": 28.987
+    },
+    {
+      "texto": "un",
+      "inicio": 29.014,
+      "fin": 29.067
+    },
+    {
+      "texto": "ingeniero",
+      "inicio": 29.134,
+      "fin": 29.627
+    },
+    {
+      "texto": "alemán",
+      "inicio": 29.667,
+      "fin": 30.027
+    },
+    {
+      "texto": "llamado",
+      "inicio": 30.075,
+      "fin": 30.507
+    },
+    {
+      "texto": "Werner",
+      "inicio": 30.576,
+      "fin": 30.987
+    },
+    {
+      "texto": "Stengel",
+      "inicio": 31.094,
+      "fin": 31.707
+    },
+    {
+      "texto": "ayudó",
+      "inicio": 31.883,
+      "fin": 32.667
+    },
+    {
+      "texto": "a",
+      "inicio": 32.707,
+      "fin": 32.747
+    },
+    {
+      "texto": "diseñar",
+      "inicio": 32.814,
+      "fin": 33.307
+    },
+    {
+      "texto": "loops",
+      "inicio": 33.374,
+      "fin": 33.707
+    },
+    {
+      "texto": "con",
+      "inicio": 33.787,
+      "fin": 34.027
+    },
+    {
+      "texto": "otra",
+      "inicio": 34.091,
+      "fin": 34.347
+    },
+    {
+      "texto": "forma:",
+      "inicio": 34.414,
+      "fin": 35.387
+    },
+    {
+      "texto": "más",
+      "inicio": 35.467,
+      "fin": 35.707
+    },
+    {
+      "texto": "cerrados",
+      "inicio": 35.755,
+      "fin": 36.267
+    },
+    {
+      "texto": "arriba",
+      "inicio": 36.32,
+      "fin": 36.827
+    },
+    {
+      "texto": "y",
+      "inicio": 36.947,
+      "fin": 37.067
+    },
+    {
+      "texto": "más",
+      "inicio": 37.147,
+      "fin": 37.387
+    },
+    {
+      "texto": "abiertos",
+      "inicio": 37.44,
+      "fin": 37.947
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 38.0,
+      "fin": 38.987
+    },
+    {
+      "texto": "como",
+      "inicio": 39.035,
+      "fin": 39.227
+    },
+    {
+      "texto": "una",
+      "inicio": 39.267,
+      "fin": 39.387
+    },
+    {
+      "texto": "gota",
+      "inicio": 39.447,
+      "fin": 39.707
+    },
+    {
+      "texto": "de",
+      "inicio": 39.734,
+      "fin": 39.787
+    },
+    {
+      "texto": "agua",
+      "inicio": 39.851,
+      "fin": 40.107
+    },
+    {
+      "texto": "al",
+      "inicio": 40.134,
+      "fin": 40.187
+    },
+    {
+      "texto": "revés.",
+      "inicio": 40.247,
+      "fin": 40.827
+    },
+    {
+      "texto": "Así,",
+      "inicio": 41.04,
+      "fin": 41.627
+    },
+    {
+      "texto": "el",
+      "inicio": 41.654,
+      "fin": 41.707
+    },
+    {
+      "texto": "viaje",
+      "inicio": 41.767,
+      "fin": 42.027
+    },
+    {
+      "texto": "es",
+      "inicio": 42.08,
+      "fin": 42.187
+    },
+    {
+      "texto": "más",
+      "inicio": 42.227,
+      "fin": 42.347
+    },
+    {
+      "texto": "suave.",
+      "inicio": 42.4,
+      "fin": 42.827
+    },
+    {
+      "texto": "Sofi,",
+      "inicio": 43.027,
+      "fin": 44.187
+    },
+    {
+      "texto": "por",
+      "inicio": 44.207,
+      "fin": 44.267
+    },
+    {
+      "texto": "eso",
+      "inicio": 44.327,
+      "fin": 44.507
+    },
+    {
+      "texto": "los",
+      "inicio": 44.547,
+      "fin": 44.667
+    },
+    {
+      "texto": "loops",
+      "inicio": 44.734,
+      "fin": 45.067
+    },
+    {
+      "texto": "modernos",
+      "inicio": 45.136,
+      "fin": 45.627
+    },
+    {
+      "texto": "no",
+      "inicio": 45.707,
+      "fin": 45.867
+    },
+    {
+      "texto": "son",
+      "inicio": 45.927,
+      "fin": 46.107
+    },
+    {
+      "texto": "círculos.",
+      "inicio": 46.16,
+      "fin": 46.827
+    },
+    {
+      "texto": "¡Fíjate",
+      "inicio": 47.107,
+      "fin": 47.787
+    },
+    {
+      "texto": "la",
+      "inicio": 47.84,
+      "fin": 47.947
+    },
+    {
+      "texto": "próxima",
+      "inicio": 48.007,
+      "fin": 48.427
+    },
+    {
+      "texto": "vez",
+      "inicio": 48.467,
+      "fin": 48.587
+    },
+    {
+      "texto": "que",
+      "inicio": 48.627,
+      "fin": 48.747
+    },
+    {
+      "texto": "vayas",
+      "inicio": 48.787,
+      "fin": 49.147
+    },
+    {
+      "texto": "a",
+      "inicio": 49.187,
+      "fin": 49.227
+    },
+    {
+      "texto": "un",
+      "inicio": 49.28,
+      "fin": 49.387
+    },
+    {
+      "texto": "parque!",
+      "inicio": 49.447,
+      "fin": 49.867
+    }
+  ]
+}

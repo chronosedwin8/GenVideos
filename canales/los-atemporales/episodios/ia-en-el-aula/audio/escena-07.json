@@ -1,0 +1,470 @@
+{
+  "num": "07",
+  "titulo": "Forma 4: inclusión",
+  "texto": "Forma número cuatro: apoyar la inclusión. El sesenta por ciento de los docentes colombianos que usan IA la usa para apoyar a estudiantes con necesidades educativas especiales. Por ejemplo, conviertes una guía larga en una versión de lectura fácil, con frases cortas y pasos numerados. O pides una lista de pictogramas para una rutina. O preparas preguntas con apoyo visual. Ojo con algo importante: no escribas el diagnóstico ni el nombre del estudiante. Describe la necesidad, no a la persona. Por ejemplo: un estudiante que necesita instrucciones cortas y paso a paso.",
+  "texto_tts": "Forma número cuatro: apoyar la inclusión. El sesenta por ciento de los docentes colombianos que usan IA la usa para apoyar a estudiantes con necesidades educativas especiales. Por ejemplo, conviertes una guía larga en una versión de lectura fácil, con frases cortas y pasos numerados. O pides una lista de pictogramas para una rutina. O preparas preguntas con apoyo visual. Ojo con algo importante: no escribas el diagnóstico ni el nombre del estudiante. Describe la necesidad, no a la persona. Por ejemplo: un estudiante que necesita instrucciones cortas y paso a paso.",
+  "modelo": "eleven_v3",
+  "duracion": 42.72,
+  "palabras": [
+    {
+      "texto": "Forma",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "número",
+      "inicio": 0.354,
+      "fin": 0.56
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 0.629,
+      "fin": 1.2
+    },
+    {
+      "texto": "apoyar",
+      "inicio": 1.28,
+      "fin": 1.68
+    },
+    {
+      "texto": "la",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "inclusión.",
+      "inicio": 1.817,
+      "fin": 2.48
+    },
+    {
+      "texto": "El",
+      "inicio": 2.827,
+      "fin": 3.52
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 3.58,
+      "fin": 4.0
+    },
+    {
+      "texto": "por",
+      "inicio": 4.06,
+      "fin": 4.24
+    },
+    {
+      "texto": "ciento",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "de",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "los",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "docentes",
+      "inicio": 4.76,
+      "fin": 5.2
+    },
+    {
+      "texto": "colombianos",
+      "inicio": 5.246,
+      "fin": 5.92
+    },
+    {
+      "texto": "que",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "usan",
+      "inicio": 6.133,
+      "fin": 6.4
+    },
+    {
+      "texto": "IA",
+      "inicio": 6.587,
+      "fin": 6.96
+    },
+    {
+      "texto": "la",
+      "inicio": 7.147,
+      "fin": 7.52
+    },
+    {
+      "texto": "usa",
+      "inicio": 7.62,
+      "fin": 7.92
+    },
+    {
+      "texto": "para",
+      "inicio": 7.968,
+      "fin": 8.16
+    },
+    {
+      "texto": "apoyar",
+      "inicio": 8.187,
+      "fin": 8.56
+    },
+    {
+      "texto": "a",
+      "inicio": 8.74,
+      "fin": 8.92
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 8.95,
+      "fin": 9.28
+    },
+    {
+      "texto": "con",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "necesidades",
+      "inicio": 9.507,
+      "fin": 10.24
+    },
+    {
+      "texto": "educativas",
+      "inicio": 10.32,
+      "fin": 11.12
+    },
+    {
+      "texto": "especiales.",
+      "inicio": 11.187,
+      "fin": 12.08
+    },
+    {
+      "texto": "Por",
+      "inicio": 12.26,
+      "fin": 12.8
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 12.86,
+      "fin": 13.84
+    },
+    {
+      "texto": "conviertes",
+      "inicio": 13.888,
+      "fin": 14.48
+    },
+    {
+      "texto": "una",
+      "inicio": 14.52,
+      "fin": 14.64
+    },
+    {
+      "texto": "guía",
+      "inicio": 14.693,
+      "fin": 14.88
+    },
+    {
+      "texto": "larga",
+      "inicio": 14.944,
+      "fin": 15.36
+    },
+    {
+      "texto": "en",
+      "inicio": 15.44,
+      "fin": 15.6
+    },
+    {
+      "texto": "una",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "versión",
+      "inicio": 15.81,
+      "fin": 16.16
+    },
+    {
+      "texto": "de",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "lectura",
+      "inicio": 16.304,
+      "fin": 16.72
+    },
+    {
+      "texto": "fácil,",
+      "inicio": 16.787,
+      "fin": 17.68
+    },
+    {
+      "texto": "con",
+      "inicio": 17.72,
+      "fin": 17.84
+    },
+    {
+      "texto": "frases",
+      "inicio": 17.893,
+      "fin": 18.32
+    },
+    {
+      "texto": "cortas",
+      "inicio": 18.384,
+      "fin": 18.8
+    },
+    {
+      "texto": "y",
+      "inicio": 18.88,
+      "fin": 18.96
+    },
+    {
+      "texto": "pasos",
+      "inicio": 19.02,
+      "fin": 19.28
+    },
+    {
+      "texto": "numerados.",
+      "inicio": 19.333,
+      "fin": 20.08
+    },
+    {
+      "texto": "O",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "pides",
+      "inicio": 20.8,
+      "fin": 21.12
+    },
+    {
+      "texto": "una",
+      "inicio": 21.16,
+      "fin": 21.28
+    },
+    {
+      "texto": "lista",
+      "inicio": 21.347,
+      "fin": 21.68
+    },
+    {
+      "texto": "de",
+      "inicio": 21.707,
+      "fin": 21.76
+    },
+    {
+      "texto": "pictogramas",
+      "inicio": 21.808,
+      "fin": 22.48
+    },
+    {
+      "texto": "para",
+      "inicio": 22.528,
+      "fin": 22.72
+    },
+    {
+      "texto": "una",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "rutina.",
+      "inicio": 22.94,
+      "fin": 23.44
+    },
+    {
+      "texto": "O",
+      "inicio": 23.8,
+      "fin": 24.16
+    },
+    {
+      "texto": "preparas",
+      "inicio": 24.217,
+      "fin": 24.64
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 24.704,
+      "fin": 25.28
+    },
+    {
+      "texto": "con",
+      "inicio": 25.32,
+      "fin": 25.44
+    },
+    {
+      "texto": "apoyo",
+      "inicio": 25.52,
+      "fin": 25.84
+    },
+    {
+      "texto": "visual.",
+      "inicio": 25.92,
+      "fin": 26.48
+    },
+    {
+      "texto": "Ojo",
+      "inicio": 27.08,
+      "fin": 27.84
+    },
+    {
+      "texto": "con",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "algo",
+      "inicio": 28.048,
+      "fin": 28.24
+    },
+    {
+      "texto": "importante:",
+      "inicio": 28.313,
+      "fin": 29.12
+    },
+    {
+      "texto": "no",
+      "inicio": 29.333,
+      "fin": 29.76
+    },
+    {
+      "texto": "escribas",
+      "inicio": 29.827,
+      "fin": 30.4
+    },
+    {
+      "texto": "el",
+      "inicio": 30.427,
+      "fin": 30.48
+    },
+    {
+      "texto": "diagnóstico",
+      "inicio": 30.547,
+      "fin": 31.36
+    },
+    {
+      "texto": "ni",
+      "inicio": 31.413,
+      "fin": 31.52
+    },
+    {
+      "texto": "el",
+      "inicio": 31.573,
+      "fin": 31.68
+    },
+    {
+      "texto": "nombre",
+      "inicio": 31.749,
+      "fin": 32.16
+    },
+    {
+      "texto": "del",
+      "inicio": 32.2,
+      "fin": 32.32
+    },
+    {
+      "texto": "estudiante.",
+      "inicio": 32.36,
+      "fin": 33.2
+    },
+    {
+      "texto": "Describe",
+      "inicio": 33.324,
+      "fin": 34.32
+    },
+    {
+      "texto": "la",
+      "inicio": 34.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "necesidad,",
+      "inicio": 34.64,
+      "fin": 35.84
+    },
+    {
+      "texto": "no",
+      "inicio": 35.973,
+      "fin": 36.24
+    },
+    {
+      "texto": "a",
+      "inicio": 36.32,
+      "fin": 36.4
+    },
+    {
+      "texto": "la",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "persona.",
+      "inicio": 36.63,
+      "fin": 37.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 37.62,
+      "fin": 37.92
+    },
+    {
+      "texto": "ejemplo:",
+      "inicio": 37.99,
+      "fin": 38.64
+    },
+    {
+      "texto": "un",
+      "inicio": 38.773,
+      "fin": 39.04
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 39.1,
+      "fin": 39.76
+    },
+    {
+      "texto": "que",
+      "inicio": 39.78,
+      "fin": 39.84
+    },
+    {
+      "texto": "necesita",
+      "inicio": 39.902,
+      "fin": 40.4
+    },
+    {
+      "texto": "instrucciones",
+      "inicio": 40.44,
+      "fin": 41.04
+    },
+    {
+      "texto": "cortas",
+      "inicio": 41.136,
+      "fin": 41.68
+    },
+    {
+      "texto": "y",
+      "inicio": 41.8,
+      "fin": 41.92
+    },
+    {
+      "texto": "paso",
+      "inicio": 41.984,
+      "fin": 42.24
+    },
+    {
+      "texto": "a",
+      "inicio": 42.28,
+      "fin": 42.32
+    },
+    {
+      "texto": "paso.",
+      "inicio": 42.4,
+      "fin": 42.72
+    }
+  ]
+}

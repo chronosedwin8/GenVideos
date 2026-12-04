@@ -1,0 +1,672 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el gigante de la Amazonía",
+  "texto": "Archivo de la selva: el árbol más alto de Latinoamérica mide ochenta y ocho metros y medio. Es un angelim vermelho, y está en la Amazonía brasileña. ¿Cómo lo encontraron en medio de millones de árboles? Con un avión que lanzaba pulsos de láser hacia la selva. El aparato, llamado lidar, mide cuánto tarda la luz en ir y volver, y con eso calcula la altura de cada copa. Lo detectaron así en dos mil diecinueve, y años después un equipo caminó por la selva y confirmó su altura en el terreno. En dos mil veinticinco, la revista científica brasileña Pesquisa FAPESP contó cómo se estudian estos gigantes. En Colombia también tenemos una campeona: la palma de cera del Quindío, nuestro árbol nacional, que puede pasar de cincuenta metros.",
+  "texto_tts": "{tempo}Archivo de la selva: el árbol más alto de Latinoamérica mide ochenta y ocho metros y medio.{/tempo} Es un angelim vermelho, y está en la Amazonía brasileña. ¿Cómo lo encontraron en medio de millones de árboles? Con un avión que lanzaba pulsos de láser hacia la selva. El aparato, llamado lidar, mide cuánto tarda la luz en ir y volver, y con eso calcula la altura de cada copa. Lo detectaron así en dos mil diecinueve, y años después un equipo caminó por la selva y confirmó su altura en el terreno. En dos mil veinticinco, la revista científica brasileña Pesquisa FAPESP contó cómo se estudian estos gigantes. En Colombia también tenemos una campeona: la palma de cera del Quindío, nuestro árbol nacional, que puede pasar de cincuenta metros.",
+  "modelo": "eleven_v3",
+  "duracion": 57.467,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.533,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "la",
+      "inicio": 0.667,
+      "fin": 0.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "selva:",
+      "inicio": 0.8,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 1.733,
+      "fin": 2.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "árbol",
+      "inicio": 2.04,
+      "fin": 2.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 2.4,
+      "fin": 2.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "alto",
+      "inicio": 2.72,
+      "fin": 3.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 3.067,
+      "fin": 3.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Latinoamérica",
+      "inicio": 3.166,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mide",
+      "inicio": 4.24,
+      "fin": 4.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 4.94,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 5.8,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ocho",
+      "inicio": 5.92,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "metros",
+      "inicio": 6.24,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 6.76,
+      "fin": 6.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "medio.",
+      "inicio": 6.867,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Es",
+      "inicio": 7.547,
+      "fin": 7.787
+    },
+    {
+      "texto": "un",
+      "inicio": 7.84,
+      "fin": 7.947
+    },
+    {
+      "texto": "angelim",
+      "inicio": 8.04,
+      "fin": 8.667
+    },
+    {
+      "texto": "vermelho,",
+      "inicio": 8.727,
+      "fin": 9.627
+    },
+    {
+      "texto": "y",
+      "inicio": 9.787,
+      "fin": 9.947
+    },
+    {
+      "texto": "está",
+      "inicio": 10.027,
+      "fin": 10.347
+    },
+    {
+      "texto": "en",
+      "inicio": 10.427,
+      "fin": 10.587
+    },
+    {
+      "texto": "la",
+      "inicio": 10.64,
+      "fin": 10.747
+    },
+    {
+      "texto": "Amazonía",
+      "inicio": 10.804,
+      "fin": 11.227
+    },
+    {
+      "texto": "brasileña.",
+      "inicio": 11.297,
+      "fin": 12.107
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 12.467,
+      "fin": 12.987
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.04,
+      "fin": 13.147
+    },
+    {
+      "texto": "encontraron",
+      "inicio": 13.197,
+      "fin": 13.867
+    },
+    {
+      "texto": "en",
+      "inicio": 13.974,
+      "fin": 14.187
+    },
+    {
+      "texto": "medio",
+      "inicio": 14.24,
+      "fin": 14.507
+    },
+    {
+      "texto": "de",
+      "inicio": 14.534,
+      "fin": 14.587
+    },
+    {
+      "texto": "millones",
+      "inicio": 14.649,
+      "fin": 15.147
+    },
+    {
+      "texto": "de",
+      "inicio": 15.2,
+      "fin": 15.307
+    },
+    {
+      "texto": "árboles?",
+      "inicio": 15.347,
+      "fin": 16.267
+    },
+    {
+      "texto": "Con",
+      "inicio": 16.307,
+      "fin": 16.427
+    },
+    {
+      "texto": "un",
+      "inicio": 16.454,
+      "fin": 16.507
+    },
+    {
+      "texto": "avión",
+      "inicio": 16.587,
+      "fin": 16.987
+    },
+    {
+      "texto": "que",
+      "inicio": 17.067,
+      "fin": 17.307
+    },
+    {
+      "texto": "lanzaba",
+      "inicio": 17.371,
+      "fin": 17.867
+    },
+    {
+      "texto": "pulsos",
+      "inicio": 17.947,
+      "fin": 18.427
+    },
+    {
+      "texto": "de",
+      "inicio": 18.454,
+      "fin": 18.507
+    },
+    {
+      "texto": "láser",
+      "inicio": 18.614,
+      "fin": 19.227
+    },
+    {
+      "texto": "hacia",
+      "inicio": 19.32,
+      "fin": 19.787
+    },
+    {
+      "texto": "la",
+      "inicio": 19.814,
+      "fin": 19.867
+    },
+    {
+      "texto": "selva.",
+      "inicio": 19.947,
+      "fin": 20.427
+    },
+    {
+      "texto": "El",
+      "inicio": 20.72,
+      "fin": 21.307
+    },
+    {
+      "texto": "aparato,",
+      "inicio": 21.355,
+      "fin": 22.027
+    },
+    {
+      "texto": "llamado",
+      "inicio": 22.075,
+      "fin": 22.427
+    },
+    {
+      "texto": "lidar,",
+      "inicio": 22.507,
+      "fin": 23.627
+    },
+    {
+      "texto": "mide",
+      "inicio": 23.707,
+      "fin": 23.947
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 24.054,
+      "fin": 24.587
+    },
+    {
+      "texto": "tarda",
+      "inicio": 24.619,
+      "fin": 24.827
+    },
+    {
+      "texto": "la",
+      "inicio": 24.854,
+      "fin": 24.907
+    },
+    {
+      "texto": "luz",
+      "inicio": 24.987,
+      "fin": 25.227
+    },
+    {
+      "texto": "en",
+      "inicio": 25.307,
+      "fin": 25.467
+    },
+    {
+      "texto": "ir",
+      "inicio": 25.52,
+      "fin": 25.627
+    },
+    {
+      "texto": "y",
+      "inicio": 25.747,
+      "fin": 25.867
+    },
+    {
+      "texto": "volver,",
+      "inicio": 25.936,
+      "fin": 26.827
+    },
+    {
+      "texto": "y",
+      "inicio": 26.867,
+      "fin": 26.907
+    },
+    {
+      "texto": "con",
+      "inicio": 26.967,
+      "fin": 27.147
+    },
+    {
+      "texto": "eso",
+      "inicio": 27.207,
+      "fin": 27.387
+    },
+    {
+      "texto": "calcula",
+      "inicio": 27.444,
+      "fin": 27.867
+    },
+    {
+      "texto": "la",
+      "inicio": 27.894,
+      "fin": 27.947
+    },
+    {
+      "texto": "altura",
+      "inicio": 28.004,
+      "fin": 28.347
+    },
+    {
+      "texto": "de",
+      "inicio": 28.4,
+      "fin": 28.507
+    },
+    {
+      "texto": "cada",
+      "inicio": 28.571,
+      "fin": 28.827
+    },
+    {
+      "texto": "copa.",
+      "inicio": 28.907,
+      "fin": 29.307
+    },
+    {
+      "texto": "Lo",
+      "inicio": 29.574,
+      "fin": 30.107
+    },
+    {
+      "texto": "detectaron",
+      "inicio": 30.164,
+      "fin": 30.747
+    },
+    {
+      "texto": "así",
+      "inicio": 30.827,
+      "fin": 31.067
+    },
+    {
+      "texto": "en",
+      "inicio": 31.147,
+      "fin": 31.307
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.347,
+      "fin": 31.467
+    },
+    {
+      "texto": "mil",
+      "inicio": 31.507,
+      "fin": 31.627
+    },
+    {
+      "texto": "diecinueve,",
+      "inicio": 31.687,
+      "fin": 32.907
+    },
+    {
+      "texto": "y",
+      "inicio": 32.947,
+      "fin": 32.987
+    },
+    {
+      "texto": "años",
+      "inicio": 33.051,
+      "fin": 33.307
+    },
+    {
+      "texto": "después",
+      "inicio": 33.397,
+      "fin": 34.027
+    },
+    {
+      "texto": "un",
+      "inicio": 34.134,
+      "fin": 34.347
+    },
+    {
+      "texto": "equipo",
+      "inicio": 34.404,
+      "fin": 34.747
+    },
+    {
+      "texto": "caminó",
+      "inicio": 34.787,
+      "fin": 35.147
+    },
+    {
+      "texto": "por",
+      "inicio": 35.167,
+      "fin": 35.227
+    },
+    {
+      "texto": "la",
+      "inicio": 35.28,
+      "fin": 35.387
+    },
+    {
+      "texto": "selva",
+      "inicio": 35.467,
+      "fin": 35.867
+    },
+    {
+      "texto": "y",
+      "inicio": 35.987,
+      "fin": 36.107
+    },
+    {
+      "texto": "confirmó",
+      "inicio": 36.177,
+      "fin": 36.747
+    },
+    {
+      "texto": "su",
+      "inicio": 36.8,
+      "fin": 36.907
+    },
+    {
+      "texto": "altura",
+      "inicio": 36.964,
+      "fin": 37.307
+    },
+    {
+      "texto": "en",
+      "inicio": 37.334,
+      "fin": 37.387
+    },
+    {
+      "texto": "el",
+      "inicio": 37.414,
+      "fin": 37.467
+    },
+    {
+      "texto": "terreno.",
+      "inicio": 37.527,
+      "fin": 38.547
+    },
+    {
+      "texto": "En",
+      "inicio": 38.72,
+      "fin": 39.067
+    },
+    {
+      "texto": "dos",
+      "inicio": 39.107,
+      "fin": 39.227
+    },
+    {
+      "texto": "mil",
+      "inicio": 39.267,
+      "fin": 39.387
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 39.414,
+      "fin": 40.347
+    },
+    {
+      "texto": "la",
+      "inicio": 40.4,
+      "fin": 40.507
+    },
+    {
+      "texto": "revista",
+      "inicio": 40.567,
+      "fin": 40.907
+    },
+    {
+      "texto": "científica",
+      "inicio": 40.96,
+      "fin": 41.547
+    },
+    {
+      "texto": "brasileña",
+      "inicio": 41.607,
+      "fin": 42.267
+    },
+    {
+      "texto": "Pesquisa",
+      "inicio": 42.367,
+      "fin": 42.987
+    },
+    {
+      "texto": "FAPESP",
+      "inicio": 43.107,
+      "fin": 43.867
+    },
+    {
+      "texto": "contó",
+      "inicio": 44.027,
+      "fin": 44.827
+    },
+    {
+      "texto": "cómo",
+      "inicio": 44.891,
+      "fin": 45.147
+    },
+    {
+      "texto": "se",
+      "inicio": 45.174,
+      "fin": 45.227
+    },
+    {
+      "texto": "estudian",
+      "inicio": 45.294,
+      "fin": 45.867
+    },
+    {
+      "texto": "estos",
+      "inicio": 45.934,
+      "fin": 46.267
+    },
+    {
+      "texto": "gigantes.",
+      "inicio": 46.327,
+      "fin": 47.147
+    },
+    {
+      "texto": "En",
+      "inicio": 47.494,
+      "fin": 48.187
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 48.267,
+      "fin": 48.907
+    },
+    {
+      "texto": "también",
+      "inicio": 48.957,
+      "fin": 49.307
+    },
+    {
+      "texto": "tenemos",
+      "inicio": 49.367,
+      "fin": 49.787
+    },
+    {
+      "texto": "una",
+      "inicio": 49.827,
+      "fin": 49.947
+    },
+    {
+      "texto": "campeona:",
+      "inicio": 50.007,
+      "fin": 51.227
+    },
+    {
+      "texto": "la",
+      "inicio": 51.254,
+      "fin": 51.307
+    },
+    {
+      "texto": "palma",
+      "inicio": 51.387,
+      "fin": 51.707
+    },
+    {
+      "texto": "de",
+      "inicio": 51.76,
+      "fin": 51.867
+    },
+    {
+      "texto": "cera",
+      "inicio": 51.947,
+      "fin": 52.187
+    },
+    {
+      "texto": "del",
+      "inicio": 52.227,
+      "fin": 52.347
+    },
+    {
+      "texto": "Quindío,",
+      "inicio": 52.4,
+      "fin": 53.147
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 53.197,
+      "fin": 53.547
+    },
+    {
+      "texto": "árbol",
+      "inicio": 53.587,
+      "fin": 53.867
+    },
+    {
+      "texto": "nacional,",
+      "inicio": 53.938,
+      "fin": 55.067
+    },
+    {
+      "texto": "que",
+      "inicio": 55.107,
+      "fin": 55.227
+    },
+    {
+      "texto": "puede",
+      "inicio": 55.28,
+      "fin": 55.547
+    },
+    {
+      "texto": "pasar",
+      "inicio": 55.614,
+      "fin": 55.947
+    },
+    {
+      "texto": "de",
+      "inicio": 56.0,
+      "fin": 56.107
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 56.187,
+      "fin": 56.747
+    },
+    {
+      "texto": "metros.",
+      "inicio": 56.838,
+      "fin": 57.467
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Ya contamos la pirámide de base cuadrada. Ahora imagina una pirámide cuya base es un triángulo, en lugar de un cuadrado. ¿Cuántas caras, aristas y vértices tiene? A: cuatro caras, seis aristas y cuatro vértices. B: cinco caras, ocho aristas y cinco vértices. C: cuatro caras, cuatro aristas y cuatro vértices. Cinco segundos. ¡La respuesta es la A! Tiene la base y tres caras laterales: cuatro caras. Tres aristas en la base y tres que suben: seis. Y tres vértices abajo más la cúspide: cuatro. Comprueba con Euler: cuatro menos seis más cuatro, ¡dos! Cuéntame en los comentarios qué otro poliedro probaste con la fórmula.",
+  "texto_tts": "Tu reto. Ya contamos la pirámide de base cuadrada. Ahora imagina una pirámide cuya base es un triángulo, en lugar de un cuadrado. ¿Cuántas caras, aristas y vértices tiene? A: cuatro caras, seis aristas y cuatro vértices. B: cinco caras, ocho aristas y cinco vértices. C: cuatro caras, cuatro aristas y cuatro vértices. Cinco segundos. ¡La respuesta es la A! Tiene la base y tres caras laterales: cuatro caras. Tres aristas en la base y tres que suben: seis. Y tres vértices abajo más la cúspide: cuatro. Comprueba con Euler: cuatro menos seis más cuatro, ¡dos! Cuéntame en los comentarios qué otro poliedro probaste con la fórmula.",
+  "modelo": "eleven_v3",
+  "duracion": 68.72,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.24,
+      "fin": 0.8
+    },
+    {
+      "texto": "Ya",
+      "inicio": 1.067,
+      "fin": 1.6
+    },
+    {
+      "texto": "contamos",
+      "inicio": 1.664,
+      "fin": 2.16
+    },
+    {
+      "texto": "la",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 2.38,
+      "fin": 2.88
+    },
+    {
+      "texto": "de",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "base",
+      "inicio": 3.104,
+      "fin": 3.36
+    },
+    {
+      "texto": "cuadrada.",
+      "inicio": 3.413,
+      "fin": 4.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 4.693,
+      "fin": 5.12
+    },
+    {
+      "texto": "imagina",
+      "inicio": 5.2,
+      "fin": 5.84
+    },
+    {
+      "texto": "una",
+      "inicio": 5.96,
+      "fin": 6.32
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 6.4,
+      "fin": 7.2
+    },
+    {
+      "texto": "cuya",
+      "inicio": 7.48,
+      "fin": 8.0
+    },
+    {
+      "texto": "base",
+      "inicio": 8.096,
+      "fin": 8.48
+    },
+    {
+      "texto": "es",
+      "inicio": 8.64,
+      "fin": 8.96
+    },
+    {
+      "texto": "un",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "triángulo,",
+      "inicio": 9.18,
+      "fin": 10.24
+    },
+    {
+      "texto": "en",
+      "inicio": 10.293,
+      "fin": 10.4
+    },
+    {
+      "texto": "lugar",
+      "inicio": 10.44,
+      "fin": 10.64
+    },
+    {
+      "texto": "de",
+      "inicio": 10.693,
+      "fin": 10.8
+    },
+    {
+      "texto": "un",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 10.933,
+      "fin": 12.12
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 12.46,
+      "fin": 13.2
+    },
+    {
+      "texto": "caras,",
+      "inicio": 13.3,
+      "fin": 14.0
+    },
+    {
+      "texto": "aristas",
+      "inicio": 14.08,
+      "fin": 14.8
+    },
+    {
+      "texto": "y",
+      "inicio": 14.92,
+      "fin": 15.04
+    },
+    {
+      "texto": "vértices",
+      "inicio": 15.12,
+      "fin": 15.84
+    },
+    {
+      "texto": "tiene?",
+      "inicio": 15.907,
+      "fin": 16.4
+    },
+    {
+      "texto": "A:",
+      "inicio": 17.16,
+      "fin": 18.0
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 18.149,
+      "fin": 19.04
+    },
+    {
+      "texto": "caras,",
+      "inicio": 19.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "seis",
+      "inicio": 20.32,
+      "fin": 20.64
+    },
+    {
+      "texto": "aristas",
+      "inicio": 20.747,
+      "fin": 21.52
+    },
+    {
+      "texto": "y",
+      "inicio": 21.72,
+      "fin": 21.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 21.989,
+      "fin": 22.4
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 22.453,
+      "fin": 23.36
+    },
+    {
+      "texto": "B:",
+      "inicio": 24.16,
+      "fin": 25.6
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25.68,
+      "fin": 26.08
+    },
+    {
+      "texto": "caras,",
+      "inicio": 26.16,
+      "fin": 27.04
+    },
+    {
+      "texto": "ocho",
+      "inicio": 27.2,
+      "fin": 27.52
+    },
+    {
+      "texto": "aristas",
+      "inicio": 27.573,
+      "fin": 28.16
+    },
+    {
+      "texto": "y",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.56,
+      "fin": 28.96
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 29.013,
+      "fin": 29.92
+    },
+    {
+      "texto": "C:",
+      "inicio": 30.72,
+      "fin": 32.08
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 32.16,
+      "fin": 32.64
+    },
+    {
+      "texto": "caras,",
+      "inicio": 32.72,
+      "fin": 33.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.371,
+      "fin": 33.92
+    },
+    {
+      "texto": "aristas",
+      "inicio": 33.973,
+      "fin": 34.64
+    },
+    {
+      "texto": "y",
+      "inicio": 34.8,
+      "fin": 34.96
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 35.029,
+      "fin": 35.44
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 35.493,
+      "fin": 36.4
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 36.68,
+      "fin": 37.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 37.769,
+      "fin": 38.56
+    },
+    {
+      "texto": "¡La",
+      "inicio": 39.48,
+      "fin": 40.48
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 40.536,
+      "fin": 41.04
+    },
+    {
+      "texto": "es",
+      "inicio": 41.12,
+      "fin": 41.28
+    },
+    {
+      "texto": "la",
+      "inicio": 41.467,
+      "fin": 41.84
+    },
+    {
+      "texto": "A!",
+      "inicio": 42.16,
+      "fin": 42.56
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 42.88,
+      "fin": 43.68
+    },
+    {
+      "texto": "la",
+      "inicio": 43.733,
+      "fin": 43.84
+    },
+    {
+      "texto": "base",
+      "inicio": 43.936,
+      "fin": 44.32
+    },
+    {
+      "texto": "y",
+      "inicio": 44.48,
+      "fin": 44.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 44.72,
+      "fin": 45.04
+    },
+    {
+      "texto": "caras",
+      "inicio": 45.12,
+      "fin": 45.44
+    },
+    {
+      "texto": "laterales:",
+      "inicio": 45.507,
+      "fin": 46.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 46.606,
+      "fin": 46.88
+    },
+    {
+      "texto": "caras.",
+      "inicio": 46.96,
+      "fin": 47.6
+    },
+    {
+      "texto": "Tres",
+      "inicio": 48.04,
+      "fin": 48.72
+    },
+    {
+      "texto": "aristas",
+      "inicio": 48.773,
+      "fin": 49.2
+    },
+    {
+      "texto": "en",
+      "inicio": 49.227,
+      "fin": 49.28
+    },
+    {
+      "texto": "la",
+      "inicio": 49.333,
+      "fin": 49.44
+    },
+    {
+      "texto": "base",
+      "inicio": 49.52,
+      "fin": 49.84
+    },
+    {
+      "texto": "y",
+      "inicio": 49.96,
+      "fin": 50.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 50.144,
+      "fin": 50.4
+    },
+    {
+      "texto": "que",
+      "inicio": 50.44,
+      "fin": 50.56
+    },
+    {
+      "texto": "suben:",
+      "inicio": 50.64,
+      "fin": 51.52
+    },
+    {
+      "texto": "seis.",
+      "inicio": 51.632,
+      "fin": 52.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 52.64,
+      "fin": 53.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 53.104,
+      "fin": 53.36
+    },
+    {
+      "texto": "vértices",
+      "inicio": 53.44,
+      "fin": 54.0
+    },
+    {
+      "texto": "abajo",
+      "inicio": 54.08,
+      "fin": 54.56
+    },
+    {
+      "texto": "más",
+      "inicio": 54.64,
+      "fin": 54.88
+    },
+    {
+      "texto": "la",
+      "inicio": 54.933,
+      "fin": 55.04
+    },
+    {
+      "texto": "cúspide:",
+      "inicio": 55.12,
+      "fin": 56.24
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 56.309,
+      "fin": 56.8
+    },
+    {
+      "texto": "Comprueba",
+      "inicio": 57.1,
+      "fin": 58.24
+    },
+    {
+      "texto": "con",
+      "inicio": 58.3,
+      "fin": 58.48
+    },
+    {
+      "texto": "Euler:",
+      "inicio": 58.547,
+      "fin": 59.68
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 59.737,
+      "fin": 60.08
+    },
+    {
+      "texto": "menos",
+      "inicio": 60.187,
+      "fin": 60.72
+    },
+    {
+      "texto": "seis",
+      "inicio": 60.784,
+      "fin": 61.04
+    },
+    {
+      "texto": "más",
+      "inicio": 61.16,
+      "fin": 61.52
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 61.577,
+      "fin": 62.08
+    },
+    {
+      "texto": "¡dos!",
+      "inicio": 62.48,
+      "fin": 63.36
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 63.76,
+      "fin": 64.88
+    },
+    {
+      "texto": "en",
+      "inicio": 64.907,
+      "fin": 64.96
+    },
+    {
+      "texto": "los",
+      "inicio": 64.98,
+      "fin": 65.04
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 65.107,
+      "fin": 65.84
+    },
+    {
+      "texto": "qué",
+      "inicio": 65.92,
+      "fin": 66.16
+    },
+    {
+      "texto": "otro",
+      "inicio": 66.24,
+      "fin": 66.56
+    },
+    {
+      "texto": "poliedro",
+      "inicio": 66.62,
+      "fin": 67.28
+    },
+    {
+      "texto": "probaste",
+      "inicio": 67.344,
+      "fin": 67.92
+    },
+    {
+      "texto": "con",
+      "inicio": 67.96,
+      "fin": 68.08
+    },
+    {
+      "texto": "la",
+      "inicio": 68.107,
+      "fin": 68.16
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 68.24,
+      "fin": 68.72
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "num": "07",
+  "titulo": "Los mixtos en la recta numérica",
+  "texto": "Un truco para no perderte: ubica los mixtos en la recta numérica. Dos y medio está entre el dos y el tres, justo en la mitad. ¿Y siete cuartos? Primero lo pasamos a mixto: uno y tres cuartos. Entonces está entre el uno y el dos, más cerca del dos. La parte entera te dice entre qué números está, y la fracción te dice qué tan lejos avanzaste. Si alguna vez te da un resultado raro, ubícalo en la recta y pregúntate: ¿tiene sentido?",
+  "texto_tts": "Un truco para no perderte: ubica los mixtos en la recta numérica. Dos y medio está entre el dos y el tres, justo en la mitad. ¿Y siete cuartos? Primero lo pasamos a mixto: uno y tres cuartos. Entonces está entre el uno y el dos, más cerca del dos. La parte entera te dice entre qué números está, y la fracción te dice qué tan lejos avanzaste. Si alguna vez te da un resultado raro, ubícalo en la recta y pregúntate: ¿tiene sentido?",
+  "modelo": "eleven_v3",
+  "duracion": 30.4,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "truco",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "para",
+      "inicio": 0.448,
+      "fin": 0.64
+    },
+    {
+      "texto": "no",
+      "inicio": 0.667,
+      "fin": 0.72
+    },
+    {
+      "texto": "perderte:",
+      "inicio": 0.784,
+      "fin": 1.76
+    },
+    {
+      "texto": "ubica",
+      "inicio": 1.84,
+      "fin": 2.24
+    },
+    {
+      "texto": "los",
+      "inicio": 2.28,
+      "fin": 2.4
+    },
+    {
+      "texto": "mixtos",
+      "inicio": 2.5,
+      "fin": 3.04
+    },
+    {
+      "texto": "en",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "la",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "recta",
+      "inicio": 3.424,
+      "fin": 3.76
+    },
+    {
+      "texto": "numérica.",
+      "inicio": 3.82,
+      "fin": 4.4
+    },
+    {
+      "texto": "Dos",
+      "inicio": 4.54,
+      "fin": 4.96
+    },
+    {
+      "texto": "y",
+      "inicio": 5.04,
+      "fin": 5.12
+    },
+    {
+      "texto": "medio",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "texto": "está",
+      "inicio": 5.68,
+      "fin": 6.0
+    },
+    {
+      "texto": "entre",
+      "inicio": 6.04,
+      "fin": 6.24
+    },
+    {
+      "texto": "el",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.38,
+      "fin": 6.56
+    },
+    {
+      "texto": "y",
+      "inicio": 6.6,
+      "fin": 6.64
+    },
+    {
+      "texto": "el",
+      "inicio": 6.693,
+      "fin": 6.8
+    },
+    {
+      "texto": "tres,",
+      "inicio": 6.848,
+      "fin": 7.36
+    },
+    {
+      "texto": "justo",
+      "inicio": 7.4,
+      "fin": 7.6
+    },
+    {
+      "texto": "en",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "la",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 7.82,
+      "fin": 8.4
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 8.64,
+      "fin": 8.96
+    },
+    {
+      "texto": "siete",
+      "inicio": 9.0,
+      "fin": 9.2
+    },
+    {
+      "texto": "cuartos?",
+      "inicio": 9.253,
+      "fin": 9.84
+    },
+    {
+      "texto": "Primero",
+      "inicio": 9.984,
+      "fin": 10.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "pasamos",
+      "inicio": 10.84,
+      "fin": 11.28
+    },
+    {
+      "texto": "a",
+      "inicio": 11.32,
+      "fin": 11.36
+    },
+    {
+      "texto": "mixto:",
+      "inicio": 11.42,
+      "fin": 12.16
+    },
+    {
+      "texto": "uno",
+      "inicio": 12.24,
+      "fin": 12.48
+    },
+    {
+      "texto": "y",
+      "inicio": 12.64,
+      "fin": 12.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.848,
+      "fin": 13.04
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 13.093,
+      "fin": 13.84
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 13.98,
+      "fin": 14.64
+    },
+    {
+      "texto": "está",
+      "inicio": 14.704,
+      "fin": 14.96
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.0,
+      "fin": 15.2
+    },
+    {
+      "texto": "el",
+      "inicio": 15.227,
+      "fin": 15.28
+    },
+    {
+      "texto": "uno",
+      "inicio": 15.34,
+      "fin": 15.52
+    },
+    {
+      "texto": "y",
+      "inicio": 15.56,
+      "fin": 15.6
+    },
+    {
+      "texto": "el",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "dos,",
+      "inicio": 15.78,
+      "fin": 16.32
+    },
+    {
+      "texto": "más",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "cerca",
+      "inicio": 16.533,
+      "fin": 16.8
+    },
+    {
+      "texto": "del",
+      "inicio": 16.84,
+      "fin": 16.96
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.04,
+      "fin": 17.6
+    },
+    {
+      "texto": "La",
+      "inicio": 17.867,
+      "fin": 18.4
+    },
+    {
+      "texto": "parte",
+      "inicio": 18.453,
+      "fin": 18.72
+    },
+    {
+      "texto": "entera",
+      "inicio": 18.78,
+      "fin": 19.2
+    },
+    {
+      "texto": "te",
+      "inicio": 19.28,
+      "fin": 19.44
+    },
+    {
+      "texto": "dice",
+      "inicio": 19.504,
+      "fin": 19.76
+    },
+    {
+      "texto": "entre",
+      "inicio": 19.827,
+      "fin": 20.16
+    },
+    {
+      "texto": "qué",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "números",
+      "inicio": 20.37,
+      "fin": 20.72
+    },
+    {
+      "texto": "está,",
+      "inicio": 20.784,
+      "fin": 21.52
+    },
+    {
+      "texto": "y",
+      "inicio": 21.56,
+      "fin": 21.6
+    },
+    {
+      "texto": "la",
+      "inicio": 21.627,
+      "fin": 21.68
+    },
+    {
+      "texto": "fracción",
+      "inicio": 21.733,
+      "fin": 22.24
+    },
+    {
+      "texto": "te",
+      "inicio": 22.32,
+      "fin": 22.48
+    },
+    {
+      "texto": "dice",
+      "inicio": 22.528,
+      "fin": 22.72
+    },
+    {
+      "texto": "qué",
+      "inicio": 22.78,
+      "fin": 22.96
+    },
+    {
+      "texto": "tan",
+      "inicio": 23.0,
+      "fin": 23.12
+    },
+    {
+      "texto": "lejos",
+      "inicio": 23.2,
+      "fin": 23.52
+    },
+    {
+      "texto": "avanzaste.",
+      "inicio": 23.573,
+      "fin": 24.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 24.667,
+      "fin": 25.2
+    },
+    {
+      "texto": "alguna",
+      "inicio": 25.246,
+      "fin": 25.52
+    },
+    {
+      "texto": "vez",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "te",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "da",
+      "inicio": 25.813,
+      "fin": 25.92
+    },
+    {
+      "texto": "un",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "resultado",
+      "inicio": 26.056,
+      "fin": 26.56
+    },
+    {
+      "texto": "raro,",
+      "inicio": 26.6,
+      "fin": 27.2
+    },
+    {
+      "texto": "ubícalo",
+      "inicio": 27.253,
+      "fin": 27.68
+    },
+    {
+      "texto": "en",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "la",
+      "inicio": 27.787,
+      "fin": 27.84
+    },
+    {
+      "texto": "recta",
+      "inicio": 27.904,
+      "fin": 28.2
+    },
+    {
+      "texto": "y",
+      "inicio": 28.22,
+      "fin": 28.24
+    },
+    {
+      "texto": "pregúntate:",
+      "inicio": 28.288,
+      "fin": 28.96
+    },
+    {
+      "texto": "¿tiene",
+      "inicio": 29.12,
+      "fin": 29.52
+    },
+    {
+      "texto": "sentido?",
+      "inicio": 29.59,
+      "fin": 30.4
+    }
+  ]
+}

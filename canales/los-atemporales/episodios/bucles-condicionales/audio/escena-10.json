@@ -1,0 +1,535 @@
+{
+  "num": "10",
+  "titulo": "El error de Mateo",
+  "texto": "Ahora, Mateo arma su juego. Pone: al hacer clic en la bandera, si la flecha derecha está presionada, mover diez pasos. Presiona la flecha… y nada. ¡Profe, no funciona! Este es el error que más veo en mis clases de Scratch. El programa sí funciona, pero pregunta una sola vez, justo cuando haces clic en la bandera. En ese momento no estabas presionando nada, y ahí se acabó. La solución es meter el si dentro de un por siempre. Así el programa pregunta una y otra vez, todo el tiempo. Un bucle con un condicional adentro. ¡Esa es la receta de casi todos los videojuegos!",
+  "texto_tts": "Ahora, Mateo arma su juego. Pone: al hacer clic en la bandera, si la flecha derecha está presionada, mover diez pasos. Presiona la flecha… y nada. [laughs] ¡Profe, no funciona!  Este es el error que más veo en mis clases de Scratch. El programa sí funciona, pero pregunta una sola vez, justo cuando haces clic en la bandera. En ese momento no estabas presionando nada, y ahí se acabó. La solución es meter el si dentro de un por siempre. Así el programa pregunta una y otra vez, todo el tiempo. Un bucle con un condicional adentro. ¡Esa es la receta de casi todos los videojuegos!",
+  "modelo": "eleven_v3",
+  "duracion": 50.32,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 0.464,
+      "fin": 0.8
+    },
+    {
+      "texto": "arma",
+      "inicio": 0.848,
+      "fin": 1.04
+    },
+    {
+      "texto": "su",
+      "inicio": 1.093,
+      "fin": 1.2
+    },
+    {
+      "texto": "juego.",
+      "inicio": 1.267,
+      "fin": 1.68
+    },
+    {
+      "texto": "Pone:",
+      "inicio": 2.08,
+      "fin": 2.96
+    },
+    {
+      "texto": "al",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "hacer",
+      "inicio": 3.493,
+      "fin": 3.76
+    },
+    {
+      "texto": "clic",
+      "inicio": 3.84,
+      "fin": 4.16
+    },
+    {
+      "texto": "en",
+      "inicio": 4.24,
+      "fin": 4.4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "bandera,",
+      "inicio": 4.528,
+      "fin": 5.44
+    },
+    {
+      "texto": "si",
+      "inicio": 5.493,
+      "fin": 5.6
+    },
+    {
+      "texto": "la",
+      "inicio": 5.653,
+      "fin": 5.76
+    },
+    {
+      "texto": "flecha",
+      "inicio": 5.82,
+      "fin": 6.16
+    },
+    {
+      "texto": "derecha",
+      "inicio": 6.224,
+      "fin": 6.56
+    },
+    {
+      "texto": "está",
+      "inicio": 6.608,
+      "fin": 6.8
+    },
+    {
+      "texto": "presionada,",
+      "inicio": 6.864,
+      "fin": 7.52
+    },
+    {
+      "texto": "mover",
+      "inicio": 7.587,
+      "fin": 7.92
+    },
+    {
+      "texto": "diez",
+      "inicio": 7.96,
+      "fin": 8.28
+    },
+    {
+      "texto": "pasos.",
+      "inicio": 8.33,
+      "fin": 8.8
+    },
+    {
+      "texto": "Presiona",
+      "inicio": 8.992,
+      "fin": 10.0
+    },
+    {
+      "texto": "la",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "flecha…",
+      "inicio": 10.16,
+      "fin": 10.8
+    },
+    {
+      "texto": "y",
+      "inicio": 11.44,
+      "fin": 12.08
+    },
+    {
+      "texto": "nada.",
+      "inicio": 12.16,
+      "fin": 12.56
+    },
+    {
+      "texto": "¡Profe,",
+      "inicio": 14.55,
+      "fin": 14.96
+    },
+    {
+      "texto": "no",
+      "inicio": 15.12,
+      "fin": 15.44
+    },
+    {
+      "texto": "funciona!",
+      "inicio": 15.547,
+      "fin": 16.48
+    },
+    {
+      "texto": "Este",
+      "inicio": 17.2,
+      "fin": 17.68
+    },
+    {
+      "texto": "es",
+      "inicio": 17.733,
+      "fin": 17.84
+    },
+    {
+      "texto": "el",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "error",
+      "inicio": 18.053,
+      "fin": 18.32
+    },
+    {
+      "texto": "que",
+      "inicio": 18.38,
+      "fin": 18.56
+    },
+    {
+      "texto": "más",
+      "inicio": 18.68,
+      "fin": 19.04
+    },
+    {
+      "texto": "veo",
+      "inicio": 19.173,
+      "fin": 19.52
+    },
+    {
+      "texto": "en",
+      "inicio": 19.6,
+      "fin": 19.76
+    },
+    {
+      "texto": "mis",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "clases",
+      "inicio": 19.977,
+      "fin": 20.32
+    },
+    {
+      "texto": "de",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "Scratch.",
+      "inicio": 20.46,
+      "fin": 21.04
+    },
+    {
+      "texto": "El",
+      "inicio": 21.307,
+      "fin": 21.84
+    },
+    {
+      "texto": "programa",
+      "inicio": 21.893,
+      "fin": 22.32
+    },
+    {
+      "texto": "sí",
+      "inicio": 22.4,
+      "fin": 22.56
+    },
+    {
+      "texto": "funciona,",
+      "inicio": 22.622,
+      "fin": 23.84
+    },
+    {
+      "texto": "pero",
+      "inicio": 23.872,
+      "fin": 24.0
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 24.08,
+      "fin": 24.72
+    },
+    {
+      "texto": "una",
+      "inicio": 24.84,
+      "fin": 25.2
+    },
+    {
+      "texto": "sola",
+      "inicio": 25.264,
+      "fin": 25.52
+    },
+    {
+      "texto": "vez,",
+      "inicio": 25.6,
+      "fin": 26.32
+    },
+    {
+      "texto": "justo",
+      "inicio": 26.427,
+      "fin": 26.96
+    },
+    {
+      "texto": "cuando",
+      "inicio": 27.029,
+      "fin": 27.44
+    },
+    {
+      "texto": "haces",
+      "inicio": 27.48,
+      "fin": 27.84
+    },
+    {
+      "texto": "clic",
+      "inicio": 27.904,
+      "fin": 28.16
+    },
+    {
+      "texto": "en",
+      "inicio": 28.24,
+      "fin": 28.4
+    },
+    {
+      "texto": "la",
+      "inicio": 28.427,
+      "fin": 28.48
+    },
+    {
+      "texto": "bandera.",
+      "inicio": 28.528,
+      "fin": 29.04
+    },
+    {
+      "texto": "En",
+      "inicio": 29.36,
+      "fin": 30.0
+    },
+    {
+      "texto": "ese",
+      "inicio": 30.06,
+      "fin": 30.24
+    },
+    {
+      "texto": "momento",
+      "inicio": 30.31,
+      "fin": 30.8
+    },
+    {
+      "texto": "no",
+      "inicio": 30.88,
+      "fin": 31.04
+    },
+    {
+      "texto": "estabas",
+      "inicio": 31.08,
+      "fin": 31.36
+    },
+    {
+      "texto": "presionando",
+      "inicio": 31.408,
+      "fin": 31.92
+    },
+    {
+      "texto": "nada,",
+      "inicio": 32.0,
+      "fin": 32.72
+    },
+    {
+      "texto": "y",
+      "inicio": 32.76,
+      "fin": 32.8
+    },
+    {
+      "texto": "ahí",
+      "inicio": 32.853,
+      "fin": 33.04
+    },
+    {
+      "texto": "se",
+      "inicio": 33.067,
+      "fin": 33.12
+    },
+    {
+      "texto": "acabó.",
+      "inicio": 33.168,
+      "fin": 33.52
+    },
+    {
+      "texto": "La",
+      "inicio": 33.84,
+      "fin": 34.48
+    },
+    {
+      "texto": "solución",
+      "inicio": 34.52,
+      "fin": 34.96
+    },
+    {
+      "texto": "es",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "meter",
+      "inicio": 35.093,
+      "fin": 35.36
+    },
+    {
+      "texto": "el",
+      "inicio": 35.467,
+      "fin": 35.68
+    },
+    {
+      "texto": "si",
+      "inicio": 35.84,
+      "fin": 36.16
+    },
+    {
+      "texto": "dentro",
+      "inicio": 36.263,
+      "fin": 36.88
+    },
+    {
+      "texto": "de",
+      "inicio": 36.933,
+      "fin": 37.04
+    },
+    {
+      "texto": "un",
+      "inicio": 37.147,
+      "fin": 37.36
+    },
+    {
+      "texto": "por",
+      "inicio": 37.46,
+      "fin": 37.76
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 37.85,
+      "fin": 38.56
+    },
+    {
+      "texto": "Así",
+      "inicio": 38.853,
+      "fin": 39.52
+    },
+    {
+      "texto": "el",
+      "inicio": 39.547,
+      "fin": 39.6
+    },
+    {
+      "texto": "programa",
+      "inicio": 39.662,
+      "fin": 40.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 40.222,
+      "fin": 40.72
+    },
+    {
+      "texto": "una",
+      "inicio": 40.88,
+      "fin": 41.36
+    },
+    {
+      "texto": "y",
+      "inicio": 41.48,
+      "fin": 41.6
+    },
+    {
+      "texto": "otra",
+      "inicio": 41.664,
+      "fin": 41.92
+    },
+    {
+      "texto": "vez,",
+      "inicio": 42.0,
+      "fin": 42.64
+    },
+    {
+      "texto": "todo",
+      "inicio": 42.704,
+      "fin": 42.96
+    },
+    {
+      "texto": "el",
+      "inicio": 42.987,
+      "fin": 43.04
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 43.109,
+      "fin": 43.6
+    },
+    {
+      "texto": "Un",
+      "inicio": 43.84,
+      "fin": 44.32
+    },
+    {
+      "texto": "bucle",
+      "inicio": 44.427,
+      "fin": 44.88
+    },
+    {
+      "texto": "con",
+      "inicio": 44.96,
+      "fin": 45.2
+    },
+    {
+      "texto": "un",
+      "inicio": 45.227,
+      "fin": 45.28
+    },
+    {
+      "texto": "condicional",
+      "inicio": 45.344,
+      "fin": 46.0
+    },
+    {
+      "texto": "adentro.",
+      "inicio": 46.053,
+      "fin": 46.64
+    },
+    {
+      "texto": "¡Esa",
+      "inicio": 46.96,
+      "fin": 47.52
+    },
+    {
+      "texto": "es",
+      "inicio": 47.547,
+      "fin": 47.6
+    },
+    {
+      "texto": "la",
+      "inicio": 47.627,
+      "fin": 47.68
+    },
+    {
+      "texto": "receta",
+      "inicio": 47.74,
+      "fin": 48.16
+    },
+    {
+      "texto": "de",
+      "inicio": 48.213,
+      "fin": 48.32
+    },
+    {
+      "texto": "casi",
+      "inicio": 48.384,
+      "fin": 48.64
+    },
+    {
+      "texto": "todos",
+      "inicio": 48.733,
+      "fin": 49.2
+    },
+    {
+      "texto": "los",
+      "inicio": 49.24,
+      "fin": 49.36
+    },
+    {
+      "texto": "videojuegos!",
+      "inicio": 49.413,
+      "fin": 50.32
+    }
+  ]
+}

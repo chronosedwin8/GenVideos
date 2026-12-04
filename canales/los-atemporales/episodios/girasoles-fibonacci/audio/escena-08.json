@@ -1,0 +1,510 @@
+{
+  "num": "08",
+  "titulo": "Experimento: cuenta las espirales",
+  "texto": "¡Misión espirales! Consigue una piña de pino. Si no tienes, sirve una piña de comer, con ayuda de un adulto. Pon la piña boca abajo y mira cómo se acomodan las escamas. Primero, pon un punto de marcador en una escama, para saber dónde empezaste. Ahora sigue las espirales que giran hacia la derecha, y cuéntalas. Luego cuenta las que giran hacia la izquierda. ¿Qué números te salieron? Sofi contó ocho y trece. ¡Dos números de Fibonacci vecinos! Si te salió otro número, cuenta otra vez con calma. Y si sigue saliendo distinto, anótalo igual: ¡acabas de encontrar una excepción!",
+  "texto_tts": "¡Misión espirales! Consigue una piña de pino. Si no tienes, sirve una piña de comer, con ayuda de un adulto. Pon la piña boca abajo y mira cómo se acomodan las escamas. Primero, pon un punto de marcador en una escama, para saber dónde empezaste. Ahora sigue las espirales que giran hacia la derecha, y cuéntalas. Luego cuenta las que giran hacia la izquierda. ¿Qué números te salieron? Sofi contó ocho y trece. ¡Dos números de Fibonacci vecinos! Si te salió otro número, cuenta otra vez con calma. Y si sigue saliendo distinto, anótalo igual: ¡acabas de encontrar una excepción!",
+  "modelo": "eleven_v3",
+  "duracion": 37.2,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "espirales!",
+      "inicio": 0.373,
+      "fin": 1.12
+    },
+    {
+      "texto": "Consigue",
+      "inicio": 1.216,
+      "fin": 1.76
+    },
+    {
+      "texto": "una",
+      "inicio": 1.8,
+      "fin": 1.92
+    },
+    {
+      "texto": "piña",
+      "inicio": 1.973,
+      "fin": 2.16
+    },
+    {
+      "texto": "de",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "pino.",
+      "inicio": 2.36,
+      "fin": 2.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.827,
+      "fin": 3.04
+    },
+    {
+      "texto": "no",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "tienes,",
+      "inicio": 3.269,
+      "fin": 3.92
+    },
+    {
+      "texto": "sirve",
+      "inicio": 3.98,
+      "fin": 4.24
+    },
+    {
+      "texto": "una",
+      "inicio": 4.26,
+      "fin": 4.32
+    },
+    {
+      "texto": "piña",
+      "inicio": 4.4,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "comer,",
+      "inicio": 4.787,
+      "fin": 5.36
+    },
+    {
+      "texto": "con",
+      "inicio": 5.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 5.587,
+      "fin": 5.92
+    },
+    {
+      "texto": "de",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "un",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "adulto.",
+      "inicio": 6.147,
+      "fin": 6.84
+    },
+    {
+      "texto": "Pon",
+      "inicio": 6.89,
+      "fin": 7.04
+    },
+    {
+      "texto": "la",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "piña",
+      "inicio": 7.173,
+      "fin": 7.44
+    },
+    {
+      "texto": "boca",
+      "inicio": 7.488,
+      "fin": 7.68
+    },
+    {
+      "texto": "abajo",
+      "inicio": 7.733,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "mira",
+      "inicio": 8.44,
+      "fin": 8.64
+    },
+    {
+      "texto": "cómo",
+      "inicio": 8.688,
+      "fin": 8.88
+    },
+    {
+      "texto": "se",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "acomodan",
+      "inicio": 9.0,
+      "fin": 9.36
+    },
+    {
+      "texto": "las",
+      "inicio": 9.4,
+      "fin": 9.52
+    },
+    {
+      "texto": "escamas.",
+      "inicio": 9.58,
+      "fin": 10.48
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 10.528,
+      "fin": 11.2
+    },
+    {
+      "texto": "pon",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "un",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 11.587,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "marcador",
+      "inicio": 12.048,
+      "fin": 12.56
+    },
+    {
+      "texto": "en",
+      "inicio": 12.64,
+      "fin": 12.8
+    },
+    {
+      "texto": "una",
+      "inicio": 12.84,
+      "fin": 12.96
+    },
+    {
+      "texto": "escama,",
+      "inicio": 13.02,
+      "fin": 13.6
+    },
+    {
+      "texto": "para",
+      "inicio": 13.632,
+      "fin": 13.76
+    },
+    {
+      "texto": "saber",
+      "inicio": 13.827,
+      "fin": 14.16
+    },
+    {
+      "texto": "dónde",
+      "inicio": 14.24,
+      "fin": 14.48
+    },
+    {
+      "texto": "empezaste.",
+      "inicio": 14.533,
+      "fin": 15.44
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 15.52,
+      "fin": 15.92
+    },
+    {
+      "texto": "sigue",
+      "inicio": 15.987,
+      "fin": 16.32
+    },
+    {
+      "texto": "las",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "espirales",
+      "inicio": 16.533,
+      "fin": 17.04
+    },
+    {
+      "texto": "que",
+      "inicio": 17.06,
+      "fin": 17.12
+    },
+    {
+      "texto": "giran",
+      "inicio": 17.18,
+      "fin": 17.44
+    },
+    {
+      "texto": "hacia",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "la",
+      "inicio": 17.707,
+      "fin": 17.76
+    },
+    {
+      "texto": "derecha,",
+      "inicio": 17.808,
+      "fin": 18.32
+    },
+    {
+      "texto": "y",
+      "inicio": 18.44,
+      "fin": 18.56
+    },
+    {
+      "texto": "cuéntalas.",
+      "inicio": 18.613,
+      "fin": 19.36
+    },
+    {
+      "texto": "Luego",
+      "inicio": 19.52,
+      "fin": 20.0
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 20.08,
+      "fin": 20.56
+    },
+    {
+      "texto": "las",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "que",
+      "inicio": 20.74,
+      "fin": 20.8
+    },
+    {
+      "texto": "giran",
+      "inicio": 20.86,
+      "fin": 21.12
+    },
+    {
+      "texto": "hacia",
+      "inicio": 21.16,
+      "fin": 21.36
+    },
+    {
+      "texto": "la",
+      "inicio": 21.387,
+      "fin": 21.44
+    },
+    {
+      "texto": "izquierda.",
+      "inicio": 21.493,
+      "fin": 22.001
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 22.12,
+      "fin": 22.32
+    },
+    {
+      "texto": "números",
+      "inicio": 22.37,
+      "fin": 22.72
+    },
+    {
+      "texto": "te",
+      "inicio": 22.747,
+      "fin": 22.8
+    },
+    {
+      "texto": "salieron?",
+      "inicio": 22.84,
+      "fin": 23.36
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 23.5,
+      "fin": 24.0
+    },
+    {
+      "texto": "contó",
+      "inicio": 24.064,
+      "fin": 24.48
+    },
+    {
+      "texto": "ocho",
+      "inicio": 24.68,
+      "fin": 25.12
+    },
+    {
+      "texto": "y",
+      "inicio": 25.4,
+      "fin": 25.68
+    },
+    {
+      "texto": "trece.",
+      "inicio": 25.72,
+      "fin": 26.16
+    },
+    {
+      "texto": "¡Dos",
+      "inicio": 26.28,
+      "fin": 26.56
+    },
+    {
+      "texto": "números",
+      "inicio": 26.61,
+      "fin": 26.96
+    },
+    {
+      "texto": "de",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "Fibonacci",
+      "inicio": 27.096,
+      "fin": 27.6
+    },
+    {
+      "texto": "vecinos!",
+      "inicio": 27.64,
+      "fin": 28.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 28.427,
+      "fin": 28.64
+    },
+    {
+      "texto": "te",
+      "inicio": 28.667,
+      "fin": 28.72
+    },
+    {
+      "texto": "salió",
+      "inicio": 28.78,
+      "fin": 29.12
+    },
+    {
+      "texto": "otro",
+      "inicio": 29.184,
+      "fin": 29.44
+    },
+    {
+      "texto": "número,",
+      "inicio": 29.497,
+      "fin": 30.16
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 30.206,
+      "fin": 30.48
+    },
+    {
+      "texto": "otra",
+      "inicio": 30.528,
+      "fin": 30.72
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.78,
+      "fin": 30.96
+    },
+    {
+      "texto": "con",
+      "inicio": 31.02,
+      "fin": 31.2
+    },
+    {
+      "texto": "calma.",
+      "inicio": 31.28,
+      "fin": 31.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.88,
+      "fin": 32.0
+    },
+    {
+      "texto": "si",
+      "inicio": 32.053,
+      "fin": 32.16
+    },
+    {
+      "texto": "sigue",
+      "inicio": 32.213,
+      "fin": 32.48
+    },
+    {
+      "texto": "saliendo",
+      "inicio": 32.52,
+      "fin": 32.96
+    },
+    {
+      "texto": "distinto,",
+      "inicio": 33.008,
+      "fin": 33.76
+    },
+    {
+      "texto": "anótalo",
+      "inicio": 33.84,
+      "fin": 34.24
+    },
+    {
+      "texto": "igual:",
+      "inicio": 34.307,
+      "fin": 34.88
+    },
+    {
+      "texto": "¡acabas",
+      "inicio": 34.94,
+      "fin": 35.36
+    },
+    {
+      "texto": "de",
+      "inicio": 35.387,
+      "fin": 35.44
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 35.496,
+      "fin": 36.0
+    },
+    {
+      "texto": "una",
+      "inicio": 36.1,
+      "fin": 36.4
+    },
+    {
+      "texto": "excepción!",
+      "inicio": 36.448,
+      "fin": 37.2
+    }
+  ]
+}

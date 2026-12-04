@@ -1,0 +1,530 @@
+{
+  "num": "09",
+  "titulo": "Experimento 2: la canica en el loop",
+  "texto": "Ahora construye tu propia montaña rusa. Con tiras de cartulina y cinta, arma en la pared una rampa larga que termine en un loop pequeño. Suelta una canica desde una altura baja. ¿Qué pasa? La canica sube un poco por el loop… y se cae. No tenía suficiente velocidad. Ahora suéltala desde más arriba. ¡Completa la vuelta! Igual que en la montaña rusa, la altura del comienzo se convierte en velocidad. Los ingenieros dicen que hay que soltarla desde más de dos veces y media el radio del loop, y en la práctica, un poquito más. Anota en tu libreta desde qué altura funcionó.",
+  "texto_tts": "Ahora construye tu propia montaña rusa. Con tiras de cartulina y cinta, arma en la pared una rampa larga que termine en un loop pequeño. Suelta una canica desde una altura baja. ¿Qué pasa? La canica sube un poco por el loop… y se cae. No tenía suficiente velocidad. Ahora suéltala desde más arriba. ¡Completa la vuelta! Igual que en la montaña rusa, la altura del comienzo se convierte en velocidad. Los ingenieros dicen que hay que soltarla desde más de dos veces y media el radio del loop, y en la práctica, un poquito más. Anota en tu libreta desde qué altura funcionó.",
+  "modelo": "eleven_v3",
+  "duracion": 39.68,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "construye",
+      "inicio": 0.286,
+      "fin": 0.72
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "propia",
+      "inicio": 0.937,
+      "fin": 1.28
+    },
+    {
+      "texto": "montaña",
+      "inicio": 1.328,
+      "fin": 1.68
+    },
+    {
+      "texto": "rusa.",
+      "inicio": 1.76,
+      "fin": 2.24
+    },
+    {
+      "texto": "Con",
+      "inicio": 2.46,
+      "fin": 3.12
+    },
+    {
+      "texto": "tiras",
+      "inicio": 3.16,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "cartulina",
+      "inicio": 3.568,
+      "fin": 4.08
+    },
+    {
+      "texto": "y",
+      "inicio": 4.12,
+      "fin": 4.16
+    },
+    {
+      "texto": "cinta,",
+      "inicio": 4.2,
+      "fin": 4.8
+    },
+    {
+      "texto": "arma",
+      "inicio": 4.848,
+      "fin": 5.04
+    },
+    {
+      "texto": "en",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "la",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "pared",
+      "inicio": 5.267,
+      "fin": 5.6
+    },
+    {
+      "texto": "una",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "rampa",
+      "inicio": 5.824,
+      "fin": 6.16
+    },
+    {
+      "texto": "larga",
+      "inicio": 6.224,
+      "fin": 6.6
+    },
+    {
+      "texto": "que",
+      "inicio": 6.63,
+      "fin": 6.72
+    },
+    {
+      "texto": "termine",
+      "inicio": 6.752,
+      "fin": 7.12
+    },
+    {
+      "texto": "en",
+      "inicio": 7.147,
+      "fin": 7.2
+    },
+    {
+      "texto": "un",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "loop",
+      "inicio": 7.344,
+      "fin": 7.6
+    },
+    {
+      "texto": "pequeño.",
+      "inicio": 7.667,
+      "fin": 8.32
+    },
+    {
+      "texto": "Suelta",
+      "inicio": 8.72,
+      "fin": 9.36
+    },
+    {
+      "texto": "una",
+      "inicio": 9.4,
+      "fin": 9.52
+    },
+    {
+      "texto": "canica",
+      "inicio": 9.58,
+      "fin": 9.92
+    },
+    {
+      "texto": "desde",
+      "inicio": 9.96,
+      "fin": 10.16
+    },
+    {
+      "texto": "una",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "altura",
+      "inicio": 10.366,
+      "fin": 10.64
+    },
+    {
+      "texto": "baja.",
+      "inicio": 10.72,
+      "fin": 11.12
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 11.32,
+      "fin": 11.6
+    },
+    {
+      "texto": "pasa?",
+      "inicio": 11.68,
+      "fin": 12.08
+    },
+    {
+      "texto": "La",
+      "inicio": 12.347,
+      "fin": 12.88
+    },
+    {
+      "texto": "canica",
+      "inicio": 12.92,
+      "fin": 13.36
+    },
+    {
+      "texto": "sube",
+      "inicio": 13.42,
+      "fin": 13.68
+    },
+    {
+      "texto": "un",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "poco",
+      "inicio": 13.808,
+      "fin": 14.0
+    },
+    {
+      "texto": "por",
+      "inicio": 14.04,
+      "fin": 14.16
+    },
+    {
+      "texto": "el",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "loop…",
+      "inicio": 14.304,
+      "fin": 14.72
+    },
+    {
+      "texto": "y",
+      "inicio": 15.0,
+      "fin": 15.28
+    },
+    {
+      "texto": "se",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "cae.",
+      "inicio": 15.52,
+      "fin": 15.92
+    },
+    {
+      "texto": "No",
+      "inicio": 16.16,
+      "fin": 16.64
+    },
+    {
+      "texto": "tenía",
+      "inicio": 16.707,
+      "fin": 17.04
+    },
+    {
+      "texto": "suficiente",
+      "inicio": 17.1,
+      "fin": 17.76
+    },
+    {
+      "texto": "velocidad.",
+      "inicio": 17.816,
+      "fin": 18.4
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 18.747,
+      "fin": 19.52
+    },
+    {
+      "texto": "suéltala",
+      "inicio": 19.6,
+      "fin": 20.08
+    },
+    {
+      "texto": "desde",
+      "inicio": 20.12,
+      "fin": 20.32
+    },
+    {
+      "texto": "más",
+      "inicio": 20.38,
+      "fin": 20.56
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 20.613,
+      "fin": 21.04
+    },
+    {
+      "texto": "¡Completa",
+      "inicio": 21.28,
+      "fin": 22.0
+    },
+    {
+      "texto": "la",
+      "inicio": 22.027,
+      "fin": 22.08
+    },
+    {
+      "texto": "vuelta!",
+      "inicio": 22.128,
+      "fin": 22.64
+    },
+    {
+      "texto": "Igual",
+      "inicio": 22.96,
+      "fin": 23.68
+    },
+    {
+      "texto": "que",
+      "inicio": 23.72,
+      "fin": 23.84
+    },
+    {
+      "texto": "en",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "la",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "montaña",
+      "inicio": 24.112,
+      "fin": 24.4
+    },
+    {
+      "texto": "rusa,",
+      "inicio": 24.48,
+      "fin": 25.04
+    },
+    {
+      "texto": "la",
+      "inicio": 25.067,
+      "fin": 25.12
+    },
+    {
+      "texto": "altura",
+      "inicio": 25.177,
+      "fin": 25.52
+    },
+    {
+      "texto": "del",
+      "inicio": 25.54,
+      "fin": 25.6
+    },
+    {
+      "texto": "comienzo",
+      "inicio": 25.66,
+      "fin": 26.24
+    },
+    {
+      "texto": "se",
+      "inicio": 26.347,
+      "fin": 26.56
+    },
+    {
+      "texto": "convierte",
+      "inicio": 26.608,
+      "fin": 27.04
+    },
+    {
+      "texto": "en",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "velocidad.",
+      "inicio": 27.176,
+      "fin": 27.76
+    },
+    {
+      "texto": "Los",
+      "inicio": 28.04,
+      "fin": 28.88
+    },
+    {
+      "texto": "ingenieros",
+      "inicio": 28.933,
+      "fin": 29.44
+    },
+    {
+      "texto": "dicen",
+      "inicio": 29.48,
+      "fin": 29.68
+    },
+    {
+      "texto": "que",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "texto": "hay",
+      "inicio": 29.86,
+      "fin": 29.92
+    },
+    {
+      "texto": "que",
+      "inicio": 29.96,
+      "fin": 30.08
+    },
+    {
+      "texto": "soltarla",
+      "inicio": 30.14,
+      "fin": 30.56
+    },
+    {
+      "texto": "desde",
+      "inicio": 30.613,
+      "fin": 30.88
+    },
+    {
+      "texto": "más",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "texto": "de",
+      "inicio": 31.253,
+      "fin": 31.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.4,
+      "fin": 31.52
+    },
+    {
+      "texto": "veces",
+      "inicio": 31.587,
+      "fin": 31.92
+    },
+    {
+      "texto": "y",
+      "inicio": 31.96,
+      "fin": 32.0
+    },
+    {
+      "texto": "media",
+      "inicio": 32.067,
+      "fin": 32.4
+    },
+    {
+      "texto": "el",
+      "inicio": 32.507,
+      "fin": 32.72
+    },
+    {
+      "texto": "radio",
+      "inicio": 32.773,
+      "fin": 33.04
+    },
+    {
+      "texto": "del",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "texto": "loop,",
+      "inicio": 33.264,
+      "fin": 34.08
+    },
+    {
+      "texto": "y",
+      "inicio": 34.12,
+      "fin": 34.16
+    },
+    {
+      "texto": "en",
+      "inicio": 34.187,
+      "fin": 34.24
+    },
+    {
+      "texto": "la",
+      "inicio": 34.267,
+      "fin": 34.32
+    },
+    {
+      "texto": "práctica,",
+      "inicio": 34.38,
+      "fin": 35.2
+    },
+    {
+      "texto": "un",
+      "inicio": 35.227,
+      "fin": 35.28
+    },
+    {
+      "texto": "poquito",
+      "inicio": 35.333,
+      "fin": 35.68
+    },
+    {
+      "texto": "más.",
+      "inicio": 35.76,
+      "fin": 36.16
+    },
+    {
+      "texto": "Anota",
+      "inicio": 36.427,
+      "fin": 37.2
+    },
+    {
+      "texto": "en",
+      "inicio": 37.227,
+      "fin": 37.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "libreta",
+      "inicio": 37.4,
+      "fin": 37.92
+    },
+    {
+      "texto": "desde",
+      "inicio": 38.0,
+      "fin": 38.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 38.46,
+      "fin": 38.64
+    },
+    {
+      "texto": "altura",
+      "inicio": 38.697,
+      "fin": 39.04
+    },
+    {
+      "texto": "funcionó.",
+      "inicio": 39.09,
+      "fin": 39.68
+    }
+  ]
+}

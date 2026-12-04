@@ -1,0 +1,77 @@
+{
+  "titulo": "¿Por qué 23 personas bastan para tener más del 50 % de probabilidad de compartir cumpleaños?",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "En tu salón hay veintitrés estudiantes. ¿Qué tan probable es que dos de ellos cumplan años el mismo día? El año tiene trescientos sesenta y cinco días, así que parece casi imposible. La mayoría de la gente diría que un diez por ciento, quizás menos. Pero la respuesta real es más de la mitad: un cincuenta coma siete por ciento. Un video animado de ciencia para estudiantes de bachillerato (9.º a 11.º).",
+  "aprenderas": [
+    "Primero, las reglas del juego",
+    "El secreto está en las parejas",
+    "El truco del complemento",
+    "La cuenta paso a paso",
+    "La mitad de 365",
+    "Simula 20 salones en una hoja de cálculo"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "Primero, las reglas del juego",
+    "04": "El secreto está en las parejas",
+    "05": "El truco del complemento",
+    "06": "La cuenta paso a paso",
+    "07": "El error típico: la mitad de 365",
+    "08": "Experimento: simula 20 salones en una hoja de cálculo",
+    "09": "¿Y en la vida real?",
+    "10": "Caso actual: las selecciones del Mundial 2026",
+    "11": "Curiosidad histórica: un problema de café",
+    "12": "Reto final: un salón de treinta",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Problema del cumpleaños: Fuentes: https://ecroot.math.gatech.edu/ (material citado por Edwin) · https://www.britannica.com/science/probability/The-birthday-problem",
+    "Historia: se atribuye a Harold Davenport (~1927, sin publicar). Richard von Mises publicó un análisis en 1939. Fuente: https://mathworld.wolfram.com/BirthdayProblem.html",
+    "Aplicación: el «ataque de cumpleaños» en criptografía (colisiones de funciones hash). Fuente: https://www.britannica.com/topic/birthday-attack (verificar)",
+    "Las listas de cada selección del Mundial 2026 tienen 26 jugadores. Fuente: https://inside.fifa.com/ (reglamento del Mundial 26)",
+    "En la realidad, los nacimientos no son uniformes (hay meses con más), y eso aumenta un poco la probabilidad de coincidencia. Fuente: https://mathworld.wolfram.com/BirthdayProblem.html"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Matemáticas",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "paradoja del cumpleaños",
+    "problema del cumpleaños",
+    "probabilidad de compartir cumpleaños",
+    "23 personas 50 %",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Matemáticas curiosas",
+  "programar": "2027-04-21 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "23 personas y dos cumplen el mismo día 🎂 #shorts",
+      "descripcion": "Parece imposible, porque el año tiene trescientos sesenta y cinco días. Pero no comparamos personas: comparamos parejas. Con veintitrés personas hay doscientas cincuenta y tres parejas posibles. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "paradoja del cumpleaños",
+        "problema del cumpleaños",
+        "probabilidad de compartir cumpleaños"
+      ],
+      "programar": "2027-04-22 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "¿Dos jugadores de tu selección cumplen el mismo día? ⚽ #shorts",
+      "descripcion": "Casi un sesenta por ciento. Con veintiséis personas hay trescientas veinticinco parejas posibles, y eso hace que coincidir sea más fácil de lo que crees. En el Mundial de dos mil veintiséis hubo cuarenta y ocho selecciones. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "paradoja del cumpleaños",
+        "problema del cumpleaños",
+        "probabilidad de compartir cumpleaños"
+      ],
+      "programar": "2027-04-23 18:00"
+    }
+  ]
+}

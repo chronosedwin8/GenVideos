@@ -1,0 +1,352 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Debajo del vidrio hay una cuadrícula de condensadores diminutos. Un condensador son dos placas que guardan un poquito de carga eléctrica. Tu dedo conduce la electricidad, y cuando tocas la pantalla, cambia la carga de los condensadores de ese punto. El celular mide ese cambio y sabe dónde estás. Por eso no funciona con guantes gruesos: el guante no conduce. Tu dedo también es parte del circuito.",
+  "texto_tts": "Debajo del vidrio hay una cuadrícula de condensadores diminutos. Un condensador son dos placas que guardan un poquito de carga eléctrica. Tu dedo conduce la electricidad, y cuando tocas la pantalla, cambia la carga de los condensadores de ese punto. El celular mide ese cambio y sabe dónde estás. Por eso no funciona con guantes gruesos: el guante no conduce. {tempo}Tu dedo también es parte del circuito.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 27.93,
+  "palabras": [
+    {
+      "texto": "Debajo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "del",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "vidrio",
+      "inicio": 0.62,
+      "fin": 1.04
+    },
+    {
+      "texto": "hay",
+      "inicio": 1.1,
+      "fin": 1.28
+    },
+    {
+      "texto": "una",
+      "inicio": 1.32,
+      "fin": 1.44
+    },
+    {
+      "texto": "cuadrícula",
+      "inicio": 1.493,
+      "fin": 2.24
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.64
+    },
+    {
+      "texto": "condensadores",
+      "inicio": 2.688,
+      "fin": 3.44
+    },
+    {
+      "texto": "diminutos.",
+      "inicio": 3.493,
+      "fin": 4.24
+    },
+    {
+      "texto": "Un",
+      "inicio": 4.32,
+      "fin": 4.48
+    },
+    {
+      "texto": "condensador",
+      "inicio": 4.528,
+      "fin": 5.12
+    },
+    {
+      "texto": "son",
+      "inicio": 5.24,
+      "fin": 5.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.72,
+      "fin": 6.08
+    },
+    {
+      "texto": "placas",
+      "inicio": 6.16,
+      "fin": 6.64
+    },
+    {
+      "texto": "que",
+      "inicio": 6.7,
+      "fin": 6.88
+    },
+    {
+      "texto": "guardan",
+      "inicio": 6.92,
+      "fin": 7.2
+    },
+    {
+      "texto": "un",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "poquito",
+      "inicio": 7.387,
+      "fin": 7.68
+    },
+    {
+      "texto": "de",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "carga",
+      "inicio": 7.8,
+      "fin": 8.0
+    },
+    {
+      "texto": "eléctrica.",
+      "inicio": 8.04,
+      "fin": 8.64
+    },
+    {
+      "texto": "Tu",
+      "inicio": 9.04,
+      "fin": 9.84
+    },
+    {
+      "texto": "dedo",
+      "inicio": 9.92,
+      "fin": 10.24
+    },
+    {
+      "texto": "conduce",
+      "inicio": 10.34,
+      "fin": 10.88
+    },
+    {
+      "texto": "la",
+      "inicio": 10.907,
+      "fin": 10.96
+    },
+    {
+      "texto": "electricidad,",
+      "inicio": 11.004,
+      "fin": 12.16
+    },
+    {
+      "texto": "y",
+      "inicio": 12.24,
+      "fin": 12.32
+    },
+    {
+      "texto": "cuando",
+      "inicio": 12.354,
+      "fin": 12.56
+    },
+    {
+      "texto": "tocas",
+      "inicio": 12.64,
+      "fin": 12.96
+    },
+    {
+      "texto": "la",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "pantalla,",
+      "inicio": 13.182,
+      "fin": 13.92
+    },
+    {
+      "texto": "cambia",
+      "inicio": 13.968,
+      "fin": 14.24
+    },
+    {
+      "texto": "la",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "carga",
+      "inicio": 14.387,
+      "fin": 14.72
+    },
+    {
+      "texto": "de",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "los",
+      "inicio": 14.82,
+      "fin": 14.88
+    },
+    {
+      "texto": "condensadores",
+      "inicio": 14.928,
+      "fin": 15.6
+    },
+    {
+      "texto": "de",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "ese",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "punto.",
+      "inicio": 15.92,
+      "fin": 16.4
+    },
+    {
+      "texto": "El",
+      "inicio": 16.667,
+      "fin": 17.2
+    },
+    {
+      "texto": "celular",
+      "inicio": 17.27,
+      "fin": 17.76
+    },
+    {
+      "texto": "mide",
+      "inicio": 17.8,
+      "fin": 18.0
+    },
+    {
+      "texto": "ese",
+      "inicio": 18.06,
+      "fin": 18.24
+    },
+    {
+      "texto": "cambio",
+      "inicio": 18.309,
+      "fin": 18.72
+    },
+    {
+      "texto": "y",
+      "inicio": 18.88,
+      "fin": 19.04
+    },
+    {
+      "texto": "sabe",
+      "inicio": 19.12,
+      "fin": 19.44
+    },
+    {
+      "texto": "dónde",
+      "inicio": 19.573,
+      "fin": 19.92
+    },
+    {
+      "texto": "estás.",
+      "inicio": 19.98,
+      "fin": 20.56
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.78,
+      "fin": 21.44
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.48,
+      "fin": 21.6
+    },
+    {
+      "texto": "no",
+      "inicio": 21.653,
+      "fin": 21.76
+    },
+    {
+      "texto": "funciona",
+      "inicio": 21.804,
+      "fin": 22.16
+    },
+    {
+      "texto": "con",
+      "inicio": 22.2,
+      "fin": 22.32
+    },
+    {
+      "texto": "guantes",
+      "inicio": 22.373,
+      "fin": 22.72
+    },
+    {
+      "texto": "gruesos:",
+      "inicio": 22.773,
+      "fin": 23.44
+    },
+    {
+      "texto": "el",
+      "inicio": 23.467,
+      "fin": 23.52
+    },
+    {
+      "texto": "guante",
+      "inicio": 23.573,
+      "fin": 24.0
+    },
+    {
+      "texto": "no",
+      "inicio": 24.08,
+      "fin": 24.24
+    },
+    {
+      "texto": "conduce.",
+      "inicio": 24.3,
+      "fin": 24.88
+    },
+    {
+      "texto": "Tu",
+      "inicio": 25.13,
+      "fin": 25.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dedo",
+      "inicio": 25.37,
+      "fin": 25.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "también",
+      "inicio": 25.86,
+      "fin": 26.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "es",
+      "inicio": 26.57,
+      "fin": 26.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "parte",
+      "inicio": 26.797,
+      "fin": 27.13,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 27.17,
+      "fin": 27.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "circuito.",
+      "inicio": 27.35,
+      "fin": 27.93,
+      "voz": "tempo"
+    }
+  ]
+}

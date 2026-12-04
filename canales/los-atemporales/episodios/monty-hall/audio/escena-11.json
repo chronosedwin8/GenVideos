@@ -1,0 +1,525 @@
+{
+  "num": "11",
+  "titulo": "Reto final: cuatro puertas",
+  "texto": "Tu reto. Ahora hay cuatro puertas y un solo carro. Eliges la puerta uno. El presentador, que sabe dónde está el carro, abre dos puertas con cabras. Quedan cerradas la tuya y la cuatro. ¿Cuál es la probabilidad de ganar si te quedas, y si cambias? A: un cuarto y tres cuartos. B: mitad y mitad. C: un tercio y dos tercios. Cinco segundos. ¡La respuesta es la A! Tu puerta conserva un cuarto. Los tres cuartos restantes se concentran en la puerta cuatro. Cuéntame en los comentarios: ¿cómo lo resolviste? Y si te animas, juega con tres cartas y comprueba el resultado.",
+  "texto_tts": "Tu reto. Ahora hay cuatro puertas y un solo carro. Eliges la puerta uno. El presentador, que sabe dónde está el carro, abre dos puertas con cabras. Quedan cerradas la tuya y la cuatro. ¿Cuál es la probabilidad de ganar si te quedas, y si cambias? A: un cuarto y tres cuartos. B: mitad y mitad. C: un tercio y dos tercios. Cinco segundos. ¡La respuesta es la A! Tu puerta conserva un cuarto. Los tres cuartos restantes se concentran en la puerta cuatro. Cuéntame en los comentarios: ¿cómo lo resolviste? Y si te animas, juega con tres cartas y comprueba el resultado.",
+  "modelo": "eleven_v3",
+  "duracion": 52.4,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.24,
+      "fin": 0.72
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 1.093,
+      "fin": 1.92
+    },
+    {
+      "texto": "hay",
+      "inicio": 1.98,
+      "fin": 2.16
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 2.194,
+      "fin": 2.4
+    },
+    {
+      "texto": "puertas",
+      "inicio": 2.48,
+      "fin": 3.28
+    },
+    {
+      "texto": "y",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "un",
+      "inicio": 3.573,
+      "fin": 3.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 3.744,
+      "fin": 4.0
+    },
+    {
+      "texto": "carro.",
+      "inicio": 4.067,
+      "fin": 4.56
+    },
+    {
+      "texto": "Eliges",
+      "inicio": 4.907,
+      "fin": 5.84
+    },
+    {
+      "texto": "la",
+      "inicio": 5.867,
+      "fin": 5.92
+    },
+    {
+      "texto": "puerta",
+      "inicio": 5.973,
+      "fin": 6.32
+    },
+    {
+      "texto": "uno.",
+      "inicio": 6.42,
+      "fin": 6.8
+    },
+    {
+      "texto": "El",
+      "inicio": 7.12,
+      "fin": 7.76
+    },
+    {
+      "texto": "presentador,",
+      "inicio": 7.81,
+      "fin": 8.56
+    },
+    {
+      "texto": "que",
+      "inicio": 8.58,
+      "fin": 8.64
+    },
+    {
+      "texto": "sabe",
+      "inicio": 8.704,
+      "fin": 8.96
+    },
+    {
+      "texto": "dónde",
+      "inicio": 8.987,
+      "fin": 9.12
+    },
+    {
+      "texto": "está",
+      "inicio": 9.152,
+      "fin": 9.28
+    },
+    {
+      "texto": "el",
+      "inicio": 9.333,
+      "fin": 9.44
+    },
+    {
+      "texto": "carro,",
+      "inicio": 9.507,
+      "fin": 10.32
+    },
+    {
+      "texto": "abre",
+      "inicio": 10.384,
+      "fin": 10.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.68,
+      "fin": 10.8
+    },
+    {
+      "texto": "puertas",
+      "inicio": 10.853,
+      "fin": 11.28
+    },
+    {
+      "texto": "con",
+      "inicio": 11.32,
+      "fin": 11.44
+    },
+    {
+      "texto": "cabras.",
+      "inicio": 11.52,
+      "fin": 12.16
+    },
+    {
+      "texto": "Quedan",
+      "inicio": 12.44,
+      "fin": 12.88
+    },
+    {
+      "texto": "cerradas",
+      "inicio": 12.928,
+      "fin": 13.36
+    },
+    {
+      "texto": "la",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "tuya",
+      "inicio": 13.52,
+      "fin": 13.92
+    },
+    {
+      "texto": "y",
+      "inicio": 14.12,
+      "fin": 14.32
+    },
+    {
+      "texto": "la",
+      "inicio": 14.347,
+      "fin": 14.4
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 14.469,
+      "fin": 14.96
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 15.48,
+      "fin": 16.08
+    },
+    {
+      "texto": "es",
+      "inicio": 16.107,
+      "fin": 16.16
+    },
+    {
+      "texto": "la",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 16.288,
+      "fin": 16.88
+    },
+    {
+      "texto": "de",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "ganar",
+      "inicio": 17.02,
+      "fin": 17.36
+    },
+    {
+      "texto": "si",
+      "inicio": 17.52,
+      "fin": 17.84
+    },
+    {
+      "texto": "te",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "quedas,",
+      "inicio": 18.048,
+      "fin": 18.72
+    },
+    {
+      "texto": "y",
+      "inicio": 19.0,
+      "fin": 19.28
+    },
+    {
+      "texto": "si",
+      "inicio": 19.333,
+      "fin": 19.44
+    },
+    {
+      "texto": "cambias?",
+      "inicio": 19.52,
+      "fin": 20.24
+    },
+    {
+      "texto": "A:",
+      "inicio": 20.8,
+      "fin": 21.6
+    },
+    {
+      "texto": "un",
+      "inicio": 21.787,
+      "fin": 22.16
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 22.24,
+      "fin": 22.72
+    },
+    {
+      "texto": "y",
+      "inicio": 22.88,
+      "fin": 23.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.088,
+      "fin": 23.28
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 23.36,
+      "fin": 24.16
+    },
+    {
+      "texto": "B:",
+      "inicio": 24.6,
+      "fin": 25.12
+    },
+    {
+      "texto": "mitad",
+      "inicio": 25.28,
+      "fin": 25.92
+    },
+    {
+      "texto": "y",
+      "inicio": 26.0,
+      "fin": 26.08
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 26.14,
+      "fin": 26.64
+    },
+    {
+      "texto": "C:",
+      "inicio": 27.16,
+      "fin": 27.84
+    },
+    {
+      "texto": "un",
+      "inicio": 28.027,
+      "fin": 28.4
+    },
+    {
+      "texto": "tercio",
+      "inicio": 28.5,
+      "fin": 29.04
+    },
+    {
+      "texto": "y",
+      "inicio": 29.2,
+      "fin": 29.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.4,
+      "fin": 29.52
+    },
+    {
+      "texto": "tercios.",
+      "inicio": 29.62,
+      "fin": 30.48
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 30.72,
+      "fin": 31.6
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 31.68,
+      "fin": 32.48
+    },
+    {
+      "texto": "¡La",
+      "inicio": 33.04,
+      "fin": 33.68
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 33.752,
+      "fin": 34.4
+    },
+    {
+      "texto": "es",
+      "inicio": 34.533,
+      "fin": 34.8
+    },
+    {
+      "texto": "la",
+      "inicio": 34.853,
+      "fin": 34.96
+    },
+    {
+      "texto": "A!",
+      "inicio": 35.08,
+      "fin": 35.36
+    },
+    {
+      "texto": "Tu",
+      "inicio": 35.68,
+      "fin": 36.32
+    },
+    {
+      "texto": "puerta",
+      "inicio": 36.373,
+      "fin": 36.8
+    },
+    {
+      "texto": "conserva",
+      "inicio": 36.86,
+      "fin": 37.36
+    },
+    {
+      "texto": "un",
+      "inicio": 37.493,
+      "fin": 37.76
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 37.813,
+      "fin": 38.4
+    },
+    {
+      "texto": "Los",
+      "inicio": 38.58,
+      "fin": 39.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 39.168,
+      "fin": 39.36
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 39.413,
+      "fin": 39.76
+    },
+    {
+      "texto": "restantes",
+      "inicio": 39.824,
+      "fin": 40.56
+    },
+    {
+      "texto": "se",
+      "inicio": 40.64,
+      "fin": 40.8
+    },
+    {
+      "texto": "concentran",
+      "inicio": 40.87,
+      "fin": 41.52
+    },
+    {
+      "texto": "en",
+      "inicio": 41.6,
+      "fin": 41.76
+    },
+    {
+      "texto": "la",
+      "inicio": 41.813,
+      "fin": 41.92
+    },
+    {
+      "texto": "puerta",
+      "inicio": 41.973,
+      "fin": 42.64
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 42.709,
+      "fin": 43.28
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 43.707,
+      "fin": 44.88
+    },
+    {
+      "texto": "en",
+      "inicio": 44.907,
+      "fin": 44.96
+    },
+    {
+      "texto": "los",
+      "inicio": 44.98,
+      "fin": 45.04
+    },
+    {
+      "texto": "comentarios:",
+      "inicio": 45.093,
+      "fin": 45.84
+    },
+    {
+      "texto": "¿cómo",
+      "inicio": 46.08,
+      "fin": 46.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 46.507,
+      "fin": 46.56
+    },
+    {
+      "texto": "resolviste?",
+      "inicio": 46.62,
+      "fin": 47.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 47.8,
+      "fin": 48.16
+    },
+    {
+      "texto": "si",
+      "inicio": 48.187,
+      "fin": 48.24
+    },
+    {
+      "texto": "te",
+      "inicio": 48.267,
+      "fin": 48.32
+    },
+    {
+      "texto": "animas,",
+      "inicio": 48.384,
+      "fin": 49.36
+    },
+    {
+      "texto": "juega",
+      "inicio": 49.4,
+      "fin": 49.68
+    },
+    {
+      "texto": "con",
+      "inicio": 49.74,
+      "fin": 49.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 49.968,
+      "fin": 50.16
+    },
+    {
+      "texto": "cartas",
+      "inicio": 50.24,
+      "fin": 50.8
+    },
+    {
+      "texto": "y",
+      "inicio": 50.96,
+      "fin": 51.12
+    },
+    {
+      "texto": "comprueba",
+      "inicio": 51.173,
+      "fin": 51.6
+    },
+    {
+      "texto": "el",
+      "inicio": 51.627,
+      "fin": 51.68
+    },
+    {
+      "texto": "resultado.",
+      "inicio": 51.736,
+      "fin": 52.4
+    }
+  ]
+}

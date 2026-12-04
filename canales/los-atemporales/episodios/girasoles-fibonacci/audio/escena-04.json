@@ -1,0 +1,450 @@
+{
+  "num": "04",
+  "titulo": "La sucesión de Fibonacci",
+  "texto": "Esta es la sucesión de Fibonacci. Empieza así: uno, uno. ¿Y luego? La regla es: cada número es la suma de los dos anteriores. Uno más uno, dos. Uno más dos, tres. Dos más tres, cinco. Tres más cinco, ocho. Cinco más ocho, trece. Sigue tú en tu cabeza: ocho más trece… ¡veintiuno! Trece más veintiuno, treinta y cuatro. Veintiuno más treinta y cuatro, cincuenta y cinco. ¡Mira! Ahí aparecen el treinta y cuatro y el cincuenta y cinco del girasol de Sofi. ¿Será casualidad? Vamos a investigarlo.",
+  "texto_tts": "Esta es la sucesión de Fibonacci. Empieza así: uno, uno. ¿Y luego? La regla es: cada número es la suma de los dos anteriores. Uno más uno, dos. Uno más dos, tres. Dos más tres, cinco. Tres más cinco, ocho. Cinco más ocho, trece. Sigue tú en tu cabeza: ocho más trece… ¡veintiuno! Trece más veintiuno, treinta y cuatro. Veintiuno más treinta y cuatro, cincuenta y cinco. ¡Mira! Ahí aparecen el treinta y cuatro y el cincuenta y cinco del girasol de Sofi. ¿Será casualidad? Vamos a investigarlo.",
+  "modelo": "eleven_v3",
+  "duracion": 41.76,
+  "palabras": [
+    {
+      "texto": "Esta",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "es",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "la",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 0.453,
+      "fin": 0.88
+    },
+    {
+      "texto": "de",
+      "inicio": 0.907,
+      "fin": 0.96
+    },
+    {
+      "texto": "Fibonacci.",
+      "inicio": 1.04,
+      "fin": 1.88
+    },
+    {
+      "texto": "Empieza",
+      "inicio": 1.91,
+      "fin": 2.16
+    },
+    {
+      "texto": "así:",
+      "inicio": 2.24,
+      "fin": 2.72
+    },
+    {
+      "texto": "uno,",
+      "inicio": 2.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "uno.",
+      "inicio": 4.08,
+      "fin": 4.4
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 4.52,
+      "fin": 4.84
+    },
+    {
+      "texto": "luego?",
+      "inicio": 4.873,
+      "fin": 5.44
+    },
+    {
+      "texto": "La",
+      "inicio": 5.627,
+      "fin": 6.0
+    },
+    {
+      "texto": "regla",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "es:",
+      "inicio": 6.613,
+      "fin": 6.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "número",
+      "inicio": 7.429,
+      "fin": 7.84
+    },
+    {
+      "texto": "es",
+      "inicio": 7.92,
+      "fin": 8.08
+    },
+    {
+      "texto": "la",
+      "inicio": 8.133,
+      "fin": 8.24
+    },
+    {
+      "texto": "suma",
+      "inicio": 8.288,
+      "fin": 8.48
+    },
+    {
+      "texto": "de",
+      "inicio": 8.507,
+      "fin": 8.56
+    },
+    {
+      "texto": "los",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.78,
+      "fin": 8.96
+    },
+    {
+      "texto": "anteriores.",
+      "inicio": 9.0,
+      "fin": 9.92
+    },
+    {
+      "texto": "Uno",
+      "inicio": 10.06,
+      "fin": 10.48
+    },
+    {
+      "texto": "más",
+      "inicio": 10.54,
+      "fin": 10.72
+    },
+    {
+      "texto": "uno,",
+      "inicio": 10.78,
+      "fin": 11.36
+    },
+    {
+      "texto": "dos.",
+      "inicio": 11.46,
+      "fin": 11.84
+    },
+    {
+      "texto": "Uno",
+      "inicio": 12.0,
+      "fin": 12.48
+    },
+    {
+      "texto": "más",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "dos,",
+      "inicio": 12.78,
+      "fin": 13.2
+    },
+    {
+      "texto": "tres.",
+      "inicio": 13.28,
+      "fin": 14.32
+    },
+    {
+      "texto": "Dos",
+      "inicio": 14.34,
+      "fin": 14.4
+    },
+    {
+      "texto": "más",
+      "inicio": 14.48,
+      "fin": 14.72
+    },
+    {
+      "texto": "tres,",
+      "inicio": 14.784,
+      "fin": 15.28
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 15.36,
+      "fin": 16.4
+    },
+    {
+      "texto": "Tres",
+      "inicio": 16.44,
+      "fin": 16.56
+    },
+    {
+      "texto": "más",
+      "inicio": 16.62,
+      "fin": 16.8
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 16.867,
+      "fin": 17.52
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 17.6,
+      "fin": 18.24
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 18.4,
+      "fin": 19.04
+    },
+    {
+      "texto": "más",
+      "inicio": 19.1,
+      "fin": 19.28
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 19.36,
+      "fin": 20.0
+    },
+    {
+      "texto": "trece.",
+      "inicio": 20.04,
+      "fin": 20.48
+    },
+    {
+      "texto": "Sigue",
+      "inicio": 20.84,
+      "fin": 21.44
+    },
+    {
+      "texto": "tú",
+      "inicio": 21.493,
+      "fin": 21.6
+    },
+    {
+      "texto": "en",
+      "inicio": 21.627,
+      "fin": 21.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.707,
+      "fin": 21.76
+    },
+    {
+      "texto": "cabeza:",
+      "inicio": 21.829,
+      "fin": 22.96
+    },
+    {
+      "texto": "ocho",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "texto": "más",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "texto": "trece…",
+      "inicio": 23.56,
+      "fin": 24.4
+    },
+    {
+      "texto": "¡veintiuno!",
+      "inicio": 24.42,
+      "fin": 25.36
+    },
+    {
+      "texto": "Trece",
+      "inicio": 25.54,
+      "fin": 26.16
+    },
+    {
+      "texto": "más",
+      "inicio": 26.22,
+      "fin": 26.4
+    },
+    {
+      "texto": "veintiuno,",
+      "inicio": 26.427,
+      "fin": 27.36
+    },
+    {
+      "texto": "treinta",
+      "inicio": 27.4,
+      "fin": 27.68
+    },
+    {
+      "texto": "y",
+      "inicio": 27.72,
+      "fin": 27.76
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 27.817,
+      "fin": 28.56
+    },
+    {
+      "texto": "Veintiuno",
+      "inicio": 28.72,
+      "fin": 29.44
+    },
+    {
+      "texto": "más",
+      "inicio": 29.5,
+      "fin": 29.68
+    },
+    {
+      "texto": "treinta",
+      "inicio": 29.72,
+      "fin": 30.0
+    },
+    {
+      "texto": "y",
+      "inicio": 30.08,
+      "fin": 30.16
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 30.217,
+      "fin": 31.04
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 31.12,
+      "fin": 31.68
+    },
+    {
+      "texto": "y",
+      "inicio": 31.8,
+      "fin": 31.92
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 31.987,
+      "fin": 32.72
+    },
+    {
+      "texto": "¡Mira!",
+      "inicio": 32.92,
+      "fin": 33.44
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 33.627,
+      "fin": 34.16
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 34.187,
+      "fin": 34.56
+    },
+    {
+      "texto": "el",
+      "inicio": 34.64,
+      "fin": 34.8
+    },
+    {
+      "texto": "treinta",
+      "inicio": 34.84,
+      "fin": 35.12
+    },
+    {
+      "texto": "y",
+      "inicio": 35.2,
+      "fin": 35.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 35.326,
+      "fin": 35.6
+    },
+    {
+      "texto": "y",
+      "inicio": 35.72,
+      "fin": 35.84
+    },
+    {
+      "texto": "el",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 36.04,
+      "fin": 36.48
+    },
+    {
+      "texto": "y",
+      "inicio": 36.56,
+      "fin": 36.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 36.68,
+      "fin": 36.88
+    },
+    {
+      "texto": "del",
+      "inicio": 36.96,
+      "fin": 37.2
+    },
+    {
+      "texto": "girasol",
+      "inicio": 37.26,
+      "fin": 37.68
+    },
+    {
+      "texto": "de",
+      "inicio": 37.707,
+      "fin": 37.76
+    },
+    {
+      "texto": "Sofi.",
+      "inicio": 37.84,
+      "fin": 38.48
+    },
+    {
+      "texto": "¿Será",
+      "inicio": 38.72,
+      "fin": 39.32
+    },
+    {
+      "texto": "casualidad?",
+      "inicio": 39.349,
+      "fin": 39.84
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 40.2,
+      "fin": 40.72
+    },
+    {
+      "texto": "a",
+      "inicio": 40.76,
+      "fin": 40.8
+    },
+    {
+      "texto": "investigarlo.",
+      "inicio": 40.844,
+      "fin": 41.76
+    }
+  ]
+}

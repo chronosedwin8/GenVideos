@@ -1,0 +1,550 @@
+{
+  "num": "07",
+  "titulo": "El error típico: el «o» del lenguaje y el «o» de la lógica",
+  "texto": "Aquí viene el error típico. En el lenguaje de todos los días, cuando alguien pregunta: ¿quieres té o café?, normalmente esperas que elijas uno solo. Pero en lógica, la compuerta OR también acepta los dos. Al «o» que solo acepta uno se le llama o exclusivo, o XOR. En mis clases de Scratch esto aparece muchísimo. Los estudiantes programan: si toca al enemigo, o no tiene escudo, pierde una vida. ¡Y el personaje pierde vidas aunque tenga el escudo puesto! Cuando hacemos la tabla de verdad en la pizarra, se dan cuenta de que necesitaban una y, no una o. Programar es, en gran parte, pensar con lógica.",
+  "texto_tts": "Aquí viene el error típico. En el lenguaje de todos los días, cuando alguien pregunta: ¿quieres té o café?, normalmente esperas que elijas uno solo. Pero en lógica, la compuerta OR también acepta los dos. Al «o» que solo acepta uno se le llama o exclusivo, o XOR. En mis clases de Scratch esto aparece muchísimo. Los estudiantes programan: si toca al enemigo, o no tiene escudo, pierde una vida. ¡Y el personaje pierde vidas aunque tenga el escudo puesto! Cuando hacemos la tabla de verdad en la pizarra, se dan cuenta de que necesitaban una y, no una o. Programar es, en gran parte, pensar con lógica.",
+  "modelo": "eleven_v3",
+  "duracion": 47.52,
+  "palabras": [
+    {
+      "texto": "Aquí",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "viene",
+      "inicio": 0.427,
+      "fin": 0.56
+    },
+    {
+      "texto": "el",
+      "inicio": 0.64,
+      "fin": 0.8
+    },
+    {
+      "texto": "error",
+      "inicio": 0.853,
+      "fin": 1.12
+    },
+    {
+      "texto": "típico.",
+      "inicio": 1.227,
+      "fin": 1.84
+    },
+    {
+      "texto": "En",
+      "inicio": 2.027,
+      "fin": 2.4
+    },
+    {
+      "texto": "el",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "lenguaje",
+      "inicio": 2.52,
+      "fin": 3.04
+    },
+    {
+      "texto": "de",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.16,
+      "fin": 3.36
+    },
+    {
+      "texto": "los",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "días,",
+      "inicio": 3.616,
+      "fin": 4.48
+    },
+    {
+      "texto": "cuando",
+      "inicio": 4.526,
+      "fin": 4.8
+    },
+    {
+      "texto": "alguien",
+      "inicio": 4.83,
+      "fin": 5.04
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 5.102,
+      "fin": 5.68
+    },
+    {
+      "texto": "¿quieres",
+      "inicio": 5.8,
+      "fin": 6.24
+    },
+    {
+      "texto": "té",
+      "inicio": 6.4,
+      "fin": 6.72
+    },
+    {
+      "texto": "o",
+      "inicio": 6.84,
+      "fin": 6.96
+    },
+    {
+      "texto": "café?,",
+      "inicio": 7.072,
+      "fin": 8.32
+    },
+    {
+      "texto": "normalmente",
+      "inicio": 8.377,
+      "fin": 8.96
+    },
+    {
+      "texto": "esperas",
+      "inicio": 9.013,
+      "fin": 9.36
+    },
+    {
+      "texto": "que",
+      "inicio": 9.38,
+      "fin": 9.44
+    },
+    {
+      "texto": "elijas",
+      "inicio": 9.493,
+      "fin": 9.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 9.9,
+      "fin": 10.08
+    },
+    {
+      "texto": "solo.",
+      "inicio": 10.16,
+      "fin": 10.56
+    },
+    {
+      "texto": "Pero",
+      "inicio": 10.768,
+      "fin": 11.6
+    },
+    {
+      "texto": "en",
+      "inicio": 11.627,
+      "fin": 11.68
+    },
+    {
+      "texto": "lógica,",
+      "inicio": 11.76,
+      "fin": 12.48
+    },
+    {
+      "texto": "la",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 12.624,
+      "fin": 13.2
+    },
+    {
+      "texto": "OR",
+      "inicio": 13.467,
+      "fin": 14.0
+    },
+    {
+      "texto": "también",
+      "inicio": 14.07,
+      "fin": 14.56
+    },
+    {
+      "texto": "acepta",
+      "inicio": 14.627,
+      "fin": 15.04
+    },
+    {
+      "texto": "los",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "dos.",
+      "inicio": 15.28,
+      "fin": 15.68
+    },
+    {
+      "texto": "Al",
+      "inicio": 16.027,
+      "fin": 16.72
+    },
+    {
+      "texto": "«o»",
+      "inicio": 16.84,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.3,
+      "fin": 17.6
+    },
+    {
+      "texto": "solo",
+      "inicio": 17.648,
+      "fin": 17.84
+    },
+    {
+      "texto": "acepta",
+      "inicio": 17.893,
+      "fin": 18.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.34,
+      "fin": 18.64
+    },
+    {
+      "texto": "se",
+      "inicio": 18.747,
+      "fin": 18.96
+    },
+    {
+      "texto": "le",
+      "inicio": 18.987,
+      "fin": 19.04
+    },
+    {
+      "texto": "llama",
+      "inicio": 19.093,
+      "fin": 19.36
+    },
+    {
+      "texto": "o",
+      "inicio": 19.56,
+      "fin": 19.76
+    },
+    {
+      "texto": "exclusivo,",
+      "inicio": 19.84,
+      "fin": 20.88
+    },
+    {
+      "texto": "o",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "texto": "XOR.",
+      "inicio": 21.24,
+      "fin": 22.0
+    },
+    {
+      "texto": "En",
+      "inicio": 22.293,
+      "fin": 22.88
+    },
+    {
+      "texto": "mis",
+      "inicio": 22.94,
+      "fin": 23.12
+    },
+    {
+      "texto": "clases",
+      "inicio": 23.166,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.467,
+      "fin": 23.52
+    },
+    {
+      "texto": "Scratch",
+      "inicio": 23.58,
+      "fin": 24.0
+    },
+    {
+      "texto": "esto",
+      "inicio": 24.064,
+      "fin": 24.32
+    },
+    {
+      "texto": "aparece",
+      "inicio": 24.36,
+      "fin": 24.72
+    },
+    {
+      "texto": "muchísimo.",
+      "inicio": 24.784,
+      "fin": 25.44
+    },
+    {
+      "texto": "Los",
+      "inicio": 25.64,
+      "fin": 26.24
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 26.287,
+      "fin": 26.8
+    },
+    {
+      "texto": "programan:",
+      "inicio": 26.85,
+      "fin": 27.44
+    },
+    {
+      "texto": "si",
+      "inicio": 27.6,
+      "fin": 27.92
+    },
+    {
+      "texto": "toca",
+      "inicio": 27.973,
+      "fin": 28.16
+    },
+    {
+      "texto": "al",
+      "inicio": 28.187,
+      "fin": 28.24
+    },
+    {
+      "texto": "enemigo,",
+      "inicio": 28.293,
+      "fin": 29.04
+    },
+    {
+      "texto": "o",
+      "inicio": 29.12,
+      "fin": 29.2
+    },
+    {
+      "texto": "no",
+      "inicio": 29.333,
+      "fin": 29.6
+    },
+    {
+      "texto": "tiene",
+      "inicio": 29.653,
+      "fin": 29.92
+    },
+    {
+      "texto": "escudo,",
+      "inicio": 29.98,
+      "fin": 30.48
+    },
+    {
+      "texto": "pierde",
+      "inicio": 30.592,
+      "fin": 31.12
+    },
+    {
+      "texto": "una",
+      "inicio": 31.16,
+      "fin": 31.28
+    },
+    {
+      "texto": "vida.",
+      "inicio": 31.344,
+      "fin": 31.68
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 31.96,
+      "fin": 32.32
+    },
+    {
+      "texto": "el",
+      "inicio": 32.347,
+      "fin": 32.4
+    },
+    {
+      "texto": "personaje",
+      "inicio": 32.457,
+      "fin": 33.04
+    },
+    {
+      "texto": "pierde",
+      "inicio": 33.072,
+      "fin": 33.36
+    },
+    {
+      "texto": "vidas",
+      "inicio": 33.4,
+      "fin": 33.68
+    },
+    {
+      "texto": "aunque",
+      "inicio": 33.726,
+      "fin": 34.0
+    },
+    {
+      "texto": "tenga",
+      "inicio": 34.053,
+      "fin": 34.32
+    },
+    {
+      "texto": "el",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "escudo",
+      "inicio": 34.46,
+      "fin": 34.8
+    },
+    {
+      "texto": "puesto!",
+      "inicio": 34.88,
+      "fin": 35.44
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 35.611,
+      "fin": 36.64
+    },
+    {
+      "texto": "hacemos",
+      "inicio": 36.68,
+      "fin": 37.04
+    },
+    {
+      "texto": "la",
+      "inicio": 37.093,
+      "fin": 37.2
+    },
+    {
+      "texto": "tabla",
+      "inicio": 37.267,
+      "fin": 37.6
+    },
+    {
+      "texto": "de",
+      "inicio": 37.627,
+      "fin": 37.68
+    },
+    {
+      "texto": "verdad",
+      "inicio": 37.737,
+      "fin": 38.08
+    },
+    {
+      "texto": "en",
+      "inicio": 38.107,
+      "fin": 38.16
+    },
+    {
+      "texto": "la",
+      "inicio": 38.187,
+      "fin": 38.24
+    },
+    {
+      "texto": "pizarra,",
+      "inicio": 38.32,
+      "fin": 39.28
+    },
+    {
+      "texto": "se",
+      "inicio": 39.333,
+      "fin": 39.44
+    },
+    {
+      "texto": "dan",
+      "inicio": 39.5,
+      "fin": 39.68
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 39.726,
+      "fin": 40.0
+    },
+    {
+      "texto": "de",
+      "inicio": 40.053,
+      "fin": 40.16
+    },
+    {
+      "texto": "que",
+      "inicio": 40.18,
+      "fin": 40.24
+    },
+    {
+      "texto": "necesitaban",
+      "inicio": 40.307,
+      "fin": 41.04
+    },
+    {
+      "texto": "una",
+      "inicio": 41.14,
+      "fin": 41.44
+    },
+    {
+      "texto": "y,",
+      "inicio": 41.6,
+      "fin": 42.08
+    },
+    {
+      "texto": "no",
+      "inicio": 42.16,
+      "fin": 42.32
+    },
+    {
+      "texto": "una",
+      "inicio": 42.4,
+      "fin": 42.64
+    },
+    {
+      "texto": "o.",
+      "inicio": 42.84,
+      "fin": 43.2
+    },
+    {
+      "texto": "Programar",
+      "inicio": 43.35,
+      "fin": 44.56
+    },
+    {
+      "texto": "es,",
+      "inicio": 44.693,
+      "fin": 45.12
+    },
+    {
+      "texto": "en",
+      "inicio": 45.173,
+      "fin": 45.28
+    },
+    {
+      "texto": "gran",
+      "inicio": 45.344,
+      "fin": 45.6
+    },
+    {
+      "texto": "parte,",
+      "inicio": 45.68,
+      "fin": 46.32
+    },
+    {
+      "texto": "pensar",
+      "inicio": 46.377,
+      "fin": 46.72
+    },
+    {
+      "texto": "con",
+      "inicio": 46.76,
+      "fin": 46.88
+    },
+    {
+      "texto": "lógica.",
+      "inicio": 46.96,
+      "fin": 47.52
+    }
+  ]
+}

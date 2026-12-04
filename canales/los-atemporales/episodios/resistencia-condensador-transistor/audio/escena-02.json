@@ -1,0 +1,417 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Es el segundo de nuestra serie de electrónica. En el primero vimos la pila, que empuja a los electrones. Hoy vemos tres piezas que controlan, guardan y modifican esa corriente. Tengo millones de estos adentro. Por fin voy a saber qué hacen. Y al final, un reto para calcular tu primera resistencia.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Es el segundo de nuestra serie de electrónica. En el primero vimos la pila, que empuja a los electrones. Hoy vemos tres piezas que controlan, guardan y modifican esa corriente. {tempo}Tengo millones de estos adentro. Por fin voy a saber qué hacen.{/tempo} Y al final, un reto para calcular tu primera resistencia.",
+  "modelo": "eleven_v3",
+  "duracion": 32.437,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.26,
+      "fin": 0.4
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.427,
+      "fin": 1.44
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.488,
+      "fin": 2.0
+    },
+    {
+      "texto": "al",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.227,
+      "fin": 2.56
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.166,
+      "fin": 3.68
+    },
+    {
+      "texto": "no",
+      "inicio": 3.76,
+      "fin": 3.92
+    },
+    {
+      "texto": "pasa",
+      "inicio": 3.984,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.4,
+      "fin": 5.44
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.72,
+      "fin": 6.08
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.16,
+      "fin": 7.04
+    },
+    {
+      "texto": "y",
+      "inicio": 7.08,
+      "fin": 7.12
+    },
+    {
+      "texto": "este",
+      "inicio": 7.168,
+      "fin": 7.36
+    },
+    {
+      "texto": "video",
+      "inicio": 7.427,
+      "fin": 7.76
+    },
+    {
+      "texto": "es",
+      "inicio": 7.813,
+      "fin": 7.92
+    },
+    {
+      "texto": "para",
+      "inicio": 7.936,
+      "fin": 8.0
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 8.073,
+      "fin": 8.88
+    },
+    {
+      "texto": "de",
+      "inicio": 8.987,
+      "fin": 9.2
+    },
+    {
+      "texto": "noveno",
+      "inicio": 9.26,
+      "fin": 9.76
+    },
+    {
+      "texto": "a",
+      "inicio": 9.96,
+      "fin": 10.16
+    },
+    {
+      "texto": "once.",
+      "inicio": 10.256,
+      "fin": 10.72
+    },
+    {
+      "texto": "Es",
+      "inicio": 11.013,
+      "fin": 11.6
+    },
+    {
+      "texto": "el",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "segundo",
+      "inicio": 11.82,
+      "fin": 12.24
+    },
+    {
+      "texto": "de",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 12.36,
+      "fin": 12.64
+    },
+    {
+      "texto": "serie",
+      "inicio": 12.707,
+      "fin": 13.04
+    },
+    {
+      "texto": "de",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "electrónica.",
+      "inicio": 13.177,
+      "fin": 14.32
+    },
+    {
+      "texto": "En",
+      "inicio": 14.347,
+      "fin": 14.4
+    },
+    {
+      "texto": "el",
+      "inicio": 14.453,
+      "fin": 14.56
+    },
+    {
+      "texto": "primero",
+      "inicio": 14.62,
+      "fin": 15.04
+    },
+    {
+      "texto": "vimos",
+      "inicio": 15.16,
+      "fin": 15.52
+    },
+    {
+      "texto": "la",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "pila,",
+      "inicio": 15.68,
+      "fin": 16.56
+    },
+    {
+      "texto": "que",
+      "inicio": 16.58,
+      "fin": 16.64
+    },
+    {
+      "texto": "empuja",
+      "inicio": 16.693,
+      "fin": 17.04
+    },
+    {
+      "texto": "a",
+      "inicio": 17.08,
+      "fin": 17.12
+    },
+    {
+      "texto": "los",
+      "inicio": 17.14,
+      "fin": 17.2
+    },
+    {
+      "texto": "electrones.",
+      "inicio": 17.262,
+      "fin": 18.16
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 18.36,
+      "fin": 18.96
+    },
+    {
+      "texto": "vemos",
+      "inicio": 19.12,
+      "fin": 19.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.568,
+      "fin": 19.76
+    },
+    {
+      "texto": "piezas",
+      "inicio": 19.82,
+      "fin": 20.16
+    },
+    {
+      "texto": "que",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "controlan,",
+      "inicio": 20.39,
+      "fin": 21.28
+    },
+    {
+      "texto": "guardan",
+      "inicio": 21.347,
+      "fin": 22.0
+    },
+    {
+      "texto": "y",
+      "inicio": 22.16,
+      "fin": 22.32
+    },
+    {
+      "texto": "modifican",
+      "inicio": 22.4,
+      "fin": 23.12
+    },
+    {
+      "texto": "esa",
+      "inicio": 23.22,
+      "fin": 23.52
+    },
+    {
+      "texto": "corriente.",
+      "inicio": 23.56,
+      "fin": 24.24
+    },
+    {
+      "texto": "Tengo",
+      "inicio": 24.49,
+      "fin": 24.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "millones",
+      "inicio": 24.881,
+      "fin": 25.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 25.503,
+      "fin": 25.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "estos",
+      "inicio": 25.663,
+      "fin": 25.93,
+      "voz": "tempo"
+    },
+    {
+      "texto": "adentro.",
+      "inicio": 25.983,
+      "fin": 26.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Por",
+      "inicio": 26.71,
+      "fin": 27.13,
+      "voz": "tempo"
+    },
+    {
+      "texto": "fin",
+      "inicio": 27.21,
+      "fin": 27.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "voy",
+      "inicio": 27.51,
+      "fin": 27.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "a",
+      "inicio": 27.77,
+      "fin": 27.85,
+      "voz": "tempo"
+    },
+    {
+      "texto": "saber",
+      "inicio": 27.877,
+      "fin": 28.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "qué",
+      "inicio": 28.07,
+      "fin": 28.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hacen.",
+      "inicio": 28.303,
+      "fin": 28.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.917,
+      "fin": 28.997
+    },
+    {
+      "texto": "al",
+      "inicio": 29.024,
+      "fin": 29.077
+    },
+    {
+      "texto": "final,",
+      "inicio": 29.144,
+      "fin": 29.637
+    },
+    {
+      "texto": "un",
+      "inicio": 29.69,
+      "fin": 29.797
+    },
+    {
+      "texto": "reto",
+      "inicio": 29.85,
+      "fin": 30.197
+    },
+    {
+      "texto": "para",
+      "inicio": 30.261,
+      "fin": 30.517
+    },
+    {
+      "texto": "calcular",
+      "inicio": 30.57,
+      "fin": 30.997
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.05,
+      "fin": 31.157
+    },
+    {
+      "texto": "primera",
+      "inicio": 31.207,
+      "fin": 31.557
+    },
+    {
+      "texto": "resistencia.",
+      "inicio": 31.614,
+      "fin": 32.437
+    }
+  ]
+}

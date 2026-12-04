@@ -1,0 +1,573 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: la fórmula de Euler",
+  "texto": "¡Portal del tiempo, activado! Destino: el siglo dieciocho. Aquí está Leonhard Euler, uno de los matemáticos que más ha escrito en toda la historia. Hacia el año mil setecientos cincuenta, Euler contó las caras, las aristas y los vértices de muchos poliedros, y descubrió la relación que usamos hoy: caras menos aristas más vértices es igual a dos. Sofi pregunta: ¿nadie lo había visto antes? Los antiguos griegos estudiaron muchísimo los poliedros. Arquímedes, por ejemplo, describió trece sólidos que combinan dos o más tipos de polígonos, y uno de ellos tiene la forma de nuestro balón. Pero Euler fue quien encontró esa regla tan sencilla que une a todos los poliedros.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: el siglo dieciocho.{/tempo} Aquí está Leonhard Euler, uno de los matemáticos que más ha escrito en toda la historia. Hacia el año mil setecientos cincuenta, Euler contó las caras, las aristas y los vértices de muchos poliedros, y descubrió la relación que usamos hoy: caras menos aristas más vértices es igual a dos. Sofi pregunta: ¿nadie lo había visto antes? Los antiguos griegos estudiaron muchísimo los poliedros. Arquímedes, por ejemplo, describió trece sólidos que combinan dos o más tipos de polígonos, y uno de ellos tiene la forma de nuestro balón. Pero Euler fue quien encontró esa regla tan sencilla que une a todos los poliedros.",
+  "modelo": "eleven_v3",
+  "duracion": 62.267,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.44,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.617,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.347,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.272,
+      "fin": 3.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 3.707,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "siglo",
+      "inicio": 4.0,
+      "fin": 4.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dieciocho.",
+      "inicio": 4.4,
+      "fin": 5.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 5.387,
+      "fin": 5.667
+    },
+    {
+      "texto": "está",
+      "inicio": 5.691,
+      "fin": 5.787
+    },
+    {
+      "texto": "Leonhard",
+      "inicio": 5.835,
+      "fin": 6.187
+    },
+    {
+      "texto": "Euler,",
+      "inicio": 6.28,
+      "fin": 7.867
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.907,
+      "fin": 8.027
+    },
+    {
+      "texto": "de",
+      "inicio": 8.054,
+      "fin": 8.107
+    },
+    {
+      "texto": "los",
+      "inicio": 8.147,
+      "fin": 8.267
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 8.327,
+      "fin": 9.067
+    },
+    {
+      "texto": "que",
+      "inicio": 9.127,
+      "fin": 9.307
+    },
+    {
+      "texto": "más",
+      "inicio": 9.407,
+      "fin": 9.707
+    },
+    {
+      "texto": "ha",
+      "inicio": 9.787,
+      "fin": 9.947
+    },
+    {
+      "texto": "escrito",
+      "inicio": 10.007,
+      "fin": 10.427
+    },
+    {
+      "texto": "en",
+      "inicio": 10.48,
+      "fin": 10.587
+    },
+    {
+      "texto": "toda",
+      "inicio": 10.635,
+      "fin": 10.827
+    },
+    {
+      "texto": "la",
+      "inicio": 10.854,
+      "fin": 10.907
+    },
+    {
+      "texto": "historia.",
+      "inicio": 10.969,
+      "fin": 11.547
+    },
+    {
+      "texto": "Hacia",
+      "inicio": 12.227,
+      "fin": 13.067
+    },
+    {
+      "texto": "el",
+      "inicio": 13.094,
+      "fin": 13.147
+    },
+    {
+      "texto": "año",
+      "inicio": 13.187,
+      "fin": 13.307
+    },
+    {
+      "texto": "mil",
+      "inicio": 13.367,
+      "fin": 13.547
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 13.627,
+      "fin": 14.347
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 14.387,
+      "fin": 15.147
+    },
+    {
+      "texto": "Euler",
+      "inicio": 15.334,
+      "fin": 16.267
+    },
+    {
+      "texto": "contó",
+      "inicio": 16.347,
+      "fin": 16.827
+    },
+    {
+      "texto": "las",
+      "inicio": 16.927,
+      "fin": 17.227
+    },
+    {
+      "texto": "caras,",
+      "inicio": 17.307,
+      "fin": 18.347
+    },
+    {
+      "texto": "las",
+      "inicio": 18.367,
+      "fin": 18.427
+    },
+    {
+      "texto": "aristas",
+      "inicio": 18.507,
+      "fin": 19.307
+    },
+    {
+      "texto": "y",
+      "inicio": 19.467,
+      "fin": 19.627
+    },
+    {
+      "texto": "los",
+      "inicio": 19.667,
+      "fin": 19.787
+    },
+    {
+      "texto": "vértices",
+      "inicio": 19.867,
+      "fin": 20.587
+    },
+    {
+      "texto": "de",
+      "inicio": 20.827,
+      "fin": 21.307
+    },
+    {
+      "texto": "muchos",
+      "inicio": 21.376,
+      "fin": 21.787
+    },
+    {
+      "texto": "poliedros,",
+      "inicio": 21.867,
+      "fin": 22.827
+    },
+    {
+      "texto": "y",
+      "inicio": 23.187,
+      "fin": 23.547
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 23.611,
+      "fin": 24.107
+    },
+    {
+      "texto": "la",
+      "inicio": 24.16,
+      "fin": 24.267
+    },
+    {
+      "texto": "relación",
+      "inicio": 24.338,
+      "fin": 24.907
+    },
+    {
+      "texto": "que",
+      "inicio": 24.967,
+      "fin": 25.147
+    },
+    {
+      "texto": "usamos",
+      "inicio": 25.2,
+      "fin": 25.547
+    },
+    {
+      "texto": "hoy:",
+      "inicio": 25.627,
+      "fin": 26.907
+    },
+    {
+      "texto": "caras",
+      "inicio": 26.987,
+      "fin": 27.627
+    },
+    {
+      "texto": "menos",
+      "inicio": 27.76,
+      "fin": 28.427
+    },
+    {
+      "texto": "aristas",
+      "inicio": 28.48,
+      "fin": 29.067
+    },
+    {
+      "texto": "más",
+      "inicio": 29.267,
+      "fin": 29.867
+    },
+    {
+      "texto": "vértices",
+      "inicio": 29.947,
+      "fin": 30.827
+    },
+    {
+      "texto": "es",
+      "inicio": 31.014,
+      "fin": 31.387
+    },
+    {
+      "texto": "igual",
+      "inicio": 31.44,
+      "fin": 31.707
+    },
+    {
+      "texto": "a",
+      "inicio": 31.747,
+      "fin": 31.787
+    },
+    {
+      "texto": "dos.",
+      "inicio": 31.887,
+      "fin": 32.267
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 32.667,
+      "fin": 33.947
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 34.018,
+      "fin": 34.827
+    },
+    {
+      "texto": "¿nadie",
+      "inicio": 35.067,
+      "fin": 35.627
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.654,
+      "fin": 35.707
+    },
+    {
+      "texto": "había",
+      "inicio": 35.76,
+      "fin": 36.027
+    },
+    {
+      "texto": "visto",
+      "inicio": 36.094,
+      "fin": 36.427
+    },
+    {
+      "texto": "antes?",
+      "inicio": 36.507,
+      "fin": 37.067
+    },
+    {
+      "texto": "Los",
+      "inicio": 37.467,
+      "fin": 38.667
+    },
+    {
+      "texto": "antiguos",
+      "inicio": 38.727,
+      "fin": 39.267
+    },
+    {
+      "texto": "griegos",
+      "inicio": 39.297,
+      "fin": 39.707
+    },
+    {
+      "texto": "estudiaron",
+      "inicio": 39.747,
+      "fin": 40.267
+    },
+    {
+      "texto": "muchísimo",
+      "inicio": 40.331,
+      "fin": 41.067
+    },
+    {
+      "texto": "los",
+      "inicio": 41.087,
+      "fin": 41.147
+    },
+    {
+      "texto": "poliedros.",
+      "inicio": 41.227,
+      "fin": 42.107
+    },
+    {
+      "texto": "Arquímedes,",
+      "inicio": 42.4,
+      "fin": 43.867
+    },
+    {
+      "texto": "por",
+      "inicio": 43.907,
+      "fin": 44.027
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 44.087,
+      "fin": 44.667
+    },
+    {
+      "texto": "describió",
+      "inicio": 44.793,
+      "fin": 46.027
+    },
+    {
+      "texto": "trece",
+      "inicio": 46.127,
+      "fin": 46.587
+    },
+    {
+      "texto": "sólidos",
+      "inicio": 46.694,
+      "fin": 47.307
+    },
+    {
+      "texto": "que",
+      "inicio": 47.367,
+      "fin": 47.547
+    },
+    {
+      "texto": "combinan",
+      "inicio": 47.616,
+      "fin": 48.507
+    },
+    {
+      "texto": "dos",
+      "inicio": 48.627,
+      "fin": 48.987
+    },
+    {
+      "texto": "o",
+      "inicio": 49.147,
+      "fin": 49.307
+    },
+    {
+      "texto": "más",
+      "inicio": 49.367,
+      "fin": 49.547
+    },
+    {
+      "texto": "tipos",
+      "inicio": 49.627,
+      "fin": 50.027
+    },
+    {
+      "texto": "de",
+      "inicio": 50.054,
+      "fin": 50.107
+    },
+    {
+      "texto": "polígonos,",
+      "inicio": 50.167,
+      "fin": 51.707
+    },
+    {
+      "texto": "y",
+      "inicio": 51.787,
+      "fin": 51.867
+    },
+    {
+      "texto": "uno",
+      "inicio": 51.927,
+      "fin": 52.107
+    },
+    {
+      "texto": "de",
+      "inicio": 52.134,
+      "fin": 52.187
+    },
+    {
+      "texto": "ellos",
+      "inicio": 52.254,
+      "fin": 52.587
+    },
+    {
+      "texto": "tiene",
+      "inicio": 52.667,
+      "fin": 53.067
+    },
+    {
+      "texto": "la",
+      "inicio": 53.12,
+      "fin": 53.227
+    },
+    {
+      "texto": "forma",
+      "inicio": 53.294,
+      "fin": 53.627
+    },
+    {
+      "texto": "de",
+      "inicio": 53.654,
+      "fin": 53.707
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 53.757,
+      "fin": 54.107
+    },
+    {
+      "texto": "balón.",
+      "inicio": 54.167,
+      "fin": 54.587
+    },
+    {
+      "texto": "Pero",
+      "inicio": 54.859,
+      "fin": 55.947
+    },
+    {
+      "texto": "Euler",
+      "inicio": 56.054,
+      "fin": 56.587
+    },
+    {
+      "texto": "fue",
+      "inicio": 56.647,
+      "fin": 56.827
+    },
+    {
+      "texto": "quien",
+      "inicio": 56.854,
+      "fin": 56.987
+    },
+    {
+      "texto": "encontró",
+      "inicio": 57.047,
+      "fin": 57.547
+    },
+    {
+      "texto": "esa",
+      "inicio": 57.607,
+      "fin": 57.787
+    },
+    {
+      "texto": "regla",
+      "inicio": 57.847,
+      "fin": 58.187
+    },
+    {
+      "texto": "tan",
+      "inicio": 58.267,
+      "fin": 58.507
+    },
+    {
+      "texto": "sencilla",
+      "inicio": 58.627,
+      "fin": 59.467
+    },
+    {
+      "texto": "que",
+      "inicio": 59.607,
+      "fin": 60.027
+    },
+    {
+      "texto": "une",
+      "inicio": 60.127,
+      "fin": 60.427
+    },
+    {
+      "texto": "a",
+      "inicio": 60.587,
+      "fin": 60.747
+    },
+    {
+      "texto": "todos",
+      "inicio": 60.827,
+      "fin": 61.227
+    },
+    {
+      "texto": "los",
+      "inicio": 61.267,
+      "fin": 61.387
+    },
+    {
+      "texto": "poliedros.",
+      "inicio": 61.447,
+      "fin": 62.267
+    }
+  ]
+}

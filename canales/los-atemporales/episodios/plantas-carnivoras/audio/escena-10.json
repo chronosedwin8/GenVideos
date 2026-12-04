@@ -1,0 +1,607 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: una jarra nueva… y en peligro",
+  "texto": "Archivo de noviembre de dos mil veinticinco: descubrieron una planta jarra nueva… que ya está en peligro. Así es. En una isla de Filipinas llamada Palawan, unos científicos describieron una planta jarra que nadie había nombrado antes. Se llama Nepenthes megastoma, que quiere decir boca grande, porque su jarra tiene una boca muy ancha. Ya la habían visto en dos mil trece, pero la confundían con otra especie parecida. Al estudiarla bien, descubrieron que era nueva. Pero hay una noticia triste: solo se conocen menos de cincuenta plantas adultas, en unas rocas muy difíciles de alcanzar. Por eso ya la consideran en peligro crítico. Cuidar los bosques y los humedales es cuidar a estas plantas increíbles.",
+  "texto_tts": "{tempo}Archivo de noviembre de dos mil veinticinco: descubrieron una planta jarra nueva… que ya está en peligro.{/tempo} Así es. En una isla de Filipinas llamada Palawan, unos científicos describieron una planta jarra que nadie había nombrado antes. Se llama Nepenthes megastoma, que quiere decir boca grande, porque su jarra tiene una boca muy ancha. Ya la habían visto en dos mil trece, pero la confundían con otra especie parecida. Al estudiarla bien, descubrieron que era nueva. Pero hay una noticia triste: solo se conocen menos de cincuenta plantas adultas, en unas rocas muy difíciles de alcanzar. Por eso ya la consideran en peligro crítico. Cuidar los bosques y los humedales es cuidar a estas plantas increíbles.",
+  "modelo": "eleven_v3",
+  "duracion": 54.827,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.533,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "noviembre",
+      "inicio": 0.7,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.387,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.64,
+      "fin": 1.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.82,
+      "fin": 2.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 2.053,
+      "fin": 3.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "descubrieron",
+      "inicio": 3.664,
+      "fin": 4.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 4.38,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "planta",
+      "inicio": 4.629,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "jarra",
+      "inicio": 5.1,
+      "fin": 5.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "nueva…",
+      "inicio": 5.427,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "que",
+      "inicio": 6.42,
+      "fin": 6.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ya",
+      "inicio": 6.56,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "está",
+      "inicio": 6.768,
+      "fin": 6.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 6.987,
+      "fin": 7.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "peligro.",
+      "inicio": 7.1,
+      "fin": 7.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 7.867,
+      "fin": 8.187
+    },
+    {
+      "texto": "es.",
+      "inicio": 8.24,
+      "fin": 8.587
+    },
+    {
+      "texto": "En",
+      "inicio": 8.667,
+      "fin": 8.827
+    },
+    {
+      "texto": "una",
+      "inicio": 8.867,
+      "fin": 8.987
+    },
+    {
+      "texto": "isla",
+      "inicio": 9.04,
+      "fin": 9.307
+    },
+    {
+      "texto": "de",
+      "inicio": 9.334,
+      "fin": 9.387
+    },
+    {
+      "texto": "Filipinas",
+      "inicio": 9.454,
+      "fin": 10.107
+    },
+    {
+      "texto": "llamada",
+      "inicio": 10.155,
+      "fin": 10.507
+    },
+    {
+      "texto": "Palawan,",
+      "inicio": 10.607,
+      "fin": 11.787
+    },
+    {
+      "texto": "unos",
+      "inicio": 11.851,
+      "fin": 12.107
+    },
+    {
+      "texto": "científicos",
+      "inicio": 12.16,
+      "fin": 12.907
+    },
+    {
+      "texto": "describieron",
+      "inicio": 12.953,
+      "fin": 13.547
+    },
+    {
+      "texto": "una",
+      "inicio": 13.627,
+      "fin": 13.867
+    },
+    {
+      "texto": "planta",
+      "inicio": 13.924,
+      "fin": 14.267
+    },
+    {
+      "texto": "jarra",
+      "inicio": 14.367,
+      "fin": 14.907
+    },
+    {
+      "texto": "que",
+      "inicio": 15.047,
+      "fin": 15.467
+    },
+    {
+      "texto": "nadie",
+      "inicio": 15.527,
+      "fin": 15.787
+    },
+    {
+      "texto": "había",
+      "inicio": 15.84,
+      "fin": 16.107
+    },
+    {
+      "texto": "nombrado",
+      "inicio": 16.147,
+      "fin": 16.587
+    },
+    {
+      "texto": "antes.",
+      "inicio": 16.694,
+      "fin": 17.307
+    },
+    {
+      "texto": "Se",
+      "inicio": 17.494,
+      "fin": 17.867
+    },
+    {
+      "texto": "llama",
+      "inicio": 17.934,
+      "fin": 18.267
+    },
+    {
+      "texto": "Nepenthes",
+      "inicio": 18.407,
+      "fin": 19.387
+    },
+    {
+      "texto": "megastoma,",
+      "inicio": 19.487,
+      "fin": 21.147
+    },
+    {
+      "texto": "que",
+      "inicio": 21.187,
+      "fin": 21.307
+    },
+    {
+      "texto": "quiere",
+      "inicio": 21.353,
+      "fin": 21.627
+    },
+    {
+      "texto": "decir",
+      "inicio": 21.694,
+      "fin": 22.027
+    },
+    {
+      "texto": "boca",
+      "inicio": 22.123,
+      "fin": 22.507
+    },
+    {
+      "texto": "grande,",
+      "inicio": 22.576,
+      "fin": 23.547
+    },
+    {
+      "texto": "porque",
+      "inicio": 23.604,
+      "fin": 23.947
+    },
+    {
+      "texto": "su",
+      "inicio": 24.0,
+      "fin": 24.107
+    },
+    {
+      "texto": "jarra",
+      "inicio": 24.167,
+      "fin": 24.587
+    },
+    {
+      "texto": "tiene",
+      "inicio": 24.627,
+      "fin": 24.827
+    },
+    {
+      "texto": "una",
+      "inicio": 24.867,
+      "fin": 24.987
+    },
+    {
+      "texto": "boca",
+      "inicio": 25.067,
+      "fin": 25.387
+    },
+    {
+      "texto": "muy",
+      "inicio": 25.447,
+      "fin": 25.627
+    },
+    {
+      "texto": "ancha.",
+      "inicio": 25.707,
+      "fin": 26.187
+    },
+    {
+      "texto": "Ya",
+      "inicio": 26.48,
+      "fin": 27.067
+    },
+    {
+      "texto": "la",
+      "inicio": 27.094,
+      "fin": 27.147
+    },
+    {
+      "texto": "habían",
+      "inicio": 27.187,
+      "fin": 27.467
+    },
+    {
+      "texto": "visto",
+      "inicio": 27.534,
+      "fin": 27.867
+    },
+    {
+      "texto": "en",
+      "inicio": 27.894,
+      "fin": 27.947
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.987,
+      "fin": 28.107
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.167,
+      "fin": 28.347
+    },
+    {
+      "texto": "trece,",
+      "inicio": 28.407,
+      "fin": 29.307
+    },
+    {
+      "texto": "pero",
+      "inicio": 29.355,
+      "fin": 29.547
+    },
+    {
+      "texto": "la",
+      "inicio": 29.574,
+      "fin": 29.627
+    },
+    {
+      "texto": "confundían",
+      "inicio": 29.707,
+      "fin": 30.507
+    },
+    {
+      "texto": "con",
+      "inicio": 30.547,
+      "fin": 30.667
+    },
+    {
+      "texto": "otra",
+      "inicio": 30.715,
+      "fin": 30.907
+    },
+    {
+      "texto": "especie",
+      "inicio": 30.96,
+      "fin": 31.387
+    },
+    {
+      "texto": "parecida.",
+      "inicio": 31.451,
+      "fin": 32.107
+    },
+    {
+      "texto": "Al",
+      "inicio": 32.374,
+      "fin": 32.907
+    },
+    {
+      "texto": "estudiarla",
+      "inicio": 32.96,
+      "fin": 33.467
+    },
+    {
+      "texto": "bien,",
+      "inicio": 33.531,
+      "fin": 34.027
+    },
+    {
+      "texto": "descubrieron",
+      "inicio": 34.075,
+      "fin": 34.747
+    },
+    {
+      "texto": "que",
+      "inicio": 34.807,
+      "fin": 34.987
+    },
+    {
+      "texto": "era",
+      "inicio": 35.027,
+      "fin": 35.147
+    },
+    {
+      "texto": "nueva.",
+      "inicio": 35.214,
+      "fin": 35.627
+    },
+    {
+      "texto": "Pero",
+      "inicio": 35.819,
+      "fin": 36.587
+    },
+    {
+      "texto": "hay",
+      "inicio": 36.607,
+      "fin": 36.667
+    },
+    {
+      "texto": "una",
+      "inicio": 36.727,
+      "fin": 36.907
+    },
+    {
+      "texto": "noticia",
+      "inicio": 36.967,
+      "fin": 37.387
+    },
+    {
+      "texto": "triste:",
+      "inicio": 37.44,
+      "fin": 38.507
+    },
+    {
+      "texto": "solo",
+      "inicio": 38.571,
+      "fin": 38.827
+    },
+    {
+      "texto": "se",
+      "inicio": 38.88,
+      "fin": 38.987
+    },
+    {
+      "texto": "conocen",
+      "inicio": 39.067,
+      "fin": 39.627
+    },
+    {
+      "texto": "menos",
+      "inicio": 39.734,
+      "fin": 40.267
+    },
+    {
+      "texto": "de",
+      "inicio": 40.32,
+      "fin": 40.427
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 40.467,
+      "fin": 40.987
+    },
+    {
+      "texto": "plantas",
+      "inicio": 41.054,
+      "fin": 41.547
+    },
+    {
+      "texto": "adultas,",
+      "inicio": 41.614,
+      "fin": 42.747
+    },
+    {
+      "texto": "en",
+      "inicio": 42.827,
+      "fin": 42.987
+    },
+    {
+      "texto": "unas",
+      "inicio": 43.035,
+      "fin": 43.227
+    },
+    {
+      "texto": "rocas",
+      "inicio": 43.307,
+      "fin": 43.707
+    },
+    {
+      "texto": "muy",
+      "inicio": 43.767,
+      "fin": 43.947
+    },
+    {
+      "texto": "difíciles",
+      "inicio": 44.014,
+      "fin": 44.587
+    },
+    {
+      "texto": "de",
+      "inicio": 44.614,
+      "fin": 44.667
+    },
+    {
+      "texto": "alcanzar.",
+      "inicio": 44.734,
+      "fin": 45.467
+    },
+    {
+      "texto": "Por",
+      "inicio": 45.647,
+      "fin": 46.187
+    },
+    {
+      "texto": "eso",
+      "inicio": 46.267,
+      "fin": 46.507
+    },
+    {
+      "texto": "ya",
+      "inicio": 46.56,
+      "fin": 46.667
+    },
+    {
+      "texto": "la",
+      "inicio": 46.72,
+      "fin": 46.827
+    },
+    {
+      "texto": "consideran",
+      "inicio": 46.898,
+      "fin": 47.627
+    },
+    {
+      "texto": "en",
+      "inicio": 47.707,
+      "fin": 47.867
+    },
+    {
+      "texto": "peligro",
+      "inicio": 47.927,
+      "fin": 48.347
+    },
+    {
+      "texto": "crítico.",
+      "inicio": 48.427,
+      "fin": 49.427
+    },
+    {
+      "texto": "Cuidar",
+      "inicio": 49.647,
+      "fin": 50.107
+    },
+    {
+      "texto": "los",
+      "inicio": 50.147,
+      "fin": 50.267
+    },
+    {
+      "texto": "bosques",
+      "inicio": 50.347,
+      "fin": 50.827
+    },
+    {
+      "texto": "y",
+      "inicio": 50.867,
+      "fin": 50.907
+    },
+    {
+      "texto": "los",
+      "inicio": 50.947,
+      "fin": 51.067
+    },
+    {
+      "texto": "humedales",
+      "inicio": 51.127,
+      "fin": 51.787
+    },
+    {
+      "texto": "es",
+      "inicio": 52.0,
+      "fin": 52.427
+    },
+    {
+      "texto": "cuidar",
+      "inicio": 52.475,
+      "fin": 52.827
+    },
+    {
+      "texto": "a",
+      "inicio": 52.867,
+      "fin": 52.907
+    },
+    {
+      "texto": "estas",
+      "inicio": 52.96,
+      "fin": 53.227
+    },
+    {
+      "texto": "plantas",
+      "inicio": 53.294,
+      "fin": 53.787
+    },
+    {
+      "texto": "increíbles.",
+      "inicio": 53.854,
+      "fin": 54.827
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "num": "16",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. Dos y medio como fracción es… A, cinco medios. B, tres medios. Cinco segundos. ¡Es la A! Pregunta dos. Uno y tres cuartos en decimal es… A, uno coma treinta y cuatro. B, uno coma setenta y cinco. ¡La B! Cuidado con pegar los números. Pregunta tres. Diecisiete quintos como número mixto es… A, tres y dos quintos. B, dos y tres quintos. ¡La A! ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. Dos y medio como fracción es… A, cinco medios. B, tres medios. Cinco segundos. ¡Es la A! Pregunta dos. Uno y tres cuartos en decimal es… A, uno coma treinta y cuatro. B, uno coma setenta y cinco. ¡La B! Cuidado con pegar los números. Pregunta tres. Diecisiete quintos como número mixto es… A, tres y dos quintos. B, dos y tres quintos. ¡La A! ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 43.6,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "el",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.416,
+      "fin": 0.88
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.16,
+      "fin": 1.92
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.0,
+      "fin": 2.4
+    },
+    {
+      "texto": "Dos",
+      "inicio": 2.68,
+      "fin": 3.52
+    },
+    {
+      "texto": "y",
+      "inicio": 3.56,
+      "fin": 3.6
+    },
+    {
+      "texto": "medio",
+      "inicio": 3.667,
+      "fin": 4.0
+    },
+    {
+      "texto": "como",
+      "inicio": 4.048,
+      "fin": 4.24
+    },
+    {
+      "texto": "fracción",
+      "inicio": 4.32,
+      "fin": 4.88
+    },
+    {
+      "texto": "es…",
+      "inicio": 5.04,
+      "fin": 5.52
+    },
+    {
+      "texto": "A,",
+      "inicio": 5.8,
+      "fin": 6.16
+    },
+    {
+      "texto": "cinco",
+      "inicio": 6.293,
+      "fin": 6.96
+    },
+    {
+      "texto": "medios.",
+      "inicio": 7.051,
+      "fin": 7.68
+    },
+    {
+      "texto": "B,",
+      "inicio": 8.16,
+      "fin": 9.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.072,
+      "fin": 9.36
+    },
+    {
+      "texto": "medios.",
+      "inicio": 9.463,
+      "fin": 10.44
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 10.53,
+      "fin": 10.88
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 10.978,
+      "fin": 11.92
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 12.2,
+      "fin": 12.72
+    },
+    {
+      "texto": "la",
+      "inicio": 12.8,
+      "fin": 12.96
+    },
+    {
+      "texto": "A!",
+      "inicio": 13.16,
+      "fin": 13.52
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 13.96,
+      "fin": 14.8
+    },
+    {
+      "texto": "dos.",
+      "inicio": 14.9,
+      "fin": 15.36
+    },
+    {
+      "texto": "Uno",
+      "inicio": 15.64,
+      "fin": 16.48
+    },
+    {
+      "texto": "y",
+      "inicio": 16.6,
+      "fin": 16.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 16.768,
+      "fin": 16.96
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "texto": "en",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "decimal",
+      "inicio": 17.67,
+      "fin": 18.16
+    },
+    {
+      "texto": "es…",
+      "inicio": 18.347,
+      "fin": 18.88
+    },
+    {
+      "texto": "A,",
+      "inicio": 19.2,
+      "fin": 19.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 19.74,
+      "fin": 20.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 20.224,
+      "fin": 20.48
+    },
+    {
+      "texto": "treinta",
+      "inicio": 20.54,
+      "fin": 20.88
+    },
+    {
+      "texto": "y",
+      "inicio": 21.0,
+      "fin": 21.12
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 21.177,
+      "fin": 21.6
+    },
+    {
+      "texto": "B,",
+      "inicio": 22.08,
+      "fin": 22.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 22.78,
+      "fin": 23.2
+    },
+    {
+      "texto": "coma",
+      "inicio": 23.264,
+      "fin": 23.52
+    },
+    {
+      "texto": "setenta",
+      "inicio": 23.58,
+      "fin": 24.0
+    },
+    {
+      "texto": "y",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 24.307,
+      "fin": 24.8
+    },
+    {
+      "texto": "¡La",
+      "inicio": 25.16,
+      "fin": 25.68
+    },
+    {
+      "texto": "B!",
+      "inicio": 25.88,
+      "fin": 26.24
+    },
+    {
+      "texto": "Cuidado",
+      "inicio": 26.36,
+      "fin": 27.04
+    },
+    {
+      "texto": "con",
+      "inicio": 27.1,
+      "fin": 27.28
+    },
+    {
+      "texto": "pegar",
+      "inicio": 27.36,
+      "fin": 27.76
+    },
+    {
+      "texto": "los",
+      "inicio": 27.8,
+      "fin": 27.92
+    },
+    {
+      "texto": "números.",
+      "inicio": 28.0,
+      "fin": 28.64
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 29.12,
+      "fin": 30.0
+    },
+    {
+      "texto": "tres.",
+      "inicio": 30.08,
+      "fin": 30.48
+    },
+    {
+      "texto": "Diecisiete",
+      "inicio": 30.7,
+      "fin": 31.76
+    },
+    {
+      "texto": "quintos",
+      "inicio": 31.827,
+      "fin": 32.24
+    },
+    {
+      "texto": "como",
+      "inicio": 32.304,
+      "fin": 32.56
+    },
+    {
+      "texto": "número",
+      "inicio": 32.606,
+      "fin": 32.88
+    },
+    {
+      "texto": "mixto",
+      "inicio": 32.98,
+      "fin": 33.44
+    },
+    {
+      "texto": "es…",
+      "inicio": 33.627,
+      "fin": 34.16
+    },
+    {
+      "texto": "A,",
+      "inicio": 34.52,
+      "fin": 35.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 35.152,
+      "fin": 35.6
+    },
+    {
+      "texto": "y",
+      "inicio": 35.72,
+      "fin": 35.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.9,
+      "fin": 36.08
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 36.16,
+      "fin": 36.96
+    },
+    {
+      "texto": "B,",
+      "inicio": 37.36,
+      "fin": 37.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 38.02,
+      "fin": 38.56
+    },
+    {
+      "texto": "y",
+      "inicio": 38.68,
+      "fin": 38.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 38.864,
+      "fin": 39.12
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 39.2,
+      "fin": 40.0
+    },
+    {
+      "texto": "¡La",
+      "inicio": 40.28,
+      "fin": 40.72
+    },
+    {
+      "texto": "A!",
+      "inicio": 41.0,
+      "fin": 41.8
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 42.06,
+      "fin": 42.64
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 42.693,
+      "fin": 43.6
+    }
+  ]
+}

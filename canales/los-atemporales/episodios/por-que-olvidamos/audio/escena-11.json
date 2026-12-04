@@ -1,0 +1,577 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: el hombre que se puso a olvidar",
+  "texto": "¡Portal del tiempo, activado! Destino: Alemania, año mil ochocientos ochenta y cinco. Aquí está Hermann Ebbinghaus. Quería medir la memoria como se mide la temperatura. Inventó listas de sílabas sin sentido, como dax, bok o yat, para no ayudarse con palabras conocidas. Se las aprendía al ritmo de un metrónomo, y después medía cuánto había olvidado. Hizo el experimento con él mismo, durante años. Así descubrió la curva del olvido: olvidamos muy rápido al principio, y luego más despacio. También descubrió que repasar varias veces, con descansos, hace que la curva baje cada vez menos. Su libro de mil ochocientos ochenta y cinco fue uno de los primeros experimentos de psicología.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Alemania, año mil ochocientos ochenta y cinco.{/tempo} Aquí está Hermann Ebbinghaus. Quería medir la memoria como se mide la temperatura. Inventó listas de sílabas sin sentido, como dax, bok o yat, para no ayudarse con palabras conocidas. Se las aprendía al ritmo de un metrónomo, y después medía cuánto había olvidado. Hizo el experimento con él mismo, durante años. Así descubrió la curva del olvido: olvidamos muy rápido al principio, y luego más despacio. También descubrió que repasar varias veces, con descansos, hace que la curva baje cada vez menos. Su libro de mil ochocientos ochenta y cinco fue uno de los primeros experimentos de psicología.",
+  "modelo": "eleven_v3",
+  "duracion": 55.627,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.54,
+      "fin": 0.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.789,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.507,
+      "fin": 2.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.464,
+      "fin": 3.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Alemania,",
+      "inicio": 3.78,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 5.14,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.58,
+      "fin": 6.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 6.06,
+      "fin": 6.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 7.02,
+      "fin": 7.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 7.4,
+      "fin": 7.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 7.52,
+      "fin": 8.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 8.267,
+      "fin": 8.547
+    },
+    {
+      "texto": "está",
+      "inicio": 8.571,
+      "fin": 8.667
+    },
+    {
+      "texto": "Hermann",
+      "inicio": 8.731,
+      "fin": 9.067
+    },
+    {
+      "texto": "Ebbinghaus.",
+      "inicio": 9.187,
+      "fin": 10.107
+    },
+    {
+      "texto": "Quería",
+      "inicio": 10.347,
+      "fin": 11.067
+    },
+    {
+      "texto": "medir",
+      "inicio": 11.107,
+      "fin": 11.467
+    },
+    {
+      "texto": "la",
+      "inicio": 11.494,
+      "fin": 11.547
+    },
+    {
+      "texto": "memoria",
+      "inicio": 11.627,
+      "fin": 12.187
+    },
+    {
+      "texto": "como",
+      "inicio": 12.267,
+      "fin": 12.587
+    },
+    {
+      "texto": "se",
+      "inicio": 12.667,
+      "fin": 12.827
+    },
+    {
+      "texto": "mide",
+      "inicio": 12.867,
+      "fin": 13.147
+    },
+    {
+      "texto": "la",
+      "inicio": 13.174,
+      "fin": 13.227
+    },
+    {
+      "texto": "temperatura.",
+      "inicio": 13.294,
+      "fin": 14.107
+    },
+    {
+      "texto": "Inventó",
+      "inicio": 14.278,
+      "fin": 15.387
+    },
+    {
+      "texto": "listas",
+      "inicio": 15.467,
+      "fin": 15.867
+    },
+    {
+      "texto": "de",
+      "inicio": 15.92,
+      "fin": 16.027
+    },
+    {
+      "texto": "sílabas",
+      "inicio": 16.107,
+      "fin": 16.667
+    },
+    {
+      "texto": "sin",
+      "inicio": 16.767,
+      "fin": 17.067
+    },
+    {
+      "texto": "sentido,",
+      "inicio": 17.137,
+      "fin": 17.787
+    },
+    {
+      "texto": "como",
+      "inicio": 17.835,
+      "fin": 18.027
+    },
+    {
+      "texto": "dax,",
+      "inicio": 18.147,
+      "fin": 18.907
+    },
+    {
+      "texto": "bok",
+      "inicio": 19.027,
+      "fin": 19.467
+    },
+    {
+      "texto": "o",
+      "inicio": 19.627,
+      "fin": 19.787
+    },
+    {
+      "texto": "yat,",
+      "inicio": 19.927,
+      "fin": 20.427
+    },
+    {
+      "texto": "para",
+      "inicio": 20.603,
+      "fin": 21.307
+    },
+    {
+      "texto": "no",
+      "inicio": 21.36,
+      "fin": 21.467
+    },
+    {
+      "texto": "ayudarse",
+      "inicio": 21.515,
+      "fin": 22.027
+    },
+    {
+      "texto": "con",
+      "inicio": 22.087,
+      "fin": 22.267
+    },
+    {
+      "texto": "palabras",
+      "inicio": 22.303,
+      "fin": 22.587
+    },
+    {
+      "texto": "conocidas.",
+      "inicio": 22.654,
+      "fin": 23.467
+    },
+    {
+      "texto": "Se",
+      "inicio": 23.734,
+      "fin": 24.267
+    },
+    {
+      "texto": "las",
+      "inicio": 24.307,
+      "fin": 24.427
+    },
+    {
+      "texto": "aprendía",
+      "inicio": 24.484,
+      "fin": 25.067
+    },
+    {
+      "texto": "al",
+      "inicio": 25.147,
+      "fin": 25.307
+    },
+    {
+      "texto": "ritmo",
+      "inicio": 25.367,
+      "fin": 25.707
+    },
+    {
+      "texto": "de",
+      "inicio": 25.734,
+      "fin": 25.787
+    },
+    {
+      "texto": "un",
+      "inicio": 25.814,
+      "fin": 25.867
+    },
+    {
+      "texto": "metrónomo,",
+      "inicio": 25.927,
+      "fin": 26.827
+    },
+    {
+      "texto": "y",
+      "inicio": 26.867,
+      "fin": 26.907
+    },
+    {
+      "texto": "después",
+      "inicio": 26.967,
+      "fin": 27.387
+    },
+    {
+      "texto": "medía",
+      "inicio": 27.467,
+      "fin": 27.867
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 27.974,
+      "fin": 28.507
+    },
+    {
+      "texto": "había",
+      "inicio": 28.587,
+      "fin": 28.987
+    },
+    {
+      "texto": "olvidado.",
+      "inicio": 29.04,
+      "fin": 29.627
+    },
+    {
+      "texto": "Hizo",
+      "inicio": 30.107,
+      "fin": 30.747
+    },
+    {
+      "texto": "el",
+      "inicio": 30.774,
+      "fin": 30.827
+    },
+    {
+      "texto": "experimento",
+      "inicio": 30.878,
+      "fin": 31.467
+    },
+    {
+      "texto": "con",
+      "inicio": 31.507,
+      "fin": 31.627
+    },
+    {
+      "texto": "él",
+      "inicio": 31.68,
+      "fin": 31.787
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 31.854,
+      "fin": 32.347
+    },
+    {
+      "texto": "durante",
+      "inicio": 32.407,
+      "fin": 32.827
+    },
+    {
+      "texto": "años.",
+      "inicio": 32.955,
+      "fin": 33.627
+    },
+    {
+      "texto": "Así",
+      "inicio": 33.894,
+      "fin": 34.507
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 34.555,
+      "fin": 35.067
+    },
+    {
+      "texto": "la",
+      "inicio": 35.147,
+      "fin": 35.307
+    },
+    {
+      "texto": "curva",
+      "inicio": 35.387,
+      "fin": 35.707
+    },
+    {
+      "texto": "del",
+      "inicio": 35.747,
+      "fin": 35.867
+    },
+    {
+      "texto": "olvido:",
+      "inicio": 35.92,
+      "fin": 36.907
+    },
+    {
+      "texto": "olvidamos",
+      "inicio": 36.96,
+      "fin": 37.547
+    },
+    {
+      "texto": "muy",
+      "inicio": 37.627,
+      "fin": 37.867
+    },
+    {
+      "texto": "rápido",
+      "inicio": 37.924,
+      "fin": 38.267
+    },
+    {
+      "texto": "al",
+      "inicio": 38.294,
+      "fin": 38.347
+    },
+    {
+      "texto": "principio,",
+      "inicio": 38.411,
+      "fin": 39.227
+    },
+    {
+      "texto": "y",
+      "inicio": 39.267,
+      "fin": 39.307
+    },
+    {
+      "texto": "luego",
+      "inicio": 39.374,
+      "fin": 39.707
+    },
+    {
+      "texto": "más",
+      "inicio": 39.807,
+      "fin": 40.107
+    },
+    {
+      "texto": "despacio.",
+      "inicio": 40.155,
+      "fin": 40.827
+    },
+    {
+      "texto": "También",
+      "inicio": 40.967,
+      "fin": 41.947
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 41.995,
+      "fin": 42.507
+    },
+    {
+      "texto": "que",
+      "inicio": 42.547,
+      "fin": 42.667
+    },
+    {
+      "texto": "repasar",
+      "inicio": 42.727,
+      "fin": 43.307
+    },
+    {
+      "texto": "varias",
+      "inicio": 43.376,
+      "fin": 43.787
+    },
+    {
+      "texto": "veces,",
+      "inicio": 43.867,
+      "fin": 44.347
+    },
+    {
+      "texto": "con",
+      "inicio": 44.387,
+      "fin": 44.507
+    },
+    {
+      "texto": "descansos,",
+      "inicio": 44.571,
+      "fin": 45.707
+    },
+    {
+      "texto": "hace",
+      "inicio": 45.755,
+      "fin": 45.947
+    },
+    {
+      "texto": "que",
+      "inicio": 45.987,
+      "fin": 46.107
+    },
+    {
+      "texto": "la",
+      "inicio": 46.134,
+      "fin": 46.187
+    },
+    {
+      "texto": "curva",
+      "inicio": 46.267,
+      "fin": 46.667
+    },
+    {
+      "texto": "baje",
+      "inicio": 46.707,
+      "fin": 47.067
+    },
+    {
+      "texto": "cada",
+      "inicio": 47.163,
+      "fin": 47.547
+    },
+    {
+      "texto": "vez",
+      "inicio": 47.607,
+      "fin": 47.787
+    },
+    {
+      "texto": "menos.",
+      "inicio": 47.867,
+      "fin": 48.427
+    },
+    {
+      "texto": "Su",
+      "inicio": 48.72,
+      "fin": 49.307
+    },
+    {
+      "texto": "libro",
+      "inicio": 49.374,
+      "fin": 49.707
+    },
+    {
+      "texto": "de",
+      "inicio": 49.76,
+      "fin": 49.867
+    },
+    {
+      "texto": "mil",
+      "inicio": 49.907,
+      "fin": 50.027
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 50.087,
+      "fin": 50.747
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 50.807,
+      "fin": 51.147
+    },
+    {
+      "texto": "y",
+      "inicio": 51.187,
+      "fin": 51.227
+    },
+    {
+      "texto": "cinco",
+      "inicio": 51.36,
+      "fin": 52.027
+    },
+    {
+      "texto": "fue",
+      "inicio": 52.167,
+      "fin": 52.587
+    },
+    {
+      "texto": "uno",
+      "inicio": 52.627,
+      "fin": 52.747
+    },
+    {
+      "texto": "de",
+      "inicio": 52.8,
+      "fin": 52.907
+    },
+    {
+      "texto": "los",
+      "inicio": 52.927,
+      "fin": 52.987
+    },
+    {
+      "texto": "primeros",
+      "inicio": 53.067,
+      "fin": 53.707
+    },
+    {
+      "texto": "experimentos",
+      "inicio": 53.794,
+      "fin": 54.747
+    },
+    {
+      "texto": "de",
+      "inicio": 54.774,
+      "fin": 54.827
+    },
+    {
+      "texto": "psicología.",
+      "inicio": 54.88,
+      "fin": 55.627
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: el Eratóstenes holandés",
+  "texto": "¡Portal del tiempo, activado! Destino: Países Bajos, año mil seiscientos quince. Aquí está Willebrord Snellius, un matemático holandés. Quería medir la distancia entre dos ciudades muy lejanas con mucha precisión. Medir todo el camino con cadenas era casi imposible. Entonces midió con cuidado una sola base corta, y desde ahí fue midiendo ángulos entre las torres de las iglesias, que se veían desde lejos. Formó una cadena de unos treinta y tres triángulos, y con la trigonometría calculó todas las distancias. Su libro se llamó Eratosthenes Batavus, el Eratóstenes holandés, en honor al sabio que midió la Tierra en nuestro video anterior. Durante siglos, así se hicieron los mapas.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Países Bajos, año mil seiscientos quince.{/tempo} Aquí está Willebrord Snellius, un matemático holandés. Quería medir la distancia entre dos ciudades muy lejanas con mucha precisión. Medir todo el camino con cadenas era casi imposible. Entonces midió con cuidado una sola base corta, y desde ahí fue midiendo ángulos entre las torres de las iglesias, que se veían desde lejos. Formó una cadena de unos treinta y tres triángulos, y con la trigonometría calculó todas las distancias. Su libro se llamó Eratosthenes Batavus, el Eratóstenes holandés, en honor al sabio que midió la Tierra en nuestro video anterior. Durante siglos, así se hicieron los mapas.",
+  "modelo": "eleven_v3",
+  "duracion": 51.307,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.709,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.427,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.256,
+      "fin": 3.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Países",
+      "inicio": 3.733,
+      "fin": 4.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Bajos,",
+      "inicio": 4.2,
+      "fin": 4.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 4.86,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.42,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 5.92,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "quince.",
+      "inicio": 6.773,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.547,
+      "fin": 7.907
+    },
+    {
+      "texto": "está",
+      "inicio": 7.947,
+      "fin": 8.107
+    },
+    {
+      "texto": "Willebrord",
+      "inicio": 8.227,
+      "fin": 8.907
+    },
+    {
+      "texto": "Snellius,",
+      "inicio": 8.987,
+      "fin": 9.787
+    },
+    {
+      "texto": "un",
+      "inicio": 9.814,
+      "fin": 9.867
+    },
+    {
+      "texto": "matemático",
+      "inicio": 9.927,
+      "fin": 10.507
+    },
+    {
+      "texto": "holandés.",
+      "inicio": 10.547,
+      "fin": 11.307
+    },
+    {
+      "texto": "Quería",
+      "inicio": 11.52,
+      "fin": 12.187
+    },
+    {
+      "texto": "medir",
+      "inicio": 12.247,
+      "fin": 12.507
+    },
+    {
+      "texto": "la",
+      "inicio": 12.56,
+      "fin": 12.667
+    },
+    {
+      "texto": "distancia",
+      "inicio": 12.723,
+      "fin": 13.227
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.267,
+      "fin": 13.467
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.507,
+      "fin": 13.627
+    },
+    {
+      "texto": "ciudades",
+      "inicio": 13.68,
+      "fin": 14.107
+    },
+    {
+      "texto": "muy",
+      "inicio": 14.147,
+      "fin": 14.267
+    },
+    {
+      "texto": "lejanas",
+      "inicio": 14.347,
+      "fin": 14.747
+    },
+    {
+      "texto": "con",
+      "inicio": 14.807,
+      "fin": 14.987
+    },
+    {
+      "texto": "mucha",
+      "inicio": 15.035,
+      "fin": 15.467
+    },
+    {
+      "texto": "precisión.",
+      "inicio": 15.501,
+      "fin": 15.947
+    },
+    {
+      "texto": "Medir",
+      "inicio": 16.207,
+      "fin": 17.147
+    },
+    {
+      "texto": "todo",
+      "inicio": 17.195,
+      "fin": 17.387
+    },
+    {
+      "texto": "el",
+      "inicio": 17.44,
+      "fin": 17.547
+    },
+    {
+      "texto": "camino",
+      "inicio": 17.604,
+      "fin": 17.947
+    },
+    {
+      "texto": "con",
+      "inicio": 18.007,
+      "fin": 18.187
+    },
+    {
+      "texto": "cadenas",
+      "inicio": 18.247,
+      "fin": 18.907
+    },
+    {
+      "texto": "era",
+      "inicio": 18.987,
+      "fin": 19.227
+    },
+    {
+      "texto": "casi",
+      "inicio": 19.291,
+      "fin": 19.547
+    },
+    {
+      "texto": "imposible.",
+      "inicio": 19.6,
+      "fin": 20.347
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 20.567,
+      "fin": 21.547
+    },
+    {
+      "texto": "midió",
+      "inicio": 21.607,
+      "fin": 21.947
+    },
+    {
+      "texto": "con",
+      "inicio": 22.007,
+      "fin": 22.187
+    },
+    {
+      "texto": "cuidado",
+      "inicio": 22.251,
+      "fin": 22.747
+    },
+    {
+      "texto": "una",
+      "inicio": 22.847,
+      "fin": 23.147
+    },
+    {
+      "texto": "sola",
+      "inicio": 23.227,
+      "fin": 23.547
+    },
+    {
+      "texto": "base",
+      "inicio": 23.611,
+      "fin": 23.867
+    },
+    {
+      "texto": "corta,",
+      "inicio": 23.947,
+      "fin": 24.907
+    },
+    {
+      "texto": "y",
+      "inicio": 24.947,
+      "fin": 24.987
+    },
+    {
+      "texto": "desde",
+      "inicio": 25.04,
+      "fin": 25.307
+    },
+    {
+      "texto": "ahí",
+      "inicio": 25.36,
+      "fin": 25.547
+    },
+    {
+      "texto": "fue",
+      "inicio": 25.627,
+      "fin": 25.867
+    },
+    {
+      "texto": "midiendo",
+      "inicio": 25.927,
+      "fin": 26.427
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 26.547,
+      "fin": 27.147
+    },
+    {
+      "texto": "entre",
+      "inicio": 27.2,
+      "fin": 27.467
+    },
+    {
+      "texto": "las",
+      "inicio": 27.507,
+      "fin": 27.627
+    },
+    {
+      "texto": "torres",
+      "inicio": 27.687,
+      "fin": 27.947
+    },
+    {
+      "texto": "de",
+      "inicio": 27.974,
+      "fin": 28.027
+    },
+    {
+      "texto": "las",
+      "inicio": 28.067,
+      "fin": 28.187
+    },
+    {
+      "texto": "iglesias,",
+      "inicio": 28.267,
+      "fin": 29.147
+    },
+    {
+      "texto": "que",
+      "inicio": 29.187,
+      "fin": 29.307
+    },
+    {
+      "texto": "se",
+      "inicio": 29.36,
+      "fin": 29.467
+    },
+    {
+      "texto": "veían",
+      "inicio": 29.52,
+      "fin": 29.787
+    },
+    {
+      "texto": "desde",
+      "inicio": 29.827,
+      "fin": 30.027
+    },
+    {
+      "texto": "lejos.",
+      "inicio": 30.107,
+      "fin": 30.667
+    },
+    {
+      "texto": "Formó",
+      "inicio": 30.859,
+      "fin": 31.707
+    },
+    {
+      "texto": "una",
+      "inicio": 31.727,
+      "fin": 31.787
+    },
+    {
+      "texto": "cadena",
+      "inicio": 31.867,
+      "fin": 32.347
+    },
+    {
+      "texto": "de",
+      "inicio": 32.4,
+      "fin": 32.507
+    },
+    {
+      "texto": "unos",
+      "inicio": 32.571,
+      "fin": 32.827
+    },
+    {
+      "texto": "treinta",
+      "inicio": 32.907,
+      "fin": 33.387
+    },
+    {
+      "texto": "y",
+      "inicio": 33.427,
+      "fin": 33.467
+    },
+    {
+      "texto": "tres",
+      "inicio": 33.515,
+      "fin": 33.707
+    },
+    {
+      "texto": "triángulos,",
+      "inicio": 33.767,
+      "fin": 34.987
+    },
+    {
+      "texto": "y",
+      "inicio": 35.027,
+      "fin": 35.067
+    },
+    {
+      "texto": "con",
+      "inicio": 35.107,
+      "fin": 35.227
+    },
+    {
+      "texto": "la",
+      "inicio": 35.254,
+      "fin": 35.307
+    },
+    {
+      "texto": "trigonometría",
+      "inicio": 35.355,
+      "fin": 36.187
+    },
+    {
+      "texto": "calculó",
+      "inicio": 36.256,
+      "fin": 36.827
+    },
+    {
+      "texto": "todas",
+      "inicio": 36.894,
+      "fin": 37.227
+    },
+    {
+      "texto": "las",
+      "inicio": 37.267,
+      "fin": 37.387
+    },
+    {
+      "texto": "distancias.",
+      "inicio": 37.435,
+      "fin": 38.267
+    },
+    {
+      "texto": "Su",
+      "inicio": 38.507,
+      "fin": 38.987
+    },
+    {
+      "texto": "libro",
+      "inicio": 39.04,
+      "fin": 39.307
+    },
+    {
+      "texto": "se",
+      "inicio": 39.36,
+      "fin": 39.467
+    },
+    {
+      "texto": "llamó",
+      "inicio": 39.515,
+      "fin": 39.867
+    },
+    {
+      "texto": "Eratosthenes",
+      "inicio": 40.0,
+      "fin": 40.987
+    },
+    {
+      "texto": "Batavus,",
+      "inicio": 41.067,
+      "fin": 42.107
+    },
+    {
+      "texto": "el",
+      "inicio": 42.16,
+      "fin": 42.267
+    },
+    {
+      "texto": "Eratóstenes",
+      "inicio": 42.32,
+      "fin": 43.067
+    },
+    {
+      "texto": "holandés,",
+      "inicio": 43.107,
+      "fin": 44.267
+    },
+    {
+      "texto": "en",
+      "inicio": 44.32,
+      "fin": 44.427
+    },
+    {
+      "texto": "honor",
+      "inicio": 44.467,
+      "fin": 44.667
+    },
+    {
+      "texto": "al",
+      "inicio": 44.72,
+      "fin": 44.827
+    },
+    {
+      "texto": "sabio",
+      "inicio": 44.907,
+      "fin": 45.307
+    },
+    {
+      "texto": "que",
+      "inicio": 45.347,
+      "fin": 45.467
+    },
+    {
+      "texto": "midió",
+      "inicio": 45.507,
+      "fin": 45.707
+    },
+    {
+      "texto": "la",
+      "inicio": 45.76,
+      "fin": 45.867
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 45.92,
+      "fin": 46.267
+    },
+    {
+      "texto": "en",
+      "inicio": 46.347,
+      "fin": 46.507
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 46.547,
+      "fin": 46.827
+    },
+    {
+      "texto": "video",
+      "inicio": 46.867,
+      "fin": 47.067
+    },
+    {
+      "texto": "anterior.",
+      "inicio": 47.129,
+      "fin": 47.707
+    },
+    {
+      "texto": "Durante",
+      "inicio": 47.987,
+      "fin": 49.067
+    },
+    {
+      "texto": "siglos,",
+      "inicio": 49.127,
+      "fin": 49.787
+    },
+    {
+      "texto": "así",
+      "inicio": 49.867,
+      "fin": 50.107
+    },
+    {
+      "texto": "se",
+      "inicio": 50.134,
+      "fin": 50.187
+    },
+    {
+      "texto": "hicieron",
+      "inicio": 50.227,
+      "fin": 50.587
+    },
+    {
+      "texto": "los",
+      "inicio": 50.627,
+      "fin": 50.747
+    },
+    {
+      "texto": "mapas.",
+      "inicio": 50.807,
+      "fin": 51.307
+    }
+  ]
+}

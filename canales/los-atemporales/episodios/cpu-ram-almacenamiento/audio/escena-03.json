@@ -1,0 +1,495 @@
+{
+  "num": "03",
+  "titulo": "La cocina del computador",
+  "texto": "Imagina que el computador es una cocina. En esa cocina hay un chef que prepara los platos. Ese chef es la CPU. Hay un mesón, donde el chef pone los ingredientes que está usando ahora mismo. Ese mesón es la memoria RAM. Y hay una despensa y una nevera, donde se guardan todos los ingredientes, aunque nadie esté cocinando. Esa despensa es el almacenamiento. ¿Y los programas? Los programas son las recetas. Le dicen al chef qué hacer, paso por paso. Chef, mesón y despensa. Recuerda estas tres palabras, porque las vamos a usar todo el video.",
+  "texto_tts": "Imagina que el computador es una cocina. En esa cocina hay un chef que prepara los platos. Ese chef es la CPU. Hay un mesón, donde el chef pone los ingredientes que está usando ahora mismo. Ese mesón es la memoria RAM. Y hay una despensa y una nevera, donde se guardan todos los ingredientes, aunque nadie esté cocinando. Esa despensa es el almacenamiento. ¿Y los programas? Los programas son las recetas. Le dicen al chef qué hacer, paso por paso. Chef, mesón y despensa. Recuerda estas tres palabras, porque las vamos a usar todo el video.",
+  "modelo": "eleven_v3",
+  "duracion": 42.16,
+  "palabras": [
+    {
+      "texto": "Imagina",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "que",
+      "inicio": 0.5,
+      "fin": 0.56
+    },
+    {
+      "texto": "el",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "computador",
+      "inicio": 0.697,
+      "fin": 1.28
+    },
+    {
+      "texto": "es",
+      "inicio": 1.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "una",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "cocina.",
+      "inicio": 1.771,
+      "fin": 2.32
+    },
+    {
+      "texto": "En",
+      "inicio": 2.827,
+      "fin": 3.84
+    },
+    {
+      "texto": "esa",
+      "inicio": 3.88,
+      "fin": 4.0
+    },
+    {
+      "texto": "cocina",
+      "inicio": 4.069,
+      "fin": 4.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 4.54,
+      "fin": 4.72
+    },
+    {
+      "texto": "un",
+      "inicio": 4.773,
+      "fin": 4.88
+    },
+    {
+      "texto": "chef",
+      "inicio": 4.96,
+      "fin": 5.28
+    },
+    {
+      "texto": "que",
+      "inicio": 5.36,
+      "fin": 5.6
+    },
+    {
+      "texto": "prepara",
+      "inicio": 5.646,
+      "fin": 6.0
+    },
+    {
+      "texto": "los",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "platos.",
+      "inicio": 6.213,
+      "fin": 6.88
+    },
+    {
+      "texto": "Ese",
+      "inicio": 7.16,
+      "fin": 7.52
+    },
+    {
+      "texto": "chef",
+      "inicio": 7.616,
+      "fin": 8.0
+    },
+    {
+      "texto": "es",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "la",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "CPU.",
+      "inicio": 8.38,
+      "fin": 8.8
+    },
+    {
+      "texto": "Hay",
+      "inicio": 9.14,
+      "fin": 10.16
+    },
+    {
+      "texto": "un",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "mesón,",
+      "inicio": 10.3,
+      "fin": 10.88
+    },
+    {
+      "texto": "donde",
+      "inicio": 10.973,
+      "fin": 11.44
+    },
+    {
+      "texto": "el",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "chef",
+      "inicio": 11.584,
+      "fin": 11.84
+    },
+    {
+      "texto": "pone",
+      "inicio": 11.88,
+      "fin": 12.08
+    },
+    {
+      "texto": "los",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "ingredientes",
+      "inicio": 12.298,
+      "fin": 12.96
+    },
+    {
+      "texto": "que",
+      "inicio": 13.0,
+      "fin": 13.12
+    },
+    {
+      "texto": "está",
+      "inicio": 13.152,
+      "fin": 13.28
+    },
+    {
+      "texto": "usando",
+      "inicio": 13.337,
+      "fin": 13.68
+    },
+    {
+      "texto": "ahora",
+      "inicio": 13.747,
+      "fin": 14.08
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 14.133,
+      "fin": 14.48
+    },
+    {
+      "texto": "Ese",
+      "inicio": 14.88,
+      "fin": 15.44
+    },
+    {
+      "texto": "mesón",
+      "inicio": 15.5,
+      "fin": 15.84
+    },
+    {
+      "texto": "es",
+      "inicio": 15.947,
+      "fin": 16.16
+    },
+    {
+      "texto": "la",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "memoria",
+      "inicio": 16.29,
+      "fin": 16.64
+    },
+    {
+      "texto": "RAM.",
+      "inicio": 16.74,
+      "fin": 17.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.64,
+      "fin": 18.16
+    },
+    {
+      "texto": "hay",
+      "inicio": 18.2,
+      "fin": 18.32
+    },
+    {
+      "texto": "una",
+      "inicio": 18.36,
+      "fin": 18.48
+    },
+    {
+      "texto": "despensa",
+      "inicio": 18.544,
+      "fin": 19.2
+    },
+    {
+      "texto": "y",
+      "inicio": 19.32,
+      "fin": 19.44
+    },
+    {
+      "texto": "una",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "nevera,",
+      "inicio": 19.667,
+      "fin": 20.16
+    },
+    {
+      "texto": "donde",
+      "inicio": 20.24,
+      "fin": 20.64
+    },
+    {
+      "texto": "se",
+      "inicio": 20.693,
+      "fin": 20.8
+    },
+    {
+      "texto": "guardan",
+      "inicio": 20.84,
+      "fin": 21.12
+    },
+    {
+      "texto": "todos",
+      "inicio": 21.173,
+      "fin": 21.44
+    },
+    {
+      "texto": "los",
+      "inicio": 21.48,
+      "fin": 21.6
+    },
+    {
+      "texto": "ingredientes,",
+      "inicio": 21.658,
+      "fin": 22.64
+    },
+    {
+      "texto": "aunque",
+      "inicio": 22.697,
+      "fin": 23.04
+    },
+    {
+      "texto": "nadie",
+      "inicio": 23.1,
+      "fin": 23.36
+    },
+    {
+      "texto": "esté",
+      "inicio": 23.44,
+      "fin": 23.8
+    },
+    {
+      "texto": "cocinando.",
+      "inicio": 23.83,
+      "fin": 24.84
+    },
+    {
+      "texto": "Esa",
+      "inicio": 25.06,
+      "fin": 25.36
+    },
+    {
+      "texto": "despensa",
+      "inicio": 25.424,
+      "fin": 26.08
+    },
+    {
+      "texto": "es",
+      "inicio": 26.16,
+      "fin": 26.32
+    },
+    {
+      "texto": "el",
+      "inicio": 26.373,
+      "fin": 26.48
+    },
+    {
+      "texto": "almacenamiento.",
+      "inicio": 26.53,
+      "fin": 27.92
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 28.16,
+      "fin": 28.48
+    },
+    {
+      "texto": "los",
+      "inicio": 28.5,
+      "fin": 28.56
+    },
+    {
+      "texto": "programas?",
+      "inicio": 28.632,
+      "fin": 29.28
+    },
+    {
+      "texto": "Los",
+      "inicio": 29.46,
+      "fin": 30.0
+    },
+    {
+      "texto": "programas",
+      "inicio": 30.04,
+      "fin": 30.4
+    },
+    {
+      "texto": "son",
+      "inicio": 30.44,
+      "fin": 30.56
+    },
+    {
+      "texto": "las",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "texto": "recetas.",
+      "inicio": 30.78,
+      "fin": 31.52
+    },
+    {
+      "texto": "Le",
+      "inicio": 31.68,
+      "fin": 32.0
+    },
+    {
+      "texto": "dicen",
+      "inicio": 32.04,
+      "fin": 32.24
+    },
+    {
+      "texto": "al",
+      "inicio": 32.293,
+      "fin": 32.4
+    },
+    {
+      "texto": "chef",
+      "inicio": 32.48,
+      "fin": 32.8
+    },
+    {
+      "texto": "qué",
+      "inicio": 32.86,
+      "fin": 33.04
+    },
+    {
+      "texto": "hacer,",
+      "inicio": 33.093,
+      "fin": 33.52
+    },
+    {
+      "texto": "paso",
+      "inicio": 33.632,
+      "fin": 34.08
+    },
+    {
+      "texto": "por",
+      "inicio": 34.12,
+      "fin": 34.24
+    },
+    {
+      "texto": "paso.",
+      "inicio": 34.336,
+      "fin": 34.8
+    },
+    {
+      "texto": "Chef,",
+      "inicio": 35.056,
+      "fin": 36.4
+    },
+    {
+      "texto": "mesón",
+      "inicio": 36.48,
+      "fin": 36.96
+    },
+    {
+      "texto": "y",
+      "inicio": 37.12,
+      "fin": 37.28
+    },
+    {
+      "texto": "despensa.",
+      "inicio": 37.328,
+      "fin": 38.0
+    },
+    {
+      "texto": "Recuerda",
+      "inicio": 38.18,
+      "fin": 38.88
+    },
+    {
+      "texto": "estas",
+      "inicio": 38.92,
+      "fin": 39.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 39.152,
+      "fin": 39.28
+    },
+    {
+      "texto": "palabras,",
+      "inicio": 39.342,
+      "fin": 40.0
+    },
+    {
+      "texto": "porque",
+      "inicio": 40.034,
+      "fin": 40.24
+    },
+    {
+      "texto": "las",
+      "inicio": 40.28,
+      "fin": 40.4
+    },
+    {
+      "texto": "vamos",
+      "inicio": 40.44,
+      "fin": 40.64
+    },
+    {
+      "texto": "a",
+      "inicio": 40.74,
+      "fin": 40.84
+    },
+    {
+      "texto": "usar",
+      "inicio": 40.88,
+      "fin": 41.04
+    },
+    {
+      "texto": "todo",
+      "inicio": 41.152,
+      "fin": 41.6
+    },
+    {
+      "texto": "el",
+      "inicio": 41.627,
+      "fin": 41.68
+    },
+    {
+      "texto": "video.",
+      "inicio": 41.747,
+      "fin": 42.16
+    }
+  ]
+}

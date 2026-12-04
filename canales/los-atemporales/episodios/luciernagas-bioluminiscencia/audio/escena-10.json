@@ -1,0 +1,597 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: una luciérnaga nueva en la ciudad",
+  "texto": "Archivo de octubre de dos mil veinticinco: descubrieron una luciérnaga nueva en medio de una ciudad gigante. ¡Así es! En Ciudad de México, una de las ciudades más grandes del mundo, hay un bosque enorme llamado Chapultepec. Allí, unos científicos encontraron una especie de luciérnaga que nadie había descrito antes. ¿Y sabes qué hicieron? ¡Invitaron a la gente a proponer su nombre! En esa ciudad ya conocían diecisiete especies de luciérnagas, y en todo México hay unas trescientas. Pero las luciérnagas están en peligro, porque la luz de las ciudades no las deja ver sus mensajes. Tú puedes ayudar: apaga las luces del patio en la noche, y nunca las encierres en un frasco.",
+  "texto_tts": "{tempo}Archivo de octubre de dos mil veinticinco: descubrieron una luciérnaga nueva en medio de una ciudad gigante.{/tempo} ¡Así es! En Ciudad de México, una de las ciudades más grandes del mundo, hay un bosque enorme llamado Chapultepec. Allí, unos científicos encontraron una especie de luciérnaga que nadie había descrito antes. ¿Y sabes qué hicieron? ¡Invitaron a la gente a proponer su nombre! En esa ciudad ya conocían diecisiete especies de luciérnagas, y en todo México hay unas trescientas. Pero las luciérnagas están en peligro, porque la luz de las ciudades no las deja ver sus mensajes. Tú puedes ayudar: apaga las luces del patio en la noche, y nunca las encierres en un frasco.",
+  "modelo": "eleven_v3",
+  "duracion": 53.627,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.427,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "octubre",
+      "inicio": 0.54,
+      "fin": 1.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.093,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.24,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.42,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.653,
+      "fin": 3.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "descubrieron",
+      "inicio": 3.104,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 3.92,
+      "fin": 4.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "luciérnaga",
+      "inicio": 4.22,
+      "fin": 4.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "nueva",
+      "inicio": 4.947,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 5.44,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "medio",
+      "inicio": 5.8,
+      "fin": 6.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 6.053,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 6.22,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 6.491,
+      "fin": 7.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "gigante.",
+      "inicio": 7.1,
+      "fin": 7.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 8.027,
+      "fin": 8.507
+    },
+    {
+      "texto": "es!",
+      "inicio": 8.587,
+      "fin": 8.827
+    },
+    {
+      "texto": "En",
+      "inicio": 8.934,
+      "fin": 9.147
+    },
+    {
+      "texto": "Ciudad",
+      "inicio": 9.204,
+      "fin": 9.547
+    },
+    {
+      "texto": "de",
+      "inicio": 9.574,
+      "fin": 9.627
+    },
+    {
+      "texto": "México,",
+      "inicio": 9.718,
+      "fin": 10.907
+    },
+    {
+      "texto": "una",
+      "inicio": 10.947,
+      "fin": 11.067
+    },
+    {
+      "texto": "de",
+      "inicio": 11.094,
+      "fin": 11.147
+    },
+    {
+      "texto": "las",
+      "inicio": 11.187,
+      "fin": 11.307
+    },
+    {
+      "texto": "ciudades",
+      "inicio": 11.334,
+      "fin": 11.627
+    },
+    {
+      "texto": "más",
+      "inicio": 11.687,
+      "fin": 11.867
+    },
+    {
+      "texto": "grandes",
+      "inicio": 11.917,
+      "fin": 12.267
+    },
+    {
+      "texto": "del",
+      "inicio": 12.327,
+      "fin": 12.507
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 12.587,
+      "fin": 13.627
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.687,
+      "fin": 13.867
+    },
+    {
+      "texto": "un",
+      "inicio": 13.92,
+      "fin": 14.027
+    },
+    {
+      "texto": "bosque",
+      "inicio": 14.107,
+      "fin": 14.507
+    },
+    {
+      "texto": "enorme",
+      "inicio": 14.621,
+      "fin": 15.307
+    },
+    {
+      "texto": "llamado",
+      "inicio": 15.387,
+      "fin": 15.867
+    },
+    {
+      "texto": "Chapultepec.",
+      "inicio": 15.931,
+      "fin": 16.987
+    },
+    {
+      "texto": "Allí,",
+      "inicio": 17.207,
+      "fin": 18.107
+    },
+    {
+      "texto": "unos",
+      "inicio": 18.155,
+      "fin": 18.347
+    },
+    {
+      "texto": "científicos",
+      "inicio": 18.4,
+      "fin": 19.227
+    },
+    {
+      "texto": "encontraron",
+      "inicio": 19.367,
+      "fin": 20.907
+    },
+    {
+      "texto": "una",
+      "inicio": 21.027,
+      "fin": 21.387
+    },
+    {
+      "texto": "especie",
+      "inicio": 21.454,
+      "fin": 21.867
+    },
+    {
+      "texto": "de",
+      "inicio": 21.92,
+      "fin": 22.027
+    },
+    {
+      "texto": "luciérnaga",
+      "inicio": 22.107,
+      "fin": 22.987
+    },
+    {
+      "texto": "que",
+      "inicio": 23.167,
+      "fin": 23.707
+    },
+    {
+      "texto": "nadie",
+      "inicio": 23.807,
+      "fin": 24.187
+    },
+    {
+      "texto": "había",
+      "inicio": 24.24,
+      "fin": 24.507
+    },
+    {
+      "texto": "descrito",
+      "inicio": 24.571,
+      "fin": 25.147
+    },
+    {
+      "texto": "antes.",
+      "inicio": 25.24,
+      "fin": 25.787
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 26.107,
+      "fin": 26.507
+    },
+    {
+      "texto": "sabes",
+      "inicio": 26.547,
+      "fin": 26.827
+    },
+    {
+      "texto": "qué",
+      "inicio": 26.847,
+      "fin": 26.907
+    },
+    {
+      "texto": "hicieron?",
+      "inicio": 26.947,
+      "fin": 27.547
+    },
+    {
+      "texto": "¡Invitaron",
+      "inicio": 27.827,
+      "fin": 28.827
+    },
+    {
+      "texto": "a",
+      "inicio": 28.867,
+      "fin": 28.907
+    },
+    {
+      "texto": "la",
+      "inicio": 28.934,
+      "fin": 28.987
+    },
+    {
+      "texto": "gente",
+      "inicio": 29.054,
+      "fin": 29.387
+    },
+    {
+      "texto": "a",
+      "inicio": 29.427,
+      "fin": 29.467
+    },
+    {
+      "texto": "proponer",
+      "inicio": 29.527,
+      "fin": 29.947
+    },
+    {
+      "texto": "su",
+      "inicio": 30.027,
+      "fin": 30.187
+    },
+    {
+      "texto": "nombre!",
+      "inicio": 30.256,
+      "fin": 30.827
+    },
+    {
+      "texto": "En",
+      "inicio": 31.147,
+      "fin": 31.787
+    },
+    {
+      "texto": "esa",
+      "inicio": 31.847,
+      "fin": 32.027
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 32.107,
+      "fin": 32.587
+    },
+    {
+      "texto": "ya",
+      "inicio": 32.64,
+      "fin": 32.747
+    },
+    {
+      "texto": "conocían",
+      "inicio": 32.814,
+      "fin": 33.387
+    },
+    {
+      "texto": "diecisiete",
+      "inicio": 33.507,
+      "fin": 34.347
+    },
+    {
+      "texto": "especies",
+      "inicio": 34.414,
+      "fin": 34.907
+    },
+    {
+      "texto": "de",
+      "inicio": 34.934,
+      "fin": 34.987
+    },
+    {
+      "texto": "luciérnagas,",
+      "inicio": 35.067,
+      "fin": 36.427
+    },
+    {
+      "texto": "y",
+      "inicio": 36.467,
+      "fin": 36.507
+    },
+    {
+      "texto": "en",
+      "inicio": 36.534,
+      "fin": 36.587
+    },
+    {
+      "texto": "todo",
+      "inicio": 36.651,
+      "fin": 36.907
+    },
+    {
+      "texto": "México",
+      "inicio": 36.987,
+      "fin": 37.467
+    },
+    {
+      "texto": "hay",
+      "inicio": 37.547,
+      "fin": 37.787
+    },
+    {
+      "texto": "unas",
+      "inicio": 37.851,
+      "fin": 38.107
+    },
+    {
+      "texto": "trescientas.",
+      "inicio": 38.187,
+      "fin": 39.307
+    },
+    {
+      "texto": "Pero",
+      "inicio": 39.483,
+      "fin": 40.187
+    },
+    {
+      "texto": "las",
+      "inicio": 40.227,
+      "fin": 40.347
+    },
+    {
+      "texto": "luciérnagas",
+      "inicio": 40.407,
+      "fin": 41.067
+    },
+    {
+      "texto": "están",
+      "inicio": 41.107,
+      "fin": 41.307
+    },
+    {
+      "texto": "en",
+      "inicio": 41.36,
+      "fin": 41.467
+    },
+    {
+      "texto": "peligro,",
+      "inicio": 41.527,
+      "fin": 42.667
+    },
+    {
+      "texto": "porque",
+      "inicio": 42.701,
+      "fin": 42.907
+    },
+    {
+      "texto": "la",
+      "inicio": 42.96,
+      "fin": 43.067
+    },
+    {
+      "texto": "luz",
+      "inicio": 43.127,
+      "fin": 43.307
+    },
+    {
+      "texto": "de",
+      "inicio": 43.334,
+      "fin": 43.387
+    },
+    {
+      "texto": "las",
+      "inicio": 43.427,
+      "fin": 43.547
+    },
+    {
+      "texto": "ciudades",
+      "inicio": 43.6,
+      "fin": 44.187
+    },
+    {
+      "texto": "no",
+      "inicio": 44.294,
+      "fin": 44.507
+    },
+    {
+      "texto": "las",
+      "inicio": 44.547,
+      "fin": 44.667
+    },
+    {
+      "texto": "deja",
+      "inicio": 44.731,
+      "fin": 44.987
+    },
+    {
+      "texto": "ver",
+      "inicio": 45.027,
+      "fin": 45.147
+    },
+    {
+      "texto": "sus",
+      "inicio": 45.207,
+      "fin": 45.387
+    },
+    {
+      "texto": "mensajes.",
+      "inicio": 45.458,
+      "fin": 46.267
+    },
+    {
+      "texto": "Tú",
+      "inicio": 46.547,
+      "fin": 46.907
+    },
+    {
+      "texto": "puedes",
+      "inicio": 46.953,
+      "fin": 47.227
+    },
+    {
+      "texto": "ayudar:",
+      "inicio": 47.291,
+      "fin": 47.867
+    },
+    {
+      "texto": "apaga",
+      "inicio": 48.187,
+      "fin": 49.067
+    },
+    {
+      "texto": "las",
+      "inicio": 49.107,
+      "fin": 49.227
+    },
+    {
+      "texto": "luces",
+      "inicio": 49.28,
+      "fin": 49.547
+    },
+    {
+      "texto": "del",
+      "inicio": 49.607,
+      "fin": 49.787
+    },
+    {
+      "texto": "patio",
+      "inicio": 49.854,
+      "fin": 50.187
+    },
+    {
+      "texto": "en",
+      "inicio": 50.214,
+      "fin": 50.267
+    },
+    {
+      "texto": "la",
+      "inicio": 50.32,
+      "fin": 50.427
+    },
+    {
+      "texto": "noche,",
+      "inicio": 50.507,
+      "fin": 51.067
+    },
+    {
+      "texto": "y",
+      "inicio": 51.347,
+      "fin": 51.627
+    },
+    {
+      "texto": "nunca",
+      "inicio": 51.694,
+      "fin": 52.027
+    },
+    {
+      "texto": "las",
+      "inicio": 52.087,
+      "fin": 52.267
+    },
+    {
+      "texto": "encierres",
+      "inicio": 52.327,
+      "fin": 52.827
+    },
+    {
+      "texto": "en",
+      "inicio": 52.854,
+      "fin": 52.907
+    },
+    {
+      "texto": "un",
+      "inicio": 52.96,
+      "fin": 53.067
+    },
+    {
+      "texto": "frasco.",
+      "inicio": 53.12,
+      "fin": 53.627
+    }
+  ]
+}

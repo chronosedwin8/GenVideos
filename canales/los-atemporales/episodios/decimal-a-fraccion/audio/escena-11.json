@@ -1,0 +1,365 @@
+{
+  "num": "11",
+  "titulo": "¿Cómo compruebo mi respuesta?",
+  "texto": "¿Cómo sabes si tu fracción está bien? Haz el viaje de regreso: divide el numerador entre el denominador. Si te da el decimal con el que empezaste, ¡está perfecto! Tres cuartos: tres dividido entre cuatro, cero coma setenta y cinco. Correcto. Un octavo: uno dividido entre ocho, cero coma ciento veinticinco. Correcto. Puedes hacer la división en el cuaderno o con una calculadora. Comprobar es lo que hacen los buenos matemáticos.",
+  "texto_tts": "¿Cómo sabes si tu fracción está bien? Haz el viaje de regreso: divide el numerador entre el denominador. Si te da el decimal con el que empezaste, ¡está perfecto! Tres cuartos: tres dividido entre cuatro, cero coma setenta y cinco. Correcto. Un octavo: uno dividido entre ocho, cero coma ciento veinticinco. Correcto. Puedes hacer la división en el cuaderno o con una calculadora. Comprobar es lo que hacen los buenos matemáticos.",
+  "modelo": "eleven_v3",
+  "duracion": 30.32,
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "sabes",
+      "inicio": 0.22,
+      "fin": 0.48
+    },
+    {
+      "texto": "si",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.693,
+      "fin": 0.8
+    },
+    {
+      "texto": "fracción",
+      "inicio": 0.827,
+      "fin": 1.2
+    },
+    {
+      "texto": "está",
+      "inicio": 1.248,
+      "fin": 1.44
+    },
+    {
+      "texto": "bien?",
+      "inicio": 1.504,
+      "fin": 1.84
+    },
+    {
+      "texto": "Haz",
+      "inicio": 2.04,
+      "fin": 2.64
+    },
+    {
+      "texto": "el",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "viaje",
+      "inicio": 2.78,
+      "fin": 3.04
+    },
+    {
+      "texto": "de",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "regreso:",
+      "inicio": 3.24,
+      "fin": 4.32
+    },
+    {
+      "texto": "divide",
+      "inicio": 4.366,
+      "fin": 4.64
+    },
+    {
+      "texto": "el",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "numerador",
+      "inicio": 4.76,
+      "fin": 5.12
+    },
+    {
+      "texto": "entre",
+      "inicio": 5.16,
+      "fin": 5.36
+    },
+    {
+      "texto": "el",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "denominador.",
+      "inicio": 5.49,
+      "fin": 6.24
+    },
+    {
+      "texto": "Si",
+      "inicio": 6.48,
+      "fin": 6.96
+    },
+    {
+      "texto": "te",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "da",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "el",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "decimal",
+      "inicio": 7.42,
+      "fin": 7.84
+    },
+    {
+      "texto": "con",
+      "inicio": 7.88,
+      "fin": 8.0
+    },
+    {
+      "texto": "el",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "que",
+      "inicio": 8.18,
+      "fin": 8.24
+    },
+    {
+      "texto": "empezaste,",
+      "inicio": 8.293,
+      "fin": 9.36
+    },
+    {
+      "texto": "¡está",
+      "inicio": 9.4,
+      "fin": 9.6
+    },
+    {
+      "texto": "perfecto!",
+      "inicio": 9.66,
+      "fin": 10.32
+    },
+    {
+      "texto": "Tres",
+      "inicio": 10.6,
+      "fin": 10.96
+    },
+    {
+      "texto": "cuartos:",
+      "inicio": 11.04,
+      "fin": 12.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.112,
+      "fin": 12.24
+    },
+    {
+      "texto": "dividido",
+      "inicio": 12.293,
+      "fin": 12.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.68,
+      "fin": 12.88
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 12.937,
+      "fin": 13.36
+    },
+    {
+      "texto": "cero",
+      "inicio": 13.56,
+      "fin": 13.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 13.968,
+      "fin": 14.16
+    },
+    {
+      "texto": "setenta",
+      "inicio": 14.22,
+      "fin": 14.64
+    },
+    {
+      "texto": "y",
+      "inicio": 14.68,
+      "fin": 14.72
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 14.773,
+      "fin": 15.2
+    },
+    {
+      "texto": "Correcto.",
+      "inicio": 15.3,
+      "fin": 16.56
+    },
+    {
+      "texto": "Un",
+      "inicio": 16.693,
+      "fin": 16.96
+    },
+    {
+      "texto": "octavo:",
+      "inicio": 17.02,
+      "fin": 17.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 17.72,
+      "fin": 18.32
+    },
+    {
+      "texto": "dividido",
+      "inicio": 18.373,
+      "fin": 18.72
+    },
+    {
+      "texto": "entre",
+      "inicio": 18.773,
+      "fin": 19.04
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 19.16,
+      "fin": 19.76
+    },
+    {
+      "texto": "cero",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 19.984,
+      "fin": 20.24
+    },
+    {
+      "texto": "ciento",
+      "inicio": 20.32,
+      "fin": 20.56
+    },
+    {
+      "texto": "veinticinco.",
+      "inicio": 20.613,
+      "fin": 21.92
+    },
+    {
+      "texto": "Correcto.",
+      "inicio": 21.99,
+      "fin": 22.72
+    },
+    {
+      "texto": "Puedes",
+      "inicio": 23.08,
+      "fin": 23.6
+    },
+    {
+      "texto": "hacer",
+      "inicio": 23.64,
+      "fin": 23.84
+    },
+    {
+      "texto": "la",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "división",
+      "inicio": 23.973,
+      "fin": 24.32
+    },
+    {
+      "texto": "en",
+      "inicio": 24.347,
+      "fin": 24.4
+    },
+    {
+      "texto": "el",
+      "inicio": 24.453,
+      "fin": 24.56
+    },
+    {
+      "texto": "cuaderno",
+      "inicio": 24.587,
+      "fin": 25.28
+    },
+    {
+      "texto": "o",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "con",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "una",
+      "inicio": 25.72,
+      "fin": 25.84
+    },
+    {
+      "texto": "calculadora.",
+      "inicio": 25.897,
+      "fin": 26.64
+    },
+    {
+      "texto": "Comprobar",
+      "inicio": 26.84,
+      "fin": 28.0
+    },
+    {
+      "texto": "es",
+      "inicio": 28.107,
+      "fin": 28.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "que",
+      "inicio": 28.44,
+      "fin": 28.56
+    },
+    {
+      "texto": "hacen",
+      "inicio": 28.6,
+      "fin": 28.8
+    },
+    {
+      "texto": "los",
+      "inicio": 28.84,
+      "fin": 28.96
+    },
+    {
+      "texto": "buenos",
+      "inicio": 29.008,
+      "fin": 29.28
+    },
+    {
+      "texto": "matemáticos.",
+      "inicio": 29.34,
+      "fin": 30.32
+    }
+  ]
+}

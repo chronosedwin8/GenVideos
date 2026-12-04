@@ -1,0 +1,75 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Eliges una puerta. Abren otra y hay una cabra. ¿Cambias o te quedas?",
+  "texto_tts": "[curious] Eliges una puerta. Abren otra y hay una cabra. ¿Cambias o te quedas?",
+  "modelo": "eleven_v3",
+  "duracion": 6.24,
+  "palabras": [
+    {
+      "texto": "Eliges",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "una",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "puerta.",
+      "inicio": 0.64,
+      "fin": 1.2
+    },
+    {
+      "texto": "Abren",
+      "inicio": 1.467,
+      "fin": 2.24
+    },
+    {
+      "texto": "otra",
+      "inicio": 2.304,
+      "fin": 2.56
+    },
+    {
+      "texto": "y",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "hay",
+      "inicio": 2.92,
+      "fin": 3.04
+    },
+    {
+      "texto": "una",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "cabra.",
+      "inicio": 3.28,
+      "fin": 3.76
+    },
+    {
+      "texto": "¿Cambias",
+      "inicio": 4.12,
+      "fin": 5.04
+    },
+    {
+      "texto": "o",
+      "inicio": 5.2,
+      "fin": 5.36
+    },
+    {
+      "texto": "te",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "quedas?",
+      "inicio": 5.504,
+      "fin": 6.24
+    }
+  ]
+}

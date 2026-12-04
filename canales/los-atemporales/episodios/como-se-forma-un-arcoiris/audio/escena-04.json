@@ -1,0 +1,520 @@
+{
+  "num": "04",
+  "titulo": "La luz se dobla",
+  "texto": "Segundo secreto: la luz se dobla. Mete un lápiz en un vaso con agua y míralo de lado. ¡Parece partido! Mateo grita: ¡el lápiz se partió! Pero no, el lápiz está entero. Lo que pasa es que la luz cambia de dirección cuando pasa del agua al aire. A eso se le llama refracción. Imagina un carrito de juguete que pasa de la baldosa a una alfombra. Si entra de lado, una rueda frena primero, y el carrito gira. La luz hace algo parecido: en el agua va un poco más despacio, y por eso se dobla al entrar y al salir.",
+  "texto_tts": "Segundo secreto: la luz se dobla. Mete un lápiz en un vaso con agua y míralo de lado. ¡Parece partido! Mateo grita: ¡el lápiz se partió! Pero no, el lápiz está entero. Lo que pasa es que la luz cambia de dirección cuando pasa del agua al aire. A eso se le llama refracción. Imagina un carrito de juguete que pasa de la baldosa a una alfombra. Si entra de lado, una rueda frena primero, y el carrito gira. La luz hace algo parecido: en el agua va un poco más despacio, y por eso se dobla al entrar y al salir.",
+  "modelo": "eleven_v3",
+  "duracion": 43.44,
+  "palabras": [
+    {
+      "texto": "Segundo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "secreto:",
+      "inicio": 0.467,
+      "fin": 1.12
+    },
+    {
+      "texto": "la",
+      "inicio": 1.36,
+      "fin": 1.84
+    },
+    {
+      "texto": "luz",
+      "inicio": 1.94,
+      "fin": 2.24
+    },
+    {
+      "texto": "se",
+      "inicio": 2.4,
+      "fin": 2.72
+    },
+    {
+      "texto": "dobla.",
+      "inicio": 2.773,
+      "fin": 3.36
+    },
+    {
+      "texto": "Mete",
+      "inicio": 3.68,
+      "fin": 4.68
+    },
+    {
+      "texto": "un",
+      "inicio": 4.693,
+      "fin": 4.72
+    },
+    {
+      "texto": "lápiz",
+      "inicio": 4.8,
+      "fin": 5.12
+    },
+    {
+      "texto": "en",
+      "inicio": 5.173,
+      "fin": 5.28
+    },
+    {
+      "texto": "un",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "vaso",
+      "inicio": 5.44,
+      "fin": 5.68
+    },
+    {
+      "texto": "con",
+      "inicio": 5.74,
+      "fin": 5.92
+    },
+    {
+      "texto": "agua",
+      "inicio": 6.0,
+      "fin": 6.32
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "míralo",
+      "inicio": 6.613,
+      "fin": 7.04
+    },
+    {
+      "texto": "de",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "lado.",
+      "inicio": 7.2,
+      "fin": 7.84
+    },
+    {
+      "texto": "¡Parece",
+      "inicio": 7.96,
+      "fin": 8.4
+    },
+    {
+      "texto": "partido!",
+      "inicio": 8.48,
+      "fin": 9.28
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 9.488,
+      "fin": 10.4
+    },
+    {
+      "texto": "grita:",
+      "inicio": 10.464,
+      "fin": 10.96
+    },
+    {
+      "texto": "¡el",
+      "inicio": 11.12,
+      "fin": 11.36
+    },
+    {
+      "texto": "lápiz",
+      "inicio": 11.44,
+      "fin": 11.84
+    },
+    {
+      "texto": "se",
+      "inicio": 11.893,
+      "fin": 12.0
+    },
+    {
+      "texto": "partió!",
+      "inicio": 12.064,
+      "fin": 12.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.088,
+      "fin": 13.6
+    },
+    {
+      "texto": "no,",
+      "inicio": 13.653,
+      "fin": 14.48
+    },
+    {
+      "texto": "el",
+      "inicio": 14.533,
+      "fin": 14.64
+    },
+    {
+      "texto": "lápiz",
+      "inicio": 14.72,
+      "fin": 15.04
+    },
+    {
+      "texto": "está",
+      "inicio": 15.088,
+      "fin": 15.28
+    },
+    {
+      "texto": "entero.",
+      "inicio": 15.34,
+      "fin": 16.16
+    },
+    {
+      "texto": "Lo",
+      "inicio": 16.373,
+      "fin": 16.8
+    },
+    {
+      "texto": "que",
+      "inicio": 16.82,
+      "fin": 16.88
+    },
+    {
+      "texto": "pasa",
+      "inicio": 16.928,
+      "fin": 17.12
+    },
+    {
+      "texto": "es",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.24,
+      "fin": 17.36
+    },
+    {
+      "texto": "la",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "luz",
+      "inicio": 17.54,
+      "fin": 17.84
+    },
+    {
+      "texto": "cambia",
+      "inicio": 17.92,
+      "fin": 18.32
+    },
+    {
+      "texto": "de",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "dirección",
+      "inicio": 18.544,
+      "fin": 19.12
+    },
+    {
+      "texto": "cuando",
+      "inicio": 19.2,
+      "fin": 19.68
+    },
+    {
+      "texto": "pasa",
+      "inicio": 19.76,
+      "fin": 20.08
+    },
+    {
+      "texto": "del",
+      "inicio": 20.14,
+      "fin": 20.32
+    },
+    {
+      "texto": "agua",
+      "inicio": 20.384,
+      "fin": 20.64
+    },
+    {
+      "texto": "al",
+      "inicio": 20.747,
+      "fin": 20.96
+    },
+    {
+      "texto": "aire.",
+      "inicio": 21.04,
+      "fin": 21.68
+    },
+    {
+      "texto": "A",
+      "inicio": 22.0,
+      "fin": 22.32
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.36,
+      "fin": 22.48
+    },
+    {
+      "texto": "se",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "le",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "llama",
+      "inicio": 22.76,
+      "fin": 22.96
+    },
+    {
+      "texto": "refracción.",
+      "inicio": 23.024,
+      "fin": 24.4
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 24.528,
+      "fin": 25.2
+    },
+    {
+      "texto": "un",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "carrito",
+      "inicio": 25.32,
+      "fin": 25.68
+    },
+    {
+      "texto": "de",
+      "inicio": 25.707,
+      "fin": 25.76
+    },
+    {
+      "texto": "juguete",
+      "inicio": 25.84,
+      "fin": 26.4
+    },
+    {
+      "texto": "que",
+      "inicio": 26.46,
+      "fin": 26.64
+    },
+    {
+      "texto": "pasa",
+      "inicio": 26.704,
+      "fin": 26.96
+    },
+    {
+      "texto": "de",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "la",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "baldosa",
+      "inicio": 27.2,
+      "fin": 27.84
+    },
+    {
+      "texto": "a",
+      "inicio": 27.96,
+      "fin": 28.08
+    },
+    {
+      "texto": "una",
+      "inicio": 28.12,
+      "fin": 28.24
+    },
+    {
+      "texto": "alfombra.",
+      "inicio": 28.3,
+      "fin": 29.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 29.493,
+      "fin": 29.92
+    },
+    {
+      "texto": "entra",
+      "inicio": 29.973,
+      "fin": 30.24
+    },
+    {
+      "texto": "de",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "lado,",
+      "inicio": 30.464,
+      "fin": 30.8
+    },
+    {
+      "texto": "una",
+      "inicio": 30.94,
+      "fin": 31.36
+    },
+    {
+      "texto": "rueda",
+      "inicio": 31.44,
+      "fin": 31.84
+    },
+    {
+      "texto": "frena",
+      "inicio": 31.92,
+      "fin": 32.24
+    },
+    {
+      "texto": "primero,",
+      "inicio": 32.29,
+      "fin": 32.72
+    },
+    {
+      "texto": "y",
+      "inicio": 32.92,
+      "fin": 33.12
+    },
+    {
+      "texto": "el",
+      "inicio": 33.147,
+      "fin": 33.2
+    },
+    {
+      "texto": "carrito",
+      "inicio": 33.26,
+      "fin": 33.68
+    },
+    {
+      "texto": "gira.",
+      "inicio": 33.76,
+      "fin": 34.16
+    },
+    {
+      "texto": "La",
+      "inicio": 34.533,
+      "fin": 35.28
+    },
+    {
+      "texto": "luz",
+      "inicio": 35.38,
+      "fin": 35.68
+    },
+    {
+      "texto": "hace",
+      "inicio": 35.76,
+      "fin": 36.08
+    },
+    {
+      "texto": "algo",
+      "inicio": 36.128,
+      "fin": 36.32
+    },
+    {
+      "texto": "parecido:",
+      "inicio": 36.368,
+      "fin": 37.68
+    },
+    {
+      "texto": "en",
+      "inicio": 37.733,
+      "fin": 37.84
+    },
+    {
+      "texto": "el",
+      "inicio": 37.893,
+      "fin": 38.0
+    },
+    {
+      "texto": "agua",
+      "inicio": 38.08,
+      "fin": 38.4
+    },
+    {
+      "texto": "va",
+      "inicio": 38.48,
+      "fin": 38.64
+    },
+    {
+      "texto": "un",
+      "inicio": 38.667,
+      "fin": 38.72
+    },
+    {
+      "texto": "poco",
+      "inicio": 38.784,
+      "fin": 39.04
+    },
+    {
+      "texto": "más",
+      "inicio": 39.08,
+      "fin": 39.2
+    },
+    {
+      "texto": "despacio,",
+      "inicio": 39.248,
+      "fin": 40.08
+    },
+    {
+      "texto": "y",
+      "inicio": 40.12,
+      "fin": 40.16
+    },
+    {
+      "texto": "por",
+      "inicio": 40.22,
+      "fin": 40.4
+    },
+    {
+      "texto": "eso",
+      "inicio": 40.48,
+      "fin": 40.72
+    },
+    {
+      "texto": "se",
+      "inicio": 40.827,
+      "fin": 41.04
+    },
+    {
+      "texto": "dobla",
+      "inicio": 41.12,
+      "fin": 41.6
+    },
+    {
+      "texto": "al",
+      "inicio": 41.68,
+      "fin": 41.84
+    },
+    {
+      "texto": "entrar",
+      "inicio": 41.92,
+      "fin": 42.4
+    },
+    {
+      "texto": "y",
+      "inicio": 42.52,
+      "fin": 42.64
+    },
+    {
+      "texto": "al",
+      "inicio": 42.667,
+      "fin": 42.72
+    },
+    {
+      "texto": "salir.",
+      "inicio": 42.8,
+      "fin": 43.44
+    }
+  ]
+}

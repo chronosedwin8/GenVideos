@@ -1,0 +1,525 @@
+{
+  "num": "04",
+  "titulo": "Una casa con cuatro cuartos",
+  "texto": "Por dentro, el corazón es como una casa con cuatro cuartos. Arriba hay dos cuartos pequeños, que se llaman aurículas. Abajo hay dos cuartos más grandes y fuertes, que se llaman ventrículos. Una pared separa el lado derecho del izquierdo. El lado derecho recibe la sangre que ya entregó su oxígeno. El lado izquierdo recibe la sangre que vuelve cargada de oxígeno desde los pulmones. Entre los cuartos hay puertas, que se llaman válvulas. Solo se abren hacia un lado, para que la sangre nunca se devuelva. ¿Y sabes qué es el pum-pum que oyes? Es el sonido de esas puertas al cerrarse.",
+  "texto_tts": "Por dentro, el corazón es como una casa con cuatro cuartos. Arriba hay dos cuartos pequeños, que se llaman aurículas. Abajo hay dos cuartos más grandes y fuertes, que se llaman ventrículos. Una pared separa el lado derecho del izquierdo. El lado derecho recibe la sangre que ya entregó su oxígeno. El lado izquierdo recibe la sangre que vuelve cargada de oxígeno desde los pulmones. Entre los cuartos hay puertas, que se llaman válvulas. Solo se abren hacia un lado, para que la sangre nunca se devuelva. ¿Y sabes qué es el pum-pum que oyes? Es el sonido de esas puertas al cerrarse.",
+  "modelo": "eleven_v3",
+  "duracion": 47.84,
+  "palabras": [
+    {
+      "texto": "Por",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "dentro,",
+      "inicio": 0.229,
+      "fin": 0.8
+    },
+    {
+      "texto": "el",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "corazón",
+      "inicio": 1.027,
+      "fin": 1.6
+    },
+    {
+      "texto": "es",
+      "inicio": 1.733,
+      "fin": 2.0
+    },
+    {
+      "texto": "como",
+      "inicio": 2.032,
+      "fin": 2.16
+    },
+    {
+      "texto": "una",
+      "inicio": 2.2,
+      "fin": 2.32
+    },
+    {
+      "texto": "casa",
+      "inicio": 2.4,
+      "fin": 2.72
+    },
+    {
+      "texto": "con",
+      "inicio": 2.78,
+      "fin": 2.96
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 3.017,
+      "fin": 3.36
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 3.413,
+      "fin": 4.16
+    },
+    {
+      "texto": "Arriba",
+      "inicio": 4.507,
+      "fin": 5.52
+    },
+    {
+      "texto": "hay",
+      "inicio": 5.6,
+      "fin": 5.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.88,
+      "fin": 6.0
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 6.053,
+      "fin": 6.48
+    },
+    {
+      "texto": "pequeños,",
+      "inicio": 6.547,
+      "fin": 7.44
+    },
+    {
+      "texto": "que",
+      "inicio": 7.46,
+      "fin": 7.52
+    },
+    {
+      "texto": "se",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "llaman",
+      "inicio": 7.707,
+      "fin": 8.0
+    },
+    {
+      "texto": "aurículas.",
+      "inicio": 8.1,
+      "fin": 9.12
+    },
+    {
+      "texto": "Abajo",
+      "inicio": 9.467,
+      "fin": 10.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.56,
+      "fin": 10.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.86,
+      "fin": 11.04
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 11.093,
+      "fin": 11.52
+    },
+    {
+      "texto": "más",
+      "inicio": 11.58,
+      "fin": 11.76
+    },
+    {
+      "texto": "grandes",
+      "inicio": 11.82,
+      "fin": 12.24
+    },
+    {
+      "texto": "y",
+      "inicio": 12.28,
+      "fin": 12.32
+    },
+    {
+      "texto": "fuertes,",
+      "inicio": 12.373,
+      "fin": 13.44
+    },
+    {
+      "texto": "que",
+      "inicio": 13.46,
+      "fin": 13.52
+    },
+    {
+      "texto": "se",
+      "inicio": 13.573,
+      "fin": 13.68
+    },
+    {
+      "texto": "llaman",
+      "inicio": 13.733,
+      "fin": 14.08
+    },
+    {
+      "texto": "ventrículos.",
+      "inicio": 14.16,
+      "fin": 15.2
+    },
+    {
+      "texto": "Una",
+      "inicio": 15.52,
+      "fin": 16.48
+    },
+    {
+      "texto": "pared",
+      "inicio": 16.547,
+      "fin": 16.88
+    },
+    {
+      "texto": "separa",
+      "inicio": 16.973,
+      "fin": 17.44
+    },
+    {
+      "texto": "el",
+      "inicio": 17.467,
+      "fin": 17.52
+    },
+    {
+      "texto": "lado",
+      "inicio": 17.584,
+      "fin": 17.84
+    },
+    {
+      "texto": "derecho",
+      "inicio": 17.91,
+      "fin": 18.4
+    },
+    {
+      "texto": "del",
+      "inicio": 18.48,
+      "fin": 18.72
+    },
+    {
+      "texto": "izquierdo.",
+      "inicio": 18.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "El",
+      "inicio": 20.107,
+      "fin": 20.48
+    },
+    {
+      "texto": "lado",
+      "inicio": 20.544,
+      "fin": 20.8
+    },
+    {
+      "texto": "derecho",
+      "inicio": 20.87,
+      "fin": 21.36
+    },
+    {
+      "texto": "recibe",
+      "inicio": 21.46,
+      "fin": 21.92
+    },
+    {
+      "texto": "la",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "sangre",
+      "inicio": 22.144,
+      "fin": 22.56
+    },
+    {
+      "texto": "que",
+      "inicio": 22.6,
+      "fin": 22.72
+    },
+    {
+      "texto": "ya",
+      "inicio": 22.8,
+      "fin": 22.96
+    },
+    {
+      "texto": "entregó",
+      "inicio": 23.006,
+      "fin": 23.36
+    },
+    {
+      "texto": "su",
+      "inicio": 23.413,
+      "fin": 23.52
+    },
+    {
+      "texto": "oxígeno.",
+      "inicio": 23.573,
+      "fin": 24.6
+    },
+    {
+      "texto": "El",
+      "inicio": 24.773,
+      "fin": 25.12
+    },
+    {
+      "texto": "lado",
+      "inicio": 25.184,
+      "fin": 25.44
+    },
+    {
+      "texto": "izquierdo",
+      "inicio": 25.493,
+      "fin": 26.0
+    },
+    {
+      "texto": "recibe",
+      "inicio": 26.1,
+      "fin": 26.56
+    },
+    {
+      "texto": "la",
+      "inicio": 26.587,
+      "fin": 26.64
+    },
+    {
+      "texto": "sangre",
+      "inicio": 26.72,
+      "fin": 27.12
+    },
+    {
+      "texto": "que",
+      "inicio": 27.18,
+      "fin": 27.36
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 27.44,
+      "fin": 27.84
+    },
+    {
+      "texto": "cargada",
+      "inicio": 27.904,
+      "fin": 28.32
+    },
+    {
+      "texto": "de",
+      "inicio": 28.373,
+      "fin": 28.48
+    },
+    {
+      "texto": "oxígeno",
+      "inicio": 28.56,
+      "fin": 29.04
+    },
+    {
+      "texto": "desde",
+      "inicio": 29.147,
+      "fin": 29.68
+    },
+    {
+      "texto": "los",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "texto": "pulmones.",
+      "inicio": 29.9,
+      "fin": 30.56
+    },
+    {
+      "texto": "Entre",
+      "inicio": 30.827,
+      "fin": 32.16
+    },
+    {
+      "texto": "los",
+      "inicio": 32.2,
+      "fin": 32.32
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 32.373,
+      "fin": 32.88
+    },
+    {
+      "texto": "hay",
+      "inicio": 32.96,
+      "fin": 33.2
+    },
+    {
+      "texto": "puertas,",
+      "inicio": 33.253,
+      "fin": 34.0
+    },
+    {
+      "texto": "que",
+      "inicio": 34.02,
+      "fin": 34.08
+    },
+    {
+      "texto": "se",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "llaman",
+      "inicio": 34.293,
+      "fin": 34.64
+    },
+    {
+      "texto": "válvulas.",
+      "inicio": 34.74,
+      "fin": 35.6
+    },
+    {
+      "texto": "Solo",
+      "inicio": 35.84,
+      "fin": 36.8
+    },
+    {
+      "texto": "se",
+      "inicio": 36.853,
+      "fin": 36.96
+    },
+    {
+      "texto": "abren",
+      "inicio": 37.04,
+      "fin": 37.44
+    },
+    {
+      "texto": "hacia",
+      "inicio": 37.507,
+      "fin": 37.84
+    },
+    {
+      "texto": "un",
+      "inicio": 37.893,
+      "fin": 38.0
+    },
+    {
+      "texto": "lado,",
+      "inicio": 38.064,
+      "fin": 38.56
+    },
+    {
+      "texto": "para",
+      "inicio": 38.592,
+      "fin": 38.72
+    },
+    {
+      "texto": "que",
+      "inicio": 38.76,
+      "fin": 38.88
+    },
+    {
+      "texto": "la",
+      "inicio": 38.933,
+      "fin": 39.04
+    },
+    {
+      "texto": "sangre",
+      "inicio": 39.104,
+      "fin": 39.52
+    },
+    {
+      "texto": "nunca",
+      "inicio": 39.613,
+      "fin": 40.08
+    },
+    {
+      "texto": "se",
+      "inicio": 40.133,
+      "fin": 40.24
+    },
+    {
+      "texto": "devuelva.",
+      "inicio": 40.3,
+      "fin": 40.96
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 41.48,
+      "fin": 42.08
+    },
+    {
+      "texto": "sabes",
+      "inicio": 42.16,
+      "fin": 42.48
+    },
+    {
+      "texto": "qué",
+      "inicio": 42.52,
+      "fin": 42.64
+    },
+    {
+      "texto": "es",
+      "inicio": 42.693,
+      "fin": 42.8
+    },
+    {
+      "texto": "el",
+      "inicio": 42.827,
+      "fin": 42.88
+    },
+    {
+      "texto": "pum-pum",
+      "inicio": 42.96,
+      "fin": 43.52
+    },
+    {
+      "texto": "que",
+      "inicio": 43.56,
+      "fin": 43.68
+    },
+    {
+      "texto": "oyes?",
+      "inicio": 43.76,
+      "fin": 44.32
+    },
+    {
+      "texto": "Es",
+      "inicio": 44.587,
+      "fin": 45.12
+    },
+    {
+      "texto": "el",
+      "inicio": 45.147,
+      "fin": 45.2
+    },
+    {
+      "texto": "sonido",
+      "inicio": 45.3,
+      "fin": 45.76
+    },
+    {
+      "texto": "de",
+      "inicio": 45.813,
+      "fin": 45.92
+    },
+    {
+      "texto": "esas",
+      "inicio": 45.952,
+      "fin": 46.08
+    },
+    {
+      "texto": "puertas",
+      "inicio": 46.16,
+      "fin": 46.72
+    },
+    {
+      "texto": "al",
+      "inicio": 46.827,
+      "fin": 47.04
+    },
+    {
+      "texto": "cerrarse.",
+      "inicio": 47.104,
+      "fin": 47.84
+    }
+  ]
+}

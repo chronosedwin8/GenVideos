@@ -1,0 +1,346 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Pon un vaso de vidrio lleno de agua en una ventana donde entre el Sol, y una hoja blanca en el piso. Mueve el vaso hasta que aparezcan los colores. La luz del Sol parece blanca, pero tiene todos los colores mezclados. Al pasar por el agua, se dobla, y cada color se dobla un poquito distinto. ¡Así se separan! Recuerda: nunca mires el Sol directamente.",
+  "texto_tts": "Pon un vaso de vidrio lleno de agua en una ventana donde entre el Sol, y una hoja blanca en el piso. Mueve el vaso hasta que aparezcan los colores. La luz del Sol parece blanca, pero tiene todos los colores mezclados. Al pasar por el agua, se dobla, y cada color se dobla un poquito distinto. ¡Así se separan! {tempo}Recuerda: nunca mires el Sol directamente.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 29.29,
+  "palabras": [
+    {
+      "texto": "Pon",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "un",
+      "inicio": 0.213,
+      "fin": 0.32
+    },
+    {
+      "texto": "vaso",
+      "inicio": 0.36,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "vidrio",
+      "inicio": 0.78,
+      "fin": 1.12
+    },
+    {
+      "texto": "lleno",
+      "inicio": 1.184,
+      "fin": 1.52
+    },
+    {
+      "texto": "de",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "agua",
+      "inicio": 1.792,
+      "fin": 2.24
+    },
+    {
+      "texto": "en",
+      "inicio": 2.347,
+      "fin": 2.56
+    },
+    {
+      "texto": "una",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "ventana",
+      "inicio": 2.8,
+      "fin": 3.36
+    },
+    {
+      "texto": "donde",
+      "inicio": 3.44,
+      "fin": 3.84
+    },
+    {
+      "texto": "entre",
+      "inicio": 3.88,
+      "fin": 4.08
+    },
+    {
+      "texto": "el",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "Sol,",
+      "inicio": 4.34,
+      "fin": 4.72
+    },
+    {
+      "texto": "y",
+      "inicio": 5.16,
+      "fin": 5.6
+    },
+    {
+      "texto": "una",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "hoja",
+      "inicio": 5.813,
+      "fin": 6.0
+    },
+    {
+      "texto": "blanca",
+      "inicio": 6.053,
+      "fin": 6.4
+    },
+    {
+      "texto": "en",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "el",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "piso.",
+      "inicio": 6.72,
+      "fin": 7.2
+    },
+    {
+      "texto": "Mueve",
+      "inicio": 7.8,
+      "fin": 8.56
+    },
+    {
+      "texto": "el",
+      "inicio": 8.587,
+      "fin": 8.64
+    },
+    {
+      "texto": "vaso",
+      "inicio": 8.72,
+      "fin": 9.12
+    },
+    {
+      "texto": "hasta",
+      "inicio": 9.2,
+      "fin": 9.6
+    },
+    {
+      "texto": "que",
+      "inicio": 9.64,
+      "fin": 9.76
+    },
+    {
+      "texto": "aparezcan",
+      "inicio": 9.787,
+      "fin": 10.16
+    },
+    {
+      "texto": "los",
+      "inicio": 10.2,
+      "fin": 10.32
+    },
+    {
+      "texto": "colores.",
+      "inicio": 10.38,
+      "fin": 11.12
+    },
+    {
+      "texto": "La",
+      "inicio": 11.52,
+      "fin": 12.32
+    },
+    {
+      "texto": "luz",
+      "inicio": 12.36,
+      "fin": 12.48
+    },
+    {
+      "texto": "del",
+      "inicio": 12.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "Sol",
+      "inicio": 12.74,
+      "fin": 13.04
+    },
+    {
+      "texto": "parece",
+      "inicio": 13.131,
+      "fin": 13.68
+    },
+    {
+      "texto": "blanca,",
+      "inicio": 13.707,
+      "fin": 14.72
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.768,
+      "fin": 14.96
+    },
+    {
+      "texto": "tiene",
+      "inicio": 15.013,
+      "fin": 15.28
+    },
+    {
+      "texto": "todos",
+      "inicio": 15.347,
+      "fin": 15.68
+    },
+    {
+      "texto": "los",
+      "inicio": 15.72,
+      "fin": 15.84
+    },
+    {
+      "texto": "colores",
+      "inicio": 15.88,
+      "fin": 16.24
+    },
+    {
+      "texto": "mezclados.",
+      "inicio": 16.3,
+      "fin": 17.04
+    },
+    {
+      "texto": "Al",
+      "inicio": 17.387,
+      "fin": 18.08
+    },
+    {
+      "texto": "pasar",
+      "inicio": 18.147,
+      "fin": 18.48
+    },
+    {
+      "texto": "por",
+      "inicio": 18.52,
+      "fin": 18.64
+    },
+    {
+      "texto": "el",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "agua,",
+      "inicio": 18.8,
+      "fin": 19.28
+    },
+    {
+      "texto": "se",
+      "inicio": 19.36,
+      "fin": 19.52
+    },
+    {
+      "texto": "dobla,",
+      "inicio": 19.573,
+      "fin": 20.64
+    },
+    {
+      "texto": "y",
+      "inicio": 20.68,
+      "fin": 20.72
+    },
+    {
+      "texto": "cada",
+      "inicio": 20.784,
+      "fin": 21.04
+    },
+    {
+      "texto": "color",
+      "inicio": 21.12,
+      "fin": 21.52
+    },
+    {
+      "texto": "se",
+      "inicio": 21.627,
+      "fin": 21.84
+    },
+    {
+      "texto": "dobla",
+      "inicio": 21.893,
+      "fin": 22.16
+    },
+    {
+      "texto": "un",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "poquito",
+      "inicio": 22.32,
+      "fin": 22.72
+    },
+    {
+      "texto": "distinto.",
+      "inicio": 22.784,
+      "fin": 23.52
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 23.92,
+      "fin": 24.64
+    },
+    {
+      "texto": "se",
+      "inicio": 24.693,
+      "fin": 24.8
+    },
+    {
+      "texto": "separan!",
+      "inicio": 24.867,
+      "fin": 25.6
+    },
+    {
+      "texto": "Recuerda:",
+      "inicio": 25.85,
+      "fin": 26.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "nunca",
+      "inicio": 26.53,
+      "fin": 27.13,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mires",
+      "inicio": 27.21,
+      "fin": 27.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 27.663,
+      "fin": 27.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Sol",
+      "inicio": 27.85,
+      "fin": 28.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "directamente.",
+      "inicio": 28.181,
+      "fin": 29.29,
+      "voz": "tempo"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Dos observadores están separados diez kilómetros, y el avión pasa entre ellos. Los dos miden, al mismo tiempo, un ángulo de elevación de cuarenta y cinco grados. ¿A qué altura vuela el avión? A: cinco kilómetros. B: diez kilómetros. C: siete coma un kilómetros. Cinco segundos. ¡La respuesta es la A! La cotangente de cuarenta y cinco es uno, así que la altura es diez entre uno más uno: cinco kilómetros. Además, como los ángulos son iguales, el avión está justo en la mitad, a cinco kilómetros de cada uno. Quien eligió la C multiplicó por el seno. Cuéntame en los comentarios cómo lo resolviste.",
+  "texto_tts": "Tu reto. Dos observadores están separados diez kilómetros, y el avión pasa entre ellos. Los dos miden, al mismo tiempo, un ángulo de elevación de cuarenta y cinco grados. ¿A qué altura vuela el avión? A: cinco kilómetros. B: diez kilómetros. C: siete coma un kilómetros. Cinco segundos. ¡La respuesta es la A! La cotangente de cuarenta y cinco es uno, así que la altura es diez entre uno más uno: cinco kilómetros. Además, como los ángulos son iguales, el avión está justo en la mitad, a cinco kilómetros de cada uno. Quien eligió la C multiplicó por el seno. Cuéntame en los comentarios cómo lo resolviste.",
+  "modelo": "eleven_v3",
+  "duracion": 42.16,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.213,
+      "fin": 0.64
+    },
+    {
+      "texto": "Dos",
+      "inicio": 0.72,
+      "fin": 0.96
+    },
+    {
+      "texto": "observadores",
+      "inicio": 1.017,
+      "fin": 1.76
+    },
+    {
+      "texto": "están",
+      "inicio": 1.813,
+      "fin": 2.08
+    },
+    {
+      "texto": "separados",
+      "inicio": 2.133,
+      "fin": 2.56
+    },
+    {
+      "texto": "diez",
+      "inicio": 2.6,
+      "fin": 2.88
+    },
+    {
+      "texto": "kilómetros,",
+      "inicio": 2.92,
+      "fin": 4.16
+    },
+    {
+      "texto": "y",
+      "inicio": 4.2,
+      "fin": 4.24
+    },
+    {
+      "texto": "el",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "avión",
+      "inicio": 4.373,
+      "fin": 4.64
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.72,
+      "fin": 5.04
+    },
+    {
+      "texto": "entre",
+      "inicio": 5.08,
+      "fin": 5.28
+    },
+    {
+      "texto": "ellos.",
+      "inicio": 5.347,
+      "fin": 5.84
+    },
+    {
+      "texto": "Los",
+      "inicio": 6.02,
+      "fin": 6.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.62,
+      "fin": 6.8
+    },
+    {
+      "texto": "miden,",
+      "inicio": 6.86,
+      "fin": 7.2
+    },
+    {
+      "texto": "al",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "mismo",
+      "inicio": 7.32,
+      "fin": 7.52
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 7.577,
+      "fin": 7.92
+    },
+    {
+      "texto": "un",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 8.04,
+      "fin": 8.32
+    },
+    {
+      "texto": "de",
+      "inicio": 8.347,
+      "fin": 8.4
+    },
+    {
+      "texto": "elevación",
+      "inicio": 8.432,
+      "fin": 8.8
+    },
+    {
+      "texto": "de",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 8.987,
+      "fin": 9.281
+    },
+    {
+      "texto": "y",
+      "inicio": 9.36,
+      "fin": 9.44
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "grados.",
+      "inicio": 9.76,
+      "fin": 10.32
+    },
+    {
+      "texto": "¿A",
+      "inicio": 10.56,
+      "fin": 10.88
+    },
+    {
+      "texto": "qué",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "altura",
+      "inicio": 11.097,
+      "fin": 11.44
+    },
+    {
+      "texto": "vuela",
+      "inicio": 11.48,
+      "fin": 11.68
+    },
+    {
+      "texto": "el",
+      "inicio": 11.707,
+      "fin": 11.76
+    },
+    {
+      "texto": "avión?",
+      "inicio": 11.813,
+      "fin": 12.24
+    },
+    {
+      "texto": "A:",
+      "inicio": 12.64,
+      "fin": 13.28
+    },
+    {
+      "texto": "cinco",
+      "inicio": 13.32,
+      "fin": 13.52
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 13.58,
+      "fin": 14.48
+    },
+    {
+      "texto": "B:",
+      "inicio": 14.68,
+      "fin": 14.96
+    },
+    {
+      "texto": "diez",
+      "inicio": 15.04,
+      "fin": 15.4
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 15.43,
+      "fin": 16.36
+    },
+    {
+      "texto": "C:",
+      "inicio": 16.5,
+      "fin": 16.88
+    },
+    {
+      "texto": "siete",
+      "inicio": 16.92,
+      "fin": 17.2
+    },
+    {
+      "texto": "coma",
+      "inicio": 17.248,
+      "fin": 17.44
+    },
+    {
+      "texto": "un",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 17.66,
+      "fin": 18.6
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 18.65,
+      "fin": 18.88
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 18.96,
+      "fin": 19.601
+    },
+    {
+      "texto": "¡La",
+      "inicio": 20.04,
+      "fin": 20.56
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 20.608,
+      "fin": 21.04
+    },
+    {
+      "texto": "es",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "la",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "A!",
+      "inicio": 21.44,
+      "fin": 21.84
+    },
+    {
+      "texto": "La",
+      "inicio": 22.027,
+      "fin": 22.4
+    },
+    {
+      "texto": "cotangente",
+      "inicio": 22.46,
+      "fin": 23.04
+    },
+    {
+      "texto": "de",
+      "inicio": 23.067,
+      "fin": 23.12
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 23.173,
+      "fin": 23.56
+    },
+    {
+      "texto": "y",
+      "inicio": 23.58,
+      "fin": 23.6
+    },
+    {
+      "texto": "cinco",
+      "inicio": 23.653,
+      "fin": 23.92
+    },
+    {
+      "texto": "es",
+      "inicio": 24.0,
+      "fin": 24.16
+    },
+    {
+      "texto": "uno,",
+      "inicio": 24.26,
+      "fin": 24.88
+    },
+    {
+      "texto": "así",
+      "inicio": 24.94,
+      "fin": 25.12
+    },
+    {
+      "texto": "que",
+      "inicio": 25.14,
+      "fin": 25.2
+    },
+    {
+      "texto": "la",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "altura",
+      "inicio": 25.337,
+      "fin": 25.68
+    },
+    {
+      "texto": "es",
+      "inicio": 25.787,
+      "fin": 26.0
+    },
+    {
+      "texto": "diez",
+      "inicio": 26.12,
+      "fin": 26.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 26.667,
+      "fin": 27.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 27.24,
+      "fin": 27.36
+    },
+    {
+      "texto": "más",
+      "inicio": 27.44,
+      "fin": 27.68
+    },
+    {
+      "texto": "uno:",
+      "inicio": 27.72,
+      "fin": 28.24
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.28,
+      "fin": 28.48
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 28.54,
+      "fin": 29.36
+    },
+    {
+      "texto": "Además,",
+      "inicio": 29.509,
+      "fin": 30.56
+    },
+    {
+      "texto": "como",
+      "inicio": 30.592,
+      "fin": 30.72
+    },
+    {
+      "texto": "los",
+      "inicio": 30.78,
+      "fin": 30.96
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 31.0,
+      "fin": 31.28
+    },
+    {
+      "texto": "son",
+      "inicio": 31.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "iguales,",
+      "inicio": 31.493,
+      "fin": 32.4
+    },
+    {
+      "texto": "el",
+      "inicio": 32.427,
+      "fin": 32.48
+    },
+    {
+      "texto": "avión",
+      "inicio": 32.533,
+      "fin": 32.8
+    },
+    {
+      "texto": "está",
+      "inicio": 32.848,
+      "fin": 33.04
+    },
+    {
+      "texto": "justo",
+      "inicio": 33.107,
+      "fin": 33.44
+    },
+    {
+      "texto": "en",
+      "inicio": 33.467,
+      "fin": 33.52
+    },
+    {
+      "texto": "la",
+      "inicio": 33.573,
+      "fin": 33.68
+    },
+    {
+      "texto": "mitad,",
+      "inicio": 33.72,
+      "fin": 34.16
+    },
+    {
+      "texto": "a",
+      "inicio": 34.24,
+      "fin": 34.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 34.373,
+      "fin": 34.64
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 34.7,
+      "fin": 35.28
+    },
+    {
+      "texto": "de",
+      "inicio": 35.307,
+      "fin": 35.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 35.424,
+      "fin": 35.68
+    },
+    {
+      "texto": "uno.",
+      "inicio": 35.76,
+      "fin": 36.08
+    },
+    {
+      "texto": "Quien",
+      "inicio": 36.26,
+      "fin": 36.88
+    },
+    {
+      "texto": "eligió",
+      "inicio": 36.928,
+      "fin": 37.2
+    },
+    {
+      "texto": "la",
+      "inicio": 37.253,
+      "fin": 37.36
+    },
+    {
+      "texto": "C",
+      "inicio": 37.52,
+      "fin": 37.68
+    },
+    {
+      "texto": "multiplicó",
+      "inicio": 37.76,
+      "fin": 38.56
+    },
+    {
+      "texto": "por",
+      "inicio": 38.58,
+      "fin": 38.64
+    },
+    {
+      "texto": "el",
+      "inicio": 38.693,
+      "fin": 38.8
+    },
+    {
+      "texto": "seno.",
+      "inicio": 38.88,
+      "fin": 39.28
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 39.547,
+      "fin": 40.32
+    },
+    {
+      "texto": "en",
+      "inicio": 40.347,
+      "fin": 40.4
+    },
+    {
+      "texto": "los",
+      "inicio": 40.42,
+      "fin": 40.48
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 40.527,
+      "fin": 41.04
+    },
+    {
+      "texto": "cómo",
+      "inicio": 41.088,
+      "fin": 41.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 41.307,
+      "fin": 41.36
+    },
+    {
+      "texto": "resolviste.",
+      "inicio": 41.4,
+      "fin": 42.16
+    }
+  ]
+}

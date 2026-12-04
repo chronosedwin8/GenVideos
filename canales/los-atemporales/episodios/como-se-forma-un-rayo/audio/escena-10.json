@@ -1,0 +1,532 @@
+{
+  "num": "10",
+  "titulo": "Curiosidad histórica: Franklin y su cometa",
+  "texto": "¡Portal del tiempo, activado! Destino: Filadelfia, año mil setecientos cincuenta y dos. Aquí está Benjamin Franklin. Quería demostrar que el rayo es electricidad. Según la historia, elevó una cometa en una tormenta, con una llave de metal atada al hilo. Y la llave dio chispitas. Sofi pregunta: ¿y si le caía un rayo? ¡Se habría lastimado muchísimo! Fue peligrosísimo, y nunca, nunca debes intentarlo. Pero de esa idea nació un gran invento: el pararrayos. Es una varilla de metal en lo alto de los edificios. Cuando cae un rayo, la electricidad baja por un cable hasta la tierra, sin dañar la casa.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Filadelfia, año mil setecientos cincuenta y dos.{/tempo} Aquí está Benjamin Franklin. Quería demostrar que el rayo es electricidad. Según la historia, elevó una cometa en una tormenta, con una llave de metal atada al hilo. Y la llave dio chispitas. Sofi pregunta: ¿y si le caía un rayo? ¡Se habría lastimado muchísimo! Fue peligrosísimo, y nunca, nunca debes intentarlo. Pero de esa idea nació un gran invento: el pararrayos. Es una varilla de metal en lo alto de los edificios. Cuando cae un rayo, la electricidad baja por un cable hasta la tierra, sin dañar la casa.",
+  "modelo": "eleven_v3",
+  "duracion": 50.107,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.709,
+      "fin": 1.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.573,
+      "fin": 2.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.464,
+      "fin": 3.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Filadelfia,",
+      "inicio": 3.86,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 5.58,
+      "fin": 6.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.1,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 6.48,
+      "fin": 7.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 7.4,
+      "fin": 7.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 7.96,
+      "fin": 8.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos.",
+      "inicio": 8.06,
+      "fin": 8.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 8.827,
+      "fin": 9.107
+    },
+    {
+      "texto": "está",
+      "inicio": 9.131,
+      "fin": 9.227
+    },
+    {
+      "texto": "Benjamin",
+      "inicio": 9.28,
+      "fin": 9.707
+    },
+    {
+      "texto": "Franklin.",
+      "inicio": 9.769,
+      "fin": 10.427
+    },
+    {
+      "texto": "Quería",
+      "inicio": 10.667,
+      "fin": 11.387
+    },
+    {
+      "texto": "demostrar",
+      "inicio": 11.435,
+      "fin": 11.947
+    },
+    {
+      "texto": "que",
+      "inicio": 12.027,
+      "fin": 12.267
+    },
+    {
+      "texto": "el",
+      "inicio": 12.294,
+      "fin": 12.347
+    },
+    {
+      "texto": "rayo",
+      "inicio": 12.447,
+      "fin": 12.827
+    },
+    {
+      "texto": "es",
+      "inicio": 12.96,
+      "fin": 13.227
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 13.298,
+      "fin": 14.267
+    },
+    {
+      "texto": "Según",
+      "inicio": 14.587,
+      "fin": 15.627
+    },
+    {
+      "texto": "la",
+      "inicio": 15.654,
+      "fin": 15.707
+    },
+    {
+      "texto": "historia,",
+      "inicio": 15.76,
+      "fin": 16.507
+    },
+    {
+      "texto": "elevó",
+      "inicio": 16.571,
+      "fin": 16.907
+    },
+    {
+      "texto": "una",
+      "inicio": 16.927,
+      "fin": 16.987
+    },
+    {
+      "texto": "cometa",
+      "inicio": 17.047,
+      "fin": 17.467
+    },
+    {
+      "texto": "en",
+      "inicio": 17.494,
+      "fin": 17.547
+    },
+    {
+      "texto": "una",
+      "inicio": 17.587,
+      "fin": 17.707
+    },
+    {
+      "texto": "tormenta,",
+      "inicio": 17.777,
+      "fin": 18.987
+    },
+    {
+      "texto": "con",
+      "inicio": 19.027,
+      "fin": 19.147
+    },
+    {
+      "texto": "una",
+      "inicio": 19.207,
+      "fin": 19.387
+    },
+    {
+      "texto": "llave",
+      "inicio": 19.44,
+      "fin": 19.787
+    },
+    {
+      "texto": "de",
+      "inicio": 19.814,
+      "fin": 19.867
+    },
+    {
+      "texto": "metal",
+      "inicio": 19.934,
+      "fin": 20.267
+    },
+    {
+      "texto": "atada",
+      "inicio": 20.4,
+      "fin": 20.827
+    },
+    {
+      "texto": "al",
+      "inicio": 20.854,
+      "fin": 20.907
+    },
+    {
+      "texto": "hilo.",
+      "inicio": 20.947,
+      "fin": 21.307
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.787,
+      "fin": 22.267
+    },
+    {
+      "texto": "la",
+      "inicio": 22.32,
+      "fin": 22.427
+    },
+    {
+      "texto": "llave",
+      "inicio": 22.48,
+      "fin": 22.827
+    },
+    {
+      "texto": "dio",
+      "inicio": 22.927,
+      "fin": 23.227
+    },
+    {
+      "texto": "chispitas.",
+      "inicio": 23.254,
+      "fin": 24.107
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 24.347,
+      "fin": 25.147
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 25.218,
+      "fin": 25.867
+    },
+    {
+      "texto": "¿y",
+      "inicio": 26.027,
+      "fin": 26.267
+    },
+    {
+      "texto": "si",
+      "inicio": 26.294,
+      "fin": 26.347
+    },
+    {
+      "texto": "le",
+      "inicio": 26.4,
+      "fin": 26.507
+    },
+    {
+      "texto": "caía",
+      "inicio": 26.56,
+      "fin": 26.827
+    },
+    {
+      "texto": "un",
+      "inicio": 26.854,
+      "fin": 26.907
+    },
+    {
+      "texto": "rayo?",
+      "inicio": 26.987,
+      "fin": 27.467
+    },
+    {
+      "texto": "¡Se",
+      "inicio": 27.787,
+      "fin": 28.187
+    },
+    {
+      "texto": "habría",
+      "inicio": 28.207,
+      "fin": 28.507
+    },
+    {
+      "texto": "lastimado",
+      "inicio": 28.555,
+      "fin": 28.987
+    },
+    {
+      "texto": "muchísimo!",
+      "inicio": 29.051,
+      "fin": 29.787
+    },
+    {
+      "texto": "Fue",
+      "inicio": 30.067,
+      "fin": 30.427
+    },
+    {
+      "texto": "peligrosísimo,",
+      "inicio": 30.487,
+      "fin": 31.547
+    },
+    {
+      "texto": "y",
+      "inicio": 31.707,
+      "fin": 31.867
+    },
+    {
+      "texto": "nunca,",
+      "inicio": 31.947,
+      "fin": 32.667
+    },
+    {
+      "texto": "nunca",
+      "inicio": 32.747,
+      "fin": 33.147
+    },
+    {
+      "texto": "debes",
+      "inicio": 33.247,
+      "fin": 33.707
+    },
+    {
+      "texto": "intentarlo.",
+      "inicio": 33.764,
+      "fin": 34.507
+    },
+    {
+      "texto": "Pero",
+      "inicio": 34.715,
+      "fin": 35.547
+    },
+    {
+      "texto": "de",
+      "inicio": 35.574,
+      "fin": 35.627
+    },
+    {
+      "texto": "esa",
+      "inicio": 35.667,
+      "fin": 35.787
+    },
+    {
+      "texto": "idea",
+      "inicio": 35.867,
+      "fin": 36.187
+    },
+    {
+      "texto": "nació",
+      "inicio": 36.347,
+      "fin": 36.827
+    },
+    {
+      "texto": "un",
+      "inicio": 36.854,
+      "fin": 36.907
+    },
+    {
+      "texto": "gran",
+      "inicio": 36.955,
+      "fin": 37.147
+    },
+    {
+      "texto": "invento:",
+      "inicio": 37.227,
+      "fin": 38.347
+    },
+    {
+      "texto": "el",
+      "inicio": 38.4,
+      "fin": 38.507
+    },
+    {
+      "texto": "pararrayos.",
+      "inicio": 38.587,
+      "fin": 39.707
+    },
+    {
+      "texto": "Es",
+      "inicio": 39.974,
+      "fin": 40.507
+    },
+    {
+      "texto": "una",
+      "inicio": 40.567,
+      "fin": 40.747
+    },
+    {
+      "texto": "varilla",
+      "inicio": 40.787,
+      "fin": 41.147
+    },
+    {
+      "texto": "de",
+      "inicio": 41.174,
+      "fin": 41.227
+    },
+    {
+      "texto": "metal",
+      "inicio": 41.307,
+      "fin": 41.707
+    },
+    {
+      "texto": "en",
+      "inicio": 41.814,
+      "fin": 42.027
+    },
+    {
+      "texto": "lo",
+      "inicio": 42.08,
+      "fin": 42.187
+    },
+    {
+      "texto": "alto",
+      "inicio": 42.251,
+      "fin": 42.507
+    },
+    {
+      "texto": "de",
+      "inicio": 42.534,
+      "fin": 42.587
+    },
+    {
+      "texto": "los",
+      "inicio": 42.627,
+      "fin": 42.747
+    },
+    {
+      "texto": "edificios.",
+      "inicio": 42.8,
+      "fin": 43.627
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 43.753,
+      "fin": 44.507
+    },
+    {
+      "texto": "cae",
+      "inicio": 44.56,
+      "fin": 44.747
+    },
+    {
+      "texto": "un",
+      "inicio": 44.8,
+      "fin": 44.907
+    },
+    {
+      "texto": "rayo,",
+      "inicio": 44.987,
+      "fin": 45.547
+    },
+    {
+      "texto": "la",
+      "inicio": 45.574,
+      "fin": 45.627
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 45.68,
+      "fin": 46.427
+    },
+    {
+      "texto": "baja",
+      "inicio": 46.507,
+      "fin": 46.827
+    },
+    {
+      "texto": "por",
+      "inicio": 46.867,
+      "fin": 46.987
+    },
+    {
+      "texto": "un",
+      "inicio": 47.014,
+      "fin": 47.067
+    },
+    {
+      "texto": "cable",
+      "inicio": 47.147,
+      "fin": 47.547
+    },
+    {
+      "texto": "hasta",
+      "inicio": 47.587,
+      "fin": 47.787
+    },
+    {
+      "texto": "la",
+      "inicio": 47.84,
+      "fin": 47.947
+    },
+    {
+      "texto": "tierra,",
+      "inicio": 48.0,
+      "fin": 48.747
+    },
+    {
+      "texto": "sin",
+      "inicio": 48.827,
+      "fin": 49.067
+    },
+    {
+      "texto": "dañar",
+      "inicio": 49.12,
+      "fin": 49.467
+    },
+    {
+      "texto": "la",
+      "inicio": 49.52,
+      "fin": 49.627
+    },
+    {
+      "texto": "casa.",
+      "inicio": 49.707,
+      "fin": 50.107
+    }
+  ]
+}

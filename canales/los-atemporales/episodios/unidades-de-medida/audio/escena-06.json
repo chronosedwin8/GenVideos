@@ -1,0 +1,410 @@
+{
+  "num": "06",
+  "titulo": "Misión 2: las cinco unidades de todos los días",
+  "texto": "Misión número dos: las unidades que usas todos los días. Para medir qué tan largo es algo, la longitud, usamos el metro. Para saber cuánta materia tiene algo, la masa, usamos el kilogramo. Para medir cuánto dura algo, el tiempo, usamos el segundo, y sus amigos el minuto y la hora. Para medir cuánto líquido cabe en un recipiente, la capacidad, usamos el litro. Y para saber qué tan caliente o frío está algo, la temperatura, usamos el grado Celsius.",
+  "texto_tts": "Misión número dos: las unidades que usas todos los días. Para medir qué tan largo es algo, la longitud, usamos el metro. Para saber cuánta materia tiene algo, la masa, usamos el kilogramo. Para medir cuánto dura algo, el tiempo, usamos el segundo, y sus amigos el minuto y la hora. Para medir cuánto líquido cabe en un recipiente, la capacidad, usamos el litro. Y para saber qué tan caliente o frío está algo, la temperatura, usamos el grado Celsius.",
+  "modelo": "eleven_v3",
+  "duracion": 37.52,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "número",
+      "inicio": 0.366,
+      "fin": 0.64
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.74,
+      "fin": 1.12
+    },
+    {
+      "texto": "las",
+      "inicio": 1.4,
+      "fin": 2.24
+    },
+    {
+      "texto": "unidades",
+      "inicio": 2.293,
+      "fin": 2.72
+    },
+    {
+      "texto": "que",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "usas",
+      "inicio": 2.933,
+      "fin": 3.2
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.267,
+      "fin": 3.6
+    },
+    {
+      "texto": "los",
+      "inicio": 3.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "días.",
+      "inicio": 3.872,
+      "fin": 4.4
+    },
+    {
+      "texto": "Para",
+      "inicio": 4.704,
+      "fin": 5.92
+    },
+    {
+      "texto": "medir",
+      "inicio": 5.96,
+      "fin": 6.16
+    },
+    {
+      "texto": "qué",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "tan",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "largo",
+      "inicio": 6.533,
+      "fin": 6.8
+    },
+    {
+      "texto": "es",
+      "inicio": 6.88,
+      "fin": 7.04
+    },
+    {
+      "texto": "algo,",
+      "inicio": 7.12,
+      "fin": 7.68
+    },
+    {
+      "texto": "la",
+      "inicio": 7.707,
+      "fin": 7.76
+    },
+    {
+      "texto": "longitud,",
+      "inicio": 7.84,
+      "fin": 8.72
+    },
+    {
+      "texto": "usamos",
+      "inicio": 8.773,
+      "fin": 9.12
+    },
+    {
+      "texto": "el",
+      "inicio": 9.173,
+      "fin": 9.28
+    },
+    {
+      "texto": "metro.",
+      "inicio": 9.36,
+      "fin": 10.24
+    },
+    {
+      "texto": "Para",
+      "inicio": 10.336,
+      "fin": 10.72
+    },
+    {
+      "texto": "saber",
+      "inicio": 10.787,
+      "fin": 11.12
+    },
+    {
+      "texto": "cuánta",
+      "inicio": 11.173,
+      "fin": 11.76
+    },
+    {
+      "texto": "materia",
+      "inicio": 11.79,
+      "fin": 12.0
+    },
+    {
+      "texto": "tiene",
+      "inicio": 12.053,
+      "fin": 12.32
+    },
+    {
+      "texto": "algo,",
+      "inicio": 12.4,
+      "fin": 13.12
+    },
+    {
+      "texto": "la",
+      "inicio": 13.2,
+      "fin": 13.36
+    },
+    {
+      "texto": "masa,",
+      "inicio": 13.44,
+      "fin": 14.24
+    },
+    {
+      "texto": "usamos",
+      "inicio": 14.293,
+      "fin": 14.72
+    },
+    {
+      "texto": "el",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "kilogramo.",
+      "inicio": 14.86,
+      "fin": 15.52
+    },
+    {
+      "texto": "Para",
+      "inicio": 15.744,
+      "fin": 16.64
+    },
+    {
+      "texto": "medir",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 17.013,
+      "fin": 17.44
+    },
+    {
+      "texto": "dura",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "algo,",
+      "inicio": 17.776,
+      "fin": 18.24
+    },
+    {
+      "texto": "el",
+      "inicio": 18.4,
+      "fin": 18.72
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 18.811,
+      "fin": 19.6
+    },
+    {
+      "texto": "usamos",
+      "inicio": 19.653,
+      "fin": 20.08
+    },
+    {
+      "texto": "el",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "segundo,",
+      "inicio": 20.24,
+      "fin": 20.96
+    },
+    {
+      "texto": "y",
+      "inicio": 21.2,
+      "fin": 21.44
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.5,
+      "fin": 21.68
+    },
+    {
+      "texto": "amigos",
+      "inicio": 21.76,
+      "fin": 22.24
+    },
+    {
+      "texto": "el",
+      "inicio": 22.347,
+      "fin": 22.56
+    },
+    {
+      "texto": "minuto",
+      "inicio": 22.62,
+      "fin": 23.12
+    },
+    {
+      "texto": "y",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "la",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "hora.",
+      "inicio": 23.504,
+      "fin": 23.92
+    },
+    {
+      "texto": "Para",
+      "inicio": 24.144,
+      "fin": 25.04
+    },
+    {
+      "texto": "medir",
+      "inicio": 25.08,
+      "fin": 25.36
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 25.413,
+      "fin": 25.88
+    },
+    {
+      "texto": "líquido",
+      "inicio": 25.92,
+      "fin": 26.24
+    },
+    {
+      "texto": "cabe",
+      "inicio": 26.304,
+      "fin": 26.56
+    },
+    {
+      "texto": "en",
+      "inicio": 26.587,
+      "fin": 26.64
+    },
+    {
+      "texto": "un",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "recipiente,",
+      "inicio": 26.787,
+      "fin": 27.92
+    },
+    {
+      "texto": "la",
+      "inicio": 27.973,
+      "fin": 28.08
+    },
+    {
+      "texto": "capacidad,",
+      "inicio": 28.16,
+      "fin": 29.12
+    },
+    {
+      "texto": "usamos",
+      "inicio": 29.253,
+      "fin": 29.76
+    },
+    {
+      "texto": "el",
+      "inicio": 29.813,
+      "fin": 29.92
+    },
+    {
+      "texto": "litro.",
+      "inicio": 29.98,
+      "fin": 30.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.8,
+      "fin": 31.2
+    },
+    {
+      "texto": "para",
+      "inicio": 31.248,
+      "fin": 31.44
+    },
+    {
+      "texto": "saber",
+      "inicio": 31.493,
+      "fin": 31.76
+    },
+    {
+      "texto": "qué",
+      "inicio": 31.82,
+      "fin": 32.0
+    },
+    {
+      "texto": "tan",
+      "inicio": 32.06,
+      "fin": 32.24
+    },
+    {
+      "texto": "caliente",
+      "inicio": 32.302,
+      "fin": 32.8
+    },
+    {
+      "texto": "o",
+      "inicio": 32.84,
+      "fin": 32.88
+    },
+    {
+      "texto": "frío",
+      "inicio": 32.933,
+      "fin": 33.2
+    },
+    {
+      "texto": "está",
+      "inicio": 33.248,
+      "fin": 33.44
+    },
+    {
+      "texto": "algo,",
+      "inicio": 33.52,
+      "fin": 34.08
+    },
+    {
+      "texto": "la",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "temperatura,",
+      "inicio": 34.307,
+      "fin": 35.52
+    },
+    {
+      "texto": "usamos",
+      "inicio": 35.573,
+      "fin": 36.08
+    },
+    {
+      "texto": "el",
+      "inicio": 36.133,
+      "fin": 36.24
+    },
+    {
+      "texto": "grado",
+      "inicio": 36.307,
+      "fin": 36.64
+    },
+    {
+      "texto": "Celsius.",
+      "inicio": 36.73,
+      "fin": 37.52
+    }
+  ]
+}

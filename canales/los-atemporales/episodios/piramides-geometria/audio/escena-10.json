@@ -1,0 +1,548 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el Gran Museo Egipcio",
+  "texto": "Archivo de noviembre de dos mil veinticinco: Egipto abrió el museo más grande dedicado a una sola civilización. Así es. El primero de noviembre de dos mil veinticinco se inauguró oficialmente el Gran Museo Egipcio, muy cerca de las pirámides de Guiza. Tiene unos cien mil objetos del antiguo Egipto, y por primera vez se exhibe completo el tesoro de Tutankamón. La construcción del museo empezó hace más de veinte años. Desde sus ventanales se ven las pirámides. Es un buen recordatorio de algo que vimos hoy: para levantar esas pirámides hicieron falta miles de trabajadores, escribas que llevaban cuentas, y muchísima matemática práctica.",
+  "texto_tts": "{tempo}Archivo de noviembre de dos mil veinticinco: Egipto abrió el museo más grande dedicado a una sola civilización.{/tempo} Así es. El primero de noviembre de dos mil veinticinco se inauguró oficialmente el Gran Museo Egipcio, muy cerca de las pirámides de Guiza. Tiene unos cien mil objetos del antiguo Egipto, y por primera vez se exhibe completo el tesoro de Tutankamón. La construcción del museo empezó hace más de veinte años. Desde sus ventanales se ven las pirámides. Es un buen recordatorio de algo que vimos hoy: para levantar esas pirámides hicieron falta miles de trabajadores, escribas que llevaban cuentas, y muchísima matemática práctica.",
+  "modelo": "eleven_v3",
+  "duracion": 48.507,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.267,
+      "fin": 0.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "noviembre",
+      "inicio": 0.38,
+      "fin": 0.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.933,
+      "fin": 1.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.08,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.26,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 1.493,
+      "fin": 2.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Egipto",
+      "inicio": 2.64,
+      "fin": 3.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "abrió",
+      "inicio": 3.653,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 3.947,
+      "fin": 4.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "museo",
+      "inicio": 4.08,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 4.62,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "grande",
+      "inicio": 5.109,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dedicado",
+      "inicio": 5.613,
+      "fin": 6.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "a",
+      "inicio": 6.32,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 6.5,
+      "fin": 6.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "sola",
+      "inicio": 6.88,
+      "fin": 7.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "civilización.",
+      "inicio": 7.267,
+      "fin": 8.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 8.427,
+      "fin": 8.747
+    },
+    {
+      "texto": "es.",
+      "inicio": 8.8,
+      "fin": 9.027
+    },
+    {
+      "texto": "El",
+      "inicio": 9.067,
+      "fin": 9.147
+    },
+    {
+      "texto": "primero",
+      "inicio": 9.187,
+      "fin": 9.467
+    },
+    {
+      "texto": "de",
+      "inicio": 9.52,
+      "fin": 9.627
+    },
+    {
+      "texto": "noviembre",
+      "inicio": 9.667,
+      "fin": 10.187
+    },
+    {
+      "texto": "de",
+      "inicio": 10.294,
+      "fin": 10.507
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.547,
+      "fin": 10.667
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.707,
+      "fin": 10.827
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 10.88,
+      "fin": 11.707
+    },
+    {
+      "texto": "se",
+      "inicio": 11.814,
+      "fin": 12.027
+    },
+    {
+      "texto": "inauguró",
+      "inicio": 12.077,
+      "fin": 12.587
+    },
+    {
+      "texto": "oficialmente",
+      "inicio": 12.677,
+      "fin": 13.707
+    },
+    {
+      "texto": "el",
+      "inicio": 13.787,
+      "fin": 13.947
+    },
+    {
+      "texto": "Gran",
+      "inicio": 14.011,
+      "fin": 14.267
+    },
+    {
+      "texto": "Museo",
+      "inicio": 14.331,
+      "fin": 14.707
+    },
+    {
+      "texto": "Egipcio,",
+      "inicio": 14.747,
+      "fin": 15.867
+    },
+    {
+      "texto": "muy",
+      "inicio": 15.927,
+      "fin": 16.107
+    },
+    {
+      "texto": "cerca",
+      "inicio": 16.174,
+      "fin": 16.507
+    },
+    {
+      "texto": "de",
+      "inicio": 16.534,
+      "fin": 16.587
+    },
+    {
+      "texto": "las",
+      "inicio": 16.607,
+      "fin": 16.667
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 16.707,
+      "fin": 17.067
+    },
+    {
+      "texto": "de",
+      "inicio": 17.12,
+      "fin": 17.227
+    },
+    {
+      "texto": "Guiza.",
+      "inicio": 17.254,
+      "fin": 17.707
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 17.974,
+      "fin": 18.587
+    },
+    {
+      "texto": "unos",
+      "inicio": 18.635,
+      "fin": 18.827
+    },
+    {
+      "texto": "cien",
+      "inicio": 18.907,
+      "fin": 19.067
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.167,
+      "fin": 19.467
+    },
+    {
+      "texto": "objetos",
+      "inicio": 19.587,
+      "fin": 20.427
+    },
+    {
+      "texto": "del",
+      "inicio": 20.487,
+      "fin": 20.667
+    },
+    {
+      "texto": "antiguo",
+      "inicio": 20.707,
+      "fin": 20.987
+    },
+    {
+      "texto": "Egipto,",
+      "inicio": 21.027,
+      "fin": 22.267
+    },
+    {
+      "texto": "y",
+      "inicio": 22.347,
+      "fin": 22.427
+    },
+    {
+      "texto": "por",
+      "inicio": 22.467,
+      "fin": 22.587
+    },
+    {
+      "texto": "primera",
+      "inicio": 22.647,
+      "fin": 23.067
+    },
+    {
+      "texto": "vez",
+      "inicio": 23.147,
+      "fin": 23.387
+    },
+    {
+      "texto": "se",
+      "inicio": 23.467,
+      "fin": 23.627
+    },
+    {
+      "texto": "exhibe",
+      "inicio": 23.68,
+      "fin": 24.027
+    },
+    {
+      "texto": "completo",
+      "inicio": 24.107,
+      "fin": 24.747
+    },
+    {
+      "texto": "el",
+      "inicio": 24.854,
+      "fin": 25.067
+    },
+    {
+      "texto": "tesoro",
+      "inicio": 25.147,
+      "fin": 25.547
+    },
+    {
+      "texto": "de",
+      "inicio": 25.574,
+      "fin": 25.627
+    },
+    {
+      "texto": "Tutankamón.",
+      "inicio": 25.687,
+      "fin": 26.947
+    },
+    {
+      "texto": "La",
+      "inicio": 27.147,
+      "fin": 27.547
+    },
+    {
+      "texto": "construcción",
+      "inicio": 27.593,
+      "fin": 28.107
+    },
+    {
+      "texto": "del",
+      "inicio": 28.147,
+      "fin": 28.267
+    },
+    {
+      "texto": "museo",
+      "inicio": 28.331,
+      "fin": 28.667
+    },
+    {
+      "texto": "empezó",
+      "inicio": 28.734,
+      "fin": 29.067
+    },
+    {
+      "texto": "hace",
+      "inicio": 29.115,
+      "fin": 29.307
+    },
+    {
+      "texto": "más",
+      "inicio": 29.367,
+      "fin": 29.547
+    },
+    {
+      "texto": "de",
+      "inicio": 29.6,
+      "fin": 29.707
+    },
+    {
+      "texto": "veinte",
+      "inicio": 29.734,
+      "fin": 30.027
+    },
+    {
+      "texto": "años.",
+      "inicio": 30.123,
+      "fin": 30.587
+    },
+    {
+      "texto": "Desde",
+      "inicio": 30.76,
+      "fin": 31.627
+    },
+    {
+      "texto": "sus",
+      "inicio": 31.667,
+      "fin": 31.787
+    },
+    {
+      "texto": "ventanales",
+      "inicio": 31.847,
+      "fin": 32.587
+    },
+    {
+      "texto": "se",
+      "inicio": 32.667,
+      "fin": 32.827
+    },
+    {
+      "texto": "ven",
+      "inicio": 32.867,
+      "fin": 32.987
+    },
+    {
+      "texto": "las",
+      "inicio": 33.027,
+      "fin": 33.147
+    },
+    {
+      "texto": "pirámides.",
+      "inicio": 33.187,
+      "fin": 34.027
+    },
+    {
+      "texto": "Es",
+      "inicio": 34.294,
+      "fin": 34.827
+    },
+    {
+      "texto": "un",
+      "inicio": 34.88,
+      "fin": 34.987
+    },
+    {
+      "texto": "buen",
+      "inicio": 35.035,
+      "fin": 35.227
+    },
+    {
+      "texto": "recordatorio",
+      "inicio": 35.284,
+      "fin": 36.107
+    },
+    {
+      "texto": "de",
+      "inicio": 36.214,
+      "fin": 36.427
+    },
+    {
+      "texto": "algo",
+      "inicio": 36.475,
+      "fin": 36.667
+    },
+    {
+      "texto": "que",
+      "inicio": 36.707,
+      "fin": 36.827
+    },
+    {
+      "texto": "vimos",
+      "inicio": 36.867,
+      "fin": 37.227
+    },
+    {
+      "texto": "hoy:",
+      "inicio": 37.287,
+      "fin": 38.347
+    },
+    {
+      "texto": "para",
+      "inicio": 38.379,
+      "fin": 38.507
+    },
+    {
+      "texto": "levantar",
+      "inicio": 38.567,
+      "fin": 39.067
+    },
+    {
+      "texto": "esas",
+      "inicio": 39.131,
+      "fin": 39.387
+    },
+    {
+      "texto": "pirámides",
+      "inicio": 39.427,
+      "fin": 40.027
+    },
+    {
+      "texto": "hicieron",
+      "inicio": 40.107,
+      "fin": 40.587
+    },
+    {
+      "texto": "falta",
+      "inicio": 40.68,
+      "fin": 41.147
+    },
+    {
+      "texto": "miles",
+      "inicio": 41.227,
+      "fin": 41.627
+    },
+    {
+      "texto": "de",
+      "inicio": 41.654,
+      "fin": 41.707
+    },
+    {
+      "texto": "trabajadores,",
+      "inicio": 41.764,
+      "fin": 42.667
+    },
+    {
+      "texto": "escribas",
+      "inicio": 42.867,
+      "fin": 44.187
+    },
+    {
+      "texto": "que",
+      "inicio": 44.247,
+      "fin": 44.427
+    },
+    {
+      "texto": "llevaban",
+      "inicio": 44.475,
+      "fin": 44.907
+    },
+    {
+      "texto": "cuentas,",
+      "inicio": 44.974,
+      "fin": 45.627
+    },
+    {
+      "texto": "y",
+      "inicio": 45.907,
+      "fin": 46.187
+    },
+    {
+      "texto": "muchísima",
+      "inicio": 46.267,
+      "fin": 46.987
+    },
+    {
+      "texto": "matemática",
+      "inicio": 47.087,
+      "fin": 47.867
+    },
+    {
+      "texto": "práctica.",
+      "inicio": 47.907,
+      "fin": 48.507
+    }
+  ]
+}

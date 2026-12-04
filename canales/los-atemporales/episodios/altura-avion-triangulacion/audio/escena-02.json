@@ -1,0 +1,485 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de décimo y once. Es el tercero de nuestra serie de trigonometría. Con el árbol, conocíamos la distancia hasta la base. Con el avión, no sabemos dónde está su base. Por eso hoy necesitamos dos observadores, y un poquito más de trigonometría. Puedo volar hasta el avión y preguntarle. Pero el método de ustedes es más elegante. Gracias, Tempo. Al final te dejo un reto con dos ángulos iguales.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de décimo y once. Es el tercero de nuestra serie de trigonometría. Con el árbol, conocíamos la distancia hasta la base. Con el avión, no sabemos dónde está su base. Por eso hoy necesitamos dos observadores, y un poquito más de trigonometría. {tempo}Puedo volar hasta el avión y preguntarle. Pero el método de ustedes es más elegante.{/tempo} Gracias, Tempo. Al final te dejo un reto con dos ángulos iguales.",
+  "modelo": "eleven_v3",
+  "duracion": 37.397,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.251,
+      "fin": 0.4
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.453,
+      "fin": 1.44
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.472,
+      "fin": 2.0
+    },
+    {
+      "texto": "al",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.213,
+      "fin": 2.48
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.533,
+      "fin": 2.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.853,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 2.98,
+      "fin": 3.04
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.097,
+      "fin": 3.68
+    },
+    {
+      "texto": "no",
+      "inicio": 3.813,
+      "fin": 4.08
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.144,
+      "fin": 4.4
+    },
+    {
+      "texto": "de",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.56,
+      "fin": 4.96
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.12,
+      "fin": 5.6
+    },
+    {
+      "texto": "el",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.067,
+      "fin": 6.56
+    },
+    {
+      "texto": "y",
+      "inicio": 6.6,
+      "fin": 6.64
+    },
+    {
+      "texto": "este",
+      "inicio": 6.688,
+      "fin": 6.88
+    },
+    {
+      "texto": "video",
+      "inicio": 6.947,
+      "fin": 7.28
+    },
+    {
+      "texto": "es",
+      "inicio": 7.333,
+      "fin": 7.44
+    },
+    {
+      "texto": "para",
+      "inicio": 7.472,
+      "fin": 7.6
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 7.667,
+      "fin": 8.4
+    },
+    {
+      "texto": "de",
+      "inicio": 8.507,
+      "fin": 8.72
+    },
+    {
+      "texto": "décimo",
+      "inicio": 8.78,
+      "fin": 9.2
+    },
+    {
+      "texto": "y",
+      "inicio": 9.4,
+      "fin": 9.6
+    },
+    {
+      "texto": "once.",
+      "inicio": 9.68,
+      "fin": 10.16
+    },
+    {
+      "texto": "Es",
+      "inicio": 10.427,
+      "fin": 10.96
+    },
+    {
+      "texto": "el",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "tercero",
+      "inicio": 11.18,
+      "fin": 11.6
+    },
+    {
+      "texto": "de",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 11.8,
+      "fin": 12.08
+    },
+    {
+      "texto": "serie",
+      "inicio": 12.147,
+      "fin": 12.48
+    },
+    {
+      "texto": "de",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "trigonometría.",
+      "inicio": 12.624,
+      "fin": 13.6
+    },
+    {
+      "texto": "Con",
+      "inicio": 13.82,
+      "fin": 14.48
+    },
+    {
+      "texto": "el",
+      "inicio": 14.533,
+      "fin": 14.64
+    },
+    {
+      "texto": "árbol,",
+      "inicio": 14.68,
+      "fin": 15.28
+    },
+    {
+      "texto": "conocíamos",
+      "inicio": 15.347,
+      "fin": 16.08
+    },
+    {
+      "texto": "la",
+      "inicio": 16.16,
+      "fin": 16.32
+    },
+    {
+      "texto": "distancia",
+      "inicio": 16.384,
+      "fin": 16.96
+    },
+    {
+      "texto": "hasta",
+      "inicio": 17.0,
+      "fin": 17.2
+    },
+    {
+      "texto": "la",
+      "inicio": 17.253,
+      "fin": 17.36
+    },
+    {
+      "texto": "base.",
+      "inicio": 17.44,
+      "fin": 17.84
+    },
+    {
+      "texto": "Con",
+      "inicio": 18.06,
+      "fin": 18.72
+    },
+    {
+      "texto": "el",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "avión,",
+      "inicio": 18.853,
+      "fin": 19.6
+    },
+    {
+      "texto": "no",
+      "inicio": 19.653,
+      "fin": 19.76
+    },
+    {
+      "texto": "sabemos",
+      "inicio": 19.84,
+      "fin": 20.32
+    },
+    {
+      "texto": "dónde",
+      "inicio": 20.373,
+      "fin": 20.56
+    },
+    {
+      "texto": "está",
+      "inicio": 20.608,
+      "fin": 20.8
+    },
+    {
+      "texto": "su",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "base.",
+      "inicio": 21.04,
+      "fin": 21.44
+    },
+    {
+      "texto": "Por",
+      "inicio": 21.58,
+      "fin": 22.0
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.1,
+      "fin": 22.4
+    },
+    {
+      "texto": "hoy",
+      "inicio": 22.52,
+      "fin": 22.88
+    },
+    {
+      "texto": "necesitamos",
+      "inicio": 22.947,
+      "fin": 23.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.92,
+      "fin": 24.4
+    },
+    {
+      "texto": "observadores,",
+      "inicio": 24.457,
+      "fin": 25.28
+    },
+    {
+      "texto": "y",
+      "inicio": 25.52,
+      "fin": 25.76
+    },
+    {
+      "texto": "un",
+      "inicio": 25.813,
+      "fin": 25.92
+    },
+    {
+      "texto": "poquito",
+      "inicio": 25.973,
+      "fin": 26.32
+    },
+    {
+      "texto": "más",
+      "inicio": 26.38,
+      "fin": 26.56
+    },
+    {
+      "texto": "de",
+      "inicio": 26.613,
+      "fin": 26.72
+    },
+    {
+      "texto": "trigonometría.",
+      "inicio": 26.768,
+      "fin": 27.68
+    },
+    {
+      "texto": "Puedo",
+      "inicio": 27.93,
+      "fin": 28.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "volar",
+      "inicio": 28.23,
+      "fin": 28.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hasta",
+      "inicio": 28.597,
+      "fin": 28.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 28.783,
+      "fin": 28.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "avión",
+      "inicio": 28.943,
+      "fin": 29.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 29.25,
+      "fin": 29.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "preguntarle.",
+      "inicio": 29.338,
+      "fin": 30.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Pero",
+      "inicio": 30.538,
+      "fin": 30.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 30.943,
+      "fin": 31.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "método",
+      "inicio": 31.119,
+      "fin": 31.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 31.557,
+      "fin": 31.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ustedes",
+      "inicio": 31.663,
+      "fin": 32.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "es",
+      "inicio": 32.303,
+      "fin": 32.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 32.63,
+      "fin": 32.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "elegante.",
+      "inicio": 32.858,
+      "fin": 33.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Gracias,",
+      "inicio": 33.717,
+      "fin": 34.277
+    },
+    {
+      "texto": "Tempo.",
+      "inicio": 34.304,
+      "fin": 34.477
+    },
+    {
+      "texto": "Al",
+      "inicio": 34.49,
+      "fin": 34.517
+    },
+    {
+      "texto": "final",
+      "inicio": 34.57,
+      "fin": 34.837
+    },
+    {
+      "texto": "te",
+      "inicio": 34.864,
+      "fin": 34.917
+    },
+    {
+      "texto": "dejo",
+      "inicio": 34.97,
+      "fin": 35.157
+    },
+    {
+      "texto": "un",
+      "inicio": 35.184,
+      "fin": 35.237
+    },
+    {
+      "texto": "reto",
+      "inicio": 35.317,
+      "fin": 35.637
+    },
+    {
+      "texto": "con",
+      "inicio": 35.697,
+      "fin": 35.877
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.957,
+      "fin": 36.197
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 36.277,
+      "fin": 36.677
+    },
+    {
+      "texto": "iguales.",
+      "inicio": 36.73,
+      "fin": 37.397
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "num": "13",
+  "titulo": "Resumen y cierre",
+  "texto": "Repasemos. Uno: en la sucesión de Fibonacci, cada número es la suma de los dos anteriores. Dos: las semillas del girasol giran con el ángulo de oro, y así forman espirales que aprovechan muy bien el espacio. Tres: muchas plantas siguen este patrón, pero no todas, y está bien encontrar excepciones. Entonces, Mateo: las flores no estudian matemáticas, pero las matemáticas nos ayudan a entender las flores. En el próximo video, animales que brillan en la oscuridad. Pídele a un adulto que te ayude a suscribirte. Recuerda: lo que aprendes hoy, te sirve siempre.",
+  "texto_tts": "Repasemos. Uno: en la sucesión de Fibonacci, cada número es la suma de los dos anteriores. Dos: las semillas del girasol giran con el ángulo de oro, y así forman espirales que aprovechan muy bien el espacio. Tres: muchas plantas siguen este patrón, pero no todas, y está bien encontrar excepciones. Entonces, Mateo: las flores no estudian matemáticas, pero las matemáticas nos ayudan a entender las flores. En el próximo video, animales que brillan en la oscuridad. Pídele a un adulto que te ayude a suscribirte. [cheerfully] Recuerda: lo que aprendes hoy, te sirve siempre.",
+  "modelo": "eleven_v3",
+  "duracion": 37.12,
+  "palabras": [
+    {
+      "texto": "Repasemos.",
+      "inicio": 0.0,
+      "fin": 0.72
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 0.84,
+      "fin": 1.36
+    },
+    {
+      "texto": "en",
+      "inicio": 1.413,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 1.653,
+      "fin": 2.08
+    },
+    {
+      "texto": "de",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "Fibonacci,",
+      "inicio": 2.304,
+      "fin": 3.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 3.168,
+      "fin": 3.36
+    },
+    {
+      "texto": "número",
+      "inicio": 3.429,
+      "fin": 3.84
+    },
+    {
+      "texto": "es",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "texto": "la",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "suma",
+      "inicio": 4.32,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.72,
+      "fin": 4.88
+    },
+    {
+      "texto": "los",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.1,
+      "fin": 5.28
+    },
+    {
+      "texto": "anteriores.",
+      "inicio": 5.34,
+      "fin": 6.16
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 6.22,
+      "fin": 6.72
+    },
+    {
+      "texto": "las",
+      "inicio": 6.76,
+      "fin": 6.88
+    },
+    {
+      "texto": "semillas",
+      "inicio": 6.92,
+      "fin": 7.28
+    },
+    {
+      "texto": "del",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "girasol",
+      "inicio": 7.5,
+      "fin": 8.0
+    },
+    {
+      "texto": "giran",
+      "inicio": 8.08,
+      "fin": 8.48
+    },
+    {
+      "texto": "con",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.693,
+      "fin": 8.8
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 8.84,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "oro,",
+      "inicio": 9.36,
+      "fin": 9.68
+    },
+    {
+      "texto": "y",
+      "inicio": 9.88,
+      "fin": 10.08
+    },
+    {
+      "texto": "así",
+      "inicio": 10.16,
+      "fin": 10.4
+    },
+    {
+      "texto": "forman",
+      "inicio": 10.448,
+      "fin": 10.72
+    },
+    {
+      "texto": "espirales",
+      "inicio": 10.773,
+      "fin": 11.36
+    },
+    {
+      "texto": "que",
+      "inicio": 11.4,
+      "fin": 11.52
+    },
+    {
+      "texto": "aprovechan",
+      "inicio": 11.566,
+      "fin": 12.08
+    },
+    {
+      "texto": "muy",
+      "inicio": 12.14,
+      "fin": 12.32
+    },
+    {
+      "texto": "bien",
+      "inicio": 12.384,
+      "fin": 12.64
+    },
+    {
+      "texto": "el",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 12.78,
+      "fin": 13.28
+    },
+    {
+      "texto": "Tres:",
+      "inicio": 13.36,
+      "fin": 13.84
+    },
+    {
+      "texto": "muchas",
+      "inicio": 13.897,
+      "fin": 14.24
+    },
+    {
+      "texto": "plantas",
+      "inicio": 14.293,
+      "fin": 14.8
+    },
+    {
+      "texto": "siguen",
+      "inicio": 14.84,
+      "fin": 15.12
+    },
+    {
+      "texto": "este",
+      "inicio": 15.152,
+      "fin": 15.28
+    },
+    {
+      "texto": "patrón,",
+      "inicio": 15.34,
+      "fin": 16.0
+    },
+    {
+      "texto": "pero",
+      "inicio": 16.032,
+      "fin": 16.16
+    },
+    {
+      "texto": "no",
+      "inicio": 16.24,
+      "fin": 16.4
+    },
+    {
+      "texto": "todas,",
+      "inicio": 16.48,
+      "fin": 17.12
+    },
+    {
+      "texto": "y",
+      "inicio": 17.16,
+      "fin": 17.2
+    },
+    {
+      "texto": "está",
+      "inicio": 17.264,
+      "fin": 17.52
+    },
+    {
+      "texto": "bien",
+      "inicio": 17.584,
+      "fin": 17.84
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 17.912,
+      "fin": 18.56
+    },
+    {
+      "texto": "excepciones.",
+      "inicio": 18.608,
+      "fin": 19.36
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 19.44,
+      "fin": 20.16
+    },
+    {
+      "texto": "Mateo:",
+      "inicio": 20.192,
+      "fin": 20.64
+    },
+    {
+      "texto": "las",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "flores",
+      "inicio": 20.84,
+      "fin": 21.2
+    },
+    {
+      "texto": "no",
+      "inicio": 21.28,
+      "fin": 21.44
+    },
+    {
+      "texto": "estudian",
+      "inicio": 21.507,
+      "fin": 22.0
+    },
+    {
+      "texto": "matemáticas,",
+      "inicio": 22.04,
+      "fin": 22.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 22.96,
+      "fin": 23.28
+    },
+    {
+      "texto": "las",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "texto": "matemáticas",
+      "inicio": 23.5,
+      "fin": 24.24
+    },
+    {
+      "texto": "nos",
+      "inicio": 24.32,
+      "fin": 24.56
+    },
+    {
+      "texto": "ayudan",
+      "inicio": 24.624,
+      "fin": 24.96
+    },
+    {
+      "texto": "a",
+      "inicio": 25.0,
+      "fin": 25.04
+    },
+    {
+      "texto": "entender",
+      "inicio": 25.093,
+      "fin": 25.52
+    },
+    {
+      "texto": "las",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "flores.",
+      "inicio": 25.74,
+      "fin": 26.24
+    },
+    {
+      "texto": "En",
+      "inicio": 26.32,
+      "fin": 26.48
+    },
+    {
+      "texto": "el",
+      "inicio": 26.533,
+      "fin": 26.64
+    },
+    {
+      "texto": "próximo",
+      "inicio": 26.69,
+      "fin": 27.04
+    },
+    {
+      "texto": "video,",
+      "inicio": 27.107,
+      "fin": 27.52
+    },
+    {
+      "texto": "animales",
+      "inicio": 27.632,
+      "fin": 28.32
+    },
+    {
+      "texto": "que",
+      "inicio": 28.36,
+      "fin": 28.48
+    },
+    {
+      "texto": "brillan",
+      "inicio": 28.533,
+      "fin": 28.96
+    },
+    {
+      "texto": "en",
+      "inicio": 28.987,
+      "fin": 29.04
+    },
+    {
+      "texto": "la",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "oscuridad.",
+      "inicio": 29.173,
+      "fin": 29.76
+    },
+    {
+      "texto": "Pídele",
+      "inicio": 29.8,
+      "fin": 30.16
+    },
+    {
+      "texto": "a",
+      "inicio": 30.18,
+      "fin": 30.2
+    },
+    {
+      "texto": "un",
+      "inicio": 30.213,
+      "fin": 30.24
+    },
+    {
+      "texto": "adulto",
+      "inicio": 30.307,
+      "fin": 30.72
+    },
+    {
+      "texto": "que",
+      "inicio": 30.78,
+      "fin": 30.96
+    },
+    {
+      "texto": "te",
+      "inicio": 30.987,
+      "fin": 31.04
+    },
+    {
+      "texto": "ayude",
+      "inicio": 31.093,
+      "fin": 31.359
+    },
+    {
+      "texto": "a",
+      "inicio": 31.36,
+      "fin": 31.361
+    },
+    {
+      "texto": "suscribirte.",
+      "inicio": 31.42,
+      "fin": 32.24
+    },
+    {
+      "texto": "Recuerda:",
+      "inicio": 33.496,
+      "fin": 34.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.107,
+      "fin": 34.24
+    },
+    {
+      "texto": "que",
+      "inicio": 34.26,
+      "fin": 34.32
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 34.366,
+      "fin": 34.8
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 34.86,
+      "fin": 35.12
+    },
+    {
+      "texto": "te",
+      "inicio": 35.28,
+      "fin": 35.6
+    },
+    {
+      "texto": "sirve",
+      "inicio": 35.66,
+      "fin": 36.0
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 36.12,
+      "fin": 37.12
+    }
+  ]
+}

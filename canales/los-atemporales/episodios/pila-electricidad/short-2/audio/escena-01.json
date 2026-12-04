@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Estos tres limones están encendiendo un LED. Sin pilas.",
+  "texto_tts": "[surprised] Estos tres limones están encendiendo un LED. Sin pilas.",
+  "modelo": "eleven_v3",
+  "duracion": 4.56,
+  "palabras": [
+    {
+      "texto": "Estos",
+      "inicio": 0.14,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 0.272,
+      "fin": 0.4
+    },
+    {
+      "texto": "limones",
+      "inicio": 0.46,
+      "fin": 1.04
+    },
+    {
+      "texto": "están",
+      "inicio": 1.107,
+      "fin": 1.44
+    },
+    {
+      "texto": "encendiendo",
+      "inicio": 1.48,
+      "fin": 2.0
+    },
+    {
+      "texto": "un",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "LED.",
+      "inicio": 2.26,
+      "fin": 2.72
+    },
+    {
+      "texto": "Sin",
+      "inicio": 3.0,
+      "fin": 3.84
+    },
+    {
+      "texto": "pilas.",
+      "inicio": 3.92,
+      "fin": 4.56
+    }
+  ]
+}

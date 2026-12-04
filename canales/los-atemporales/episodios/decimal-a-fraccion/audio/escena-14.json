@@ -1,0 +1,330 @@
+{
+  "num": "14",
+  "titulo": "Reto",
+  "texto": "Tu reto. Convierte en fracción simplificada: cero coma seis, cero coma treinta y cinco, y tres coma dos. Pausa el video. ¿Listo? Cero coma seis: seis décimos, que es tres quintos. Cero coma treinta y cinco: treinta y cinco centésimos, que simplificado entre cinco es siete veinteavos. Tres coma dos: treinta y dos décimos, o sea, dieciséis quintos, que es tres y un quinto.",
+  "texto_tts": "Tu reto. Convierte en fracción simplificada: cero coma seis, cero coma treinta y cinco, y tres coma dos. Pausa el video. ¿Listo? Cero coma seis: seis décimos, que es tres quintos. Cero coma treinta y cinco: treinta y cinco centésimos, que simplificado entre cinco es siete veinteavos. Tres coma dos: treinta y dos décimos, o sea, dieciséis quintos, que es tres y un quinto.",
+  "modelo": "eleven_v3",
+  "duracion": 30.8,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.24,
+      "fin": 0.96
+    },
+    {
+      "texto": "Convierte",
+      "inicio": 1.04,
+      "fin": 1.52
+    },
+    {
+      "texto": "en",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "fracción",
+      "inicio": 1.653,
+      "fin": 2.08
+    },
+    {
+      "texto": "simplificada:",
+      "inicio": 2.133,
+      "fin": 3.12
+    },
+    {
+      "texto": "cero",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "coma",
+      "inicio": 3.344,
+      "fin": 3.6
+    },
+    {
+      "texto": "seis,",
+      "inicio": 3.68,
+      "fin": 4.32
+    },
+    {
+      "texto": "cero",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "treinta",
+      "inicio": 4.78,
+      "fin": 5.12
+    },
+    {
+      "texto": "y",
+      "inicio": 5.2,
+      "fin": 5.28
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 5.347,
+      "fin": 5.88
+    },
+    {
+      "texto": "y",
+      "inicio": 5.98,
+      "fin": 6.08
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.112,
+      "fin": 6.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 6.304,
+      "fin": 6.56
+    },
+    {
+      "texto": "dos.",
+      "inicio": 6.64,
+      "fin": 7.28
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 7.48,
+      "fin": 8.0
+    },
+    {
+      "texto": "el",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "video.",
+      "inicio": 8.147,
+      "fin": 8.56
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 9.24,
+      "fin": 10.32
+    },
+    {
+      "texto": "Cero",
+      "inicio": 10.48,
+      "fin": 10.8
+    },
+    {
+      "texto": "coma",
+      "inicio": 10.864,
+      "fin": 11.12
+    },
+    {
+      "texto": "seis:",
+      "inicio": 11.168,
+      "fin": 11.84
+    },
+    {
+      "texto": "seis",
+      "inicio": 11.888,
+      "fin": 12.08
+    },
+    {
+      "texto": "décimos,",
+      "inicio": 12.16,
+      "fin": 12.88
+    },
+    {
+      "texto": "que",
+      "inicio": 12.92,
+      "fin": 13.04
+    },
+    {
+      "texto": "es",
+      "inicio": 13.12,
+      "fin": 13.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 13.376,
+      "fin": 13.76
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 13.84,
+      "fin": 14.8
+    },
+    {
+      "texto": "Cero",
+      "inicio": 15.08,
+      "fin": 15.52
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.568,
+      "fin": 15.76
+    },
+    {
+      "texto": "treinta",
+      "inicio": 15.82,
+      "fin": 16.16
+    },
+    {
+      "texto": "y",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 16.373,
+      "fin": 16.88
+    },
+    {
+      "texto": "treinta",
+      "inicio": 16.92,
+      "fin": 17.2
+    },
+    {
+      "texto": "y",
+      "inicio": 17.28,
+      "fin": 17.36
+    },
+    {
+      "texto": "cinco",
+      "inicio": 17.413,
+      "fin": 17.68
+    },
+    {
+      "texto": "centésimos,",
+      "inicio": 17.776,
+      "fin": 18.72
+    },
+    {
+      "texto": "que",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "simplificado",
+      "inicio": 18.933,
+      "fin": 19.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 19.733,
+      "fin": 20.0
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.067,
+      "fin": 20.4
+    },
+    {
+      "texto": "es",
+      "inicio": 20.533,
+      "fin": 20.8
+    },
+    {
+      "texto": "siete",
+      "inicio": 21.16,
+      "fin": 21.84
+    },
+    {
+      "texto": "veinteavos.",
+      "inicio": 21.973,
+      "fin": 23.12
+    },
+    {
+      "texto": "Tres",
+      "inicio": 23.56,
+      "fin": 24.08
+    },
+    {
+      "texto": "coma",
+      "inicio": 24.144,
+      "fin": 24.4
+    },
+    {
+      "texto": "dos:",
+      "inicio": 24.46,
+      "fin": 24.96
+    },
+    {
+      "texto": "treinta",
+      "inicio": 25.0,
+      "fin": 25.28
+    },
+    {
+      "texto": "y",
+      "inicio": 25.36,
+      "fin": 25.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "décimos,",
+      "inicio": 25.7,
+      "fin": 26.4
+    },
+    {
+      "texto": "o",
+      "inicio": 26.44,
+      "fin": 26.48
+    },
+    {
+      "texto": "sea,",
+      "inicio": 26.56,
+      "fin": 26.96
+    },
+    {
+      "texto": "dieciséis",
+      "inicio": 27.04,
+      "fin": 27.68
+    },
+    {
+      "texto": "quintos,",
+      "inicio": 27.76,
+      "fin": 28.48
+    },
+    {
+      "texto": "que",
+      "inicio": 28.52,
+      "fin": 28.64
+    },
+    {
+      "texto": "es",
+      "inicio": 28.72,
+      "fin": 28.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 28.992,
+      "fin": 29.44
+    },
+    {
+      "texto": "y",
+      "inicio": 29.64,
+      "fin": 29.84
+    },
+    {
+      "texto": "un",
+      "inicio": 29.92,
+      "fin": 30.08
+    },
+    {
+      "texto": "quinto.",
+      "inicio": 30.133,
+      "fin": 30.8
+    }
+  ]
+}

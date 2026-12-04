@@ -1,0 +1,545 @@
+{
+  "num": "05",
+  "titulo": "El truco del complemento",
+  "texto": "Para calcularlo, usamos un truco muy útil en probabilidad: el complemento. Calcular directamente la probabilidad de al menos una coincidencia es complicado, porque puede haber una pareja, o dos, o tres. Pero lo contrario es fácil: que todos cumplan en días diferentes. Y como una de las dos cosas tiene que pasar, sus probabilidades suman el cien por ciento. Entonces, la probabilidad de que haya alguna coincidencia es uno menos la probabilidad de que no haya ninguna. Es como preguntar cuál es la probabilidad de sacar al menos un seis en dos lanzamientos de un dado: es más fácil calcular la de no sacar ninguno, y restarla.",
+  "texto_tts": "Para calcularlo, usamos un truco muy útil en probabilidad: el complemento. Calcular directamente la probabilidad de al menos una coincidencia es complicado, porque puede haber una pareja, o dos, o tres. Pero lo contrario es fácil: que todos cumplan en días diferentes. Y como una de las dos cosas tiene que pasar, sus probabilidades suman el cien por ciento. Entonces, la probabilidad de que haya alguna coincidencia es uno menos la probabilidad de que no haya ninguna. Es como preguntar cuál es la probabilidad de sacar al menos un seis en dos lanzamientos de un dado: es más fácil calcular la de no sacar ninguno, y restarla.",
+  "modelo": "eleven_v3",
+  "duracion": 43.04,
+  "palabras": [
+    {
+      "texto": "Para",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "calcularlo,",
+      "inicio": 0.231,
+      "fin": 1.2
+    },
+    {
+      "texto": "usamos",
+      "inicio": 1.253,
+      "fin": 1.6
+    },
+    {
+      "texto": "un",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "truco",
+      "inicio": 1.76,
+      "fin": 2.08
+    },
+    {
+      "texto": "muy",
+      "inicio": 2.12,
+      "fin": 2.24
+    },
+    {
+      "texto": "útil",
+      "inicio": 2.28,
+      "fin": 2.48
+    },
+    {
+      "texto": "en",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "probabilidad:",
+      "inicio": 2.608,
+      "fin": 3.68
+    },
+    {
+      "texto": "el",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "complemento.",
+      "inicio": 3.825,
+      "fin": 4.64
+    },
+    {
+      "texto": "Calcular",
+      "inicio": 4.86,
+      "fin": 5.76
+    },
+    {
+      "texto": "directamente",
+      "inicio": 5.817,
+      "fin": 6.48
+    },
+    {
+      "texto": "la",
+      "inicio": 6.533,
+      "fin": 6.64
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 6.672,
+      "fin": 7.2
+    },
+    {
+      "texto": "de",
+      "inicio": 7.28,
+      "fin": 7.44
+    },
+    {
+      "texto": "al",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 7.573,
+      "fin": 7.84
+    },
+    {
+      "texto": "una",
+      "inicio": 7.92,
+      "fin": 8.16
+    },
+    {
+      "texto": "coincidencia",
+      "inicio": 8.213,
+      "fin": 8.96
+    },
+    {
+      "texto": "es",
+      "inicio": 9.04,
+      "fin": 9.2
+    },
+    {
+      "texto": "complicado,",
+      "inicio": 9.25,
+      "fin": 10.48
+    },
+    {
+      "texto": "porque",
+      "inicio": 10.514,
+      "fin": 10.72
+    },
+    {
+      "texto": "puede",
+      "inicio": 10.76,
+      "fin": 10.96
+    },
+    {
+      "texto": "haber",
+      "inicio": 11.0,
+      "fin": 11.2
+    },
+    {
+      "texto": "una",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "pareja,",
+      "inicio": 11.52,
+      "fin": 12.16
+    },
+    {
+      "texto": "o",
+      "inicio": 12.2,
+      "fin": 12.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 12.36,
+      "fin": 12.88
+    },
+    {
+      "texto": "o",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "texto": "tres.",
+      "inicio": 13.056,
+      "fin": 13.6
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.76,
+      "fin": 14.4
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "contrario",
+      "inicio": 14.528,
+      "fin": 14.96
+    },
+    {
+      "texto": "es",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "fácil:",
+      "inicio": 15.187,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "todos",
+      "inicio": 16.373,
+      "fin": 16.64
+    },
+    {
+      "texto": "cumplan",
+      "inicio": 16.7,
+      "fin": 17.12
+    },
+    {
+      "texto": "en",
+      "inicio": 17.2,
+      "fin": 17.36
+    },
+    {
+      "texto": "días",
+      "inicio": 17.408,
+      "fin": 17.6
+    },
+    {
+      "texto": "diferentes.",
+      "inicio": 17.665,
+      "fin": 18.48
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.8,
+      "fin": 19.12
+    },
+    {
+      "texto": "como",
+      "inicio": 19.168,
+      "fin": 19.36
+    },
+    {
+      "texto": "una",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "de",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "las",
+      "inicio": 19.64,
+      "fin": 19.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "cosas",
+      "inicio": 19.987,
+      "fin": 20.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "que",
+      "inicio": 20.66,
+      "fin": 20.72
+    },
+    {
+      "texto": "pasar,",
+      "inicio": 20.787,
+      "fin": 21.68
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.72,
+      "fin": 21.84
+    },
+    {
+      "texto": "probabilidades",
+      "inicio": 21.876,
+      "fin": 22.56
+    },
+    {
+      "texto": "suman",
+      "inicio": 22.62,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.987,
+      "fin": 23.2
+    },
+    {
+      "texto": "cien",
+      "inicio": 23.28,
+      "fin": 23.44
+    },
+    {
+      "texto": "por",
+      "inicio": 23.5,
+      "fin": 23.68
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 23.72,
+      "fin": 24.24
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 24.52,
+      "fin": 25.84
+    },
+    {
+      "texto": "la",
+      "inicio": 26.027,
+      "fin": 26.4
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 26.448,
+      "fin": 27.04
+    },
+    {
+      "texto": "de",
+      "inicio": 27.12,
+      "fin": 27.28
+    },
+    {
+      "texto": "que",
+      "inicio": 27.32,
+      "fin": 27.44
+    },
+    {
+      "texto": "haya",
+      "inicio": 27.472,
+      "fin": 27.6
+    },
+    {
+      "texto": "alguna",
+      "inicio": 27.657,
+      "fin": 28.0
+    },
+    {
+      "texto": "coincidencia",
+      "inicio": 28.053,
+      "fin": 29.04
+    },
+    {
+      "texto": "es",
+      "inicio": 29.2,
+      "fin": 29.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 29.6,
+      "fin": 29.84
+    },
+    {
+      "texto": "menos",
+      "inicio": 29.907,
+      "fin": 30.24
+    },
+    {
+      "texto": "la",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 30.432,
+      "fin": 30.88
+    },
+    {
+      "texto": "de",
+      "inicio": 30.907,
+      "fin": 30.96
+    },
+    {
+      "texto": "que",
+      "inicio": 31.0,
+      "fin": 31.12
+    },
+    {
+      "texto": "no",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "haya",
+      "inicio": 31.232,
+      "fin": 31.36
+    },
+    {
+      "texto": "ninguna.",
+      "inicio": 31.43,
+      "fin": 32.0
+    },
+    {
+      "texto": "Es",
+      "inicio": 32.32,
+      "fin": 32.96
+    },
+    {
+      "texto": "como",
+      "inicio": 32.992,
+      "fin": 33.12
+    },
+    {
+      "texto": "preguntar",
+      "inicio": 33.168,
+      "fin": 33.68
+    },
+    {
+      "texto": "cuál",
+      "inicio": 33.787,
+      "fin": 34.08
+    },
+    {
+      "texto": "es",
+      "inicio": 34.107,
+      "fin": 34.16
+    },
+    {
+      "texto": "la",
+      "inicio": 34.213,
+      "fin": 34.32
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 34.352,
+      "fin": 34.88
+    },
+    {
+      "texto": "de",
+      "inicio": 34.987,
+      "fin": 35.2
+    },
+    {
+      "texto": "sacar",
+      "inicio": 35.24,
+      "fin": 35.52
+    },
+    {
+      "texto": "al",
+      "inicio": 35.547,
+      "fin": 35.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 35.653,
+      "fin": 35.92
+    },
+    {
+      "texto": "un",
+      "inicio": 36.0,
+      "fin": 36.16
+    },
+    {
+      "texto": "seis",
+      "inicio": 36.272,
+      "fin": 36.72
+    },
+    {
+      "texto": "en",
+      "inicio": 36.8,
+      "fin": 36.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 37.02,
+      "fin": 37.2
+    },
+    {
+      "texto": "lanzamientos",
+      "inicio": 37.248,
+      "fin": 37.92
+    },
+    {
+      "texto": "de",
+      "inicio": 37.947,
+      "fin": 38.0
+    },
+    {
+      "texto": "un",
+      "inicio": 38.027,
+      "fin": 38.08
+    },
+    {
+      "texto": "dado:",
+      "inicio": 38.144,
+      "fin": 38.48
+    },
+    {
+      "texto": "es",
+      "inicio": 38.827,
+      "fin": 39.52
+    },
+    {
+      "texto": "más",
+      "inicio": 39.54,
+      "fin": 39.6
+    },
+    {
+      "texto": "fácil",
+      "inicio": 39.653,
+      "fin": 39.92
+    },
+    {
+      "texto": "calcular",
+      "inicio": 39.982,
+      "fin": 40.48
+    },
+    {
+      "texto": "la",
+      "inicio": 40.56,
+      "fin": 40.72
+    },
+    {
+      "texto": "de",
+      "inicio": 40.773,
+      "fin": 40.88
+    },
+    {
+      "texto": "no",
+      "inicio": 40.907,
+      "fin": 40.96
+    },
+    {
+      "texto": "sacar",
+      "inicio": 41.0,
+      "fin": 41.28
+    },
+    {
+      "texto": "ninguno,",
+      "inicio": 41.328,
+      "fin": 42.24
+    },
+    {
+      "texto": "y",
+      "inicio": 42.28,
+      "fin": 42.32
+    },
+    {
+      "texto": "restarla.",
+      "inicio": 42.384,
+      "fin": 43.04
+    }
+  ]
+}

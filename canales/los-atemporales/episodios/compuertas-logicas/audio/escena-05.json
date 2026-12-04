@@ -1,0 +1,580 @@
+{
+  "num": "05",
+  "titulo": "La compuerta AND: las dos condiciones",
+  "texto": "Segunda compuerta: AND, que quiere decir y. La salida solo es uno si las dos entradas son uno. Si cualquiera de las dos es cero, la salida es cero. Imagina dos interruptores puestos en fila, uno detrás del otro, con una bombilla al final. La corriente solo llega a la bombilla si los dos están cerrados. Eso es una AND. Su tabla de verdad, que es la lista de todas las posibilidades, tiene cuatro filas: cero y cero da cero, cero y uno da cero, uno y cero da cero, y solo uno y uno da uno. El microondas del principio usa esta lógica: funciona si la puerta está cerrada y presionaste el botón.",
+  "texto_tts": "Segunda compuerta: AND, que quiere decir y. La salida solo es uno si las dos entradas son uno. Si cualquiera de las dos es cero, la salida es cero. Imagina dos interruptores puestos en fila, uno detrás del otro, con una bombilla al final. La corriente solo llega a la bombilla si los dos están cerrados. Eso es una AND. Su tabla de verdad, que es la lista de todas las posibilidades, tiene cuatro filas: cero y cero da cero, cero y uno da cero, uno y cero da cero, y solo uno y uno da uno. El microondas del principio usa esta lógica: funciona si la puerta está cerrada y presionaste el botón.",
+  "modelo": "eleven_v3",
+  "duracion": 49.84,
+  "palabras": [
+    {
+      "texto": "Segunda",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "compuerta:",
+      "inicio": 0.448,
+      "fin": 1.12
+    },
+    {
+      "texto": "AND,",
+      "inicio": 1.4,
+      "fin": 2.32
+    },
+    {
+      "texto": "que",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "quiere",
+      "inicio": 2.514,
+      "fin": 2.72
+    },
+    {
+      "texto": "decir",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "y.",
+      "inicio": 3.24,
+      "fin": 3.52
+    },
+    {
+      "texto": "La",
+      "inicio": 3.84,
+      "fin": 4.48
+    },
+    {
+      "texto": "salida",
+      "inicio": 4.549,
+      "fin": 4.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "es",
+      "inicio": 5.413,
+      "fin": 5.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 5.62,
+      "fin": 5.92
+    },
+    {
+      "texto": "si",
+      "inicio": 6.027,
+      "fin": 6.24
+    },
+    {
+      "texto": "las",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.46,
+      "fin": 6.64
+    },
+    {
+      "texto": "entradas",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "texto": "son",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "uno.",
+      "inicio": 7.56,
+      "fin": 8.0
+    },
+    {
+      "texto": "Si",
+      "inicio": 8.24,
+      "fin": 8.72
+    },
+    {
+      "texto": "cualquiera",
+      "inicio": 8.768,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "las",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.52,
+      "fin": 9.76
+    },
+    {
+      "texto": "es",
+      "inicio": 9.84,
+      "fin": 10.0
+    },
+    {
+      "texto": "cero,",
+      "inicio": 10.08,
+      "fin": 10.64
+    },
+    {
+      "texto": "la",
+      "inicio": 10.667,
+      "fin": 10.72
+    },
+    {
+      "texto": "salida",
+      "inicio": 10.777,
+      "fin": 11.12
+    },
+    {
+      "texto": "es",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "cero.",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 11.872,
+      "fin": 13.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.3,
+      "fin": 13.6
+    },
+    {
+      "texto": "interruptores",
+      "inicio": 13.656,
+      "fin": 14.4
+    },
+    {
+      "texto": "puestos",
+      "inicio": 14.48,
+      "fin": 14.96
+    },
+    {
+      "texto": "en",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "fila,",
+      "inicio": 15.2,
+      "fin": 15.76
+    },
+    {
+      "texto": "uno",
+      "inicio": 15.84,
+      "fin": 16.08
+    },
+    {
+      "texto": "detrás",
+      "inicio": 16.16,
+      "fin": 16.56
+    },
+    {
+      "texto": "del",
+      "inicio": 16.6,
+      "fin": 16.72
+    },
+    {
+      "texto": "otro,",
+      "inicio": 16.768,
+      "fin": 17.44
+    },
+    {
+      "texto": "con",
+      "inicio": 17.48,
+      "fin": 17.6
+    },
+    {
+      "texto": "una",
+      "inicio": 17.64,
+      "fin": 17.76
+    },
+    {
+      "texto": "bombilla",
+      "inicio": 17.824,
+      "fin": 18.16
+    },
+    {
+      "texto": "al",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "final.",
+      "inicio": 18.387,
+      "fin": 18.72
+    },
+    {
+      "texto": "La",
+      "inicio": 19.067,
+      "fin": 19.76
+    },
+    {
+      "texto": "corriente",
+      "inicio": 19.8,
+      "fin": 20.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.336,
+      "fin": 20.72
+    },
+    {
+      "texto": "llega",
+      "inicio": 20.768,
+      "fin": 21.0
+    },
+    {
+      "texto": "a",
+      "inicio": 21.02,
+      "fin": 21.04
+    },
+    {
+      "texto": "la",
+      "inicio": 21.067,
+      "fin": 21.12
+    },
+    {
+      "texto": "bombilla",
+      "inicio": 21.168,
+      "fin": 21.68
+    },
+    {
+      "texto": "si",
+      "inicio": 21.787,
+      "fin": 22.0
+    },
+    {
+      "texto": "los",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 22.24,
+      "fin": 22.48
+    },
+    {
+      "texto": "están",
+      "inicio": 22.547,
+      "fin": 22.88
+    },
+    {
+      "texto": "cerrados.",
+      "inicio": 22.928,
+      "fin": 23.68
+    },
+    {
+      "texto": "Eso",
+      "inicio": 23.96,
+      "fin": 24.48
+    },
+    {
+      "texto": "es",
+      "inicio": 24.56,
+      "fin": 24.72
+    },
+    {
+      "texto": "una",
+      "inicio": 24.78,
+      "fin": 24.96
+    },
+    {
+      "texto": "AND.",
+      "inicio": 25.12,
+      "fin": 25.76
+    },
+    {
+      "texto": "Su",
+      "inicio": 26.16,
+      "fin": 26.96
+    },
+    {
+      "texto": "tabla",
+      "inicio": 27.027,
+      "fin": 27.36
+    },
+    {
+      "texto": "de",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "verdad,",
+      "inicio": 27.509,
+      "fin": 28.16
+    },
+    {
+      "texto": "que",
+      "inicio": 28.18,
+      "fin": 28.24
+    },
+    {
+      "texto": "es",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "la",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "lista",
+      "inicio": 28.627,
+      "fin": 28.96
+    },
+    {
+      "texto": "de",
+      "inicio": 29.013,
+      "fin": 29.12
+    },
+    {
+      "texto": "todas",
+      "inicio": 29.187,
+      "fin": 29.52
+    },
+    {
+      "texto": "las",
+      "inicio": 29.56,
+      "fin": 29.68
+    },
+    {
+      "texto": "posibilidades,",
+      "inicio": 29.74,
+      "fin": 31.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 31.08,
+      "fin": 31.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 31.326,
+      "fin": 31.6
+    },
+    {
+      "texto": "filas:",
+      "inicio": 31.68,
+      "fin": 32.96
+    },
+    {
+      "texto": "cero",
+      "inicio": 33.0,
+      "fin": 33.2
+    },
+    {
+      "texto": "y",
+      "inicio": 33.28,
+      "fin": 33.36
+    },
+    {
+      "texto": "cero",
+      "inicio": 33.4,
+      "fin": 33.6
+    },
+    {
+      "texto": "da",
+      "inicio": 33.733,
+      "fin": 34.0
+    },
+    {
+      "texto": "cero,",
+      "inicio": 34.08,
+      "fin": 34.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 34.96,
+      "fin": 35.52
+    },
+    {
+      "texto": "y",
+      "inicio": 35.64,
+      "fin": 35.76
+    },
+    {
+      "texto": "uno",
+      "inicio": 35.86,
+      "fin": 36.16
+    },
+    {
+      "texto": "da",
+      "inicio": 36.293,
+      "fin": 36.56
+    },
+    {
+      "texto": "cero,",
+      "inicio": 36.6,
+      "fin": 37.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 37.88,
+      "fin": 38.0
+    },
+    {
+      "texto": "y",
+      "inicio": 38.12,
+      "fin": 38.24
+    },
+    {
+      "texto": "cero",
+      "inicio": 38.28,
+      "fin": 38.48
+    },
+    {
+      "texto": "da",
+      "inicio": 38.693,
+      "fin": 39.12
+    },
+    {
+      "texto": "cero,",
+      "inicio": 39.2,
+      "fin": 39.8
+    },
+    {
+      "texto": "y",
+      "inicio": 39.98,
+      "fin": 40.16
+    },
+    {
+      "texto": "solo",
+      "inicio": 40.24,
+      "fin": 40.56
+    },
+    {
+      "texto": "uno",
+      "inicio": 40.66,
+      "fin": 40.96
+    },
+    {
+      "texto": "y",
+      "inicio": 41.04,
+      "fin": 41.12
+    },
+    {
+      "texto": "uno",
+      "inicio": 41.18,
+      "fin": 41.36
+    },
+    {
+      "texto": "da",
+      "inicio": 41.52,
+      "fin": 41.84
+    },
+    {
+      "texto": "uno.",
+      "inicio": 41.92,
+      "fin": 42.24
+    },
+    {
+      "texto": "El",
+      "inicio": 42.64,
+      "fin": 43.44
+    },
+    {
+      "texto": "microondas",
+      "inicio": 43.493,
+      "fin": 44.0
+    },
+    {
+      "texto": "del",
+      "inicio": 44.04,
+      "fin": 44.16
+    },
+    {
+      "texto": "principio",
+      "inicio": 44.216,
+      "fin": 44.72
+    },
+    {
+      "texto": "usa",
+      "inicio": 44.82,
+      "fin": 45.12
+    },
+    {
+      "texto": "esta",
+      "inicio": 45.168,
+      "fin": 45.36
+    },
+    {
+      "texto": "lógica:",
+      "inicio": 45.4,
+      "fin": 45.92
+    },
+    {
+      "texto": "funciona",
+      "inicio": 46.044,
+      "fin": 47.04
+    },
+    {
+      "texto": "si",
+      "inicio": 47.147,
+      "fin": 47.36
+    },
+    {
+      "texto": "la",
+      "inicio": 47.387,
+      "fin": 47.44
+    },
+    {
+      "texto": "puerta",
+      "inicio": 47.493,
+      "fin": 47.76
+    },
+    {
+      "texto": "está",
+      "inicio": 47.792,
+      "fin": 47.92
+    },
+    {
+      "texto": "cerrada",
+      "inicio": 47.968,
+      "fin": 48.48
+    },
+    {
+      "texto": "y",
+      "inicio": 48.6,
+      "fin": 48.72
+    },
+    {
+      "texto": "presionaste",
+      "inicio": 48.768,
+      "fin": 49.28
+    },
+    {
+      "texto": "el",
+      "inicio": 49.307,
+      "fin": 49.36
+    },
+    {
+      "texto": "botón.",
+      "inicio": 49.4,
+      "fin": 49.84
+    }
+  ]
+}

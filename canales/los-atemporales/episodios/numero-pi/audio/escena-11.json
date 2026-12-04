@@ -1,0 +1,608 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: Arquímedes y los polígonos",
+  "texto": "¡Portal del tiempo, activado! Destino: Siracusa, hace unos dos mil doscientos cincuenta años. Aquí está Arquímedes, uno de los más grandes matemáticos de la historia. No tenía calculadora, pero tuvo una idea brillante. Dibujó un polígono dentro del círculo y otro por fuera. El borde del círculo queda atrapado entre los dos. Luego duplicó los lados, una y otra vez, hasta llegar a noventa y seis. Así demostró que pi está entre tres coma uno cuatro cero ocho y tres coma uno cuatro dos nueve. ¡Con solo geometría! Casi dos mil años después, en mil setecientos sesenta y uno, Johann Lambert demostró que pi es irracional. Y el símbolo pi empezó a usarse en mil setecientos seis.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Siracusa, hace unos dos mil doscientos cincuenta años.{/tempo} Aquí está Arquímedes, uno de los más grandes matemáticos de la historia. No tenía calculadora, pero tuvo una idea brillante. Dibujó un polígono dentro del círculo y otro por fuera. El borde del círculo queda atrapado entre los dos. Luego duplicó los lados, una y otra vez, hasta llegar a noventa y seis. Así demostró que pi está entre tres coma uno cuatro cero ocho y tres coma uno cuatro dos nueve. ¡Con solo geometría! Casi dos mil años después, en mil setecientos sesenta y uno, Johann Lambert demostró que pi es irracional. Y el símbolo pi empezó a usarse en mil setecientos seis.",
+  "modelo": "eleven_v3",
+  "duracion": 53.467,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.46,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.709,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.347,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.304,
+      "fin": 3.521,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Siracusa,",
+      "inicio": 3.72,
+      "fin": 4.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hace",
+      "inicio": 4.944,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "unos",
+      "inicio": 5.584,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.9,
+      "fin": 6.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.14,
+      "fin": 6.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 6.4,
+      "fin": 6.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 6.96,
+      "fin": 7.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años.",
+      "inicio": 7.456,
+      "fin": 8.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 8.267,
+      "fin": 8.627
+    },
+    {
+      "texto": "está",
+      "inicio": 8.651,
+      "fin": 8.747
+    },
+    {
+      "texto": "Arquímedes,",
+      "inicio": 8.8,
+      "fin": 9.467
+    },
+    {
+      "texto": "uno",
+      "inicio": 9.527,
+      "fin": 9.707
+    },
+    {
+      "texto": "de",
+      "inicio": 9.734,
+      "fin": 9.787
+    },
+    {
+      "texto": "los",
+      "inicio": 9.827,
+      "fin": 9.947
+    },
+    {
+      "texto": "más",
+      "inicio": 9.987,
+      "fin": 10.107
+    },
+    {
+      "texto": "grandes",
+      "inicio": 10.157,
+      "fin": 10.507
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 10.547,
+      "fin": 11.227
+    },
+    {
+      "texto": "de",
+      "inicio": 11.254,
+      "fin": 11.307
+    },
+    {
+      "texto": "la",
+      "inicio": 11.334,
+      "fin": 11.387
+    },
+    {
+      "texto": "historia.",
+      "inicio": 11.449,
+      "fin": 12.107
+    },
+    {
+      "texto": "No",
+      "inicio": 12.347,
+      "fin": 12.827
+    },
+    {
+      "texto": "tenía",
+      "inicio": 12.88,
+      "fin": 13.147
+    },
+    {
+      "texto": "calculadora,",
+      "inicio": 13.204,
+      "fin": 14.107
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.155,
+      "fin": 14.347
+    },
+    {
+      "texto": "tuvo",
+      "inicio": 14.4,
+      "fin": 14.587
+    },
+    {
+      "texto": "una",
+      "inicio": 14.607,
+      "fin": 14.667
+    },
+    {
+      "texto": "idea",
+      "inicio": 14.731,
+      "fin": 14.987
+    },
+    {
+      "texto": "brillante.",
+      "inicio": 15.027,
+      "fin": 15.787
+    },
+    {
+      "texto": "Dibujó",
+      "inicio": 16.107,
+      "fin": 16.747
+    },
+    {
+      "texto": "un",
+      "inicio": 16.774,
+      "fin": 16.827
+    },
+    {
+      "texto": "polígono",
+      "inicio": 16.887,
+      "fin": 17.467
+    },
+    {
+      "texto": "dentro",
+      "inicio": 17.536,
+      "fin": 17.947
+    },
+    {
+      "texto": "del",
+      "inicio": 17.987,
+      "fin": 18.107
+    },
+    {
+      "texto": "círculo",
+      "inicio": 18.16,
+      "fin": 18.667
+    },
+    {
+      "texto": "y",
+      "inicio": 18.827,
+      "fin": 18.987
+    },
+    {
+      "texto": "otro",
+      "inicio": 19.051,
+      "fin": 19.307
+    },
+    {
+      "texto": "por",
+      "inicio": 19.347,
+      "fin": 19.467
+    },
+    {
+      "texto": "fuera.",
+      "inicio": 19.534,
+      "fin": 19.947
+    },
+    {
+      "texto": "El",
+      "inicio": 20.267,
+      "fin": 20.907
+    },
+    {
+      "texto": "borde",
+      "inicio": 20.967,
+      "fin": 21.227
+    },
+    {
+      "texto": "del",
+      "inicio": 21.267,
+      "fin": 21.387
+    },
+    {
+      "texto": "círculo",
+      "inicio": 21.44,
+      "fin": 21.947
+    },
+    {
+      "texto": "queda",
+      "inicio": 21.987,
+      "fin": 22.187
+    },
+    {
+      "texto": "atrapado",
+      "inicio": 22.227,
+      "fin": 22.667
+    },
+    {
+      "texto": "entre",
+      "inicio": 22.707,
+      "fin": 22.907
+    },
+    {
+      "texto": "los",
+      "inicio": 22.947,
+      "fin": 23.067
+    },
+    {
+      "texto": "dos.",
+      "inicio": 23.167,
+      "fin": 23.627
+    },
+    {
+      "texto": "Luego",
+      "inicio": 23.907,
+      "fin": 24.587
+    },
+    {
+      "texto": "duplicó",
+      "inicio": 24.678,
+      "fin": 25.307
+    },
+    {
+      "texto": "los",
+      "inicio": 25.347,
+      "fin": 25.467
+    },
+    {
+      "texto": "lados,",
+      "inicio": 25.547,
+      "fin": 26.027
+    },
+    {
+      "texto": "una",
+      "inicio": 26.127,
+      "fin": 26.427
+    },
+    {
+      "texto": "y",
+      "inicio": 26.507,
+      "fin": 26.587
+    },
+    {
+      "texto": "otra",
+      "inicio": 26.635,
+      "fin": 26.827
+    },
+    {
+      "texto": "vez,",
+      "inicio": 26.907,
+      "fin": 27.387
+    },
+    {
+      "texto": "hasta",
+      "inicio": 27.427,
+      "fin": 27.627
+    },
+    {
+      "texto": "llegar",
+      "inicio": 27.673,
+      "fin": 27.947
+    },
+    {
+      "texto": "a",
+      "inicio": 27.987,
+      "fin": 28.027
+    },
+    {
+      "texto": "noventa",
+      "inicio": 28.08,
+      "fin": 28.427
+    },
+    {
+      "texto": "y",
+      "inicio": 28.467,
+      "fin": 28.507
+    },
+    {
+      "texto": "seis.",
+      "inicio": 28.587,
+      "fin": 29.147
+    },
+    {
+      "texto": "Así",
+      "inicio": 29.44,
+      "fin": 30.107
+    },
+    {
+      "texto": "demostró",
+      "inicio": 30.155,
+      "fin": 30.667
+    },
+    {
+      "texto": "que",
+      "inicio": 30.767,
+      "fin": 31.067
+    },
+    {
+      "texto": "pi",
+      "inicio": 31.174,
+      "fin": 31.387
+    },
+    {
+      "texto": "está",
+      "inicio": 31.499,
+      "fin": 31.947
+    },
+    {
+      "texto": "entre",
+      "inicio": 32.014,
+      "fin": 32.347
+    },
+    {
+      "texto": "tres",
+      "inicio": 32.411,
+      "fin": 32.667
+    },
+    {
+      "texto": "coma",
+      "inicio": 32.731,
+      "fin": 32.987
+    },
+    {
+      "texto": "uno",
+      "inicio": 33.067,
+      "fin": 33.307
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.398,
+      "fin": 33.947
+    },
+    {
+      "texto": "cero",
+      "inicio": 34.027,
+      "fin": 34.347
+    },
+    {
+      "texto": "ocho",
+      "inicio": 34.427,
+      "fin": 34.587
+    },
+    {
+      "texto": "y",
+      "inicio": 35.027,
+      "fin": 35.467
+    },
+    {
+      "texto": "tres",
+      "inicio": 35.499,
+      "fin": 35.627
+    },
+    {
+      "texto": "coma",
+      "inicio": 35.707,
+      "fin": 36.027
+    },
+    {
+      "texto": "uno",
+      "inicio": 36.147,
+      "fin": 36.507
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 36.564,
+      "fin": 36.907
+    },
+    {
+      "texto": "dos",
+      "inicio": 36.987,
+      "fin": 37.227
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 37.267,
+      "fin": 37.907
+    },
+    {
+      "texto": "¡Con",
+      "inicio": 38.087,
+      "fin": 38.427
+    },
+    {
+      "texto": "solo",
+      "inicio": 38.507,
+      "fin": 38.827
+    },
+    {
+      "texto": "geometría!",
+      "inicio": 38.884,
+      "fin": 39.627
+    },
+    {
+      "texto": "Casi",
+      "inicio": 40.107,
+      "fin": 40.827
+    },
+    {
+      "texto": "dos",
+      "inicio": 40.867,
+      "fin": 40.987
+    },
+    {
+      "texto": "mil",
+      "inicio": 41.047,
+      "fin": 41.227
+    },
+    {
+      "texto": "años",
+      "inicio": 41.291,
+      "fin": 41.547
+    },
+    {
+      "texto": "después,",
+      "inicio": 41.617,
+      "fin": 42.267
+    },
+    {
+      "texto": "en",
+      "inicio": 42.32,
+      "fin": 42.427
+    },
+    {
+      "texto": "mil",
+      "inicio": 42.467,
+      "fin": 42.587
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 42.667,
+      "fin": 43.387
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 43.427,
+      "fin": 43.787
+    },
+    {
+      "texto": "y",
+      "inicio": 43.867,
+      "fin": 43.947
+    },
+    {
+      "texto": "uno,",
+      "inicio": 43.987,
+      "fin": 44.667
+    },
+    {
+      "texto": "Johann",
+      "inicio": 44.758,
+      "fin": 45.307
+    },
+    {
+      "texto": "Lambert",
+      "inicio": 45.367,
+      "fin": 45.787
+    },
+    {
+      "texto": "demostró",
+      "inicio": 45.899,
+      "fin": 46.627
+    },
+    {
+      "texto": "que",
+      "inicio": 46.657,
+      "fin": 46.747
+    },
+    {
+      "texto": "pi",
+      "inicio": 46.854,
+      "fin": 47.067
+    },
+    {
+      "texto": "es",
+      "inicio": 47.174,
+      "fin": 47.387
+    },
+    {
+      "texto": "irracional.",
+      "inicio": 47.44,
+      "fin": 48.187
+    },
+    {
+      "texto": "Y",
+      "inicio": 48.547,
+      "fin": 48.907
+    },
+    {
+      "texto": "el",
+      "inicio": 48.96,
+      "fin": 49.067
+    },
+    {
+      "texto": "símbolo",
+      "inicio": 49.12,
+      "fin": 49.627
+    },
+    {
+      "texto": "pi",
+      "inicio": 49.76,
+      "fin": 50.027
+    },
+    {
+      "texto": "empezó",
+      "inicio": 50.134,
+      "fin": 50.747
+    },
+    {
+      "texto": "a",
+      "inicio": 50.787,
+      "fin": 50.827
+    },
+    {
+      "texto": "usarse",
+      "inicio": 50.854,
+      "fin": 51.387
+    },
+    {
+      "texto": "en",
+      "inicio": 51.494,
+      "fin": 51.707
+    },
+    {
+      "texto": "mil",
+      "inicio": 51.747,
+      "fin": 51.867
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 51.947,
+      "fin": 52.827
+    },
+    {
+      "texto": "seis.",
+      "inicio": 52.875,
+      "fin": 53.467
+    }
+  ]
+}

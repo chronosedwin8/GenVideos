@@ -1,0 +1,1191 @@
+1
+00:00:00,000 --> 00:00:02,320
+Abres la puerta del microondas, presionas
+
+2
+00:00:02,390 --> 00:00:05,280
+iniciar… y no pasa nada.
+
+3
+00:00:05,467 --> 00:00:08,240
+Cierras la puerta, presionas otra vez,
+
+4
+00:00:08,440 --> 00:00:09,760
+y empieza a calentar.
+
+5
+00:00:10,133 --> 00:00:12,240
+El microondas acaba de tomar una
+
+6
+00:00:12,307 --> 00:00:13,680
+decisión:
+
+7
+00:00:13,728 --> 00:00:16,240
+solo funciono si la puerta está cerrada
+
+8
+00:00:16,400 --> 00:00:18,000
+y si presionaste el botón.
+
+9
+00:00:18,293 --> 00:00:19,760
+No tiene cerebro.
+
+10
+00:00:19,973 --> 00:00:22,000
+Tiene compuertas lógicas.
+
+11
+00:00:22,320 --> 00:00:25,200
+Y con esas mismas compuertas, multiplicadas
+
+12
+00:00:25,240 --> 00:00:28,240
+por miles de millones, funciona tu celular.
+
+13
+00:00:28,891 --> 00:00:30,080
+¡Hola, atemporales!
+
+14
+00:00:30,128 --> 00:00:32,320
+Bienvenidos al canal donde lo que aprendes
+
+15
+00:00:32,427 --> 00:00:33,520
+no pasa de moda.
+
+16
+00:00:33,680 --> 00:00:36,320
+Soy el profe Edwin, y este video
+
+17
+00:00:36,427 --> 00:00:39,280
+es para estudiantes de octavo a once.
+
+18
+00:00:39,520 --> 00:00:41,360
+Es el último de nuestra serie de
+
+19
+00:00:41,406 --> 00:00:42,400
+electrónica.
+
+20
+00:00:42,560 --> 00:00:44,640
+Vimos la pila, y luego el
+
+21
+00:00:44,705 --> 00:00:46,960
+transistor, que funciona como un
+
+22
+00:00:47,024 --> 00:00:47,840
+interruptor.
+
+23
+00:00:48,100 --> 00:00:51,040
+Hoy vamos a combinar interruptores
+
+24
+00:00:51,120 --> 00:00:53,760
+para que los circuitos tomen decisiones.
+
+25
+00:00:54,010 --> 00:00:55,770
+Cero uno uno cero.
+
+26
+00:00:55,962 --> 00:00:57,290
+Traducción:
+
+27
+00:00:57,450 --> 00:00:59,450
+por fin hablaremos mi
+
+28
+00:00:59,490 --> 00:01:00,970
+idioma.
+
+29
+00:01:01,237 --> 00:01:02,357
+Exacto, Tempo.
+
+30
+00:01:02,597 --> 00:01:04,437
+Y al final, un reto de lógica
+
+31
+00:01:04,517 --> 00:01:05,797
+con una luz de jardín.
+
+32
+00:01:06,197 --> 00:01:08,117
+Empecemos por la pieza más pequeña de
+
+33
+00:01:08,144 --> 00:01:09,317
+la información:
+
+34
+00:01:09,370 --> 00:01:10,037
+el bit.
+
+35
+00:01:10,357 --> 00:01:13,077
+Un bit solo puede tener dos
+
+36
+00:01:13,147 --> 00:01:14,197
+valores:
+
+37
+00:01:14,277 --> 00:01:15,557
+cero o uno.
+
+38
+00:01:15,733 --> 00:01:18,677
+Para un circuito, cero significa
+
+39
+00:01:18,810 --> 00:01:21,717
+apagado, sin voltaje, o falso.
+
+40
+00:01:22,157 --> 00:01:24,917
+Y uno significa encendido, con
+
+41
+00:01:24,981 --> 00:01:26,917
+voltaje, o verdadero.
+
+42
+00:01:27,141 --> 00:01:29,237
+Parece muy poco, ¿verdad?
+
+43
+00:01:29,413 --> 00:01:32,117
+Pero si juntas ocho bits,
+
+44
+00:01:32,186 --> 00:01:34,917
+tienes un byte, y un byte
+
+45
+00:01:34,997 --> 00:01:37,797
+puede formar doscientas cincuenta y
+
+46
+00:01:37,845 --> 00:01:39,877
+seis combinaciones distintas.
+
+47
+00:01:40,157 --> 00:01:42,597
+Con eso alcanza para
+
+48
+00:01:42,653 --> 00:01:45,477
+representar todas las letras, los números
+
+49
+00:01:45,597 --> 00:01:46,597
+y los signos.
+
+50
+00:01:46,837 --> 00:01:48,917
+Por ejemplo, para el
+
+51
+00:01:48,974 --> 00:01:51,957
+computador, la letra A mayúscula
+
+52
+00:01:52,250 --> 00:01:54,917
+es cero, uno,
+
+53
+00:01:54,997 --> 00:01:57,157
+cero, cero,
+
+54
+00:01:57,237 --> 00:01:59,317
+cero, cero,
+
+55
+00:01:59,357 --> 00:02:00,997
+cero, uno.
+
+56
+00:02:01,253 --> 00:02:04,117
+Todo lo que ves en una pantalla,
+
+57
+00:02:04,197 --> 00:02:06,597
+al final, son unos y
+
+58
+00:02:06,637 --> 00:02:07,477
+ceros.
+
+59
+00:02:07,877 --> 00:02:09,237
+Ahora las compuertas.
+
+60
+00:02:09,317 --> 00:02:11,877
+Una compuerta lógica es un circuito
+
+61
+00:02:11,944 --> 00:02:14,517
+pequeño, hecho con transistores, que
+
+62
+00:02:14,597 --> 00:02:17,157
+recibe bits y entrega un bit como
+
+63
+00:02:17,221 --> 00:02:17,877
+respuesta.
+
+64
+00:02:18,170 --> 00:02:20,677
+La más sencilla es la compuerta
+
+65
+00:02:20,837 --> 00:02:23,557
+NOT, que en español quiere decir no.
+
+66
+00:02:23,957 --> 00:02:25,317
+Lleva la contraria.
+
+67
+00:02:25,424 --> 00:02:27,237
+Si le entra un uno, sale un
+
+68
+00:02:27,317 --> 00:02:27,717
+cero.
+
+69
+00:02:27,904 --> 00:02:29,877
+Si le entra un cero, sale un
+
+70
+00:02:29,957 --> 00:02:30,277
+uno.
+
+71
+00:02:30,837 --> 00:02:32,277
+¿Dónde se usa?
+
+72
+00:02:32,544 --> 00:02:34,877
+Piensa en el alumbrado público.
+
+73
+00:02:34,970 --> 00:02:36,677
+Tiene un sensor que detecta si es
+
+74
+00:02:36,730 --> 00:02:37,317
+de día.
+
+75
+00:02:37,530 --> 00:02:39,397
+Si es de día, el sensor da
+
+76
+00:02:39,477 --> 00:02:41,957
+uno, y la compuerta NOT lo convierte
+
+77
+00:02:41,984 --> 00:02:42,757
+en cero:
+
+78
+00:02:42,784 --> 00:02:43,877
+la lámpara se apaga.
+
+79
+00:02:44,026 --> 00:02:46,597
+Cuando llega la noche, el sensor da
+
+80
+00:02:46,637 --> 00:02:49,477
+cero, y la lámpara recibe un uno:
+
+81
+00:02:49,504 --> 00:02:50,197
+se enciende.
+
+82
+00:02:50,597 --> 00:02:51,717
+Segunda compuerta:
+
+83
+00:02:51,997 --> 00:02:54,117
+AND, que quiere decir y.
+
+84
+00:02:54,437 --> 00:02:56,997
+La salida solo es uno si las
+
+85
+00:02:57,057 --> 00:02:58,597
+dos entradas son uno.
+
+86
+00:02:58,837 --> 00:03:01,237
+Si cualquiera de las dos es cero,
+
+87
+00:03:01,264 --> 00:03:02,197
+la salida es cero.
+
+88
+00:03:02,469 --> 00:03:04,997
+Imagina dos interruptores
+
+89
+00:03:05,077 --> 00:03:08,037
+puestos en fila, uno detrás del otro,
+
+90
+00:03:08,077 --> 00:03:09,317
+con una bombilla al final.
+
+91
+00:03:09,664 --> 00:03:12,277
+La corriente solo llega a la bombilla
+
+92
+00:03:12,384 --> 00:03:14,277
+si los dos están cerrados.
+
+93
+00:03:14,557 --> 00:03:16,357
+Eso es una AND.
+
+94
+00:03:16,757 --> 00:03:19,157
+Su tabla de verdad, que es la
+
+95
+00:03:19,224 --> 00:03:22,197
+lista de todas las posibilidades, tiene cuatro
+
+96
+00:03:22,277 --> 00:03:23,557
+filas:
+
+97
+00:03:23,597 --> 00:03:26,357
+cero y cero da cero, cero y
+
+98
+00:03:26,457 --> 00:03:29,077
+uno da cero, uno y cero
+
+99
+00:03:29,290 --> 00:03:31,957
+da cero, y solo uno y uno
+
+100
+00:03:32,117 --> 00:03:32,837
+da uno.
+
+101
+00:03:33,237 --> 00:03:35,957
+El microondas del principio usa esta
+
+102
+00:03:35,997 --> 00:03:36,517
+lógica:
+
+103
+00:03:36,641 --> 00:03:39,317
+funciona si la puerta está cerrada y
+
+104
+00:03:39,365 --> 00:03:40,437
+presionaste el botón.
+
+105
+00:03:40,837 --> 00:03:42,037
+Tercera compuerta:
+
+106
+00:03:42,410 --> 00:03:44,837
+OR, que quiere decir o.
+
+107
+00:03:45,130 --> 00:03:47,877
+La salida es uno si al menos
+
+108
+00:03:47,977 --> 00:03:50,037
+una de las entradas es uno.
+
+109
+00:03:50,437 --> 00:03:53,077
+Ahora imagina dos interruptores
+
+110
+00:03:53,157 --> 00:03:55,157
+puestos uno al lado del otro, en
+
+111
+00:03:55,237 --> 00:03:55,877
+paralelo.
+
+112
+00:03:56,197 --> 00:03:59,157
+La corriente tiene dos caminos, y
+
+113
+00:03:59,197 --> 00:04:01,477
+basta con que uno esté cerrado para
+
+114
+00:04:01,517 --> 00:04:02,917
+que la bombilla se encienda.
+
+115
+00:04:03,370 --> 00:04:06,197
+Su tabla de verdad:
+
+116
+00:04:06,277 --> 00:04:09,077
+cero o cero da cero, y
+
+117
+00:04:09,130 --> 00:04:11,877
+todas las demás dan uno, incluido
+
+118
+00:04:12,037 --> 00:04:13,717
+uno o uno.
+
+119
+00:04:14,224 --> 00:04:16,837
+Piensa en un bus con dos botones
+
+120
+00:04:16,864 --> 00:04:19,317
+de parada, uno adelante y otro
+
+121
+00:04:19,377 --> 00:04:19,877
+atrás.
+
+122
+00:04:20,250 --> 00:04:23,157
+El timbre suena si alguien presiona el
+
+123
+00:04:23,184 --> 00:04:26,037
+de adelante, o el de atrás, o
+
+124
+00:04:26,077 --> 00:04:27,797
+los dos al mismo tiempo.
+
+125
+00:04:28,197 --> 00:04:30,437
+Eso es una OR.
+
+126
+00:04:30,837 --> 00:04:32,677
+Aquí viene el error típico.
+
+127
+00:04:32,864 --> 00:04:35,317
+En el lenguaje de todos los días,
+
+128
+00:04:35,363 --> 00:04:36,517
+cuando alguien pregunta:
+
+129
+00:04:36,637 --> 00:04:39,157
+¿quieres té o café?,
+
+130
+00:04:39,214 --> 00:04:41,397
+normalmente esperas que elijas uno solo.
+
+131
+00:04:41,605 --> 00:04:44,037
+Pero en lógica, la compuerta
+
+132
+00:04:44,304 --> 00:04:46,517
+OR también acepta los dos.
+
+133
+00:04:46,864 --> 00:04:49,797
+Al «o» que solo acepta uno se
+
+134
+00:04:49,824 --> 00:04:51,877
+le llama o exclusivo, o
+
+135
+00:04:52,077 --> 00:04:52,837
+XOR.
+
+136
+00:04:53,130 --> 00:04:55,557
+En mis clases de Scratch esto aparece
+
+137
+00:04:55,621 --> 00:04:56,277
+muchísimo.
+
+138
+00:04:56,477 --> 00:04:58,277
+Los estudiantes programan:
+
+139
+00:04:58,437 --> 00:05:00,757
+si toca al enemigo, o no tiene
+
+140
+00:05:00,817 --> 00:05:02,517
+escudo, pierde una vida.
+
+141
+00:05:02,797 --> 00:05:05,157
+¡Y el personaje pierde vidas aunque tenga
+
+142
+00:05:05,184 --> 00:05:06,277
+el escudo puesto!
+
+143
+00:05:06,448 --> 00:05:08,997
+Cuando hacemos la tabla de verdad en
+
+144
+00:05:09,024 --> 00:05:11,077
+la pizarra, se dan cuenta de que
+
+145
+00:05:11,144 --> 00:05:14,037
+necesitaban una y, no una o.
+
+146
+00:05:14,187 --> 00:05:17,157
+Programar es, en gran parte,
+
+147
+00:05:17,214 --> 00:05:18,357
+pensar con lógica.
+
+148
+00:05:18,757 --> 00:05:20,757
+Puedes construir tus propias compuertas en el
+
+149
+00:05:20,810 --> 00:05:23,077
+laboratorio, con ayuda de tu profesor.
+
+150
+00:05:23,297 --> 00:05:25,317
+Necesitas una pila de nueve
+
+151
+00:05:25,397 --> 00:05:28,117
+voltios, una resistencia de cuatrocientos
+
+152
+00:05:28,157 --> 00:05:30,197
+setenta ohmios, que ya calculamos en el
+
+153
+00:05:30,250 --> 00:05:32,917
+video anterior, un LED y dos
+
+154
+00:05:32,981 --> 00:05:34,317
+pulsadores.
+
+155
+00:05:34,421 --> 00:05:36,677
+Primero, pon los dos pulsadores en
+
+156
+00:05:36,757 --> 00:05:39,557
+serie, uno después del otro.
+
+157
+00:05:39,744 --> 00:05:42,677
+Prueba las cuatro combinaciones y anota
+
+158
+00:05:42,704 --> 00:05:44,597
+en una tabla cuándo se enciende el
+
+159
+00:05:44,677 --> 00:05:45,357
+LED.
+
+160
+00:05:45,504 --> 00:05:48,437
+Acabas de construir una AND.
+
+161
+00:05:48,890 --> 00:05:51,877
+Ahora ponlos en paralelo, uno
+
+162
+00:05:51,930 --> 00:05:53,797
+al lado del otro, y repite la
+
+163
+00:05:53,854 --> 00:05:54,357
+prueba.
+
+164
+00:05:54,717 --> 00:05:56,997
+Eso es una OR.
+
+165
+00:05:57,277 --> 00:06:00,197
+Los computadores no usan pulsadores,
+
+166
+00:06:00,245 --> 00:06:03,237
+sino transistores diminutos, pero la lógica es
+
+167
+00:06:03,317 --> 00:06:04,517
+exactamente la misma.
+
+168
+00:06:04,917 --> 00:06:05,957
+Ahora, la magia.
+
+169
+00:06:06,317 --> 00:06:07,957
+¿Cómo suma un computador?
+
+170
+00:06:08,037 --> 00:06:10,357
+En binario solo hay dos dígitos, así
+
+171
+00:06:10,397 --> 00:06:11,797
+que uno más uno no puede dar
+
+172
+00:06:11,897 --> 00:06:12,357
+dos.
+
+173
+00:06:12,517 --> 00:06:14,757
+Da diez, que se lee uno
+
+174
+00:06:14,877 --> 00:06:15,877
+cero:
+
+175
+00:06:15,930 --> 00:06:18,037
+escribo cero y me llevo uno, como
+
+176
+00:06:18,083 --> 00:06:20,118
+cuando sumas nueve más uno en decimal.
+
+177
+00:06:20,637 --> 00:06:21,797
+Mira la tabla.
+
+178
+00:06:21,877 --> 00:06:23,557
+La cifra de la suma vale uno
+
+179
+00:06:23,648 --> 00:06:25,877
+cuando una sola de las entradas vale
+
+180
+00:06:25,957 --> 00:06:26,597
+uno:
+
+181
+00:06:26,657 --> 00:06:27,877
+eso es una XOR.
+
+182
+00:06:28,197 --> 00:06:29,877
+Y el número que me llevo, el
+
+183
+00:06:29,930 --> 00:06:32,517
+acarreo, vale uno solo cuando las dos
+
+184
+00:06:32,581 --> 00:06:34,037
+entradas valen uno:
+
+185
+00:06:34,097 --> 00:06:35,237
+eso es una AND.
+
+186
+00:06:35,477 --> 00:06:37,877
+Con una XOR y una AND
+
+187
+00:06:37,968 --> 00:06:40,917
+construyes un circuito que suma dos bits.
+
+188
+00:06:41,104 --> 00:06:43,637
+Si encadenas muchos, sumas números
+
+189
+00:06:43,744 --> 00:06:44,677
+enormes.
+
+190
+00:06:44,877 --> 00:06:47,397
+Con sumas se hacen restas y
+
+191
+00:06:47,445 --> 00:06:48,677
+multiplicaciones.
+
+192
+00:06:48,957 --> 00:06:51,717
+Y así, de compuerta en compuerta, se
+
+193
+00:06:51,763 --> 00:06:53,157
+construye un procesador.
+
+194
+00:06:53,557 --> 00:06:55,317
+Archivo de septiembre de dos mil
+
+195
+00:06:55,370 --> 00:06:56,757
+veinticinco:
+
+196
+00:06:56,807 --> 00:06:59,557
+alguien construyó un pequeño ChatGPT
+
+197
+00:06:59,637 --> 00:07:01,077
+dentro de un videojuego.
+
+198
+00:07:01,344 --> 00:07:02,224
+Así es.
+
+199
+00:07:02,331 --> 00:07:04,544
+Un creador de videos llamado
+
+200
+00:07:04,664 --> 00:07:07,104
+sammyuri construyó,
+
+201
+00:07:07,207 --> 00:07:09,504
+dentro de Minecraft, un modelo de
+
+202
+00:07:09,544 --> 00:07:12,064
+lenguaje, como una versión diminuta de un
+
+203
+00:07:12,128 --> 00:07:12,784
+chatbot.
+
+204
+00:07:13,131 --> 00:07:15,904
+Lo hizo solo con redstone, que
+
+205
+00:07:15,964 --> 00:07:18,104
+son los circuitos del juego.
+
+206
+00:07:18,234 --> 00:07:21,104
+Con redstone se pueden construir compuertas
+
+207
+00:07:21,264 --> 00:07:24,064
+NOT, AND y OR, y con
+
+208
+00:07:24,144 --> 00:07:25,904
+ellas, todo lo demás.
+
+209
+00:07:26,197 --> 00:07:28,384
+Su construcción usa unos
+
+210
+00:07:28,475 --> 00:07:31,424
+cuatrocientos treinta y nueve millones
+
+211
+00:07:31,477 --> 00:07:32,304
+de bloques.
+
+212
+00:07:32,704 --> 00:07:34,864
+Y es lentísima:
+
+213
+00:07:34,944 --> 00:07:37,824
+aun acelerando el juego miles de veces,
+
+214
+00:07:37,872 --> 00:07:40,144
+tarda unas dos horas en responder una
+
+215
+00:07:40,211 --> 00:07:41,344
+frase sencilla.
+
+216
+00:07:41,536 --> 00:07:43,904
+Pero demuestra algo que acabas de
+
+217
+00:07:43,957 --> 00:07:45,104
+aprender:
+
+218
+00:07:45,157 --> 00:07:48,064
+si tienes suficientes compuertas lógicas,
+
+219
+00:07:48,121 --> 00:07:50,784
+puedes construir cualquier computador.
+
+220
+00:07:51,184 --> 00:07:53,344
+¡Portal del tiempo, activado!
+
+221
+00:07:53,644 --> 00:07:55,744
+Dos paradas:
+
+222
+00:07:55,864 --> 00:07:58,864
+mil ochocientos cincuenta y cuatro, y mil
+
+223
+00:07:58,944 --> 00:08:00,944
+novecientos treinta y siete.
+
+224
+00:08:01,211 --> 00:08:02,491
+Primera parada:
+
+225
+00:08:02,571 --> 00:08:03,211
+Irlanda.
+
+226
+00:08:03,531 --> 00:08:05,931
+El matemático George Boole
+
+227
+00:08:06,043 --> 00:08:08,571
+quería escribir las leyes del pensamiento con
+
+228
+00:08:08,611 --> 00:08:09,531
+matemáticas.
+
+229
+00:08:09,668 --> 00:08:12,011
+Inventó un álgebra donde solo hay dos
+
+230
+00:08:12,071 --> 00:08:14,811
+valores, verdadero y falso, que hoy
+
+231
+00:08:14,864 --> 00:08:17,771
+escribimos como uno y cero, y operaciones
+
+232
+00:08:17,835 --> 00:08:19,691
+como y, o, y no.
+
+233
+00:08:20,038 --> 00:08:22,971
+En su época, parecía pura filosofía.
+
+234
+00:08:23,311 --> 00:08:25,131
+Segunda parada:
+
+235
+00:08:25,211 --> 00:08:26,851
+Estados Unidos.
+
+236
+00:08:27,024 --> 00:08:29,691
+Un estudiante de veintiún años, Claude
+
+237
+00:08:29,751 --> 00:08:31,611
+Shannon, se dio cuenta de que los
+
+238
+00:08:31,667 --> 00:08:33,851
+interruptores eléctricos podían seguir
+
+239
+00:08:33,944 --> 00:08:36,091
+exactamente el álgebra de Boole.
+
+240
+00:08:36,358 --> 00:08:39,051
+Lo escribió en su tesis de maestría,
+
+241
+00:08:39,131 --> 00:08:40,811
+y con esa idea nació el diseño
+
+242
+00:08:40,838 --> 00:08:42,331
+de los circuitos digitales.
+
+243
+00:08:42,598 --> 00:08:44,651
+Un libro de lógica y una
+
+244
+00:08:44,744 --> 00:08:45,771
+tesis:
+
+245
+00:08:45,798 --> 00:08:47,531
+de ahí viene tu computador.
+
+246
+00:08:47,931 --> 00:08:48,571
+Tu reto.
+
+247
+00:08:48,751 --> 00:08:51,451
+Una luz de jardín tiene dos sensores:
+
+248
+00:08:51,511 --> 00:08:53,532
+uno de movimiento y uno que detecta
+
+249
+00:08:53,611 --> 00:08:54,411
+si es de día.
+
+250
+00:08:54,651 --> 00:08:56,611
+Su circuito es:
+
+251
+00:08:56,658 --> 00:08:59,291
+movimiento AND, NOT de día.
+
+252
+00:08:59,478 --> 00:09:01,931
+Es decir, se enciende si hay
+
+253
+00:09:02,004 --> 00:09:03,851
+movimiento y no es de día.
+
+254
+00:09:04,198 --> 00:09:06,811
+Ahora, una persona pasa caminando al
+
+255
+00:09:06,851 --> 00:09:07,851
+mediodía.
+
+256
+00:09:07,951 --> 00:09:09,451
+Hay movimiento:
+
+257
+00:09:09,531 --> 00:09:09,851
+uno.
+
+258
+00:09:10,091 --> 00:09:11,131
+Es de día:
+
+259
+00:09:11,331 --> 00:09:12,011
+uno.
+
+260
+00:09:12,331 --> 00:09:13,851
+¿La luz se enciende?
+
+261
+00:09:14,131 --> 00:09:14,491
+A:
+
+262
+00:09:14,758 --> 00:09:15,691
+sí.
+
+263
+00:09:15,891 --> 00:09:16,571
+B:
+
+264
+00:09:16,678 --> 00:09:17,771
+no.
+
+265
+00:09:17,991 --> 00:09:18,811
+Cinco
+
+266
+00:09:18,891 --> 00:09:21,611
+segundos.
+
+267
+00:09:22,251 --> 00:09:24,811
+¡La respuesta es la B!
+
+268
+00:09:25,019 --> 00:09:27,851
+Primero, NOT de uno da
+
+269
+00:09:27,931 --> 00:09:28,331
+cero.
+
+270
+00:09:28,731 --> 00:09:31,451
+Luego, uno AND cero da
+
+271
+00:09:31,531 --> 00:09:31,931
+cero.
+
+272
+00:09:32,171 --> 00:09:34,411
+La luz se queda apagada, y así
+
+273
+00:09:34,571 --> 00:09:35,531
+ahorra energía.
+
+274
+00:09:36,091 --> 00:09:38,651
+Pregunta extra para los comentarios:
+
+275
+00:09:38,971 --> 00:09:41,051
+¿qué pasa si la persona pasa a
+
+276
+00:09:41,111 --> 00:09:41,931
+medianoche?
+
+277
+00:09:42,371 --> 00:09:45,051
+Escribe la tabla de verdad completa.
+
+278
+00:09:45,451 --> 00:09:46,691
+Repasemos.
+
+279
+00:09:46,801 --> 00:09:47,931
+Uno:
+
+280
+00:09:47,958 --> 00:09:49,451
+un bit es un cero o un
+
+281
+00:09:49,531 --> 00:09:52,091
+uno, apagado o encendido.
+
+282
+00:09:52,391 --> 00:09:54,091
+Dos:
+
+283
+00:09:54,118 --> 00:09:56,731
+la compuerta NOT invierte, la
+
+284
+00:09:56,931 --> 00:09:59,531
+AND necesita que las dos entradas sean
+
+285
+00:09:59,631 --> 00:10:02,251
+uno, y la OR, que al menos
+
+286
+00:10:02,351 --> 00:10:03,451
+una lo sea.
+
+287
+00:10:04,011 --> 00:10:05,051
+Tres:
+
+288
+00:10:05,177 --> 00:10:07,931
+combinando compuertas, un circuito puede
+
+289
+00:10:07,991 --> 00:10:10,731
+sumar, y con sumas se construye un
+
+290
+00:10:10,800 --> 00:10:12,251
+procesador.
+
+291
+00:10:12,491 --> 00:10:15,211
+Así termina nuestra serie de electrónica:
+
+292
+00:10:15,238 --> 00:10:17,611
+de una pila a un computador.
+
+293
+00:10:17,771 --> 00:10:20,331
+En el próximo video, una paradoja de
+
+294
+00:10:20,379 --> 00:10:21,131
+probabilidad:
+
+295
+00:10:21,611 --> 00:10:24,491
+¿cuántas personas hacen falta para
+
+296
+00:10:24,531 --> 00:10:26,731
+que dos cumplan años el mismo día?
+
+297
+00:10:28,067 --> 00:10:28,571
+Recuerda:
+
+298
+00:10:28,758 --> 00:10:31,531
+lo que aprendes hoy, te sirve siempre.

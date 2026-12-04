@@ -1,0 +1,395 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Sofi echó medio vaso de jugo de mora en la jarra. Mateo echó un tercio de vaso de jugo de mango. Y Mateo sumó: un medio más un tercio, dos quintos. Pero Tempo midió la jarra, y dice que es imposible. ¿Por qué? Porque dos quintos es menos que medio vaso, ¡y Sofi ya había echado medio vaso! Hoy vas a aprender a sumar fracciones con denominadores diferentes. Y te voy a enseñar dos caminos para hacerlo.",
+  "texto_tts": "Sofi echó medio vaso de jugo de mora en la jarra. Mateo echó un tercio de vaso de jugo de mango. Y Mateo sumó: un medio más un tercio, dos quintos. Pero Tempo midió la jarra, y dice que es imposible. ¿Por qué? Porque dos quintos es menos que medio vaso, ¡y Sofi ya había echado medio vaso! Hoy vas a aprender a sumar fracciones con denominadores diferentes. Y te voy a enseñar dos caminos para hacerlo.",
+  "modelo": "eleven_v3",
+  "duracion": 30.4,
+  "palabras": [
+    {
+      "texto": "Sofi",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "echó",
+      "inicio": 0.38,
+      "fin": 0.72
+    },
+    {
+      "texto": "medio",
+      "inicio": 0.747,
+      "fin": 0.88
+    },
+    {
+      "texto": "vaso",
+      "inicio": 0.92,
+      "fin": 1.2
+    },
+    {
+      "texto": "de",
+      "inicio": 1.227,
+      "fin": 1.28
+    },
+    {
+      "texto": "jugo",
+      "inicio": 1.34,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "mora",
+      "inicio": 1.74,
+      "fin": 1.96
+    },
+    {
+      "texto": "en",
+      "inicio": 1.973,
+      "fin": 2.0
+    },
+    {
+      "texto": "la",
+      "inicio": 2.053,
+      "fin": 2.16
+    },
+    {
+      "texto": "jarra.",
+      "inicio": 2.22,
+      "fin": 2.64
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 2.88,
+      "fin": 3.92
+    },
+    {
+      "texto": "echó",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "un",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "tercio",
+      "inicio": 4.52,
+      "fin": 4.8
+    },
+    {
+      "texto": "de",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "vaso",
+      "inicio": 5.0,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "jugo",
+      "inicio": 5.42,
+      "fin": 5.68
+    },
+    {
+      "texto": "de",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "mango.",
+      "inicio": 5.827,
+      "fin": 6.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 6.56,
+      "fin": 6.88
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 6.944,
+      "fin": 7.28
+    },
+    {
+      "texto": "sumó:",
+      "inicio": 7.34,
+      "fin": 7.84
+    },
+    {
+      "texto": "un",
+      "inicio": 8.107,
+      "fin": 8.64
+    },
+    {
+      "texto": "medio",
+      "inicio": 8.707,
+      "fin": 9.04
+    },
+    {
+      "texto": "más",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "un",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "tercio,",
+      "inicio": 9.46,
+      "fin": 10.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 10.467,
+      "fin": 11.12
+    },
+    {
+      "texto": "Pero",
+      "inicio": 11.344,
+      "fin": 12.24
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 12.307,
+      "fin": 12.64
+    },
+    {
+      "texto": "midió",
+      "inicio": 12.68,
+      "fin": 12.96
+    },
+    {
+      "texto": "la",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "jarra,",
+      "inicio": 13.1,
+      "fin": 13.52
+    },
+    {
+      "texto": "y",
+      "inicio": 13.8,
+      "fin": 14.08
+    },
+    {
+      "texto": "dice",
+      "inicio": 14.144,
+      "fin": 14.4
+    },
+    {
+      "texto": "que",
+      "inicio": 14.42,
+      "fin": 14.48
+    },
+    {
+      "texto": "es",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "imposible.",
+      "inicio": 14.64,
+      "fin": 15.44
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 15.8,
+      "fin": 16.24
+    },
+    {
+      "texto": "qué?",
+      "inicio": 16.32,
+      "fin": 16.64
+    },
+    {
+      "texto": "Porque",
+      "inicio": 16.88,
+      "fin": 17.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.72,
+      "fin": 17.84
+    },
+    {
+      "texto": "quintos",
+      "inicio": 17.907,
+      "fin": 18.32
+    },
+    {
+      "texto": "es",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.533,
+      "fin": 18.8
+    },
+    {
+      "texto": "que",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "medio",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "vaso,",
+      "inicio": 19.24,
+      "fin": 20.079
+    },
+    {
+      "texto": "¡y",
+      "inicio": 20.08,
+      "fin": 20.16
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 20.24,
+      "fin": 20.56
+    },
+    {
+      "texto": "ya",
+      "inicio": 20.613,
+      "fin": 20.72
+    },
+    {
+      "texto": "había",
+      "inicio": 20.773,
+      "fin": 21.04
+    },
+    {
+      "texto": "echado",
+      "inicio": 21.1,
+      "fin": 21.44
+    },
+    {
+      "texto": "medio",
+      "inicio": 21.493,
+      "fin": 21.76
+    },
+    {
+      "texto": "vaso!",
+      "inicio": 21.8,
+      "fin": 22.24
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 22.62,
+      "fin": 23.76
+    },
+    {
+      "texto": "vas",
+      "inicio": 23.86,
+      "fin": 24.16
+    },
+    {
+      "texto": "a",
+      "inicio": 24.26,
+      "fin": 24.36
+    },
+    {
+      "texto": "aprender",
+      "inicio": 24.382,
+      "fin": 24.56
+    },
+    {
+      "texto": "a",
+      "inicio": 24.6,
+      "fin": 24.64
+    },
+    {
+      "texto": "sumar",
+      "inicio": 24.68,
+      "fin": 24.88
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 24.933,
+      "fin": 25.6
+    },
+    {
+      "texto": "con",
+      "inicio": 25.66,
+      "fin": 25.84
+    },
+    {
+      "texto": "denominadores",
+      "inicio": 25.89,
+      "fin": 26.56
+    },
+    {
+      "texto": "diferentes.",
+      "inicio": 26.625,
+      "fin": 27.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.8,
+      "fin": 28.24
+    },
+    {
+      "texto": "te",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "voy",
+      "inicio": 28.42,
+      "fin": 28.48
+    },
+    {
+      "texto": "a",
+      "inicio": 28.52,
+      "fin": 28.56
+    },
+    {
+      "texto": "enseñar",
+      "inicio": 28.608,
+      "fin": 29.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.12,
+      "fin": 29.36
+    },
+    {
+      "texto": "caminos",
+      "inicio": 29.42,
+      "fin": 29.76
+    },
+    {
+      "texto": "para",
+      "inicio": 29.808,
+      "fin": 30.0
+    },
+    {
+      "texto": "hacerlo.",
+      "inicio": 30.053,
+      "fin": 30.4
+    }
+  ]
+}

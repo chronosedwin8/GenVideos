@@ -1,0 +1,565 @@
+{
+  "num": "09",
+  "titulo": "Sumar senos: el timbre y las mareas",
+  "texto": "La clave es que las ondas se pueden sumar. Una nota de guitarra no es una sola senoide: es una frecuencia principal, más otras que son sus múltiplos, llamadas armónicos, cada una con su propia amplitud. Esa mezcla es el timbre. Por eso una guitarra y un piano tocando la misma nota suenan diferente. Y esta idea sirve mucho más allá de la música. Las mareas, por ejemplo, suben y bajan más o menos cada doce horas y veinticinco minutos, por la Luna y el Sol. Para predecirlas, los oceanógrafos las tratan como una suma de varias ondas de distintos períodos. Sumando senos y cosenos, se pueden describir señales muy complicadas.",
+  "texto_tts": "La clave es que las ondas se pueden sumar. Una nota de guitarra no es una sola senoide: es una frecuencia principal, más otras que son sus múltiplos, llamadas armónicos, cada una con su propia amplitud. Esa mezcla es el timbre. Por eso una guitarra y un piano tocando la misma nota suenan diferente. Y esta idea sirve mucho más allá de la música. Las mareas, por ejemplo, suben y bajan más o menos cada doce horas y veinticinco minutos, por la Luna y el Sol. Para predecirlas, los oceanógrafos las tratan como una suma de varias ondas de distintos períodos. Sumando senos y cosenos, se pueden describir señales muy complicadas.",
+  "modelo": "eleven_v3",
+  "duracion": 52.32,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "clave",
+      "inicio": 0.16,
+      "fin": 0.56
+    },
+    {
+      "texto": "es",
+      "inicio": 0.667,
+      "fin": 0.88
+    },
+    {
+      "texto": "que",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "las",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "ondas",
+      "inicio": 1.307,
+      "fin": 1.84
+    },
+    {
+      "texto": "se",
+      "inicio": 1.92,
+      "fin": 2.08
+    },
+    {
+      "texto": "pueden",
+      "inicio": 2.137,
+      "fin": 2.48
+    },
+    {
+      "texto": "sumar.",
+      "inicio": 2.54,
+      "fin": 3.04
+    },
+    {
+      "texto": "Una",
+      "inicio": 3.34,
+      "fin": 4.24
+    },
+    {
+      "texto": "nota",
+      "inicio": 4.304,
+      "fin": 4.56
+    },
+    {
+      "texto": "de",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "guitarra",
+      "inicio": 4.697,
+      "fin": 5.2
+    },
+    {
+      "texto": "no",
+      "inicio": 5.307,
+      "fin": 5.52
+    },
+    {
+      "texto": "es",
+      "inicio": 5.573,
+      "fin": 5.68
+    },
+    {
+      "texto": "una",
+      "inicio": 5.74,
+      "fin": 5.92
+    },
+    {
+      "texto": "sola",
+      "inicio": 6.0,
+      "fin": 6.32
+    },
+    {
+      "texto": "senoide:",
+      "inicio": 6.38,
+      "fin": 7.76
+    },
+    {
+      "texto": "es",
+      "inicio": 7.813,
+      "fin": 7.92
+    },
+    {
+      "texto": "una",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "frecuencia",
+      "inicio": 8.128,
+      "fin": 8.64
+    },
+    {
+      "texto": "principal,",
+      "inicio": 8.704,
+      "fin": 9.92
+    },
+    {
+      "texto": "más",
+      "inicio": 9.98,
+      "fin": 10.16
+    },
+    {
+      "texto": "otras",
+      "inicio": 10.253,
+      "fin": 10.72
+    },
+    {
+      "texto": "que",
+      "inicio": 10.78,
+      "fin": 10.96
+    },
+    {
+      "texto": "son",
+      "inicio": 11.02,
+      "fin": 11.2
+    },
+    {
+      "texto": "sus",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "múltiplos,",
+      "inicio": 11.52,
+      "fin": 12.64
+    },
+    {
+      "texto": "llamadas",
+      "inicio": 12.688,
+      "fin": 13.12
+    },
+    {
+      "texto": "armónicos,",
+      "inicio": 13.18,
+      "fin": 14.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 14.528,
+      "fin": 14.72
+    },
+    {
+      "texto": "una",
+      "inicio": 14.82,
+      "fin": 15.12
+    },
+    {
+      "texto": "con",
+      "inicio": 15.22,
+      "fin": 15.52
+    },
+    {
+      "texto": "su",
+      "inicio": 15.573,
+      "fin": 15.68
+    },
+    {
+      "texto": "propia",
+      "inicio": 15.737,
+      "fin": 16.08
+    },
+    {
+      "texto": "amplitud.",
+      "inicio": 16.133,
+      "fin": 16.72
+    },
+    {
+      "texto": "Esa",
+      "inicio": 17.24,
+      "fin": 17.84
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 17.92,
+      "fin": 18.4
+    },
+    {
+      "texto": "es",
+      "inicio": 18.533,
+      "fin": 18.8
+    },
+    {
+      "texto": "el",
+      "inicio": 18.827,
+      "fin": 18.88
+    },
+    {
+      "texto": "timbre.",
+      "inicio": 18.98,
+      "fin": 19.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 19.78,
+      "fin": 20.56
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.66,
+      "fin": 20.96
+    },
+    {
+      "texto": "una",
+      "inicio": 21.06,
+      "fin": 21.36
+    },
+    {
+      "texto": "guitarra",
+      "inicio": 21.417,
+      "fin": 21.84
+    },
+    {
+      "texto": "y",
+      "inicio": 21.88,
+      "fin": 21.92
+    },
+    {
+      "texto": "un",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "piano",
+      "inicio": 22.187,
+      "fin": 22.72
+    },
+    {
+      "texto": "tocando",
+      "inicio": 22.84,
+      "fin": 23.44
+    },
+    {
+      "texto": "la",
+      "inicio": 23.467,
+      "fin": 23.52
+    },
+    {
+      "texto": "misma",
+      "inicio": 23.573,
+      "fin": 23.84
+    },
+    {
+      "texto": "nota",
+      "inicio": 23.936,
+      "fin": 24.32
+    },
+    {
+      "texto": "suenan",
+      "inicio": 24.507,
+      "fin": 25.12
+    },
+    {
+      "texto": "diferente.",
+      "inicio": 25.184,
+      "fin": 25.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 26.44,
+      "fin": 27.04
+    },
+    {
+      "texto": "esta",
+      "inicio": 27.088,
+      "fin": 27.28
+    },
+    {
+      "texto": "idea",
+      "inicio": 27.36,
+      "fin": 27.68
+    },
+    {
+      "texto": "sirve",
+      "inicio": 27.78,
+      "fin": 28.24
+    },
+    {
+      "texto": "mucho",
+      "inicio": 28.28,
+      "fin": 28.48
+    },
+    {
+      "texto": "más",
+      "inicio": 28.54,
+      "fin": 28.72
+    },
+    {
+      "texto": "allá",
+      "inicio": 28.76,
+      "fin": 28.96
+    },
+    {
+      "texto": "de",
+      "inicio": 28.987,
+      "fin": 29.04
+    },
+    {
+      "texto": "la",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "música.",
+      "inicio": 29.2,
+      "fin": 29.76
+    },
+    {
+      "texto": "Las",
+      "inicio": 29.98,
+      "fin": 30.64
+    },
+    {
+      "texto": "mareas,",
+      "inicio": 30.68,
+      "fin": 31.2
+    },
+    {
+      "texto": "por",
+      "inicio": 31.22,
+      "fin": 31.28
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 31.35,
+      "fin": 32.4
+    },
+    {
+      "texto": "suben",
+      "inicio": 32.46,
+      "fin": 32.72
+    },
+    {
+      "texto": "y",
+      "inicio": 32.8,
+      "fin": 32.88
+    },
+    {
+      "texto": "bajan",
+      "inicio": 32.94,
+      "fin": 33.28
+    },
+    {
+      "texto": "más",
+      "inicio": 33.36,
+      "fin": 33.6
+    },
+    {
+      "texto": "o",
+      "inicio": 33.68,
+      "fin": 33.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 33.8,
+      "fin": 34.0
+    },
+    {
+      "texto": "cada",
+      "inicio": 34.064,
+      "fin": 34.32
+    },
+    {
+      "texto": "doce",
+      "inicio": 34.4,
+      "fin": 34.64
+    },
+    {
+      "texto": "horas",
+      "inicio": 34.707,
+      "fin": 35.04
+    },
+    {
+      "texto": "y",
+      "inicio": 35.16,
+      "fin": 35.28
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 35.307,
+      "fin": 35.84
+    },
+    {
+      "texto": "minutos,",
+      "inicio": 35.92,
+      "fin": 37.04
+    },
+    {
+      "texto": "por",
+      "inicio": 37.08,
+      "fin": 37.2
+    },
+    {
+      "texto": "la",
+      "inicio": 37.227,
+      "fin": 37.28
+    },
+    {
+      "texto": "Luna",
+      "inicio": 37.344,
+      "fin": 37.6
+    },
+    {
+      "texto": "y",
+      "inicio": 37.64,
+      "fin": 37.68
+    },
+    {
+      "texto": "el",
+      "inicio": 37.707,
+      "fin": 37.76
+    },
+    {
+      "texto": "Sol.",
+      "inicio": 37.86,
+      "fin": 38.24
+    },
+    {
+      "texto": "Para",
+      "inicio": 38.48,
+      "fin": 39.44
+    },
+    {
+      "texto": "predecirlas,",
+      "inicio": 39.48,
+      "fin": 40.48
+    },
+    {
+      "texto": "los",
+      "inicio": 40.52,
+      "fin": 40.64
+    },
+    {
+      "texto": "oceanógrafos",
+      "inicio": 40.707,
+      "fin": 41.76
+    },
+    {
+      "texto": "las",
+      "inicio": 41.86,
+      "fin": 42.16
+    },
+    {
+      "texto": "tratan",
+      "inicio": 42.187,
+      "fin": 42.64
+    },
+    {
+      "texto": "como",
+      "inicio": 42.672,
+      "fin": 42.8
+    },
+    {
+      "texto": "una",
+      "inicio": 42.86,
+      "fin": 43.04
+    },
+    {
+      "texto": "suma",
+      "inicio": 43.136,
+      "fin": 43.52
+    },
+    {
+      "texto": "de",
+      "inicio": 43.68,
+      "fin": 44.0
+    },
+    {
+      "texto": "varias",
+      "inicio": 44.069,
+      "fin": 44.48
+    },
+    {
+      "texto": "ondas",
+      "inicio": 44.533,
+      "fin": 44.88
+    },
+    {
+      "texto": "de",
+      "inicio": 44.933,
+      "fin": 45.04
+    },
+    {
+      "texto": "distintos",
+      "inicio": 45.1,
+      "fin": 45.6
+    },
+    {
+      "texto": "períodos.",
+      "inicio": 45.648,
+      "fin": 46.4
+    },
+    {
+      "texto": "Sumando",
+      "inicio": 46.62,
+      "fin": 47.6
+    },
+    {
+      "texto": "senos",
+      "inicio": 47.68,
+      "fin": 48.08
+    },
+    {
+      "texto": "y",
+      "inicio": 48.12,
+      "fin": 48.16
+    },
+    {
+      "texto": "cosenos,",
+      "inicio": 48.24,
+      "fin": 49.2
+    },
+    {
+      "texto": "se",
+      "inicio": 49.253,
+      "fin": 49.36
+    },
+    {
+      "texto": "pueden",
+      "inicio": 49.406,
+      "fin": 49.68
+    },
+    {
+      "texto": "describir",
+      "inicio": 49.726,
+      "fin": 50.24
+    },
+    {
+      "texto": "señales",
+      "inicio": 50.34,
+      "fin": 50.88
+    },
+    {
+      "texto": "muy",
+      "inicio": 50.96,
+      "fin": 51.2
+    },
+    {
+      "texto": "complicadas.",
+      "inicio": 51.26,
+      "fin": 52.32
+    }
+  ]
+}

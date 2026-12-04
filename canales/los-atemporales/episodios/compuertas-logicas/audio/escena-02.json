@@ -1,0 +1,430 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de octavo a once. Es el último de nuestra serie de electrónica. Vimos la pila, y luego el transistor, que funciona como un interruptor. Hoy vamos a combinar interruptores para que los circuitos tomen decisiones. Cero uno uno cero. Traducción: por fin hablaremos mi idioma. Exacto, Tempo. Y al final, un reto de lógica con una luz de jardín.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de octavo a once. Es el último de nuestra serie de electrónica. Vimos la pila, y luego el transistor, que funciona como un interruptor. Hoy vamos a combinar interruptores para que los circuitos tomen decisiones. {tempo}Cero uno uno cero. Traducción: por fin hablaremos mi idioma.{/tempo} Exacto, Tempo. Y al final, un reto de lógica con una luz de jardín.",
+  "modelo": "eleven_v3",
+  "duracion": 37.157,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.251,
+      "fin": 0.44
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.48,
+      "fin": 1.44
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.488,
+      "fin": 2.08
+    },
+    {
+      "texto": "al",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.293,
+      "fin": 2.56
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.166,
+      "fin": 3.68
+    },
+    {
+      "texto": "no",
+      "inicio": 3.787,
+      "fin": 4.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.064,
+      "fin": 4.32
+    },
+    {
+      "texto": "de",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.544,
+      "fin": 4.88
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.04,
+      "fin": 5.52
+    },
+    {
+      "texto": "el",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.66,
+      "fin": 6.0
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.08,
+      "fin": 6.88
+    },
+    {
+      "texto": "y",
+      "inicio": 6.92,
+      "fin": 6.96
+    },
+    {
+      "texto": "este",
+      "inicio": 7.024,
+      "fin": 7.28
+    },
+    {
+      "texto": "video",
+      "inicio": 7.347,
+      "fin": 7.68
+    },
+    {
+      "texto": "es",
+      "inicio": 7.787,
+      "fin": 8.0
+    },
+    {
+      "texto": "para",
+      "inicio": 8.032,
+      "fin": 8.16
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 8.22,
+      "fin": 8.88
+    },
+    {
+      "texto": "de",
+      "inicio": 8.96,
+      "fin": 9.12
+    },
+    {
+      "texto": "octavo",
+      "inicio": 9.2,
+      "fin": 9.68
+    },
+    {
+      "texto": "a",
+      "inicio": 9.84,
+      "fin": 10.0
+    },
+    {
+      "texto": "once.",
+      "inicio": 10.112,
+      "fin": 10.64
+    },
+    {
+      "texto": "Es",
+      "inicio": 10.88,
+      "fin": 11.36
+    },
+    {
+      "texto": "el",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "último",
+      "inicio": 11.497,
+      "fin": 11.84
+    },
+    {
+      "texto": "de",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 11.96,
+      "fin": 12.24
+    },
+    {
+      "texto": "serie",
+      "inicio": 12.307,
+      "fin": 12.64
+    },
+    {
+      "texto": "de",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "electrónica.",
+      "inicio": 12.766,
+      "fin": 13.76
+    },
+    {
+      "texto": "Vimos",
+      "inicio": 13.92,
+      "fin": 14.32
+    },
+    {
+      "texto": "la",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "pila,",
+      "inicio": 14.56,
+      "fin": 15.16
+    },
+    {
+      "texto": "y",
+      "inicio": 15.26,
+      "fin": 15.36
+    },
+    {
+      "texto": "luego",
+      "inicio": 15.427,
+      "fin": 15.76
+    },
+    {
+      "texto": "el",
+      "inicio": 15.84,
+      "fin": 16.0
+    },
+    {
+      "texto": "transistor,",
+      "inicio": 16.065,
+      "fin": 17.04
+    },
+    {
+      "texto": "que",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "funciona",
+      "inicio": 17.271,
+      "fin": 17.84
+    },
+    {
+      "texto": "como",
+      "inicio": 17.92,
+      "fin": 18.24
+    },
+    {
+      "texto": "un",
+      "inicio": 18.267,
+      "fin": 18.32
+    },
+    {
+      "texto": "interruptor.",
+      "inicio": 18.384,
+      "fin": 19.2
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 19.46,
+      "fin": 20.24
+    },
+    {
+      "texto": "vamos",
+      "inicio": 20.333,
+      "fin": 20.8
+    },
+    {
+      "texto": "a",
+      "inicio": 20.84,
+      "fin": 20.88
+    },
+    {
+      "texto": "combinar",
+      "inicio": 20.96,
+      "fin": 21.52
+    },
+    {
+      "texto": "interruptores",
+      "inicio": 21.576,
+      "fin": 22.4
+    },
+    {
+      "texto": "para",
+      "inicio": 22.48,
+      "fin": 22.8
+    },
+    {
+      "texto": "que",
+      "inicio": 22.84,
+      "fin": 22.96
+    },
+    {
+      "texto": "los",
+      "inicio": 22.98,
+      "fin": 23.04
+    },
+    {
+      "texto": "circuitos",
+      "inicio": 23.11,
+      "fin": 23.76
+    },
+    {
+      "texto": "tomen",
+      "inicio": 23.867,
+      "fin": 24.24
+    },
+    {
+      "texto": "decisiones.",
+      "inicio": 24.302,
+      "fin": 25.12
+    },
+    {
+      "texto": "Cero",
+      "inicio": 25.37,
+      "fin": 25.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "uno",
+      "inicio": 25.71,
+      "fin": 26.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.17,
+      "fin": 26.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cero.",
+      "inicio": 26.77,
+      "fin": 27.13,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Traducción:",
+      "inicio": 27.322,
+      "fin": 28.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "por",
+      "inicio": 28.81,
+      "fin": 29.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "fin",
+      "inicio": 29.41,
+      "fin": 29.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hablaremos",
+      "inicio": 29.81,
+      "fin": 30.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mi",
+      "inicio": 30.65,
+      "fin": 30.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "idioma.",
+      "inicio": 30.85,
+      "fin": 32.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Exacto,",
+      "inicio": 32.597,
+      "fin": 33.157
+    },
+    {
+      "texto": "Tempo.",
+      "inicio": 33.224,
+      "fin": 33.717
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.957,
+      "fin": 34.197
+    },
+    {
+      "texto": "al",
+      "inicio": 34.224,
+      "fin": 34.277
+    },
+    {
+      "texto": "final,",
+      "inicio": 34.33,
+      "fin": 34.677
+    },
+    {
+      "texto": "un",
+      "inicio": 34.73,
+      "fin": 34.837
+    },
+    {
+      "texto": "reto",
+      "inicio": 34.89,
+      "fin": 35.157
+    },
+    {
+      "texto": "de",
+      "inicio": 35.184,
+      "fin": 35.237
+    },
+    {
+      "texto": "lógica",
+      "inicio": 35.317,
+      "fin": 35.797
+    },
+    {
+      "texto": "con",
+      "inicio": 35.877,
+      "fin": 36.117
+    },
+    {
+      "texto": "una",
+      "inicio": 36.157,
+      "fin": 36.277
+    },
+    {
+      "texto": "luz",
+      "inicio": 36.337,
+      "fin": 36.517
+    },
+    {
+      "texto": "de",
+      "inicio": 36.544,
+      "fin": 36.597
+    },
+    {
+      "texto": "jardín.",
+      "inicio": 36.677,
+      "fin": 37.157
+    }
+  ]
+}

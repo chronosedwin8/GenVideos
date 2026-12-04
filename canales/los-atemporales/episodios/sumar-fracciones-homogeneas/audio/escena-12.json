@@ -1,0 +1,435 @@
+{
+  "num": "12",
+  "titulo": "Misión 3: la tripulación de Artemis II",
+  "texto": "¡Misión número tres! Tempo nos lleva a abril de dos mil veintiséis. La misión Artemis dos llevó a cuatro astronautas a darle la vuelta a la Luna. Fue la primera vez en más de cincuenta años que seres humanos viajaban hasta allá. Tres de los astronautas eran de la NASA, en Estados Unidos, y uno era de Canadá. Entonces, tres cuartos de la tripulación eran de Estados Unidos y un cuarto era de Canadá. Tres cuartos más un cuarto son cuatro cuartos. ¡La tripulación completa!",
+  "texto_tts": "[surprised] ¡Misión número tres! Tempo nos lleva a abril de dos mil veintiséis. La misión Artemis dos llevó a cuatro astronautas a darle la vuelta a la Luna. Fue la primera vez en más de cincuenta años que seres humanos viajaban hasta allá. Tres de los astronautas eran de la NASA, en Estados Unidos, y uno era de Canadá. Entonces, tres cuartos de la tripulación eran de Estados Unidos y un cuarto era de Canadá. Tres cuartos más un cuarto son cuatro cuartos. ¡La tripulación completa!",
+  "modelo": "eleven_v3",
+  "duracion": 37.6,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.063,
+      "fin": 0.56
+    },
+    {
+      "texto": "número",
+      "inicio": 0.617,
+      "fin": 0.96
+    },
+    {
+      "texto": "tres!",
+      "inicio": 1.072,
+      "fin": 1.6
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.813,
+      "fin": 2.88
+    },
+    {
+      "texto": "nos",
+      "inicio": 3.04,
+      "fin": 3.52
+    },
+    {
+      "texto": "lleva",
+      "inicio": 3.552,
+      "fin": 3.76
+    },
+    {
+      "texto": "a",
+      "inicio": 3.8,
+      "fin": 3.84
+    },
+    {
+      "texto": "abril",
+      "inicio": 3.907,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.44,
+      "fin": 4.56
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 4.773,
+      "fin": 5.76
+    },
+    {
+      "texto": "La",
+      "inicio": 6.027,
+      "fin": 6.56
+    },
+    {
+      "texto": "misión",
+      "inicio": 6.6,
+      "fin": 6.88
+    },
+    {
+      "texto": "Artemis",
+      "inicio": 6.947,
+      "fin": 7.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.46,
+      "fin": 7.76
+    },
+    {
+      "texto": "llevó",
+      "inicio": 7.904,
+      "fin": 8.56
+    },
+    {
+      "texto": "a",
+      "inicio": 8.64,
+      "fin": 8.72
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 8.777,
+      "fin": 9.12
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 9.176,
+      "fin": 9.84
+    },
+    {
+      "texto": "a",
+      "inicio": 9.88,
+      "fin": 9.92
+    },
+    {
+      "texto": "darle",
+      "inicio": 9.96,
+      "fin": 10.16
+    },
+    {
+      "texto": "la",
+      "inicio": 10.213,
+      "fin": 10.32
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 10.368,
+      "fin": 10.72
+    },
+    {
+      "texto": "a",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "texto": "la",
+      "inicio": 10.827,
+      "fin": 10.88
+    },
+    {
+      "texto": "Luna.",
+      "inicio": 10.944,
+      "fin": 11.6
+    },
+    {
+      "texto": "Fue",
+      "inicio": 11.8,
+      "fin": 12.08
+    },
+    {
+      "texto": "la",
+      "inicio": 12.107,
+      "fin": 12.16
+    },
+    {
+      "texto": "primera",
+      "inicio": 12.21,
+      "fin": 12.56
+    },
+    {
+      "texto": "vez",
+      "inicio": 12.62,
+      "fin": 12.8
+    },
+    {
+      "texto": "en",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "más",
+      "inicio": 13.0,
+      "fin": 13.12
+    },
+    {
+      "texto": "de",
+      "inicio": 13.173,
+      "fin": 13.28
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 13.32,
+      "fin": 13.92
+    },
+    {
+      "texto": "años",
+      "inicio": 14.048,
+      "fin": 14.56
+    },
+    {
+      "texto": "que",
+      "inicio": 14.66,
+      "fin": 14.96
+    },
+    {
+      "texto": "seres",
+      "inicio": 15.02,
+      "fin": 15.28
+    },
+    {
+      "texto": "humanos",
+      "inicio": 15.333,
+      "fin": 15.68
+    },
+    {
+      "texto": "viajaban",
+      "inicio": 15.74,
+      "fin": 16.24
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.28,
+      "fin": 16.48
+    },
+    {
+      "texto": "allá.",
+      "inicio": 16.52,
+      "fin": 16.88
+    },
+    {
+      "texto": "Tres",
+      "inicio": 17.32,
+      "fin": 17.84
+    },
+    {
+      "texto": "de",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "los",
+      "inicio": 18.02,
+      "fin": 18.08
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 18.144,
+      "fin": 18.88
+    },
+    {
+      "texto": "eran",
+      "inicio": 18.96,
+      "fin": 19.2
+    },
+    {
+      "texto": "de",
+      "inicio": 19.227,
+      "fin": 19.28
+    },
+    {
+      "texto": "la",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "NASA,",
+      "inicio": 19.456,
+      "fin": 20.0
+    },
+    {
+      "texto": "en",
+      "inicio": 20.027,
+      "fin": 20.08
+    },
+    {
+      "texto": "Estados",
+      "inicio": 20.14,
+      "fin": 20.56
+    },
+    {
+      "texto": "Unidos,",
+      "inicio": 20.617,
+      "fin": 21.12
+    },
+    {
+      "texto": "y",
+      "inicio": 21.4,
+      "fin": 21.68
+    },
+    {
+      "texto": "uno",
+      "inicio": 21.74,
+      "fin": 21.92
+    },
+    {
+      "texto": "era",
+      "inicio": 21.96,
+      "fin": 22.08
+    },
+    {
+      "texto": "de",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "Canadá.",
+      "inicio": 22.28,
+      "fin": 22.8
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 23.04,
+      "fin": 24.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 24.688,
+      "fin": 24.88
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 24.933,
+      "fin": 25.36
+    },
+    {
+      "texto": "de",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "la",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "tripulación",
+      "inicio": 25.568,
+      "fin": 26.32
+    },
+    {
+      "texto": "eran",
+      "inicio": 26.427,
+      "fin": 26.72
+    },
+    {
+      "texto": "de",
+      "inicio": 26.747,
+      "fin": 26.8
+    },
+    {
+      "texto": "Estados",
+      "inicio": 26.86,
+      "fin": 27.28
+    },
+    {
+      "texto": "Unidos",
+      "inicio": 27.371,
+      "fin": 27.92
+    },
+    {
+      "texto": "y",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "un",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 28.48,
+      "fin": 28.96
+    },
+    {
+      "texto": "era",
+      "inicio": 29.04,
+      "fin": 29.28
+    },
+    {
+      "texto": "de",
+      "inicio": 29.307,
+      "fin": 29.36
+    },
+    {
+      "texto": "Canadá.",
+      "inicio": 29.42,
+      "fin": 30.0
+    },
+    {
+      "texto": "Tres",
+      "inicio": 30.48,
+      "fin": 31.04
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 31.12,
+      "fin": 31.76
+    },
+    {
+      "texto": "más",
+      "inicio": 31.88,
+      "fin": 32.24
+    },
+    {
+      "texto": "un",
+      "inicio": 32.293,
+      "fin": 32.4
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 32.48,
+      "fin": 33.2
+    },
+    {
+      "texto": "son",
+      "inicio": 33.32,
+      "fin": 33.68
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.76,
+      "fin": 34.24
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 34.32,
+      "fin": 34.96
+    },
+    {
+      "texto": "¡La",
+      "inicio": 35.24,
+      "fin": 35.6
+    },
+    {
+      "texto": "tripulación",
+      "inicio": 35.68,
+      "fin": 36.56
+    },
+    {
+      "texto": "completa!",
+      "inicio": 36.667,
+      "fin": 37.6
+    }
+  ]
+}

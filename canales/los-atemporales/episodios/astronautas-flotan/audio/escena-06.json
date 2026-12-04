@@ -1,0 +1,520 @@
+{
+  "num": "06",
+  "titulo": "El error típico",
+  "texto": "Cuando en clase pregunto por qué flotan los astronautas, casi todos responden lo mismo: porque allá no hay gravedad. Otros dicen: porque no hay aire. Entonces les hago otra pregunta. Si no hay gravedad en el espacio, ¿por qué la Luna no se va? Ese silencio es mi parte favorita de la clase. El aire no tiene nada que ver con la gravedad. Y la gravedad de la Tierra llega mucho más allá de la Luna. La Luna, igual que la estación, está cayendo alrededor de la Tierra. La respuesta correcta es: los astronautas flotan porque ellos y la nave caen juntos.",
+  "texto_tts": "Cuando en clase pregunto por qué flotan los astronautas, casi todos responden lo mismo: porque allá no hay gravedad. Otros dicen: porque no hay aire. Entonces les hago otra pregunta. Si no hay gravedad en el espacio, ¿por qué la Luna no se va? Ese silencio es mi parte favorita de la clase. El aire no tiene nada que ver con la gravedad. Y la gravedad de la Tierra llega mucho más allá de la Luna. La Luna, igual que la estación, está cayendo alrededor de la Tierra. La respuesta correcta es: los astronautas flotan porque ellos y la nave caen juntos.",
+  "modelo": "eleven_v3",
+  "duracion": 41.52,
+  "palabras": [
+    {
+      "texto": "Cuando",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "en",
+      "inicio": 0.213,
+      "fin": 0.32
+    },
+    {
+      "texto": "clase",
+      "inicio": 0.373,
+      "fin": 0.64
+    },
+    {
+      "texto": "pregunto",
+      "inicio": 0.68,
+      "fin": 1.2
+    },
+    {
+      "texto": "por",
+      "inicio": 1.28,
+      "fin": 1.52
+    },
+    {
+      "texto": "qué",
+      "inicio": 1.58,
+      "fin": 1.76
+    },
+    {
+      "texto": "flotan",
+      "inicio": 1.813,
+      "fin": 2.16
+    },
+    {
+      "texto": "los",
+      "inicio": 2.2,
+      "fin": 2.32
+    },
+    {
+      "texto": "astronautas,",
+      "inicio": 2.384,
+      "fin": 3.68
+    },
+    {
+      "texto": "casi",
+      "inicio": 3.728,
+      "fin": 3.92
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "responden",
+      "inicio": 4.21,
+      "fin": 4.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 4.867,
+      "fin": 5.68
+    },
+    {
+      "texto": "porque",
+      "inicio": 5.726,
+      "fin": 6.0
+    },
+    {
+      "texto": "allá",
+      "inicio": 6.02,
+      "fin": 6.16
+    },
+    {
+      "texto": "no",
+      "inicio": 6.187,
+      "fin": 6.24
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.26,
+      "fin": 6.32
+    },
+    {
+      "texto": "gravedad.",
+      "inicio": 6.373,
+      "fin": 6.96
+    },
+    {
+      "texto": "Otros",
+      "inicio": 7.227,
+      "fin": 7.92
+    },
+    {
+      "texto": "dicen:",
+      "inicio": 7.96,
+      "fin": 8.6
+    },
+    {
+      "texto": "porque",
+      "inicio": 8.64,
+      "fin": 8.88
+    },
+    {
+      "texto": "no",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "hay",
+      "inicio": 9.0,
+      "fin": 9.12
+    },
+    {
+      "texto": "aire.",
+      "inicio": 9.184,
+      "fin": 9.52
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 9.74,
+      "fin": 10.64
+    },
+    {
+      "texto": "les",
+      "inicio": 10.68,
+      "fin": 10.8
+    },
+    {
+      "texto": "hago",
+      "inicio": 10.84,
+      "fin": 11.2
+    },
+    {
+      "texto": "otra",
+      "inicio": 11.248,
+      "fin": 11.44
+    },
+    {
+      "texto": "pregunta.",
+      "inicio": 11.502,
+      "fin": 12.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 12.373,
+      "fin": 12.8
+    },
+    {
+      "texto": "no",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "hay",
+      "inicio": 12.98,
+      "fin": 13.04
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 13.067,
+      "fin": 13.44
+    },
+    {
+      "texto": "en",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "el",
+      "inicio": 13.573,
+      "fin": 13.68
+    },
+    {
+      "texto": "espacio,",
+      "inicio": 13.75,
+      "fin": 14.32
+    },
+    {
+      "texto": "¿por",
+      "inicio": 14.52,
+      "fin": 14.8
+    },
+    {
+      "texto": "qué",
+      "inicio": 14.84,
+      "fin": 14.96
+    },
+    {
+      "texto": "la",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "Luna",
+      "inicio": 15.184,
+      "fin": 15.44
+    },
+    {
+      "texto": "no",
+      "inicio": 15.493,
+      "fin": 15.6
+    },
+    {
+      "texto": "se",
+      "inicio": 15.653,
+      "fin": 15.76
+    },
+    {
+      "texto": "va?",
+      "inicio": 15.84,
+      "fin": 16.16
+    },
+    {
+      "texto": "Ese",
+      "inicio": 16.72,
+      "fin": 17.36
+    },
+    {
+      "texto": "silencio",
+      "inicio": 17.42,
+      "fin": 18.08
+    },
+    {
+      "texto": "es",
+      "inicio": 18.16,
+      "fin": 18.32
+    },
+    {
+      "texto": "mi",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "parte",
+      "inicio": 18.533,
+      "fin": 18.8
+    },
+    {
+      "texto": "favorita",
+      "inicio": 18.867,
+      "fin": 19.44
+    },
+    {
+      "texto": "de",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "la",
+      "inicio": 19.547,
+      "fin": 19.6
+    },
+    {
+      "texto": "clase.",
+      "inicio": 19.68,
+      "fin": 20.16
+    },
+    {
+      "texto": "El",
+      "inicio": 20.48,
+      "fin": 21.12
+    },
+    {
+      "texto": "aire",
+      "inicio": 21.2,
+      "fin": 21.52
+    },
+    {
+      "texto": "no",
+      "inicio": 21.68,
+      "fin": 22.0
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.053,
+      "fin": 22.32
+    },
+    {
+      "texto": "nada",
+      "inicio": 22.4,
+      "fin": 22.72
+    },
+    {
+      "texto": "que",
+      "inicio": 22.78,
+      "fin": 22.96
+    },
+    {
+      "texto": "ver",
+      "inicio": 23.02,
+      "fin": 23.2
+    },
+    {
+      "texto": "con",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "la",
+      "inicio": 23.413,
+      "fin": 23.52
+    },
+    {
+      "texto": "gravedad.",
+      "inicio": 23.573,
+      "fin": 24.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.52,
+      "fin": 24.88
+    },
+    {
+      "texto": "la",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 25.04,
+      "fin": 25.44
+    },
+    {
+      "texto": "de",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "la",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 25.733,
+      "fin": 26.08
+    },
+    {
+      "texto": "llega",
+      "inicio": 26.128,
+      "fin": 26.48
+    },
+    {
+      "texto": "mucho",
+      "inicio": 26.56,
+      "fin": 26.96
+    },
+    {
+      "texto": "más",
+      "inicio": 27.02,
+      "fin": 27.2
+    },
+    {
+      "texto": "allá",
+      "inicio": 27.24,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "la",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "Luna.",
+      "inicio": 27.744,
+      "fin": 28.44
+    },
+    {
+      "texto": "La",
+      "inicio": 28.587,
+      "fin": 28.88
+    },
+    {
+      "texto": "Luna,",
+      "inicio": 28.96,
+      "fin": 29.76
+    },
+    {
+      "texto": "igual",
+      "inicio": 29.813,
+      "fin": 30.08
+    },
+    {
+      "texto": "que",
+      "inicio": 30.12,
+      "fin": 30.24
+    },
+    {
+      "texto": "la",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "estación,",
+      "inicio": 30.38,
+      "fin": 31.36
+    },
+    {
+      "texto": "está",
+      "inicio": 31.424,
+      "fin": 31.68
+    },
+    {
+      "texto": "cayendo",
+      "inicio": 31.72,
+      "fin": 32.4
+    },
+    {
+      "texto": "alrededor",
+      "inicio": 32.507,
+      "fin": 33.04
+    },
+    {
+      "texto": "de",
+      "inicio": 33.067,
+      "fin": 33.12
+    },
+    {
+      "texto": "la",
+      "inicio": 33.147,
+      "fin": 33.2
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 33.28,
+      "fin": 33.76
+    },
+    {
+      "texto": "La",
+      "inicio": 34.027,
+      "fin": 34.56
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 34.608,
+      "fin": 35.04
+    },
+    {
+      "texto": "correcta",
+      "inicio": 35.1,
+      "fin": 35.6
+    },
+    {
+      "texto": "es:",
+      "inicio": 35.707,
+      "fin": 36.0
+    },
+    {
+      "texto": "los",
+      "inicio": 36.14,
+      "fin": 36.56
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 36.616,
+      "fin": 37.28
+    },
+    {
+      "texto": "flotan",
+      "inicio": 37.333,
+      "fin": 37.92
+    },
+    {
+      "texto": "porque",
+      "inicio": 38.011,
+      "fin": 38.56
+    },
+    {
+      "texto": "ellos",
+      "inicio": 38.653,
+      "fin": 39.12
+    },
+    {
+      "texto": "y",
+      "inicio": 39.28,
+      "fin": 39.44
+    },
+    {
+      "texto": "la",
+      "inicio": 39.467,
+      "fin": 39.52
+    },
+    {
+      "texto": "nave",
+      "inicio": 39.616,
+      "fin": 40.0
+    },
+    {
+      "texto": "caen",
+      "inicio": 40.133,
+      "fin": 40.64
+    },
+    {
+      "texto": "juntos.",
+      "inicio": 40.76,
+      "fin": 41.52
+    }
+  ]
+}

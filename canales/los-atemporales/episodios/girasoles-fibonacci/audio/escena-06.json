@@ -1,0 +1,595 @@
+{
+  "num": "06",
+  "titulo": "¿Por qué espirales? El ángulo de oro",
+  "texto": "Pero ¿por qué las semillas forman espirales? Por una razón muy práctica: el espacio. Las semillas nacen en el centro de la flor, una por una. Cada semilla nueva sale girada un poquito respecto a la anterior. Mira lo que pasa si giran un cuarto de vuelta: las semillas forman cuatro rayos rectos, con huecos enormes. ¡Se desperdicia mucho espacio! Pero si cada semilla gira unos ciento treinta y siete grados y medio, las semillas se acomodan perfecto, en espirales apretaditas y sin huecos. A ese giro especial le llaman ángulo de oro. Y cuando las semillas giran así, ¡las espirales que se forman salen en números de Fibonacci! Así caben más semillas en el mismo espacio.",
+  "texto_tts": "Pero ¿por qué las semillas forman espirales? Por una razón muy práctica: el espacio. Las semillas nacen en el centro de la flor, una por una. Cada semilla nueva sale girada un poquito respecto a la anterior. Mira lo que pasa si giran un cuarto de vuelta: las semillas forman cuatro rayos rectos, con huecos enormes. ¡Se desperdicia mucho espacio! Pero si cada semilla gira unos ciento treinta y siete grados y medio, las semillas se acomodan perfecto, en espirales apretaditas y sin huecos. A ese giro especial le llaman ángulo de oro. Y cuando las semillas giran así, ¡las espirales que se forman salen en números de Fibonacci! Así caben más semillas en el mismo espacio.",
+  "modelo": "eleven_v3",
+  "duracion": 48.24,
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "¿por",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.36,
+      "fin": 0.48
+    },
+    {
+      "texto": "las",
+      "inicio": 0.5,
+      "fin": 0.56
+    },
+    {
+      "texto": "semillas",
+      "inicio": 0.62,
+      "fin": 0.96
+    },
+    {
+      "texto": "forman",
+      "inicio": 1.008,
+      "fin": 1.36
+    },
+    {
+      "texto": "espirales?",
+      "inicio": 1.413,
+      "fin": 2.08
+    },
+    {
+      "texto": "Por",
+      "inicio": 2.18,
+      "fin": 2.48
+    },
+    {
+      "texto": "una",
+      "inicio": 2.52,
+      "fin": 2.64
+    },
+    {
+      "texto": "razón",
+      "inicio": 2.7,
+      "fin": 2.96
+    },
+    {
+      "texto": "muy",
+      "inicio": 3.02,
+      "fin": 3.2
+    },
+    {
+      "texto": "práctica:",
+      "inicio": 3.24,
+      "fin": 4.16
+    },
+    {
+      "texto": "el",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 4.32,
+      "fin": 4.96
+    },
+    {
+      "texto": "Las",
+      "inicio": 5.16,
+      "fin": 5.76
+    },
+    {
+      "texto": "semillas",
+      "inicio": 5.82,
+      "fin": 6.4
+    },
+    {
+      "texto": "nacen",
+      "inicio": 6.68,
+      "fin": 7.28
+    },
+    {
+      "texto": "en",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "el",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "centro",
+      "inicio": 7.566,
+      "fin": 7.84
+    },
+    {
+      "texto": "de",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "la",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "flor,",
+      "inicio": 8.064,
+      "fin": 8.48
+    },
+    {
+      "texto": "una",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "por",
+      "inicio": 8.7,
+      "fin": 8.88
+    },
+    {
+      "texto": "una.",
+      "inicio": 8.96,
+      "fin": 9.28
+    },
+    {
+      "texto": "Cada",
+      "inicio": 9.56,
+      "fin": 10.0
+    },
+    {
+      "texto": "semilla",
+      "inicio": 10.06,
+      "fin": 10.4
+    },
+    {
+      "texto": "nueva",
+      "inicio": 10.467,
+      "fin": 10.8
+    },
+    {
+      "texto": "sale",
+      "inicio": 10.864,
+      "fin": 11.12
+    },
+    {
+      "texto": "girada",
+      "inicio": 11.18,
+      "fin": 11.44
+    },
+    {
+      "texto": "un",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "poquito",
+      "inicio": 11.6,
+      "fin": 12.0
+    },
+    {
+      "texto": "respecto",
+      "inicio": 12.044,
+      "fin": 12.4
+    },
+    {
+      "texto": "a",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "texto": "la",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "anterior.",
+      "inicio": 12.622,
+      "fin": 13.2
+    },
+    {
+      "texto": "Mira",
+      "inicio": 13.64,
+      "fin": 14.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "que",
+      "inicio": 14.36,
+      "fin": 14.48
+    },
+    {
+      "texto": "pasa",
+      "inicio": 14.528,
+      "fin": 14.72
+    },
+    {
+      "texto": "si",
+      "inicio": 14.8,
+      "fin": 14.96
+    },
+    {
+      "texto": "giran",
+      "inicio": 15.0,
+      "fin": 15.28
+    },
+    {
+      "texto": "un",
+      "inicio": 15.36,
+      "fin": 15.52
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 15.6,
+      "fin": 16.0
+    },
+    {
+      "texto": "de",
+      "inicio": 16.027,
+      "fin": 16.08
+    },
+    {
+      "texto": "vuelta:",
+      "inicio": 16.128,
+      "fin": 17.44
+    },
+    {
+      "texto": "las",
+      "inicio": 17.46,
+      "fin": 17.52
+    },
+    {
+      "texto": "semillas",
+      "inicio": 17.58,
+      "fin": 18.0
+    },
+    {
+      "texto": "forman",
+      "inicio": 18.048,
+      "fin": 18.4
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 18.457,
+      "fin": 18.8
+    },
+    {
+      "texto": "rayos",
+      "inicio": 18.88,
+      "fin": 19.2
+    },
+    {
+      "texto": "rectos,",
+      "inicio": 19.28,
+      "fin": 19.92
+    },
+    {
+      "texto": "con",
+      "inicio": 19.96,
+      "fin": 20.08
+    },
+    {
+      "texto": "huecos",
+      "inicio": 20.14,
+      "fin": 20.56
+    },
+    {
+      "texto": "enormes.",
+      "inicio": 20.667,
+      "fin": 21.52
+    },
+    {
+      "texto": "¡Se",
+      "inicio": 21.8,
+      "fin": 22.16
+    },
+    {
+      "texto": "desperdicia",
+      "inicio": 22.217,
+      "fin": 22.8
+    },
+    {
+      "texto": "mucho",
+      "inicio": 22.84,
+      "fin": 23.04
+    },
+    {
+      "texto": "espacio!",
+      "inicio": 23.1,
+      "fin": 23.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 23.904,
+      "fin": 24.8
+    },
+    {
+      "texto": "si",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 25.008,
+      "fin": 25.2
+    },
+    {
+      "texto": "semilla",
+      "inicio": 25.26,
+      "fin": 25.76
+    },
+    {
+      "texto": "gira",
+      "inicio": 25.88,
+      "fin": 26.16
+    },
+    {
+      "texto": "unos",
+      "inicio": 26.224,
+      "fin": 26.48
+    },
+    {
+      "texto": "ciento",
+      "inicio": 26.52,
+      "fin": 26.72
+    },
+    {
+      "texto": "treinta",
+      "inicio": 26.78,
+      "fin": 27.12
+    },
+    {
+      "texto": "y",
+      "inicio": 27.16,
+      "fin": 27.2
+    },
+    {
+      "texto": "siete",
+      "inicio": 27.32,
+      "fin": 27.6
+    },
+    {
+      "texto": "grados",
+      "inicio": 27.653,
+      "fin": 28.0
+    },
+    {
+      "texto": "y",
+      "inicio": 28.04,
+      "fin": 28.08
+    },
+    {
+      "texto": "medio,",
+      "inicio": 28.147,
+      "fin": 28.64
+    },
+    {
+      "texto": "las",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "semillas",
+      "inicio": 29.32,
+      "fin": 29.68
+    },
+    {
+      "texto": "se",
+      "inicio": 29.707,
+      "fin": 29.76
+    },
+    {
+      "texto": "acomodan",
+      "inicio": 29.8,
+      "fin": 30.24
+    },
+    {
+      "texto": "perfecto,",
+      "inicio": 30.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "en",
+      "inicio": 31.493,
+      "fin": 31.6
+    },
+    {
+      "texto": "espirales",
+      "inicio": 31.653,
+      "fin": 32.24
+    },
+    {
+      "texto": "apretaditas",
+      "inicio": 32.32,
+      "fin": 33.2
+    },
+    {
+      "texto": "y",
+      "inicio": 33.32,
+      "fin": 33.44
+    },
+    {
+      "texto": "sin",
+      "inicio": 33.5,
+      "fin": 33.68
+    },
+    {
+      "texto": "huecos.",
+      "inicio": 33.76,
+      "fin": 34.4
+    },
+    {
+      "texto": "A",
+      "inicio": 34.8,
+      "fin": 35.2
+    },
+    {
+      "texto": "ese",
+      "inicio": 35.26,
+      "fin": 35.44
+    },
+    {
+      "texto": "giro",
+      "inicio": 35.52,
+      "fin": 35.76
+    },
+    {
+      "texto": "especial",
+      "inicio": 35.822,
+      "fin": 36.32
+    },
+    {
+      "texto": "le",
+      "inicio": 36.4,
+      "fin": 36.56
+    },
+    {
+      "texto": "llaman",
+      "inicio": 36.587,
+      "fin": 36.88
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 37.08,
+      "fin": 37.68
+    },
+    {
+      "texto": "de",
+      "inicio": 37.733,
+      "fin": 37.84
+    },
+    {
+      "texto": "oro.",
+      "inicio": 37.92,
+      "fin": 38.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.72,
+      "fin": 39.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 39.234,
+      "fin": 39.44
+    },
+    {
+      "texto": "las",
+      "inicio": 39.48,
+      "fin": 39.6
+    },
+    {
+      "texto": "semillas",
+      "inicio": 39.64,
+      "fin": 40.0
+    },
+    {
+      "texto": "giran",
+      "inicio": 40.04,
+      "fin": 40.24
+    },
+    {
+      "texto": "así,",
+      "inicio": 40.34,
+      "fin": 40.72
+    },
+    {
+      "texto": "¡las",
+      "inicio": 41.04,
+      "fin": 41.44
+    },
+    {
+      "texto": "espirales",
+      "inicio": 41.52,
+      "fin": 42.0
+    },
+    {
+      "texto": "que",
+      "inicio": 42.02,
+      "fin": 42.08
+    },
+    {
+      "texto": "se",
+      "inicio": 42.133,
+      "fin": 42.24
+    },
+    {
+      "texto": "forman",
+      "inicio": 42.304,
+      "fin": 42.72
+    },
+    {
+      "texto": "salen",
+      "inicio": 42.8,
+      "fin": 43.12
+    },
+    {
+      "texto": "en",
+      "inicio": 43.173,
+      "fin": 43.28
+    },
+    {
+      "texto": "números",
+      "inicio": 43.33,
+      "fin": 43.68
+    },
+    {
+      "texto": "de",
+      "inicio": 43.707,
+      "fin": 43.76
+    },
+    {
+      "texto": "Fibonacci!",
+      "inicio": 43.84,
+      "fin": 44.72
+    },
+    {
+      "texto": "Así",
+      "inicio": 44.987,
+      "fin": 45.68
+    },
+    {
+      "texto": "caben",
+      "inicio": 45.74,
+      "fin": 46.08
+    },
+    {
+      "texto": "más",
+      "inicio": 46.14,
+      "fin": 46.32
+    },
+    {
+      "texto": "semillas",
+      "inicio": 46.38,
+      "fin": 46.96
+    },
+    {
+      "texto": "en",
+      "inicio": 47.04,
+      "fin": 47.2
+    },
+    {
+      "texto": "el",
+      "inicio": 47.227,
+      "fin": 47.28
+    },
+    {
+      "texto": "mismo",
+      "inicio": 47.333,
+      "fin": 47.6
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 47.66,
+      "fin": 48.24
+    }
+  ]
+}

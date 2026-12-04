@@ -1,0 +1,1143 @@
+1
+00:00:00,000 --> 00:00:02,720
+Si abres casi cualquier aparato electrónico, un
+
+2
+00:00:02,770 --> 00:00:05,280
+control remoto, un cargador o un
+
+3
+00:00:05,340 --> 00:00:08,080
+juguete, vas a encontrar una tarjeta verde
+
+4
+00:00:08,160 --> 00:00:09,840
+llena de piezas diminutas.
+
+5
+00:00:10,000 --> 00:00:12,240
+Parece un laberinto imposible.
+
+6
+00:00:12,464 --> 00:00:15,040
+Pero casi todo ese laberinto se
+
+7
+00:00:15,086 --> 00:00:17,360
+construye con unos pocos tipos de piezas.
+
+8
+00:00:17,760 --> 00:00:20,080
+Y tres de ellas aparecen en todas
+
+9
+00:00:20,160 --> 00:00:21,360
+partes:
+
+10
+00:00:21,387 --> 00:00:24,320
+la resistencia, el condensador y
+
+11
+00:00:24,347 --> 00:00:25,200
+el transistor.
+
+12
+00:00:25,600 --> 00:00:28,560
+Si entiendes estas tres, entiendes el
+
+13
+00:00:28,620 --> 00:00:30,480
+idioma básico de la electrónica.
+
+14
+00:00:31,140 --> 00:00:32,320
+¡Hola, atemporales!
+
+15
+00:00:32,368 --> 00:00:34,560
+Bienvenidos al canal donde lo que aprendes
+
+16
+00:00:34,640 --> 00:00:36,320
+no pasa de moda.
+
+17
+00:00:36,360 --> 00:00:38,640
+Soy el profe Edwin, y este video
+
+18
+00:00:38,693 --> 00:00:41,600
+es para estudiantes de noveno a once.
+
+19
+00:00:41,893 --> 00:00:44,000
+Es el segundo de nuestra serie de
+
+20
+00:00:44,057 --> 00:00:45,200
+electrónica.
+
+21
+00:00:45,227 --> 00:00:47,520
+En el primero vimos la pila, que
+
+22
+00:00:47,573 --> 00:00:49,040
+empuja a los electrones.
+
+23
+00:00:49,240 --> 00:00:52,160
+Hoy vemos tres piezas que controlan,
+
+24
+00:00:52,227 --> 00:00:55,120
+guardan y modifican esa corriente.
+
+25
+00:00:55,370 --> 00:00:57,450
+Tengo millones de estos adentro.
+
+26
+00:00:57,590 --> 00:00:59,530
+Por fin voy a saber qué hacen.
+
+27
+00:00:59,797 --> 00:01:01,877
+Y al final, un reto para calcular
+
+28
+00:01:01,930 --> 00:01:03,317
+tu primera resistencia.
+
+29
+00:01:03,717 --> 00:01:05,397
+Empecemos por la resistencia.
+
+30
+00:01:05,690 --> 00:01:08,517
+Su trabajo es frenar la corriente.
+
+31
+00:01:08,741 --> 00:01:11,077
+Imagina una manguera:
+
+32
+00:01:11,130 --> 00:01:13,717
+si aprietas una parte, pasa menos agua.
+
+33
+00:01:13,984 --> 00:01:16,757
+La resistencia hace eso con la electricidad.
+
+34
+00:01:17,024 --> 00:01:19,477
+Se mide en ohmios, en honor a
+
+35
+00:01:19,557 --> 00:01:22,117
+Georg Ohm, que descubrió una ley muy
+
+36
+00:01:22,157 --> 00:01:24,477
+sencilla y muy poderosa.
+
+37
+00:01:24,650 --> 00:01:27,477
+El voltaje es igual a la corriente
+
+38
+00:01:27,577 --> 00:01:28,917
+por la resistencia.
+
+39
+00:01:29,210 --> 00:01:31,558
+Si conoces dos de esos valores,
+
+40
+00:01:31,648 --> 00:01:33,077
+calculas el tercero.
+
+41
+00:01:33,397 --> 00:01:35,797
+Las resistencias tienen rayitas de
+
+42
+00:01:35,857 --> 00:01:37,477
+colores, que son un código.
+
+43
+00:01:37,877 --> 00:01:40,437
+Cada color es un número, y la
+
+44
+00:01:40,483 --> 00:01:43,237
+combinación te dice cuántos ohmios tiene.
+
+45
+00:01:43,757 --> 00:01:45,957
+Y cuando una resistencia frena la
+
+46
+00:01:45,997 --> 00:01:48,677
+corriente, una parte de la energía se
+
+47
+00:01:48,725 --> 00:01:50,237
+convierte en calor.
+
+48
+00:01:50,347 --> 00:01:53,157
+Por eso calientan la tostadora, la plancha
+
+49
+00:01:53,277 --> 00:01:54,437
+y la ducha eléctrica.
+
+50
+00:01:54,837 --> 00:01:56,757
+¿Para qué sirve frenar la corriente?
+
+51
+00:01:56,917 --> 00:01:58,437
+Para muchas cosas.
+
+52
+00:01:58,517 --> 00:01:59,877
+Primero, para proteger.
+
+53
+00:02:00,277 --> 00:02:03,077
+Un LED conectado directo a una pila
+
+54
+00:02:03,104 --> 00:02:05,717
+de nueve voltios se quema, y con
+
+55
+00:02:05,757 --> 00:02:08,197
+una resistencia en el camino funciona perfecto.
+
+56
+00:02:08,637 --> 00:02:10,757
+Segundo, para
+
+57
+00:02:10,807 --> 00:02:11,837
+controlar.
+
+58
+00:02:11,984 --> 00:02:14,117
+La perilla de volumen de un altavoz
+
+59
+00:02:14,184 --> 00:02:16,997
+antiguo es una resistencia que cambia cuando
+
+60
+00:02:17,050 --> 00:02:17,717
+la giras.
+
+61
+00:02:17,984 --> 00:02:19,957
+Se llama potenciómetro.
+
+62
+00:02:20,250 --> 00:02:22,837
+Al girarla, pasa más o menos
+
+63
+00:02:22,877 --> 00:02:25,637
+corriente, y el sonido sube o baja.
+
+64
+00:02:26,317 --> 00:02:29,077
+Y tercero, para producir calor a
+
+65
+00:02:29,125 --> 00:02:31,237
+propósito, como en los calentadores.
+
+66
+00:02:31,437 --> 00:02:34,277
+Hay resistencias de pocos ohmios y de
+
+67
+00:02:34,357 --> 00:02:35,637
+millones de ohmios.
+
+68
+00:02:36,077 --> 00:02:38,277
+Elegir la correcta es una de las
+
+69
+00:02:38,346 --> 00:02:40,917
+primeras habilidades de cualquier persona que
+
+70
+00:02:40,981 --> 00:02:42,117
+diseña circuitos.
+
+71
+00:02:42,517 --> 00:02:43,797
+Segundo componente:
+
+72
+00:02:43,850 --> 00:02:46,597
+el condensador, también llamado capacitor.
+
+73
+00:02:46,837 --> 00:02:49,717
+Por dentro tiene dos placas de metal
+
+74
+00:02:49,797 --> 00:02:52,357
+muy cerquita, separadas por un material
+
+75
+00:02:52,397 --> 00:02:53,237
+aislante.
+
+76
+00:02:53,374 --> 00:02:56,037
+Cuando lo conectas a una pila, en
+
+77
+00:02:56,077 --> 00:02:58,597
+una placa se acumulan cargas positivas y
+
+78
+00:02:58,650 --> 00:03:00,357
+en la otra, negativas.
+
+79
+00:03:00,624 --> 00:03:02,917
+Así guarda energía en un campo
+
+80
+00:03:02,957 --> 00:03:03,637
+eléctrico.
+
+81
+00:03:03,957 --> 00:03:06,597
+Es como un tanque de agua pequeño:
+
+82
+00:03:06,650 --> 00:03:09,077
+se llena rápido y se vacía rápido.
+
+83
+00:03:09,237 --> 00:03:10,997
+Su capacidad se mide en
+
+84
+00:03:11,097 --> 00:03:13,717
+faradios, en honor a Michael
+
+85
+00:03:13,777 --> 00:03:14,597
+Faraday.
+
+86
+00:03:14,864 --> 00:03:17,717
+Un faradio es enorme, por
+
+87
+00:03:17,777 --> 00:03:20,677
+eso casi siempre verás microfaradios
+
+88
+00:03:20,877 --> 00:03:22,917
+o nanofaradios.
+
+89
+00:03:23,197 --> 00:03:24,197
+Y cuidado:
+
+90
+00:03:24,357 --> 00:03:26,997
+los condensadores grandes, como los de un
+
+91
+00:03:27,045 --> 00:03:30,037
+televisor o un microondas, pueden quedar
+
+92
+00:03:30,117 --> 00:03:33,077
+cargados aunque el aparato esté desconectado.
+
+93
+00:03:33,277 --> 00:03:36,197
+Nunca abras esos aparatos.
+
+94
+00:03:36,597 --> 00:03:38,197
+¿Y para qué sirve guardar un poquito
+
+95
+00:03:38,224 --> 00:03:38,837
+de energía?
+
+96
+00:03:38,997 --> 00:03:41,477
+Primero, para soltarla de
+
+97
+00:03:41,557 --> 00:03:42,037
+golpe.
+
+98
+00:03:42,117 --> 00:03:44,037
+El flash de una cámara carga un
+
+99
+00:03:44,085 --> 00:03:46,997
+condensador durante unos segundos y lo
+
+100
+00:03:47,061 --> 00:03:49,477
+descarga en una milésima de
+
+101
+00:03:49,527 --> 00:03:50,477
+segundo.
+
+102
+00:03:50,627 --> 00:03:52,677
+Segundo, para suavizar.
+
+103
+00:03:52,877 --> 00:03:55,717
+Los cargadores usan condensadores que llenan los
+
+104
+00:03:55,777 --> 00:03:58,437
+huecos cuando el voltaje baja, y así
+
+105
+00:03:58,464 --> 00:04:01,237
+la corriente sale pareja, sin saltos.
+
+106
+00:04:01,557 --> 00:04:03,277
+Y tercero, y esto te va a
+
+107
+00:04:03,307 --> 00:04:04,437
+encantar:
+
+108
+00:04:04,464 --> 00:04:06,357
+tu pantalla táctil.
+
+109
+00:04:06,397 --> 00:04:08,597
+Debajo del vidrio hay una cuadrícula de
+
+110
+00:04:08,645 --> 00:04:10,837
+condensadores diminutos.
+
+111
+00:04:10,864 --> 00:04:13,717
+Tu dedo conduce un poquito la electricidad,
+
+112
+00:04:13,757 --> 00:04:16,197
+y cuando tocas la pantalla, cambia la
+
+113
+00:04:16,245 --> 00:04:19,077
+capacidad de los condensadores de ese punto.
+
+114
+00:04:19,130 --> 00:04:21,957
+Así el celular sabe dónde tocaste.
+
+115
+00:04:21,997 --> 00:04:24,517
+Por eso no funciona con guantes gruesos.
+
+116
+00:04:24,917 --> 00:04:26,757
+Aquí está el error típico.
+
+117
+00:04:26,864 --> 00:04:29,317
+En el laboratorio de Tecnología, muchos estudiantes
+
+118
+00:04:29,370 --> 00:04:31,957
+me dicen que el condensador es como
+
+119
+00:04:32,017 --> 00:04:34,837
+una pila pequeña, porque guarda electricidad.
+
+120
+00:04:35,024 --> 00:04:37,637
+Se parecen, pero son muy distintos.
+
+121
+00:04:37,824 --> 00:04:40,117
+La pila guarda energía en sustancias
+
+122
+00:04:40,170 --> 00:04:43,157
+químicas, y la suelta despacio, durante
+
+123
+00:04:43,224 --> 00:04:45,957
+horas o días, con un voltaje casi
+
+124
+00:04:46,024 --> 00:04:46,757
+constante.
+
+125
+00:04:47,024 --> 00:04:49,877
+El condensador la guarda en un campo
+
+126
+00:04:49,937 --> 00:04:51,717
+eléctrico entre sus placas.
+
+127
+00:04:51,904 --> 00:04:53,557
+No hay reacción química.
+
+128
+00:04:53,744 --> 00:04:55,797
+Se carga y se descarga en
+
+129
+00:04:55,877 --> 00:04:58,757
+segundos, o en milésimas de segundo, y
+
+130
+00:04:58,810 --> 00:05:00,917
+su voltaje cae muy rápido.
+
+131
+00:05:01,045 --> 00:05:03,717
+Para que lo vean, hacemos el experimento
+
+132
+00:05:03,777 --> 00:05:04,837
+que te muestro ahora.
+
+133
+00:05:04,963 --> 00:05:07,717
+Cuando lo ven con sus propios ojos,
+
+134
+00:05:07,770 --> 00:05:08,597
+ya no lo olvidan.
+
+135
+00:05:08,997 --> 00:05:11,397
+Este experimento lo puedes armar con ayuda
+
+136
+00:05:11,424 --> 00:05:13,237
+de tu profesor en el laboratorio.
+
+137
+00:05:13,497 --> 00:05:16,437
+Conecta una pila de nueve voltios, una
+
+138
+00:05:16,506 --> 00:05:19,237
+resistencia de cuatrocientos setenta ohmios
+
+139
+00:05:19,397 --> 00:05:20,357
+y un LED.
+
+140
+00:05:20,704 --> 00:05:23,477
+Ahora pon un condensador grande, de
+
+141
+00:05:23,537 --> 00:05:26,437
+mil microfaradios, conectado en paralelo
+
+142
+00:05:26,477 --> 00:05:29,397
+con el LED, respetando su polaridad,
+
+143
+00:05:29,443 --> 00:05:32,037
+porque estos condensadores también tienen un lado
+
+144
+00:05:32,104 --> 00:05:32,757
+positivo.
+
+145
+00:05:32,951 --> 00:05:35,877
+Cuando desconectas la pila,
+
+146
+00:05:35,897 --> 00:05:37,637
+¡el LED no se apaga de golpe!
+
+147
+00:05:37,824 --> 00:05:40,117
+Se va apagando poco a poco, en
+
+148
+00:05:40,165 --> 00:05:41,157
+unos segundos.
+
+149
+00:05:41,450 --> 00:05:44,437
+El condensador está soltando la energía que
+
+150
+00:05:44,490 --> 00:05:44,997
+guardó.
+
+151
+00:05:45,290 --> 00:05:47,557
+El tiempo de carga y descarga
+
+152
+00:05:47,660 --> 00:05:49,877
+depende de la resistencia y del
+
+153
+00:05:49,941 --> 00:05:50,837
+condensador.
+
+154
+00:05:51,077 --> 00:05:53,797
+Por ejemplo, diez mil ohmios
+
+155
+00:05:53,877 --> 00:05:56,277
+por cien microfaradios da un
+
+156
+00:05:56,367 --> 00:05:57,557
+segundo.
+
+157
+00:05:57,744 --> 00:06:00,197
+Así funcionan muchos temporizadores.
+
+158
+00:06:00,597 --> 00:06:02,917
+Tercer componente, y el más
+
+159
+00:06:02,982 --> 00:06:04,997
+importante del mundo moderno:
+
+160
+00:06:05,050 --> 00:06:06,037
+el transistor.
+
+161
+00:06:06,570 --> 00:06:08,677
+Tiene tres patas.
+
+162
+00:06:08,789 --> 00:06:11,717
+Imagina una llave de agua enorme que
+
+163
+00:06:11,770 --> 00:06:13,717
+se abre con una palanquita
+
+164
+00:06:13,770 --> 00:06:14,917
+diminuta.
+
+165
+00:06:15,057 --> 00:06:17,477
+Con un empujoncito en la palanca,
+
+166
+00:06:17,547 --> 00:06:19,717
+controlas un chorro gigante.
+
+167
+00:06:20,010 --> 00:06:22,597
+Así funciona el transistor:
+
+168
+00:06:22,657 --> 00:06:24,757
+una corriente pequeña en una de sus
+
+169
+00:06:24,817 --> 00:06:27,717
+patas controla una corriente mucho más
+
+170
+00:06:27,808 --> 00:06:30,317
+grande entre las otras dos.
+
+171
+00:06:30,517 --> 00:06:32,677
+Tiene dos trabajos principales.
+
+172
+00:06:32,997 --> 00:06:35,557
+Puede ser un interruptor sin manos, que
+
+173
+00:06:35,605 --> 00:06:37,797
+deja pasar la corriente o no:
+
+174
+00:06:37,997 --> 00:06:40,917
+encendido o apagado, uno
+
+175
+00:06:41,117 --> 00:06:41,797
+o cero.
+
+176
+00:06:42,277 --> 00:06:44,997
+Y puede ser un amplificador:
+
+177
+00:06:45,024 --> 00:06:47,157
+toma la señal débil de un micrófono
+
+178
+00:06:47,237 --> 00:06:49,237
+y la convierte en una señal fuerte
+
+179
+00:06:49,301 --> 00:06:50,357
+para el altavoz.
+
+180
+00:06:50,917 --> 00:06:51,717
+Ojo:
+
+181
+00:06:52,010 --> 00:06:54,157
+no fabrica energía.
+
+182
+00:06:54,245 --> 00:06:56,197
+Solo controla la que viene de la
+
+183
+00:06:56,277 --> 00:06:56,917
+fuente.
+
+184
+00:06:57,317 --> 00:07:00,277
+Archivo de finales de dos mil veinticinco:
+
+185
+00:07:00,344 --> 00:07:03,157
+empezó la fabricación de chips con tecnología
+
+186
+00:07:03,237 --> 00:07:04,757
+de dos nanómetros.
+
+187
+00:07:05,024 --> 00:07:05,504
+Así es.
+
+188
+00:07:05,544 --> 00:07:08,544
+A finales de dos mil veinticinco, la
+
+189
+00:07:08,594 --> 00:07:11,584
+empresa taiwanesa TSMC, que fabrica
+
+190
+00:07:11,651 --> 00:07:13,824
+chips para muchas marcas de celulares y
+
+191
+00:07:13,881 --> 00:07:16,864
+computadores, empezó a producir en volumen
+
+192
+00:07:16,917 --> 00:07:19,184
+su tecnología de dos nanómetros.
+
+193
+00:07:19,531 --> 00:07:22,464
+Un nanómetro es una millonésima de
+
+194
+00:07:22,524 --> 00:07:23,184
+milímetro.
+
+195
+00:07:23,477 --> 00:07:26,464
+Un cabello humano mide decenas de miles
+
+196
+00:07:26,491 --> 00:07:27,424
+de nanómetros.
+
+197
+00:07:27,724 --> 00:07:30,544
+Estos chips usan un nuevo tipo de
+
+198
+00:07:30,617 --> 00:07:32,144
+transistor, llamado de
+
+199
+00:07:32,244 --> 00:07:35,024
+nanohojas, en el que la compuerta
+
+200
+00:07:35,136 --> 00:07:37,904
+rodea el canal por todos los lados,
+
+201
+00:07:37,952 --> 00:07:40,864
+para controlarlo mejor y gastar menos energía.
+
+202
+00:07:41,184 --> 00:07:43,824
+Hoy, un solo chip para
+
+203
+00:07:43,874 --> 00:07:46,624
+inteligencia artificial puede tener más de
+
+204
+00:07:46,684 --> 00:07:49,424
+doscientos mil millones de transistores.
+
+205
+00:07:49,744 --> 00:07:52,144
+Y cada uno hace lo mismo que
+
+206
+00:07:52,171 --> 00:07:53,664
+el de la escena anterior:
+
+207
+00:07:53,744 --> 00:07:55,584
+abrir o cerrar el paso.
+
+208
+00:07:55,984 --> 00:07:58,464
+¡Portal del tiempo, activado!
+
+209
+00:07:58,672 --> 00:07:59,824
+Destino:
+
+210
+00:07:59,934 --> 00:08:02,624
+Estados Unidos, diciembre de
+
+211
+00:08:02,704 --> 00:08:04,944
+mil novecientos cuarenta y siete.
+
+212
+00:08:05,211 --> 00:08:07,531
+Antes del transistor, los aparatos
+
+213
+00:08:07,588 --> 00:08:10,251
+electrónicos usaban tubos de
+
+214
+00:08:10,311 --> 00:08:10,811
+vacío.
+
+215
+00:08:10,971 --> 00:08:12,411
+Eran como bombillas:
+
+216
+00:08:12,511 --> 00:08:15,291
+grandes, calientes y se dañaban con
+
+217
+00:08:15,339 --> 00:08:16,091
+frecuencia.
+
+218
+00:08:16,431 --> 00:08:19,211
+Uno de los primeros computadores
+
+219
+00:08:19,291 --> 00:08:21,771
+usaba miles de ellos y
+
+220
+00:08:21,835 --> 00:08:24,291
+ocupaba un salón entero.
+
+221
+00:08:24,571 --> 00:08:27,051
+En diciembre de mil novecientos cuarenta y
+
+222
+00:08:27,131 --> 00:08:29,611
+siete, en los Laboratorios Bell,
+
+223
+00:08:29,835 --> 00:08:32,331
+John Bardeen y Walter
+
+224
+00:08:32,464 --> 00:08:35,211
+Brattain, del grupo de William
+
+225
+00:08:35,278 --> 00:08:37,851
+Shockley, construyeron el primer
+
+226
+00:08:37,916 --> 00:08:38,731
+transistor.
+
+227
+00:08:39,031 --> 00:08:41,851
+Era un aparatito con un trozo de
+
+228
+00:08:41,931 --> 00:08:43,931
+germanio y láminas de oro.
+
+229
+00:08:44,231 --> 00:08:46,891
+Por ese invento, los tres
+
+230
+00:08:46,944 --> 00:08:49,451
+recibieron el Premio Nobel de Física
+
+231
+00:08:49,638 --> 00:08:52,171
+en mil novecientos cincuenta y seis.
+
+232
+00:08:52,531 --> 00:08:55,451
+Del transistor nacieron los
+
+233
+00:08:55,508 --> 00:08:57,851
+radios portátiles, los computadores
+
+234
+00:08:57,908 --> 00:08:59,771
+personales y tu celular.
+
+235
+00:09:00,171 --> 00:09:00,811
+Tu reto.
+
+236
+00:09:00,891 --> 00:09:03,451
+Quieres encender un LED rojo con una
+
+237
+00:09:03,531 --> 00:09:05,131
+pila de nueve voltios.
+
+238
+00:09:05,504 --> 00:09:08,331
+El LED necesita dos voltios
+
+239
+00:09:08,451 --> 00:09:11,371
+y una corriente de veinte miliamperios,
+
+240
+00:09:11,424 --> 00:09:13,931
+es decir, cero coma cero dos
+
+241
+00:09:14,091 --> 00:09:14,971
+amperios.
+
+242
+00:09:15,531 --> 00:09:17,851
+¿Qué resistencia necesitas?
+
+243
+00:09:18,411 --> 00:09:19,051
+A:
+
+244
+00:09:19,195 --> 00:09:21,611
+trescientos cincuenta ohmios.
+
+245
+00:09:22,251 --> 00:09:22,971
+B:
+
+246
+00:09:23,085 --> 00:09:24,651
+cuatro coma cinco
+
+247
+00:09:24,811 --> 00:09:26,251
+ohmios.
+
+248
+00:09:26,571 --> 00:09:26,971
+C:
+
+249
+00:09:27,291 --> 00:09:29,291
+cero coma treinta y cinco
+
+250
+00:09:29,478 --> 00:09:31,051
+ohmios.
+
+251
+00:09:31,231 --> 00:09:32,731
+Cinco segundos.
+
+252
+00:09:33,571 --> 00:09:36,251
+¡La respuesta es la
+
+253
+00:09:36,451 --> 00:09:36,811
+A!
+
+254
+00:09:37,024 --> 00:09:39,531
+La resistencia tiene que quedarse con
+
+255
+00:09:39,691 --> 00:09:42,571
+siete voltios, nueve menos dos.
+
+256
+00:09:42,811 --> 00:09:45,691
+Y siete dividido entre cero coma cero
+
+257
+00:09:45,751 --> 00:09:48,331
+dos da trescientos cincuenta
+
+258
+00:09:48,491 --> 00:09:49,291
+ohmios.
+
+259
+00:09:49,731 --> 00:09:52,571
+Ese valor no se fabrica, así que
+
+260
+00:09:52,619 --> 00:09:55,051
+eliges el siguiente más alto,
+
+261
+00:09:55,120 --> 00:09:57,851
+cuatrocientos setenta, para cuidar el
+
+262
+00:09:57,931 --> 00:09:58,331
+LED.
+
+263
+00:09:58,624 --> 00:10:00,571
+Cuéntame en los comentarios:
+
+264
+00:10:00,731 --> 00:10:02,011
+¿lo calculaste bien?
+
+265
+00:10:02,411 --> 00:10:03,291
+Repasemos.
+
+266
+00:10:03,451 --> 00:10:04,411
+Uno:
+
+267
+00:10:04,438 --> 00:10:07,211
+la resistencia frena la corriente,
+
+268
+00:10:07,278 --> 00:10:09,131
+protege y produce calor.
+
+269
+00:10:09,344 --> 00:10:12,091
+Su ley es voltaje igual a
+
+270
+00:10:12,171 --> 00:10:14,091
+corriente por resistencia.
+
+271
+00:10:14,391 --> 00:10:15,371
+Dos:
+
+272
+00:10:15,584 --> 00:10:18,251
+el condensador guarda energía en un
+
+273
+00:10:18,318 --> 00:10:20,651
+campo eléctrico y la suelta muy
+
+274
+00:10:20,731 --> 00:10:21,851
+rápido:
+
+275
+00:10:21,931 --> 00:10:24,891
+flashes, filtros y pantallas táctiles.
+
+276
+00:10:25,331 --> 00:10:26,171
+Tres:
+
+277
+00:10:26,384 --> 00:10:29,371
+el transistor es un interruptor y un
+
+278
+00:10:29,419 --> 00:10:30,331
+amplificador.
+
+279
+00:10:30,571 --> 00:10:33,371
+Y con millones de interruptores se construyen
+
+280
+00:10:33,411 --> 00:10:36,171
+las compuertas lógicas, el tema del
+
+281
+00:10:36,251 --> 00:10:38,331
+último video de esta serie.
+
+282
+00:10:38,651 --> 00:10:41,211
+Antes, viajaremos a Egipto
+
+283
+00:10:41,323 --> 00:10:44,171
+para ver la geometría de las pirámides.
+
+284
+00:10:45,471 --> 00:10:46,451
+Recuerda:
+
+285
+00:10:46,544 --> 00:10:48,811
+lo que aprendes hoy, te sirve
+
+286
+00:10:48,931 --> 00:10:49,851
+siempre.

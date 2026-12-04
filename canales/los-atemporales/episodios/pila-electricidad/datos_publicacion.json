@@ -1,0 +1,80 @@
+{
+  "titulo": "¿De dónde sale la electricidad de una pila y por qué se descarga?",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "El control remoto deja de funcionar. Sacas las pilas, las calientas un poco con las manos, las vuelves a poner, y funciona un ratito más. ¿Te ha pasado? Esa pila no tiene cables, no está conectada a la pared, y aun así enciende cosas durante meses. ¿De dónde sale su electricidad? ¿Y qué es exactamente lo que se gasta? Un video animado de ciencia para estudiantes de bachillerato (8.º a 11.º).",
+  "aprenderas": [
+    "Una pila es una reacción química encerrada",
+    "Oxidación y reducción",
+    "Qué es el voltaje",
+    "Celdas en serie",
+    "La pila no está llena de electricidad",
+    "Por qué se descarga y por qué revive un poquito"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "Una pila es una reacción química encerrada",
+    "04": "Oxidación y reducción",
+    "05": "Qué es el voltaje",
+    "06": "Celdas en serie",
+    "07": "El error típico: la pila no está llena de electricidad",
+    "08": "Por qué se descarga y por qué revive un poquito",
+    "09": "Experimento: la pila de limón",
+    "10": "Caso actual: baterías de sal",
+    "11": "Curiosidad histórica: Volta y su columna",
+    "12": "Reto final",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Una celda tiene dos electrodos de materiales distintos y un electrolito. En el ánodo hay oxidación (libera electrones) y en el cátodo reducción. Los electrones van por el circuito externo y los iones se mueven por dentro. Fuente: https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/20%3A_Electrochemistry",
+    "Una pila alcalina AA (cinc y dióxido de manganeso) da 1,5 V. Una batería de 9 V tiene por dentro 6 celdas de 1,5 V en serie. Fuente: https://www.duracell.com/en-us/technology/alkaline/ (fichas técnicas) · https://www.energizer.com/",
+    "Una pila de limón con un clavo galvanizado (cinc) y un alambre de cobre da unos 0,9 V. Tres en serie dan unos 2,7 V. Fuente: https://www.scientificamerican.com/article/generate-electricity-with-a-lemon/",
+    "Se descarga porque se gastan los reactivos (el cinc se oxida) y la resistencia interna aumenta. En una recargable, una corriente externa invierte la reacción, pero cada ciclo la desgasta un poco. Fuente: https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+    "Caso actual — CATL lanzó en abril de 2025 su marca de baterías de ion de sodio Naxtra (hasta 175 Wh/kg). En septiembre de 2025 pasó la norma china de seguridad GB 38031-2025 y a comienzos de 2026 empezó a llegar a autos de pasajeros (Changan). Fuentes: https://carnewschina.com/2025/09/08/catls-naxtra-sodium-ion-passes-new-national-safety-standards-ready-for-mass-production/ · https://cnevpost.com/2026/02/05/catl-sodium-batteries-begin-deployment-in-production-passenger-vehicles/",
+    "Argentina, Bolivia y Chile tienen gran parte de los recursos de litio del mundo (el «triángulo del litio»). Fuente: USGS Mineral Commodity Summaries 2025, Lithium, https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lithium.pdf",
+    "Volta anunció su pila en una carta a la Royal Society (20 mar 1800). La hizo con discos de cinc y de cobre o plata, separados por cartón empapado en salmuera. Fuente: https://www.britannica.com/biography/Alessandro-Volta"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Electrónica",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "cómo funciona una pila",
+    "de dónde sale la electricidad de una pila",
+    "qué es el voltaje",
+    "pila de limón",
+    "ion de sodio",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Electrónica básica",
+  "programar": "2027-02-24 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Una pila NO está llena de electricidad 🔋 #shorts",
+      "descripcion": "Adentro hay dos materiales distintos, cinc y dióxido de manganeso, separados por una pasta. El cinc suelta electrones, que solo pueden viajar por el cable hasta el otro polo. Los electrones ya estaban en el cable: la pila solo los empuja. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "cómo funciona una pila",
+        "de dónde sale la electricidad de una pila",
+        "qué es el voltaje"
+      ],
+      "programar": "2027-02-25 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Enciende un LED con limones 🍋 #shorts",
+      "descripcion": "En cada limón hay un clavo galvanizado, que tiene cinc, y un alambre de cobre. El jugo de limón hace de electrolito. Cada limón da casi un voltio. Conéctalos en serie, el cobre de uno con el clavo del siguiente, y tendrás unos dos coma siete voltios. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "cómo funciona una pila",
+        "de dónde sale la electricidad de una pila",
+        "qué es el voltaje"
+      ],
+      "programar": "2027-02-26 18:00"
+    }
+  ]
+}

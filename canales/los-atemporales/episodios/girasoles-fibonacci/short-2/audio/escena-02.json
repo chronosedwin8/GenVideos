@@ -1,0 +1,311 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "¡Trece! La regla es sumar los dos números anteriores. Cinco más ocho, trece. Ocho más trece, veintiuno. Es la sucesión de Fibonacci, y nació hace más de ochocientos años con un problema de conejos. Hoy la encontramos en los pétalos de las flores, en las piñas y en las espirales de los girasoles. Siguiente número: treinta y cuatro. Fácil.",
+  "texto_tts": "¡Trece! La regla es sumar los dos números anteriores. Cinco más ocho, trece. Ocho más trece, veintiuno. Es la sucesión de Fibonacci, y nació hace más de ochocientos años con un problema de conejos. Hoy la encontramos en los pétalos de las flores, en las piñas y en las espirales de los girasoles. {tempo}Siguiente número: treinta y cuatro. Fácil.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 29.77,
+  "palabras": [
+    {
+      "texto": "¡Trece!",
+      "inicio": 0.0,
+      "fin": 0.72
+    },
+    {
+      "texto": "La",
+      "inicio": 0.987,
+      "fin": 1.52
+    },
+    {
+      "texto": "regla",
+      "inicio": 1.58,
+      "fin": 1.92
+    },
+    {
+      "texto": "es",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "sumar",
+      "inicio": 2.14,
+      "fin": 2.4
+    },
+    {
+      "texto": "los",
+      "inicio": 2.46,
+      "fin": 2.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "números",
+      "inicio": 2.85,
+      "fin": 3.2
+    },
+    {
+      "texto": "anteriores.",
+      "inicio": 3.26,
+      "fin": 4.08
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 4.24,
+      "fin": 4.8
+    },
+    {
+      "texto": "más",
+      "inicio": 4.88,
+      "fin": 5.12
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "texto": "trece.",
+      "inicio": 5.78,
+      "fin": 6.96
+    },
+    {
+      "texto": "Ocho",
+      "inicio": 7.24,
+      "fin": 7.68
+    },
+    {
+      "texto": "más",
+      "inicio": 7.76,
+      "fin": 8.0
+    },
+    {
+      "texto": "trece,",
+      "inicio": 8.04,
+      "fin": 9.12
+    },
+    {
+      "texto": "veintiuno.",
+      "inicio": 9.147,
+      "fin": 10.4
+    },
+    {
+      "texto": "Es",
+      "inicio": 10.64,
+      "fin": 11.12
+    },
+    {
+      "texto": "la",
+      "inicio": 11.2,
+      "fin": 11.36
+    },
+    {
+      "texto": "sucesión",
+      "inicio": 11.413,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "Fibonacci,",
+      "inicio": 12.072,
+      "fin": 12.88
+    },
+    {
+      "texto": "y",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "texto": "nació",
+      "inicio": 13.0,
+      "fin": 13.44
+    },
+    {
+      "texto": "hace",
+      "inicio": 13.52,
+      "fin": 13.84
+    },
+    {
+      "texto": "más",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "de",
+      "inicio": 14.027,
+      "fin": 14.08
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 14.14,
+      "fin": 14.96
+    },
+    {
+      "texto": "años",
+      "inicio": 15.12,
+      "fin": 15.76
+    },
+    {
+      "texto": "con",
+      "inicio": 15.82,
+      "fin": 16.0
+    },
+    {
+      "texto": "un",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "problema",
+      "inicio": 16.213,
+      "fin": 16.64
+    },
+    {
+      "texto": "de",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "conejos.",
+      "inicio": 16.864,
+      "fin": 17.52
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 17.72,
+      "fin": 18.32
+    },
+    {
+      "texto": "la",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "encontramos",
+      "inicio": 18.46,
+      "fin": 19.28
+    },
+    {
+      "texto": "en",
+      "inicio": 19.333,
+      "fin": 19.44
+    },
+    {
+      "texto": "los",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "pétalos",
+      "inicio": 19.68,
+      "fin": 20.08
+    },
+    {
+      "texto": "de",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "las",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "flores,",
+      "inicio": 20.38,
+      "fin": 21.2
+    },
+    {
+      "texto": "en",
+      "inicio": 21.253,
+      "fin": 21.36
+    },
+    {
+      "texto": "las",
+      "inicio": 21.4,
+      "fin": 21.52
+    },
+    {
+      "texto": "piñas",
+      "inicio": 21.627,
+      "fin": 22.24
+    },
+    {
+      "texto": "y",
+      "inicio": 22.52,
+      "fin": 22.8
+    },
+    {
+      "texto": "en",
+      "inicio": 22.827,
+      "fin": 22.88
+    },
+    {
+      "texto": "las",
+      "inicio": 22.92,
+      "fin": 23.04
+    },
+    {
+      "texto": "espirales",
+      "inicio": 23.12,
+      "fin": 23.68
+    },
+    {
+      "texto": "de",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "los",
+      "inicio": 23.78,
+      "fin": 23.84
+    },
+    {
+      "texto": "girasoles.",
+      "inicio": 23.9,
+      "fin": 25.04
+    },
+    {
+      "texto": "Siguiente",
+      "inicio": 25.29,
+      "fin": 25.77,
+      "voz": "tempo"
+    },
+    {
+      "texto": "número:",
+      "inicio": 25.816,
+      "fin": 26.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "treinta",
+      "inicio": 26.37,
+      "fin": 27.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 27.25,
+      "fin": 27.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 27.359,
+      "fin": 27.93,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Fácil.",
+      "inicio": 28.29,
+      "fin": 29.77,
+      "voz": "tempo"
+    }
+  ]
+}

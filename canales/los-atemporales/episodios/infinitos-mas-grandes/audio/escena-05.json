@@ -1,0 +1,545 @@
+{
+  "num": "05",
+  "titulo": "El hotel infinito",
+  "texto": "Para sentirlo mejor, visitemos el hotel infinito, una idea del matemático David Hilbert. El hotel tiene infinitas habitaciones, y todas están ocupadas. Llega un viajero nuevo. ¿Hay lugar? En un hotel normal, no. En este, sí. El administrador pide que cada huésped se pase a la habitación siguiente: el de la uno a la dos, el de la dos a la tres, y así. Nadie queda sin habitación, y la uno queda libre. Ahora llega un bus con infinitos pasajeros. Fácil: cada huésped se pasa a la habitación del doble de su número. Así quedan libres todas las habitaciones impares, que también son infinitas. ¡Y caben todos!",
+  "texto_tts": "Para sentirlo mejor, visitemos el hotel infinito, una idea del matemático David Hilbert. El hotel tiene infinitas habitaciones, y todas están ocupadas. Llega un viajero nuevo. ¿Hay lugar? En un hotel normal, no. En este, sí. El administrador pide que cada huésped se pase a la habitación siguiente: el de la uno a la dos, el de la dos a la tres, y así. Nadie queda sin habitación, y la uno queda libre. Ahora llega un bus con infinitos pasajeros. Fácil: cada huésped se pasa a la habitación del doble de su número. Así quedan libres todas las habitaciones impares, que también son infinitas. ¡Y caben todos!",
+  "modelo": "eleven_v3",
+  "duracion": 50.8,
+  "palabras": [
+    {
+      "texto": "Para",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "sentirlo",
+      "inicio": 0.217,
+      "fin": 0.64
+    },
+    {
+      "texto": "mejor,",
+      "inicio": 0.72,
+      "fin": 1.68
+    },
+    {
+      "texto": "visitemos",
+      "inicio": 1.72,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.4,
+      "fin": 2.56
+    },
+    {
+      "texto": "hotel",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "infinito,",
+      "inicio": 2.95,
+      "fin": 3.92
+    },
+    {
+      "texto": "una",
+      "inicio": 3.96,
+      "fin": 4.08
+    },
+    {
+      "texto": "idea",
+      "inicio": 4.144,
+      "fin": 4.4
+    },
+    {
+      "texto": "del",
+      "inicio": 4.44,
+      "fin": 4.56
+    },
+    {
+      "texto": "matemático",
+      "inicio": 4.62,
+      "fin": 5.36
+    },
+    {
+      "texto": "David",
+      "inicio": 5.453,
+      "fin": 5.92
+    },
+    {
+      "texto": "Hilbert.",
+      "inicio": 6.0,
+      "fin": 6.64
+    },
+    {
+      "texto": "El",
+      "inicio": 7.013,
+      "fin": 7.76
+    },
+    {
+      "texto": "hotel",
+      "inicio": 7.8,
+      "fin": 8.0
+    },
+    {
+      "texto": "tiene",
+      "inicio": 8.053,
+      "fin": 8.32
+    },
+    {
+      "texto": "infinitas",
+      "inicio": 8.39,
+      "fin": 9.04
+    },
+    {
+      "texto": "habitaciones,",
+      "inicio": 9.093,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.2,
+      "fin": 10.24
+    },
+    {
+      "texto": "todas",
+      "inicio": 10.307,
+      "fin": 10.64
+    },
+    {
+      "texto": "están",
+      "inicio": 10.693,
+      "fin": 10.96
+    },
+    {
+      "texto": "ocupadas.",
+      "inicio": 11.024,
+      "fin": 11.84
+    },
+    {
+      "texto": "Llega",
+      "inicio": 12.32,
+      "fin": 13.0
+    },
+    {
+      "texto": "un",
+      "inicio": 13.013,
+      "fin": 13.04
+    },
+    {
+      "texto": "viajero",
+      "inicio": 13.1,
+      "fin": 13.44
+    },
+    {
+      "texto": "nuevo.",
+      "inicio": 13.52,
+      "fin": 14.0
+    },
+    {
+      "texto": "¿Hay",
+      "inicio": 14.28,
+      "fin": 14.64
+    },
+    {
+      "texto": "lugar?",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "En",
+      "inicio": 15.493,
+      "fin": 16.08
+    },
+    {
+      "texto": "un",
+      "inicio": 16.107,
+      "fin": 16.16
+    },
+    {
+      "texto": "hotel",
+      "inicio": 16.213,
+      "fin": 16.48
+    },
+    {
+      "texto": "normal,",
+      "inicio": 16.537,
+      "fin": 17.36
+    },
+    {
+      "texto": "no.",
+      "inicio": 17.493,
+      "fin": 18.24
+    },
+    {
+      "texto": "En",
+      "inicio": 18.4,
+      "fin": 18.72
+    },
+    {
+      "texto": "este,",
+      "inicio": 18.8,
+      "fin": 19.52
+    },
+    {
+      "texto": "sí.",
+      "inicio": 19.653,
+      "fin": 20.0
+    },
+    {
+      "texto": "El",
+      "inicio": 20.373,
+      "fin": 21.12
+    },
+    {
+      "texto": "administrador",
+      "inicio": 21.168,
+      "fin": 21.84
+    },
+    {
+      "texto": "pide",
+      "inicio": 21.88,
+      "fin": 22.08
+    },
+    {
+      "texto": "que",
+      "inicio": 22.14,
+      "fin": 22.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 22.368,
+      "fin": 22.56
+    },
+    {
+      "texto": "huésped",
+      "inicio": 22.613,
+      "fin": 23.12
+    },
+    {
+      "texto": "se",
+      "inicio": 23.2,
+      "fin": 23.36
+    },
+    {
+      "texto": "pase",
+      "inicio": 23.42,
+      "fin": 23.599
+    },
+    {
+      "texto": "a",
+      "inicio": 23.6,
+      "fin": 23.601
+    },
+    {
+      "texto": "la",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "habitación",
+      "inicio": 23.72,
+      "fin": 24.16
+    },
+    {
+      "texto": "siguiente:",
+      "inicio": 24.232,
+      "fin": 25.52
+    },
+    {
+      "texto": "el",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "de",
+      "inicio": 25.653,
+      "fin": 25.76
+    },
+    {
+      "texto": "la",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 25.9,
+      "fin": 26.08
+    },
+    {
+      "texto": "a",
+      "inicio": 26.12,
+      "fin": 26.16
+    },
+    {
+      "texto": "la",
+      "inicio": 26.213,
+      "fin": 26.32
+    },
+    {
+      "texto": "dos,",
+      "inicio": 26.4,
+      "fin": 26.88
+    },
+    {
+      "texto": "el",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "de",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "la",
+      "inicio": 27.147,
+      "fin": 27.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.26,
+      "fin": 27.44
+    },
+    {
+      "texto": "a",
+      "inicio": 27.48,
+      "fin": 27.52
+    },
+    {
+      "texto": "la",
+      "inicio": 27.573,
+      "fin": 27.68
+    },
+    {
+      "texto": "tres,",
+      "inicio": 27.76,
+      "fin": 28.32
+    },
+    {
+      "texto": "y",
+      "inicio": 28.36,
+      "fin": 28.4
+    },
+    {
+      "texto": "así.",
+      "inicio": 28.5,
+      "fin": 29.36
+    },
+    {
+      "texto": "Nadie",
+      "inicio": 29.5,
+      "fin": 30.0
+    },
+    {
+      "texto": "queda",
+      "inicio": 30.053,
+      "fin": 30.32
+    },
+    {
+      "texto": "sin",
+      "inicio": 30.38,
+      "fin": 30.56
+    },
+    {
+      "texto": "habitación,",
+      "inicio": 30.6,
+      "fin": 31.28
+    },
+    {
+      "texto": "y",
+      "inicio": 31.48,
+      "fin": 31.68
+    },
+    {
+      "texto": "la",
+      "inicio": 31.733,
+      "fin": 31.84
+    },
+    {
+      "texto": "uno",
+      "inicio": 31.94,
+      "fin": 32.24
+    },
+    {
+      "texto": "queda",
+      "inicio": 32.32,
+      "fin": 32.72
+    },
+    {
+      "texto": "libre.",
+      "inicio": 32.787,
+      "fin": 33.28
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 33.68,
+      "fin": 34.64
+    },
+    {
+      "texto": "llega",
+      "inicio": 34.672,
+      "fin": 34.88
+    },
+    {
+      "texto": "un",
+      "inicio": 34.907,
+      "fin": 34.96
+    },
+    {
+      "texto": "bus",
+      "inicio": 35.06,
+      "fin": 35.36
+    },
+    {
+      "texto": "con",
+      "inicio": 35.44,
+      "fin": 35.68
+    },
+    {
+      "texto": "infinitos",
+      "inicio": 35.74,
+      "fin": 36.24
+    },
+    {
+      "texto": "pasajeros.",
+      "inicio": 36.3,
+      "fin": 37.12
+    },
+    {
+      "texto": "Fácil:",
+      "inicio": 37.48,
+      "fin": 39.04
+    },
+    {
+      "texto": "cada",
+      "inicio": 39.088,
+      "fin": 39.28
+    },
+    {
+      "texto": "huésped",
+      "inicio": 39.333,
+      "fin": 39.84
+    },
+    {
+      "texto": "se",
+      "inicio": 39.893,
+      "fin": 40.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 40.048,
+      "fin": 40.24
+    },
+    {
+      "texto": "a",
+      "inicio": 40.26,
+      "fin": 40.28
+    },
+    {
+      "texto": "la",
+      "inicio": 40.293,
+      "fin": 40.32
+    },
+    {
+      "texto": "habitación",
+      "inicio": 40.36,
+      "fin": 40.96
+    },
+    {
+      "texto": "del",
+      "inicio": 41.08,
+      "fin": 41.44
+    },
+    {
+      "texto": "doble",
+      "inicio": 41.493,
+      "fin": 41.76
+    },
+    {
+      "texto": "de",
+      "inicio": 41.813,
+      "fin": 41.92
+    },
+    {
+      "texto": "su",
+      "inicio": 41.973,
+      "fin": 42.08
+    },
+    {
+      "texto": "número.",
+      "inicio": 42.137,
+      "fin": 42.64
+    },
+    {
+      "texto": "Así",
+      "inicio": 42.907,
+      "fin": 43.56
+    },
+    {
+      "texto": "quedan",
+      "inicio": 43.584,
+      "fin": 43.76
+    },
+    {
+      "texto": "libres",
+      "inicio": 43.82,
+      "fin": 44.32
+    },
+    {
+      "texto": "todas",
+      "inicio": 44.36,
+      "fin": 44.56
+    },
+    {
+      "texto": "las",
+      "inicio": 44.6,
+      "fin": 44.72
+    },
+    {
+      "texto": "habitaciones",
+      "inicio": 44.76,
+      "fin": 45.36
+    },
+    {
+      "texto": "impares,",
+      "inicio": 45.44,
+      "fin": 46.56
+    },
+    {
+      "texto": "que",
+      "inicio": 46.6,
+      "fin": 46.72
+    },
+    {
+      "texto": "también",
+      "inicio": 46.8,
+      "fin": 47.36
+    },
+    {
+      "texto": "son",
+      "inicio": 47.48,
+      "fin": 47.84
+    },
+    {
+      "texto": "infinitas.",
+      "inicio": 47.91,
+      "fin": 48.72
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 49.0,
+      "fin": 49.36
+    },
+    {
+      "texto": "caben",
+      "inicio": 49.44,
+      "fin": 49.84
+    },
+    {
+      "texto": "todos!",
+      "inicio": 49.973,
+      "fin": 50.8
+    }
+  ]
+}

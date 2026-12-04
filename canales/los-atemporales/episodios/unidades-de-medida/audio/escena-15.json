@@ -1,0 +1,320 @@
+{
+  "num": "15",
+  "titulo": "Reto",
+  "texto": "Tu reto. Haz una tabla con cuatro columnas: el objeto, qué vas a medir, la unidad y el símbolo. Busca cinco cosas en tu casa: la puerta, un paquete de azúcar, una caja de jugo, el tiempo que tardas en bañarte y la temperatura del día. Si tienes una cinta métrica o una balanza, ¡mídelos de verdad, con ayuda de un adulto!",
+  "texto_tts": "Tu reto. Haz una tabla con cuatro columnas: el objeto, qué vas a medir, la unidad y el símbolo. Busca cinco cosas en tu casa: la puerta, un paquete de azúcar, una caja de jugo, el tiempo que tardas en bañarte y la temperatura del día. Si tienes una cinta métrica o una balanza, ¡mídelos de verdad, con ayuda de un adulto!",
+  "modelo": "eleven_v3",
+  "duracion": 27.12,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.72
+    },
+    {
+      "texto": "Haz",
+      "inicio": 1.0,
+      "fin": 1.84
+    },
+    {
+      "texto": "una",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "tabla",
+      "inicio": 2.093,
+      "fin": 2.56
+    },
+    {
+      "texto": "con",
+      "inicio": 2.64,
+      "fin": 2.88
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 2.926,
+      "fin": 3.2
+    },
+    {
+      "texto": "columnas:",
+      "inicio": 3.269,
+      "fin": 4.32
+    },
+    {
+      "texto": "el",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "objeto,",
+      "inicio": 4.491,
+      "fin": 5.6
+    },
+    {
+      "texto": "qué",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "vas",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "a",
+      "inicio": 5.96,
+      "fin": 6.0
+    },
+    {
+      "texto": "medir,",
+      "inicio": 6.06,
+      "fin": 6.56
+    },
+    {
+      "texto": "la",
+      "inicio": 6.747,
+      "fin": 7.12
+    },
+    {
+      "texto": "unidad",
+      "inicio": 7.2,
+      "fin": 7.68
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 7.84
+    },
+    {
+      "texto": "el",
+      "inicio": 7.893,
+      "fin": 8.0
+    },
+    {
+      "texto": "símbolo.",
+      "inicio": 8.08,
+      "fin": 8.72
+    },
+    {
+      "texto": "Busca",
+      "inicio": 8.98,
+      "fin": 9.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 9.973,
+      "fin": 10.24
+    },
+    {
+      "texto": "cosas",
+      "inicio": 10.32,
+      "fin": 10.72
+    },
+    {
+      "texto": "en",
+      "inicio": 10.747,
+      "fin": 10.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.853,
+      "fin": 10.96
+    },
+    {
+      "texto": "casa:",
+      "inicio": 11.056,
+      "fin": 11.92
+    },
+    {
+      "texto": "la",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "puerta,",
+      "inicio": 12.133,
+      "fin": 13.12
+    },
+    {
+      "texto": "un",
+      "inicio": 13.173,
+      "fin": 13.28
+    },
+    {
+      "texto": "paquete",
+      "inicio": 13.36,
+      "fin": 13.76
+    },
+    {
+      "texto": "de",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "azúcar,",
+      "inicio": 13.92,
+      "fin": 14.96
+    },
+    {
+      "texto": "una",
+      "inicio": 15.0,
+      "fin": 15.12
+    },
+    {
+      "texto": "caja",
+      "inicio": 15.2,
+      "fin": 15.52
+    },
+    {
+      "texto": "de",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "jugo,",
+      "inicio": 15.7,
+      "fin": 16.48
+    },
+    {
+      "texto": "el",
+      "inicio": 16.533,
+      "fin": 16.64
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 16.697,
+      "fin": 17.04
+    },
+    {
+      "texto": "que",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "tardas",
+      "inicio": 17.248,
+      "fin": 17.6
+    },
+    {
+      "texto": "en",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "bañarte",
+      "inicio": 17.76,
+      "fin": 18.56
+    },
+    {
+      "texto": "y",
+      "inicio": 18.72,
+      "fin": 18.88
+    },
+    {
+      "texto": "la",
+      "inicio": 18.933,
+      "fin": 19.04
+    },
+    {
+      "texto": "temperatura",
+      "inicio": 19.1,
+      "fin": 19.76
+    },
+    {
+      "texto": "del",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "día.",
+      "inicio": 20.02,
+      "fin": 20.76
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.907,
+      "fin": 21.2
+    },
+    {
+      "texto": "tienes",
+      "inicio": 21.257,
+      "fin": 21.6
+    },
+    {
+      "texto": "una",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "cinta",
+      "inicio": 21.84,
+      "fin": 22.16
+    },
+    {
+      "texto": "métrica",
+      "inicio": 22.213,
+      "fin": 22.72
+    },
+    {
+      "texto": "o",
+      "inicio": 22.76,
+      "fin": 22.8
+    },
+    {
+      "texto": "una",
+      "inicio": 22.86,
+      "fin": 23.04
+    },
+    {
+      "texto": "balanza,",
+      "inicio": 23.08,
+      "fin": 24.16
+    },
+    {
+      "texto": "¡mídelos",
+      "inicio": 24.24,
+      "fin": 24.8
+    },
+    {
+      "texto": "de",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "verdad,",
+      "inicio": 25.017,
+      "fin": 25.76
+    },
+    {
+      "texto": "con",
+      "inicio": 25.8,
+      "fin": 25.92
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 25.987,
+      "fin": 26.32
+    },
+    {
+      "texto": "de",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "un",
+      "inicio": 26.453,
+      "fin": 26.56
+    },
+    {
+      "texto": "adulto!",
+      "inicio": 26.627,
+      "fin": 27.12
+    }
+  ]
+}

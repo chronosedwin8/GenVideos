@@ -1,0 +1,515 @@
+{
+  "num": "04",
+  "titulo": "Caminos que se vuelven carreteras",
+  "texto": "Imagina un campo con el pasto muy alto. Si lo cruzas una vez, casi no queda huella. Pero si pasas muchas veces por el mismo lugar, se forma un sendero. Y si lo usas todos los días, se vuelve casi una carretera. Con las neuronas pasa algo parecido. Cada vez que usas una conexión, esa sinapsis se vuelve más fuerte y más rápida. Los científicos lo llaman potenciación a largo plazo. Y si dejas de usar un camino, el pasto vuelve a crecer. Esa es una de las razones por las que olvidamos: las conexiones que no se usan se debilitan.",
+  "texto_tts": "Imagina un campo con el pasto muy alto. Si lo cruzas una vez, casi no queda huella. Pero si pasas muchas veces por el mismo lugar, se forma un sendero. Y si lo usas todos los días, se vuelve casi una carretera. Con las neuronas pasa algo parecido. Cada vez que usas una conexión, esa sinapsis se vuelve más fuerte y más rápida. Los científicos lo llaman potenciación a largo plazo. Y si dejas de usar un camino, el pasto vuelve a crecer. Esa es una de las razones por las que olvidamos: las conexiones que no se usan se debilitan.",
+  "modelo": "eleven_v3",
+  "duracion": 47.92,
+  "palabras": [
+    {
+      "texto": "Imagina",
+      "inicio": 0.0,
+      "fin": 0.64
+    },
+    {
+      "texto": "un",
+      "inicio": 0.747,
+      "fin": 0.96
+    },
+    {
+      "texto": "campo",
+      "inicio": 1.04,
+      "fin": 1.44
+    },
+    {
+      "texto": "con",
+      "inicio": 1.5,
+      "fin": 1.68
+    },
+    {
+      "texto": "el",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "pasto",
+      "inicio": 1.824,
+      "fin": 2.16
+    },
+    {
+      "texto": "muy",
+      "inicio": 2.22,
+      "fin": 2.4
+    },
+    {
+      "texto": "alto.",
+      "inicio": 2.48,
+      "fin": 3.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.333,
+      "fin": 3.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "cruzas",
+      "inicio": 4.08,
+      "fin": 4.56
+    },
+    {
+      "texto": "una",
+      "inicio": 4.64,
+      "fin": 4.88
+    },
+    {
+      "texto": "vez,",
+      "inicio": 5.0,
+      "fin": 5.44
+    },
+    {
+      "texto": "casi",
+      "inicio": 5.632,
+      "fin": 6.4
+    },
+    {
+      "texto": "no",
+      "inicio": 6.453,
+      "fin": 6.56
+    },
+    {
+      "texto": "queda",
+      "inicio": 6.6,
+      "fin": 6.8
+    },
+    {
+      "texto": "huella.",
+      "inicio": 6.853,
+      "fin": 7.28
+    },
+    {
+      "texto": "Pero",
+      "inicio": 7.536,
+      "fin": 8.56
+    },
+    {
+      "texto": "si",
+      "inicio": 8.613,
+      "fin": 8.72
+    },
+    {
+      "texto": "pasas",
+      "inicio": 8.78,
+      "fin": 9.12
+    },
+    {
+      "texto": "muchas",
+      "inicio": 9.177,
+      "fin": 9.52
+    },
+    {
+      "texto": "veces",
+      "inicio": 9.573,
+      "fin": 9.84
+    },
+    {
+      "texto": "por",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "el",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "mismo",
+      "inicio": 10.133,
+      "fin": 10.4
+    },
+    {
+      "texto": "lugar,",
+      "inicio": 10.467,
+      "fin": 10.88
+    },
+    {
+      "texto": "se",
+      "inicio": 11.093,
+      "fin": 11.52
+    },
+    {
+      "texto": "forma",
+      "inicio": 11.573,
+      "fin": 11.84
+    },
+    {
+      "texto": "un",
+      "inicio": 11.867,
+      "fin": 11.92
+    },
+    {
+      "texto": "sendero.",
+      "inicio": 11.989,
+      "fin": 12.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.08,
+      "fin": 13.6
+    },
+    {
+      "texto": "si",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.813,
+      "fin": 13.92
+    },
+    {
+      "texto": "usas",
+      "inicio": 14.0,
+      "fin": 14.32
+    },
+    {
+      "texto": "todos",
+      "inicio": 14.373,
+      "fin": 14.64
+    },
+    {
+      "texto": "los",
+      "inicio": 14.68,
+      "fin": 14.8
+    },
+    {
+      "texto": "días,",
+      "inicio": 14.88,
+      "fin": 15.76
+    },
+    {
+      "texto": "se",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 16.0,
+      "fin": 16.32
+    },
+    {
+      "texto": "casi",
+      "inicio": 16.384,
+      "fin": 16.64
+    },
+    {
+      "texto": "una",
+      "inicio": 16.68,
+      "fin": 16.8
+    },
+    {
+      "texto": "carretera.",
+      "inicio": 16.84,
+      "fin": 17.44
+    },
+    {
+      "texto": "Con",
+      "inicio": 17.78,
+      "fin": 18.8
+    },
+    {
+      "texto": "las",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "neuronas",
+      "inicio": 19.017,
+      "fin": 19.52
+    },
+    {
+      "texto": "pasa",
+      "inicio": 19.584,
+      "fin": 19.84
+    },
+    {
+      "texto": "algo",
+      "inicio": 19.888,
+      "fin": 20.08
+    },
+    {
+      "texto": "parecido.",
+      "inicio": 20.128,
+      "fin": 20.8
+    },
+    {
+      "texto": "Cada",
+      "inicio": 21.28,
+      "fin": 21.84
+    },
+    {
+      "texto": "vez",
+      "inicio": 21.9,
+      "fin": 22.08
+    },
+    {
+      "texto": "que",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "usas",
+      "inicio": 22.32,
+      "fin": 22.72
+    },
+    {
+      "texto": "una",
+      "inicio": 22.8,
+      "fin": 23.04
+    },
+    {
+      "texto": "conexión,",
+      "inicio": 23.111,
+      "fin": 24.48
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.56,
+      "fin": 24.8
+    },
+    {
+      "texto": "sinapsis",
+      "inicio": 24.86,
+      "fin": 25.52
+    },
+    {
+      "texto": "se",
+      "inicio": 25.653,
+      "fin": 25.92
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 25.96,
+      "fin": 26.32
+    },
+    {
+      "texto": "más",
+      "inicio": 26.4,
+      "fin": 26.64
+    },
+    {
+      "texto": "fuerte",
+      "inicio": 26.693,
+      "fin": 27.28
+    },
+    {
+      "texto": "y",
+      "inicio": 27.48,
+      "fin": 27.68
+    },
+    {
+      "texto": "más",
+      "inicio": 27.74,
+      "fin": 27.92
+    },
+    {
+      "texto": "rápida.",
+      "inicio": 28.0,
+      "fin": 28.56
+    },
+    {
+      "texto": "Los",
+      "inicio": 28.82,
+      "fin": 29.6
+    },
+    {
+      "texto": "científicos",
+      "inicio": 29.653,
+      "fin": 30.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.373,
+      "fin": 30.48
+    },
+    {
+      "texto": "llaman",
+      "inicio": 30.507,
+      "fin": 31.04
+    },
+    {
+      "texto": "potenciación",
+      "inicio": 31.16,
+      "fin": 32.24
+    },
+    {
+      "texto": "a",
+      "inicio": 32.36,
+      "fin": 32.48
+    },
+    {
+      "texto": "largo",
+      "inicio": 32.533,
+      "fin": 32.8
+    },
+    {
+      "texto": "plazo.",
+      "inicio": 32.853,
+      "fin": 33.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.92,
+      "fin": 34.48
+    },
+    {
+      "texto": "si",
+      "inicio": 34.533,
+      "fin": 34.64
+    },
+    {
+      "texto": "dejas",
+      "inicio": 34.693,
+      "fin": 34.96
+    },
+    {
+      "texto": "de",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "usar",
+      "inicio": 35.104,
+      "fin": 35.36
+    },
+    {
+      "texto": "un",
+      "inicio": 35.387,
+      "fin": 35.44
+    },
+    {
+      "texto": "camino,",
+      "inicio": 35.52,
+      "fin": 36.64
+    },
+    {
+      "texto": "el",
+      "inicio": 36.693,
+      "fin": 36.8
+    },
+    {
+      "texto": "pasto",
+      "inicio": 36.896,
+      "fin": 37.36
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 37.44,
+      "fin": 37.68
+    },
+    {
+      "texto": "a",
+      "inicio": 37.72,
+      "fin": 37.76
+    },
+    {
+      "texto": "crecer.",
+      "inicio": 37.8,
+      "fin": 38.4
+    },
+    {
+      "texto": "Esa",
+      "inicio": 38.96,
+      "fin": 39.76
+    },
+    {
+      "texto": "es",
+      "inicio": 39.893,
+      "fin": 40.16
+    },
+    {
+      "texto": "una",
+      "inicio": 40.2,
+      "fin": 40.32
+    },
+    {
+      "texto": "de",
+      "inicio": 40.347,
+      "fin": 40.4
+    },
+    {
+      "texto": "las",
+      "inicio": 40.42,
+      "fin": 40.48
+    },
+    {
+      "texto": "razones",
+      "inicio": 40.56,
+      "fin": 40.96
+    },
+    {
+      "texto": "por",
+      "inicio": 41.0,
+      "fin": 41.12
+    },
+    {
+      "texto": "las",
+      "inicio": 41.16,
+      "fin": 41.28
+    },
+    {
+      "texto": "que",
+      "inicio": 41.3,
+      "fin": 41.36
+    },
+    {
+      "texto": "olvidamos:",
+      "inicio": 41.413,
+      "fin": 42.72
+    },
+    {
+      "texto": "las",
+      "inicio": 42.76,
+      "fin": 42.88
+    },
+    {
+      "texto": "conexiones",
+      "inicio": 42.947,
+      "fin": 43.6
+    },
+    {
+      "texto": "que",
+      "inicio": 43.64,
+      "fin": 43.76
+    },
+    {
+      "texto": "no",
+      "inicio": 43.813,
+      "fin": 43.92
+    },
+    {
+      "texto": "se",
+      "inicio": 43.973,
+      "fin": 44.08
+    },
+    {
+      "texto": "usan",
+      "inicio": 44.187,
+      "fin": 44.72
+    },
+    {
+      "texto": "se",
+      "inicio": 44.88,
+      "fin": 45.2
+    },
+    {
+      "texto": "debilitan.",
+      "inicio": 45.26,
+      "fin": 47.92
+    }
+  ]
+}

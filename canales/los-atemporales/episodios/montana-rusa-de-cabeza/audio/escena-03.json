@@ -1,0 +1,535 @@
+{
+  "num": "03",
+  "titulo": "La gravedad siempre jala",
+  "texto": "Primera idea: la gravedad. La gravedad es la fuerza con la que la Tierra jala todas las cosas hacia ella. Por eso cae una manzana, por eso baja una pelota por una rampa, y por eso tú te quedas pegado al piso. Y la gravedad nunca se apaga. Cuando el carrito está abajo, la gravedad lo jala hacia abajo. Cuando está en una subida, también. Y cuando está de cabeza en el loop, ¡también lo jala hacia abajo! Entonces, si la gravedad siempre jala, debe haber algo más que evite la caída. Y ese algo tiene que ver con lo rápido que va el carrito.",
+  "texto_tts": "Primera idea: la gravedad. La gravedad es la fuerza con la que la Tierra jala todas las cosas hacia ella. Por eso cae una manzana, por eso baja una pelota por una rampa, y por eso tú te quedas pegado al piso. Y la gravedad nunca se apaga. Cuando el carrito está abajo, la gravedad lo jala hacia abajo. Cuando está en una subida, también. Y cuando está de cabeza en el loop, ¡también lo jala hacia abajo! Entonces, si la gravedad siempre jala, debe haber algo más que evite la caída. Y ese algo tiene que ver con lo rápido que va el carrito.",
+  "modelo": "eleven_v3",
+  "duracion": 39.6,
+  "palabras": [
+    {
+      "texto": "Primera",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "idea:",
+      "inicio": 0.384,
+      "fin": 0.72
+    },
+    {
+      "texto": "la",
+      "inicio": 0.88,
+      "fin": 1.2
+    },
+    {
+      "texto": "gravedad.",
+      "inicio": 1.253,
+      "fin": 2.4
+    },
+    {
+      "texto": "La",
+      "inicio": 2.587,
+      "fin": 2.96
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 3.013,
+      "fin": 3.52
+    },
+    {
+      "texto": "es",
+      "inicio": 3.6,
+      "fin": 3.76
+    },
+    {
+      "texto": "la",
+      "inicio": 3.813,
+      "fin": 3.92
+    },
+    {
+      "texto": "fuerza",
+      "inicio": 4.0,
+      "fin": 4.56
+    },
+    {
+      "texto": "con",
+      "inicio": 4.68,
+      "fin": 5.04
+    },
+    {
+      "texto": "la",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "que",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "la",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 5.52,
+      "fin": 5.92
+    },
+    {
+      "texto": "jala",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "todas",
+      "inicio": 6.533,
+      "fin": 6.8
+    },
+    {
+      "texto": "las",
+      "inicio": 6.84,
+      "fin": 6.96
+    },
+    {
+      "texto": "cosas",
+      "inicio": 7.027,
+      "fin": 7.36
+    },
+    {
+      "texto": "hacia",
+      "inicio": 7.413,
+      "fin": 7.68
+    },
+    {
+      "texto": "ella.",
+      "inicio": 7.744,
+      "fin": 8.08
+    },
+    {
+      "texto": "Por",
+      "inicio": 8.3,
+      "fin": 8.96
+    },
+    {
+      "texto": "eso",
+      "inicio": 9.02,
+      "fin": 9.2
+    },
+    {
+      "texto": "cae",
+      "inicio": 9.253,
+      "fin": 9.44
+    },
+    {
+      "texto": "una",
+      "inicio": 9.48,
+      "fin": 9.6
+    },
+    {
+      "texto": "manzana,",
+      "inicio": 9.66,
+      "fin": 10.72
+    },
+    {
+      "texto": "por",
+      "inicio": 10.76,
+      "fin": 10.88
+    },
+    {
+      "texto": "eso",
+      "inicio": 10.94,
+      "fin": 11.12
+    },
+    {
+      "texto": "baja",
+      "inicio": 11.168,
+      "fin": 11.36
+    },
+    {
+      "texto": "una",
+      "inicio": 11.4,
+      "fin": 11.52
+    },
+    {
+      "texto": "pelota",
+      "inicio": 11.58,
+      "fin": 11.92
+    },
+    {
+      "texto": "por",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "una",
+      "inicio": 12.14,
+      "fin": 12.32
+    },
+    {
+      "texto": "rampa,",
+      "inicio": 12.4,
+      "fin": 13.28
+    },
+    {
+      "texto": "y",
+      "inicio": 13.32,
+      "fin": 13.36
+    },
+    {
+      "texto": "por",
+      "inicio": 13.4,
+      "fin": 13.52
+    },
+    {
+      "texto": "eso",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "texto": "tú",
+      "inicio": 13.973,
+      "fin": 14.24
+    },
+    {
+      "texto": "te",
+      "inicio": 14.32,
+      "fin": 14.48
+    },
+    {
+      "texto": "quedas",
+      "inicio": 14.528,
+      "fin": 14.8
+    },
+    {
+      "texto": "pegado",
+      "inicio": 14.86,
+      "fin": 15.12
+    },
+    {
+      "texto": "al",
+      "inicio": 15.173,
+      "fin": 15.28
+    },
+    {
+      "texto": "piso.",
+      "inicio": 15.32,
+      "fin": 15.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.12,
+      "fin": 16.48
+    },
+    {
+      "texto": "la",
+      "inicio": 16.533,
+      "fin": 16.64
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 16.693,
+      "fin": 17.2
+    },
+    {
+      "texto": "nunca",
+      "inicio": 17.307,
+      "fin": 17.84
+    },
+    {
+      "texto": "se",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "apaga.",
+      "inicio": 18.053,
+      "fin": 18.56
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 18.674,
+      "fin": 19.36
+    },
+    {
+      "texto": "el",
+      "inicio": 19.387,
+      "fin": 19.44
+    },
+    {
+      "texto": "carrito",
+      "inicio": 19.48,
+      "fin": 19.84
+    },
+    {
+      "texto": "está",
+      "inicio": 19.888,
+      "fin": 20.08
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 20.107,
+      "fin": 20.72
+    },
+    {
+      "texto": "la",
+      "inicio": 20.773,
+      "fin": 20.88
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 20.933,
+      "fin": 21.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "jala",
+      "inicio": 21.72,
+      "fin": 21.92
+    },
+    {
+      "texto": "hacia",
+      "inicio": 21.947,
+      "fin": 22.08
+    },
+    {
+      "texto": "abajo.",
+      "inicio": 22.133,
+      "fin": 22.64
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 22.754,
+      "fin": 23.44
+    },
+    {
+      "texto": "está",
+      "inicio": 23.472,
+      "fin": 23.6
+    },
+    {
+      "texto": "en",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "una",
+      "inicio": 23.72,
+      "fin": 23.84
+    },
+    {
+      "texto": "subida,",
+      "inicio": 23.92,
+      "fin": 24.64
+    },
+    {
+      "texto": "también.",
+      "inicio": 24.71,
+      "fin": 25.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.56,
+      "fin": 25.84
+    },
+    {
+      "texto": "cuando",
+      "inicio": 25.874,
+      "fin": 26.08
+    },
+    {
+      "texto": "está",
+      "inicio": 26.128,
+      "fin": 26.32
+    },
+    {
+      "texto": "de",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "cabeza",
+      "inicio": 26.469,
+      "fin": 26.88
+    },
+    {
+      "texto": "en",
+      "inicio": 26.907,
+      "fin": 26.96
+    },
+    {
+      "texto": "el",
+      "inicio": 27.013,
+      "fin": 27.12
+    },
+    {
+      "texto": "loop,",
+      "inicio": 27.184,
+      "fin": 27.76
+    },
+    {
+      "texto": "¡también",
+      "inicio": 27.813,
+      "fin": 28.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "jala",
+      "inicio": 28.44,
+      "fin": 28.64
+    },
+    {
+      "texto": "hacia",
+      "inicio": 28.667,
+      "fin": 28.8
+    },
+    {
+      "texto": "abajo!",
+      "inicio": 28.853,
+      "fin": 29.28
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 29.56,
+      "fin": 30.96
+    },
+    {
+      "texto": "si",
+      "inicio": 31.013,
+      "fin": 31.12
+    },
+    {
+      "texto": "la",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 31.253,
+      "fin": 31.76
+    },
+    {
+      "texto": "siempre",
+      "inicio": 31.82,
+      "fin": 32.24
+    },
+    {
+      "texto": "jala,",
+      "inicio": 32.32,
+      "fin": 33.28
+    },
+    {
+      "texto": "debe",
+      "inicio": 33.328,
+      "fin": 33.52
+    },
+    {
+      "texto": "haber",
+      "inicio": 33.56,
+      "fin": 33.76
+    },
+    {
+      "texto": "algo",
+      "inicio": 33.824,
+      "fin": 34.08
+    },
+    {
+      "texto": "más",
+      "inicio": 34.16,
+      "fin": 34.4
+    },
+    {
+      "texto": "que",
+      "inicio": 34.46,
+      "fin": 34.64
+    },
+    {
+      "texto": "evite",
+      "inicio": 34.667,
+      "fin": 34.96
+    },
+    {
+      "texto": "la",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "caída.",
+      "inicio": 35.12,
+      "fin": 35.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 35.96,
+      "fin": 36.32
+    },
+    {
+      "texto": "ese",
+      "inicio": 36.4,
+      "fin": 36.64
+    },
+    {
+      "texto": "algo",
+      "inicio": 36.704,
+      "fin": 36.96
+    },
+    {
+      "texto": "tiene",
+      "inicio": 37.027,
+      "fin": 37.36
+    },
+    {
+      "texto": "que",
+      "inicio": 37.4,
+      "fin": 37.52
+    },
+    {
+      "texto": "ver",
+      "inicio": 37.56,
+      "fin": 37.68
+    },
+    {
+      "texto": "con",
+      "inicio": 37.74,
+      "fin": 37.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 37.973,
+      "fin": 38.08
+    },
+    {
+      "texto": "rápido",
+      "inicio": 38.16,
+      "fin": 38.64
+    },
+    {
+      "texto": "que",
+      "inicio": 38.7,
+      "fin": 38.88
+    },
+    {
+      "texto": "va",
+      "inicio": 38.907,
+      "fin": 38.96
+    },
+    {
+      "texto": "el",
+      "inicio": 38.987,
+      "fin": 39.04
+    },
+    {
+      "texto": "carrito.",
+      "inicio": 39.1,
+      "fin": 39.6
+    }
+  ]
+}

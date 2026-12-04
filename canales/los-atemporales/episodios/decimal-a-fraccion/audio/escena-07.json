@@ -1,0 +1,345 @@
+{
+  "num": "07",
+  "titulo": "Pregunta de Tempo",
+  "texto": "Una pregunta de Tempo para ti. Convierte en fracción simplificada cero coma dos y cero coma ocho. Pausa y piénsalo. ¿Listo? Cero coma dos son dos décimos. Simplifico entre dos: un quinto. Cero coma ocho son ocho décimos. Simplifico entre dos: cuatro quintos. Mira la barra de cinco bloques: un bloque pintado es cero coma dos, y cuatro bloques son cero coma ocho. ¡Juntos forman el entero!",
+  "texto_tts": "Una pregunta de Tempo para ti. Convierte en fracción simplificada cero coma dos y cero coma ocho. Pausa y piénsalo. ¿Listo? Cero coma dos son dos décimos. Simplifico entre dos: un quinto. Cero coma ocho son ocho décimos. Simplifico entre dos: cuatro quintos. Mira la barra de cinco bloques: un bloque pintado es cero coma dos, y cuatro bloques son cero coma ocho. ¡Juntos forman el entero!",
+  "modelo": "eleven_v3",
+  "duracion": 37.44,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.222,
+      "fin": 0.72
+    },
+    {
+      "texto": "de",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 0.96,
+      "fin": 1.36
+    },
+    {
+      "texto": "para",
+      "inicio": 1.408,
+      "fin": 1.6
+    },
+    {
+      "texto": "ti.",
+      "inicio": 1.707,
+      "fin": 2.08
+    },
+    {
+      "texto": "Convierte",
+      "inicio": 2.32,
+      "fin": 3.36
+    },
+    {
+      "texto": "en",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "fracción",
+      "inicio": 3.493,
+      "fin": 3.92
+    },
+    {
+      "texto": "simplificada",
+      "inicio": 3.987,
+      "fin": 4.88
+    },
+    {
+      "texto": "cero",
+      "inicio": 5.08,
+      "fin": 5.44
+    },
+    {
+      "texto": "coma",
+      "inicio": 5.504,
+      "fin": 5.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.84,
+      "fin": 6.08
+    },
+    {
+      "texto": "y",
+      "inicio": 6.32,
+      "fin": 6.56
+    },
+    {
+      "texto": "cero",
+      "inicio": 6.64,
+      "fin": 6.88
+    },
+    {
+      "texto": "coma",
+      "inicio": 6.96,
+      "fin": 7.28
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 7.48,
+      "fin": 8.24
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 8.4,
+      "fin": 9.04
+    },
+    {
+      "texto": "y",
+      "inicio": 9.16,
+      "fin": 9.28
+    },
+    {
+      "texto": "piénsalo.",
+      "inicio": 9.36,
+      "fin": 10.16
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 10.88,
+      "fin": 12.08
+    },
+    {
+      "texto": "Cero",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.64,
+      "fin": 12.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.0,
+      "fin": 13.12
+    },
+    {
+      "texto": "son",
+      "inicio": 13.22,
+      "fin": 13.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.6,
+      "fin": 13.84
+    },
+    {
+      "texto": "décimos.",
+      "inicio": 13.94,
+      "fin": 14.72
+    },
+    {
+      "texto": "Simplifico",
+      "inicio": 14.8,
+      "fin": 15.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.707,
+      "fin": 15.84
+    },
+    {
+      "texto": "dos:",
+      "inicio": 15.94,
+      "fin": 16.56
+    },
+    {
+      "texto": "un",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "quinto.",
+      "inicio": 16.747,
+      "fin": 17.6
+    },
+    {
+      "texto": "Cero",
+      "inicio": 18.04,
+      "fin": 18.64
+    },
+    {
+      "texto": "coma",
+      "inicio": 18.704,
+      "fin": 18.96
+    },
+    {
+      "texto": "ocho",
+      "inicio": 19.04,
+      "fin": 19.28
+    },
+    {
+      "texto": "son",
+      "inicio": 19.42,
+      "fin": 19.84
+    },
+    {
+      "texto": "ocho",
+      "inicio": 20.0,
+      "fin": 20.24
+    },
+    {
+      "texto": "décimos.",
+      "inicio": 20.34,
+      "fin": 21.36
+    },
+    {
+      "texto": "Simplifico",
+      "inicio": 21.413,
+      "fin": 22.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 22.107,
+      "fin": 22.24
+    },
+    {
+      "texto": "dos:",
+      "inicio": 22.32,
+      "fin": 23.12
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 23.166,
+      "fin": 23.44
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 23.52,
+      "fin": 24.4
+    },
+    {
+      "texto": "Mira",
+      "inicio": 24.8,
+      "fin": 25.36
+    },
+    {
+      "texto": "la",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "barra",
+      "inicio": 25.5,
+      "fin": 25.76
+    },
+    {
+      "texto": "de",
+      "inicio": 25.813,
+      "fin": 25.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 26.0,
+      "fin": 26.4
+    },
+    {
+      "texto": "bloques:",
+      "inicio": 26.48,
+      "fin": 27.92
+    },
+    {
+      "texto": "un",
+      "inicio": 27.973,
+      "fin": 28.08
+    },
+    {
+      "texto": "bloque",
+      "inicio": 28.126,
+      "fin": 28.4
+    },
+    {
+      "texto": "pintado",
+      "inicio": 28.48,
+      "fin": 29.12
+    },
+    {
+      "texto": "es",
+      "inicio": 29.253,
+      "fin": 29.52
+    },
+    {
+      "texto": "cero",
+      "inicio": 29.6,
+      "fin": 29.84
+    },
+    {
+      "texto": "coma",
+      "inicio": 29.904,
+      "fin": 30.16
+    },
+    {
+      "texto": "dos,",
+      "inicio": 30.24,
+      "fin": 30.88
+    },
+    {
+      "texto": "y",
+      "inicio": 31.08,
+      "fin": 31.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 31.36,
+      "fin": 31.84
+    },
+    {
+      "texto": "bloques",
+      "inicio": 31.92,
+      "fin": 32.56
+    },
+    {
+      "texto": "son",
+      "inicio": 32.7,
+      "fin": 33.12
+    },
+    {
+      "texto": "cero",
+      "inicio": 33.2,
+      "fin": 33.52
+    },
+    {
+      "texto": "coma",
+      "inicio": 33.616,
+      "fin": 34.0
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 34.24,
+      "fin": 34.72
+    },
+    {
+      "texto": "¡Juntos",
+      "inicio": 35.0,
+      "fin": 35.92
+    },
+    {
+      "texto": "forman",
+      "inicio": 36.032,
+      "fin": 36.64
+    },
+    {
+      "texto": "el",
+      "inicio": 36.667,
+      "fin": 36.72
+    },
+    {
+      "texto": "entero!",
+      "inicio": 36.78,
+      "fin": 37.44
+    }
+  ]
+}

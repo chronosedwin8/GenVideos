@@ -1,0 +1,505 @@
+{
+  "num": "08",
+  "titulo": "Experimento: AND y OR con interruptores",
+  "texto": "Puedes construir tus propias compuertas en el laboratorio, con ayuda de tu profesor. Necesitas una pila de nueve voltios, una resistencia de cuatrocientos setenta ohmios, que ya calculamos en el video anterior, un LED y dos pulsadores. Primero, pon los dos pulsadores en serie, uno después del otro. Prueba las cuatro combinaciones y anota en una tabla cuándo se enciende el LED. Acabas de construir una AND. Ahora ponlos en paralelo, uno al lado del otro, y repite la prueba. Eso es una OR. Los computadores no usan pulsadores, sino transistores diminutos, pero la lógica es exactamente la misma.",
+  "texto_tts": "Puedes construir tus propias compuertas en el laboratorio, con ayuda de tu profesor. Necesitas una pila de nueve voltios, una resistencia de cuatrocientos setenta ohmios, que ya calculamos en el video anterior, un LED y dos pulsadores. Primero, pon los dos pulsadores en serie, uno después del otro. Prueba las cuatro combinaciones y anota en una tabla cuándo se enciende el LED. Acabas de construir una AND. Ahora ponlos en paralelo, uno al lado del otro, y repite la prueba. Eso es una OR. Los computadores no usan pulsadores, sino transistores diminutos, pero la lógica es exactamente la misma.",
+  "modelo": "eleven_v3",
+  "duracion": 45.76,
+  "palabras": [
+    {
+      "texto": "Puedes",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "construir",
+      "inicio": 0.286,
+      "fin": 0.72
+    },
+    {
+      "texto": "tus",
+      "inicio": 0.78,
+      "fin": 0.96
+    },
+    {
+      "texto": "propias",
+      "inicio": 0.992,
+      "fin": 1.28
+    },
+    {
+      "texto": "compuertas",
+      "inicio": 1.328,
+      "fin": 1.84
+    },
+    {
+      "texto": "en",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "el",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "laboratorio,",
+      "inicio": 2.053,
+      "fin": 3.04
+    },
+    {
+      "texto": "con",
+      "inicio": 3.08,
+      "fin": 3.2
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 3.253,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "profesor.",
+      "inicio": 3.737,
+      "fin": 4.32
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 4.54,
+      "fin": 5.68
+    },
+    {
+      "texto": "una",
+      "inicio": 5.74,
+      "fin": 5.92
+    },
+    {
+      "texto": "pila",
+      "inicio": 5.96,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "nueve",
+      "inicio": 6.36,
+      "fin": 6.56
+    },
+    {
+      "texto": "voltios,",
+      "inicio": 6.64,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.74,
+      "fin": 7.92
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 7.977,
+      "fin": 8.56
+    },
+    {
+      "texto": "de",
+      "inicio": 8.587,
+      "fin": 8.64
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 8.697,
+      "fin": 9.36
+    },
+    {
+      "texto": "setenta",
+      "inicio": 9.4,
+      "fin": 9.84
+    },
+    {
+      "texto": "ohmios,",
+      "inicio": 9.92,
+      "fin": 10.48
+    },
+    {
+      "texto": "que",
+      "inicio": 10.5,
+      "fin": 10.56
+    },
+    {
+      "texto": "ya",
+      "inicio": 10.613,
+      "fin": 10.72
+    },
+    {
+      "texto": "calculamos",
+      "inicio": 10.766,
+      "fin": 11.28
+    },
+    {
+      "texto": "en",
+      "inicio": 11.307,
+      "fin": 11.36
+    },
+    {
+      "texto": "el",
+      "inicio": 11.387,
+      "fin": 11.44
+    },
+    {
+      "texto": "video",
+      "inicio": 11.493,
+      "fin": 11.76
+    },
+    {
+      "texto": "anterior,",
+      "inicio": 11.813,
+      "fin": 13.04
+    },
+    {
+      "texto": "un",
+      "inicio": 13.093,
+      "fin": 13.2
+    },
+    {
+      "texto": "LED",
+      "inicio": 13.32,
+      "fin": 13.68
+    },
+    {
+      "texto": "y",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.98,
+      "fin": 14.16
+    },
+    {
+      "texto": "pulsadores.",
+      "inicio": 14.224,
+      "fin": 15.56
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 15.664,
+      "fin": 16.64
+    },
+    {
+      "texto": "pon",
+      "inicio": 16.7,
+      "fin": 16.88
+    },
+    {
+      "texto": "los",
+      "inicio": 16.92,
+      "fin": 17.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "pulsadores",
+      "inicio": 17.264,
+      "fin": 17.84
+    },
+    {
+      "texto": "en",
+      "inicio": 17.867,
+      "fin": 17.92
+    },
+    {
+      "texto": "serie,",
+      "inicio": 18.0,
+      "fin": 18.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.96,
+      "fin": 19.2
+    },
+    {
+      "texto": "después",
+      "inicio": 19.26,
+      "fin": 19.68
+    },
+    {
+      "texto": "del",
+      "inicio": 19.72,
+      "fin": 19.84
+    },
+    {
+      "texto": "otro.",
+      "inicio": 19.92,
+      "fin": 20.8
+    },
+    {
+      "texto": "Prueba",
+      "inicio": 20.987,
+      "fin": 21.6
+    },
+    {
+      "texto": "las",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 21.806,
+      "fin": 22.08
+    },
+    {
+      "texto": "combinaciones",
+      "inicio": 22.126,
+      "fin": 23.04
+    },
+    {
+      "texto": "y",
+      "inicio": 23.28,
+      "fin": 23.52
+    },
+    {
+      "texto": "anota",
+      "inicio": 23.573,
+      "fin": 23.92
+    },
+    {
+      "texto": "en",
+      "inicio": 23.947,
+      "fin": 24.0
+    },
+    {
+      "texto": "una",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "tabla",
+      "inicio": 24.227,
+      "fin": 24.56
+    },
+    {
+      "texto": "cuándo",
+      "inicio": 24.693,
+      "fin": 25.2
+    },
+    {
+      "texto": "se",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "enciende",
+      "inicio": 25.34,
+      "fin": 25.76
+    },
+    {
+      "texto": "el",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "LED.",
+      "inicio": 25.92,
+      "fin": 26.6
+    },
+    {
+      "texto": "Acabas",
+      "inicio": 26.747,
+      "fin": 27.28
+    },
+    {
+      "texto": "de",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "construir",
+      "inicio": 27.417,
+      "fin": 28.0
+    },
+    {
+      "texto": "una",
+      "inicio": 28.12,
+      "fin": 28.48
+    },
+    {
+      "texto": "AND.",
+      "inicio": 28.76,
+      "fin": 29.68
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 30.133,
+      "fin": 31.28
+    },
+    {
+      "texto": "ponlos",
+      "inicio": 31.36,
+      "fin": 31.76
+    },
+    {
+      "texto": "en",
+      "inicio": 31.787,
+      "fin": 31.84
+    },
+    {
+      "texto": "paralelo,",
+      "inicio": 31.88,
+      "fin": 32.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 32.94,
+      "fin": 33.12
+    },
+    {
+      "texto": "al",
+      "inicio": 33.173,
+      "fin": 33.28
+    },
+    {
+      "texto": "lado",
+      "inicio": 33.328,
+      "fin": 33.52
+    },
+    {
+      "texto": "del",
+      "inicio": 33.56,
+      "fin": 33.68
+    },
+    {
+      "texto": "otro,",
+      "inicio": 33.744,
+      "fin": 34.48
+    },
+    {
+      "texto": "y",
+      "inicio": 34.52,
+      "fin": 34.56
+    },
+    {
+      "texto": "repite",
+      "inicio": 34.62,
+      "fin": 34.96
+    },
+    {
+      "texto": "la",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "prueba.",
+      "inicio": 35.097,
+      "fin": 35.6
+    },
+    {
+      "texto": "Eso",
+      "inicio": 35.96,
+      "fin": 36.48
+    },
+    {
+      "texto": "es",
+      "inicio": 36.533,
+      "fin": 36.64
+    },
+    {
+      "texto": "una",
+      "inicio": 36.74,
+      "fin": 37.04
+    },
+    {
+      "texto": "OR.",
+      "inicio": 37.413,
+      "fin": 38.24
+    },
+    {
+      "texto": "Los",
+      "inicio": 38.52,
+      "fin": 39.36
+    },
+    {
+      "texto": "computadores",
+      "inicio": 39.406,
+      "fin": 40.0
+    },
+    {
+      "texto": "no",
+      "inicio": 40.053,
+      "fin": 40.16
+    },
+    {
+      "texto": "usan",
+      "inicio": 40.213,
+      "fin": 40.4
+    },
+    {
+      "texto": "pulsadores,",
+      "inicio": 40.48,
+      "fin": 41.44
+    },
+    {
+      "texto": "sino",
+      "inicio": 41.488,
+      "fin": 41.68
+    },
+    {
+      "texto": "transistores",
+      "inicio": 41.72,
+      "fin": 42.32
+    },
+    {
+      "texto": "diminutos,",
+      "inicio": 42.373,
+      "fin": 43.52
+    },
+    {
+      "texto": "pero",
+      "inicio": 43.568,
+      "fin": 43.76
+    },
+    {
+      "texto": "la",
+      "inicio": 43.787,
+      "fin": 43.84
+    },
+    {
+      "texto": "lógica",
+      "inicio": 43.92,
+      "fin": 44.32
+    },
+    {
+      "texto": "es",
+      "inicio": 44.373,
+      "fin": 44.48
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 44.56,
+      "fin": 45.28
+    },
+    {
+      "texto": "la",
+      "inicio": 45.333,
+      "fin": 45.44
+    },
+    {
+      "texto": "misma.",
+      "inicio": 45.493,
+      "fin": 45.76
+    }
+  ]
+}

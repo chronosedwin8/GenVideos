@@ -1,0 +1,378 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Un sonido puro se ve como una onda senoidal. Si subes el volumen, la onda crece en altura: eso es la amplitud. Si subes el tono, la onda se aprieta, porque vibra más veces por segundo: eso es la frecuencia. La nota la vibra cuatrocientas cuarenta veces por segundo. Si la duplicas, sube una octava. Pruébalo con una app de osciloscopio en tu celular. Amplitud: volumen. Frecuencia: tono. Ya no los confundas.",
+  "texto_tts": "Un sonido puro se ve como una onda senoidal. Si subes el volumen, la onda crece en altura: eso es la amplitud. Si subes el tono, la onda se aprieta, porque vibra más veces por segundo: eso es la frecuencia. La nota la vibra cuatrocientas cuarenta veces por segundo. Si la duplicas, sube una octava. Pruébalo con una app de osciloscopio en tu celular. {tempo}Amplitud: volumen. Frecuencia: tono. Ya no los confundas.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 28.17,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "sonido",
+      "inicio": 0.14,
+      "fin": 0.48
+    },
+    {
+      "texto": "puro",
+      "inicio": 0.56,
+      "fin": 0.88
+    },
+    {
+      "texto": "se",
+      "inicio": 0.96,
+      "fin": 1.12
+    },
+    {
+      "texto": "ve",
+      "inicio": 1.173,
+      "fin": 1.28
+    },
+    {
+      "texto": "como",
+      "inicio": 1.312,
+      "fin": 1.44
+    },
+    {
+      "texto": "una",
+      "inicio": 1.48,
+      "fin": 1.6
+    },
+    {
+      "texto": "onda",
+      "inicio": 1.68,
+      "fin": 1.92
+    },
+    {
+      "texto": "senoidal.",
+      "inicio": 1.98,
+      "fin": 2.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 2.827,
+      "fin": 3.2
+    },
+    {
+      "texto": "subes",
+      "inicio": 3.26,
+      "fin": 3.6
+    },
+    {
+      "texto": "el",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "volumen,",
+      "inicio": 3.733,
+      "fin": 4.32
+    },
+    {
+      "texto": "la",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "onda",
+      "inicio": 4.453,
+      "fin": 4.64
+    },
+    {
+      "texto": "crece",
+      "inicio": 4.7,
+      "fin": 5.04
+    },
+    {
+      "texto": "en",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "altura:",
+      "inicio": 5.177,
+      "fin": 5.84
+    },
+    {
+      "texto": "eso",
+      "inicio": 5.88,
+      "fin": 6.0
+    },
+    {
+      "texto": "es",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "la",
+      "inicio": 6.107,
+      "fin": 6.16
+    },
+    {
+      "texto": "amplitud.",
+      "inicio": 6.187,
+      "fin": 6.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 7.04,
+      "fin": 7.52
+    },
+    {
+      "texto": "subes",
+      "inicio": 7.58,
+      "fin": 7.92
+    },
+    {
+      "texto": "el",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "tono,",
+      "inicio": 8.08,
+      "fin": 8.56
+    },
+    {
+      "texto": "la",
+      "inicio": 8.587,
+      "fin": 8.64
+    },
+    {
+      "texto": "onda",
+      "inicio": 8.72,
+      "fin": 8.96
+    },
+    {
+      "texto": "se",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "aprieta,",
+      "inicio": 9.093,
+      "fin": 9.76
+    },
+    {
+      "texto": "porque",
+      "inicio": 9.794,
+      "fin": 10.0
+    },
+    {
+      "texto": "vibra",
+      "inicio": 10.06,
+      "fin": 10.32
+    },
+    {
+      "texto": "más",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "veces",
+      "inicio": 10.613,
+      "fin": 10.88
+    },
+    {
+      "texto": "por",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "segundo:",
+      "inicio": 11.11,
+      "fin": 12.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "es",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "la",
+      "inicio": 12.347,
+      "fin": 12.4
+    },
+    {
+      "texto": "frecuencia.",
+      "inicio": 12.464,
+      "fin": 13.12
+    },
+    {
+      "texto": "La",
+      "inicio": 13.387,
+      "fin": 13.92
+    },
+    {
+      "texto": "nota",
+      "inicio": 13.984,
+      "fin": 14.24
+    },
+    {
+      "texto": "la",
+      "inicio": 14.293,
+      "fin": 14.4
+    },
+    {
+      "texto": "vibra",
+      "inicio": 14.44,
+      "fin": 14.72
+    },
+    {
+      "texto": "cuatrocientas",
+      "inicio": 14.777,
+      "fin": 15.36
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 15.413,
+      "fin": 15.96
+    },
+    {
+      "texto": "veces",
+      "inicio": 15.993,
+      "fin": 16.16
+    },
+    {
+      "texto": "por",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 16.38,
+      "fin": 16.96
+    },
+    {
+      "texto": "Si",
+      "inicio": 17.12,
+      "fin": 17.44
+    },
+    {
+      "texto": "la",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "duplicas,",
+      "inicio": 17.657,
+      "fin": 18.32
+    },
+    {
+      "texto": "sube",
+      "inicio": 18.38,
+      "fin": 18.6
+    },
+    {
+      "texto": "una",
+      "inicio": 18.61,
+      "fin": 18.64
+    },
+    {
+      "texto": "octava.",
+      "inicio": 18.7,
+      "fin": 19.2
+    },
+    {
+      "texto": "Pruébalo",
+      "inicio": 19.38,
+      "fin": 20.16
+    },
+    {
+      "texto": "con",
+      "inicio": 20.18,
+      "fin": 20.24
+    },
+    {
+      "texto": "una",
+      "inicio": 20.28,
+      "fin": 20.4
+    },
+    {
+      "texto": "app",
+      "inicio": 20.46,
+      "fin": 20.64
+    },
+    {
+      "texto": "de",
+      "inicio": 20.667,
+      "fin": 20.72
+    },
+    {
+      "texto": "osciloscopio",
+      "inicio": 20.76,
+      "fin": 21.36
+    },
+    {
+      "texto": "en",
+      "inicio": 21.387,
+      "fin": 21.44
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.467,
+      "fin": 21.52
+    },
+    {
+      "texto": "celular.",
+      "inicio": 21.58,
+      "fin": 22.08
+    },
+    {
+      "texto": "Amplitud:",
+      "inicio": 22.33,
+      "fin": 23.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "volumen.",
+      "inicio": 23.437,
+      "fin": 24.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Frecuencia:",
+      "inicio": 24.33,
+      "fin": 25.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tono.",
+      "inicio": 25.53,
+      "fin": 26.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Ya",
+      "inicio": 26.437,
+      "fin": 26.97,
+      "voz": "tempo"
+    },
+    {
+      "texto": "no",
+      "inicio": 26.997,
+      "fin": 27.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "los",
+      "inicio": 27.11,
+      "fin": 27.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "confundas.",
+      "inicio": 27.338,
+      "fin": 28.17,
+      "voz": "tempo"
+    }
+  ]
+}

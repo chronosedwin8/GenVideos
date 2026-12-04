@@ -1,0 +1,391 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Sofi y Mateo trajeron una bolsa de arroz y un tablero. Sofi pregunta: ¿cuánto arroz necesitamos? Uy, Sofi, mucho más del que te imaginas. Y al final te dejo un reto de duplicar. Advertencia: esa bolsa no alcanza. Ni todas las bolsas del planeta.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Sofi y Mateo trajeron una bolsa de arroz y un tablero. Sofi pregunta: ¿cuánto arroz necesitamos? Uy, Sofi, mucho más del que te imaginas. Y al final te dejo un reto de duplicar. {tempo}Advertencia: esa bolsa no alcanza. Ni todas las bolsas del planeta.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 31.05,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.189,
+      "fin": 0.28
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.293,
+      "fin": 1.04
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.168,
+      "fin": 2.08
+    },
+    {
+      "texto": "al",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.293,
+      "fin": 2.56
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.6,
+      "fin": 2.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.853,
+      "fin": 2.96
+    },
+    {
+      "texto": "que",
+      "inicio": 2.98,
+      "fin": 3.04
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.097,
+      "fin": 3.6
+    },
+    {
+      "texto": "no",
+      "inicio": 3.76,
+      "fin": 4.08
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.144,
+      "fin": 4.4
+    },
+    {
+      "texto": "de",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.56,
+      "fin": 5.28
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.32,
+      "fin": 5.44
+    },
+    {
+      "texto": "el",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.58,
+      "fin": 5.92
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 5.987,
+      "fin": 6.64
+    },
+    {
+      "texto": "y",
+      "inicio": 6.68,
+      "fin": 6.72
+    },
+    {
+      "texto": "este",
+      "inicio": 6.768,
+      "fin": 6.96
+    },
+    {
+      "texto": "video",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "es",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "para",
+      "inicio": 7.312,
+      "fin": 7.44
+    },
+    {
+      "texto": "niños",
+      "inicio": 7.507,
+      "fin": 7.84
+    },
+    {
+      "texto": "y",
+      "inicio": 7.92,
+      "fin": 8.0
+    },
+    {
+      "texto": "niñas",
+      "inicio": 8.08,
+      "fin": 8.48
+    },
+    {
+      "texto": "de",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 8.693,
+      "fin": 9.2
+    },
+    {
+      "texto": "a",
+      "inicio": 9.28,
+      "fin": 9.36
+    },
+    {
+      "texto": "sexto",
+      "inicio": 9.44,
+      "fin": 9.76
+    },
+    {
+      "texto": "grado.",
+      "inicio": 9.827,
+      "fin": 10.32
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 10.56,
+      "fin": 11.36
+    },
+    {
+      "texto": "y",
+      "inicio": 11.46,
+      "fin": 11.56
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 11.6,
+      "fin": 11.84
+    },
+    {
+      "texto": "trajeron",
+      "inicio": 11.904,
+      "fin": 12.4
+    },
+    {
+      "texto": "una",
+      "inicio": 12.46,
+      "fin": 12.64
+    },
+    {
+      "texto": "bolsa",
+      "inicio": 12.704,
+      "fin": 13.04
+    },
+    {
+      "texto": "de",
+      "inicio": 13.067,
+      "fin": 13.12
+    },
+    {
+      "texto": "arroz",
+      "inicio": 13.173,
+      "fin": 13.52
+    },
+    {
+      "texto": "y",
+      "inicio": 13.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "un",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "tablero.",
+      "inicio": 13.9,
+      "fin": 14.48
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 14.7,
+      "fin": 15.44
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 15.502,
+      "fin": 16.08
+    },
+    {
+      "texto": "¿cuánto",
+      "inicio": 16.28,
+      "fin": 16.8
+    },
+    {
+      "texto": "arroz",
+      "inicio": 16.827,
+      "fin": 16.96
+    },
+    {
+      "texto": "necesitamos?",
+      "inicio": 17.013,
+      "fin": 17.92
+    },
+    {
+      "texto": "Uy,",
+      "inicio": 18.293,
+      "fin": 19.12
+    },
+    {
+      "texto": "Sofi,",
+      "inicio": 19.2,
+      "fin": 19.68
+    },
+    {
+      "texto": "mucho",
+      "inicio": 19.813,
+      "fin": 20.48
+    },
+    {
+      "texto": "más",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "del",
+      "inicio": 20.7,
+      "fin": 20.88
+    },
+    {
+      "texto": "que",
+      "inicio": 20.9,
+      "fin": 20.96
+    },
+    {
+      "texto": "te",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "imaginas.",
+      "inicio": 21.104,
+      "fin": 21.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.0,
+      "fin": 22.16
+    },
+    {
+      "texto": "al",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "final",
+      "inicio": 22.32,
+      "fin": 22.72
+    },
+    {
+      "texto": "te",
+      "inicio": 22.8,
+      "fin": 22.96
+    },
+    {
+      "texto": "dejo",
+      "inicio": 23.013,
+      "fin": 23.2
+    },
+    {
+      "texto": "un",
+      "inicio": 23.253,
+      "fin": 23.36
+    },
+    {
+      "texto": "reto",
+      "inicio": 23.44,
+      "fin": 23.76
+    },
+    {
+      "texto": "de",
+      "inicio": 23.867,
+      "fin": 24.08
+    },
+    {
+      "texto": "duplicar.",
+      "inicio": 24.137,
+      "fin": 24.8
+    },
+    {
+      "texto": "Advertencia:",
+      "inicio": 25.05,
+      "fin": 25.93,
+      "voz": "tempo"
+    },
+    {
+      "texto": "esa",
+      "inicio": 26.13,
+      "fin": 26.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "bolsa",
+      "inicio": 26.794,
+      "fin": 27.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "no",
+      "inicio": 27.29,
+      "fin": 27.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "alcanza.",
+      "inicio": 27.517,
+      "fin": 28.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Ni",
+      "inicio": 28.623,
+      "fin": 28.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "todas",
+      "inicio": 28.983,
+      "fin": 29.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "las",
+      "inicio": 29.51,
+      "fin": 29.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "bolsas",
+      "inicio": 29.77,
+      "fin": 30.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 30.29,
+      "fin": 30.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "planeta.",
+      "inicio": 30.458,
+      "fin": 31.05,
+      "voz": "tempo"
+    }
+  ]
+}

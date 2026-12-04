@@ -1,0 +1,622 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: las selecciones del Mundial 2026",
+  "texto": "Cálculo especial para el Mundial de dos mil veintiséis: cuarenta y ocho selecciones, veintiséis jugadores cada una. Hagamos la cuenta con el Mundial de dos mil veintiséis. Cada selección llevó veintiséis jugadores. Con veintiséis personas, la probabilidad de que al menos dos cumplan el mismo día es de casi el sesenta por ciento. Y como fueron cuarenta y ocho selecciones, si las fechas fueran uniformes, esperaríamos que unas veintinueve tuvieran al menos una pareja de cumpleañeros. Aquí tienes un proyecto: busca las listas oficiales de jugadores con sus fechas de nacimiento, revisa varias selecciones y cuenta cuántas tienen coincidencias. Después, compara tu resultado con la teoría. Así se trabaja en estadística: se predice y se verifica con datos reales.",
+  "texto_tts": "{tempo}Cálculo especial para el Mundial de dos mil veintiséis: cuarenta y ocho selecciones, veintiséis jugadores cada una.{/tempo} Hagamos la cuenta con el Mundial de dos mil veintiséis. Cada selección llevó veintiséis jugadores. Con veintiséis personas, la probabilidad de que al menos dos cumplan el mismo día es de casi el sesenta por ciento. Y como fueron cuarenta y ocho selecciones, si las fechas fueran uniformes, esperaríamos que unas veintinueve tuvieran al menos una pareja de cumpleañeros. Aquí tienes un proyecto: busca las listas oficiales de jugadores con sus fechas de nacimiento, revisa varias selecciones y cuenta cuántas tienen coincidencias. Después, compara tu resultado con la teoría. Así se trabaja en estadística: se predice y se verifica con datos reales.",
+  "modelo": "eleven_v3",
+  "duracion": 54.587,
+  "palabras": [
+    {
+      "texto": "Cálculo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "especial",
+      "inicio": 0.551,
+      "fin": 1.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "para",
+      "inicio": 1.184,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 1.467,
+      "fin": 1.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 1.584,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 2.133,
+      "fin": 2.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.28,
+      "fin": 2.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 2.48,
+      "fin": 2.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis:",
+      "inicio": 2.773,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 4.507,
+      "fin": 4.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 5.0,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ocho",
+      "inicio": 5.08,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "selecciones,",
+      "inicio": 5.36,
+      "fin": 6.8,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 6.853,
+      "fin": 7.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "jugadores",
+      "inicio": 7.6,
+      "fin": 8.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cada",
+      "inicio": 8.304,
+      "fin": 8.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una.",
+      "inicio": 8.64,
+      "fin": 8.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Hagamos",
+      "inicio": 9.227,
+      "fin": 9.547
+    },
+    {
+      "texto": "la",
+      "inicio": 9.574,
+      "fin": 9.627
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 9.684,
+      "fin": 10.027
+    },
+    {
+      "texto": "con",
+      "inicio": 10.067,
+      "fin": 10.187
+    },
+    {
+      "texto": "el",
+      "inicio": 10.24,
+      "fin": 10.347
+    },
+    {
+      "texto": "Mundial",
+      "inicio": 10.395,
+      "fin": 10.827
+    },
+    {
+      "texto": "de",
+      "inicio": 10.907,
+      "fin": 11.067
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.147,
+      "fin": 11.387
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.427,
+      "fin": 11.547
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 11.574,
+      "fin": 12.347
+    },
+    {
+      "texto": "Cada",
+      "inicio": 12.627,
+      "fin": 12.987
+    },
+    {
+      "texto": "selección",
+      "inicio": 13.051,
+      "fin": 13.547
+    },
+    {
+      "texto": "llevó",
+      "inicio": 13.595,
+      "fin": 13.867
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 13.894,
+      "fin": 14.427
+    },
+    {
+      "texto": "jugadores.",
+      "inicio": 14.487,
+      "fin": 15.227
+    },
+    {
+      "texto": "Con",
+      "inicio": 15.427,
+      "fin": 16.027
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 16.08,
+      "fin": 16.667
+    },
+    {
+      "texto": "personas,",
+      "inicio": 16.747,
+      "fin": 17.627
+    },
+    {
+      "texto": "la",
+      "inicio": 17.654,
+      "fin": 17.707
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 17.771,
+      "fin": 18.507
+    },
+    {
+      "texto": "de",
+      "inicio": 18.614,
+      "fin": 18.827
+    },
+    {
+      "texto": "que",
+      "inicio": 18.867,
+      "fin": 18.987
+    },
+    {
+      "texto": "al",
+      "inicio": 19.014,
+      "fin": 19.067
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.12,
+      "fin": 19.387
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.487,
+      "fin": 19.787
+    },
+    {
+      "texto": "cumplan",
+      "inicio": 19.867,
+      "fin": 20.267
+    },
+    {
+      "texto": "el",
+      "inicio": 20.32,
+      "fin": 20.427
+    },
+    {
+      "texto": "mismo",
+      "inicio": 20.48,
+      "fin": 20.747
+    },
+    {
+      "texto": "día",
+      "inicio": 20.847,
+      "fin": 21.147
+    },
+    {
+      "texto": "es",
+      "inicio": 21.36,
+      "fin": 21.787
+    },
+    {
+      "texto": "de",
+      "inicio": 21.84,
+      "fin": 21.947
+    },
+    {
+      "texto": "casi",
+      "inicio": 22.011,
+      "fin": 22.267
+    },
+    {
+      "texto": "el",
+      "inicio": 22.294,
+      "fin": 22.347
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 22.407,
+      "fin": 22.827
+    },
+    {
+      "texto": "por",
+      "inicio": 22.867,
+      "fin": 22.987
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 23.027,
+      "fin": 23.547
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.947,
+      "fin": 24.347
+    },
+    {
+      "texto": "como",
+      "inicio": 24.395,
+      "fin": 24.587
+    },
+    {
+      "texto": "fueron",
+      "inicio": 24.633,
+      "fin": 24.907
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 24.934,
+      "fin": 25.387
+    },
+    {
+      "texto": "y",
+      "inicio": 25.427,
+      "fin": 25.467
+    },
+    {
+      "texto": "ocho",
+      "inicio": 25.547,
+      "fin": 25.787
+    },
+    {
+      "texto": "selecciones,",
+      "inicio": 25.819,
+      "fin": 26.587
+    },
+    {
+      "texto": "si",
+      "inicio": 26.64,
+      "fin": 26.747
+    },
+    {
+      "texto": "las",
+      "inicio": 26.787,
+      "fin": 26.907
+    },
+    {
+      "texto": "fechas",
+      "inicio": 26.96,
+      "fin": 27.307
+    },
+    {
+      "texto": "fueran",
+      "inicio": 27.339,
+      "fin": 27.627
+    },
+    {
+      "texto": "uniformes,",
+      "inicio": 27.697,
+      "fin": 28.827
+    },
+    {
+      "texto": "esperaríamos",
+      "inicio": 28.88,
+      "fin": 29.547
+    },
+    {
+      "texto": "que",
+      "inicio": 29.567,
+      "fin": 29.627
+    },
+    {
+      "texto": "unas",
+      "inicio": 29.675,
+      "fin": 29.867
+    },
+    {
+      "texto": "veintinueve",
+      "inicio": 29.92,
+      "fin": 30.667
+    },
+    {
+      "texto": "tuvieran",
+      "inicio": 30.8,
+      "fin": 31.307
+    },
+    {
+      "texto": "al",
+      "inicio": 31.334,
+      "fin": 31.387
+    },
+    {
+      "texto": "menos",
+      "inicio": 31.44,
+      "fin": 31.707
+    },
+    {
+      "texto": "una",
+      "inicio": 31.807,
+      "fin": 32.107
+    },
+    {
+      "texto": "pareja",
+      "inicio": 32.164,
+      "fin": 32.507
+    },
+    {
+      "texto": "de",
+      "inicio": 32.534,
+      "fin": 32.587
+    },
+    {
+      "texto": "cumpleañeros.",
+      "inicio": 32.647,
+      "fin": 33.547
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 33.827,
+      "fin": 34.827
+    },
+    {
+      "texto": "tienes",
+      "inicio": 34.85,
+      "fin": 34.987
+    },
+    {
+      "texto": "un",
+      "inicio": 35.014,
+      "fin": 35.067
+    },
+    {
+      "texto": "proyecto:",
+      "inicio": 35.138,
+      "fin": 35.787
+    },
+    {
+      "texto": "busca",
+      "inicio": 35.974,
+      "fin": 36.907
+    },
+    {
+      "texto": "las",
+      "inicio": 36.947,
+      "fin": 37.067
+    },
+    {
+      "texto": "listas",
+      "inicio": 37.115,
+      "fin": 37.387
+    },
+    {
+      "texto": "oficiales",
+      "inicio": 37.44,
+      "fin": 38.027
+    },
+    {
+      "texto": "de",
+      "inicio": 38.054,
+      "fin": 38.107
+    },
+    {
+      "texto": "jugadores",
+      "inicio": 38.167,
+      "fin": 38.747
+    },
+    {
+      "texto": "con",
+      "inicio": 38.787,
+      "fin": 38.907
+    },
+    {
+      "texto": "sus",
+      "inicio": 38.947,
+      "fin": 39.067
+    },
+    {
+      "texto": "fechas",
+      "inicio": 39.12,
+      "fin": 39.467
+    },
+    {
+      "texto": "de",
+      "inicio": 39.494,
+      "fin": 39.547
+    },
+    {
+      "texto": "nacimiento,",
+      "inicio": 39.587,
+      "fin": 40.907
+    },
+    {
+      "texto": "revisa",
+      "inicio": 40.974,
+      "fin": 41.387
+    },
+    {
+      "texto": "varias",
+      "inicio": 41.433,
+      "fin": 41.707
+    },
+    {
+      "texto": "selecciones",
+      "inicio": 41.755,
+      "fin": 42.587
+    },
+    {
+      "texto": "y",
+      "inicio": 42.747,
+      "fin": 42.907
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 42.964,
+      "fin": 43.307
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 43.387,
+      "fin": 43.867
+    },
+    {
+      "texto": "tienen",
+      "inicio": 43.913,
+      "fin": 44.187
+    },
+    {
+      "texto": "coincidencias.",
+      "inicio": 44.24,
+      "fin": 45.227
+    },
+    {
+      "texto": "Después,",
+      "inicio": 45.447,
+      "fin": 46.827
+    },
+    {
+      "texto": "compara",
+      "inicio": 46.891,
+      "fin": 47.307
+    },
+    {
+      "texto": "tu",
+      "inicio": 47.334,
+      "fin": 47.387
+    },
+    {
+      "texto": "resultado",
+      "inicio": 47.451,
+      "fin": 48.027
+    },
+    {
+      "texto": "con",
+      "inicio": 48.067,
+      "fin": 48.187
+    },
+    {
+      "texto": "la",
+      "inicio": 48.214,
+      "fin": 48.267
+    },
+    {
+      "texto": "teoría.",
+      "inicio": 48.331,
+      "fin": 48.907
+    },
+    {
+      "texto": "Así",
+      "inicio": 49.2,
+      "fin": 49.867
+    },
+    {
+      "texto": "se",
+      "inicio": 49.92,
+      "fin": 50.027
+    },
+    {
+      "texto": "trabaja",
+      "inicio": 50.075,
+      "fin": 50.427
+    },
+    {
+      "texto": "en",
+      "inicio": 50.454,
+      "fin": 50.507
+    },
+    {
+      "texto": "estadística:",
+      "inicio": 50.56,
+      "fin": 51.627
+    },
+    {
+      "texto": "se",
+      "inicio": 51.68,
+      "fin": 51.787
+    },
+    {
+      "texto": "predice",
+      "inicio": 51.835,
+      "fin": 52.427
+    },
+    {
+      "texto": "y",
+      "inicio": 52.547,
+      "fin": 52.667
+    },
+    {
+      "texto": "se",
+      "inicio": 52.72,
+      "fin": 52.827
+    },
+    {
+      "texto": "verifica",
+      "inicio": 52.889,
+      "fin": 53.387
+    },
+    {
+      "texto": "con",
+      "inicio": 53.427,
+      "fin": 53.547
+    },
+    {
+      "texto": "datos",
+      "inicio": 53.6,
+      "fin": 53.867
+    },
+    {
+      "texto": "reales.",
+      "inicio": 53.947,
+      "fin": 54.587
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el día con más vuelos de la historia",
+  "texto": "Archivo de julio de dos mil veintiséis: el día con más vuelos comerciales jamás registrado. Así es. El veintitrés de julio de dos mil veintiséis, la plataforma Flightradar24 registró ciento cincuenta y tres mil trescientos cincuenta y nueve vuelos comerciales en un solo día. Un récord. ¿Y cómo los sigue? La mayoría de los aviones transmiten su posición y su altura. Pero algunos no lo hacen. Para esos, el sistema usa algo muy parecido a lo que aprendiste hoy: varias antenas reciben la misma señal del avión en instantes un poquito distintos, y con esas diferencias de tiempo se calcula dónde está. Se llama multilateración. Es la idea de la triangulación, llevada al mundo digital.",
+  "texto_tts": "{tempo}Archivo de julio de dos mil veintiséis: el día con más vuelos comerciales jamás registrado.{/tempo} Así es. El veintitrés de julio de dos mil veintiséis, la plataforma Flightradar24 registró ciento cincuenta y tres mil trescientos cincuenta y nueve vuelos comerciales en un solo día. Un récord. ¿Y cómo los sigue? La mayoría de los aviones transmiten su posición y su altura. Pero algunos no lo hacen. Para esos, el sistema usa algo muy parecido a lo que aprendiste hoy: varias antenas reciben la misma señal del avión en instantes un poquito distintos, y con esas diferencias de tiempo se calcula dónde está. Se llama multilateración. Es la idea de la triangulación, llevada al mundo digital.",
+  "modelo": "eleven_v3",
+  "duracion": 49.227,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.507,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "julio",
+      "inicio": 0.64,
+      "fin": 1.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.12,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.32,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.48,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis:",
+      "inicio": 1.653,
+      "fin": 3.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 3.173,
+      "fin": 3.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "día",
+      "inicio": 3.36,
+      "fin": 3.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 3.66,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "más",
+      "inicio": 3.9,
+      "fin": 4.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "vuelos",
+      "inicio": 4.128,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "comerciales",
+      "inicio": 4.537,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "jamás",
+      "inicio": 5.32,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "registrado.",
+      "inicio": 5.818,
+      "fin": 6.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Así",
+      "inicio": 6.747,
+      "fin": 6.987
+    },
+    {
+      "texto": "es.",
+      "inicio": 7.094,
+      "fin": 7.387
+    },
+    {
+      "texto": "El",
+      "inicio": 7.6,
+      "fin": 8.027
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 8.054,
+      "fin": 8.587
+    },
+    {
+      "texto": "de",
+      "inicio": 8.64,
+      "fin": 8.747
+    },
+    {
+      "texto": "julio",
+      "inicio": 8.827,
+      "fin": 9.307
+    },
+    {
+      "texto": "de",
+      "inicio": 9.387,
+      "fin": 9.547
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.587,
+      "fin": 9.707
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.747,
+      "fin": 9.867
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 9.92,
+      "fin": 11.147
+    },
+    {
+      "texto": "la",
+      "inicio": 11.2,
+      "fin": 11.307
+    },
+    {
+      "texto": "plataforma",
+      "inicio": 11.365,
+      "fin": 11.947
+    },
+    {
+      "texto": "Flightradar24",
+      "inicio": 12.027,
+      "fin": 13.547
+    },
+    {
+      "texto": "registró",
+      "inicio": 13.617,
+      "fin": 14.187
+    },
+    {
+      "texto": "ciento",
+      "inicio": 14.267,
+      "fin": 14.587
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 14.667,
+      "fin": 15.147
+    },
+    {
+      "texto": "y",
+      "inicio": 15.187,
+      "fin": 15.227
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.275,
+      "fin": 15.467
+    },
+    {
+      "texto": "mil",
+      "inicio": 15.547,
+      "fin": 15.787
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 15.947,
+      "fin": 16.907
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 16.947,
+      "fin": 17.387
+    },
+    {
+      "texto": "y",
+      "inicio": 17.427,
+      "fin": 17.467
+    },
+    {
+      "texto": "nueve",
+      "inicio": 17.527,
+      "fin": 17.867
+    },
+    {
+      "texto": "vuelos",
+      "inicio": 17.899,
+      "fin": 18.107
+    },
+    {
+      "texto": "comerciales",
+      "inicio": 18.176,
+      "fin": 18.907
+    },
+    {
+      "texto": "en",
+      "inicio": 18.987,
+      "fin": 19.147
+    },
+    {
+      "texto": "un",
+      "inicio": 19.2,
+      "fin": 19.307
+    },
+    {
+      "texto": "solo",
+      "inicio": 19.371,
+      "fin": 19.627
+    },
+    {
+      "texto": "día.",
+      "inicio": 19.687,
+      "fin": 20.027
+    },
+    {
+      "texto": "Un",
+      "inicio": 20.24,
+      "fin": 20.667
+    },
+    {
+      "texto": "récord.",
+      "inicio": 20.774,
+      "fin": 21.547
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 21.667,
+      "fin": 21.867
+    },
+    {
+      "texto": "cómo",
+      "inicio": 21.915,
+      "fin": 22.107
+    },
+    {
+      "texto": "los",
+      "inicio": 22.147,
+      "fin": 22.267
+    },
+    {
+      "texto": "sigue?",
+      "inicio": 22.334,
+      "fin": 22.747
+    },
+    {
+      "texto": "La",
+      "inicio": 22.934,
+      "fin": 23.307
+    },
+    {
+      "texto": "mayoría",
+      "inicio": 23.357,
+      "fin": 23.707
+    },
+    {
+      "texto": "de",
+      "inicio": 23.734,
+      "fin": 23.787
+    },
+    {
+      "texto": "los",
+      "inicio": 23.807,
+      "fin": 23.867
+    },
+    {
+      "texto": "aviones",
+      "inicio": 23.92,
+      "fin": 24.347
+    },
+    {
+      "texto": "transmiten",
+      "inicio": 24.4,
+      "fin": 24.907
+    },
+    {
+      "texto": "su",
+      "inicio": 24.96,
+      "fin": 25.067
+    },
+    {
+      "texto": "posición",
+      "inicio": 25.129,
+      "fin": 25.627
+    },
+    {
+      "texto": "y",
+      "inicio": 25.667,
+      "fin": 25.707
+    },
+    {
+      "texto": "su",
+      "inicio": 25.734,
+      "fin": 25.787
+    },
+    {
+      "texto": "altura.",
+      "inicio": 25.856,
+      "fin": 26.347
+    },
+    {
+      "texto": "Pero",
+      "inicio": 26.475,
+      "fin": 26.987
+    },
+    {
+      "texto": "algunos",
+      "inicio": 27.037,
+      "fin": 27.387
+    },
+    {
+      "texto": "no",
+      "inicio": 27.414,
+      "fin": 27.467
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.52,
+      "fin": 27.627
+    },
+    {
+      "texto": "hacen.",
+      "inicio": 27.694,
+      "fin": 28.107
+    },
+    {
+      "texto": "Para",
+      "inicio": 28.251,
+      "fin": 28.827
+    },
+    {
+      "texto": "esos,",
+      "inicio": 28.923,
+      "fin": 29.387
+    },
+    {
+      "texto": "el",
+      "inicio": 29.44,
+      "fin": 29.547
+    },
+    {
+      "texto": "sistema",
+      "inicio": 29.597,
+      "fin": 29.947
+    },
+    {
+      "texto": "usa",
+      "inicio": 30.007,
+      "fin": 30.187
+    },
+    {
+      "texto": "algo",
+      "inicio": 30.235,
+      "fin": 30.427
+    },
+    {
+      "texto": "muy",
+      "inicio": 30.507,
+      "fin": 30.747
+    },
+    {
+      "texto": "parecido",
+      "inicio": 30.779,
+      "fin": 31.147
+    },
+    {
+      "texto": "a",
+      "inicio": 31.167,
+      "fin": 31.187
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.2,
+      "fin": 31.227
+    },
+    {
+      "texto": "que",
+      "inicio": 31.247,
+      "fin": 31.307
+    },
+    {
+      "texto": "aprendiste",
+      "inicio": 31.353,
+      "fin": 31.867
+    },
+    {
+      "texto": "hoy:",
+      "inicio": 31.927,
+      "fin": 32.747
+    },
+    {
+      "texto": "varias",
+      "inicio": 32.793,
+      "fin": 33.067
+    },
+    {
+      "texto": "antenas",
+      "inicio": 33.127,
+      "fin": 33.707
+    },
+    {
+      "texto": "reciben",
+      "inicio": 33.787,
+      "fin": 34.267
+    },
+    {
+      "texto": "la",
+      "inicio": 34.32,
+      "fin": 34.427
+    },
+    {
+      "texto": "misma",
+      "inicio": 34.494,
+      "fin": 34.827
+    },
+    {
+      "texto": "señal",
+      "inicio": 34.887,
+      "fin": 35.147
+    },
+    {
+      "texto": "del",
+      "inicio": 35.207,
+      "fin": 35.387
+    },
+    {
+      "texto": "avión",
+      "inicio": 35.414,
+      "fin": 35.867
+    },
+    {
+      "texto": "en",
+      "inicio": 36.027,
+      "fin": 36.347
+    },
+    {
+      "texto": "instantes",
+      "inicio": 36.397,
+      "fin": 36.827
+    },
+    {
+      "texto": "un",
+      "inicio": 36.88,
+      "fin": 36.987
+    },
+    {
+      "texto": "poquito",
+      "inicio": 37.04,
+      "fin": 37.467
+    },
+    {
+      "texto": "distintos,",
+      "inicio": 37.537,
+      "fin": 38.827
+    },
+    {
+      "texto": "y",
+      "inicio": 38.867,
+      "fin": 38.907
+    },
+    {
+      "texto": "con",
+      "inicio": 38.947,
+      "fin": 39.067
+    },
+    {
+      "texto": "esas",
+      "inicio": 39.115,
+      "fin": 39.307
+    },
+    {
+      "texto": "diferencias",
+      "inicio": 39.347,
+      "fin": 39.867
+    },
+    {
+      "texto": "de",
+      "inicio": 39.894,
+      "fin": 39.947
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 40.016,
+      "fin": 40.427
+    },
+    {
+      "texto": "se",
+      "inicio": 40.507,
+      "fin": 40.667
+    },
+    {
+      "texto": "calcula",
+      "inicio": 40.736,
+      "fin": 41.227
+    },
+    {
+      "texto": "dónde",
+      "inicio": 41.28,
+      "fin": 41.547
+    },
+    {
+      "texto": "está.",
+      "inicio": 41.611,
+      "fin": 42.027
+    },
+    {
+      "texto": "Se",
+      "inicio": 42.24,
+      "fin": 42.667
+    },
+    {
+      "texto": "llama",
+      "inicio": 42.734,
+      "fin": 43.067
+    },
+    {
+      "texto": "multilateración.",
+      "inicio": 43.195,
+      "fin": 44.747
+    },
+    {
+      "texto": "Es",
+      "inicio": 45.014,
+      "fin": 45.547
+    },
+    {
+      "texto": "la",
+      "inicio": 45.574,
+      "fin": 45.627
+    },
+    {
+      "texto": "idea",
+      "inicio": 45.691,
+      "fin": 45.947
+    },
+    {
+      "texto": "de",
+      "inicio": 45.974,
+      "fin": 46.027
+    },
+    {
+      "texto": "la",
+      "inicio": 46.054,
+      "fin": 46.107
+    },
+    {
+      "texto": "triangulación,",
+      "inicio": 46.164,
+      "fin": 47.387
+    },
+    {
+      "texto": "llevada",
+      "inicio": 47.435,
+      "fin": 47.867
+    },
+    {
+      "texto": "al",
+      "inicio": 47.947,
+      "fin": 48.107
+    },
+    {
+      "texto": "mundo",
+      "inicio": 48.174,
+      "fin": 48.507
+    },
+    {
+      "texto": "digital.",
+      "inicio": 48.577,
+      "fin": 49.227
+    }
+  ]
+}

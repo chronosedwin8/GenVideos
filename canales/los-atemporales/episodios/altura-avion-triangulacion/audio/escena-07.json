@@ -1,0 +1,570 @@
+{
+  "num": "07",
+  "titulo": "Otra forma: la ley de senos",
+  "texto": "Hay otra forma de resolverlo, que te servirá cuando los observadores no estén alineados de una forma tan sencilla. Mira el triángulo grande formado por A, B y el avión. Conocemos un lado, la base, y dos ángulos, alfa y beta. El tercer ángulo, el del avión, es ciento ochenta menos alfa menos beta. Con la ley de senos, que relaciona cada lado con el seno del ángulo opuesto, calculamos la distancia de A hasta el avión. Y después, la altura es esa distancia por el seno de alfa. Si haces la cuenta, da otra vez diez coma uno kilómetros. Dos caminos distintos, la misma respuesta: así sabes que lo hiciste bien.",
+  "texto_tts": "Hay otra forma de resolverlo, que te servirá cuando los observadores no estén alineados de una forma tan sencilla. Mira el triángulo grande formado por A, B y el avión. Conocemos un lado, la base, y dos ángulos, alfa y beta. El tercer ángulo, el del avión, es ciento ochenta menos alfa menos beta. Con la ley de senos, que relaciona cada lado con el seno del ángulo opuesto, calculamos la distancia de A hasta el avión. Y después, la altura es esa distancia por el seno de alfa. Si haces la cuenta, da otra vez diez coma uno kilómetros. Dos caminos distintos, la misma respuesta: así sabes que lo hiciste bien.",
+  "modelo": "eleven_v3",
+  "duracion": 50.88,
+  "palabras": [
+    {
+      "texto": "Hay",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "otra",
+      "inicio": 0.208,
+      "fin": 0.4
+    },
+    {
+      "texto": "forma",
+      "inicio": 0.453,
+      "fin": 0.72
+    },
+    {
+      "texto": "de",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "resolverlo,",
+      "inicio": 0.871,
+      "fin": 1.6
+    },
+    {
+      "texto": "que",
+      "inicio": 1.64,
+      "fin": 1.76
+    },
+    {
+      "texto": "te",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "servirá",
+      "inicio": 1.968,
+      "fin": 2.4
+    },
+    {
+      "texto": "cuando",
+      "inicio": 2.446,
+      "fin": 2.72
+    },
+    {
+      "texto": "los",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "observadores",
+      "inicio": 2.937,
+      "fin": 3.6
+    },
+    {
+      "texto": "no",
+      "inicio": 3.653,
+      "fin": 3.76
+    },
+    {
+      "texto": "estén",
+      "inicio": 3.8,
+      "fin": 4.32
+    },
+    {
+      "texto": "alineados",
+      "inicio": 4.507,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "una",
+      "inicio": 5.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "forma",
+      "inicio": 5.587,
+      "fin": 5.92
+    },
+    {
+      "texto": "tan",
+      "inicio": 5.98,
+      "fin": 6.16
+    },
+    {
+      "texto": "sencilla.",
+      "inicio": 6.24,
+      "fin": 7.04
+    },
+    {
+      "texto": "Mira",
+      "inicio": 7.52,
+      "fin": 8.16
+    },
+    {
+      "texto": "el",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 8.28,
+      "fin": 8.72
+    },
+    {
+      "texto": "grande",
+      "inicio": 8.789,
+      "fin": 9.2
+    },
+    {
+      "texto": "formado",
+      "inicio": 9.264,
+      "fin": 9.68
+    },
+    {
+      "texto": "por",
+      "inicio": 9.74,
+      "fin": 9.92
+    },
+    {
+      "texto": "A,",
+      "inicio": 10.12,
+      "fin": 10.4
+    },
+    {
+      "texto": "B",
+      "inicio": 10.6,
+      "fin": 10.8
+    },
+    {
+      "texto": "y",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "el",
+      "inicio": 11.093,
+      "fin": 11.2
+    },
+    {
+      "texto": "avión.",
+      "inicio": 11.253,
+      "fin": 12.28
+    },
+    {
+      "texto": "Conocemos",
+      "inicio": 12.43,
+      "fin": 13.28
+    },
+    {
+      "texto": "un",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "lado,",
+      "inicio": 13.52,
+      "fin": 14.0
+    },
+    {
+      "texto": "la",
+      "inicio": 14.053,
+      "fin": 14.16
+    },
+    {
+      "texto": "base,",
+      "inicio": 14.24,
+      "fin": 14.72
+    },
+    {
+      "texto": "y",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.88,
+      "fin": 15.12
+    },
+    {
+      "texto": "ángulos,",
+      "inicio": 15.2,
+      "fin": 15.76
+    },
+    {
+      "texto": "alfa",
+      "inicio": 15.893,
+      "fin": 16.32
+    },
+    {
+      "texto": "y",
+      "inicio": 16.44,
+      "fin": 16.56
+    },
+    {
+      "texto": "beta.",
+      "inicio": 16.656,
+      "fin": 17.12
+    },
+    {
+      "texto": "El",
+      "inicio": 17.467,
+      "fin": 18.16
+    },
+    {
+      "texto": "tercer",
+      "inicio": 18.229,
+      "fin": 18.64
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 18.68,
+      "fin": 19.2
+    },
+    {
+      "texto": "el",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "del",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "avión,",
+      "inicio": 19.573,
+      "fin": 20.24
+    },
+    {
+      "texto": "es",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "ciento",
+      "inicio": 20.8,
+      "fin": 21.2
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 21.28,
+      "fin": 21.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 21.853,
+      "fin": 22.32
+    },
+    {
+      "texto": "alfa",
+      "inicio": 22.427,
+      "fin": 22.8
+    },
+    {
+      "texto": "menos",
+      "inicio": 22.88,
+      "fin": 23.28
+    },
+    {
+      "texto": "beta.",
+      "inicio": 23.36,
+      "fin": 23.76
+    },
+    {
+      "texto": "Con",
+      "inicio": 24.06,
+      "fin": 24.96
+    },
+    {
+      "texto": "la",
+      "inicio": 24.987,
+      "fin": 25.04
+    },
+    {
+      "texto": "ley",
+      "inicio": 25.1,
+      "fin": 25.28
+    },
+    {
+      "texto": "de",
+      "inicio": 25.307,
+      "fin": 25.36
+    },
+    {
+      "texto": "senos,",
+      "inicio": 25.48,
+      "fin": 26.16
+    },
+    {
+      "texto": "que",
+      "inicio": 26.2,
+      "fin": 26.32
+    },
+    {
+      "texto": "relaciona",
+      "inicio": 26.382,
+      "fin": 26.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 27.04,
+      "fin": 27.36
+    },
+    {
+      "texto": "lado",
+      "inicio": 27.44,
+      "fin": 27.76
+    },
+    {
+      "texto": "con",
+      "inicio": 27.82,
+      "fin": 28.0
+    },
+    {
+      "texto": "el",
+      "inicio": 28.027,
+      "fin": 28.08
+    },
+    {
+      "texto": "seno",
+      "inicio": 28.18,
+      "fin": 28.6
+    },
+    {
+      "texto": "del",
+      "inicio": 28.63,
+      "fin": 28.72
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 28.76,
+      "fin": 29.04
+    },
+    {
+      "texto": "opuesto,",
+      "inicio": 29.12,
+      "fin": 30.24
+    },
+    {
+      "texto": "calculamos",
+      "inicio": 30.286,
+      "fin": 30.8
+    },
+    {
+      "texto": "la",
+      "inicio": 30.853,
+      "fin": 30.96
+    },
+    {
+      "texto": "distancia",
+      "inicio": 31.024,
+      "fin": 31.6
+    },
+    {
+      "texto": "de",
+      "inicio": 31.653,
+      "fin": 31.76
+    },
+    {
+      "texto": "A",
+      "inicio": 31.88,
+      "fin": 32.0
+    },
+    {
+      "texto": "hasta",
+      "inicio": 32.08,
+      "fin": 32.48
+    },
+    {
+      "texto": "el",
+      "inicio": 32.507,
+      "fin": 32.56
+    },
+    {
+      "texto": "avión.",
+      "inicio": 32.613,
+      "fin": 33.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "después,",
+      "inicio": 34.16,
+      "fin": 34.8
+    },
+    {
+      "texto": "la",
+      "inicio": 34.96,
+      "fin": 35.28
+    },
+    {
+      "texto": "altura",
+      "inicio": 35.36,
+      "fin": 35.84
+    },
+    {
+      "texto": "es",
+      "inicio": 35.973,
+      "fin": 36.24
+    },
+    {
+      "texto": "esa",
+      "inicio": 36.34,
+      "fin": 36.64
+    },
+    {
+      "texto": "distancia",
+      "inicio": 36.72,
+      "fin": 37.44
+    },
+    {
+      "texto": "por",
+      "inicio": 37.52,
+      "fin": 37.76
+    },
+    {
+      "texto": "el",
+      "inicio": 37.787,
+      "fin": 37.84
+    },
+    {
+      "texto": "seno",
+      "inicio": 37.92,
+      "fin": 38.24
+    },
+    {
+      "texto": "de",
+      "inicio": 38.267,
+      "fin": 38.32
+    },
+    {
+      "texto": "alfa.",
+      "inicio": 38.427,
+      "fin": 39.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 39.44,
+      "fin": 39.76
+    },
+    {
+      "texto": "haces",
+      "inicio": 39.8,
+      "fin": 40.08
+    },
+    {
+      "texto": "la",
+      "inicio": 40.133,
+      "fin": 40.24
+    },
+    {
+      "texto": "cuenta,",
+      "inicio": 40.32,
+      "fin": 41.2
+    },
+    {
+      "texto": "da",
+      "inicio": 41.253,
+      "fin": 41.36
+    },
+    {
+      "texto": "otra",
+      "inicio": 41.44,
+      "fin": 41.76
+    },
+    {
+      "texto": "vez",
+      "inicio": 41.88,
+      "fin": 42.24
+    },
+    {
+      "texto": "diez",
+      "inicio": 42.36,
+      "fin": 42.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 42.96,
+      "fin": 43.12
+    },
+    {
+      "texto": "uno",
+      "inicio": 43.16,
+      "fin": 43.28
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 43.36,
+      "fin": 44.32
+    },
+    {
+      "texto": "Dos",
+      "inicio": 44.6,
+      "fin": 45.44
+    },
+    {
+      "texto": "caminos",
+      "inicio": 45.5,
+      "fin": 45.92
+    },
+    {
+      "texto": "distintos,",
+      "inicio": 45.99,
+      "fin": 47.04
+    },
+    {
+      "texto": "la",
+      "inicio": 47.067,
+      "fin": 47.12
+    },
+    {
+      "texto": "misma",
+      "inicio": 47.187,
+      "fin": 47.52
+    },
+    {
+      "texto": "respuesta:",
+      "inicio": 47.592,
+      "fin": 48.88
+    },
+    {
+      "texto": "así",
+      "inicio": 48.98,
+      "fin": 49.28
+    },
+    {
+      "texto": "sabes",
+      "inicio": 49.34,
+      "fin": 49.76
+    },
+    {
+      "texto": "que",
+      "inicio": 49.82,
+      "fin": 50.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 50.027,
+      "fin": 50.08
+    },
+    {
+      "texto": "hiciste",
+      "inicio": 50.12,
+      "fin": 50.56
+    },
+    {
+      "texto": "bien.",
+      "inicio": 50.624,
+      "fin": 50.88
+    }
+  ]
+}

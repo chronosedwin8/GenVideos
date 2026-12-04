@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Dónde debe estar el Sol para que puedas ver un arcoíris? A: delante de ti. B: detrás de ti. C: justo encima de tu cabeza. Mateo dice: delante, para verlo mejor. ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! El Sol tiene que estar a tu espalda, y la lluvia, delante. Pregunta extra: ¿por qué casi nunca ves arcoíris al mediodía? Porque el Sol está muy alto, y el arco quedaría escondido debajo del horizonte. Por eso los mejores arcoíris aparecen en la mañana o en la tarde. Anota esta regla en tu libreta de descubrimientos.",
+  "texto_tts": "¡Llegó el reto! ¿Dónde debe estar el Sol para que puedas ver un arcoíris? A: delante de ti. B: detrás de ti. C: justo encima de tu cabeza. Mateo dice: delante, para verlo mejor. ¿Tú qué opinas? Cinco segundos. ¡La respuesta es la B! El Sol tiene que estar a tu espalda, y la lluvia, delante. Pregunta extra: ¿por qué casi nunca ves arcoíris al mediodía? Porque el Sol está muy alto, y el arco quedaría escondido debajo del horizonte. Por eso los mejores arcoíris aparecen en la mañana o en la tarde. Anota esta regla en tu libreta de descubrimientos.",
+  "modelo": "eleven_v3",
+  "duracion": 53.12,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.453,
+      "fin": 0.96
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 1.28,
+      "fin": 1.92
+    },
+    {
+      "texto": "debe",
+      "inicio": 1.968,
+      "fin": 2.16
+    },
+    {
+      "texto": "estar",
+      "inicio": 2.213,
+      "fin": 2.48
+    },
+    {
+      "texto": "el",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "Sol",
+      "inicio": 2.78,
+      "fin": 3.2
+    },
+    {
+      "texto": "para",
+      "inicio": 3.296,
+      "fin": 3.68
+    },
+    {
+      "texto": "que",
+      "inicio": 3.7,
+      "fin": 3.76
+    },
+    {
+      "texto": "puedas",
+      "inicio": 3.824,
+      "fin": 4.16
+    },
+    {
+      "texto": "ver",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "un",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "arcoíris?",
+      "inicio": 4.56,
+      "fin": 5.76
+    },
+    {
+      "texto": "A:",
+      "inicio": 6.2,
+      "fin": 6.72
+    },
+    {
+      "texto": "delante",
+      "inicio": 6.84,
+      "fin": 7.44
+    },
+    {
+      "texto": "de",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "ti.",
+      "inicio": 7.653,
+      "fin": 8.0
+    },
+    {
+      "texto": "B:",
+      "inicio": 8.6,
+      "fin": 9.2
+    },
+    {
+      "texto": "detrás",
+      "inicio": 9.36,
+      "fin": 10.08
+    },
+    {
+      "texto": "de",
+      "inicio": 10.107,
+      "fin": 10.16
+    },
+    {
+      "texto": "ti.",
+      "inicio": 10.293,
+      "fin": 10.72
+    },
+    {
+      "texto": "C:",
+      "inicio": 11.24,
+      "fin": 12.16
+    },
+    {
+      "texto": "justo",
+      "inicio": 12.267,
+      "fin": 12.8
+    },
+    {
+      "texto": "encima",
+      "inicio": 12.88,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "tu",
+      "inicio": 13.493,
+      "fin": 13.6
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 13.68,
+      "fin": 14.56
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 14.832,
+      "fin": 16.0
+    },
+    {
+      "texto": "dice:",
+      "inicio": 16.064,
+      "fin": 16.4
+    },
+    {
+      "texto": "delante,",
+      "inicio": 16.46,
+      "fin": 17.12
+    },
+    {
+      "texto": "para",
+      "inicio": 17.2,
+      "fin": 17.52
+    },
+    {
+      "texto": "verlo",
+      "inicio": 17.56,
+      "fin": 17.76
+    },
+    {
+      "texto": "mejor.",
+      "inicio": 17.84,
+      "fin": 18.32
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 18.68,
+      "fin": 19.2
+    },
+    {
+      "texto": "qué",
+      "inicio": 19.22,
+      "fin": 19.28
+    },
+    {
+      "texto": "opinas?",
+      "inicio": 19.344,
+      "fin": 20.0
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 20.36,
+      "fin": 21.6
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 21.671,
+      "fin": 22.56
+    },
+    {
+      "texto": "¡La",
+      "inicio": 23.32,
+      "fin": 24.16
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 24.224,
+      "fin": 24.8
+    },
+    {
+      "texto": "es",
+      "inicio": 24.907,
+      "fin": 25.12
+    },
+    {
+      "texto": "la",
+      "inicio": 25.253,
+      "fin": 25.52
+    },
+    {
+      "texto": "B!",
+      "inicio": 25.68,
+      "fin": 26.08
+    },
+    {
+      "texto": "El",
+      "inicio": 26.293,
+      "fin": 26.72
+    },
+    {
+      "texto": "Sol",
+      "inicio": 26.82,
+      "fin": 27.12
+    },
+    {
+      "texto": "tiene",
+      "inicio": 27.173,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "estar",
+      "inicio": 27.587,
+      "fin": 27.92
+    },
+    {
+      "texto": "a",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "espalda,",
+      "inicio": 28.56,
+      "fin": 29.28
+    },
+    {
+      "texto": "y",
+      "inicio": 29.48,
+      "fin": 29.68
+    },
+    {
+      "texto": "la",
+      "inicio": 29.733,
+      "fin": 29.84
+    },
+    {
+      "texto": "lluvia,",
+      "inicio": 29.893,
+      "fin": 30.4
+    },
+    {
+      "texto": "delante.",
+      "inicio": 30.54,
+      "fin": 31.68
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 32.12,
+      "fin": 33.04
+    },
+    {
+      "texto": "extra:",
+      "inicio": 33.12,
+      "fin": 33.68
+    },
+    {
+      "texto": "¿por",
+      "inicio": 34.04,
+      "fin": 34.48
+    },
+    {
+      "texto": "qué",
+      "inicio": 34.52,
+      "fin": 34.64
+    },
+    {
+      "texto": "casi",
+      "inicio": 34.72,
+      "fin": 35.04
+    },
+    {
+      "texto": "nunca",
+      "inicio": 35.133,
+      "fin": 35.6
+    },
+    {
+      "texto": "ves",
+      "inicio": 35.68,
+      "fin": 35.92
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 36.0,
+      "fin": 36.64
+    },
+    {
+      "texto": "al",
+      "inicio": 36.693,
+      "fin": 36.8
+    },
+    {
+      "texto": "mediodía?",
+      "inicio": 36.84,
+      "fin": 37.52
+    },
+    {
+      "texto": "Porque",
+      "inicio": 37.78,
+      "fin": 38.64
+    },
+    {
+      "texto": "el",
+      "inicio": 38.667,
+      "fin": 38.72
+    },
+    {
+      "texto": "Sol",
+      "inicio": 38.8,
+      "fin": 39.04
+    },
+    {
+      "texto": "está",
+      "inicio": 39.104,
+      "fin": 39.36
+    },
+    {
+      "texto": "muy",
+      "inicio": 39.44,
+      "fin": 39.68
+    },
+    {
+      "texto": "alto,",
+      "inicio": 39.776,
+      "fin": 40.24
+    },
+    {
+      "texto": "y",
+      "inicio": 40.4,
+      "fin": 40.56
+    },
+    {
+      "texto": "el",
+      "inicio": 40.587,
+      "fin": 40.64
+    },
+    {
+      "texto": "arco",
+      "inicio": 40.72,
+      "fin": 41.12
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 41.173,
+      "fin": 41.76
+    },
+    {
+      "texto": "escondido",
+      "inicio": 41.813,
+      "fin": 42.56
+    },
+    {
+      "texto": "debajo",
+      "inicio": 42.62,
+      "fin": 43.04
+    },
+    {
+      "texto": "del",
+      "inicio": 43.1,
+      "fin": 43.28
+    },
+    {
+      "texto": "horizonte.",
+      "inicio": 43.3,
+      "fin": 44.24
+    },
+    {
+      "texto": "Por",
+      "inicio": 44.38,
+      "fin": 44.8
+    },
+    {
+      "texto": "eso",
+      "inicio": 44.86,
+      "fin": 45.04
+    },
+    {
+      "texto": "los",
+      "inicio": 45.08,
+      "fin": 45.2
+    },
+    {
+      "texto": "mejores",
+      "inicio": 45.26,
+      "fin": 45.68
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 45.733,
+      "fin": 46.32
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 46.373,
+      "fin": 46.8
+    },
+    {
+      "texto": "en",
+      "inicio": 46.853,
+      "fin": 46.96
+    },
+    {
+      "texto": "la",
+      "inicio": 46.987,
+      "fin": 47.04
+    },
+    {
+      "texto": "mañana",
+      "inicio": 47.166,
+      "fin": 47.92
+    },
+    {
+      "texto": "o",
+      "inicio": 48.08,
+      "fin": 48.24
+    },
+    {
+      "texto": "en",
+      "inicio": 48.267,
+      "fin": 48.32
+    },
+    {
+      "texto": "la",
+      "inicio": 48.347,
+      "fin": 48.4
+    },
+    {
+      "texto": "tarde.",
+      "inicio": 48.467,
+      "fin": 48.96
+    },
+    {
+      "texto": "Anota",
+      "inicio": 49.307,
+      "fin": 50.16
+    },
+    {
+      "texto": "esta",
+      "inicio": 50.208,
+      "fin": 50.4
+    },
+    {
+      "texto": "regla",
+      "inicio": 50.46,
+      "fin": 50.72
+    },
+    {
+      "texto": "en",
+      "inicio": 50.773,
+      "fin": 50.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 50.933,
+      "fin": 51.04
+    },
+    {
+      "texto": "libreta",
+      "inicio": 51.1,
+      "fin": 51.6
+    },
+    {
+      "texto": "de",
+      "inicio": 51.627,
+      "fin": 51.68
+    },
+    {
+      "texto": "descubrimientos.",
+      "inicio": 51.744,
+      "fin": 53.12
+    }
+  ]
+}

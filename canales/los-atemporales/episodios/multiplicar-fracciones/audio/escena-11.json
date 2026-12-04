@@ -1,0 +1,395 @@
+{
+  "num": "11",
+  "titulo": "Un truco: simplificar antes de multiplicar",
+  "texto": "Un truco de expertos. Cuatro novenos por tres octavos. Si multiplicas directo, te da doce setentaidosavos, y luego tienes que simplificar. Pero puedes simplificar antes. El cuatro de arriba y el ocho de abajo: los divido entre cuatro, y quedan uno y dos. El tres de arriba y el nueve de abajo: los divido entre tres, y quedan uno y tres. Ahora es un tercio por un medio: un sexto. Mismo resultado, con números mucho más pequeños.",
+  "texto_tts": "Un truco de expertos. Cuatro novenos por tres octavos. Si multiplicas directo, te da doce setentaidosavos, y luego tienes que simplificar. Pero puedes simplificar antes. El cuatro de arriba y el ocho de abajo: los divido entre cuatro, y quedan uno y dos. El tres de arriba y el nueve de abajo: los divido entre tres, y quedan uno y tres. Ahora es un tercio por un medio: un sexto. Mismo resultado, con números mucho más pequeños.",
+  "modelo": "eleven_v3",
+  "duracion": 40.16,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "truco",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "de",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "expertos.",
+      "inicio": 0.56,
+      "fin": 1.88
+    },
+    {
+      "texto": "Cuatro",
+      "inicio": 2.053,
+      "fin": 2.56
+    },
+    {
+      "texto": "novenos",
+      "inicio": 2.64,
+      "fin": 3.2
+    },
+    {
+      "texto": "por",
+      "inicio": 3.32,
+      "fin": 3.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.728,
+      "fin": 3.92
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 4.0,
+      "fin": 4.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 5.013,
+      "fin": 5.6
+    },
+    {
+      "texto": "multiplicas",
+      "inicio": 5.657,
+      "fin": 6.24
+    },
+    {
+      "texto": "directo,",
+      "inicio": 6.297,
+      "fin": 7.12
+    },
+    {
+      "texto": "te",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "da",
+      "inicio": 7.333,
+      "fin": 7.44
+    },
+    {
+      "texto": "doce",
+      "inicio": 7.653,
+      "fin": 8.16
+    },
+    {
+      "texto": "setentaidosavos,",
+      "inicio": 8.24,
+      "fin": 10.4
+    },
+    {
+      "texto": "y",
+      "inicio": 10.44,
+      "fin": 10.48
+    },
+    {
+      "texto": "luego",
+      "inicio": 10.547,
+      "fin": 10.88
+    },
+    {
+      "texto": "tienes",
+      "inicio": 10.926,
+      "fin": 11.2
+    },
+    {
+      "texto": "que",
+      "inicio": 11.24,
+      "fin": 11.36
+    },
+    {
+      "texto": "simplificar.",
+      "inicio": 11.413,
+      "fin": 12.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.544,
+      "fin": 13.12
+    },
+    {
+      "texto": "puedes",
+      "inicio": 13.166,
+      "fin": 13.44
+    },
+    {
+      "texto": "simplificar",
+      "inicio": 13.493,
+      "fin": 14.08
+    },
+    {
+      "texto": "antes.",
+      "inicio": 14.227,
+      "fin": 15.28
+    },
+    {
+      "texto": "El",
+      "inicio": 15.493,
+      "fin": 15.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 15.977,
+      "fin": 16.32
+    },
+    {
+      "texto": "de",
+      "inicio": 16.373,
+      "fin": 16.48
+    },
+    {
+      "texto": "arriba",
+      "inicio": 16.507,
+      "fin": 16.88
+    },
+    {
+      "texto": "y",
+      "inicio": 17.12,
+      "fin": 17.36
+    },
+    {
+      "texto": "el",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "ocho",
+      "inicio": 17.56,
+      "fin": 17.76
+    },
+    {
+      "texto": "de",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "abajo:",
+      "inicio": 17.893,
+      "fin": 18.64
+    },
+    {
+      "texto": "los",
+      "inicio": 18.72,
+      "fin": 18.96
+    },
+    {
+      "texto": "divido",
+      "inicio": 19.02,
+      "fin": 19.36
+    },
+    {
+      "texto": "entre",
+      "inicio": 19.413,
+      "fin": 19.68
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 19.749,
+      "fin": 20.56
+    },
+    {
+      "texto": "y",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "texto": "quedan",
+      "inicio": 20.752,
+      "fin": 21.04
+    },
+    {
+      "texto": "uno",
+      "inicio": 21.24,
+      "fin": 21.84
+    },
+    {
+      "texto": "y",
+      "inicio": 22.04,
+      "fin": 22.24
+    },
+    {
+      "texto": "dos.",
+      "inicio": 22.36,
+      "fin": 22.8
+    },
+    {
+      "texto": "El",
+      "inicio": 23.173,
+      "fin": 23.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.968,
+      "fin": 24.16
+    },
+    {
+      "texto": "de",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "arriba",
+      "inicio": 24.347,
+      "fin": 24.72
+    },
+    {
+      "texto": "y",
+      "inicio": 24.92,
+      "fin": 25.12
+    },
+    {
+      "texto": "el",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "nueve",
+      "inicio": 25.28,
+      "fin": 25.6
+    },
+    {
+      "texto": "de",
+      "inicio": 25.627,
+      "fin": 25.68
+    },
+    {
+      "texto": "abajo:",
+      "inicio": 25.733,
+      "fin": 26.24
+    },
+    {
+      "texto": "los",
+      "inicio": 26.34,
+      "fin": 26.64
+    },
+    {
+      "texto": "divido",
+      "inicio": 26.7,
+      "fin": 27.04
+    },
+    {
+      "texto": "entre",
+      "inicio": 27.08,
+      "fin": 27.28
+    },
+    {
+      "texto": "tres,",
+      "inicio": 27.376,
+      "fin": 28.08
+    },
+    {
+      "texto": "y",
+      "inicio": 28.12,
+      "fin": 28.16
+    },
+    {
+      "texto": "quedan",
+      "inicio": 28.224,
+      "fin": 28.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "y",
+      "inicio": 29.52,
+      "fin": 29.76
+    },
+    {
+      "texto": "tres.",
+      "inicio": 29.856,
+      "fin": 30.32
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 30.64,
+      "fin": 31.52
+    },
+    {
+      "texto": "es",
+      "inicio": 31.68,
+      "fin": 32.0
+    },
+    {
+      "texto": "un",
+      "inicio": 32.107,
+      "fin": 32.32
+    },
+    {
+      "texto": "tercio",
+      "inicio": 32.42,
+      "fin": 32.96
+    },
+    {
+      "texto": "por",
+      "inicio": 33.06,
+      "fin": 33.36
+    },
+    {
+      "texto": "un",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "medio:",
+      "inicio": 33.533,
+      "fin": 34.64
+    },
+    {
+      "texto": "un",
+      "inicio": 34.72,
+      "fin": 34.88
+    },
+    {
+      "texto": "sexto.",
+      "inicio": 35.056,
+      "fin": 36.28
+    },
+    {
+      "texto": "Mismo",
+      "inicio": 36.46,
+      "fin": 36.96
+    },
+    {
+      "texto": "resultado,",
+      "inicio": 37.024,
+      "fin": 37.68
+    },
+    {
+      "texto": "con",
+      "inicio": 37.76,
+      "fin": 38.0
+    },
+    {
+      "texto": "números",
+      "inicio": 38.06,
+      "fin": 38.48
+    },
+    {
+      "texto": "mucho",
+      "inicio": 38.573,
+      "fin": 39.04
+    },
+    {
+      "texto": "más",
+      "inicio": 39.08,
+      "fin": 39.2
+    },
+    {
+      "texto": "pequeños.",
+      "inicio": 39.253,
+      "fin": 40.16
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Las luciérnagas brillan toda la noche. ¿Dónde tienen la pila?",
+  "texto_tts": "[curious] Las luciérnagas brillan toda la noche. ¿Dónde tienen la pila?",
+  "modelo": "eleven_v3",
+  "duracion": 4.8,
+  "palabras": [
+    {
+      "texto": "Las",
+      "inicio": 0.13,
+      "fin": 0.16
+    },
+    {
+      "texto": "luciérnagas",
+      "inicio": 0.22,
+      "fin": 0.96
+    },
+    {
+      "texto": "brillan",
+      "inicio": 1.013,
+      "fin": 1.52
+    },
+    {
+      "texto": "toda",
+      "inicio": 1.6,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "noche.",
+      "inicio": 2.08,
+      "fin": 2.56
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 3.12,
+      "fin": 3.92
+    },
+    {
+      "texto": "tienen",
+      "inicio": 3.966,
+      "fin": 4.24
+    },
+    {
+      "texto": "la",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "pila?",
+      "inicio": 4.44,
+      "fin": 4.8
+    }
+  ]
+}

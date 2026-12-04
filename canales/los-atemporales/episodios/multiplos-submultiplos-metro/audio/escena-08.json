@@ -1,0 +1,385 @@
+{
+  "num": "08",
+  "titulo": "Practiquemos con la escalera",
+  "texto": "Practiquemos. ¿Cuántos metros son tres kilómetros? Del kilómetro al metro bajo tres escalones: por diez, por diez y por diez, o sea, por mil. Tres mil metros. ¿Cuántos metros son doscientos cincuenta centímetros? Del centímetro al metro subo dos escalones: divido entre cien. Dos coma cinco metros. Y cuarenta y cinco milímetros, ¿cuántos centímetros son? Subo uno: cuatro coma cinco centímetros. Un truco: multiplicar o dividir entre diez es solo mover la coma un lugar.",
+  "texto_tts": "Practiquemos. ¿Cuántos metros son tres kilómetros? Del kilómetro al metro bajo tres escalones: por diez, por diez y por diez, o sea, por mil. Tres mil metros. ¿Cuántos metros son doscientos cincuenta centímetros? Del centímetro al metro subo dos escalones: divido entre cien. Dos coma cinco metros. Y cuarenta y cinco milímetros, ¿cuántos centímetros son? Subo uno: cuatro coma cinco centímetros. Un truco: multiplicar o dividir entre diez es solo mover la coma un lugar.",
+  "modelo": "eleven_v3",
+  "duracion": 39.04,
+  "palabras": [
+    {
+      "texto": "Practiquemos.",
+      "inicio": 0.0,
+      "fin": 1.08
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 1.22,
+      "fin": 1.68
+    },
+    {
+      "texto": "metros",
+      "inicio": 1.749,
+      "fin": 2.16
+    },
+    {
+      "texto": "son",
+      "inicio": 2.22,
+      "fin": 2.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.464,
+      "fin": 2.72
+    },
+    {
+      "texto": "kilómetros?",
+      "inicio": 2.8,
+      "fin": 3.76
+    },
+    {
+      "texto": "Del",
+      "inicio": 4.04,
+      "fin": 4.88
+    },
+    {
+      "texto": "kilómetro",
+      "inicio": 4.94,
+      "fin": 5.52
+    },
+    {
+      "texto": "al",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "texto": "metro",
+      "inicio": 5.827,
+      "fin": 6.16
+    },
+    {
+      "texto": "bajo",
+      "inicio": 6.208,
+      "fin": 6.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.464,
+      "fin": 6.72
+    },
+    {
+      "texto": "escalones:",
+      "inicio": 6.773,
+      "fin": 7.68
+    },
+    {
+      "texto": "por",
+      "inicio": 7.72,
+      "fin": 7.84
+    },
+    {
+      "texto": "diez,",
+      "inicio": 7.92,
+      "fin": 8.4
+    },
+    {
+      "texto": "por",
+      "inicio": 8.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "diez",
+      "inicio": 8.64,
+      "fin": 8.96
+    },
+    {
+      "texto": "y",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "por",
+      "inicio": 9.24,
+      "fin": 9.36
+    },
+    {
+      "texto": "diez,",
+      "inicio": 9.42,
+      "fin": 9.84
+    },
+    {
+      "texto": "o",
+      "inicio": 9.88,
+      "fin": 9.92
+    },
+    {
+      "texto": "sea,",
+      "inicio": 9.98,
+      "fin": 10.24
+    },
+    {
+      "texto": "por",
+      "inicio": 10.26,
+      "fin": 10.32
+    },
+    {
+      "texto": "mil.",
+      "inicio": 10.42,
+      "fin": 10.88
+    },
+    {
+      "texto": "Tres",
+      "inicio": 11.16,
+      "fin": 11.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.58,
+      "fin": 11.76
+    },
+    {
+      "texto": "metros.",
+      "inicio": 11.84,
+      "fin": 12.4
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 12.8,
+      "fin": 13.6
+    },
+    {
+      "texto": "metros",
+      "inicio": 13.657,
+      "fin": 14.0
+    },
+    {
+      "texto": "son",
+      "inicio": 14.06,
+      "fin": 14.24
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 14.3,
+      "fin": 14.88
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 14.92,
+      "fin": 15.44
+    },
+    {
+      "texto": "centímetros?",
+      "inicio": 15.504,
+      "fin": 16.48
+    },
+    {
+      "texto": "Del",
+      "inicio": 16.7,
+      "fin": 17.36
+    },
+    {
+      "texto": "centímetro",
+      "inicio": 17.424,
+      "fin": 18.0
+    },
+    {
+      "texto": "al",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "metro",
+      "inicio": 18.16,
+      "fin": 18.56
+    },
+    {
+      "texto": "subo",
+      "inicio": 18.68,
+      "fin": 19.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.2,
+      "fin": 19.44
+    },
+    {
+      "texto": "escalones:",
+      "inicio": 19.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "divido",
+      "inicio": 20.6,
+      "fin": 20.88
+    },
+    {
+      "texto": "entre",
+      "inicio": 20.933,
+      "fin": 21.2
+    },
+    {
+      "texto": "cien.",
+      "inicio": 21.28,
+      "fin": 21.68
+    },
+    {
+      "texto": "Dos",
+      "inicio": 21.9,
+      "fin": 22.56
+    },
+    {
+      "texto": "coma",
+      "inicio": 22.624,
+      "fin": 22.88
+    },
+    {
+      "texto": "cinco",
+      "inicio": 22.933,
+      "fin": 23.2
+    },
+    {
+      "texto": "metros.",
+      "inicio": 23.291,
+      "fin": 24.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.5,
+      "fin": 24.72
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 24.773,
+      "fin": 25.2
+    },
+    {
+      "texto": "y",
+      "inicio": 25.24,
+      "fin": 25.28
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25.333,
+      "fin": 25.6
+    },
+    {
+      "texto": "milímetros,",
+      "inicio": 25.66,
+      "fin": 26.56
+    },
+    {
+      "texto": "¿cuántos",
+      "inicio": 26.68,
+      "fin": 27.12
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 27.168,
+      "fin": 27.76
+    },
+    {
+      "texto": "son?",
+      "inicio": 27.84,
+      "fin": 28.16
+    },
+    {
+      "texto": "Subo",
+      "inicio": 28.38,
+      "fin": 29.12
+    },
+    {
+      "texto": "uno:",
+      "inicio": 29.22,
+      "fin": 30.16
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 30.206,
+      "fin": 30.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 30.528,
+      "fin": 30.72
+    },
+    {
+      "texto": "cinco",
+      "inicio": 30.787,
+      "fin": 31.12
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 31.2,
+      "fin": 32.08
+    },
+    {
+      "texto": "Un",
+      "inicio": 32.453,
+      "fin": 33.2
+    },
+    {
+      "texto": "truco:",
+      "inicio": 33.253,
+      "fin": 33.76
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 33.88,
+      "fin": 35.12
+    },
+    {
+      "texto": "o",
+      "inicio": 35.24,
+      "fin": 35.36
+    },
+    {
+      "texto": "dividir",
+      "inicio": 35.413,
+      "fin": 35.84
+    },
+    {
+      "texto": "entre",
+      "inicio": 35.893,
+      "fin": 36.16
+    },
+    {
+      "texto": "diez",
+      "inicio": 36.22,
+      "fin": 36.56
+    },
+    {
+      "texto": "es",
+      "inicio": 36.693,
+      "fin": 36.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 37.024,
+      "fin": 37.28
+    },
+    {
+      "texto": "mover",
+      "inicio": 37.333,
+      "fin": 37.6
+    },
+    {
+      "texto": "la",
+      "inicio": 37.653,
+      "fin": 37.76
+    },
+    {
+      "texto": "coma",
+      "inicio": 37.84,
+      "fin": 38.16
+    },
+    {
+      "texto": "un",
+      "inicio": 38.293,
+      "fin": 38.56
+    },
+    {
+      "texto": "lugar.",
+      "inicio": 38.64,
+      "fin": 39.04
+    }
+  ]
+}

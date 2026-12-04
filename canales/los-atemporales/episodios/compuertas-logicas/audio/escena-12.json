@@ -1,0 +1,555 @@
+{
+  "num": "12",
+  "titulo": "Reto final: la luz del jardín",
+  "texto": "Tu reto. Una luz de jardín tiene dos sensores: uno de movimiento y uno que detecta si es de día. Su circuito es: movimiento AND, NOT de día. Es decir, se enciende si hay movimiento y no es de día. Ahora, una persona pasa caminando al mediodía. Hay movimiento: uno. Es de día: uno. ¿La luz se enciende? A: sí. B: no. Cinco segundos. ¡La respuesta es la B! Primero, NOT de uno da cero. Luego, uno AND cero da cero. La luz se queda apagada, y así ahorra energía. Pregunta extra para los comentarios: ¿qué pasa si la persona pasa a medianoche? Escribe la tabla de verdad completa.",
+  "texto_tts": "Tu reto. Una luz de jardín tiene dos sensores: uno de movimiento y uno que detecta si es de día. Su circuito es: movimiento AND, NOT de día. Es decir, se enciende si hay movimiento y no es de día. Ahora, una persona pasa caminando al mediodía. Hay movimiento: uno. Es de día: uno. ¿La luz se enciende? A: sí. B: no. Cinco segundos. ¡La respuesta es la B! Primero, NOT de uno da cero. Luego, uno AND cero da cero. La luz se queda apagada, y así ahorra energía. Pregunta extra para los comentarios: ¿qué pasa si la persona pasa a medianoche? Escribe la tabla de verdad completa.",
+  "modelo": "eleven_v3",
+  "duracion": 57.12,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "Una",
+      "inicio": 0.82,
+      "fin": 1.36
+    },
+    {
+      "texto": "luz",
+      "inicio": 1.42,
+      "fin": 1.6
+    },
+    {
+      "texto": "de",
+      "inicio": 1.627,
+      "fin": 1.68
+    },
+    {
+      "texto": "jardín",
+      "inicio": 1.72,
+      "fin": 2.08
+    },
+    {
+      "texto": "tiene",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "sensores:",
+      "inicio": 2.62,
+      "fin": 3.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 3.58,
+      "fin": 3.76
+    },
+    {
+      "texto": "de",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "movimiento",
+      "inicio": 3.905,
+      "fin": 4.56
+    },
+    {
+      "texto": "y",
+      "inicio": 4.72,
+      "fin": 4.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "que",
+      "inicio": 5.08,
+      "fin": 5.2
+    },
+    {
+      "texto": "detecta",
+      "inicio": 5.257,
+      "fin": 5.601
+    },
+    {
+      "texto": "si",
+      "inicio": 5.68,
+      "fin": 5.84
+    },
+    {
+      "texto": "es",
+      "inicio": 5.867,
+      "fin": 5.92
+    },
+    {
+      "texto": "de",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "día.",
+      "inicio": 6.08,
+      "fin": 6.48
+    },
+    {
+      "texto": "Su",
+      "inicio": 6.72,
+      "fin": 7.2
+    },
+    {
+      "texto": "circuito",
+      "inicio": 7.27,
+      "fin": 7.84
+    },
+    {
+      "texto": "es:",
+      "inicio": 7.947,
+      "fin": 8.68
+    },
+    {
+      "texto": "movimiento",
+      "inicio": 8.727,
+      "fin": 9.2
+    },
+    {
+      "texto": "AND,",
+      "inicio": 9.38,
+      "fin": 10.0
+    },
+    {
+      "texto": "NOT",
+      "inicio": 10.16,
+      "fin": 10.64
+    },
+    {
+      "texto": "de",
+      "inicio": 10.747,
+      "fin": 10.96
+    },
+    {
+      "texto": "día.",
+      "inicio": 11.04,
+      "fin": 11.36
+    },
+    {
+      "texto": "Es",
+      "inicio": 11.547,
+      "fin": 11.92
+    },
+    {
+      "texto": "decir,",
+      "inicio": 11.987,
+      "fin": 12.56
+    },
+    {
+      "texto": "se",
+      "inicio": 12.747,
+      "fin": 13.12
+    },
+    {
+      "texto": "enciende",
+      "inicio": 13.2,
+      "fin": 13.76
+    },
+    {
+      "texto": "si",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "hay",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "movimiento",
+      "inicio": 14.073,
+      "fin": 14.8
+    },
+    {
+      "texto": "y",
+      "inicio": 14.96,
+      "fin": 15.12
+    },
+    {
+      "texto": "no",
+      "inicio": 15.173,
+      "fin": 15.28
+    },
+    {
+      "texto": "es",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "de",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "día.",
+      "inicio": 15.6,
+      "fin": 15.92
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 16.267,
+      "fin": 17.36
+    },
+    {
+      "texto": "una",
+      "inicio": 17.4,
+      "fin": 17.52
+    },
+    {
+      "texto": "persona",
+      "inicio": 17.58,
+      "fin": 18.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 18.048,
+      "fin": 18.24
+    },
+    {
+      "texto": "caminando",
+      "inicio": 18.3,
+      "fin": 18.8
+    },
+    {
+      "texto": "al",
+      "inicio": 18.827,
+      "fin": 18.88
+    },
+    {
+      "texto": "mediodía.",
+      "inicio": 18.92,
+      "fin": 19.92
+    },
+    {
+      "texto": "Hay",
+      "inicio": 20.02,
+      "fin": 20.32
+    },
+    {
+      "texto": "movimiento:",
+      "inicio": 20.393,
+      "fin": 21.52
+    },
+    {
+      "texto": "uno.",
+      "inicio": 21.6,
+      "fin": 21.92
+    },
+    {
+      "texto": "Es",
+      "inicio": 22.16,
+      "fin": 22.64
+    },
+    {
+      "texto": "de",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "día:",
+      "inicio": 22.82,
+      "fin": 23.2
+    },
+    {
+      "texto": "uno.",
+      "inicio": 23.4,
+      "fin": 24.08
+    },
+    {
+      "texto": "¿La",
+      "inicio": 24.4,
+      "fin": 24.8
+    },
+    {
+      "texto": "luz",
+      "inicio": 24.86,
+      "fin": 25.04
+    },
+    {
+      "texto": "se",
+      "inicio": 25.093,
+      "fin": 25.2
+    },
+    {
+      "texto": "enciende?",
+      "inicio": 25.26,
+      "fin": 25.92
+    },
+    {
+      "texto": "A:",
+      "inicio": 26.2,
+      "fin": 26.56
+    },
+    {
+      "texto": "sí.",
+      "inicio": 26.827,
+      "fin": 27.76
+    },
+    {
+      "texto": "B:",
+      "inicio": 27.96,
+      "fin": 28.64
+    },
+    {
+      "texto": "no.",
+      "inicio": 28.747,
+      "fin": 29.84
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 30.06,
+      "fin": 30.88
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 30.96,
+      "fin": 33.68
+    },
+    {
+      "texto": "¡La",
+      "inicio": 34.32,
+      "fin": 35.04
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 35.104,
+      "fin": 35.68
+    },
+    {
+      "texto": "es",
+      "inicio": 35.787,
+      "fin": 36.0
+    },
+    {
+      "texto": "la",
+      "inicio": 36.133,
+      "fin": 36.4
+    },
+    {
+      "texto": "B!",
+      "inicio": 36.56,
+      "fin": 36.88
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 37.088,
+      "fin": 38.64
+    },
+    {
+      "texto": "NOT",
+      "inicio": 38.74,
+      "fin": 39.04
+    },
+    {
+      "texto": "de",
+      "inicio": 39.093,
+      "fin": 39.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 39.28,
+      "fin": 39.52
+    },
+    {
+      "texto": "da",
+      "inicio": 39.653,
+      "fin": 39.92
+    },
+    {
+      "texto": "cero.",
+      "inicio": 40.0,
+      "fin": 40.4
+    },
+    {
+      "texto": "Luego,",
+      "inicio": 40.8,
+      "fin": 41.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 41.72,
+      "fin": 42.08
+    },
+    {
+      "texto": "AND",
+      "inicio": 42.22,
+      "fin": 42.64
+    },
+    {
+      "texto": "cero",
+      "inicio": 42.72,
+      "fin": 42.96
+    },
+    {
+      "texto": "da",
+      "inicio": 43.147,
+      "fin": 43.52
+    },
+    {
+      "texto": "cero.",
+      "inicio": 43.6,
+      "fin": 44.0
+    },
+    {
+      "texto": "La",
+      "inicio": 44.24,
+      "fin": 44.72
+    },
+    {
+      "texto": "luz",
+      "inicio": 44.76,
+      "fin": 44.88
+    },
+    {
+      "texto": "se",
+      "inicio": 44.96,
+      "fin": 45.12
+    },
+    {
+      "texto": "queda",
+      "inicio": 45.147,
+      "fin": 45.28
+    },
+    {
+      "texto": "apagada,",
+      "inicio": 45.307,
+      "fin": 45.84
+    },
+    {
+      "texto": "y",
+      "inicio": 45.96,
+      "fin": 46.08
+    },
+    {
+      "texto": "así",
+      "inicio": 46.18,
+      "fin": 46.48
+    },
+    {
+      "texto": "ahorra",
+      "inicio": 46.64,
+      "fin": 46.96
+    },
+    {
+      "texto": "energía.",
+      "inicio": 47.027,
+      "fin": 47.6
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 48.16,
+      "fin": 49.12
+    },
+    {
+      "texto": "extra",
+      "inicio": 49.187,
+      "fin": 49.52
+    },
+    {
+      "texto": "para",
+      "inicio": 49.552,
+      "fin": 49.68
+    },
+    {
+      "texto": "los",
+      "inicio": 49.72,
+      "fin": 49.84
+    },
+    {
+      "texto": "comentarios:",
+      "inicio": 49.9,
+      "fin": 50.72
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 51.04,
+      "fin": 51.44
+    },
+    {
+      "texto": "pasa",
+      "inicio": 51.52,
+      "fin": 51.84
+    },
+    {
+      "texto": "si",
+      "inicio": 51.893,
+      "fin": 52.0
+    },
+    {
+      "texto": "la",
+      "inicio": 52.027,
+      "fin": 52.08
+    },
+    {
+      "texto": "persona",
+      "inicio": 52.14,
+      "fin": 52.56
+    },
+    {
+      "texto": "pasa",
+      "inicio": 52.64,
+      "fin": 52.96
+    },
+    {
+      "texto": "a",
+      "inicio": 53.04,
+      "fin": 53.12
+    },
+    {
+      "texto": "medianoche?",
+      "inicio": 53.18,
+      "fin": 54.0
+    },
+    {
+      "texto": "Escribe",
+      "inicio": 54.44,
+      "fin": 55.2
+    },
+    {
+      "texto": "la",
+      "inicio": 55.253,
+      "fin": 55.36
+    },
+    {
+      "texto": "tabla",
+      "inicio": 55.413,
+      "fin": 55.68
+    },
+    {
+      "texto": "de",
+      "inicio": 55.707,
+      "fin": 55.76
+    },
+    {
+      "texto": "verdad",
+      "inicio": 55.817,
+      "fin": 56.16
+    },
+    {
+      "texto": "completa.",
+      "inicio": 56.258,
+      "fin": 57.12
+    }
+  ]
+}

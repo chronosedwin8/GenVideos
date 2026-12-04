@@ -1,0 +1,405 @@
+{
+  "num": "13",
+  "titulo": "Reto: mira tu computador por dentro",
+  "texto": "Ahora, un reto. Con la ayuda de un adulto, en un computador con Windows, presiona al mismo tiempo las teclas control, shift y escape. Se abre el Administrador de tareas. Busca la sección que dice Rendimiento. Ahí vas a ver tres gráficas: la CPU, que es tu chef. La memoria, que es tu mesón. Y el disco, que es tu despensa. Abre un juego o un video, y mira cómo se mueven. ¡Estás espiando a tu computador mientras trabaja!",
+  "texto_tts": "Ahora, un reto. Con la ayuda de un adulto, en un computador con Windows, presiona al mismo tiempo las teclas control, shift y escape. Se abre el Administrador de tareas. Busca la sección que dice Rendimiento. Ahí vas a ver tres gráficas: la CPU, que es tu chef. La memoria, que es tu mesón. Y el disco, que es tu despensa. Abre un juego o un video, y mira cómo se mueven. ¡Estás espiando a tu computador mientras trabaja!",
+  "modelo": "eleven_v3",
+  "duracion": 38.0,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "un",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.8,
+      "fin": 1.28
+    },
+    {
+      "texto": "Con",
+      "inicio": 1.48,
+      "fin": 2.08
+    },
+    {
+      "texto": "la",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 2.2,
+      "fin": 2.4
+    },
+    {
+      "texto": "de",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "un",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "adulto,",
+      "inicio": 2.627,
+      "fin": 3.44
+    },
+    {
+      "texto": "en",
+      "inicio": 3.493,
+      "fin": 3.6
+    },
+    {
+      "texto": "un",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "computador",
+      "inicio": 3.749,
+      "fin": 4.4
+    },
+    {
+      "texto": "con",
+      "inicio": 4.46,
+      "fin": 4.64
+    },
+    {
+      "texto": "Windows,",
+      "inicio": 4.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "presiona",
+      "inicio": 6.048,
+      "fin": 6.4
+    },
+    {
+      "texto": "al",
+      "inicio": 6.453,
+      "fin": 6.56
+    },
+    {
+      "texto": "mismo",
+      "inicio": 6.613,
+      "fin": 6.88
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 6.937,
+      "fin": 7.28
+    },
+    {
+      "texto": "las",
+      "inicio": 7.34,
+      "fin": 7.52
+    },
+    {
+      "texto": "teclas",
+      "inicio": 7.6,
+      "fin": 8.08
+    },
+    {
+      "texto": "control,",
+      "inicio": 8.18,
+      "fin": 9.52
+    },
+    {
+      "texto": "shift",
+      "inicio": 9.627,
+      "fin": 10.16
+    },
+    {
+      "texto": "y",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "escape.",
+      "inicio": 10.64,
+      "fin": 11.28
+    },
+    {
+      "texto": "Se",
+      "inicio": 11.573,
+      "fin": 12.16
+    },
+    {
+      "texto": "abre",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.613,
+      "fin": 12.72
+    },
+    {
+      "texto": "Administrador",
+      "inicio": 12.768,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "tareas.",
+      "inicio": 13.52,
+      "fin": 14.16
+    },
+    {
+      "texto": "Busca",
+      "inicio": 14.42,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "sección",
+      "inicio": 15.413,
+      "fin": 15.84
+    },
+    {
+      "texto": "que",
+      "inicio": 15.88,
+      "fin": 16.0
+    },
+    {
+      "texto": "dice",
+      "inicio": 16.08,
+      "fin": 16.4
+    },
+    {
+      "texto": "Rendimiento.",
+      "inicio": 16.6,
+      "fin": 17.76
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 18.133,
+      "fin": 18.96
+    },
+    {
+      "texto": "vas",
+      "inicio": 19.0,
+      "fin": 19.12
+    },
+    {
+      "texto": "a",
+      "inicio": 19.16,
+      "fin": 19.2
+    },
+    {
+      "texto": "ver",
+      "inicio": 19.26,
+      "fin": 19.44
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "gráficas:",
+      "inicio": 19.893,
+      "fin": 20.64
+    },
+    {
+      "texto": "la",
+      "inicio": 20.88,
+      "fin": 21.36
+    },
+    {
+      "texto": "CPU,",
+      "inicio": 21.52,
+      "fin": 22.48
+    },
+    {
+      "texto": "que",
+      "inicio": 22.5,
+      "fin": 22.56
+    },
+    {
+      "texto": "es",
+      "inicio": 22.587,
+      "fin": 22.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 22.693,
+      "fin": 22.8
+    },
+    {
+      "texto": "chef.",
+      "inicio": 22.896,
+      "fin": 23.36
+    },
+    {
+      "texto": "La",
+      "inicio": 23.68,
+      "fin": 24.32
+    },
+    {
+      "texto": "memoria,",
+      "inicio": 24.39,
+      "fin": 25.36
+    },
+    {
+      "texto": "que",
+      "inicio": 25.38,
+      "fin": 25.44
+    },
+    {
+      "texto": "es",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "mesón.",
+      "inicio": 25.76,
+      "fin": 26.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 26.76,
+      "fin": 27.2
+    },
+    {
+      "texto": "el",
+      "inicio": 27.253,
+      "fin": 27.36
+    },
+    {
+      "texto": "disco,",
+      "inicio": 27.453,
+      "fin": 28.12
+    },
+    {
+      "texto": "que",
+      "inicio": 28.17,
+      "fin": 28.32
+    },
+    {
+      "texto": "es",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "despensa.",
+      "inicio": 28.624,
+      "fin": 29.36
+    },
+    {
+      "texto": "Abre",
+      "inicio": 29.813,
+      "fin": 30.8
+    },
+    {
+      "texto": "un",
+      "inicio": 30.827,
+      "fin": 30.88
+    },
+    {
+      "texto": "juego",
+      "inicio": 30.96,
+      "fin": 31.36
+    },
+    {
+      "texto": "o",
+      "inicio": 31.52,
+      "fin": 31.68
+    },
+    {
+      "texto": "un",
+      "inicio": 31.733,
+      "fin": 31.84
+    },
+    {
+      "texto": "video,",
+      "inicio": 31.92,
+      "fin": 32.4
+    },
+    {
+      "texto": "y",
+      "inicio": 32.72,
+      "fin": 33.04
+    },
+    {
+      "texto": "mira",
+      "inicio": 33.1,
+      "fin": 33.36
+    },
+    {
+      "texto": "cómo",
+      "inicio": 33.408,
+      "fin": 33.6
+    },
+    {
+      "texto": "se",
+      "inicio": 33.653,
+      "fin": 33.76
+    },
+    {
+      "texto": "mueven.",
+      "inicio": 33.8,
+      "fin": 34.24
+    },
+    {
+      "texto": "¡Estás",
+      "inicio": 34.64,
+      "fin": 35.36
+    },
+    {
+      "texto": "espiando",
+      "inicio": 35.413,
+      "fin": 35.92
+    },
+    {
+      "texto": "a",
+      "inicio": 35.96,
+      "fin": 36.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 36.027,
+      "fin": 36.08
+    },
+    {
+      "texto": "computador",
+      "inicio": 36.149,
+      "fin": 36.8
+    },
+    {
+      "texto": "mientras",
+      "inicio": 36.836,
+      "fin": 37.12
+    },
+    {
+      "texto": "trabaja!",
+      "inicio": 37.184,
+      "fin": 38.0
+    }
+  ]
+}

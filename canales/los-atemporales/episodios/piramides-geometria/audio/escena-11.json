@@ -1,0 +1,627 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: el escriba Ahmes",
+  "texto": "¡Portal del tiempo, activado! Destino: Egipto, hace unos tres mil quinientos años. Aquí está Ahmes, un escriba. Copió un documento que hoy se llama el papiro Rhind, uno de los libros de matemáticas más antiguos que existen. Ojo: lo escribió unos mil años después de que se construyera la Gran Pirámide, así que no es el plano de la obra. Pero nos muestra cómo pensaban los egipcios. Tiene problemas de fracciones, de áreas, de volúmenes de graneros, y varios problemas de seked. Por ejemplo, el problema cincuenta y seis pregunta: si una pirámide tiene una base de trescientos sesenta codos y una altura de doscientos cincuenta, ¿cuál es su seked? Era la tarea de matemáticas de hace tres mil quinientos años.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Egipto, hace unos tres mil quinientos años.{/tempo} Aquí está Ahmes, un escriba. Copió un documento que hoy se llama el papiro Rhind, uno de los libros de matemáticas más antiguos que existen. Ojo: lo escribió unos mil años después de que se construyera la Gran Pirámide, así que no es el plano de la obra. Pero nos muestra cómo pensaban los egipcios. Tiene problemas de fracciones, de áreas, de volúmenes de graneros, y varios problemas de seked. Por ejemplo, el problema cincuenta y seis pregunta: si una pirámide tiene una base de trescientos sesenta codos y una altura de doscientos cincuenta, ¿cuál es su seked? Era la tarea de matemáticas de hace tres mil quinientos años.",
+  "modelo": "eleven_v3",
+  "duracion": 53.707,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.44,
+      "fin": 0.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.617,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.253,
+      "fin": 1.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.064,
+      "fin": 3.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Egipto,",
+      "inicio": 3.56,
+      "fin": 4.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hace",
+      "inicio": 4.368,
+      "fin": 4.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "unos",
+      "inicio": 4.96,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.344,
+      "fin": 5.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.66,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 5.893,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años.",
+      "inicio": 6.48,
+      "fin": 6.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.147,
+      "fin": 7.507
+    },
+    {
+      "texto": "está",
+      "inicio": 7.531,
+      "fin": 7.627
+    },
+    {
+      "texto": "Ahmes,",
+      "inicio": 7.707,
+      "fin": 8.827
+    },
+    {
+      "texto": "un",
+      "inicio": 8.88,
+      "fin": 8.987
+    },
+    {
+      "texto": "escriba.",
+      "inicio": 9.054,
+      "fin": 9.627
+    },
+    {
+      "texto": "Copió",
+      "inicio": 9.847,
+      "fin": 10.587
+    },
+    {
+      "texto": "un",
+      "inicio": 10.614,
+      "fin": 10.667
+    },
+    {
+      "texto": "documento",
+      "inicio": 10.731,
+      "fin": 11.307
+    },
+    {
+      "texto": "que",
+      "inicio": 11.347,
+      "fin": 11.467
+    },
+    {
+      "texto": "hoy",
+      "inicio": 11.507,
+      "fin": 11.627
+    },
+    {
+      "texto": "se",
+      "inicio": 11.654,
+      "fin": 11.707
+    },
+    {
+      "texto": "llama",
+      "inicio": 11.76,
+      "fin": 12.027
+    },
+    {
+      "texto": "el",
+      "inicio": 12.107,
+      "fin": 12.267
+    },
+    {
+      "texto": "papiro",
+      "inicio": 12.307,
+      "fin": 12.747
+    },
+    {
+      "texto": "Rhind,",
+      "inicio": 12.8,
+      "fin": 13.867
+    },
+    {
+      "texto": "uno",
+      "inicio": 13.907,
+      "fin": 14.027
+    },
+    {
+      "texto": "de",
+      "inicio": 14.08,
+      "fin": 14.187
+    },
+    {
+      "texto": "los",
+      "inicio": 14.227,
+      "fin": 14.347
+    },
+    {
+      "texto": "libros",
+      "inicio": 14.404,
+      "fin": 14.747
+    },
+    {
+      "texto": "de",
+      "inicio": 14.774,
+      "fin": 14.827
+    },
+    {
+      "texto": "matemáticas",
+      "inicio": 14.887,
+      "fin": 15.627
+    },
+    {
+      "texto": "más",
+      "inicio": 15.687,
+      "fin": 15.867
+    },
+    {
+      "texto": "antiguos",
+      "inicio": 15.927,
+      "fin": 16.427
+    },
+    {
+      "texto": "que",
+      "inicio": 16.447,
+      "fin": 16.507
+    },
+    {
+      "texto": "existen.",
+      "inicio": 16.587,
+      "fin": 17.227
+    },
+    {
+      "texto": "Ojo:",
+      "inicio": 17.507,
+      "fin": 18.747
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.8,
+      "fin": 18.907
+    },
+    {
+      "texto": "escribió",
+      "inicio": 18.96,
+      "fin": 19.467
+    },
+    {
+      "texto": "unos",
+      "inicio": 19.547,
+      "fin": 19.867
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.967,
+      "fin": 20.267
+    },
+    {
+      "texto": "años",
+      "inicio": 20.347,
+      "fin": 20.667
+    },
+    {
+      "texto": "después",
+      "inicio": 20.717,
+      "fin": 21.067
+    },
+    {
+      "texto": "de",
+      "inicio": 21.12,
+      "fin": 21.227
+    },
+    {
+      "texto": "que",
+      "inicio": 21.247,
+      "fin": 21.307
+    },
+    {
+      "texto": "se",
+      "inicio": 21.36,
+      "fin": 21.467
+    },
+    {
+      "texto": "construyera",
+      "inicio": 21.513,
+      "fin": 22.107
+    },
+    {
+      "texto": "la",
+      "inicio": 22.134,
+      "fin": 22.187
+    },
+    {
+      "texto": "Gran",
+      "inicio": 22.235,
+      "fin": 22.427
+    },
+    {
+      "texto": "Pirámide,",
+      "inicio": 22.487,
+      "fin": 23.707
+    },
+    {
+      "texto": "así",
+      "inicio": 23.767,
+      "fin": 23.947
+    },
+    {
+      "texto": "que",
+      "inicio": 23.987,
+      "fin": 24.107
+    },
+    {
+      "texto": "no",
+      "inicio": 24.134,
+      "fin": 24.187
+    },
+    {
+      "texto": "es",
+      "inicio": 24.214,
+      "fin": 24.267
+    },
+    {
+      "texto": "el",
+      "inicio": 24.32,
+      "fin": 24.427
+    },
+    {
+      "texto": "plano",
+      "inicio": 24.48,
+      "fin": 24.747
+    },
+    {
+      "texto": "de",
+      "inicio": 24.774,
+      "fin": 24.827
+    },
+    {
+      "texto": "la",
+      "inicio": 24.88,
+      "fin": 24.987
+    },
+    {
+      "texto": "obra.",
+      "inicio": 25.067,
+      "fin": 25.467
+    },
+    {
+      "texto": "Pero",
+      "inicio": 25.643,
+      "fin": 26.347
+    },
+    {
+      "texto": "nos",
+      "inicio": 26.407,
+      "fin": 26.587
+    },
+    {
+      "texto": "muestra",
+      "inicio": 26.637,
+      "fin": 26.987
+    },
+    {
+      "texto": "cómo",
+      "inicio": 27.051,
+      "fin": 27.307
+    },
+    {
+      "texto": "pensaban",
+      "inicio": 27.371,
+      "fin": 27.867
+    },
+    {
+      "texto": "los",
+      "inicio": 27.887,
+      "fin": 27.947
+    },
+    {
+      "texto": "egipcios.",
+      "inicio": 28.027,
+      "fin": 28.747
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 28.987,
+      "fin": 29.547
+    },
+    {
+      "texto": "problemas",
+      "inicio": 29.595,
+      "fin": 30.027
+    },
+    {
+      "texto": "de",
+      "inicio": 30.054,
+      "fin": 30.107
+    },
+    {
+      "texto": "fracciones,",
+      "inicio": 30.134,
+      "fin": 31.147
+    },
+    {
+      "texto": "de",
+      "inicio": 31.174,
+      "fin": 31.227
+    },
+    {
+      "texto": "áreas,",
+      "inicio": 31.334,
+      "fin": 32.107
+    },
+    {
+      "texto": "de",
+      "inicio": 32.134,
+      "fin": 32.187
+    },
+    {
+      "texto": "volúmenes",
+      "inicio": 32.247,
+      "fin": 32.747
+    },
+    {
+      "texto": "de",
+      "inicio": 32.774,
+      "fin": 32.827
+    },
+    {
+      "texto": "graneros,",
+      "inicio": 32.891,
+      "fin": 33.627
+    },
+    {
+      "texto": "y",
+      "inicio": 33.907,
+      "fin": 34.187
+    },
+    {
+      "texto": "varios",
+      "inicio": 34.244,
+      "fin": 34.587
+    },
+    {
+      "texto": "problemas",
+      "inicio": 34.643,
+      "fin": 35.147
+    },
+    {
+      "texto": "de",
+      "inicio": 35.2,
+      "fin": 35.307
+    },
+    {
+      "texto": "seked.",
+      "inicio": 35.387,
+      "fin": 36.027
+    },
+    {
+      "texto": "Por",
+      "inicio": 36.127,
+      "fin": 36.427
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 36.497,
+      "fin": 37.547
+    },
+    {
+      "texto": "el",
+      "inicio": 37.6,
+      "fin": 37.707
+    },
+    {
+      "texto": "problema",
+      "inicio": 37.76,
+      "fin": 38.187
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 38.227,
+      "fin": 38.587
+    },
+    {
+      "texto": "y",
+      "inicio": 38.667,
+      "fin": 38.747
+    },
+    {
+      "texto": "seis",
+      "inicio": 38.779,
+      "fin": 38.907
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 38.996,
+      "fin": 39.787
+    },
+    {
+      "texto": "si",
+      "inicio": 40.107,
+      "fin": 40.747
+    },
+    {
+      "texto": "una",
+      "inicio": 40.787,
+      "fin": 40.907
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 40.987,
+      "fin": 41.547
+    },
+    {
+      "texto": "tiene",
+      "inicio": 41.587,
+      "fin": 41.787
+    },
+    {
+      "texto": "una",
+      "inicio": 41.827,
+      "fin": 41.947
+    },
+    {
+      "texto": "base",
+      "inicio": 42.043,
+      "fin": 42.427
+    },
+    {
+      "texto": "de",
+      "inicio": 42.454,
+      "fin": 42.507
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 42.571,
+      "fin": 43.227
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 43.287,
+      "fin": 43.707
+    },
+    {
+      "texto": "codos",
+      "inicio": 43.787,
+      "fin": 44.427
+    },
+    {
+      "texto": "y",
+      "inicio": 44.707,
+      "fin": 44.987
+    },
+    {
+      "texto": "una",
+      "inicio": 45.027,
+      "fin": 45.147
+    },
+    {
+      "texto": "altura",
+      "inicio": 45.227,
+      "fin": 45.707
+    },
+    {
+      "texto": "de",
+      "inicio": 45.787,
+      "fin": 45.947
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 45.987,
+      "fin": 46.507
+    },
+    {
+      "texto": "cincuenta,",
+      "inicio": 46.547,
+      "fin": 47.387
+    },
+    {
+      "texto": "¿cuál",
+      "inicio": 47.587,
+      "fin": 47.947
+    },
+    {
+      "texto": "es",
+      "inicio": 47.974,
+      "fin": 48.027
+    },
+    {
+      "texto": "su",
+      "inicio": 48.08,
+      "fin": 48.187
+    },
+    {
+      "texto": "seked?",
+      "inicio": 48.267,
+      "fin": 48.827
+    },
+    {
+      "texto": "Era",
+      "inicio": 49.107,
+      "fin": 49.947
+    },
+    {
+      "texto": "la",
+      "inicio": 49.974,
+      "fin": 50.027
+    },
+    {
+      "texto": "tarea",
+      "inicio": 50.08,
+      "fin": 50.347
+    },
+    {
+      "texto": "de",
+      "inicio": 50.374,
+      "fin": 50.427
+    },
+    {
+      "texto": "matemáticas",
+      "inicio": 50.487,
+      "fin": 51.307
+    },
+    {
+      "texto": "de",
+      "inicio": 51.36,
+      "fin": 51.467
+    },
+    {
+      "texto": "hace",
+      "inicio": 51.531,
+      "fin": 51.787
+    },
+    {
+      "texto": "tres",
+      "inicio": 51.835,
+      "fin": 52.027
+    },
+    {
+      "texto": "mil",
+      "inicio": 52.107,
+      "fin": 52.347
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 52.4,
+      "fin": 53.067
+    },
+    {
+      "texto": "años.",
+      "inicio": 53.179,
+      "fin": 53.707
+    }
+  ]
+}

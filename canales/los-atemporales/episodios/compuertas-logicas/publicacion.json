@@ -1,0 +1,52 @@
+{
+  "titulo": "¿Cómo toman decisiones los circuitos electrónicos? El lenguaje de los bits y las compuertas lógicas",
+  "descripcion": "Abres la puerta del microondas, presionas iniciar… y no pasa nada. Cierras la puerta, presionas otra vez, y empieza a calentar. El microondas acaba de tomar una decisión: solo funciono si la puerta está cerrada y si presionaste el botón. No tiene cerebro. Tiene compuertas lógicas. Un video animado de ciencia para estudiantes de bachillerato (8.º a 11.º).\n\nEn este video aprenderás:\n✅ El bit: encendido o apagado\n✅ La compuerta NOT: la que lleva la contraria\n✅ La compuerta AND: las dos condiciones\n✅ La compuerta OR: al menos una\n✅ El «o» del lenguaje y el «o» de la lógica\n✅ AND y OR con interruptores\n\nTempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.\n\nCapítulos\n0:00 Introducción\n0:28 Presentación\n1:06 El bit: encendido o apagado\n2:07 La compuerta NOT: la que lleva la contraria\n2:50 La compuerta AND: las dos condiciones\n3:40 La compuerta OR: al menos una\n4:30 El error típico: el «o» del lenguaje y el «o» de la lógica\n5:18 Experimento: AND y OR con interruptores\n6:04 Aplicación: cómo suma un computador\n6:53 Caso actual: un ChatGPT dentro de Minecraft\n7:51 Curiosidad histórica: Boole y Shannon\n8:47 Reto final: la luz del jardín\n9:45 Resumen\n\nFuentes\nCompuertas AND, OR y NOT, con sus tablas de verdad. Los transistores funcionan como interruptores que las construyen. Fuente: https://learn.sparkfun.com/tutorials/digital-logic · https://www.britannica.com/technology/logic-gate\nGeorge Boole publicó An Investigation of the Laws of Thought en 1854. Fuente: https://www.britannica.com/biography/George-Boole\nClaude Shannon mostró en su tesis de maestría del MIT (1937, publicada en 1938) que los circuitos de relés pueden calcular con el álgebra de Boole. Fuente: https://www.britannica.com/biography/Claude-Shannon\nCaso actual — en septiembre de 2025, el youtuber sammyuri presentó CraftGPT, un pequeño modelo de lenguaje construido solo con circuitos de redstone dentro de Minecraft. Tiene unos 439 millones de bloques y 5.087.280 parámetros, y tarda unas 2 horas por respuesta aunque el juego vaya ~40.000 veces más rápido. Fuentes: https://github.com/sammyuri/craftgpt · https://www.tomshardware.com/tech-industry/artificial-intelligence/famed-gamer-creates-working-5-million-parameter-chatgpt-ai-model-in-minecraft-made-with-438-million-blocks-ai-trained-to-hold-conversations-working-model-runs-inference-in-the-game\nScratch tiene bloques de operadores «y», «o» y «no». Fuente: https://scratch.mit.edu (categoría Operadores).\n\nImágenes e íconos\n«George Boole, Cork» de OpenPlaques, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/39377065@N08/6921390393\nSonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774\nSonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288\nSonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107\nSonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nLas voces de los personajes (por ejemplo, la IA que lee las respuestas) son voces sintéticas de ElevenLabs.\n\nRecuerda: lo que aprendes hoy, te sirve siempre. ⏳\n#Ciencia #Electrónica #LosAtemporales",
+  "tags": [
+    "compuertas lógicas",
+    "AND OR NOT",
+    "qué es un bit",
+    "sistema binario",
+    "tabla de verdad",
+    "sumador binario",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2027-04-14 16:00",
+  "playlist": "Electrónica básica",
+  "archivo": "render/compuertas-logicas.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "¿Cómo suma un computador 1 + 1? 💻 #shorts",
+      "descripcion": "En binario solo existen el cero y el uno. Uno más uno da diez, que se lee uno cero: escribo cero y me llevo uno. El circuito que lo hace usa dos compuertas lógicas. Una XOR calcula la cifra de la suma, y una AND calcula lo que me llevo. Video completo en el canal Los Atemporales.\n\nImágenes e íconos: «George Boole, Cork» de OpenPlaques, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/39377065@N08/6921390393 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "compuertas lógicas",
+        "AND OR NOT",
+        "qué es un bit",
+        "shorts"
+      ],
+      "programar": "2027-04-15 18:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Alguien construyó un ChatGPT dentro de Minecraft #shorts",
+      "descripcion": "Se llama CraftGPT, y lo presentó en dos mil veinticinco un creador llamado sammyuri. Lo hizo solo con redstone, los circuitos del juego, que permiten construir compuertas lógicas. Video completo en el canal Los Atemporales.\n\nImágenes e íconos: «George Boole, Cork» de OpenPlaques, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/39377065@N08/6921390393 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "compuertas lógicas",
+        "AND OR NOT",
+        "qué es un bit",
+        "shorts"
+      ],
+      "programar": "2027-04-16 18:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

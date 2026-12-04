@@ -1,0 +1,300 @@
+{
+  "num": "11",
+  "titulo": "Un atajo: cuando un denominador cabe en el otro",
+  "texto": "Un atajo. A veces un denominador cabe exacto en el otro. Un cuarto más tres octavos. El cuatro cabe en el ocho, porque cuatro por dos es ocho. Entonces solo convierto el cuarto: un cuarto son dos octavos. Y sumo: dos octavos más tres octavos, cinco octavos. Cuando pasa esto, el denominador más grande ya es el común.",
+  "texto_tts": "Un atajo. A veces un denominador cabe exacto en el otro. Un cuarto más tres octavos. El cuatro cabe en el ocho, porque cuatro por dos es ocho. Entonces solo convierto el cuarto: un cuarto son dos octavos. Y sumo: dos octavos más tres octavos, cinco octavos. Cuando pasa esto, el denominador más grande ya es el común.",
+  "modelo": "eleven_v3",
+  "duracion": 22.16,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "atajo.",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "A",
+      "inicio": 0.76,
+      "fin": 0.88
+    },
+    {
+      "texto": "veces",
+      "inicio": 0.947,
+      "fin": 1.28
+    },
+    {
+      "texto": "un",
+      "inicio": 1.36,
+      "fin": 1.52
+    },
+    {
+      "texto": "denominador",
+      "inicio": 1.58,
+      "fin": 2.24
+    },
+    {
+      "texto": "cabe",
+      "inicio": 2.32,
+      "fin": 2.64
+    },
+    {
+      "texto": "exacto",
+      "inicio": 2.733,
+      "fin": 3.24
+    },
+    {
+      "texto": "en",
+      "inicio": 3.253,
+      "fin": 3.28
+    },
+    {
+      "texto": "el",
+      "inicio": 3.333,
+      "fin": 3.44
+    },
+    {
+      "texto": "otro.",
+      "inicio": 3.504,
+      "fin": 3.84
+    },
+    {
+      "texto": "Un",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 4.16,
+      "fin": 4.56
+    },
+    {
+      "texto": "más",
+      "inicio": 4.6,
+      "fin": 4.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.768,
+      "fin": 4.96
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 5.04,
+      "fin": 5.68
+    },
+    {
+      "texto": "El",
+      "inicio": 5.733,
+      "fin": 5.84
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 5.897,
+      "fin": 6.24
+    },
+    {
+      "texto": "cabe",
+      "inicio": 6.304,
+      "fin": 6.56
+    },
+    {
+      "texto": "en",
+      "inicio": 6.587,
+      "fin": 6.64
+    },
+    {
+      "texto": "el",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 6.84,
+      "fin": 7.12
+    },
+    {
+      "texto": "porque",
+      "inicio": 7.166,
+      "fin": 7.44
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 7.497,
+      "fin": 7.84
+    },
+    {
+      "texto": "por",
+      "inicio": 7.9,
+      "fin": 8.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.14,
+      "fin": 8.32
+    },
+    {
+      "texto": "es",
+      "inicio": 8.427,
+      "fin": 8.64
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 8.76,
+      "fin": 9.12
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 9.28,
+      "fin": 10.0
+    },
+    {
+      "texto": "solo",
+      "inicio": 10.048,
+      "fin": 10.24
+    },
+    {
+      "texto": "convierto",
+      "inicio": 10.288,
+      "fin": 10.64
+    },
+    {
+      "texto": "el",
+      "inicio": 10.667,
+      "fin": 10.72
+    },
+    {
+      "texto": "cuarto:",
+      "inicio": 10.8,
+      "fin": 11.28
+    },
+    {
+      "texto": "un",
+      "inicio": 11.333,
+      "fin": 11.44
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 11.52,
+      "fin": 11.92
+    },
+    {
+      "texto": "son",
+      "inicio": 11.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.14,
+      "fin": 12.32
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 12.4,
+      "fin": 13.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.32,
+      "fin": 13.6
+    },
+    {
+      "texto": "sumo:",
+      "inicio": 13.68,
+      "fin": 14.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.18,
+      "fin": 14.48
+    },
+    {
+      "texto": "octavos",
+      "inicio": 14.56,
+      "fin": 15.12
+    },
+    {
+      "texto": "más",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 15.328,
+      "fin": 15.52
+    },
+    {
+      "texto": "octavos,",
+      "inicio": 15.6,
+      "fin": 16.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 16.613,
+      "fin": 16.88
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 16.94,
+      "fin": 17.52
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 17.646,
+      "fin": 18.4
+    },
+    {
+      "texto": "pasa",
+      "inicio": 18.464,
+      "fin": 18.72
+    },
+    {
+      "texto": "esto,",
+      "inicio": 18.8,
+      "fin": 19.28
+    },
+    {
+      "texto": "el",
+      "inicio": 19.333,
+      "fin": 19.44
+    },
+    {
+      "texto": "denominador",
+      "inicio": 19.5,
+      "fin": 20.16
+    },
+    {
+      "texto": "más",
+      "inicio": 20.2,
+      "fin": 20.32
+    },
+    {
+      "texto": "grande",
+      "inicio": 20.4,
+      "fin": 20.88
+    },
+    {
+      "texto": "ya",
+      "inicio": 20.987,
+      "fin": 21.2
+    },
+    {
+      "texto": "es",
+      "inicio": 21.28,
+      "fin": 21.44
+    },
+    {
+      "texto": "el",
+      "inicio": 21.467,
+      "fin": 21.52
+    },
+    {
+      "texto": "común.",
+      "inicio": 21.6,
+      "fin": 22.16
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "num": "14",
+  "titulo": "¿Dónde lo ves?",
+  "texto": "¿Dónde se multiplican fracciones? En la cocina, cuando haces la mitad de una receta: si la receta pide tres cuartos de taza de azúcar, la mitad son tres octavos. En las tiendas, cuando algo tiene un tercio de descuento. Y en los mapas, cuando caminas solo una parte de un recorrido. Siempre que veas la palabra de junto a una fracción, piensa en multiplicar.",
+  "texto_tts": "¿Dónde se multiplican fracciones? En la cocina, cuando haces la mitad de una receta: si la receta pide tres cuartos de taza de azúcar, la mitad son tres octavos. En las tiendas, cuando algo tiene un tercio de descuento. Y en los mapas, cuando caminas solo una parte de un recorrido. Siempre que veas la palabra de junto a una fracción, piensa en multiplicar.",
+  "modelo": "eleven_v3",
+  "duracion": 23.04,
+  "palabras": [
+    {
+      "texto": "¿Dónde",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "se",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "multiplican",
+      "inicio": 0.368,
+      "fin": 0.88
+    },
+    {
+      "texto": "fracciones?",
+      "inicio": 0.933,
+      "fin": 1.68
+    },
+    {
+      "texto": "En",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "la",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "cocina,",
+      "inicio": 2.0,
+      "fin": 2.96
+    },
+    {
+      "texto": "cuando",
+      "inicio": 2.994,
+      "fin": 3.2
+    },
+    {
+      "texto": "haces",
+      "inicio": 3.24,
+      "fin": 3.52
+    },
+    {
+      "texto": "la",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "mitad",
+      "inicio": 3.66,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "una",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "receta:",
+      "inicio": 4.22,
+      "fin": 4.8
+    },
+    {
+      "texto": "si",
+      "inicio": 4.827,
+      "fin": 4.88
+    },
+    {
+      "texto": "la",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "receta",
+      "inicio": 5.1,
+      "fin": 5.44
+    },
+    {
+      "texto": "pide",
+      "inicio": 5.52,
+      "fin": 5.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.904,
+      "fin": 6.16
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 6.213,
+      "fin": 6.56
+    },
+    {
+      "texto": "de",
+      "inicio": 6.613,
+      "fin": 6.72
+    },
+    {
+      "texto": "taza",
+      "inicio": 6.76,
+      "fin": 7.04
+    },
+    {
+      "texto": "de",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "azúcar,",
+      "inicio": 7.147,
+      "fin": 8.24
+    },
+    {
+      "texto": "la",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "mitad",
+      "inicio": 8.38,
+      "fin": 8.88
+    },
+    {
+      "texto": "son",
+      "inicio": 8.94,
+      "fin": 9.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.168,
+      "fin": 9.36
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 9.44,
+      "fin": 10.08
+    },
+    {
+      "texto": "En",
+      "inicio": 10.347,
+      "fin": 10.88
+    },
+    {
+      "texto": "las",
+      "inicio": 10.9,
+      "fin": 10.96
+    },
+    {
+      "texto": "tiendas,",
+      "inicio": 11.04,
+      "fin": 11.6
+    },
+    {
+      "texto": "cuando",
+      "inicio": 11.634,
+      "fin": 11.84
+    },
+    {
+      "texto": "algo",
+      "inicio": 11.888,
+      "fin": 12.08
+    },
+    {
+      "texto": "tiene",
+      "inicio": 12.107,
+      "fin": 12.24
+    },
+    {
+      "texto": "un",
+      "inicio": 12.293,
+      "fin": 12.4
+    },
+    {
+      "texto": "tercio",
+      "inicio": 12.46,
+      "fin": 12.72
+    },
+    {
+      "texto": "de",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "descuento.",
+      "inicio": 12.848,
+      "fin": 13.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 13.88,
+      "fin": 14.24
+    },
+    {
+      "texto": "en",
+      "inicio": 14.267,
+      "fin": 14.32
+    },
+    {
+      "texto": "los",
+      "inicio": 14.36,
+      "fin": 14.48
+    },
+    {
+      "texto": "mapas,",
+      "inicio": 14.54,
+      "fin": 15.04
+    },
+    {
+      "texto": "cuando",
+      "inicio": 15.074,
+      "fin": 15.28
+    },
+    {
+      "texto": "caminas",
+      "inicio": 15.34,
+      "fin": 15.84
+    },
+    {
+      "texto": "solo",
+      "inicio": 15.904,
+      "fin": 16.16
+    },
+    {
+      "texto": "una",
+      "inicio": 16.22,
+      "fin": 16.4
+    },
+    {
+      "texto": "parte",
+      "inicio": 16.467,
+      "fin": 16.8
+    },
+    {
+      "texto": "de",
+      "inicio": 16.827,
+      "fin": 16.88
+    },
+    {
+      "texto": "un",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "recorrido.",
+      "inicio": 17.02,
+      "fin": 17.68
+    },
+    {
+      "texto": "Siempre",
+      "inicio": 17.973,
+      "fin": 18.72
+    },
+    {
+      "texto": "que",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "veas",
+      "inicio": 18.933,
+      "fin": 19.12
+    },
+    {
+      "texto": "la",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "palabra",
+      "inicio": 19.26,
+      "fin": 19.68
+    },
+    {
+      "texto": "de",
+      "inicio": 19.787,
+      "fin": 20.0
+    },
+    {
+      "texto": "junto",
+      "inicio": 20.093,
+      "fin": 20.56
+    },
+    {
+      "texto": "a",
+      "inicio": 20.6,
+      "fin": 20.64
+    },
+    {
+      "texto": "una",
+      "inicio": 20.66,
+      "fin": 20.72
+    },
+    {
+      "texto": "fracción,",
+      "inicio": 20.773,
+      "fin": 21.84
+    },
+    {
+      "texto": "piensa",
+      "inicio": 21.893,
+      "fin": 22.24
+    },
+    {
+      "texto": "en",
+      "inicio": 22.267,
+      "fin": 22.32
+    },
+    {
+      "texto": "multiplicar.",
+      "inicio": 22.368,
+      "fin": 23.04
+    }
+  ]
+}

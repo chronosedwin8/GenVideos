@@ -1,0 +1,490 @@
+{
+  "num": "03",
+  "titulo": "El dato de partida",
+  "texto": "Empecemos por los datos. La encuesta internacional TALIS, de la OCDE, les preguntó a los docentes si habían usado inteligencia artificial en su enseñanza durante el último año. En Colombia, el cincuenta y tres por ciento dijo que sí. Es más que el promedio de los países de la OCDE, que es treinta y seis por ciento. Y estamos al nivel de Brasil, Chile y Costa Rica. El Icfes publicó este análisis en agosto de este año. Así que no estás solo. Pero usarla no es lo mismo que usarla bien. Vamos con las siete formas.",
+  "texto_tts": "Empecemos por los datos. La encuesta internacional TALIS, de la OCDE, les preguntó a los docentes si habían usado inteligencia artificial en su enseñanza durante el último año. En Colombia, el cincuenta y tres por ciento dijo que sí. Es más que el promedio de los países de la OCDE, que es treinta y seis por ciento. Y estamos al nivel de Brasil, Chile y Costa Rica. El Icfes publicó este análisis en agosto de este año. Así que no estás solo. Pero usarla no es lo mismo que usarla bien. Vamos con las siete formas.",
+  "modelo": "eleven_v3",
+  "duracion": 33.2,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "por",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "los",
+      "inicio": 0.66,
+      "fin": 0.72
+    },
+    {
+      "texto": "datos.",
+      "inicio": 0.8,
+      "fin": 1.28
+    },
+    {
+      "texto": "La",
+      "inicio": 1.387,
+      "fin": 1.6
+    },
+    {
+      "texto": "encuesta",
+      "inicio": 1.64,
+      "fin": 1.92
+    },
+    {
+      "texto": "internacional",
+      "inicio": 1.971,
+      "fin": 2.64
+    },
+    {
+      "texto": "TALIS,",
+      "inicio": 2.72,
+      "fin": 3.28
+    },
+    {
+      "texto": "de",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "la",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "OCDE,",
+      "inicio": 3.6,
+      "fin": 4.32
+    },
+    {
+      "texto": "les",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "preguntó",
+      "inicio": 4.528,
+      "fin": 4.92
+    },
+    {
+      "texto": "a",
+      "inicio": 4.94,
+      "fin": 4.96
+    },
+    {
+      "texto": "los",
+      "inicio": 4.98,
+      "fin": 5.04
+    },
+    {
+      "texto": "docentes",
+      "inicio": 5.1,
+      "fin": 5.6
+    },
+    {
+      "texto": "si",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "habían",
+      "inicio": 5.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "usado",
+      "inicio": 6.053,
+      "fin": 6.32
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 6.37,
+      "fin": 6.88
+    },
+    {
+      "texto": "artificial",
+      "inicio": 6.931,
+      "fin": 7.44
+    },
+    {
+      "texto": "en",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "su",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "enseñanza",
+      "inicio": 7.728,
+      "fin": 8.24
+    },
+    {
+      "texto": "durante",
+      "inicio": 8.29,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "último",
+      "inicio": 8.777,
+      "fin": 9.12
+    },
+    {
+      "texto": "año.",
+      "inicio": 9.2,
+      "fin": 9.84
+    },
+    {
+      "texto": "En",
+      "inicio": 9.973,
+      "fin": 10.24
+    },
+    {
+      "texto": "Colombia,",
+      "inicio": 10.302,
+      "fin": 11.28
+    },
+    {
+      "texto": "el",
+      "inicio": 11.307,
+      "fin": 11.36
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 11.44,
+      "fin": 11.84
+    },
+    {
+      "texto": "y",
+      "inicio": 11.92,
+      "fin": 12.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.016,
+      "fin": 12.08
+    },
+    {
+      "texto": "por",
+      "inicio": 12.14,
+      "fin": 12.32
+    },
+    {
+      "texto": "ciento",
+      "inicio": 12.36,
+      "fin": 12.64
+    },
+    {
+      "texto": "dijo",
+      "inicio": 12.704,
+      "fin": 12.96
+    },
+    {
+      "texto": "que",
+      "inicio": 12.98,
+      "fin": 13.04
+    },
+    {
+      "texto": "sí.",
+      "inicio": 13.147,
+      "fin": 13.44
+    },
+    {
+      "texto": "Es",
+      "inicio": 13.68,
+      "fin": 14.16
+    },
+    {
+      "texto": "más",
+      "inicio": 14.22,
+      "fin": 14.4
+    },
+    {
+      "texto": "que",
+      "inicio": 14.42,
+      "fin": 14.48
+    },
+    {
+      "texto": "el",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "promedio",
+      "inicio": 14.608,
+      "fin": 14.96
+    },
+    {
+      "texto": "de",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "los",
+      "inicio": 15.06,
+      "fin": 15.12
+    },
+    {
+      "texto": "países",
+      "inicio": 15.177,
+      "fin": 15.52
+    },
+    {
+      "texto": "de",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "la",
+      "inicio": 15.653,
+      "fin": 15.76
+    },
+    {
+      "texto": "OCDE,",
+      "inicio": 15.84,
+      "fin": 16.32
+    },
+    {
+      "texto": "que",
+      "inicio": 16.34,
+      "fin": 16.4
+    },
+    {
+      "texto": "es",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "treinta",
+      "inicio": 16.52,
+      "fin": 16.8
+    },
+    {
+      "texto": "y",
+      "inicio": 16.84,
+      "fin": 16.88
+    },
+    {
+      "texto": "seis",
+      "inicio": 16.928,
+      "fin": 17.12
+    },
+    {
+      "texto": "por",
+      "inicio": 17.16,
+      "fin": 17.28
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 17.36,
+      "fin": 17.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.16,
+      "fin": 18.48
+    },
+    {
+      "texto": "estamos",
+      "inicio": 18.53,
+      "fin": 18.88
+    },
+    {
+      "texto": "al",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "nivel",
+      "inicio": 19.013,
+      "fin": 19.28
+    },
+    {
+      "texto": "de",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "Brasil,",
+      "inicio": 19.429,
+      "fin": 20.16
+    },
+    {
+      "texto": "Chile",
+      "inicio": 20.227,
+      "fin": 20.56
+    },
+    {
+      "texto": "y",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "texto": "Costa",
+      "inicio": 20.773,
+      "fin": 21.04
+    },
+    {
+      "texto": "Rica.",
+      "inicio": 21.12,
+      "fin": 21.52
+    },
+    {
+      "texto": "El",
+      "inicio": 21.893,
+      "fin": 22.64
+    },
+    {
+      "texto": "Icfes",
+      "inicio": 22.68,
+      "fin": 23.12
+    },
+    {
+      "texto": "publicó",
+      "inicio": 23.177,
+      "fin": 23.6
+    },
+    {
+      "texto": "este",
+      "inicio": 23.632,
+      "fin": 23.76
+    },
+    {
+      "texto": "análisis",
+      "inicio": 23.808,
+      "fin": 24.24
+    },
+    {
+      "texto": "en",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "agosto",
+      "inicio": 24.389,
+      "fin": 24.8
+    },
+    {
+      "texto": "de",
+      "inicio": 24.827,
+      "fin": 24.88
+    },
+    {
+      "texto": "este",
+      "inicio": 24.928,
+      "fin": 25.12
+    },
+    {
+      "texto": "año.",
+      "inicio": 25.2,
+      "fin": 25.52
+    },
+    {
+      "texto": "Así",
+      "inicio": 25.76,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.38,
+      "fin": 26.56
+    },
+    {
+      "texto": "no",
+      "inicio": 26.667,
+      "fin": 26.88
+    },
+    {
+      "texto": "estás",
+      "inicio": 26.92,
+      "fin": 27.12
+    },
+    {
+      "texto": "solo.",
+      "inicio": 27.2,
+      "fin": 27.68
+    },
+    {
+      "texto": "Pero",
+      "inicio": 27.84,
+      "fin": 28.48
+    },
+    {
+      "texto": "usarla",
+      "inicio": 28.56,
+      "fin": 29.04
+    },
+    {
+      "texto": "no",
+      "inicio": 29.147,
+      "fin": 29.36
+    },
+    {
+      "texto": "es",
+      "inicio": 29.413,
+      "fin": 29.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.547,
+      "fin": 29.6
+    },
+    {
+      "texto": "mismo",
+      "inicio": 29.653,
+      "fin": 29.92
+    },
+    {
+      "texto": "que",
+      "inicio": 29.94,
+      "fin": 30.0
+    },
+    {
+      "texto": "usarla",
+      "inicio": 30.064,
+      "fin": 30.4
+    },
+    {
+      "texto": "bien.",
+      "inicio": 30.48,
+      "fin": 31.2
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 31.4,
+      "fin": 31.84
+    },
+    {
+      "texto": "con",
+      "inicio": 31.88,
+      "fin": 32.0
+    },
+    {
+      "texto": "las",
+      "inicio": 32.02,
+      "fin": 32.08
+    },
+    {
+      "texto": "siete",
+      "inicio": 32.16,
+      "fin": 32.48
+    },
+    {
+      "texto": "formas.",
+      "inicio": 32.56,
+      "fin": 33.2
+    }
+  ]
+}

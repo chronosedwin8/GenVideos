@@ -1,0 +1,521 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Hoy somos ingenieros. Vamos a dibujar un plano y a construir un circuito. Sofi ya vio algo importante: ¿por qué el LED tiene una pata más larga? Lo vamos a descubrir. Y al final, un reto de detectives de la electricidad. Mi bombilla también es un LED. Por eso brillo tan bonito. Una regla antes de empezar: solo trabajamos con pilas. Nunca, nunca, toques ni conectes nada a un enchufe.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Hoy somos ingenieros. Vamos a dibujar un plano y a construir un circuito. Sofi ya vio algo importante: ¿por qué el LED tiene una pata más larga? Lo vamos a descubrir. Y al final, un reto de detectives de la electricidad. {tempo}Mi bombilla también es un LED. Por eso brillo tan bonito.{/tempo} Una regla antes de empezar: solo trabajamos con pilas. Nunca, nunca, toques ni conectes nada a un enchufe.",
+  "modelo": "eleven_v3",
+  "duracion": 43.637,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.189,
+      "fin": 0.28
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.293,
+      "fin": 1.04
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.136,
+      "fin": 1.84
+    },
+    {
+      "texto": "al",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.067,
+      "fin": 2.4
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.453,
+      "fin": 2.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "que",
+      "inicio": 2.9,
+      "fin": 2.96
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.017,
+      "fin": 3.52
+    },
+    {
+      "texto": "no",
+      "inicio": 3.627,
+      "fin": 3.84
+    },
+    {
+      "texto": "pasa",
+      "inicio": 3.904,
+      "fin": 4.16
+    },
+    {
+      "texto": "de",
+      "inicio": 4.187,
+      "fin": 4.24
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.32,
+      "fin": 5.04
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.14,
+      "fin": 5.44
+    },
+    {
+      "texto": "el",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.56,
+      "fin": 5.84
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 5.92,
+      "fin": 6.4
+    },
+    {
+      "texto": "y",
+      "inicio": 6.64,
+      "fin": 6.88
+    },
+    {
+      "texto": "este",
+      "inicio": 6.928,
+      "fin": 7.12
+    },
+    {
+      "texto": "video",
+      "inicio": 7.16,
+      "fin": 7.36
+    },
+    {
+      "texto": "es",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "para",
+      "inicio": 7.568,
+      "fin": 7.76
+    },
+    {
+      "texto": "niños",
+      "inicio": 7.827,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.2,
+      "fin": 8.24
+    },
+    {
+      "texto": "niñas",
+      "inicio": 8.32,
+      "fin": 8.72
+    },
+    {
+      "texto": "de",
+      "inicio": 8.8,
+      "fin": 8.96
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 9.013,
+      "fin": 9.52
+    },
+    {
+      "texto": "a",
+      "inicio": 9.6,
+      "fin": 9.68
+    },
+    {
+      "texto": "sexto",
+      "inicio": 9.76,
+      "fin": 10.28
+    },
+    {
+      "texto": "grado.",
+      "inicio": 10.313,
+      "fin": 10.56
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 10.82,
+      "fin": 11.6
+    },
+    {
+      "texto": "somos",
+      "inicio": 11.74,
+      "fin": 12.24
+    },
+    {
+      "texto": "ingenieros.",
+      "inicio": 12.307,
+      "fin": 13.4
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 13.58,
+      "fin": 14.0
+    },
+    {
+      "texto": "a",
+      "inicio": 14.04,
+      "fin": 14.08
+    },
+    {
+      "texto": "dibujar",
+      "inicio": 14.12,
+      "fin": 14.48
+    },
+    {
+      "texto": "un",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "plano",
+      "inicio": 14.64,
+      "fin": 15.04
+    },
+    {
+      "texto": "y",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "a",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "texto": "construir",
+      "inicio": 15.417,
+      "fin": 15.92
+    },
+    {
+      "texto": "un",
+      "inicio": 15.973,
+      "fin": 16.08
+    },
+    {
+      "texto": "circuito.",
+      "inicio": 16.13,
+      "fin": 16.72
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 17.06,
+      "fin": 18.24
+    },
+    {
+      "texto": "ya",
+      "inicio": 18.347,
+      "fin": 18.56
+    },
+    {
+      "texto": "vio",
+      "inicio": 18.6,
+      "fin": 18.8
+    },
+    {
+      "texto": "algo",
+      "inicio": 18.848,
+      "fin": 19.04
+    },
+    {
+      "texto": "importante:",
+      "inicio": 19.113,
+      "fin": 19.92
+    },
+    {
+      "texto": "¿por",
+      "inicio": 20.28,
+      "fin": 20.72
+    },
+    {
+      "texto": "qué",
+      "inicio": 20.78,
+      "fin": 20.96
+    },
+    {
+      "texto": "el",
+      "inicio": 21.013,
+      "fin": 21.12
+    },
+    {
+      "texto": "LED",
+      "inicio": 21.22,
+      "fin": 21.52
+    },
+    {
+      "texto": "tiene",
+      "inicio": 21.573,
+      "fin": 21.84
+    },
+    {
+      "texto": "una",
+      "inicio": 21.88,
+      "fin": 22.0
+    },
+    {
+      "texto": "pata",
+      "inicio": 22.04,
+      "fin": 22.32
+    },
+    {
+      "texto": "más",
+      "inicio": 22.36,
+      "fin": 22.48
+    },
+    {
+      "texto": "larga?",
+      "inicio": 22.544,
+      "fin": 23.04
+    },
+    {
+      "texto": "Lo",
+      "inicio": 23.413,
+      "fin": 24.16
+    },
+    {
+      "texto": "vamos",
+      "inicio": 24.2,
+      "fin": 24.4
+    },
+    {
+      "texto": "a",
+      "inicio": 24.44,
+      "fin": 24.48
+    },
+    {
+      "texto": "descubrir.",
+      "inicio": 24.528,
+      "fin": 25.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.56,
+      "fin": 25.92
+    },
+    {
+      "texto": "al",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "final,",
+      "inicio": 26.08,
+      "fin": 26.64
+    },
+    {
+      "texto": "un",
+      "inicio": 26.773,
+      "fin": 27.04
+    },
+    {
+      "texto": "reto",
+      "inicio": 27.12,
+      "fin": 27.44
+    },
+    {
+      "texto": "de",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "detectives",
+      "inicio": 27.673,
+      "fin": 28.4
+    },
+    {
+      "texto": "de",
+      "inicio": 28.48,
+      "fin": 28.64
+    },
+    {
+      "texto": "la",
+      "inicio": 28.667,
+      "fin": 28.72
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 28.782,
+      "fin": 29.68
+    },
+    {
+      "texto": "Mi",
+      "inicio": 29.93,
+      "fin": 30.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "bombilla",
+      "inicio": 30.154,
+      "fin": 30.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "también",
+      "inicio": 30.81,
+      "fin": 31.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "es",
+      "inicio": 31.423,
+      "fin": 31.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 31.583,
+      "fin": 31.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "LED.",
+      "inicio": 31.79,
+      "fin": 32.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Por",
+      "inicio": 32.37,
+      "fin": 32.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.81,
+      "fin": 33.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "brillo",
+      "inicio": 33.157,
+      "fin": 33.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tan",
+      "inicio": 33.77,
+      "fin": 34.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "bonito.",
+      "inicio": 34.07,
+      "fin": 34.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Una",
+      "inicio": 35.157,
+      "fin": 35.317
+    },
+    {
+      "texto": "regla",
+      "inicio": 35.377,
+      "fin": 35.637
+    },
+    {
+      "texto": "antes",
+      "inicio": 35.677,
+      "fin": 35.877
+    },
+    {
+      "texto": "de",
+      "inicio": 35.904,
+      "fin": 35.957
+    },
+    {
+      "texto": "empezar:",
+      "inicio": 36.01,
+      "fin": 36.837
+    },
+    {
+      "texto": "solo",
+      "inicio": 36.901,
+      "fin": 37.157
+    },
+    {
+      "texto": "trabajamos",
+      "inicio": 37.203,
+      "fin": 37.717
+    },
+    {
+      "texto": "con",
+      "inicio": 37.737,
+      "fin": 37.797
+    },
+    {
+      "texto": "pilas.",
+      "inicio": 37.877,
+      "fin": 38.517
+    },
+    {
+      "texto": "Nunca,",
+      "inicio": 38.677,
+      "fin": 39.797
+    },
+    {
+      "texto": "nunca,",
+      "inicio": 39.877,
+      "fin": 40.357
+    },
+    {
+      "texto": "toques",
+      "inicio": 40.49,
+      "fin": 41.077
+    },
+    {
+      "texto": "ni",
+      "inicio": 41.157,
+      "fin": 41.317
+    },
+    {
+      "texto": "conectes",
+      "inicio": 41.386,
+      "fin": 41.957
+    },
+    {
+      "texto": "nada",
+      "inicio": 42.069,
+      "fin": 42.517
+    },
+    {
+      "texto": "a",
+      "inicio": 42.637,
+      "fin": 42.757
+    },
+    {
+      "texto": "un",
+      "inicio": 42.81,
+      "fin": 42.917
+    },
+    {
+      "texto": "enchufe.",
+      "inicio": 42.965,
+      "fin": 43.637
+    }
+  ]
+}

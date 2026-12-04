@@ -1,0 +1,580 @@
+{
+  "num": "03",
+  "titulo": "La resistencia: el freno",
+  "texto": "Empecemos por la resistencia. Su trabajo es frenar la corriente. Imagina una manguera: si aprietas una parte, pasa menos agua. La resistencia hace eso con la electricidad. Se mide en ohmios, en honor a Georg Ohm, que descubrió una ley muy sencilla y muy poderosa. El voltaje es igual a la corriente por la resistencia. Si conoces dos de esos valores, calculas el tercero. Las resistencias tienen rayitas de colores, que son un código. Cada color es un número, y la combinación te dice cuántos ohmios tiene. Y cuando una resistencia frena la corriente, una parte de la energía se convierte en calor. Por eso calientan la tostadora, la plancha y la ducha eléctrica.",
+  "texto_tts": "Empecemos por la resistencia. Su trabajo es frenar la corriente. Imagina una manguera: si aprietas una parte, pasa menos agua. La resistencia hace eso con la electricidad. Se mide en ohmios, en honor a Georg Ohm, que descubrió una ley muy sencilla y muy poderosa. El voltaje es igual a la corriente por la resistencia. Si conoces dos de esos valores, calculas el tercero. Las resistencias tienen rayitas de colores, que son un código. Cada color es un número, y la combinación te dice cuántos ohmios tiene. Y cuando una resistencia frena la corriente, una parte de la energía se convierte en calor. Por eso calientan la tostadora, la plancha y la ducha eléctrica.",
+  "modelo": "eleven_v3",
+  "duracion": 50.72,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "por",
+      "inicio": 0.58,
+      "fin": 0.64
+    },
+    {
+      "texto": "la",
+      "inicio": 0.667,
+      "fin": 0.72
+    },
+    {
+      "texto": "resistencia.",
+      "inicio": 0.777,
+      "fin": 1.68
+    },
+    {
+      "texto": "Su",
+      "inicio": 1.973,
+      "fin": 2.56
+    },
+    {
+      "texto": "trabajo",
+      "inicio": 2.64,
+      "fin": 3.2
+    },
+    {
+      "texto": "es",
+      "inicio": 3.333,
+      "fin": 3.6
+    },
+    {
+      "texto": "frenar",
+      "inicio": 3.648,
+      "fin": 3.92
+    },
+    {
+      "texto": "la",
+      "inicio": 3.973,
+      "fin": 4.08
+    },
+    {
+      "texto": "corriente.",
+      "inicio": 4.12,
+      "fin": 4.8
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 5.024,
+      "fin": 6.08
+    },
+    {
+      "texto": "una",
+      "inicio": 6.12,
+      "fin": 6.24
+    },
+    {
+      "texto": "manguera:",
+      "inicio": 6.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "si",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "aprietas",
+      "inicio": 7.573,
+      "fin": 8.0
+    },
+    {
+      "texto": "una",
+      "inicio": 8.04,
+      "fin": 8.16
+    },
+    {
+      "texto": "parte,",
+      "inicio": 8.24,
+      "fin": 8.96
+    },
+    {
+      "texto": "pasa",
+      "inicio": 9.008,
+      "fin": 9.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "agua.",
+      "inicio": 9.6,
+      "fin": 10.0
+    },
+    {
+      "texto": "La",
+      "inicio": 10.267,
+      "fin": 10.8
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 10.857,
+      "fin": 11.52
+    },
+    {
+      "texto": "hace",
+      "inicio": 11.568,
+      "fin": 11.76
+    },
+    {
+      "texto": "eso",
+      "inicio": 11.82,
+      "fin": 12.0
+    },
+    {
+      "texto": "con",
+      "inicio": 12.02,
+      "fin": 12.08
+    },
+    {
+      "texto": "la",
+      "inicio": 12.107,
+      "fin": 12.16
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 12.213,
+      "fin": 13.04
+    },
+    {
+      "texto": "Se",
+      "inicio": 13.307,
+      "fin": 13.84
+    },
+    {
+      "texto": "mide",
+      "inicio": 13.88,
+      "fin": 14.08
+    },
+    {
+      "texto": "en",
+      "inicio": 14.133,
+      "fin": 14.24
+    },
+    {
+      "texto": "ohmios,",
+      "inicio": 14.293,
+      "fin": 15.04
+    },
+    {
+      "texto": "en",
+      "inicio": 15.093,
+      "fin": 15.2
+    },
+    {
+      "texto": "honor",
+      "inicio": 15.253,
+      "fin": 15.52
+    },
+    {
+      "texto": "a",
+      "inicio": 15.64,
+      "fin": 15.76
+    },
+    {
+      "texto": "Georg",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "texto": "Ohm,",
+      "inicio": 16.32,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.24,
+      "fin": 17.36
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 17.392,
+      "fin": 17.76
+    },
+    {
+      "texto": "una",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "ley",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "muy",
+      "inicio": 18.16,
+      "fin": 18.4
+    },
+    {
+      "texto": "sencilla",
+      "inicio": 18.44,
+      "fin": 19.04
+    },
+    {
+      "texto": "y",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "muy",
+      "inicio": 19.34,
+      "fin": 19.52
+    },
+    {
+      "texto": "poderosa.",
+      "inicio": 19.573,
+      "fin": 20.76
+    },
+    {
+      "texto": "El",
+      "inicio": 20.933,
+      "fin": 21.28
+    },
+    {
+      "texto": "voltaje",
+      "inicio": 21.344,
+      "fin": 21.92
+    },
+    {
+      "texto": "es",
+      "inicio": 22.133,
+      "fin": 22.56
+    },
+    {
+      "texto": "igual",
+      "inicio": 22.613,
+      "fin": 22.88
+    },
+    {
+      "texto": "a",
+      "inicio": 22.92,
+      "fin": 22.96
+    },
+    {
+      "texto": "la",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "corriente",
+      "inicio": 23.1,
+      "fin": 23.76
+    },
+    {
+      "texto": "por",
+      "inicio": 23.86,
+      "fin": 24.16
+    },
+    {
+      "texto": "la",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "resistencia.",
+      "inicio": 24.377,
+      "fin": 25.2
+    },
+    {
+      "texto": "Si",
+      "inicio": 25.493,
+      "fin": 26.08
+    },
+    {
+      "texto": "conoces",
+      "inicio": 26.133,
+      "fin": 26.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 26.72,
+      "fin": 26.96
+    },
+    {
+      "texto": "de",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "esos",
+      "inicio": 27.088,
+      "fin": 27.28
+    },
+    {
+      "texto": "valores,",
+      "inicio": 27.35,
+      "fin": 27.841
+    },
+    {
+      "texto": "calculas",
+      "inicio": 27.931,
+      "fin": 28.64
+    },
+    {
+      "texto": "el",
+      "inicio": 28.667,
+      "fin": 28.72
+    },
+    {
+      "texto": "tercero.",
+      "inicio": 28.78,
+      "fin": 29.36
+    },
+    {
+      "texto": "Las",
+      "inicio": 29.68,
+      "fin": 30.64
+    },
+    {
+      "texto": "resistencias",
+      "inicio": 30.686,
+      "fin": 31.28
+    },
+    {
+      "texto": "tienen",
+      "inicio": 31.326,
+      "fin": 31.6
+    },
+    {
+      "texto": "rayitas",
+      "inicio": 31.64,
+      "fin": 32.0
+    },
+    {
+      "texto": "de",
+      "inicio": 32.027,
+      "fin": 32.08
+    },
+    {
+      "texto": "colores,",
+      "inicio": 32.14,
+      "fin": 32.72
+    },
+    {
+      "texto": "que",
+      "inicio": 32.74,
+      "fin": 32.8
+    },
+    {
+      "texto": "son",
+      "inicio": 32.86,
+      "fin": 33.04
+    },
+    {
+      "texto": "un",
+      "inicio": 33.093,
+      "fin": 33.2
+    },
+    {
+      "texto": "código.",
+      "inicio": 33.269,
+      "fin": 33.76
+    },
+    {
+      "texto": "Cada",
+      "inicio": 34.16,
+      "fin": 34.72
+    },
+    {
+      "texto": "color",
+      "inicio": 34.787,
+      "fin": 35.12
+    },
+    {
+      "texto": "es",
+      "inicio": 35.2,
+      "fin": 35.36
+    },
+    {
+      "texto": "un",
+      "inicio": 35.413,
+      "fin": 35.52
+    },
+    {
+      "texto": "número,",
+      "inicio": 35.589,
+      "fin": 36.48
+    },
+    {
+      "texto": "y",
+      "inicio": 36.52,
+      "fin": 36.56
+    },
+    {
+      "texto": "la",
+      "inicio": 36.613,
+      "fin": 36.72
+    },
+    {
+      "texto": "combinación",
+      "inicio": 36.766,
+      "fin": 37.52
+    },
+    {
+      "texto": "te",
+      "inicio": 37.627,
+      "fin": 37.84
+    },
+    {
+      "texto": "dice",
+      "inicio": 37.888,
+      "fin": 38.08
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 38.16,
+      "fin": 38.64
+    },
+    {
+      "texto": "ohmios",
+      "inicio": 38.72,
+      "fin": 39.12
+    },
+    {
+      "texto": "tiene.",
+      "inicio": 39.173,
+      "fin": 39.52
+    },
+    {
+      "texto": "Y",
+      "inicio": 40.04,
+      "fin": 40.56
+    },
+    {
+      "texto": "cuando",
+      "inicio": 40.606,
+      "fin": 40.88
+    },
+    {
+      "texto": "una",
+      "inicio": 40.92,
+      "fin": 41.04
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 41.097,
+      "fin": 41.76
+    },
+    {
+      "texto": "frena",
+      "inicio": 41.84,
+      "fin": 42.16
+    },
+    {
+      "texto": "la",
+      "inicio": 42.187,
+      "fin": 42.24
+    },
+    {
+      "texto": "corriente,",
+      "inicio": 42.28,
+      "fin": 43.44
+    },
+    {
+      "texto": "una",
+      "inicio": 43.5,
+      "fin": 43.68
+    },
+    {
+      "texto": "parte",
+      "inicio": 43.747,
+      "fin": 44.08
+    },
+    {
+      "texto": "de",
+      "inicio": 44.107,
+      "fin": 44.16
+    },
+    {
+      "texto": "la",
+      "inicio": 44.187,
+      "fin": 44.24
+    },
+    {
+      "texto": "energía",
+      "inicio": 44.293,
+      "fin": 44.8
+    },
+    {
+      "texto": "se",
+      "inicio": 44.853,
+      "fin": 44.96
+    },
+    {
+      "texto": "convierte",
+      "inicio": 45.008,
+      "fin": 45.52
+    },
+    {
+      "texto": "en",
+      "inicio": 45.547,
+      "fin": 45.6
+    },
+    {
+      "texto": "calor.",
+      "inicio": 45.68,
+      "fin": 46.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 46.63,
+      "fin": 46.96
+    },
+    {
+      "texto": "eso",
+      "inicio": 47.02,
+      "fin": 47.2
+    },
+    {
+      "texto": "calientan",
+      "inicio": 47.24,
+      "fin": 47.68
+    },
+    {
+      "texto": "la",
+      "inicio": 47.733,
+      "fin": 47.84
+    },
+    {
+      "texto": "tostadora,",
+      "inicio": 47.867,
+      "fin": 48.72
+    },
+    {
+      "texto": "la",
+      "inicio": 48.747,
+      "fin": 48.8
+    },
+    {
+      "texto": "plancha",
+      "inicio": 48.896,
+      "fin": 49.44
+    },
+    {
+      "texto": "y",
+      "inicio": 49.56,
+      "fin": 49.68
+    },
+    {
+      "texto": "la",
+      "inicio": 49.707,
+      "fin": 49.76
+    },
+    {
+      "texto": "ducha",
+      "inicio": 49.84,
+      "fin": 50.08
+    },
+    {
+      "texto": "eléctrica.",
+      "inicio": 50.12,
+      "fin": 50.72
+    }
+  ]
+}

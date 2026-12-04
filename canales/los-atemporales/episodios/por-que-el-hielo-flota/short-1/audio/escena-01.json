@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Este iceberg pesa millones de toneladas. ¿Y aun así flota?",
+  "texto_tts": "[surprised] Este iceberg pesa millones de toneladas. ¿Y aun así flota?",
+  "modelo": "eleven_v3",
+  "duracion": 6.64,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.282,
+      "fin": 0.32
+    },
+    {
+      "texto": "iceberg",
+      "inicio": 0.39,
+      "fin": 0.88
+    },
+    {
+      "texto": "pesa",
+      "inicio": 0.98,
+      "fin": 1.36
+    },
+    {
+      "texto": "millones",
+      "inicio": 1.467,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "toneladas.",
+      "inicio": 2.54,
+      "fin": 3.52
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 3.96,
+      "fin": 4.48
+    },
+    {
+      "texto": "aun",
+      "inicio": 4.56,
+      "fin": 4.8
+    },
+    {
+      "texto": "así",
+      "inicio": 4.92,
+      "fin": 5.28
+    },
+    {
+      "texto": "flota?",
+      "inicio": 5.547,
+      "fin": 6.64
+    }
+  ]
+}

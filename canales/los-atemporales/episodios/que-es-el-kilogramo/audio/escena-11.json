@@ -1,0 +1,415 @@
+{
+  "num": "11",
+  "titulo": "Misión 3: comprar en kilos",
+  "texto": "¡Misión número tres! Tempo nos lleva a julio de dos mil veintiséis. Ese mes, la Superintendencia de Industria y Comercio de Colombia recomendó a las familias comprar los alimentos en gramos y kilogramos, y no en libras. ¿Por qué? Porque el kilogramo es la unidad oficial, y así es más fácil comparar precios. En Colombia, un kilogramo equivale a dos libras. Así que si pides un kilo de papa, es lo mismo que dos libras. ¡El kilogramo llega hasta tu mercado!",
+  "texto_tts": "[surprised] ¡Misión número tres! Tempo nos lleva a julio de dos mil veintiséis. Ese mes, la Superintendencia de Industria y Comercio de Colombia recomendó a las familias comprar los alimentos en gramos y kilogramos, y no en libras. ¿Por qué? Porque el kilogramo es la unidad oficial, y así es más fácil comparar precios. En Colombia, un kilogramo equivale a dos libras. Así que si pides un kilo de papa, es lo mismo que dos libras. ¡El kilogramo llega hasta tu mercado!",
+  "modelo": "eleven_v3",
+  "duracion": 33.76,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.073,
+      "fin": 0.4
+    },
+    {
+      "texto": "número",
+      "inicio": 0.446,
+      "fin": 0.72
+    },
+    {
+      "texto": "tres!",
+      "inicio": 0.832,
+      "fin": 1.36
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.573,
+      "fin": 2.64
+    },
+    {
+      "texto": "nos",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "lleva",
+      "inicio": 2.848,
+      "fin": 3.12
+    },
+    {
+      "texto": "a",
+      "inicio": 3.28,
+      "fin": 3.44
+    },
+    {
+      "texto": "julio",
+      "inicio": 3.52,
+      "fin": 3.84
+    },
+    {
+      "texto": "de",
+      "inicio": 3.893,
+      "fin": 4.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "veintiséis.",
+      "inicio": 4.373,
+      "fin": 5.28
+    },
+    {
+      "texto": "Ese",
+      "inicio": 5.68,
+      "fin": 6.16
+    },
+    {
+      "texto": "mes,",
+      "inicio": 6.26,
+      "fin": 6.64
+    },
+    {
+      "texto": "la",
+      "inicio": 6.88,
+      "fin": 7.36
+    },
+    {
+      "texto": "Superintendencia",
+      "inicio": 7.413,
+      "fin": 8.24
+    },
+    {
+      "texto": "de",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "Industria",
+      "inicio": 8.366,
+      "fin": 8.72
+    },
+    {
+      "texto": "y",
+      "inicio": 8.78,
+      "fin": 8.84
+    },
+    {
+      "texto": "Comercio",
+      "inicio": 8.87,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 9.36,
+      "fin": 10.0
+    },
+    {
+      "texto": "recomendó",
+      "inicio": 10.098,
+      "fin": 10.92
+    },
+    {
+      "texto": "a",
+      "inicio": 10.94,
+      "fin": 10.96
+    },
+    {
+      "texto": "las",
+      "inicio": 11.0,
+      "fin": 11.12
+    },
+    {
+      "texto": "familias",
+      "inicio": 11.173,
+      "fin": 11.6
+    },
+    {
+      "texto": "comprar",
+      "inicio": 11.65,
+      "fin": 12.0
+    },
+    {
+      "texto": "los",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "alimentos",
+      "inicio": 12.216,
+      "fin": 12.72
+    },
+    {
+      "texto": "en",
+      "inicio": 12.773,
+      "fin": 12.88
+    },
+    {
+      "texto": "gramos",
+      "inicio": 12.933,
+      "fin": 13.36
+    },
+    {
+      "texto": "y",
+      "inicio": 13.48,
+      "fin": 13.6
+    },
+    {
+      "texto": "kilogramos,",
+      "inicio": 13.66,
+      "fin": 14.56
+    },
+    {
+      "texto": "y",
+      "inicio": 14.6,
+      "fin": 14.64
+    },
+    {
+      "texto": "no",
+      "inicio": 14.693,
+      "fin": 14.8
+    },
+    {
+      "texto": "en",
+      "inicio": 14.827,
+      "fin": 14.88
+    },
+    {
+      "texto": "libras.",
+      "inicio": 14.96,
+      "fin": 15.6
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 15.96,
+      "fin": 16.48
+    },
+    {
+      "texto": "qué?",
+      "inicio": 16.56,
+      "fin": 16.88
+    },
+    {
+      "texto": "Porque",
+      "inicio": 17.14,
+      "fin": 18.0
+    },
+    {
+      "texto": "el",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "kilogramo",
+      "inicio": 18.14,
+      "fin": 18.64
+    },
+    {
+      "texto": "es",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "la",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "unidad",
+      "inicio": 18.857,
+      "fin": 19.2
+    },
+    {
+      "texto": "oficial,",
+      "inicio": 19.27,
+      "fin": 20.0
+    },
+    {
+      "texto": "y",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "texto": "así",
+      "inicio": 20.14,
+      "fin": 20.32
+    },
+    {
+      "texto": "es",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "más",
+      "inicio": 20.46,
+      "fin": 20.64
+    },
+    {
+      "texto": "fácil",
+      "inicio": 20.693,
+      "fin": 20.96
+    },
+    {
+      "texto": "comparar",
+      "inicio": 21.017,
+      "fin": 21.44
+    },
+    {
+      "texto": "precios.",
+      "inicio": 21.51,
+      "fin": 22.16
+    },
+    {
+      "texto": "En",
+      "inicio": 22.48,
+      "fin": 23.12
+    },
+    {
+      "texto": "Colombia,",
+      "inicio": 23.173,
+      "fin": 24.24
+    },
+    {
+      "texto": "un",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "kilogramo",
+      "inicio": 24.38,
+      "fin": 25.04
+    },
+    {
+      "texto": "equivale",
+      "inicio": 25.067,
+      "fin": 25.36
+    },
+    {
+      "texto": "a",
+      "inicio": 25.42,
+      "fin": 25.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.51,
+      "fin": 25.6
+    },
+    {
+      "texto": "libras.",
+      "inicio": 25.68,
+      "fin": 26.32
+    },
+    {
+      "texto": "Así",
+      "inicio": 26.453,
+      "fin": 26.8
+    },
+    {
+      "texto": "que",
+      "inicio": 26.82,
+      "fin": 26.88
+    },
+    {
+      "texto": "si",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "pides",
+      "inicio": 27.12,
+      "fin": 27.44
+    },
+    {
+      "texto": "un",
+      "inicio": 27.52,
+      "fin": 27.68
+    },
+    {
+      "texto": "kilo",
+      "inicio": 27.74,
+      "fin": 28.0
+    },
+    {
+      "texto": "de",
+      "inicio": 28.027,
+      "fin": 28.08
+    },
+    {
+      "texto": "papa,",
+      "inicio": 28.16,
+      "fin": 29.04
+    },
+    {
+      "texto": "es",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.173,
+      "fin": 29.28
+    },
+    {
+      "texto": "mismo",
+      "inicio": 29.333,
+      "fin": 29.6
+    },
+    {
+      "texto": "que",
+      "inicio": 29.64,
+      "fin": 29.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.82,
+      "fin": 30.0
+    },
+    {
+      "texto": "libras.",
+      "inicio": 30.06,
+      "fin": 30.72
+    },
+    {
+      "texto": "¡El",
+      "inicio": 31.08,
+      "fin": 31.52
+    },
+    {
+      "texto": "kilogramo",
+      "inicio": 31.58,
+      "fin": 32.24
+    },
+    {
+      "texto": "llega",
+      "inicio": 32.352,
+      "fin": 32.92
+    },
+    {
+      "texto": "hasta",
+      "inicio": 32.94,
+      "fin": 33.04
+    },
+    {
+      "texto": "tu",
+      "inicio": 33.093,
+      "fin": 33.2
+    },
+    {
+      "texto": "mercado!",
+      "inicio": 33.26,
+      "fin": 33.76
+    }
+  ]
+}

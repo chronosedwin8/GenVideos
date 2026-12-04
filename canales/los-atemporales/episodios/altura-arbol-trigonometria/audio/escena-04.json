@@ -1,0 +1,495 @@
+{
+  "num": "04",
+  "titulo": "El ángulo de elevación",
+  "texto": "El ángulo que forma tu mirada con la horizontal se llama ángulo de elevación. Si te acercas mucho al árbol, tienes que levantar más la cabeza, y el ángulo crece. Si te alejas, el ángulo se hace más pequeño. Para un mismo árbol, el ángulo y la distancia están conectados. Y esa conexión es justamente lo que estudia la trigonometría: la relación entre los ángulos y los lados de los triángulos. Si conoces un ángulo y un lado, puedes calcular los demás. ¿Tú qué crees? ¿Qué lado conviene conocer para hallar la altura? Piénsalo antes de seguir.",
+  "texto_tts": "El ángulo que forma tu mirada con la horizontal se llama ángulo de elevación. Si te acercas mucho al árbol, tienes que levantar más la cabeza, y el ángulo crece. Si te alejas, el ángulo se hace más pequeño. Para un mismo árbol, el ángulo y la distancia están conectados. Y esa conexión es justamente lo que estudia la trigonometría: la relación entre los ángulos y los lados de los triángulos. Si conoces un ángulo y un lado, puedes calcular los demás. ¿Tú qué crees? ¿Qué lado conviene conocer para hallar la altura? Piénsalo antes de seguir.",
+  "modelo": "eleven_v3",
+  "duracion": 39.04,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 0.2,
+      "fin": 0.56
+    },
+    {
+      "texto": "que",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "forma",
+      "inicio": 0.787,
+      "fin": 1.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.2,
+      "fin": 1.36
+    },
+    {
+      "texto": "mirada",
+      "inicio": 1.4,
+      "fin": 1.84
+    },
+    {
+      "texto": "con",
+      "inicio": 1.86,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "horizontal",
+      "inicio": 2.065,
+      "fin": 2.72
+    },
+    {
+      "texto": "se",
+      "inicio": 2.8,
+      "fin": 2.96
+    },
+    {
+      "texto": "llama",
+      "inicio": 3.013,
+      "fin": 3.28
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 3.4,
+      "fin": 3.84
+    },
+    {
+      "texto": "de",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "elevación.",
+      "inicio": 3.968,
+      "fin": 4.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 5.093,
+      "fin": 6.0
+    },
+    {
+      "texto": "te",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "acercas",
+      "inicio": 6.16,
+      "fin": 6.64
+    },
+    {
+      "texto": "mucho",
+      "inicio": 6.693,
+      "fin": 6.96
+    },
+    {
+      "texto": "al",
+      "inicio": 7.013,
+      "fin": 7.12
+    },
+    {
+      "texto": "árbol,",
+      "inicio": 7.16,
+      "fin": 7.52
+    },
+    {
+      "texto": "tienes",
+      "inicio": 7.554,
+      "fin": 7.76
+    },
+    {
+      "texto": "que",
+      "inicio": 7.78,
+      "fin": 7.84
+    },
+    {
+      "texto": "levantar",
+      "inicio": 7.9,
+      "fin": 8.48
+    },
+    {
+      "texto": "más",
+      "inicio": 8.54,
+      "fin": 8.72
+    },
+    {
+      "texto": "la",
+      "inicio": 8.773,
+      "fin": 8.88
+    },
+    {
+      "texto": "cabeza,",
+      "inicio": 8.949,
+      "fin": 9.52
+    },
+    {
+      "texto": "y",
+      "inicio": 9.72,
+      "fin": 9.92
+    },
+    {
+      "texto": "el",
+      "inicio": 9.947,
+      "fin": 10.0
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 10.04,
+      "fin": 10.4
+    },
+    {
+      "texto": "crece.",
+      "inicio": 10.46,
+      "fin": 11.12
+    },
+    {
+      "texto": "Si",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "texto": "te",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "alejas,",
+      "inicio": 11.82,
+      "fin": 12.48
+    },
+    {
+      "texto": "el",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 12.68,
+      "fin": 12.96
+    },
+    {
+      "texto": "se",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "hace",
+      "inicio": 13.152,
+      "fin": 13.28
+    },
+    {
+      "texto": "más",
+      "inicio": 13.34,
+      "fin": 13.52
+    },
+    {
+      "texto": "pequeño.",
+      "inicio": 13.587,
+      "fin": 14.24
+    },
+    {
+      "texto": "Para",
+      "inicio": 14.4,
+      "fin": 15.04
+    },
+    {
+      "texto": "un",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "mismo",
+      "inicio": 15.187,
+      "fin": 15.52
+    },
+    {
+      "texto": "árbol,",
+      "inicio": 15.56,
+      "fin": 16.08
+    },
+    {
+      "texto": "el",
+      "inicio": 16.133,
+      "fin": 16.24
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 16.32,
+      "fin": 16.72
+    },
+    {
+      "texto": "y",
+      "inicio": 16.76,
+      "fin": 16.8
+    },
+    {
+      "texto": "la",
+      "inicio": 16.827,
+      "fin": 16.88
+    },
+    {
+      "texto": "distancia",
+      "inicio": 16.952,
+      "fin": 17.6
+    },
+    {
+      "texto": "están",
+      "inicio": 17.667,
+      "fin": 18.0
+    },
+    {
+      "texto": "conectados.",
+      "inicio": 18.069,
+      "fin": 18.96
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "esa",
+      "inicio": 19.66,
+      "fin": 19.84
+    },
+    {
+      "texto": "conexión",
+      "inicio": 19.929,
+      "fin": 20.64
+    },
+    {
+      "texto": "es",
+      "inicio": 20.693,
+      "fin": 20.8
+    },
+    {
+      "texto": "justamente",
+      "inicio": 20.864,
+      "fin": 21.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "que",
+      "inicio": 21.7,
+      "fin": 21.76
+    },
+    {
+      "texto": "estudia",
+      "inicio": 21.813,
+      "fin": 22.16
+    },
+    {
+      "texto": "la",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "trigonometría:",
+      "inicio": 22.288,
+      "fin": 23.84
+    },
+    {
+      "texto": "la",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "relación",
+      "inicio": 23.991,
+      "fin": 24.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 24.627,
+      "fin": 24.96
+    },
+    {
+      "texto": "los",
+      "inicio": 25.02,
+      "fin": 25.2
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 25.28,
+      "fin": 25.84
+    },
+    {
+      "texto": "y",
+      "inicio": 25.92,
+      "fin": 26.0
+    },
+    {
+      "texto": "los",
+      "inicio": 26.04,
+      "fin": 26.16
+    },
+    {
+      "texto": "lados",
+      "inicio": 26.24,
+      "fin": 26.56
+    },
+    {
+      "texto": "de",
+      "inicio": 26.587,
+      "fin": 26.64
+    },
+    {
+      "texto": "los",
+      "inicio": 26.68,
+      "fin": 26.8
+    },
+    {
+      "texto": "triángulos.",
+      "inicio": 26.86,
+      "fin": 27.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 27.92,
+      "fin": 28.4
+    },
+    {
+      "texto": "conoces",
+      "inicio": 28.48,
+      "fin": 29.04
+    },
+    {
+      "texto": "un",
+      "inicio": 29.147,
+      "fin": 29.36
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 29.4,
+      "fin": 29.76
+    },
+    {
+      "texto": "y",
+      "inicio": 29.84,
+      "fin": 29.92
+    },
+    {
+      "texto": "un",
+      "inicio": 29.947,
+      "fin": 30.0
+    },
+    {
+      "texto": "lado,",
+      "inicio": 30.08,
+      "fin": 30.88
+    },
+    {
+      "texto": "puedes",
+      "inicio": 30.926,
+      "fin": 31.2
+    },
+    {
+      "texto": "calcular",
+      "inicio": 31.262,
+      "fin": 31.76
+    },
+    {
+      "texto": "los",
+      "inicio": 31.8,
+      "fin": 31.92
+    },
+    {
+      "texto": "demás.",
+      "inicio": 31.96,
+      "fin": 32.48
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 32.88,
+      "fin": 33.44
+    },
+    {
+      "texto": "qué",
+      "inicio": 33.46,
+      "fin": 33.52
+    },
+    {
+      "texto": "crees?",
+      "inicio": 33.58,
+      "fin": 34.16
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 34.36,
+      "fin": 34.64
+    },
+    {
+      "texto": "lado",
+      "inicio": 34.704,
+      "fin": 34.96
+    },
+    {
+      "texto": "conviene",
+      "inicio": 35.024,
+      "fin": 35.44
+    },
+    {
+      "texto": "conocer",
+      "inicio": 35.51,
+      "fin": 36.0
+    },
+    {
+      "texto": "para",
+      "inicio": 36.048,
+      "fin": 36.24
+    },
+    {
+      "texto": "hallar",
+      "inicio": 36.272,
+      "fin": 36.48
+    },
+    {
+      "texto": "la",
+      "inicio": 36.507,
+      "fin": 36.56
+    },
+    {
+      "texto": "altura?",
+      "inicio": 36.629,
+      "fin": 37.2
+    },
+    {
+      "texto": "Piénsalo",
+      "inicio": 37.387,
+      "fin": 38.16
+    },
+    {
+      "texto": "antes",
+      "inicio": 38.2,
+      "fin": 38.4
+    },
+    {
+      "texto": "de",
+      "inicio": 38.453,
+      "fin": 38.56
+    },
+    {
+      "texto": "seguir.",
+      "inicio": 38.617,
+      "fin": 39.04
+    }
+  ]
+}

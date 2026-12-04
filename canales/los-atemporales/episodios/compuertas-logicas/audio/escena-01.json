@@ -1,0 +1,305 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Abres la puerta del microondas, presionas iniciar… y no pasa nada. Cierras la puerta, presionas otra vez, y empieza a calentar. El microondas acaba de tomar una decisión: solo funciono si la puerta está cerrada y si presionaste el botón. No tiene cerebro. Tiene compuertas lógicas. Y con esas mismas compuertas, multiplicadas por miles de millones, funciona tu celular.",
+  "texto_tts": "Abres la puerta del microondas, presionas iniciar… y no pasa nada. Cierras la puerta, presionas otra vez, y empieza a calentar. El microondas acaba de tomar una decisión: solo funciono si la puerta está cerrada y si presionaste el botón. No tiene cerebro. Tiene compuertas lógicas. Y con esas mismas compuertas, multiplicadas por miles de millones, funciona tu celular.",
+  "modelo": "eleven_v3",
+  "duracion": 28.24,
+  "palabras": [
+    {
+      "texto": "Abres",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "la",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "puerta",
+      "inicio": 0.373,
+      "fin": 0.64
+    },
+    {
+      "texto": "del",
+      "inicio": 0.68,
+      "fin": 0.8
+    },
+    {
+      "texto": "microondas,",
+      "inicio": 0.853,
+      "fin": 1.84
+    },
+    {
+      "texto": "presionas",
+      "inicio": 1.888,
+      "fin": 2.32
+    },
+    {
+      "texto": "iniciar…",
+      "inicio": 2.39,
+      "fin": 3.04
+    },
+    {
+      "texto": "y",
+      "inicio": 3.4,
+      "fin": 3.76
+    },
+    {
+      "texto": "no",
+      "inicio": 3.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.064,
+      "fin": 4.32
+    },
+    {
+      "texto": "nada.",
+      "inicio": 4.4,
+      "fin": 5.28
+    },
+    {
+      "texto": "Cierras",
+      "inicio": 5.467,
+      "fin": 6.0
+    },
+    {
+      "texto": "la",
+      "inicio": 6.053,
+      "fin": 6.16
+    },
+    {
+      "texto": "puerta,",
+      "inicio": 6.213,
+      "fin": 6.96
+    },
+    {
+      "texto": "presionas",
+      "inicio": 6.992,
+      "fin": 7.44
+    },
+    {
+      "texto": "otra",
+      "inicio": 7.488,
+      "fin": 7.68
+    },
+    {
+      "texto": "vez,",
+      "inicio": 7.78,
+      "fin": 8.24
+    },
+    {
+      "texto": "y",
+      "inicio": 8.44,
+      "fin": 8.64
+    },
+    {
+      "texto": "empieza",
+      "inicio": 8.7,
+      "fin": 9.04
+    },
+    {
+      "texto": "a",
+      "inicio": 9.08,
+      "fin": 9.12
+    },
+    {
+      "texto": "calentar.",
+      "inicio": 9.16,
+      "fin": 9.76
+    },
+    {
+      "texto": "El",
+      "inicio": 10.133,
+      "fin": 10.88
+    },
+    {
+      "texto": "microondas",
+      "inicio": 10.933,
+      "fin": 11.44
+    },
+    {
+      "texto": "acaba",
+      "inicio": 11.467,
+      "fin": 11.68
+    },
+    {
+      "texto": "de",
+      "inicio": 11.707,
+      "fin": 11.76
+    },
+    {
+      "texto": "tomar",
+      "inicio": 11.813,
+      "fin": 12.08
+    },
+    {
+      "texto": "una",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "decisión:",
+      "inicio": 12.307,
+      "fin": 13.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 13.728,
+      "fin": 13.92
+    },
+    {
+      "texto": "funciono",
+      "inicio": 13.98,
+      "fin": 14.64
+    },
+    {
+      "texto": "si",
+      "inicio": 14.747,
+      "fin": 14.96
+    },
+    {
+      "texto": "la",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "puerta",
+      "inicio": 15.173,
+      "fin": 15.44
+    },
+    {
+      "texto": "está",
+      "inicio": 15.488,
+      "fin": 15.68
+    },
+    {
+      "texto": "cerrada",
+      "inicio": 15.728,
+      "fin": 16.24
+    },
+    {
+      "texto": "y",
+      "inicio": 16.4,
+      "fin": 16.56
+    },
+    {
+      "texto": "si",
+      "inicio": 16.613,
+      "fin": 16.72
+    },
+    {
+      "texto": "presionaste",
+      "inicio": 16.784,
+      "fin": 17.36
+    },
+    {
+      "texto": "el",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "botón.",
+      "inicio": 17.5,
+      "fin": 18.0
+    },
+    {
+      "texto": "No",
+      "inicio": 18.293,
+      "fin": 18.88
+    },
+    {
+      "texto": "tiene",
+      "inicio": 18.92,
+      "fin": 19.12
+    },
+    {
+      "texto": "cerebro.",
+      "inicio": 19.184,
+      "fin": 19.76
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 19.973,
+      "fin": 20.48
+    },
+    {
+      "texto": "compuertas",
+      "inicio": 20.544,
+      "fin": 21.2
+    },
+    {
+      "texto": "lógicas.",
+      "inicio": 21.24,
+      "fin": 22.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.32,
+      "fin": 22.64
+    },
+    {
+      "texto": "con",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "esas",
+      "inicio": 22.864,
+      "fin": 23.12
+    },
+    {
+      "texto": "mismas",
+      "inicio": 23.168,
+      "fin": 23.44
+    },
+    {
+      "texto": "compuertas,",
+      "inicio": 23.504,
+      "fin": 24.4
+    },
+    {
+      "texto": "multiplicadas",
+      "inicio": 24.448,
+      "fin": 25.2
+    },
+    {
+      "texto": "por",
+      "inicio": 25.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "miles",
+      "inicio": 25.427,
+      "fin": 25.76
+    },
+    {
+      "texto": "de",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "millones,",
+      "inicio": 25.911,
+      "fin": 26.96
+    },
+    {
+      "texto": "funciona",
+      "inicio": 27.013,
+      "fin": 27.44
+    },
+    {
+      "texto": "tu",
+      "inicio": 27.493,
+      "fin": 27.6
+    },
+    {
+      "texto": "celular.",
+      "inicio": 27.68,
+      "fin": 28.24
+    }
+  ]
+}

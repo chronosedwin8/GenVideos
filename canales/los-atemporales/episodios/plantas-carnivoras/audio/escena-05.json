@@ -1,0 +1,520 @@
+{
+  "num": "05",
+  "titulo": "Trampa 2: la jarra resbalosa",
+  "texto": "La segunda trampa es la de la planta jarra. Algunas hojas se transforman en una especie de jarrito, con tapa y todo. El borde de la jarra es brillante, tiene un olor dulce, y además es resbaloso como un tobogán mojado. Una hormiga se acerca a probar el dulce… se resbala… y cae al fondo. Allá abajo hay un líquido que la va digiriendo poco a poco. Las paredes de adentro son tan lisas que el insecto no puede trepar para salir. Esta trampa no se mueve nada. No necesita cerrarse ni contar. Solo espera, con paciencia, a que alguien se resbale.",
+  "texto_tts": "La segunda trampa es la de la planta jarra. Algunas hojas se transforman en una especie de jarrito, con tapa y todo. El borde de la jarra es brillante, tiene un olor dulce, y además es resbaloso como un tobogán mojado. Una hormiga se acerca a probar el dulce… se resbala… y cae al fondo. Allá abajo hay un líquido que la va digiriendo poco a poco. Las paredes de adentro son tan lisas que el insecto no puede trepar para salir. Esta trampa no se mueve nada. No necesita cerrarse ni contar. Solo espera, con paciencia, a que alguien se resbale.",
+  "modelo": "eleven_v3",
+  "duracion": 45.52,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "segunda",
+      "inicio": 0.21,
+      "fin": 0.56
+    },
+    {
+      "texto": "trampa",
+      "inicio": 0.64,
+      "fin": 1.12
+    },
+    {
+      "texto": "es",
+      "inicio": 1.227,
+      "fin": 1.44
+    },
+    {
+      "texto": "la",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "de",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "planta",
+      "inicio": 1.829,
+      "fin": 2.24
+    },
+    {
+      "texto": "jarra.",
+      "inicio": 2.32,
+      "fin": 2.72
+    },
+    {
+      "texto": "Algunas",
+      "inicio": 3.2,
+      "fin": 4.48
+    },
+    {
+      "texto": "hojas",
+      "inicio": 4.56,
+      "fin": 4.88
+    },
+    {
+      "texto": "se",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "transforman",
+      "inicio": 5.088,
+      "fin": 5.68
+    },
+    {
+      "texto": "en",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "una",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "especie",
+      "inicio": 5.973,
+      "fin": 6.32
+    },
+    {
+      "texto": "de",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "jarrito,",
+      "inicio": 6.54,
+      "fin": 7.28
+    },
+    {
+      "texto": "con",
+      "inicio": 7.34,
+      "fin": 7.52
+    },
+    {
+      "texto": "tapa",
+      "inicio": 7.6,
+      "fin": 7.92
+    },
+    {
+      "texto": "y",
+      "inicio": 7.96,
+      "fin": 8.0
+    },
+    {
+      "texto": "todo.",
+      "inicio": 8.08,
+      "fin": 8.48
+    },
+    {
+      "texto": "El",
+      "inicio": 8.853,
+      "fin": 9.6
+    },
+    {
+      "texto": "borde",
+      "inicio": 9.66,
+      "fin": 10.0
+    },
+    {
+      "texto": "de",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "la",
+      "inicio": 10.133,
+      "fin": 10.24
+    },
+    {
+      "texto": "jarra",
+      "inicio": 10.3,
+      "fin": 10.56
+    },
+    {
+      "texto": "es",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "brillante,",
+      "inicio": 10.68,
+      "fin": 11.52
+    },
+    {
+      "texto": "tiene",
+      "inicio": 11.56,
+      "fin": 11.76
+    },
+    {
+      "texto": "un",
+      "inicio": 11.813,
+      "fin": 11.92
+    },
+    {
+      "texto": "olor",
+      "inicio": 11.947,
+      "fin": 12.16
+    },
+    {
+      "texto": "dulce,",
+      "inicio": 12.24,
+      "fin": 12.96
+    },
+    {
+      "texto": "y",
+      "inicio": 13.24,
+      "fin": 13.52
+    },
+    {
+      "texto": "además",
+      "inicio": 13.6,
+      "fin": 14.08
+    },
+    {
+      "texto": "es",
+      "inicio": 14.187,
+      "fin": 14.4
+    },
+    {
+      "texto": "resbaloso",
+      "inicio": 14.46,
+      "fin": 15.12
+    },
+    {
+      "texto": "como",
+      "inicio": 15.168,
+      "fin": 15.36
+    },
+    {
+      "texto": "un",
+      "inicio": 15.387,
+      "fin": 15.44
+    },
+    {
+      "texto": "tobogán",
+      "inicio": 15.52,
+      "fin": 16.08
+    },
+    {
+      "texto": "mojado.",
+      "inicio": 16.133,
+      "fin": 17.36
+    },
+    {
+      "texto": "Una",
+      "inicio": 17.54,
+      "fin": 18.08
+    },
+    {
+      "texto": "hormiga",
+      "inicio": 18.128,
+      "fin": 18.48
+    },
+    {
+      "texto": "se",
+      "inicio": 18.533,
+      "fin": 18.64
+    },
+    {
+      "texto": "acerca",
+      "inicio": 18.693,
+      "fin": 19.04
+    },
+    {
+      "texto": "a",
+      "inicio": 19.08,
+      "fin": 19.12
+    },
+    {
+      "texto": "probar",
+      "inicio": 19.16,
+      "fin": 19.44
+    },
+    {
+      "texto": "el",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "dulce…",
+      "inicio": 19.6,
+      "fin": 20.24
+    },
+    {
+      "texto": "se",
+      "inicio": 20.453,
+      "fin": 20.88
+    },
+    {
+      "texto": "resbala…",
+      "inicio": 20.96,
+      "fin": 22.32
+    },
+    {
+      "texto": "y",
+      "inicio": 22.36,
+      "fin": 22.4
+    },
+    {
+      "texto": "cae",
+      "inicio": 22.453,
+      "fin": 22.64
+    },
+    {
+      "texto": "al",
+      "inicio": 22.693,
+      "fin": 22.8
+    },
+    {
+      "texto": "fondo.",
+      "inicio": 22.88,
+      "fin": 23.36
+    },
+    {
+      "texto": "Allá",
+      "inicio": 23.72,
+      "fin": 24.88
+    },
+    {
+      "texto": "abajo",
+      "inicio": 24.933,
+      "fin": 25.44
+    },
+    {
+      "texto": "hay",
+      "inicio": 25.52,
+      "fin": 25.76
+    },
+    {
+      "texto": "un",
+      "inicio": 25.787,
+      "fin": 25.84
+    },
+    {
+      "texto": "líquido",
+      "inicio": 25.92,
+      "fin": 26.4
+    },
+    {
+      "texto": "que",
+      "inicio": 26.44,
+      "fin": 26.56
+    },
+    {
+      "texto": "la",
+      "inicio": 26.613,
+      "fin": 26.72
+    },
+    {
+      "texto": "va",
+      "inicio": 26.747,
+      "fin": 26.8
+    },
+    {
+      "texto": "digiriendo",
+      "inicio": 26.88,
+      "fin": 27.6
+    },
+    {
+      "texto": "poco",
+      "inicio": 27.664,
+      "fin": 27.92
+    },
+    {
+      "texto": "a",
+      "inicio": 28.0,
+      "fin": 28.08
+    },
+    {
+      "texto": "poco.",
+      "inicio": 28.16,
+      "fin": 28.56
+    },
+    {
+      "texto": "Las",
+      "inicio": 28.84,
+      "fin": 29.68
+    },
+    {
+      "texto": "paredes",
+      "inicio": 29.733,
+      "fin": 30.16
+    },
+    {
+      "texto": "de",
+      "inicio": 30.187,
+      "fin": 30.24
+    },
+    {
+      "texto": "adentro",
+      "inicio": 30.293,
+      "fin": 30.72
+    },
+    {
+      "texto": "son",
+      "inicio": 30.78,
+      "fin": 30.96
+    },
+    {
+      "texto": "tan",
+      "inicio": 31.06,
+      "fin": 31.36
+    },
+    {
+      "texto": "lisas",
+      "inicio": 31.44,
+      "fin": 31.92
+    },
+    {
+      "texto": "que",
+      "inicio": 31.98,
+      "fin": 32.16
+    },
+    {
+      "texto": "el",
+      "inicio": 32.187,
+      "fin": 32.24
+    },
+    {
+      "texto": "insecto",
+      "inicio": 32.32,
+      "fin": 32.88
+    },
+    {
+      "texto": "no",
+      "inicio": 32.933,
+      "fin": 33.04
+    },
+    {
+      "texto": "puede",
+      "inicio": 33.093,
+      "fin": 33.36
+    },
+    {
+      "texto": "trepar",
+      "inicio": 33.44,
+      "fin": 33.84
+    },
+    {
+      "texto": "para",
+      "inicio": 33.888,
+      "fin": 34.08
+    },
+    {
+      "texto": "salir.",
+      "inicio": 34.16,
+      "fin": 34.64
+    },
+    {
+      "texto": "Esta",
+      "inicio": 34.88,
+      "fin": 35.84
+    },
+    {
+      "texto": "trampa",
+      "inicio": 35.893,
+      "fin": 36.32
+    },
+    {
+      "texto": "no",
+      "inicio": 36.347,
+      "fin": 36.4
+    },
+    {
+      "texto": "se",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "mueve",
+      "inicio": 36.62,
+      "fin": 36.96
+    },
+    {
+      "texto": "nada.",
+      "inicio": 37.072,
+      "fin": 37.6
+    },
+    {
+      "texto": "No",
+      "inicio": 37.893,
+      "fin": 38.48
+    },
+    {
+      "texto": "necesita",
+      "inicio": 38.551,
+      "fin": 39.12
+    },
+    {
+      "texto": "cerrarse",
+      "inicio": 39.184,
+      "fin": 39.76
+    },
+    {
+      "texto": "ni",
+      "inicio": 39.813,
+      "fin": 39.92
+    },
+    {
+      "texto": "contar.",
+      "inicio": 40.0,
+      "fin": 40.64
+    },
+    {
+      "texto": "Solo",
+      "inicio": 40.848,
+      "fin": 41.68
+    },
+    {
+      "texto": "espera,",
+      "inicio": 41.749,
+      "fin": 42.4
+    },
+    {
+      "texto": "con",
+      "inicio": 42.44,
+      "fin": 42.56
+    },
+    {
+      "texto": "paciencia,",
+      "inicio": 42.656,
+      "fin": 43.6
+    },
+    {
+      "texto": "a",
+      "inicio": 43.88,
+      "fin": 44.16
+    },
+    {
+      "texto": "que",
+      "inicio": 44.2,
+      "fin": 44.32
+    },
+    {
+      "texto": "alguien",
+      "inicio": 44.36,
+      "fin": 44.64
+    },
+    {
+      "texto": "se",
+      "inicio": 44.72,
+      "fin": 44.88
+    },
+    {
+      "texto": "resbale.",
+      "inicio": 44.94,
+      "fin": 45.52
+    }
+  ]
+}

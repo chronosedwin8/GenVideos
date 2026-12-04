@@ -1,0 +1,500 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Cuántos pentágonos tiene el balón clásico de fútbol? A: veinte. B: doce. C: treinta y dos. Mateo duda: ¡veinte! No… ¡doce! Ahora sí, Mateo. Cinco segundos. ¡La respuesta es la B, doce! Los hexágonos son veinte, y las caras en total, treinta y dos. Reto extra para tu libreta: busca una pirámide de base cuadrada, o dibújala, y cuenta sus caras, aristas y vértices. Luego usa la fórmula de Euler. ¿Te da dos? Y si encuentras un balón clásico en tu casa o en tu colegio, cuenta sus pentágonos con tiza, como un verdadero matemático.",
+  "texto_tts": "¡Llegó el reto! ¿Cuántos pentágonos tiene el balón clásico de fútbol? A: veinte. B: doce. C: treinta y dos. Mateo duda: ¡veinte! No… ¡doce! Ahora sí, Mateo. Cinco segundos. ¡La respuesta es la B, doce! Los hexágonos son veinte, y las caras en total, treinta y dos. Reto extra para tu libreta: busca una pirámide de base cuadrada, o dibújala, y cuenta sus caras, aristas y vértices. Luego usa la fórmula de Euler. ¿Te da dos? Y si encuentras un balón clásico en tu casa o en tu colegio, cuenta sus pentágonos con tiza, como un verdadero matemático.",
+  "modelo": "eleven_v3",
+  "duracion": 54.8,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "el",
+      "inicio": 0.56,
+      "fin": 0.72
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.827,
+      "fin": 1.52
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 1.88,
+      "fin": 2.64
+    },
+    {
+      "texto": "pentágonos",
+      "inicio": 2.72,
+      "fin": 3.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 3.48,
+      "fin": 3.68
+    },
+    {
+      "texto": "el",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "balón",
+      "inicio": 3.82,
+      "fin": 4.16
+    },
+    {
+      "texto": "clásico",
+      "inicio": 4.267,
+      "fin": 4.88
+    },
+    {
+      "texto": "de",
+      "inicio": 4.933,
+      "fin": 5.04
+    },
+    {
+      "texto": "fútbol?",
+      "inicio": 5.12,
+      "fin": 6.32
+    },
+    {
+      "texto": "A:",
+      "inicio": 6.44,
+      "fin": 7.28
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 7.307,
+      "fin": 8.48
+    },
+    {
+      "texto": "B:",
+      "inicio": 8.6,
+      "fin": 9.6
+    },
+    {
+      "texto": "doce.",
+      "inicio": 9.68,
+      "fin": 10.88
+    },
+    {
+      "texto": "C:",
+      "inicio": 11.04,
+      "fin": 11.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 11.64,
+      "fin": 12.0
+    },
+    {
+      "texto": "y",
+      "inicio": 12.08,
+      "fin": 12.16
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.26,
+      "fin": 12.8
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 13.024,
+      "fin": 14.0
+    },
+    {
+      "texto": "duda:",
+      "inicio": 14.08,
+      "fin": 14.56
+    },
+    {
+      "texto": "¡veinte!",
+      "inicio": 14.84,
+      "fin": 15.92
+    },
+    {
+      "texto": "No…",
+      "inicio": 16.293,
+      "fin": 17.84
+    },
+    {
+      "texto": "¡doce!",
+      "inicio": 18.12,
+      "fin": 19.44
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 19.627,
+      "fin": 20.16
+    },
+    {
+      "texto": "sí,",
+      "inicio": 20.213,
+      "fin": 20.4
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 20.464,
+      "fin": 20.96
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 21.1,
+      "fin": 21.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 21.769,
+      "fin": 22.64
+    },
+    {
+      "texto": "¡La",
+      "inicio": 23.6,
+      "fin": 24.64
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 24.688,
+      "fin": 25.12
+    },
+    {
+      "texto": "es",
+      "inicio": 25.2,
+      "fin": 25.36
+    },
+    {
+      "texto": "la",
+      "inicio": 25.44,
+      "fin": 25.6
+    },
+    {
+      "texto": "B,",
+      "inicio": 25.84,
+      "fin": 26.16
+    },
+    {
+      "texto": "doce!",
+      "inicio": 26.4,
+      "fin": 27.28
+    },
+    {
+      "texto": "Los",
+      "inicio": 27.48,
+      "fin": 28.08
+    },
+    {
+      "texto": "hexágonos",
+      "inicio": 28.16,
+      "fin": 28.72
+    },
+    {
+      "texto": "son",
+      "inicio": 28.8,
+      "fin": 29.04
+    },
+    {
+      "texto": "veinte,",
+      "inicio": 29.12,
+      "fin": 29.84
+    },
+    {
+      "texto": "y",
+      "inicio": 29.88,
+      "fin": 29.92
+    },
+    {
+      "texto": "las",
+      "inicio": 29.96,
+      "fin": 30.08
+    },
+    {
+      "texto": "caras",
+      "inicio": 30.14,
+      "fin": 30.48
+    },
+    {
+      "texto": "en",
+      "inicio": 30.507,
+      "fin": 30.56
+    },
+    {
+      "texto": "total,",
+      "inicio": 30.64,
+      "fin": 31.28
+    },
+    {
+      "texto": "treinta",
+      "inicio": 31.32,
+      "fin": 31.6
+    },
+    {
+      "texto": "y",
+      "inicio": 31.68,
+      "fin": 31.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 31.84,
+      "fin": 32.4
+    },
+    {
+      "texto": "Reto",
+      "inicio": 32.64,
+      "fin": 33.56
+    },
+    {
+      "texto": "extra",
+      "inicio": 33.593,
+      "fin": 33.76
+    },
+    {
+      "texto": "para",
+      "inicio": 33.808,
+      "fin": 34.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 34.053,
+      "fin": 34.16
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 34.2,
+      "fin": 34.8
+    },
+    {
+      "texto": "busca",
+      "inicio": 34.947,
+      "fin": 35.68
+    },
+    {
+      "texto": "una",
+      "inicio": 35.72,
+      "fin": 35.84
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 35.9,
+      "fin": 36.4
+    },
+    {
+      "texto": "de",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "base",
+      "inicio": 36.624,
+      "fin": 36.88
+    },
+    {
+      "texto": "cuadrada,",
+      "inicio": 36.933,
+      "fin": 37.8
+    },
+    {
+      "texto": "o",
+      "inicio": 37.9,
+      "fin": 38.0
+    },
+    {
+      "texto": "dibújala,",
+      "inicio": 38.06,
+      "fin": 39.04
+    },
+    {
+      "texto": "y",
+      "inicio": 39.08,
+      "fin": 39.12
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 39.177,
+      "fin": 39.52
+    },
+    {
+      "texto": "sus",
+      "inicio": 39.58,
+      "fin": 39.76
+    },
+    {
+      "texto": "caras,",
+      "inicio": 39.84,
+      "fin": 40.4
+    },
+    {
+      "texto": "aristas",
+      "inicio": 40.48,
+      "fin": 41.04
+    },
+    {
+      "texto": "y",
+      "inicio": 41.16,
+      "fin": 41.28
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 41.333,
+      "fin": 42.24
+    },
+    {
+      "texto": "Luego",
+      "inicio": 42.44,
+      "fin": 43.04
+    },
+    {
+      "texto": "usa",
+      "inicio": 43.14,
+      "fin": 43.44
+    },
+    {
+      "texto": "la",
+      "inicio": 43.493,
+      "fin": 43.6
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 43.64,
+      "fin": 44.08
+    },
+    {
+      "texto": "de",
+      "inicio": 44.133,
+      "fin": 44.24
+    },
+    {
+      "texto": "Euler.",
+      "inicio": 44.347,
+      "fin": 45.12
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 45.28,
+      "fin": 45.52
+    },
+    {
+      "texto": "da",
+      "inicio": 45.573,
+      "fin": 45.68
+    },
+    {
+      "texto": "dos?",
+      "inicio": 45.8,
+      "fin": 46.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 46.68,
+      "fin": 47.12
+    },
+    {
+      "texto": "si",
+      "inicio": 47.147,
+      "fin": 47.2
+    },
+    {
+      "texto": "encuentras",
+      "inicio": 47.26,
+      "fin": 47.76
+    },
+    {
+      "texto": "un",
+      "inicio": 47.813,
+      "fin": 47.92
+    },
+    {
+      "texto": "balón",
+      "inicio": 47.96,
+      "fin": 48.24
+    },
+    {
+      "texto": "clásico",
+      "inicio": 48.32,
+      "fin": 48.8
+    },
+    {
+      "texto": "en",
+      "inicio": 48.827,
+      "fin": 48.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 48.933,
+      "fin": 49.04
+    },
+    {
+      "texto": "casa",
+      "inicio": 49.12,
+      "fin": 49.44
+    },
+    {
+      "texto": "o",
+      "inicio": 49.48,
+      "fin": 49.52
+    },
+    {
+      "texto": "en",
+      "inicio": 49.573,
+      "fin": 49.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 49.707,
+      "fin": 49.76
+    },
+    {
+      "texto": "colegio,",
+      "inicio": 49.827,
+      "fin": 50.72
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 50.777,
+      "fin": 51.12
+    },
+    {
+      "texto": "sus",
+      "inicio": 51.16,
+      "fin": 51.28
+    },
+    {
+      "texto": "pentágonos",
+      "inicio": 51.344,
+      "fin": 51.92
+    },
+    {
+      "texto": "con",
+      "inicio": 51.98,
+      "fin": 52.16
+    },
+    {
+      "texto": "tiza,",
+      "inicio": 52.24,
+      "fin": 52.88
+    },
+    {
+      "texto": "como",
+      "inicio": 52.928,
+      "fin": 53.12
+    },
+    {
+      "texto": "un",
+      "inicio": 53.173,
+      "fin": 53.28
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 53.344,
+      "fin": 53.92
+    },
+    {
+      "texto": "matemático.",
+      "inicio": 53.96,
+      "fin": 54.8
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "num": "07",
+  "titulo": "Pregunta de Tempo",
+  "texto": "Una pregunta de Tempo para ti. ¿Cuánto es tres cuartos por dos tercios? Pausa y piénsalo. ¿Listo? Arriba: tres por dos, seis. Abajo: cuatro por tres, doce. Seis doceavos. Y si simplificas, dividiendo arriba y abajo entre seis, te queda un medio. Mira el rectángulo: doce cuadritos, y seis en el cruce. ¡Exactamente la mitad! Así que tres cuartos de dos tercios es lo mismo que la mitad de algo entero.",
+  "texto_tts": "Una pregunta de Tempo para ti. ¿Cuánto es tres cuartos por dos tercios? Pausa y piénsalo. ¿Listo? Arriba: tres por dos, seis. Abajo: cuatro por tres, doce. Seis doceavos. Y si simplificas, dividiendo arriba y abajo entre seis, te queda un medio. Mira el rectángulo: doce cuadritos, y seis en el cruce. ¡Exactamente la mitad! Así que tres cuartos de dos tercios es lo mismo que la mitad de algo entero.",
+  "modelo": "eleven_v3",
+  "duracion": 34.24,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.222,
+      "fin": 0.72
+    },
+    {
+      "texto": "de",
+      "inicio": 0.827,
+      "fin": 1.04
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.133,
+      "fin": 1.6
+    },
+    {
+      "texto": "para",
+      "inicio": 1.696,
+      "fin": 2.08
+    },
+    {
+      "texto": "ti.",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 2.84,
+      "fin": 3.44
+    },
+    {
+      "texto": "es",
+      "inicio": 3.547,
+      "fin": 3.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.824,
+      "fin": 4.08
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 4.16,
+      "fin": 4.64
+    },
+    {
+      "texto": "por",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.86,
+      "fin": 5.04
+    },
+    {
+      "texto": "tercios?",
+      "inicio": 5.14,
+      "fin": 5.76
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 5.88,
+      "fin": 6.32
+    },
+    {
+      "texto": "y",
+      "inicio": 6.36,
+      "fin": 6.4
+    },
+    {
+      "texto": "piénsalo.",
+      "inicio": 6.453,
+      "fin": 7.12
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 7.24,
+      "fin": 7.92
+    },
+    {
+      "texto": "Arriba:",
+      "inicio": 8.213,
+      "fin": 9.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.312,
+      "fin": 9.76
+    },
+    {
+      "texto": "por",
+      "inicio": 9.82,
+      "fin": 10.0
+    },
+    {
+      "texto": "dos,",
+      "inicio": 10.08,
+      "fin": 10.8
+    },
+    {
+      "texto": "seis.",
+      "inicio": 10.88,
+      "fin": 11.36
+    },
+    {
+      "texto": "Abajo:",
+      "inicio": 11.547,
+      "fin": 12.4
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 12.446,
+      "fin": 12.72
+    },
+    {
+      "texto": "por",
+      "inicio": 12.78,
+      "fin": 12.96
+    },
+    {
+      "texto": "tres,",
+      "inicio": 13.024,
+      "fin": 13.68
+    },
+    {
+      "texto": "doce.",
+      "inicio": 13.76,
+      "fin": 14.24
+    },
+    {
+      "texto": "Seis",
+      "inicio": 14.427,
+      "fin": 14.88
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 14.933,
+      "fin": 15.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.88,
+      "fin": 16.08
+    },
+    {
+      "texto": "si",
+      "inicio": 16.133,
+      "fin": 16.24
+    },
+    {
+      "texto": "simplificas,",
+      "inicio": 16.293,
+      "fin": 17.28
+    },
+    {
+      "texto": "dividiendo",
+      "inicio": 17.32,
+      "fin": 17.84
+    },
+    {
+      "texto": "arriba",
+      "inicio": 17.893,
+      "fin": 18.24
+    },
+    {
+      "texto": "y",
+      "inicio": 18.28,
+      "fin": 18.32
+    },
+    {
+      "texto": "abajo",
+      "inicio": 18.373,
+      "fin": 18.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 18.693,
+      "fin": 18.96
+    },
+    {
+      "texto": "seis,",
+      "inicio": 19.04,
+      "fin": 19.6
+    },
+    {
+      "texto": "te",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "queda",
+      "inicio": 19.907,
+      "fin": 20.24
+    },
+    {
+      "texto": "un",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "medio.",
+      "inicio": 20.707,
+      "fin": 21.2
+    },
+    {
+      "texto": "Mira",
+      "inicio": 21.52,
+      "fin": 22.0
+    },
+    {
+      "texto": "el",
+      "inicio": 22.027,
+      "fin": 22.08
+    },
+    {
+      "texto": "rectángulo:",
+      "inicio": 22.144,
+      "fin": 23.28
+    },
+    {
+      "texto": "doce",
+      "inicio": 23.333,
+      "fin": 23.6
+    },
+    {
+      "texto": "cuadritos,",
+      "inicio": 23.653,
+      "fin": 24.4
+    },
+    {
+      "texto": "y",
+      "inicio": 24.56,
+      "fin": 24.72
+    },
+    {
+      "texto": "seis",
+      "inicio": 24.8,
+      "fin": 25.12
+    },
+    {
+      "texto": "en",
+      "inicio": 25.227,
+      "fin": 25.44
+    },
+    {
+      "texto": "el",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "cruce.",
+      "inicio": 25.6,
+      "fin": 26.16
+    },
+    {
+      "texto": "¡Exactamente",
+      "inicio": 26.36,
+      "fin": 27.6
+    },
+    {
+      "texto": "la",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "mitad!",
+      "inicio": 27.74,
+      "fin": 28.24
+    },
+    {
+      "texto": "Así",
+      "inicio": 28.48,
+      "fin": 29.08
+    },
+    {
+      "texto": "que",
+      "inicio": 29.11,
+      "fin": 29.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 29.264,
+      "fin": 29.52
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 29.6,
+      "fin": 30.16
+    },
+    {
+      "texto": "de",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.46,
+      "fin": 30.64
+    },
+    {
+      "texto": "tercios",
+      "inicio": 30.72,
+      "fin": 31.36
+    },
+    {
+      "texto": "es",
+      "inicio": 31.493,
+      "fin": 31.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.787,
+      "fin": 31.84
+    },
+    {
+      "texto": "mismo",
+      "inicio": 31.907,
+      "fin": 32.24
+    },
+    {
+      "texto": "que",
+      "inicio": 32.3,
+      "fin": 32.48
+    },
+    {
+      "texto": "la",
+      "inicio": 32.507,
+      "fin": 32.56
+    },
+    {
+      "texto": "mitad",
+      "inicio": 32.62,
+      "fin": 33.04
+    },
+    {
+      "texto": "de",
+      "inicio": 33.173,
+      "fin": 33.44
+    },
+    {
+      "texto": "algo",
+      "inicio": 33.488,
+      "fin": 33.68
+    },
+    {
+      "texto": "entero.",
+      "inicio": 33.74,
+      "fin": 34.24
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "num": "11",
+  "titulo": "Decimales que no terminan",
+  "texto": "A veces pasa algo curioso. Uno y un tercio. Un dividido entre tres da cero coma tres, tres, tres, tres… ¡y nunca se acaba! Se llama decimal periódico, porque un número se repite para siempre. Por eso, a veces es mejor dejar el número como fracción: un tercio es exacto, y cero coma tres, tres, tres… nunca termina. Tempo casi se queda contando treses para siempre.",
+  "texto_tts": "A veces pasa algo curioso. Uno y un tercio. Un dividido entre tres da cero coma tres, tres, tres, tres… ¡y nunca se acaba! Se llama decimal periódico, porque un número se repite para siempre. Por eso, a veces es mejor dejar el número como fracción: un tercio es exacto, y cero coma tres, tres, tres… nunca termina. Tempo casi se queda contando treses para siempre.",
+  "modelo": "eleven_v3",
+  "duracion": 33.44,
+  "palabras": [
+    {
+      "texto": "A",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "veces",
+      "inicio": 0.12,
+      "fin": 0.32
+    },
+    {
+      "texto": "pasa",
+      "inicio": 0.384,
+      "fin": 0.64
+    },
+    {
+      "texto": "algo",
+      "inicio": 0.672,
+      "fin": 0.8
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 0.86,
+      "fin": 1.44
+    },
+    {
+      "texto": "Uno",
+      "inicio": 1.64,
+      "fin": 2.24
+    },
+    {
+      "texto": "y",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "un",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "tercio.",
+      "inicio": 2.74,
+      "fin": 3.96
+    },
+    {
+      "texto": "Un",
+      "inicio": 4.187,
+      "fin": 4.64
+    },
+    {
+      "texto": "dividido",
+      "inicio": 4.707,
+      "fin": 5.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 5.24,
+      "fin": 5.44
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.52,
+      "fin": 5.84
+    },
+    {
+      "texto": "da",
+      "inicio": 6.027,
+      "fin": 6.4
+    },
+    {
+      "texto": "cero",
+      "inicio": 6.6,
+      "fin": 6.96
+    },
+    {
+      "texto": "coma",
+      "inicio": 7.04,
+      "fin": 7.36
+    },
+    {
+      "texto": "tres,",
+      "inicio": 7.504,
+      "fin": 8.4
+    },
+    {
+      "texto": "tres,",
+      "inicio": 8.528,
+      "fin": 9.36
+    },
+    {
+      "texto": "tres,",
+      "inicio": 9.424,
+      "fin": 9.84
+    },
+    {
+      "texto": "tres…",
+      "inicio": 9.872,
+      "fin": 10.24
+    },
+    {
+      "texto": "¡y",
+      "inicio": 10.48,
+      "fin": 10.88
+    },
+    {
+      "texto": "nunca",
+      "inicio": 10.907,
+      "fin": 11.04
+    },
+    {
+      "texto": "se",
+      "inicio": 11.093,
+      "fin": 11.2
+    },
+    {
+      "texto": "acaba!",
+      "inicio": 11.253,
+      "fin": 11.76
+    },
+    {
+      "texto": "Se",
+      "inicio": 12.08,
+      "fin": 12.72
+    },
+    {
+      "texto": "llama",
+      "inicio": 12.773,
+      "fin": 13.04
+    },
+    {
+      "texto": "decimal",
+      "inicio": 13.12,
+      "fin": 13.68
+    },
+    {
+      "texto": "periódico,",
+      "inicio": 13.76,
+      "fin": 15.12
+    },
+    {
+      "texto": "porque",
+      "inicio": 15.154,
+      "fin": 15.36
+    },
+    {
+      "texto": "un",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "número",
+      "inicio": 15.577,
+      "fin": 15.92
+    },
+    {
+      "texto": "se",
+      "inicio": 16.0,
+      "fin": 16.16
+    },
+    {
+      "texto": "repite",
+      "inicio": 16.22,
+      "fin": 16.56
+    },
+    {
+      "texto": "para",
+      "inicio": 16.608,
+      "fin": 16.8
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 16.87,
+      "fin": 17.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 17.74,
+      "fin": 18.4
+    },
+    {
+      "texto": "eso,",
+      "inicio": 18.48,
+      "fin": 18.88
+    },
+    {
+      "texto": "a",
+      "inicio": 18.92,
+      "fin": 18.96
+    },
+    {
+      "texto": "veces",
+      "inicio": 19.027,
+      "fin": 19.36
+    },
+    {
+      "texto": "es",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "mejor",
+      "inicio": 19.587,
+      "fin": 19.92
+    },
+    {
+      "texto": "dejar",
+      "inicio": 19.973,
+      "fin": 20.24
+    },
+    {
+      "texto": "el",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "número",
+      "inicio": 20.377,
+      "fin": 20.72
+    },
+    {
+      "texto": "como",
+      "inicio": 20.752,
+      "fin": 20.88
+    },
+    {
+      "texto": "fracción:",
+      "inicio": 20.96,
+      "fin": 22.4
+    },
+    {
+      "texto": "un",
+      "inicio": 22.453,
+      "fin": 22.56
+    },
+    {
+      "texto": "tercio",
+      "inicio": 22.64,
+      "fin": 22.96
+    },
+    {
+      "texto": "es",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "exacto,",
+      "inicio": 23.2,
+      "fin": 23.84
+    },
+    {
+      "texto": "y",
+      "inicio": 24.16,
+      "fin": 24.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 24.56,
+      "fin": 24.8
+    },
+    {
+      "texto": "coma",
+      "inicio": 24.864,
+      "fin": 25.12
+    },
+    {
+      "texto": "tres,",
+      "inicio": 25.2,
+      "fin": 25.84
+    },
+    {
+      "texto": "tres,",
+      "inicio": 25.904,
+      "fin": 26.4
+    },
+    {
+      "texto": "tres…",
+      "inicio": 26.448,
+      "fin": 26.96
+    },
+    {
+      "texto": "nunca",
+      "inicio": 27.093,
+      "fin": 27.76
+    },
+    {
+      "texto": "termina.",
+      "inicio": 27.817,
+      "fin": 28.4
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 28.72,
+      "fin": 30.32
+    },
+    {
+      "texto": "casi",
+      "inicio": 30.4,
+      "fin": 30.72
+    },
+    {
+      "texto": "se",
+      "inicio": 30.773,
+      "fin": 30.88
+    },
+    {
+      "texto": "queda",
+      "inicio": 30.933,
+      "fin": 31.2
+    },
+    {
+      "texto": "contando",
+      "inicio": 31.248,
+      "fin": 31.76
+    },
+    {
+      "texto": "treses",
+      "inicio": 31.84,
+      "fin": 32.32
+    },
+    {
+      "texto": "para",
+      "inicio": 32.4,
+      "fin": 32.72
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 32.8,
+      "fin": 33.44
+    }
+  ]
+}

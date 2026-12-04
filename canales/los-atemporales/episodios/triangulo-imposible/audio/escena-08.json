@@ -1,0 +1,555 @@
+{
+  "num": "08",
+  "titulo": "Experimento: fotografía un objeto imposible",
+  "texto": "¡Misión imposible! Necesitas tres palitos de helado, o tres lápices, y plastilina. Une el primero con el segundo en ángulo recto, con un poquito de plastilina. Luego une el segundo con el tercero, también en ángulo recto, pero haz que el tercero apunte hacia arriba, hacia ti. Sus puntas quedan separadas, y eso es lo normal. Ahora viene el truco. Cierra un ojo, o usa la cámara del celular, y muévete despacio hasta encontrar el punto exacto donde las dos puntas sueltas parecen tocarse. ¡Ahí está! Desde ese punto mágico, tu objeto parece un triángulo imposible. Toma la foto, y luego muéstrale a alguien el objeto desde otro lado.",
+  "texto_tts": "¡Misión imposible! Necesitas tres palitos de helado, o tres lápices, y plastilina. Une el primero con el segundo en ángulo recto, con un poquito de plastilina. Luego une el segundo con el tercero, también en ángulo recto, pero haz que el tercero apunte hacia arriba, hacia ti. Sus puntas quedan separadas, y eso es lo normal. Ahora viene el truco. Cierra un ojo, o usa la cámara del celular, y muévete despacio hasta encontrar el punto exacto donde las dos puntas sueltas parecen tocarse. ¡Ahí está! Desde ese punto mágico, tu objeto parece un triángulo imposible. Toma la foto, y luego muéstrale a alguien el objeto desde otro lado.",
+  "modelo": "eleven_v3",
+  "duracion": 54.4,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "imposible!",
+      "inicio": 0.48,
+      "fin": 1.28
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 1.52,
+      "fin": 2.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 2.752,
+      "fin": 2.88
+    },
+    {
+      "texto": "palitos",
+      "inicio": 2.96,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.467,
+      "fin": 3.52
+    },
+    {
+      "texto": "helado,",
+      "inicio": 3.56,
+      "fin": 4.48
+    },
+    {
+      "texto": "o",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.688,
+      "fin": 4.88
+    },
+    {
+      "texto": "lápices,",
+      "inicio": 4.987,
+      "fin": 5.68
+    },
+    {
+      "texto": "y",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "plastilina.",
+      "inicio": 5.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "Une",
+      "inicio": 7.28,
+      "fin": 8.0
+    },
+    {
+      "texto": "el",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "primero",
+      "inicio": 8.21,
+      "fin": 8.56
+    },
+    {
+      "texto": "con",
+      "inicio": 8.6,
+      "fin": 8.72
+    },
+    {
+      "texto": "el",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "segundo",
+      "inicio": 8.88,
+      "fin": 9.44
+    },
+    {
+      "texto": "en",
+      "inicio": 9.573,
+      "fin": 9.84
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 9.88,
+      "fin": 10.24
+    },
+    {
+      "texto": "recto,",
+      "inicio": 10.336,
+      "fin": 11.04
+    },
+    {
+      "texto": "con",
+      "inicio": 11.08,
+      "fin": 11.2
+    },
+    {
+      "texto": "un",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "poquito",
+      "inicio": 11.36,
+      "fin": 11.76
+    },
+    {
+      "texto": "de",
+      "inicio": 11.813,
+      "fin": 11.92
+    },
+    {
+      "texto": "plastilina.",
+      "inicio": 11.973,
+      "fin": 12.96
+    },
+    {
+      "texto": "Luego",
+      "inicio": 13.36,
+      "fin": 14.16
+    },
+    {
+      "texto": "une",
+      "inicio": 14.34,
+      "fin": 14.88
+    },
+    {
+      "texto": "el",
+      "inicio": 14.933,
+      "fin": 15.04
+    },
+    {
+      "texto": "segundo",
+      "inicio": 15.1,
+      "fin": 15.52
+    },
+    {
+      "texto": "con",
+      "inicio": 15.56,
+      "fin": 15.68
+    },
+    {
+      "texto": "el",
+      "inicio": 15.733,
+      "fin": 15.84
+    },
+    {
+      "texto": "tercero,",
+      "inicio": 15.9,
+      "fin": 16.88
+    },
+    {
+      "texto": "también",
+      "inicio": 16.95,
+      "fin": 17.44
+    },
+    {
+      "texto": "en",
+      "inicio": 17.52,
+      "fin": 17.68
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 17.72,
+      "fin": 18.08
+    },
+    {
+      "texto": "recto,",
+      "inicio": 18.16,
+      "fin": 19.2
+    },
+    {
+      "texto": "pero",
+      "inicio": 19.232,
+      "fin": 19.36
+    },
+    {
+      "texto": "haz",
+      "inicio": 19.42,
+      "fin": 19.6
+    },
+    {
+      "texto": "que",
+      "inicio": 19.64,
+      "fin": 19.76
+    },
+    {
+      "texto": "el",
+      "inicio": 19.787,
+      "fin": 19.84
+    },
+    {
+      "texto": "tercero",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "texto": "apunte",
+      "inicio": 20.56,
+      "fin": 21.2
+    },
+    {
+      "texto": "hacia",
+      "inicio": 21.253,
+      "fin": 21.52
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 21.573,
+      "fin": 22.4
+    },
+    {
+      "texto": "hacia",
+      "inicio": 22.453,
+      "fin": 22.72
+    },
+    {
+      "texto": "ti.",
+      "inicio": 22.827,
+      "fin": 23.36
+    },
+    {
+      "texto": "Sus",
+      "inicio": 23.56,
+      "fin": 24.16
+    },
+    {
+      "texto": "puntas",
+      "inicio": 24.224,
+      "fin": 24.56
+    },
+    {
+      "texto": "quedan",
+      "inicio": 24.608,
+      "fin": 24.88
+    },
+    {
+      "texto": "separadas,",
+      "inicio": 24.947,
+      "fin": 25.92
+    },
+    {
+      "texto": "y",
+      "inicio": 25.96,
+      "fin": 26.0
+    },
+    {
+      "texto": "eso",
+      "inicio": 26.06,
+      "fin": 26.24
+    },
+    {
+      "texto": "es",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.347,
+      "fin": 26.4
+    },
+    {
+      "texto": "normal.",
+      "inicio": 26.48,
+      "fin": 27.28
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 27.52,
+      "fin": 28.16
+    },
+    {
+      "texto": "viene",
+      "inicio": 28.187,
+      "fin": 28.32
+    },
+    {
+      "texto": "el",
+      "inicio": 28.373,
+      "fin": 28.48
+    },
+    {
+      "texto": "truco.",
+      "inicio": 28.533,
+      "fin": 29.04
+    },
+    {
+      "texto": "Cierra",
+      "inicio": 29.333,
+      "fin": 30.16
+    },
+    {
+      "texto": "un",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "ojo,",
+      "inicio": 30.4,
+      "fin": 31.12
+    },
+    {
+      "texto": "o",
+      "inicio": 31.16,
+      "fin": 31.2
+    },
+    {
+      "texto": "usa",
+      "inicio": 31.3,
+      "fin": 31.6
+    },
+    {
+      "texto": "la",
+      "inicio": 31.627,
+      "fin": 31.68
+    },
+    {
+      "texto": "cámara",
+      "inicio": 31.76,
+      "fin": 32.08
+    },
+    {
+      "texto": "del",
+      "inicio": 32.12,
+      "fin": 32.24
+    },
+    {
+      "texto": "celular,",
+      "inicio": 32.32,
+      "fin": 33.52
+    },
+    {
+      "texto": "y",
+      "inicio": 33.56,
+      "fin": 33.6
+    },
+    {
+      "texto": "muévete",
+      "inicio": 33.68,
+      "fin": 34.24
+    },
+    {
+      "texto": "despacio",
+      "inicio": 34.32,
+      "fin": 35.12
+    },
+    {
+      "texto": "hasta",
+      "inicio": 35.187,
+      "fin": 35.52
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 35.584,
+      "fin": 36.16
+    },
+    {
+      "texto": "el",
+      "inicio": 36.187,
+      "fin": 36.24
+    },
+    {
+      "texto": "punto",
+      "inicio": 36.32,
+      "fin": 36.72
+    },
+    {
+      "texto": "exacto",
+      "inicio": 36.827,
+      "fin": 37.76
+    },
+    {
+      "texto": "donde",
+      "inicio": 37.853,
+      "fin": 38.32
+    },
+    {
+      "texto": "las",
+      "inicio": 38.36,
+      "fin": 38.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 38.54,
+      "fin": 38.72
+    },
+    {
+      "texto": "puntas",
+      "inicio": 38.784,
+      "fin": 39.2
+    },
+    {
+      "texto": "sueltas",
+      "inicio": 39.253,
+      "fin": 39.76
+    },
+    {
+      "texto": "parecen",
+      "inicio": 39.808,
+      "fin": 40.24
+    },
+    {
+      "texto": "tocarse.",
+      "inicio": 40.32,
+      "fin": 41.28
+    },
+    {
+      "texto": "¡Ahí",
+      "inicio": 41.64,
+      "fin": 42.36
+    },
+    {
+      "texto": "está!",
+      "inicio": 42.4,
+      "fin": 42.64
+    },
+    {
+      "texto": "Desde",
+      "inicio": 42.827,
+      "fin": 43.76
+    },
+    {
+      "texto": "ese",
+      "inicio": 43.82,
+      "fin": 44.0
+    },
+    {
+      "texto": "punto",
+      "inicio": 44.08,
+      "fin": 44.48
+    },
+    {
+      "texto": "mágico,",
+      "inicio": 44.52,
+      "fin": 45.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 45.547,
+      "fin": 45.6
+    },
+    {
+      "texto": "objeto",
+      "inicio": 45.691,
+      "fin": 46.24
+    },
+    {
+      "texto": "parece",
+      "inicio": 46.297,
+      "fin": 46.64
+    },
+    {
+      "texto": "un",
+      "inicio": 46.667,
+      "fin": 46.72
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 46.8,
+      "fin": 47.44
+    },
+    {
+      "texto": "imposible.",
+      "inicio": 47.52,
+      "fin": 48.56
+    },
+    {
+      "texto": "Toma",
+      "inicio": 48.84,
+      "fin": 49.36
+    },
+    {
+      "texto": "la",
+      "inicio": 49.387,
+      "fin": 49.44
+    },
+    {
+      "texto": "foto,",
+      "inicio": 49.552,
+      "fin": 50.28
+    },
+    {
+      "texto": "y",
+      "inicio": 50.42,
+      "fin": 50.56
+    },
+    {
+      "texto": "luego",
+      "inicio": 50.627,
+      "fin": 50.96
+    },
+    {
+      "texto": "muéstrale",
+      "inicio": 51.013,
+      "fin": 51.6
+    },
+    {
+      "texto": "a",
+      "inicio": 51.64,
+      "fin": 51.68
+    },
+    {
+      "texto": "alguien",
+      "inicio": 51.74,
+      "fin": 52.16
+    },
+    {
+      "texto": "el",
+      "inicio": 52.24,
+      "fin": 52.4
+    },
+    {
+      "texto": "objeto",
+      "inicio": 52.48,
+      "fin": 52.96
+    },
+    {
+      "texto": "desde",
+      "inicio": 53.027,
+      "fin": 53.36
+    },
+    {
+      "texto": "otro",
+      "inicio": 53.44,
+      "fin": 53.76
+    },
+    {
+      "texto": "lado.",
+      "inicio": 53.84,
+      "fin": 54.4
+    }
+  ]
+}

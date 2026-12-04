@@ -1,0 +1,460 @@
+{
+  "num": "13",
+  "titulo": "Resumen y cierre",
+  "texto": "Repasemos. Uno: un bit es un cero o un uno, apagado o encendido. Dos: la compuerta NOT invierte, la AND necesita que las dos entradas sean uno, y la OR, que al menos una lo sea. Tres: combinando compuertas, un circuito puede sumar, y con sumas se construye un procesador. Así termina nuestra serie de electrónica: de una pila a un computador. En el próximo video, una paradoja de probabilidad: ¿cuántas personas hacen falta para que dos cumplan años el mismo día? Recuerda: lo que aprendes hoy, te sirve siempre.",
+  "texto_tts": "Repasemos. Uno: un bit es un cero o un uno, apagado o encendido. Dos: la compuerta NOT invierte, la AND necesita que las dos entradas sean uno, y la OR, que al menos una lo sea. Tres: combinando compuertas, un circuito puede sumar, y con sumas se construye un procesador. Así termina nuestra serie de electrónica: de una pila a un computador. En el próximo video, una paradoja de probabilidad: ¿cuántas personas hacen falta para que dos cumplan años el mismo día? [cheerfully] Recuerda: lo que aprendes hoy, te sirve siempre.",
+  "modelo": "eleven_v3",
+  "duracion": 46.08,
+  "palabras": [
+    {
+      "texto": "Repasemos.",
+      "inicio": 0.0,
+      "fin": 1.24
+    },
+    {
+      "texto": "Uno:",
+      "inicio": 1.35,
+      "fin": 2.48
+    },
+    {
+      "texto": "un",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "bit",
+      "inicio": 2.64,
+      "fin": 2.88
+    },
+    {
+      "texto": "es",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "un",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "cero",
+      "inicio": 3.28,
+      "fin": 3.6
+    },
+    {
+      "texto": "o",
+      "inicio": 3.76,
+      "fin": 3.92
+    },
+    {
+      "texto": "un",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "uno,",
+      "inicio": 4.08,
+      "fin": 4.48
+    },
+    {
+      "texto": "apagado",
+      "inicio": 4.667,
+      "fin": 5.52
+    },
+    {
+      "texto": "o",
+      "inicio": 5.68,
+      "fin": 5.84
+    },
+    {
+      "texto": "encendido.",
+      "inicio": 5.88,
+      "fin": 6.64
+    },
+    {
+      "texto": "Dos:",
+      "inicio": 6.94,
+      "fin": 8.64
+    },
+    {
+      "texto": "la",
+      "inicio": 8.667,
+      "fin": 8.72
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 8.784,
+      "fin": 9.36
+    },
+    {
+      "texto": "NOT",
+      "inicio": 9.46,
+      "fin": 9.76
+    },
+    {
+      "texto": "invierte,",
+      "inicio": 9.84,
+      "fin": 11.12
+    },
+    {
+      "texto": "la",
+      "inicio": 11.173,
+      "fin": 11.28
+    },
+    {
+      "texto": "AND",
+      "inicio": 11.48,
+      "fin": 12.08
+    },
+    {
+      "texto": "necesita",
+      "inicio": 12.16,
+      "fin": 12.8
+    },
+    {
+      "texto": "que",
+      "inicio": 12.82,
+      "fin": 12.88
+    },
+    {
+      "texto": "las",
+      "inicio": 12.92,
+      "fin": 13.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.12,
+      "fin": 13.36
+    },
+    {
+      "texto": "entradas",
+      "inicio": 13.408,
+      "fin": 13.84
+    },
+    {
+      "texto": "sean",
+      "inicio": 13.888,
+      "fin": 14.08
+    },
+    {
+      "texto": "uno,",
+      "inicio": 14.18,
+      "fin": 14.64
+    },
+    {
+      "texto": "y",
+      "inicio": 14.92,
+      "fin": 15.2
+    },
+    {
+      "texto": "la",
+      "inicio": 15.28,
+      "fin": 15.44
+    },
+    {
+      "texto": "OR,",
+      "inicio": 15.547,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.18,
+      "fin": 16.24
+    },
+    {
+      "texto": "al",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 16.4,
+      "fin": 16.8
+    },
+    {
+      "texto": "una",
+      "inicio": 16.9,
+      "fin": 17.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.307,
+      "fin": 17.52
+    },
+    {
+      "texto": "sea.",
+      "inicio": 17.62,
+      "fin": 18.0
+    },
+    {
+      "texto": "Tres:",
+      "inicio": 18.56,
+      "fin": 19.6
+    },
+    {
+      "texto": "combinando",
+      "inicio": 19.726,
+      "fin": 20.64
+    },
+    {
+      "texto": "compuertas,",
+      "inicio": 20.704,
+      "fin": 21.52
+    },
+    {
+      "texto": "un",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "circuito",
+      "inicio": 21.74,
+      "fin": 22.32
+    },
+    {
+      "texto": "puede",
+      "inicio": 22.347,
+      "fin": 22.48
+    },
+    {
+      "texto": "sumar,",
+      "inicio": 22.54,
+      "fin": 23.04
+    },
+    {
+      "texto": "y",
+      "inicio": 23.32,
+      "fin": 23.6
+    },
+    {
+      "texto": "con",
+      "inicio": 23.66,
+      "fin": 23.84
+    },
+    {
+      "texto": "sumas",
+      "inicio": 23.92,
+      "fin": 24.4
+    },
+    {
+      "texto": "se",
+      "inicio": 24.48,
+      "fin": 24.64
+    },
+    {
+      "texto": "construye",
+      "inicio": 24.697,
+      "fin": 25.2
+    },
+    {
+      "texto": "un",
+      "inicio": 25.227,
+      "fin": 25.28
+    },
+    {
+      "texto": "procesador.",
+      "inicio": 25.349,
+      "fin": 26.8
+    },
+    {
+      "texto": "Así",
+      "inicio": 27.04,
+      "fin": 27.6
+    },
+    {
+      "texto": "termina",
+      "inicio": 27.646,
+      "fin": 28.0
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 28.04,
+      "fin": 28.32
+    },
+    {
+      "texto": "serie",
+      "inicio": 28.36,
+      "fin": 28.56
+    },
+    {
+      "texto": "de",
+      "inicio": 28.587,
+      "fin": 28.64
+    },
+    {
+      "texto": "electrónica:",
+      "inicio": 28.686,
+      "fin": 29.76
+    },
+    {
+      "texto": "de",
+      "inicio": 29.787,
+      "fin": 29.84
+    },
+    {
+      "texto": "una",
+      "inicio": 29.9,
+      "fin": 30.08
+    },
+    {
+      "texto": "pila",
+      "inicio": 30.16,
+      "fin": 30.48
+    },
+    {
+      "texto": "a",
+      "inicio": 30.68,
+      "fin": 30.88
+    },
+    {
+      "texto": "un",
+      "inicio": 30.907,
+      "fin": 30.96
+    },
+    {
+      "texto": "computador.",
+      "inicio": 31.017,
+      "fin": 32.16
+    },
+    {
+      "texto": "En",
+      "inicio": 32.32,
+      "fin": 32.64
+    },
+    {
+      "texto": "el",
+      "inicio": 32.667,
+      "fin": 32.72
+    },
+    {
+      "texto": "próximo",
+      "inicio": 32.78,
+      "fin": 33.2
+    },
+    {
+      "texto": "video,",
+      "inicio": 33.28,
+      "fin": 33.76
+    },
+    {
+      "texto": "una",
+      "inicio": 33.88,
+      "fin": 34.24
+    },
+    {
+      "texto": "paradoja",
+      "inicio": 34.3,
+      "fin": 34.8
+    },
+    {
+      "texto": "de",
+      "inicio": 34.827,
+      "fin": 34.88
+    },
+    {
+      "texto": "probabilidad:",
+      "inicio": 34.928,
+      "fin": 35.68
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 36.16,
+      "fin": 37.04
+    },
+    {
+      "texto": "personas",
+      "inicio": 37.093,
+      "fin": 37.52
+    },
+    {
+      "texto": "hacen",
+      "inicio": 37.573,
+      "fin": 37.84
+    },
+    {
+      "texto": "falta",
+      "inicio": 37.933,
+      "fin": 38.4
+    },
+    {
+      "texto": "para",
+      "inicio": 38.528,
+      "fin": 39.04
+    },
+    {
+      "texto": "que",
+      "inicio": 39.08,
+      "fin": 39.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 39.28,
+      "fin": 39.52
+    },
+    {
+      "texto": "cumplan",
+      "inicio": 39.6,
+      "fin": 40.0
+    },
+    {
+      "texto": "años",
+      "inicio": 40.064,
+      "fin": 40.32
+    },
+    {
+      "texto": "el",
+      "inicio": 40.373,
+      "fin": 40.48
+    },
+    {
+      "texto": "mismo",
+      "inicio": 40.533,
+      "fin": 40.8
+    },
+    {
+      "texto": "día?",
+      "inicio": 40.88,
+      "fin": 41.28
+    },
+    {
+      "texto": "Recuerda:",
+      "inicio": 42.616,
+      "fin": 43.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 43.307,
+      "fin": 43.68
+    },
+    {
+      "texto": "que",
+      "inicio": 43.7,
+      "fin": 43.76
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 43.806,
+      "fin": 44.32
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 44.4,
+      "fin": 44.72
+    },
+    {
+      "texto": "te",
+      "inicio": 44.853,
+      "fin": 45.12
+    },
+    {
+      "texto": "sirve",
+      "inicio": 45.18,
+      "fin": 45.52
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 45.58,
+      "fin": 46.08
+    }
+  ]
+}

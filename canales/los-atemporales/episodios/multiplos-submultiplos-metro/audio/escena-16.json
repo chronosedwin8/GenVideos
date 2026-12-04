@@ -1,0 +1,305 @@
+{
+  "num": "16",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. Un kilómetro son… A, mil metros. B, cien metros. Cinco segundos. ¡Es la A! Pregunta dos. Doscientos cincuenta centímetros son… A, dos coma cinco metros. B, veinticinco metros. ¡La A! Pregunta tres. El prefijo mili significa… A, la milésima parte. B, mil veces. ¡La A! El que significa mil veces es kilo. ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. Un kilómetro son… A, mil metros. B, cien metros. Cinco segundos. ¡Es la A! Pregunta dos. Doscientos cincuenta centímetros son… A, dos coma cinco metros. B, veinticinco metros. ¡La A! Pregunta tres. El prefijo mili significa… A, la milésima parte. B, mil veces. ¡La A! El que significa mil veces es kilo. ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 44.4,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.512,
+      "fin": 1.04
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.24,
+      "fin": 1.84
+    },
+    {
+      "texto": "uno.",
+      "inicio": 1.94,
+      "fin": 2.32
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.613,
+      "fin": 3.2
+    },
+    {
+      "texto": "kilómetro",
+      "inicio": 3.28,
+      "fin": 3.92
+    },
+    {
+      "texto": "son…",
+      "inicio": 4.02,
+      "fin": 5.12
+    },
+    {
+      "texto": "A,",
+      "inicio": 5.24,
+      "fin": 5.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.66,
+      "fin": 6.08
+    },
+    {
+      "texto": "metros.",
+      "inicio": 6.149,
+      "fin": 6.64
+    },
+    {
+      "texto": "B,",
+      "inicio": 7.08,
+      "fin": 7.88
+    },
+    {
+      "texto": "cien",
+      "inicio": 8.06,
+      "fin": 8.32
+    },
+    {
+      "texto": "metros.",
+      "inicio": 8.4,
+      "fin": 9.04
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 9.22,
+      "fin": 9.84
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 9.929,
+      "fin": 10.72
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 11.2,
+      "fin": 11.92
+    },
+    {
+      "texto": "la",
+      "inicio": 12.0,
+      "fin": 12.16
+    },
+    {
+      "texto": "A!",
+      "inicio": 12.4,
+      "fin": 12.8
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 13.28,
+      "fin": 14.16
+    },
+    {
+      "texto": "dos.",
+      "inicio": 14.26,
+      "fin": 14.64
+    },
+    {
+      "texto": "Doscientos",
+      "inicio": 14.84,
+      "fin": 15.84
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 15.92,
+      "fin": 16.56
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 16.64,
+      "fin": 17.36
+    },
+    {
+      "texto": "son…",
+      "inicio": 17.46,
+      "fin": 17.92
+    },
+    {
+      "texto": "A,",
+      "inicio": 18.32,
+      "fin": 18.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.0,
+      "fin": 19.6
+    },
+    {
+      "texto": "coma",
+      "inicio": 19.664,
+      "fin": 19.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 19.987,
+      "fin": 20.32
+    },
+    {
+      "texto": "metros.",
+      "inicio": 20.4,
+      "fin": 21.04
+    },
+    {
+      "texto": "B,",
+      "inicio": 21.48,
+      "fin": 22.24
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 22.347,
+      "fin": 23.2
+    },
+    {
+      "texto": "metros.",
+      "inicio": 23.28,
+      "fin": 23.92
+    },
+    {
+      "texto": "¡La",
+      "inicio": 24.24,
+      "fin": 24.72
+    },
+    {
+      "texto": "A!",
+      "inicio": 25.0,
+      "fin": 25.36
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 25.92,
+      "fin": 26.88
+    },
+    {
+      "texto": "tres.",
+      "inicio": 26.96,
+      "fin": 27.6
+    },
+    {
+      "texto": "El",
+      "inicio": 27.787,
+      "fin": 28.16
+    },
+    {
+      "texto": "prefijo",
+      "inicio": 28.24,
+      "fin": 28.88
+    },
+    {
+      "texto": "mili",
+      "inicio": 29.056,
+      "fin": 29.76
+    },
+    {
+      "texto": "significa…",
+      "inicio": 29.88,
+      "fin": 31.52
+    },
+    {
+      "texto": "A,",
+      "inicio": 31.64,
+      "fin": 31.92
+    },
+    {
+      "texto": "la",
+      "inicio": 32.107,
+      "fin": 32.48
+    },
+    {
+      "texto": "milésima",
+      "inicio": 32.54,
+      "fin": 33.12
+    },
+    {
+      "texto": "parte.",
+      "inicio": 33.213,
+      "fin": 33.76
+    },
+    {
+      "texto": "B,",
+      "inicio": 34.32,
+      "fin": 35.04
+    },
+    {
+      "texto": "mil",
+      "inicio": 35.22,
+      "fin": 35.76
+    },
+    {
+      "texto": "veces.",
+      "inicio": 35.853,
+      "fin": 36.4
+    },
+    {
+      "texto": "¡La",
+      "inicio": 36.84,
+      "fin": 37.44
+    },
+    {
+      "texto": "A!",
+      "inicio": 37.72,
+      "fin": 38.16
+    },
+    {
+      "texto": "El",
+      "inicio": 38.427,
+      "fin": 38.96
+    },
+    {
+      "texto": "que",
+      "inicio": 39.0,
+      "fin": 39.12
+    },
+    {
+      "texto": "significa",
+      "inicio": 39.184,
+      "fin": 39.76
+    },
+    {
+      "texto": "mil",
+      "inicio": 39.88,
+      "fin": 40.24
+    },
+    {
+      "texto": "veces",
+      "inicio": 40.333,
+      "fin": 40.8
+    },
+    {
+      "texto": "es",
+      "inicio": 40.987,
+      "fin": 41.36
+    },
+    {
+      "texto": "kilo.",
+      "inicio": 41.48,
+      "fin": 42.08
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 42.64,
+      "fin": 43.52
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 43.573,
+      "fin": 44.4
+    }
+  ]
+}

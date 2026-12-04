@@ -1,0 +1,540 @@
+{
+  "num": "08",
+  "titulo": "Juego: la trampa que cuenta hasta dos",
+  "texto": "¡Misión planta! Vamos a jugar a la Venus atrapamoscas. Necesitas un amigo o alguien de tu familia. Una persona es la planta: abre las manos como una concha, y cierra los ojos. La otra es el insecto. El insecto toca suavemente la palma de la planta, una vez. La planta no hace nada: solo cuenta uno. Si el insecto toca otra vez antes de treinta segundos, ¡la planta cierra las manos y lo atrapa! Pero si pasan más de treinta segundos, la planta olvida el primer toque, y vuelve a empezar desde cero. Luego cambien de papel. Así sentirás cómo la planta decide, sin tener cerebro.",
+  "texto_tts": "¡Misión planta! Vamos a jugar a la Venus atrapamoscas. Necesitas un amigo o alguien de tu familia. Una persona es la planta: abre las manos como una concha, y cierra los ojos. La otra es el insecto. El insecto toca suavemente la palma de la planta, una vez. La planta no hace nada: solo cuenta uno. Si el insecto toca otra vez antes de treinta segundos, ¡la planta cierra las manos y lo atrapa! Pero si pasan más de treinta segundos, la planta olvida el primer toque, y vuelve a empezar desde cero. Luego cambien de papel. Así sentirás cómo la planta decide, sin tener cerebro.",
+  "modelo": "eleven_v3",
+  "duracion": 50.96,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "planta!",
+      "inicio": 0.583,
+      "fin": 1.28
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 1.56,
+      "fin": 2.08
+    },
+    {
+      "texto": "a",
+      "inicio": 2.12,
+      "fin": 2.16
+    },
+    {
+      "texto": "jugar",
+      "inicio": 2.227,
+      "fin": 2.56
+    },
+    {
+      "texto": "a",
+      "inicio": 2.6,
+      "fin": 2.64
+    },
+    {
+      "texto": "la",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "Venus",
+      "inicio": 2.88,
+      "fin": 3.28
+    },
+    {
+      "texto": "atrapamoscas.",
+      "inicio": 3.36,
+      "fin": 4.64
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 4.82,
+      "fin": 5.92
+    },
+    {
+      "texto": "un",
+      "inicio": 6.0,
+      "fin": 6.16
+    },
+    {
+      "texto": "amigo",
+      "inicio": 6.24,
+      "fin": 6.64
+    },
+    {
+      "texto": "o",
+      "inicio": 6.8,
+      "fin": 6.96
+    },
+    {
+      "texto": "alguien",
+      "inicio": 7.01,
+      "fin": 7.36
+    },
+    {
+      "texto": "de",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "familia.",
+      "inicio": 7.74,
+      "fin": 8.32
+    },
+    {
+      "texto": "Una",
+      "inicio": 8.56,
+      "fin": 9.28
+    },
+    {
+      "texto": "persona",
+      "inicio": 9.36,
+      "fin": 9.92
+    },
+    {
+      "texto": "es",
+      "inicio": 10.0,
+      "fin": 10.16
+    },
+    {
+      "texto": "la",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "planta:",
+      "inicio": 10.331,
+      "fin": 11.52
+    },
+    {
+      "texto": "abre",
+      "inicio": 11.584,
+      "fin": 11.84
+    },
+    {
+      "texto": "las",
+      "inicio": 11.88,
+      "fin": 12.0
+    },
+    {
+      "texto": "manos",
+      "inicio": 12.067,
+      "fin": 12.4
+    },
+    {
+      "texto": "como",
+      "inicio": 12.448,
+      "fin": 12.64
+    },
+    {
+      "texto": "una",
+      "inicio": 12.7,
+      "fin": 12.88
+    },
+    {
+      "texto": "concha,",
+      "inicio": 12.98,
+      "fin": 13.76
+    },
+    {
+      "texto": "y",
+      "inicio": 13.96,
+      "fin": 14.16
+    },
+    {
+      "texto": "cierra",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "los",
+      "inicio": 14.62,
+      "fin": 14.8
+    },
+    {
+      "texto": "ojos.",
+      "inicio": 14.88,
+      "fin": 15.44
+    },
+    {
+      "texto": "La",
+      "inicio": 15.76,
+      "fin": 16.4
+    },
+    {
+      "texto": "otra",
+      "inicio": 16.48,
+      "fin": 16.8
+    },
+    {
+      "texto": "es",
+      "inicio": 16.933,
+      "fin": 17.2
+    },
+    {
+      "texto": "el",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "insecto.",
+      "inicio": 17.371,
+      "fin": 18.24
+    },
+    {
+      "texto": "El",
+      "inicio": 18.427,
+      "fin": 18.8
+    },
+    {
+      "texto": "insecto",
+      "inicio": 18.869,
+      "fin": 19.36
+    },
+    {
+      "texto": "toca",
+      "inicio": 19.413,
+      "fin": 19.68
+    },
+    {
+      "texto": "suavemente",
+      "inicio": 19.76,
+      "fin": 20.48
+    },
+    {
+      "texto": "la",
+      "inicio": 20.533,
+      "fin": 20.64
+    },
+    {
+      "texto": "palma",
+      "inicio": 20.72,
+      "fin": 21.04
+    },
+    {
+      "texto": "de",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "la",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "planta,",
+      "inicio": 21.36,
+      "fin": 22.32
+    },
+    {
+      "texto": "una",
+      "inicio": 22.38,
+      "fin": 22.56
+    },
+    {
+      "texto": "vez.",
+      "inicio": 22.68,
+      "fin": 23.28
+    },
+    {
+      "texto": "La",
+      "inicio": 23.52,
+      "fin": 24.0
+    },
+    {
+      "texto": "planta",
+      "inicio": 24.08,
+      "fin": 24.56
+    },
+    {
+      "texto": "no",
+      "inicio": 24.64,
+      "fin": 24.8
+    },
+    {
+      "texto": "hace",
+      "inicio": 24.864,
+      "fin": 25.12
+    },
+    {
+      "texto": "nada:",
+      "inicio": 25.184,
+      "fin": 26.08
+    },
+    {
+      "texto": "solo",
+      "inicio": 26.144,
+      "fin": 26.4
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 26.469,
+      "fin": 26.88
+    },
+    {
+      "texto": "uno.",
+      "inicio": 27.04,
+      "fin": 27.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 28.0,
+      "fin": 28.64
+    },
+    {
+      "texto": "el",
+      "inicio": 28.693,
+      "fin": 28.8
+    },
+    {
+      "texto": "insecto",
+      "inicio": 28.869,
+      "fin": 29.281
+    },
+    {
+      "texto": "toca",
+      "inicio": 29.36,
+      "fin": 29.68
+    },
+    {
+      "texto": "otra",
+      "inicio": 29.776,
+      "fin": 30.16
+    },
+    {
+      "texto": "vez",
+      "inicio": 30.24,
+      "fin": 30.48
+    },
+    {
+      "texto": "antes",
+      "inicio": 30.573,
+      "fin": 31.04
+    },
+    {
+      "texto": "de",
+      "inicio": 31.067,
+      "fin": 31.12
+    },
+    {
+      "texto": "treinta",
+      "inicio": 31.18,
+      "fin": 31.6
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 31.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "¡la",
+      "inicio": 32.84,
+      "fin": 32.96
+    },
+    {
+      "texto": "planta",
+      "inicio": 33.029,
+      "fin": 33.44
+    },
+    {
+      "texto": "cierra",
+      "inicio": 33.52,
+      "fin": 33.92
+    },
+    {
+      "texto": "las",
+      "inicio": 33.96,
+      "fin": 34.08
+    },
+    {
+      "texto": "manos",
+      "inicio": 34.147,
+      "fin": 34.48
+    },
+    {
+      "texto": "y",
+      "inicio": 34.6,
+      "fin": 34.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 34.747,
+      "fin": 34.8
+    },
+    {
+      "texto": "atrapa!",
+      "inicio": 34.86,
+      "fin": 35.6
+    },
+    {
+      "texto": "Pero",
+      "inicio": 35.76,
+      "fin": 36.4
+    },
+    {
+      "texto": "si",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "pasan",
+      "inicio": 36.62,
+      "fin": 36.96
+    },
+    {
+      "texto": "más",
+      "inicio": 37.04,
+      "fin": 37.28
+    },
+    {
+      "texto": "de",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "treinta",
+      "inicio": 37.42,
+      "fin": 37.76
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 37.84,
+      "fin": 38.96
+    },
+    {
+      "texto": "la",
+      "inicio": 38.987,
+      "fin": 39.04
+    },
+    {
+      "texto": "planta",
+      "inicio": 39.109,
+      "fin": 39.52
+    },
+    {
+      "texto": "olvida",
+      "inicio": 39.627,
+      "fin": 40.08
+    },
+    {
+      "texto": "el",
+      "inicio": 40.107,
+      "fin": 40.16
+    },
+    {
+      "texto": "primer",
+      "inicio": 40.206,
+      "fin": 40.48
+    },
+    {
+      "texto": "toque,",
+      "inicio": 40.56,
+      "fin": 41.28
+    },
+    {
+      "texto": "y",
+      "inicio": 41.32,
+      "fin": 41.36
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 41.44,
+      "fin": 41.76
+    },
+    {
+      "texto": "a",
+      "inicio": 41.8,
+      "fin": 41.84
+    },
+    {
+      "texto": "empezar",
+      "inicio": 41.893,
+      "fin": 42.32
+    },
+    {
+      "texto": "desde",
+      "inicio": 42.4,
+      "fin": 42.8
+    },
+    {
+      "texto": "cero.",
+      "inicio": 42.88,
+      "fin": 43.44
+    },
+    {
+      "texto": "Luego",
+      "inicio": 43.8,
+      "fin": 44.48
+    },
+    {
+      "texto": "cambien",
+      "inicio": 44.576,
+      "fin": 45.12
+    },
+    {
+      "texto": "de",
+      "inicio": 45.147,
+      "fin": 45.2
+    },
+    {
+      "texto": "papel.",
+      "inicio": 45.28,
+      "fin": 45.76
+    },
+    {
+      "texto": "Así",
+      "inicio": 46.027,
+      "fin": 46.64
+    },
+    {
+      "texto": "sentirás",
+      "inicio": 46.697,
+      "fin": 47.28
+    },
+    {
+      "texto": "cómo",
+      "inicio": 47.36,
+      "fin": 47.68
+    },
+    {
+      "texto": "la",
+      "inicio": 47.707,
+      "fin": 47.76
+    },
+    {
+      "texto": "planta",
+      "inicio": 47.817,
+      "fin": 48.16
+    },
+    {
+      "texto": "decide,",
+      "inicio": 48.251,
+      "fin": 49.28
+    },
+    {
+      "texto": "sin",
+      "inicio": 49.36,
+      "fin": 49.6
+    },
+    {
+      "texto": "tener",
+      "inicio": 49.667,
+      "fin": 50.0
+    },
+    {
+      "texto": "cerebro.",
+      "inicio": 50.096,
+      "fin": 50.96
+    }
+  ]
+}

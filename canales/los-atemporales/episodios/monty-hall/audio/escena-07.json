@@ -1,0 +1,515 @@
+{
+  "num": "07",
+  "titulo": "Experimento: cien puertas",
+  "texto": "Hay un truco para que la intuición lo vea claro: exageremos. Imagina cien puertas, y un solo carro. Eliges la puerta treinta y siete. La probabilidad de acertar es una entre cien. Ahora el presentador, que sabe dónde está el carro, abre noventa y ocho puertas con cabras. Solo quedan cerradas tu puerta y la setenta y cuatro. ¿Te quedarías con la tuya? Claro que no. Es casi seguro que el carro está en la setenta y cuatro. ¿Por qué dejó justamente esa cerrada? Porque probablemente ahí está el carro. Con tres puertas pasa exactamente lo mismo, solo que en pequeño.",
+  "texto_tts": "Hay un truco para que la intuición lo vea claro: exageremos. Imagina cien puertas, y un solo carro. Eliges la puerta treinta y siete. La probabilidad de acertar es una entre cien. Ahora el presentador, que sabe dónde está el carro, abre noventa y ocho puertas con cabras. Solo quedan cerradas tu puerta y la setenta y cuatro. ¿Te quedarías con la tuya? Claro que no. Es casi seguro que el carro está en la setenta y cuatro. ¿Por qué dejó justamente esa cerrada? Porque probablemente ahí está el carro. Con tres puertas pasa exactamente lo mismo, solo que en pequeño.",
+  "modelo": "eleven_v3",
+  "duracion": 40.48,
+  "palabras": [
+    {
+      "texto": "Hay",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "un",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "truco",
+      "inicio": 0.293,
+      "fin": 0.56
+    },
+    {
+      "texto": "para",
+      "inicio": 0.608,
+      "fin": 0.8
+    },
+    {
+      "texto": "que",
+      "inicio": 0.82,
+      "fin": 0.88
+    },
+    {
+      "texto": "la",
+      "inicio": 0.907,
+      "fin": 0.96
+    },
+    {
+      "texto": "intuición",
+      "inicio": 1.02,
+      "fin": 1.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.6,
+      "fin": 1.76
+    },
+    {
+      "texto": "vea",
+      "inicio": 1.787,
+      "fin": 1.92
+    },
+    {
+      "texto": "claro:",
+      "inicio": 1.987,
+      "fin": 3.12
+    },
+    {
+      "texto": "exageremos.",
+      "inicio": 3.2,
+      "fin": 4.16
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 4.336,
+      "fin": 5.28
+    },
+    {
+      "texto": "cien",
+      "inicio": 5.52,
+      "fin": 5.92
+    },
+    {
+      "texto": "puertas,",
+      "inicio": 6.0,
+      "fin": 6.64
+    },
+    {
+      "texto": "y",
+      "inicio": 6.76,
+      "fin": 6.88
+    },
+    {
+      "texto": "un",
+      "inicio": 6.933,
+      "fin": 7.04
+    },
+    {
+      "texto": "solo",
+      "inicio": 7.104,
+      "fin": 7.36
+    },
+    {
+      "texto": "carro.",
+      "inicio": 7.427,
+      "fin": 7.84
+    },
+    {
+      "texto": "Eliges",
+      "inicio": 8.133,
+      "fin": 8.88
+    },
+    {
+      "texto": "la",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "puerta",
+      "inicio": 9.013,
+      "fin": 9.36
+    },
+    {
+      "texto": "treinta",
+      "inicio": 9.4,
+      "fin": 9.76
+    },
+    {
+      "texto": "y",
+      "inicio": 9.8,
+      "fin": 9.84
+    },
+    {
+      "texto": "siete.",
+      "inicio": 9.92,
+      "fin": 10.32
+    },
+    {
+      "texto": "La",
+      "inicio": 10.587,
+      "fin": 11.12
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 11.168,
+      "fin": 11.68
+    },
+    {
+      "texto": "de",
+      "inicio": 11.707,
+      "fin": 11.76
+    },
+    {
+      "texto": "acertar",
+      "inicio": 11.787,
+      "fin": 12.16
+    },
+    {
+      "texto": "es",
+      "inicio": 12.267,
+      "fin": 12.48
+    },
+    {
+      "texto": "una",
+      "inicio": 12.54,
+      "fin": 12.72
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.76,
+      "fin": 12.96
+    },
+    {
+      "texto": "cien.",
+      "inicio": 13.04,
+      "fin": 13.44
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 13.76,
+      "fin": 14.48
+    },
+    {
+      "texto": "el",
+      "inicio": 14.507,
+      "fin": 14.56
+    },
+    {
+      "texto": "presentador,",
+      "inicio": 14.62,
+      "fin": 15.52
+    },
+    {
+      "texto": "que",
+      "inicio": 15.54,
+      "fin": 15.6
+    },
+    {
+      "texto": "sabe",
+      "inicio": 15.664,
+      "fin": 15.92
+    },
+    {
+      "texto": "dónde",
+      "inicio": 15.973,
+      "fin": 16.16
+    },
+    {
+      "texto": "está",
+      "inicio": 16.192,
+      "fin": 16.32
+    },
+    {
+      "texto": "el",
+      "inicio": 16.347,
+      "fin": 16.4
+    },
+    {
+      "texto": "carro,",
+      "inicio": 16.453,
+      "fin": 17.36
+    },
+    {
+      "texto": "abre",
+      "inicio": 17.424,
+      "fin": 17.68
+    },
+    {
+      "texto": "noventa",
+      "inicio": 17.733,
+      "fin": 18.08
+    },
+    {
+      "texto": "y",
+      "inicio": 18.12,
+      "fin": 18.16
+    },
+    {
+      "texto": "ocho",
+      "inicio": 18.24,
+      "fin": 18.4
+    },
+    {
+      "texto": "puertas",
+      "inicio": 18.453,
+      "fin": 18.88
+    },
+    {
+      "texto": "con",
+      "inicio": 18.92,
+      "fin": 19.04
+    },
+    {
+      "texto": "cabras.",
+      "inicio": 19.12,
+      "fin": 19.76
+    },
+    {
+      "texto": "Solo",
+      "inicio": 19.936,
+      "fin": 20.64
+    },
+    {
+      "texto": "quedan",
+      "inicio": 20.672,
+      "fin": 20.88
+    },
+    {
+      "texto": "cerradas",
+      "inicio": 20.928,
+      "fin": 21.36
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.467,
+      "fin": 21.68
+    },
+    {
+      "texto": "puerta",
+      "inicio": 21.733,
+      "fin": 22.24
+    },
+    {
+      "texto": "y",
+      "inicio": 22.44,
+      "fin": 22.64
+    },
+    {
+      "texto": "la",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "setenta",
+      "inicio": 22.78,
+      "fin": 23.12
+    },
+    {
+      "texto": "y",
+      "inicio": 23.2,
+      "fin": 23.28
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 23.326,
+      "fin": 23.68
+    },
+    {
+      "texto": "¿Te",
+      "inicio": 23.96,
+      "fin": 24.32
+    },
+    {
+      "texto": "quedarías",
+      "inicio": 24.347,
+      "fin": 24.72
+    },
+    {
+      "texto": "con",
+      "inicio": 24.74,
+      "fin": 24.8
+    },
+    {
+      "texto": "la",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "tuya?",
+      "inicio": 25.0,
+      "fin": 25.36
+    },
+    {
+      "texto": "Claro",
+      "inicio": 25.627,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.34,
+      "fin": 26.4
+    },
+    {
+      "texto": "no.",
+      "inicio": 26.48,
+      "fin": 26.72
+    },
+    {
+      "texto": "Es",
+      "inicio": 26.96,
+      "fin": 27.44
+    },
+    {
+      "texto": "casi",
+      "inicio": 27.52,
+      "fin": 27.84
+    },
+    {
+      "texto": "seguro",
+      "inicio": 27.897,
+      "fin": 28.24
+    },
+    {
+      "texto": "que",
+      "inicio": 28.26,
+      "fin": 28.32
+    },
+    {
+      "texto": "el",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "carro",
+      "inicio": 28.44,
+      "fin": 28.64
+    },
+    {
+      "texto": "está",
+      "inicio": 28.672,
+      "fin": 28.8
+    },
+    {
+      "texto": "en",
+      "inicio": 28.827,
+      "fin": 28.88
+    },
+    {
+      "texto": "la",
+      "inicio": 28.907,
+      "fin": 28.96
+    },
+    {
+      "texto": "setenta",
+      "inicio": 29.02,
+      "fin": 29.36
+    },
+    {
+      "texto": "y",
+      "inicio": 29.44,
+      "fin": 29.52
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 29.566,
+      "fin": 30.0
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 30.24,
+      "fin": 30.64
+    },
+    {
+      "texto": "qué",
+      "inicio": 30.68,
+      "fin": 30.8
+    },
+    {
+      "texto": "dejó",
+      "inicio": 30.86,
+      "fin": 31.12
+    },
+    {
+      "texto": "justamente",
+      "inicio": 31.2,
+      "fin": 31.92
+    },
+    {
+      "texto": "esa",
+      "inicio": 31.96,
+      "fin": 32.08
+    },
+    {
+      "texto": "cerrada?",
+      "inicio": 32.144,
+      "fin": 32.72
+    },
+    {
+      "texto": "Porque",
+      "inicio": 32.9,
+      "fin": 33.52
+    },
+    {
+      "texto": "probablemente",
+      "inicio": 33.573,
+      "fin": 34.4
+    },
+    {
+      "texto": "ahí",
+      "inicio": 34.507,
+      "fin": 34.84
+    },
+    {
+      "texto": "está",
+      "inicio": 34.864,
+      "fin": 34.96
+    },
+    {
+      "texto": "el",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "carro.",
+      "inicio": 35.093,
+      "fin": 35.92
+    },
+    {
+      "texto": "Con",
+      "inicio": 36.06,
+      "fin": 36.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 36.528,
+      "fin": 36.72
+    },
+    {
+      "texto": "puertas",
+      "inicio": 36.773,
+      "fin": 37.2
+    },
+    {
+      "texto": "pasa",
+      "inicio": 37.264,
+      "fin": 37.52
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 37.587,
+      "fin": 38.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 38.267,
+      "fin": 38.32
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 38.387,
+      "fin": 38.88
+    },
+    {
+      "texto": "solo",
+      "inicio": 38.928,
+      "fin": 39.12
+    },
+    {
+      "texto": "que",
+      "inicio": 39.14,
+      "fin": 39.2
+    },
+    {
+      "texto": "en",
+      "inicio": 39.227,
+      "fin": 39.28
+    },
+    {
+      "texto": "pequeño.",
+      "inicio": 39.333,
+      "fin": 40.48
+    }
+  ]
+}

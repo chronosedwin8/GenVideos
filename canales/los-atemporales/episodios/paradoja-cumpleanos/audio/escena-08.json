@@ -1,0 +1,585 @@
+{
+  "num": "08",
+  "titulo": "Experimento: simula 20 salones en una hoja de cálculo",
+  "texto": "Puedes comprobarlo tú mismo con una hoja de cálculo. En una columna, escribe veintitrés veces la fórmula aleatorio punto entre, de uno a trescientos sesenta y cinco. Cada celda es el cumpleaños de una persona imaginaria, contando los días del año. En otra columna, usa contar punto si para ver si algún número aparece más de una vez. Ahora presiona la tecla F nueve para generar un grupo nuevo, y anota si hubo coincidencia o no. Hazlo veinte veces. Con tan pocos intentos, el resultado puede variar, pero debería rondar la mitad. Yo lo simulé con veinte mil grupos en un computador, y dio cincuenta y uno por ciento. La teoría y el experimento coinciden.",
+  "texto_tts": "Puedes comprobarlo tú mismo con una hoja de cálculo. En una columna, escribe veintitrés veces la fórmula aleatorio punto entre, de uno a trescientos sesenta y cinco. Cada celda es el cumpleaños de una persona imaginaria, contando los días del año. En otra columna, usa contar punto si para ver si algún número aparece más de una vez. Ahora presiona la tecla F nueve para generar un grupo nuevo, y anota si hubo coincidencia o no. Hazlo veinte veces. Con tan pocos intentos, el resultado puede variar, pero debería rondar la mitad. Yo lo simulé con veinte mil grupos en un computador, y dio cincuenta y uno por ciento. La teoría y el experimento coinciden.",
+  "modelo": "eleven_v3",
+  "duracion": 53.92,
+  "palabras": [
+    {
+      "texto": "Puedes",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "comprobarlo",
+      "inicio": 0.2,
+      "fin": 0.72
+    },
+    {
+      "texto": "tú",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "mismo",
+      "inicio": 0.92,
+      "fin": 1.12
+    },
+    {
+      "texto": "con",
+      "inicio": 1.16,
+      "fin": 1.28
+    },
+    {
+      "texto": "una",
+      "inicio": 1.32,
+      "fin": 1.44
+    },
+    {
+      "texto": "hoja",
+      "inicio": 1.493,
+      "fin": 1.68
+    },
+    {
+      "texto": "de",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "cálculo.",
+      "inicio": 1.8,
+      "fin": 2.4
+    },
+    {
+      "texto": "En",
+      "inicio": 2.667,
+      "fin": 3.2
+    },
+    {
+      "texto": "una",
+      "inicio": 3.24,
+      "fin": 3.36
+    },
+    {
+      "texto": "columna,",
+      "inicio": 3.42,
+      "fin": 4.0
+    },
+    {
+      "texto": "escribe",
+      "inicio": 4.053,
+      "fin": 4.4
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 4.453,
+      "fin": 5.16
+    },
+    {
+      "texto": "veces",
+      "inicio": 5.193,
+      "fin": 5.36
+    },
+    {
+      "texto": "la",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 5.48,
+      "fin": 6.08
+    },
+    {
+      "texto": "aleatorio",
+      "inicio": 6.22,
+      "fin": 7.04
+    },
+    {
+      "texto": "punto",
+      "inicio": 7.133,
+      "fin": 7.6
+    },
+    {
+      "texto": "entre,",
+      "inicio": 7.733,
+      "fin": 8.48
+    },
+    {
+      "texto": "de",
+      "inicio": 8.693,
+      "fin": 9.12
+    },
+    {
+      "texto": "uno",
+      "inicio": 9.18,
+      "fin": 9.36
+    },
+    {
+      "texto": "a",
+      "inicio": 9.48,
+      "fin": 9.6
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 9.632,
+      "fin": 10.0
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 10.04,
+      "fin": 10.32
+    },
+    {
+      "texto": "y",
+      "inicio": 10.36,
+      "fin": 10.4
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 10.453,
+      "fin": 10.8
+    },
+    {
+      "texto": "Cada",
+      "inicio": 11.28,
+      "fin": 11.92
+    },
+    {
+      "texto": "celda",
+      "inicio": 12.04,
+      "fin": 12.56
+    },
+    {
+      "texto": "es",
+      "inicio": 12.667,
+      "fin": 12.88
+    },
+    {
+      "texto": "el",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "cumpleaños",
+      "inicio": 13.04,
+      "fin": 13.6
+    },
+    {
+      "texto": "de",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "una",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "persona",
+      "inicio": 13.88,
+      "fin": 14.16
+    },
+    {
+      "texto": "imaginaria,",
+      "inicio": 14.217,
+      "fin": 15.44
+    },
+    {
+      "texto": "contando",
+      "inicio": 15.488,
+      "fin": 15.92
+    },
+    {
+      "texto": "los",
+      "inicio": 15.96,
+      "fin": 16.08
+    },
+    {
+      "texto": "días",
+      "inicio": 16.128,
+      "fin": 16.32
+    },
+    {
+      "texto": "del",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "año.",
+      "inicio": 16.56,
+      "fin": 16.88
+    },
+    {
+      "texto": "En",
+      "inicio": 17.307,
+      "fin": 18.16
+    },
+    {
+      "texto": "otra",
+      "inicio": 18.208,
+      "fin": 18.4
+    },
+    {
+      "texto": "columna,",
+      "inicio": 18.46,
+      "fin": 19.28
+    },
+    {
+      "texto": "usa",
+      "inicio": 19.34,
+      "fin": 19.52
+    },
+    {
+      "texto": "contar",
+      "inicio": 19.623,
+      "fin": 20.24
+    },
+    {
+      "texto": "punto",
+      "inicio": 20.36,
+      "fin": 20.96
+    },
+    {
+      "texto": "si",
+      "inicio": 21.12,
+      "fin": 21.44
+    },
+    {
+      "texto": "para",
+      "inicio": 21.632,
+      "fin": 22.4
+    },
+    {
+      "texto": "ver",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "si",
+      "inicio": 22.613,
+      "fin": 22.72
+    },
+    {
+      "texto": "algún",
+      "inicio": 22.773,
+      "fin": 23.04
+    },
+    {
+      "texto": "número",
+      "inicio": 23.109,
+      "fin": 23.52
+    },
+    {
+      "texto": "aparece",
+      "inicio": 23.6,
+      "fin": 24.24
+    },
+    {
+      "texto": "más",
+      "inicio": 24.3,
+      "fin": 24.48
+    },
+    {
+      "texto": "de",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "una",
+      "inicio": 24.6,
+      "fin": 24.72
+    },
+    {
+      "texto": "vez.",
+      "inicio": 24.82,
+      "fin": 25.2
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 25.6,
+      "fin": 26.48
+    },
+    {
+      "texto": "presiona",
+      "inicio": 26.528,
+      "fin": 26.96
+    },
+    {
+      "texto": "la",
+      "inicio": 26.987,
+      "fin": 27.04
+    },
+    {
+      "texto": "tecla",
+      "inicio": 27.12,
+      "fin": 27.44
+    },
+    {
+      "texto": "F",
+      "inicio": 27.72,
+      "fin": 28.0
+    },
+    {
+      "texto": "nueve",
+      "inicio": 28.06,
+      "fin": 28.56
+    },
+    {
+      "texto": "para",
+      "inicio": 28.688,
+      "fin": 29.2
+    },
+    {
+      "texto": "generar",
+      "inicio": 29.25,
+      "fin": 29.6
+    },
+    {
+      "texto": "un",
+      "inicio": 29.627,
+      "fin": 29.68
+    },
+    {
+      "texto": "grupo",
+      "inicio": 29.733,
+      "fin": 30.0
+    },
+    {
+      "texto": "nuevo,",
+      "inicio": 30.067,
+      "fin": 31.12
+    },
+    {
+      "texto": "y",
+      "inicio": 31.16,
+      "fin": 31.2
+    },
+    {
+      "texto": "anota",
+      "inicio": 31.253,
+      "fin": 31.68
+    },
+    {
+      "texto": "si",
+      "inicio": 31.813,
+      "fin": 32.08
+    },
+    {
+      "texto": "hubo",
+      "inicio": 32.12,
+      "fin": 32.32
+    },
+    {
+      "texto": "coincidencia",
+      "inicio": 32.373,
+      "fin": 33.12
+    },
+    {
+      "texto": "o",
+      "inicio": 33.24,
+      "fin": 33.36
+    },
+    {
+      "texto": "no.",
+      "inicio": 33.44,
+      "fin": 33.68
+    },
+    {
+      "texto": "Hazlo",
+      "inicio": 33.96,
+      "fin": 35.04
+    },
+    {
+      "texto": "veinte",
+      "inicio": 35.12,
+      "fin": 35.6
+    },
+    {
+      "texto": "veces.",
+      "inicio": 35.707,
+      "fin": 36.84
+    },
+    {
+      "texto": "Con",
+      "inicio": 36.99,
+      "fin": 37.44
+    },
+    {
+      "texto": "tan",
+      "inicio": 37.5,
+      "fin": 37.68
+    },
+    {
+      "texto": "pocos",
+      "inicio": 37.76,
+      "fin": 38.08
+    },
+    {
+      "texto": "intentos,",
+      "inicio": 38.149,
+      "fin": 38.96
+    },
+    {
+      "texto": "el",
+      "inicio": 38.987,
+      "fin": 39.04
+    },
+    {
+      "texto": "resultado",
+      "inicio": 39.096,
+      "fin": 39.6
+    },
+    {
+      "texto": "puede",
+      "inicio": 39.653,
+      "fin": 39.92
+    },
+    {
+      "texto": "variar,",
+      "inicio": 39.984,
+      "fin": 40.96
+    },
+    {
+      "texto": "pero",
+      "inicio": 41.008,
+      "fin": 41.2
+    },
+    {
+      "texto": "debería",
+      "inicio": 41.24,
+      "fin": 41.68
+    },
+    {
+      "texto": "rondar",
+      "inicio": 41.744,
+      "fin": 42.16
+    },
+    {
+      "texto": "la",
+      "inicio": 42.213,
+      "fin": 42.32
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 42.36,
+      "fin": 42.8
+    },
+    {
+      "texto": "Yo",
+      "inicio": 43.2,
+      "fin": 44.0
+    },
+    {
+      "texto": "lo",
+      "inicio": 44.053,
+      "fin": 44.16
+    },
+    {
+      "texto": "simulé",
+      "inicio": 44.227,
+      "fin": 44.72
+    },
+    {
+      "texto": "con",
+      "inicio": 44.82,
+      "fin": 45.12
+    },
+    {
+      "texto": "veinte",
+      "inicio": 45.173,
+      "fin": 45.52
+    },
+    {
+      "texto": "mil",
+      "inicio": 45.58,
+      "fin": 45.76
+    },
+    {
+      "texto": "grupos",
+      "inicio": 45.817,
+      "fin": 46.16
+    },
+    {
+      "texto": "en",
+      "inicio": 46.187,
+      "fin": 46.24
+    },
+    {
+      "texto": "un",
+      "inicio": 46.293,
+      "fin": 46.4
+    },
+    {
+      "texto": "computador,",
+      "inicio": 46.446,
+      "fin": 47.12
+    },
+    {
+      "texto": "y",
+      "inicio": 47.48,
+      "fin": 47.84
+    },
+    {
+      "texto": "dio",
+      "inicio": 47.92,
+      "fin": 48.16
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 48.32,
+      "fin": 48.88
+    },
+    {
+      "texto": "y",
+      "inicio": 48.92,
+      "fin": 48.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 49.02,
+      "fin": 49.2
+    },
+    {
+      "texto": "por",
+      "inicio": 49.26,
+      "fin": 49.44
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 49.54,
+      "fin": 49.92
+    },
+    {
+      "texto": "La",
+      "inicio": 50.24,
+      "fin": 50.88
+    },
+    {
+      "texto": "teoría",
+      "inicio": 50.96,
+      "fin": 51.52
+    },
+    {
+      "texto": "y",
+      "inicio": 51.68,
+      "fin": 51.84
+    },
+    {
+      "texto": "el",
+      "inicio": 51.867,
+      "fin": 51.92
+    },
+    {
+      "texto": "experimento",
+      "inicio": 51.985,
+      "fin": 52.8
+    },
+    {
+      "texto": "coinciden.",
+      "inicio": 52.92,
+      "fin": 53.92
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "num": "07",
+  "titulo": "Experimento: escucha y mide tu corazón",
+  "texto": "¡Misión pulso! Hoy no viajamos lejos: viajamos a tu muñeca. Pon dos dedos en tu muñeca, debajo del dedo gordo. Aprieta suave hasta sentir los golpecitos. Eso es el pulso. Cuenta los latidos durante quince segundos, y multiplica por cuatro. Así sabes cuántas veces late tu corazón en un minuto. Si contaste veintidós, son ochenta y ocho por minuto. Y si quieres escucharlo, haz un estetoscopio casero. Pega un embudo a una manguera delgada con cinta. Pon el embudo en el pecho de alguien y la manguera cerca de tu oído. ¡Pum-pum! Pídele ayuda a un adulto para armarlo.",
+  "texto_tts": "¡Misión pulso! Hoy no viajamos lejos: viajamos a tu muñeca. Pon dos dedos en tu muñeca, debajo del dedo gordo. Aprieta suave hasta sentir los golpecitos. Eso es el pulso. Cuenta los latidos durante quince segundos, y multiplica por cuatro. Así sabes cuántas veces late tu corazón en un minuto. Si contaste veintidós, son ochenta y ocho por minuto. Y si quieres escucharlo, haz un estetoscopio casero. Pega un embudo a una manguera delgada con cinta. Pon el embudo en el pecho de alguien y la manguera cerca de tu oído. ¡Pum-pum! Pídele ayuda a un adulto para armarlo.",
+  "modelo": "eleven_v3",
+  "duracion": 46.72,
+  "palabras": [
+    {
+      "texto": "¡Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "pulso!",
+      "inicio": 0.4,
+      "fin": 0.88
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 1.04,
+      "fin": 1.52
+    },
+    {
+      "texto": "no",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "viajamos",
+      "inicio": 1.66,
+      "fin": 2.16
+    },
+    {
+      "texto": "lejos:",
+      "inicio": 2.213,
+      "fin": 3.12
+    },
+    {
+      "texto": "viajamos",
+      "inicio": 3.16,
+      "fin": 3.52
+    },
+    {
+      "texto": "a",
+      "inicio": 3.6,
+      "fin": 3.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "muñeca.",
+      "inicio": 3.813,
+      "fin": 4.4
+    },
+    {
+      "texto": "Pon",
+      "inicio": 4.68,
+      "fin": 5.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.56,
+      "fin": 5.68
+    },
+    {
+      "texto": "dedos",
+      "inicio": 5.74,
+      "fin": 6.08
+    },
+    {
+      "texto": "en",
+      "inicio": 6.133,
+      "fin": 6.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "muñeca,",
+      "inicio": 6.373,
+      "fin": 7.12
+    },
+    {
+      "texto": "debajo",
+      "inicio": 7.16,
+      "fin": 7.52
+    },
+    {
+      "texto": "del",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "dedo",
+      "inicio": 7.72,
+      "fin": 7.92
+    },
+    {
+      "texto": "gordo.",
+      "inicio": 7.96,
+      "fin": 8.84
+    },
+    {
+      "texto": "Aprieta",
+      "inicio": 8.987,
+      "fin": 9.6
+    },
+    {
+      "texto": "suave",
+      "inicio": 9.653,
+      "fin": 10.08
+    },
+    {
+      "texto": "hasta",
+      "inicio": 10.147,
+      "fin": 10.48
+    },
+    {
+      "texto": "sentir",
+      "inicio": 10.549,
+      "fin": 10.96
+    },
+    {
+      "texto": "los",
+      "inicio": 10.98,
+      "fin": 11.04
+    },
+    {
+      "texto": "golpecitos.",
+      "inicio": 11.1,
+      "fin": 12.0
+    },
+    {
+      "texto": "Eso",
+      "inicio": 12.32,
+      "fin": 12.88
+    },
+    {
+      "texto": "es",
+      "inicio": 13.013,
+      "fin": 13.28
+    },
+    {
+      "texto": "el",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "pulso.",
+      "inicio": 13.5,
+      "fin": 14.0
+    },
+    {
+      "texto": "Cuenta",
+      "inicio": 14.48,
+      "fin": 15.2
+    },
+    {
+      "texto": "los",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "latidos",
+      "inicio": 15.42,
+      "fin": 15.84
+    },
+    {
+      "texto": "durante",
+      "inicio": 15.89,
+      "fin": 16.24
+    },
+    {
+      "texto": "quince",
+      "inicio": 16.293,
+      "fin": 16.64
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 16.711,
+      "fin": 17.44
+    },
+    {
+      "texto": "y",
+      "inicio": 17.64,
+      "fin": 17.84
+    },
+    {
+      "texto": "multiplica",
+      "inicio": 17.897,
+      "fin": 18.48
+    },
+    {
+      "texto": "por",
+      "inicio": 18.52,
+      "fin": 18.64
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 18.697,
+      "fin": 19.2
+    },
+    {
+      "texto": "Así",
+      "inicio": 19.493,
+      "fin": 20.16
+    },
+    {
+      "texto": "sabes",
+      "inicio": 20.24,
+      "fin": 20.72
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 20.827,
+      "fin": 21.28
+    },
+    {
+      "texto": "veces",
+      "inicio": 21.347,
+      "fin": 21.68
+    },
+    {
+      "texto": "late",
+      "inicio": 21.744,
+      "fin": 22.0
+    },
+    {
+      "texto": "tu",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "corazón",
+      "inicio": 22.213,
+      "fin": 22.72
+    },
+    {
+      "texto": "en",
+      "inicio": 22.853,
+      "fin": 23.12
+    },
+    {
+      "texto": "un",
+      "inicio": 23.147,
+      "fin": 23.2
+    },
+    {
+      "texto": "minuto.",
+      "inicio": 23.26,
+      "fin": 24.24
+    },
+    {
+      "texto": "Si",
+      "inicio": 24.427,
+      "fin": 24.8
+    },
+    {
+      "texto": "contaste",
+      "inicio": 24.864,
+      "fin": 25.36
+    },
+    {
+      "texto": "veintidós,",
+      "inicio": 25.387,
+      "fin": 26.16
+    },
+    {
+      "texto": "son",
+      "inicio": 26.3,
+      "fin": 26.72
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 26.76,
+      "fin": 27.12
+    },
+    {
+      "texto": "y",
+      "inicio": 27.2,
+      "fin": 27.28
+    },
+    {
+      "texto": "ocho",
+      "inicio": 27.36,
+      "fin": 27.52
+    },
+    {
+      "texto": "por",
+      "inicio": 27.56,
+      "fin": 27.68
+    },
+    {
+      "texto": "minuto.",
+      "inicio": 27.76,
+      "fin": 28.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.64,
+      "fin": 29.04
+    },
+    {
+      "texto": "si",
+      "inicio": 29.093,
+      "fin": 29.2
+    },
+    {
+      "texto": "quieres",
+      "inicio": 29.24,
+      "fin": 29.52
+    },
+    {
+      "texto": "escucharlo,",
+      "inicio": 29.58,
+      "fin": 30.8
+    },
+    {
+      "texto": "haz",
+      "inicio": 30.84,
+      "fin": 30.96
+    },
+    {
+      "texto": "un",
+      "inicio": 30.987,
+      "fin": 31.04
+    },
+    {
+      "texto": "estetoscopio",
+      "inicio": 31.08,
+      "fin": 31.76
+    },
+    {
+      "texto": "casero.",
+      "inicio": 31.84,
+      "fin": 32.84
+    },
+    {
+      "texto": "Pega",
+      "inicio": 33.1,
+      "fin": 33.52
+    },
+    {
+      "texto": "un",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "embudo",
+      "inicio": 33.68,
+      "fin": 34.24
+    },
+    {
+      "texto": "a",
+      "inicio": 34.32,
+      "fin": 34.4
+    },
+    {
+      "texto": "una",
+      "inicio": 34.46,
+      "fin": 34.64
+    },
+    {
+      "texto": "manguera",
+      "inicio": 34.68,
+      "fin": 35.04
+    },
+    {
+      "texto": "delgada",
+      "inicio": 35.1,
+      "fin": 35.52
+    },
+    {
+      "texto": "con",
+      "inicio": 35.58,
+      "fin": 35.76
+    },
+    {
+      "texto": "cinta.",
+      "inicio": 35.84,
+      "fin": 36.4
+    },
+    {
+      "texto": "Pon",
+      "inicio": 36.64,
+      "fin": 37.36
+    },
+    {
+      "texto": "el",
+      "inicio": 37.387,
+      "fin": 37.44
+    },
+    {
+      "texto": "embudo",
+      "inicio": 37.52,
+      "fin": 38.08
+    },
+    {
+      "texto": "en",
+      "inicio": 38.16,
+      "fin": 38.32
+    },
+    {
+      "texto": "el",
+      "inicio": 38.347,
+      "fin": 38.4
+    },
+    {
+      "texto": "pecho",
+      "inicio": 38.48,
+      "fin": 38.8
+    },
+    {
+      "texto": "de",
+      "inicio": 38.853,
+      "fin": 38.96
+    },
+    {
+      "texto": "alguien",
+      "inicio": 39.04,
+      "fin": 39.6
+    },
+    {
+      "texto": "y",
+      "inicio": 39.76,
+      "fin": 39.92
+    },
+    {
+      "texto": "la",
+      "inicio": 39.973,
+      "fin": 40.08
+    },
+    {
+      "texto": "manguera",
+      "inicio": 40.12,
+      "fin": 40.64
+    },
+    {
+      "texto": "cerca",
+      "inicio": 40.72,
+      "fin": 41.12
+    },
+    {
+      "texto": "de",
+      "inicio": 41.173,
+      "fin": 41.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 41.333,
+      "fin": 41.44
+    },
+    {
+      "texto": "oído.",
+      "inicio": 41.48,
+      "fin": 41.84
+    },
+    {
+      "texto": "¡Pum-pum!",
+      "inicio": 42.24,
+      "fin": 43.76
+    },
+    {
+      "texto": "Pídele",
+      "inicio": 44.28,
+      "fin": 45.04
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 45.093,
+      "fin": 45.36
+    },
+    {
+      "texto": "a",
+      "inicio": 45.4,
+      "fin": 45.44
+    },
+    {
+      "texto": "un",
+      "inicio": 45.467,
+      "fin": 45.52
+    },
+    {
+      "texto": "adulto",
+      "inicio": 45.587,
+      "fin": 46.0
+    },
+    {
+      "texto": "para",
+      "inicio": 46.032,
+      "fin": 46.16
+    },
+    {
+      "texto": "armarlo.",
+      "inicio": 46.213,
+      "fin": 46.72
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "num": "06",
+  "titulo": "El error de Mateo",
+  "texto": "Ahora entendemos el error de Mateo. Él sumó también los denominadores: ocho más ocho, dieciséis. Pero mira el dibujo: cinco dieciseisavos es mucho menos que cinco octavos, porque los pedazos de dieciséis son más pequeños. ¡Sumar no puede darte menos pizza! En mi salón, este es el error que más veo. Y lo explico así: si tengo dos manzanas y me regalan tres manzanas, tengo cinco manzanas, no cinco manzanas manzanas. Con los octavos pasa igual. Dos octavos más tres octavos son cinco octavos. El denominador es como el apellido de la fracción: no se suma, se repite.",
+  "texto_tts": "Ahora entendemos el error de Mateo. Él sumó también los denominadores: ocho más ocho, dieciséis. Pero mira el dibujo: cinco dieciseisavos es mucho menos que cinco octavos, porque los pedazos de dieciséis son más pequeños. ¡Sumar no puede darte menos pizza!  En mi salón, este es el error que más veo. Y lo explico así: si tengo dos manzanas y me regalan tres manzanas, tengo cinco manzanas, no cinco manzanas manzanas. Con los octavos pasa igual. Dos octavos más tres octavos son cinco octavos. El denominador es como el apellido de la fracción: no se suma, se repite.",
+  "modelo": "eleven_v3",
+  "duracion": 59.2,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "entendemos",
+      "inicio": 0.297,
+      "fin": 0.96
+    },
+    {
+      "texto": "el",
+      "inicio": 0.987,
+      "fin": 1.04
+    },
+    {
+      "texto": "error",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "de",
+      "inicio": 1.387,
+      "fin": 1.44
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 1.52,
+      "fin": 2.08
+    },
+    {
+      "texto": "Él",
+      "inicio": 2.52,
+      "fin": 3.04
+    },
+    {
+      "texto": "sumó",
+      "inicio": 3.12,
+      "fin": 3.44
+    },
+    {
+      "texto": "también",
+      "inicio": 3.52,
+      "fin": 4.08
+    },
+    {
+      "texto": "los",
+      "inicio": 4.14,
+      "fin": 4.32
+    },
+    {
+      "texto": "denominadores:",
+      "inicio": 4.39,
+      "fin": 6.24
+    },
+    {
+      "texto": "ocho",
+      "inicio": 6.36,
+      "fin": 6.64
+    },
+    {
+      "texto": "más",
+      "inicio": 6.72,
+      "fin": 6.96
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 7.72,
+      "fin": 8.72
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.864,
+      "fin": 9.44
+    },
+    {
+      "texto": "mira",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "el",
+      "inicio": 9.707,
+      "fin": 9.76
+    },
+    {
+      "texto": "dibujo:",
+      "inicio": 9.8,
+      "fin": 11.28
+    },
+    {
+      "texto": "cinco",
+      "inicio": 11.36,
+      "fin": 11.76
+    },
+    {
+      "texto": "dieciseisavos",
+      "inicio": 11.86,
+      "fin": 13.2
+    },
+    {
+      "texto": "es",
+      "inicio": 13.44,
+      "fin": 13.92
+    },
+    {
+      "texto": "mucho",
+      "inicio": 13.987,
+      "fin": 14.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 14.4,
+      "fin": 14.8
+    },
+    {
+      "texto": "que",
+      "inicio": 14.88,
+      "fin": 15.12
+    },
+    {
+      "texto": "cinco",
+      "inicio": 15.2,
+      "fin": 15.6
+    },
+    {
+      "texto": "octavos,",
+      "inicio": 15.72,
+      "fin": 17.2
+    },
+    {
+      "texto": "porque",
+      "inicio": 17.246,
+      "fin": 17.52
+    },
+    {
+      "texto": "los",
+      "inicio": 17.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 17.76,
+      "fin": 18.32
+    },
+    {
+      "texto": "de",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "dieciséis",
+      "inicio": 18.46,
+      "fin": 19.04
+    },
+    {
+      "texto": "son",
+      "inicio": 19.18,
+      "fin": 19.6
+    },
+    {
+      "texto": "más",
+      "inicio": 19.66,
+      "fin": 19.84
+    },
+    {
+      "texto": "pequeños.",
+      "inicio": 19.893,
+      "fin": 20.64
+    },
+    {
+      "texto": "¡Sumar",
+      "inicio": 21.0,
+      "fin": 22.08
+    },
+    {
+      "texto": "no",
+      "inicio": 22.293,
+      "fin": 22.72
+    },
+    {
+      "texto": "puede",
+      "inicio": 22.8,
+      "fin": 23.2
+    },
+    {
+      "texto": "darte",
+      "inicio": 23.32,
+      "fin": 24.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.107,
+      "fin": 24.64
+    },
+    {
+      "texto": "pizza!",
+      "inicio": 24.76,
+      "fin": 25.44
+    },
+    {
+      "texto": "En",
+      "inicio": 26.4,
+      "fin": 26.88
+    },
+    {
+      "texto": "mi",
+      "inicio": 26.907,
+      "fin": 26.96
+    },
+    {
+      "texto": "salón,",
+      "inicio": 27.04,
+      "fin": 28.08
+    },
+    {
+      "texto": "este",
+      "inicio": 28.128,
+      "fin": 28.32
+    },
+    {
+      "texto": "es",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "el",
+      "inicio": 28.427,
+      "fin": 28.48
+    },
+    {
+      "texto": "error",
+      "inicio": 28.533,
+      "fin": 28.8
+    },
+    {
+      "texto": "que",
+      "inicio": 28.84,
+      "fin": 28.96
+    },
+    {
+      "texto": "más",
+      "inicio": 29.04,
+      "fin": 29.28
+    },
+    {
+      "texto": "veo.",
+      "inicio": 29.36,
+      "fin": 30.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.28,
+      "fin": 30.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.347,
+      "fin": 30.4
+    },
+    {
+      "texto": "explico",
+      "inicio": 30.46,
+      "fin": 30.88
+    },
+    {
+      "texto": "así:",
+      "inicio": 30.96,
+      "fin": 31.28
+    },
+    {
+      "texto": "si",
+      "inicio": 31.653,
+      "fin": 32.4
+    },
+    {
+      "texto": "tengo",
+      "inicio": 32.48,
+      "fin": 32.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 32.98,
+      "fin": 33.28
+    },
+    {
+      "texto": "manzanas",
+      "inicio": 33.36,
+      "fin": 34.08
+    },
+    {
+      "texto": "y",
+      "inicio": 34.36,
+      "fin": 34.64
+    },
+    {
+      "texto": "me",
+      "inicio": 34.693,
+      "fin": 34.8
+    },
+    {
+      "texto": "regalan",
+      "inicio": 34.86,
+      "fin": 35.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 35.456,
+      "fin": 35.84
+    },
+    {
+      "texto": "manzanas,",
+      "inicio": 35.92,
+      "fin": 37.2
+    },
+    {
+      "texto": "tengo",
+      "inicio": 37.28,
+      "fin": 37.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 37.813,
+      "fin": 38.48
+    },
+    {
+      "texto": "manzanas,",
+      "inicio": 38.54,
+      "fin": 39.76
+    },
+    {
+      "texto": "no",
+      "inicio": 39.893,
+      "fin": 40.16
+    },
+    {
+      "texto": "cinco",
+      "inicio": 40.32,
+      "fin": 41.12
+    },
+    {
+      "texto": "manzanas",
+      "inicio": 41.26,
+      "fin": 42.16
+    },
+    {
+      "texto": "manzanas.",
+      "inicio": 42.3,
+      "fin": 43.44
+    },
+    {
+      "texto": "Con",
+      "inicio": 43.7,
+      "fin": 44.48
+    },
+    {
+      "texto": "los",
+      "inicio": 44.52,
+      "fin": 44.64
+    },
+    {
+      "texto": "octavos",
+      "inicio": 44.72,
+      "fin": 45.2
+    },
+    {
+      "texto": "pasa",
+      "inicio": 45.264,
+      "fin": 45.52
+    },
+    {
+      "texto": "igual.",
+      "inicio": 45.6,
+      "fin": 46.08
+    },
+    {
+      "texto": "Dos",
+      "inicio": 46.34,
+      "fin": 47.12
+    },
+    {
+      "texto": "octavos",
+      "inicio": 47.22,
+      "fin": 47.92
+    },
+    {
+      "texto": "más",
+      "inicio": 48.06,
+      "fin": 48.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 48.56,
+      "fin": 48.88
+    },
+    {
+      "texto": "octavos",
+      "inicio": 48.98,
+      "fin": 49.68
+    },
+    {
+      "texto": "son",
+      "inicio": 49.84,
+      "fin": 50.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 50.44,
+      "fin": 51.04
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 51.16,
+      "fin": 52.08
+    },
+    {
+      "texto": "El",
+      "inicio": 52.347,
+      "fin": 52.88
+    },
+    {
+      "texto": "denominador",
+      "inicio": 52.94,
+      "fin": 53.84
+    },
+    {
+      "texto": "es",
+      "inicio": 53.973,
+      "fin": 54.24
+    },
+    {
+      "texto": "como",
+      "inicio": 54.288,
+      "fin": 54.48
+    },
+    {
+      "texto": "el",
+      "inicio": 54.507,
+      "fin": 54.56
+    },
+    {
+      "texto": "apellido",
+      "inicio": 54.631,
+      "fin": 55.2
+    },
+    {
+      "texto": "de",
+      "inicio": 55.253,
+      "fin": 55.36
+    },
+    {
+      "texto": "la",
+      "inicio": 55.387,
+      "fin": 55.44
+    },
+    {
+      "texto": "fracción:",
+      "inicio": 55.493,
+      "fin": 56.8
+    },
+    {
+      "texto": "no",
+      "inicio": 56.88,
+      "fin": 57.04
+    },
+    {
+      "texto": "se",
+      "inicio": 57.093,
+      "fin": 57.2
+    },
+    {
+      "texto": "suma,",
+      "inicio": 57.312,
+      "fin": 58.32
+    },
+    {
+      "texto": "se",
+      "inicio": 58.373,
+      "fin": 58.48
+    },
+    {
+      "texto": "repite.",
+      "inicio": 58.56,
+      "fin": 59.2
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Qué es más grande: este gato o este cuadrado? Piénsalo bien.",
+  "texto_tts": "[curious] ¿Qué es más grande: este gato o este cuadrado? Piénsalo bien.",
+  "modelo": "eleven_v3",
+  "duracion": 6.56,
+  "palabras": [
+    {
+      "texto": "¿Qué",
+      "inicio": 0.056,
+      "fin": 0.08
+    },
+    {
+      "texto": "es",
+      "inicio": 0.107,
+      "fin": 0.16
+    },
+    {
+      "texto": "más",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "grande:",
+      "inicio": 0.389,
+      "fin": 0.96
+    },
+    {
+      "texto": "este",
+      "inicio": 1.152,
+      "fin": 1.92
+    },
+    {
+      "texto": "gato",
+      "inicio": 1.96,
+      "fin": 2.32
+    },
+    {
+      "texto": "o",
+      "inicio": 2.88,
+      "fin": 3.44
+    },
+    {
+      "texto": "este",
+      "inicio": 3.488,
+      "fin": 3.68
+    },
+    {
+      "texto": "cuadrado?",
+      "inicio": 3.733,
+      "fin": 4.4
+    },
+    {
+      "texto": "Piénsalo",
+      "inicio": 4.853,
+      "fin": 6.16
+    },
+    {
+      "texto": "bien.",
+      "inicio": 6.224,
+      "fin": 6.56
+    }
+  ]
+}

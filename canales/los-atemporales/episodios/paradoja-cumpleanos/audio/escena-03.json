@@ -1,0 +1,540 @@
+{
+  "num": "03",
+  "titulo": "Primero, las reglas del juego",
+  "texto": "Antes de calcular, definamos las reglas, porque en probabilidad son la mitad del problema. Vamos a suponer tres cosas. Primero, que el año tiene trescientos sesenta y cinco días: dejamos por fuera el veintinueve de febrero. Segundo, que cualquier día es igual de probable para nacer. Y tercero, que en el grupo no hay gemelos. Y ahora, lo más importante: la pregunta es si dos personas cualesquiera del grupo cumplen el mismo día. No es la probabilidad de que alguien cumpla el mismo día que tú. Esas son dos preguntas muy diferentes, y confundirlas es la razón por la que esta paradoja sorprende a tanta gente.",
+  "texto_tts": "Antes de calcular, definamos las reglas, porque en probabilidad son la mitad del problema. Vamos a suponer tres cosas. Primero, que el año tiene trescientos sesenta y cinco días: dejamos por fuera el veintinueve de febrero. Segundo, que cualquier día es igual de probable para nacer. Y tercero, que en el grupo no hay gemelos. Y ahora, lo más importante: la pregunta es si dos personas cualesquiera del grupo cumplen el mismo día. No es la probabilidad de que alguien cumpla el mismo día que tú. Esas son dos preguntas muy diferentes, y confundirlas es la razón por la que esta paradoja sorprende a tanta gente.",
+  "modelo": "eleven_v3",
+  "duracion": 45.12,
+  "palabras": [
+    {
+      "texto": "Antes",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "de",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "calcular,",
+      "inicio": 0.462,
+      "fin": 1.04
+    },
+    {
+      "texto": "definamos",
+      "inicio": 1.093,
+      "fin": 1.6
+    },
+    {
+      "texto": "las",
+      "inicio": 1.64,
+      "fin": 1.76
+    },
+    {
+      "texto": "reglas,",
+      "inicio": 1.82,
+      "fin": 2.48
+    },
+    {
+      "texto": "porque",
+      "inicio": 2.514,
+      "fin": 2.72
+    },
+    {
+      "texto": "en",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 2.912,
+      "fin": 3.68
+    },
+    {
+      "texto": "son",
+      "inicio": 3.76,
+      "fin": 4.0
+    },
+    {
+      "texto": "la",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "mitad",
+      "inicio": 4.14,
+      "fin": 4.4
+    },
+    {
+      "texto": "del",
+      "inicio": 4.42,
+      "fin": 4.48
+    },
+    {
+      "texto": "problema.",
+      "inicio": 4.542,
+      "fin": 5.12
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 5.56,
+      "fin": 6.24
+    },
+    {
+      "texto": "a",
+      "inicio": 6.28,
+      "fin": 6.32
+    },
+    {
+      "texto": "suponer",
+      "inicio": 6.38,
+      "fin": 6.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.768,
+      "fin": 6.96
+    },
+    {
+      "texto": "cosas.",
+      "inicio": 7.053,
+      "fin": 7.6
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 7.824,
+      "fin": 9.12
+    },
+    {
+      "texto": "que",
+      "inicio": 9.14,
+      "fin": 9.2
+    },
+    {
+      "texto": "el",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "año",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 9.728,
+      "fin": 10.24
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 10.3,
+      "fin": 10.64
+    },
+    {
+      "texto": "y",
+      "inicio": 10.72,
+      "fin": 10.8
+    },
+    {
+      "texto": "cinco",
+      "inicio": 10.84,
+      "fin": 11.04
+    },
+    {
+      "texto": "días:",
+      "inicio": 11.136,
+      "fin": 11.76
+    },
+    {
+      "texto": "dejamos",
+      "inicio": 11.8,
+      "fin": 12.16
+    },
+    {
+      "texto": "por",
+      "inicio": 12.2,
+      "fin": 12.32
+    },
+    {
+      "texto": "fuera",
+      "inicio": 12.373,
+      "fin": 12.64
+    },
+    {
+      "texto": "el",
+      "inicio": 12.72,
+      "fin": 12.88
+    },
+    {
+      "texto": "veintinueve",
+      "inicio": 12.907,
+      "fin": 13.44
+    },
+    {
+      "texto": "de",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "febrero.",
+      "inicio": 13.573,
+      "fin": 14.76
+    },
+    {
+      "texto": "Segundo,",
+      "inicio": 14.93,
+      "fin": 15.84
+    },
+    {
+      "texto": "que",
+      "inicio": 15.96,
+      "fin": 16.32
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 16.368,
+      "fin": 16.8
+    },
+    {
+      "texto": "día",
+      "inicio": 16.88,
+      "fin": 17.12
+    },
+    {
+      "texto": "es",
+      "inicio": 17.227,
+      "fin": 17.44
+    },
+    {
+      "texto": "igual",
+      "inicio": 17.493,
+      "fin": 17.76
+    },
+    {
+      "texto": "de",
+      "inicio": 17.813,
+      "fin": 17.92
+    },
+    {
+      "texto": "probable",
+      "inicio": 17.982,
+      "fin": 18.48
+    },
+    {
+      "texto": "para",
+      "inicio": 18.528,
+      "fin": 18.72
+    },
+    {
+      "texto": "nacer.",
+      "inicio": 18.76,
+      "fin": 19.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.84,
+      "fin": 20.4
+    },
+    {
+      "texto": "tercero,",
+      "inicio": 20.46,
+      "fin": 21.04
+    },
+    {
+      "texto": "que",
+      "inicio": 21.18,
+      "fin": 21.6
+    },
+    {
+      "texto": "en",
+      "inicio": 21.627,
+      "fin": 21.68
+    },
+    {
+      "texto": "el",
+      "inicio": 21.707,
+      "fin": 21.76
+    },
+    {
+      "texto": "grupo",
+      "inicio": 21.827,
+      "fin": 22.16
+    },
+    {
+      "texto": "no",
+      "inicio": 22.267,
+      "fin": 22.48
+    },
+    {
+      "texto": "hay",
+      "inicio": 22.52,
+      "fin": 22.64
+    },
+    {
+      "texto": "gemelos.",
+      "inicio": 22.7,
+      "fin": 23.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.92,
+      "fin": 24.48
+    },
+    {
+      "texto": "ahora,",
+      "inicio": 24.547,
+      "fin": 25.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.093,
+      "fin": 25.2
+    },
+    {
+      "texto": "más",
+      "inicio": 25.26,
+      "fin": 25.44
+    },
+    {
+      "texto": "importante:",
+      "inicio": 25.505,
+      "fin": 26.88
+    },
+    {
+      "texto": "la",
+      "inicio": 26.907,
+      "fin": 26.96
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 27.031,
+      "fin": 27.6
+    },
+    {
+      "texto": "es",
+      "inicio": 27.68,
+      "fin": 27.84
+    },
+    {
+      "texto": "si",
+      "inicio": 27.947,
+      "fin": 28.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.22,
+      "fin": 28.4
+    },
+    {
+      "texto": "personas",
+      "inicio": 28.453,
+      "fin": 28.88
+    },
+    {
+      "texto": "cualesquiera",
+      "inicio": 28.949,
+      "fin": 29.52
+    },
+    {
+      "texto": "del",
+      "inicio": 29.58,
+      "fin": 29.76
+    },
+    {
+      "texto": "grupo",
+      "inicio": 29.853,
+      "fin": 30.32
+    },
+    {
+      "texto": "cumplen",
+      "inicio": 30.427,
+      "fin": 31.04
+    },
+    {
+      "texto": "el",
+      "inicio": 31.12,
+      "fin": 31.28
+    },
+    {
+      "texto": "mismo",
+      "inicio": 31.347,
+      "fin": 31.68
+    },
+    {
+      "texto": "día.",
+      "inicio": 31.76,
+      "fin": 32.16
+    },
+    {
+      "texto": "No",
+      "inicio": 32.613,
+      "fin": 33.52
+    },
+    {
+      "texto": "es",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "la",
+      "inicio": 33.653,
+      "fin": 33.76
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 33.792,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "que",
+      "inicio": 34.52,
+      "fin": 34.64
+    },
+    {
+      "texto": "alguien",
+      "inicio": 34.69,
+      "fin": 35.04
+    },
+    {
+      "texto": "cumpla",
+      "inicio": 35.14,
+      "fin": 35.52
+    },
+    {
+      "texto": "el",
+      "inicio": 35.573,
+      "fin": 35.68
+    },
+    {
+      "texto": "mismo",
+      "inicio": 35.733,
+      "fin": 36.0
+    },
+    {
+      "texto": "día",
+      "inicio": 36.06,
+      "fin": 36.24
+    },
+    {
+      "texto": "que",
+      "inicio": 36.28,
+      "fin": 36.4
+    },
+    {
+      "texto": "tú.",
+      "inicio": 36.48,
+      "fin": 36.72
+    },
+    {
+      "texto": "Esas",
+      "inicio": 37.013,
+      "fin": 37.68
+    },
+    {
+      "texto": "son",
+      "inicio": 37.72,
+      "fin": 37.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 37.9,
+      "fin": 38.08
+    },
+    {
+      "texto": "preguntas",
+      "inicio": 38.128,
+      "fin": 38.64
+    },
+    {
+      "texto": "muy",
+      "inicio": 38.68,
+      "fin": 38.8
+    },
+    {
+      "texto": "diferentes,",
+      "inicio": 38.873,
+      "fin": 40.08
+    },
+    {
+      "texto": "y",
+      "inicio": 40.12,
+      "fin": 40.16
+    },
+    {
+      "texto": "confundirlas",
+      "inicio": 40.224,
+      "fin": 41.12
+    },
+    {
+      "texto": "es",
+      "inicio": 41.227,
+      "fin": 41.44
+    },
+    {
+      "texto": "la",
+      "inicio": 41.467,
+      "fin": 41.52
+    },
+    {
+      "texto": "razón",
+      "inicio": 41.6,
+      "fin": 41.92
+    },
+    {
+      "texto": "por",
+      "inicio": 41.96,
+      "fin": 42.08
+    },
+    {
+      "texto": "la",
+      "inicio": 42.133,
+      "fin": 42.24
+    },
+    {
+      "texto": "que",
+      "inicio": 42.28,
+      "fin": 42.4
+    },
+    {
+      "texto": "esta",
+      "inicio": 42.448,
+      "fin": 42.64
+    },
+    {
+      "texto": "paradoja",
+      "inicio": 42.68,
+      "fin": 43.28
+    },
+    {
+      "texto": "sorprende",
+      "inicio": 43.44,
+      "fin": 44.16
+    },
+    {
+      "texto": "a",
+      "inicio": 44.2,
+      "fin": 44.24
+    },
+    {
+      "texto": "tanta",
+      "inicio": 44.28,
+      "fin": 44.64
+    },
+    {
+      "texto": "gente.",
+      "inicio": 44.707,
+      "fin": 45.12
+    }
+  ]
+}

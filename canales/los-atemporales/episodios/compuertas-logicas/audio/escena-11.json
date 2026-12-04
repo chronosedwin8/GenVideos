@@ -1,0 +1,622 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: Boole y Shannon",
+  "texto": "¡Portal del tiempo, activado! Dos paradas: mil ochocientos cincuenta y cuatro, y mil novecientos treinta y siete. Primera parada: Irlanda. El matemático George Boole quería escribir las leyes del pensamiento con matemáticas. Inventó un álgebra donde solo hay dos valores, verdadero y falso, que hoy escribimos como uno y cero, y operaciones como y, o, y no. En su época, parecía pura filosofía. Segunda parada: Estados Unidos. Un estudiante de veintiún años, Claude Shannon, se dio cuenta de que los interruptores eléctricos podían seguir exactamente el álgebra de Boole. Lo escribió en su tesis de maestría, y con esa idea nació el diseño de los circuitos digitales. Un libro de lógica y una tesis: de ahí viene tu computador.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Dos paradas: mil ochocientos cincuenta y cuatro, y mil novecientos treinta y siete.{/tempo} Primera parada: Irlanda. El matemático George Boole quería escribir las leyes del pensamiento con matemáticas. Inventó un álgebra donde solo hay dos valores, verdadero y falso, que hoy escribimos como uno y cero, y operaciones como y, o, y no. En su época, parecía pura filosofía. Segunda parada: Estados Unidos. Un estudiante de veintiún años, Claude Shannon, se dio cuenta de que los interruptores eléctricos podían seguir exactamente el álgebra de Boole. Lo escribió en su tesis de maestría, y con esa idea nació el diseño de los circuitos digitales. Un libro de lógica y una tesis: de ahí viene tu computador.",
+  "modelo": "eleven_v3",
+  "duracion": 56.347,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.72,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.373,
+      "fin": 2.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Dos",
+      "inicio": 2.46,
+      "fin": 3.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "paradas:",
+      "inicio": 3.42,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.68,
+      "fin": 5.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 5.1,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 5.88,
+      "fin": 6.24,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 6.32,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 6.446,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 7.0,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.38,
+      "fin": 7.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 7.76,
+      "fin": 8.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "treinta",
+      "inicio": 8.66,
+      "fin": 9.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 9.16,
+      "fin": 9.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "siete.",
+      "inicio": 9.28,
+      "fin": 9.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Primera",
+      "inicio": 10.027,
+      "fin": 10.347
+    },
+    {
+      "texto": "parada:",
+      "inicio": 10.407,
+      "fin": 11.307
+    },
+    {
+      "texto": "Irlanda.",
+      "inicio": 11.387,
+      "fin": 12.027
+    },
+    {
+      "texto": "El",
+      "inicio": 12.347,
+      "fin": 12.987
+    },
+    {
+      "texto": "matemático",
+      "inicio": 13.047,
+      "fin": 13.787
+    },
+    {
+      "texto": "George",
+      "inicio": 13.856,
+      "fin": 14.267
+    },
+    {
+      "texto": "Boole",
+      "inicio": 14.347,
+      "fin": 14.747
+    },
+    {
+      "texto": "quería",
+      "inicio": 14.859,
+      "fin": 15.467
+    },
+    {
+      "texto": "escribir",
+      "inicio": 15.507,
+      "fin": 15.867
+    },
+    {
+      "texto": "las",
+      "inicio": 15.907,
+      "fin": 16.027
+    },
+    {
+      "texto": "leyes",
+      "inicio": 16.08,
+      "fin": 16.347
+    },
+    {
+      "texto": "del",
+      "inicio": 16.387,
+      "fin": 16.507
+    },
+    {
+      "texto": "pensamiento",
+      "inicio": 16.555,
+      "fin": 17.227
+    },
+    {
+      "texto": "con",
+      "inicio": 17.267,
+      "fin": 17.387
+    },
+    {
+      "texto": "matemáticas.",
+      "inicio": 17.427,
+      "fin": 18.347
+    },
+    {
+      "texto": "Inventó",
+      "inicio": 18.484,
+      "fin": 19.387
+    },
+    {
+      "texto": "un",
+      "inicio": 19.414,
+      "fin": 19.467
+    },
+    {
+      "texto": "álgebra",
+      "inicio": 19.507,
+      "fin": 19.947
+    },
+    {
+      "texto": "donde",
+      "inicio": 20.0,
+      "fin": 20.267
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.315,
+      "fin": 20.507
+    },
+    {
+      "texto": "hay",
+      "inicio": 20.527,
+      "fin": 20.587
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.647,
+      "fin": 20.827
+    },
+    {
+      "texto": "valores,",
+      "inicio": 20.887,
+      "fin": 21.547
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 21.595,
+      "fin": 22.187
+    },
+    {
+      "texto": "y",
+      "inicio": 22.307,
+      "fin": 22.427
+    },
+    {
+      "texto": "falso,",
+      "inicio": 22.507,
+      "fin": 23.387
+    },
+    {
+      "texto": "que",
+      "inicio": 23.407,
+      "fin": 23.467
+    },
+    {
+      "texto": "hoy",
+      "inicio": 23.507,
+      "fin": 23.627
+    },
+    {
+      "texto": "escribimos",
+      "inicio": 23.68,
+      "fin": 24.187
+    },
+    {
+      "texto": "como",
+      "inicio": 24.235,
+      "fin": 24.427
+    },
+    {
+      "texto": "uno",
+      "inicio": 24.527,
+      "fin": 24.827
+    },
+    {
+      "texto": "y",
+      "inicio": 24.987,
+      "fin": 25.147
+    },
+    {
+      "texto": "cero,",
+      "inicio": 25.187,
+      "fin": 25.867
+    },
+    {
+      "texto": "y",
+      "inicio": 25.927,
+      "fin": 25.987
+    },
+    {
+      "texto": "operaciones",
+      "inicio": 26.011,
+      "fin": 26.587
+    },
+    {
+      "texto": "como",
+      "inicio": 26.651,
+      "fin": 26.907
+    },
+    {
+      "texto": "y,",
+      "inicio": 27.107,
+      "fin": 27.387
+    },
+    {
+      "texto": "o,",
+      "inicio": 27.587,
+      "fin": 27.867
+    },
+    {
+      "texto": "y",
+      "inicio": 27.987,
+      "fin": 28.107
+    },
+    {
+      "texto": "no.",
+      "inicio": 28.214,
+      "fin": 28.507
+    },
+    {
+      "texto": "En",
+      "inicio": 28.854,
+      "fin": 29.547
+    },
+    {
+      "texto": "su",
+      "inicio": 29.6,
+      "fin": 29.707
+    },
+    {
+      "texto": "época,",
+      "inicio": 29.76,
+      "fin": 30.267
+    },
+    {
+      "texto": "parecía",
+      "inicio": 30.315,
+      "fin": 30.747
+    },
+    {
+      "texto": "pura",
+      "inicio": 30.807,
+      "fin": 31.107
+    },
+    {
+      "texto": "filosofía.",
+      "inicio": 31.137,
+      "fin": 31.787
+    },
+    {
+      "texto": "Segunda",
+      "inicio": 32.127,
+      "fin": 33.387
+    },
+    {
+      "texto": "parada:",
+      "inicio": 33.447,
+      "fin": 33.947
+    },
+    {
+      "texto": "Estados",
+      "inicio": 34.027,
+      "fin": 34.587
+    },
+    {
+      "texto": "Unidos.",
+      "inicio": 34.667,
+      "fin": 35.667
+    },
+    {
+      "texto": "Un",
+      "inicio": 35.84,
+      "fin": 36.187
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 36.247,
+      "fin": 36.827
+    },
+    {
+      "texto": "de",
+      "inicio": 36.854,
+      "fin": 36.907
+    },
+    {
+      "texto": "veintiún",
+      "inicio": 36.934,
+      "fin": 37.307
+    },
+    {
+      "texto": "años,",
+      "inicio": 37.403,
+      "fin": 38.107
+    },
+    {
+      "texto": "Claude",
+      "inicio": 38.164,
+      "fin": 38.507
+    },
+    {
+      "texto": "Shannon,",
+      "inicio": 38.567,
+      "fin": 39.467
+    },
+    {
+      "texto": "se",
+      "inicio": 39.52,
+      "fin": 39.627
+    },
+    {
+      "texto": "dio",
+      "inicio": 39.667,
+      "fin": 39.787
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 39.833,
+      "fin": 40.107
+    },
+    {
+      "texto": "de",
+      "inicio": 40.134,
+      "fin": 40.187
+    },
+    {
+      "texto": "que",
+      "inicio": 40.207,
+      "fin": 40.267
+    },
+    {
+      "texto": "los",
+      "inicio": 40.307,
+      "fin": 40.427
+    },
+    {
+      "texto": "interruptores",
+      "inicio": 40.483,
+      "fin": 41.147
+    },
+    {
+      "texto": "eléctricos",
+      "inicio": 41.207,
+      "fin": 41.867
+    },
+    {
+      "texto": "podían",
+      "inicio": 41.947,
+      "fin": 42.427
+    },
+    {
+      "texto": "seguir",
+      "inicio": 42.461,
+      "fin": 42.667
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 42.76,
+      "fin": 43.707
+    },
+    {
+      "texto": "el",
+      "inicio": 43.787,
+      "fin": 43.947
+    },
+    {
+      "texto": "álgebra",
+      "inicio": 43.987,
+      "fin": 44.347
+    },
+    {
+      "texto": "de",
+      "inicio": 44.4,
+      "fin": 44.507
+    },
+    {
+      "texto": "Boole.",
+      "inicio": 44.56,
+      "fin": 44.907
+    },
+    {
+      "texto": "Lo",
+      "inicio": 45.174,
+      "fin": 45.707
+    },
+    {
+      "texto": "escribió",
+      "inicio": 45.747,
+      "fin": 46.187
+    },
+    {
+      "texto": "en",
+      "inicio": 46.214,
+      "fin": 46.267
+    },
+    {
+      "texto": "su",
+      "inicio": 46.32,
+      "fin": 46.427
+    },
+    {
+      "texto": "tesis",
+      "inicio": 46.48,
+      "fin": 46.747
+    },
+    {
+      "texto": "de",
+      "inicio": 46.774,
+      "fin": 46.827
+    },
+    {
+      "texto": "maestría,",
+      "inicio": 46.88,
+      "fin": 47.867
+    },
+    {
+      "texto": "y",
+      "inicio": 47.947,
+      "fin": 48.027
+    },
+    {
+      "texto": "con",
+      "inicio": 48.067,
+      "fin": 48.187
+    },
+    {
+      "texto": "esa",
+      "inicio": 48.247,
+      "fin": 48.427
+    },
+    {
+      "texto": "idea",
+      "inicio": 48.491,
+      "fin": 48.747
+    },
+    {
+      "texto": "nació",
+      "inicio": 48.787,
+      "fin": 49.107
+    },
+    {
+      "texto": "el",
+      "inicio": 49.12,
+      "fin": 49.147
+    },
+    {
+      "texto": "diseño",
+      "inicio": 49.216,
+      "fin": 49.627
+    },
+    {
+      "texto": "de",
+      "inicio": 49.654,
+      "fin": 49.707
+    },
+    {
+      "texto": "los",
+      "inicio": 49.727,
+      "fin": 49.787
+    },
+    {
+      "texto": "circuitos",
+      "inicio": 49.847,
+      "fin": 50.347
+    },
+    {
+      "texto": "digitales.",
+      "inicio": 50.4,
+      "fin": 51.147
+    },
+    {
+      "texto": "Un",
+      "inicio": 51.414,
+      "fin": 51.947
+    },
+    {
+      "texto": "libro",
+      "inicio": 52.014,
+      "fin": 52.347
+    },
+    {
+      "texto": "de",
+      "inicio": 52.374,
+      "fin": 52.427
+    },
+    {
+      "texto": "lógica",
+      "inicio": 52.467,
+      "fin": 52.987
+    },
+    {
+      "texto": "y",
+      "inicio": 53.147,
+      "fin": 53.307
+    },
+    {
+      "texto": "una",
+      "inicio": 53.347,
+      "fin": 53.467
+    },
+    {
+      "texto": "tesis:",
+      "inicio": 53.56,
+      "fin": 54.587
+    },
+    {
+      "texto": "de",
+      "inicio": 54.614,
+      "fin": 54.667
+    },
+    {
+      "texto": "ahí",
+      "inicio": 54.72,
+      "fin": 54.987
+    },
+    {
+      "texto": "viene",
+      "inicio": 55.054,
+      "fin": 55.387
+    },
+    {
+      "texto": "tu",
+      "inicio": 55.44,
+      "fin": 55.547
+    },
+    {
+      "texto": "computador.",
+      "inicio": 55.604,
+      "fin": 56.347
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Hoy vamos a calcular una probabilidad que parece imposible, y vamos a entender por qué nuestra intuición se equivoca tanto. Te advierto: después de este video, vas a querer preguntarles la fecha de cumpleaños a todos tus compañeros. Yo cumplo años el uno de enero de dos mil trescientos ochenta y ocho. Nadie me gana. Ya veremos, Tempo. Al final te dejo un reto con un salón de treinta.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para estudiantes de noveno a once. Hoy vamos a calcular una probabilidad que parece imposible, y vamos a entender por qué nuestra intuición se equivoca tanto. Te advierto: después de este video, vas a querer preguntarles la fecha de cumpleaños a todos tus compañeros. {tempo}Yo cumplo años el uno de enero de dos mil trescientos ochenta y ocho. Nadie me gana.{/tempo} Ya veremos, Tempo. Al final te dejo un reto con un salón de treinta.",
+  "modelo": "eleven_v3",
+  "duracion": 35.077,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.347,
+      "fin": 1.12
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.2,
+      "fin": 1.84
+    },
+    {
+      "texto": "al",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.04,
+      "fin": 2.24
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.28,
+      "fin": 2.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "que",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 2.766,
+      "fin": 3.28
+    },
+    {
+      "texto": "no",
+      "inicio": 3.387,
+      "fin": 3.6
+    },
+    {
+      "texto": "pasa",
+      "inicio": 3.664,
+      "fin": 3.92
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.08,
+      "fin": 4.76
+    },
+    {
+      "texto": "Soy",
+      "inicio": 4.85,
+      "fin": 5.12
+    },
+    {
+      "texto": "el",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.26,
+      "fin": 5.52
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 5.587,
+      "fin": 6.08
+    },
+    {
+      "texto": "y",
+      "inicio": 6.12,
+      "fin": 6.16
+    },
+    {
+      "texto": "este",
+      "inicio": 6.208,
+      "fin": 6.4
+    },
+    {
+      "texto": "video",
+      "inicio": 6.467,
+      "fin": 6.8
+    },
+    {
+      "texto": "es",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "para",
+      "inicio": 6.992,
+      "fin": 7.12
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 7.18,
+      "fin": 7.84
+    },
+    {
+      "texto": "de",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "noveno",
+      "inicio": 7.96,
+      "fin": 8.4
+    },
+    {
+      "texto": "a",
+      "inicio": 8.56,
+      "fin": 8.72
+    },
+    {
+      "texto": "once.",
+      "inicio": 8.8,
+      "fin": 9.36
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 9.56,
+      "fin": 10.16
+    },
+    {
+      "texto": "vamos",
+      "inicio": 10.2,
+      "fin": 10.4
+    },
+    {
+      "texto": "a",
+      "inicio": 10.44,
+      "fin": 10.48
+    },
+    {
+      "texto": "calcular",
+      "inicio": 10.524,
+      "fin": 10.88
+    },
+    {
+      "texto": "una",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 11.088,
+      "fin": 11.76
+    },
+    {
+      "texto": "que",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "parece",
+      "inicio": 11.989,
+      "fin": 12.4
+    },
+    {
+      "texto": "imposible,",
+      "inicio": 12.533,
+      "fin": 13.84
+    },
+    {
+      "texto": "y",
+      "inicio": 13.88,
+      "fin": 13.92
+    },
+    {
+      "texto": "vamos",
+      "inicio": 13.973,
+      "fin": 14.24
+    },
+    {
+      "texto": "a",
+      "inicio": 14.36,
+      "fin": 14.48
+    },
+    {
+      "texto": "entender",
+      "inicio": 14.507,
+      "fin": 14.72
+    },
+    {
+      "texto": "por",
+      "inicio": 14.82,
+      "fin": 15.12
+    },
+    {
+      "texto": "qué",
+      "inicio": 15.18,
+      "fin": 15.36
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 15.4,
+      "fin": 15.68
+    },
+    {
+      "texto": "intuición",
+      "inicio": 15.72,
+      "fin": 16.24
+    },
+    {
+      "texto": "se",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "equivoca",
+      "inicio": 16.44,
+      "fin": 16.8
+    },
+    {
+      "texto": "tanto.",
+      "inicio": 16.867,
+      "fin": 17.36
+    },
+    {
+      "texto": "Te",
+      "inicio": 17.627,
+      "fin": 18.16
+    },
+    {
+      "texto": "advierto:",
+      "inicio": 18.22,
+      "fin": 18.8
+    },
+    {
+      "texto": "después",
+      "inicio": 18.87,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.387,
+      "fin": 19.44
+    },
+    {
+      "texto": "este",
+      "inicio": 19.472,
+      "fin": 19.6
+    },
+    {
+      "texto": "video,",
+      "inicio": 19.667,
+      "fin": 20.4
+    },
+    {
+      "texto": "vas",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "a",
+      "inicio": 20.6,
+      "fin": 20.64
+    },
+    {
+      "texto": "querer",
+      "inicio": 20.672,
+      "fin": 20.88
+    },
+    {
+      "texto": "preguntarles",
+      "inicio": 20.928,
+      "fin": 21.52
+    },
+    {
+      "texto": "la",
+      "inicio": 21.547,
+      "fin": 21.6
+    },
+    {
+      "texto": "fecha",
+      "inicio": 21.653,
+      "fin": 21.92
+    },
+    {
+      "texto": "de",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "cumpleaños",
+      "inicio": 22.06,
+      "fin": 22.72
+    },
+    {
+      "texto": "a",
+      "inicio": 22.88,
+      "fin": 23.04
+    },
+    {
+      "texto": "todos",
+      "inicio": 23.12,
+      "fin": 23.52
+    },
+    {
+      "texto": "tus",
+      "inicio": 23.56,
+      "fin": 23.68
+    },
+    {
+      "texto": "compañeros.",
+      "inicio": 23.726,
+      "fin": 24.48
+    },
+    {
+      "texto": "Yo",
+      "inicio": 24.73,
+      "fin": 24.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cumplo",
+      "inicio": 24.89,
+      "fin": 25.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años",
+      "inicio": 25.418,
+      "fin": 25.93,
+      "voz": "tempo"
+    },
+    {
+      "texto": "el",
+      "inicio": 25.983,
+      "fin": 26.09,
+      "voz": "tempo"
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.15,
+      "fin": 26.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 26.383,
+      "fin": 26.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "enero",
+      "inicio": 26.543,
+      "fin": 27.13,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 27.183,
+      "fin": 27.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.33,
+      "fin": 27.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 27.51,
+      "fin": 27.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 27.754,
+      "fin": 28.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 28.47,
+      "fin": 28.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 28.85,
+      "fin": 28.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 28.97,
+      "fin": 29.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Nadie",
+      "inicio": 29.81,
+      "fin": 30.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "me",
+      "inicio": 30.303,
+      "fin": 30.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "gana.",
+      "inicio": 30.49,
+      "fin": 30.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Ya",
+      "inicio": 31.077,
+      "fin": 31.157
+    },
+    {
+      "texto": "veremos,",
+      "inicio": 31.197,
+      "fin": 31.757
+    },
+    {
+      "texto": "Tempo.",
+      "inicio": 31.79,
+      "fin": 32.037
+    },
+    {
+      "texto": "Al",
+      "inicio": 32.144,
+      "fin": 32.357
+    },
+    {
+      "texto": "final",
+      "inicio": 32.41,
+      "fin": 32.677
+    },
+    {
+      "texto": "te",
+      "inicio": 32.73,
+      "fin": 32.837
+    },
+    {
+      "texto": "dejo",
+      "inicio": 32.864,
+      "fin": 33.077
+    },
+    {
+      "texto": "un",
+      "inicio": 33.104,
+      "fin": 33.157
+    },
+    {
+      "texto": "reto",
+      "inicio": 33.21,
+      "fin": 33.477
+    },
+    {
+      "texto": "con",
+      "inicio": 33.537,
+      "fin": 33.717
+    },
+    {
+      "texto": "un",
+      "inicio": 33.744,
+      "fin": 33.797
+    },
+    {
+      "texto": "salón",
+      "inicio": 33.857,
+      "fin": 34.117
+    },
+    {
+      "texto": "de",
+      "inicio": 34.17,
+      "fin": 34.277
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 34.337,
+      "fin": 35.077
+    }
+  ]
+}

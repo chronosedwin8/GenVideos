@@ -1,0 +1,590 @@
+{
+  "num": "06",
+  "titulo": "La instrucción del tutor",
+  "texto": "¿Y cómo lo hacemos sin programar nada? Con una instrucción de inicio. Enséñales a tus estudiantes a empezar así: eres mi tutor. No me des la respuesta. Dame una pista a la vez, y hazme una pregunta para que yo piense. Si me equivoco, no me corrijas de una vez: pregúntame por qué lo hice así. Con esa sola instrucción, la conversación cambia por completo. La IA pasa de hacer la tarea a acompañar el razonamiento. Puedes pegar esta instrucción en el tablero o en la primera página de la guía. Y si un estudiante ve que la IA le da la respuesta de todas formas, que se lo recuerde: te pedí pistas, no la respuesta.",
+  "texto_tts": "¿Y cómo lo hacemos sin programar nada? Con una instrucción de inicio. Enséñales a tus estudiantes a empezar así: eres mi tutor. No me des la respuesta. Dame una pista a la vez, y hazme una pregunta para que yo piense. Si me equivoco, no me corrijas de una vez: pregúntame por qué lo hice así. Con esa sola instrucción, la conversación cambia por completo. La IA pasa de hacer la tarea a acompañar el razonamiento. Puedes pegar esta instrucción en el tablero o en la primera página de la guía. Y si un estudiante ve que la IA le da la respuesta de todas formas, que se lo recuerde: te pedí pistas, no la respuesta.",
+  "modelo": "eleven_v3",
+  "duracion": 49.04,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "cómo",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "hacemos",
+      "inicio": 0.44,
+      "fin": 0.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 0.78,
+      "fin": 0.96
+    },
+    {
+      "texto": "programar",
+      "inicio": 1.01,
+      "fin": 1.44
+    },
+    {
+      "texto": "nada?",
+      "inicio": 1.52,
+      "fin": 2.0
+    },
+    {
+      "texto": "Con",
+      "inicio": 2.2,
+      "fin": 2.8
+    },
+    {
+      "texto": "una",
+      "inicio": 2.82,
+      "fin": 2.88
+    },
+    {
+      "texto": "instrucción",
+      "inicio": 2.92,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "inicio.",
+      "inicio": 3.589,
+      "fin": 4.08
+    },
+    {
+      "texto": "Enséñales",
+      "inicio": 4.38,
+      "fin": 5.6
+    },
+    {
+      "texto": "a",
+      "inicio": 5.64,
+      "fin": 5.68
+    },
+    {
+      "texto": "tus",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 5.887,
+      "fin": 6.4
+    },
+    {
+      "texto": "a",
+      "inicio": 6.44,
+      "fin": 6.48
+    },
+    {
+      "texto": "empezar",
+      "inicio": 6.52,
+      "fin": 6.8
+    },
+    {
+      "texto": "así:",
+      "inicio": 6.88,
+      "fin": 7.28
+    },
+    {
+      "texto": "eres",
+      "inicio": 7.467,
+      "fin": 8.0
+    },
+    {
+      "texto": "mi",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "tutor.",
+      "inicio": 8.253,
+      "fin": 8.88
+    },
+    {
+      "texto": "No",
+      "inicio": 9.253,
+      "fin": 10.0
+    },
+    {
+      "texto": "me",
+      "inicio": 10.053,
+      "fin": 10.16
+    },
+    {
+      "texto": "des",
+      "inicio": 10.22,
+      "fin": 10.4
+    },
+    {
+      "texto": "la",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 10.552,
+      "fin": 11.28
+    },
+    {
+      "texto": "Dame",
+      "inicio": 11.472,
+      "fin": 12.24
+    },
+    {
+      "texto": "una",
+      "inicio": 12.36,
+      "fin": 12.72
+    },
+    {
+      "texto": "pista",
+      "inicio": 12.8,
+      "fin": 13.28
+    },
+    {
+      "texto": "a",
+      "inicio": 13.36,
+      "fin": 13.44
+    },
+    {
+      "texto": "la",
+      "inicio": 13.493,
+      "fin": 13.6
+    },
+    {
+      "texto": "vez,",
+      "inicio": 13.7,
+      "fin": 14.16
+    },
+    {
+      "texto": "y",
+      "inicio": 14.56,
+      "fin": 14.96
+    },
+    {
+      "texto": "hazme",
+      "inicio": 15.0,
+      "fin": 15.2
+    },
+    {
+      "texto": "una",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 15.431,
+      "fin": 16.0
+    },
+    {
+      "texto": "para",
+      "inicio": 16.032,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "yo",
+      "inicio": 16.373,
+      "fin": 16.48
+    },
+    {
+      "texto": "piense.",
+      "inicio": 16.533,
+      "fin": 17.12
+    },
+    {
+      "texto": "Si",
+      "inicio": 17.413,
+      "fin": 18.0
+    },
+    {
+      "texto": "me",
+      "inicio": 18.053,
+      "fin": 18.16
+    },
+    {
+      "texto": "equivoco,",
+      "inicio": 18.213,
+      "fin": 18.88
+    },
+    {
+      "texto": "no",
+      "inicio": 19.067,
+      "fin": 19.44
+    },
+    {
+      "texto": "me",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "corrijas",
+      "inicio": 19.58,
+      "fin": 20.08
+    },
+    {
+      "texto": "de",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "una",
+      "inicio": 20.18,
+      "fin": 20.24
+    },
+    {
+      "texto": "vez:",
+      "inicio": 20.34,
+      "fin": 21.36
+    },
+    {
+      "texto": "pregúntame",
+      "inicio": 21.408,
+      "fin": 22.08
+    },
+    {
+      "texto": "por",
+      "inicio": 22.14,
+      "fin": 22.32
+    },
+    {
+      "texto": "qué",
+      "inicio": 22.36,
+      "fin": 22.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.56,
+      "fin": 22.72
+    },
+    {
+      "texto": "hice",
+      "inicio": 22.76,
+      "fin": 22.96
+    },
+    {
+      "texto": "así.",
+      "inicio": 23.06,
+      "fin": 23.44
+    },
+    {
+      "texto": "Con",
+      "inicio": 23.78,
+      "fin": 24.8
+    },
+    {
+      "texto": "esa",
+      "inicio": 24.88,
+      "fin": 25.12
+    },
+    {
+      "texto": "sola",
+      "inicio": 25.216,
+      "fin": 25.6
+    },
+    {
+      "texto": "instrucción,",
+      "inicio": 25.64,
+      "fin": 26.96
+    },
+    {
+      "texto": "la",
+      "inicio": 27.013,
+      "fin": 27.12
+    },
+    {
+      "texto": "conversación",
+      "inicio": 27.17,
+      "fin": 27.84
+    },
+    {
+      "texto": "cambia",
+      "inicio": 27.904,
+      "fin": 28.24
+    },
+    {
+      "texto": "por",
+      "inicio": 28.3,
+      "fin": 28.48
+    },
+    {
+      "texto": "completo.",
+      "inicio": 28.551,
+      "fin": 29.2
+    },
+    {
+      "texto": "La",
+      "inicio": 29.493,
+      "fin": 30.08
+    },
+    {
+      "texto": "IA",
+      "inicio": 30.187,
+      "fin": 30.4
+    },
+    {
+      "texto": "pasa",
+      "inicio": 30.496,
+      "fin": 30.88
+    },
+    {
+      "texto": "de",
+      "inicio": 30.907,
+      "fin": 30.96
+    },
+    {
+      "texto": "hacer",
+      "inicio": 31.0,
+      "fin": 31.2
+    },
+    {
+      "texto": "la",
+      "inicio": 31.253,
+      "fin": 31.36
+    },
+    {
+      "texto": "tarea",
+      "inicio": 31.427,
+      "fin": 31.76
+    },
+    {
+      "texto": "a",
+      "inicio": 32.16,
+      "fin": 32.56
+    },
+    {
+      "texto": "acompañar",
+      "inicio": 32.62,
+      "fin": 33.12
+    },
+    {
+      "texto": "el",
+      "inicio": 33.147,
+      "fin": 33.2
+    },
+    {
+      "texto": "razonamiento.",
+      "inicio": 33.24,
+      "fin": 34.52
+    },
+    {
+      "texto": "Puedes",
+      "inicio": 34.82,
+      "fin": 35.36
+    },
+    {
+      "texto": "pegar",
+      "inicio": 35.4,
+      "fin": 35.6
+    },
+    {
+      "texto": "esta",
+      "inicio": 35.648,
+      "fin": 35.84
+    },
+    {
+      "texto": "instrucción",
+      "inicio": 35.88,
+      "fin": 36.4
+    },
+    {
+      "texto": "en",
+      "inicio": 36.427,
+      "fin": 36.48
+    },
+    {
+      "texto": "el",
+      "inicio": 36.533,
+      "fin": 36.64
+    },
+    {
+      "texto": "tablero",
+      "inicio": 36.7,
+      "fin": 37.2
+    },
+    {
+      "texto": "o",
+      "inicio": 37.32,
+      "fin": 37.44
+    },
+    {
+      "texto": "en",
+      "inicio": 37.467,
+      "fin": 37.52
+    },
+    {
+      "texto": "la",
+      "inicio": 37.573,
+      "fin": 37.68
+    },
+    {
+      "texto": "primera",
+      "inicio": 37.73,
+      "fin": 38.08
+    },
+    {
+      "texto": "página",
+      "inicio": 38.137,
+      "fin": 38.48
+    },
+    {
+      "texto": "de",
+      "inicio": 38.507,
+      "fin": 38.56
+    },
+    {
+      "texto": "la",
+      "inicio": 38.587,
+      "fin": 38.64
+    },
+    {
+      "texto": "guía.",
+      "inicio": 38.72,
+      "fin": 39.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 39.48,
+      "fin": 39.84
+    },
+    {
+      "texto": "si",
+      "inicio": 39.893,
+      "fin": 40.0
+    },
+    {
+      "texto": "un",
+      "inicio": 40.027,
+      "fin": 40.08
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 40.14,
+      "fin": 40.8
+    },
+    {
+      "texto": "ve",
+      "inicio": 40.907,
+      "fin": 41.12
+    },
+    {
+      "texto": "que",
+      "inicio": 41.2,
+      "fin": 41.44
+    },
+    {
+      "texto": "la",
+      "inicio": 41.467,
+      "fin": 41.52
+    },
+    {
+      "texto": "IA",
+      "inicio": 41.627,
+      "fin": 41.84
+    },
+    {
+      "texto": "le",
+      "inicio": 41.893,
+      "fin": 42.0
+    },
+    {
+      "texto": "da",
+      "inicio": 42.053,
+      "fin": 42.16
+    },
+    {
+      "texto": "la",
+      "inicio": 42.187,
+      "fin": 42.24
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 42.288,
+      "fin": 42.72
+    },
+    {
+      "texto": "de",
+      "inicio": 42.773,
+      "fin": 42.88
+    },
+    {
+      "texto": "todas",
+      "inicio": 42.933,
+      "fin": 43.2
+    },
+    {
+      "texto": "formas,",
+      "inicio": 43.257,
+      "fin": 44.08
+    },
+    {
+      "texto": "que",
+      "inicio": 44.1,
+      "fin": 44.16
+    },
+    {
+      "texto": "se",
+      "inicio": 44.213,
+      "fin": 44.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 44.347,
+      "fin": 44.4
+    },
+    {
+      "texto": "recuerde:",
+      "inicio": 44.46,
+      "fin": 45.04
+    },
+    {
+      "texto": "te",
+      "inicio": 45.28,
+      "fin": 45.76
+    },
+    {
+      "texto": "pedí",
+      "inicio": 45.82,
+      "fin": 46.16
+    },
+    {
+      "texto": "pistas,",
+      "inicio": 46.304,
+      "fin": 47.2
+    },
+    {
+      "texto": "no",
+      "inicio": 47.44,
+      "fin": 47.92
+    },
+    {
+      "texto": "la",
+      "inicio": 48.053,
+      "fin": 48.32
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 48.384,
+      "fin": 49.04
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "num": "07",
+  "titulo": "El error típico: «pi es 3,14»",
+  "texto": "Aquí van los errores más comunes. El primero es creer que pi es tres coma catorce. Ese es un buen redondeo, pero no es pi. El segundo es creer que pi es veintidós séptimos. Veintidós séptimos es una aproximación muy buena, pero es una fracción, así que sus decimales se repiten. Y el tercero: creer que cualquier número con decimales infinitos es irracional. Un tercio también tiene decimales infinitos, y es racional. El primer día que veo pi con mis estudiantes, los pongo a medir tapas, platos y baldes con una cuerda. Todos obtienen un poquito más de tres. Y nadie puede creer que sea el mismo número para todos los círculos.",
+  "texto_tts": "Aquí van los errores más comunes. El primero es creer que pi es tres coma catorce. Ese es un buen redondeo, pero no es pi. El segundo es creer que pi es veintidós séptimos. Veintidós séptimos es una aproximación muy buena, pero es una fracción, así que sus decimales se repiten. Y el tercero: creer que cualquier número con decimales infinitos es irracional. Un tercio también tiene decimales infinitos, y es racional. El primer día que veo pi con mis estudiantes, los pongo a medir tapas, platos y baldes con una cuerda. Todos obtienen un poquito más de tres. Y nadie puede creer que sea el mismo número para todos los círculos.",
+  "modelo": "eleven_v3",
+  "duracion": 45.44,
+  "palabras": [
+    {
+      "texto": "Aquí",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "van",
+      "inicio": 0.34,
+      "fin": 0.4
+    },
+    {
+      "texto": "los",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.6,
+      "fin": 0.88
+    },
+    {
+      "texto": "más",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "comunes.",
+      "inicio": 1.1,
+      "fin": 1.68
+    },
+    {
+      "texto": "El",
+      "inicio": 1.973,
+      "fin": 2.56
+    },
+    {
+      "texto": "primero",
+      "inicio": 2.6,
+      "fin": 2.88
+    },
+    {
+      "texto": "es",
+      "inicio": 2.96,
+      "fin": 3.12
+    },
+    {
+      "texto": "creer",
+      "inicio": 3.2,
+      "fin": 3.52
+    },
+    {
+      "texto": "que",
+      "inicio": 3.58,
+      "fin": 3.76
+    },
+    {
+      "texto": "pi",
+      "inicio": 3.867,
+      "fin": 4.08
+    },
+    {
+      "texto": "es",
+      "inicio": 4.187,
+      "fin": 4.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.448,
+      "fin": 4.64
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.688,
+      "fin": 4.88
+    },
+    {
+      "texto": "catorce.",
+      "inicio": 4.96,
+      "fin": 5.76
+    },
+    {
+      "texto": "Ese",
+      "inicio": 5.96,
+      "fin": 6.24
+    },
+    {
+      "texto": "es",
+      "inicio": 6.293,
+      "fin": 6.4
+    },
+    {
+      "texto": "un",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "buen",
+      "inicio": 6.528,
+      "fin": 6.72
+    },
+    {
+      "texto": "redondeo,",
+      "inicio": 6.76,
+      "fin": 7.52
+    },
+    {
+      "texto": "pero",
+      "inicio": 7.552,
+      "fin": 7.68
+    },
+    {
+      "texto": "no",
+      "inicio": 7.733,
+      "fin": 7.84
+    },
+    {
+      "texto": "es",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "pi.",
+      "inicio": 8.027,
+      "fin": 8.56
+    },
+    {
+      "texto": "El",
+      "inicio": 8.827,
+      "fin": 9.36
+    },
+    {
+      "texto": "segundo",
+      "inicio": 9.41,
+      "fin": 9.76
+    },
+    {
+      "texto": "es",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "creer",
+      "inicio": 9.88,
+      "fin": 10.08
+    },
+    {
+      "texto": "que",
+      "inicio": 10.12,
+      "fin": 10.24
+    },
+    {
+      "texto": "pi",
+      "inicio": 10.373,
+      "fin": 10.64
+    },
+    {
+      "texto": "es",
+      "inicio": 10.773,
+      "fin": 11.04
+    },
+    {
+      "texto": "veintidós",
+      "inicio": 11.12,
+      "fin": 11.68
+    },
+    {
+      "texto": "séptimos.",
+      "inicio": 11.76,
+      "fin": 13.28
+    },
+    {
+      "texto": "Veintidós",
+      "inicio": 13.307,
+      "fin": 13.68
+    },
+    {
+      "texto": "séptimos",
+      "inicio": 13.733,
+      "fin": 14.32
+    },
+    {
+      "texto": "es",
+      "inicio": 14.427,
+      "fin": 14.64
+    },
+    {
+      "texto": "una",
+      "inicio": 14.66,
+      "fin": 14.72
+    },
+    {
+      "texto": "aproximación",
+      "inicio": 14.78,
+      "fin": 15.44
+    },
+    {
+      "texto": "muy",
+      "inicio": 15.5,
+      "fin": 15.68
+    },
+    {
+      "texto": "buena,",
+      "inicio": 15.747,
+      "fin": 16.72
+    },
+    {
+      "texto": "pero",
+      "inicio": 16.752,
+      "fin": 16.88
+    },
+    {
+      "texto": "es",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "una",
+      "inicio": 17.0,
+      "fin": 17.12
+    },
+    {
+      "texto": "fracción,",
+      "inicio": 17.173,
+      "fin": 17.92
+    },
+    {
+      "texto": "así",
+      "inicio": 17.98,
+      "fin": 18.16
+    },
+    {
+      "texto": "que",
+      "inicio": 18.18,
+      "fin": 18.24
+    },
+    {
+      "texto": "sus",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "decimales",
+      "inicio": 18.52,
+      "fin": 18.96
+    },
+    {
+      "texto": "se",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "repiten.",
+      "inicio": 19.18,
+      "fin": 19.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 20.4,
+      "fin": 20.88
+    },
+    {
+      "texto": "el",
+      "inicio": 20.907,
+      "fin": 20.96
+    },
+    {
+      "texto": "tercero:",
+      "inicio": 21.04,
+      "fin": 21.6
+    },
+    {
+      "texto": "creer",
+      "inicio": 21.78,
+      "fin": 22.4
+    },
+    {
+      "texto": "que",
+      "inicio": 22.44,
+      "fin": 22.56
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 22.608,
+      "fin": 23.04
+    },
+    {
+      "texto": "número",
+      "inicio": 23.097,
+      "fin": 23.44
+    },
+    {
+      "texto": "con",
+      "inicio": 23.5,
+      "fin": 23.68
+    },
+    {
+      "texto": "decimales",
+      "inicio": 23.74,
+      "fin": 24.24
+    },
+    {
+      "texto": "infinitos",
+      "inicio": 24.3,
+      "fin": 24.96
+    },
+    {
+      "texto": "es",
+      "inicio": 25.093,
+      "fin": 25.36
+    },
+    {
+      "texto": "irracional.",
+      "inicio": 25.44,
+      "fin": 26.48
+    },
+    {
+      "texto": "Un",
+      "inicio": 26.72,
+      "fin": 27.2
+    },
+    {
+      "texto": "tercio",
+      "inicio": 27.3,
+      "fin": 27.84
+    },
+    {
+      "texto": "también",
+      "inicio": 27.9,
+      "fin": 28.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 28.373,
+      "fin": 28.64
+    },
+    {
+      "texto": "decimales",
+      "inicio": 28.68,
+      "fin": 29.12
+    },
+    {
+      "texto": "infinitos,",
+      "inicio": 29.18,
+      "fin": 30.04
+    },
+    {
+      "texto": "y",
+      "inicio": 30.14,
+      "fin": 30.24
+    },
+    {
+      "texto": "es",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "racional.",
+      "inicio": 30.46,
+      "fin": 31.28
+    },
+    {
+      "texto": "El",
+      "inicio": 31.387,
+      "fin": 31.6
+    },
+    {
+      "texto": "primer",
+      "inicio": 31.634,
+      "fin": 31.84
+    },
+    {
+      "texto": "día",
+      "inicio": 31.9,
+      "fin": 32.08
+    },
+    {
+      "texto": "que",
+      "inicio": 32.12,
+      "fin": 32.24
+    },
+    {
+      "texto": "veo",
+      "inicio": 32.293,
+      "fin": 32.48
+    },
+    {
+      "texto": "pi",
+      "inicio": 32.56,
+      "fin": 32.72
+    },
+    {
+      "texto": "con",
+      "inicio": 32.76,
+      "fin": 32.88
+    },
+    {
+      "texto": "mis",
+      "inicio": 32.92,
+      "fin": 33.04
+    },
+    {
+      "texto": "estudiantes,",
+      "inicio": 33.107,
+      "fin": 34.0
+    },
+    {
+      "texto": "los",
+      "inicio": 34.04,
+      "fin": 34.16
+    },
+    {
+      "texto": "pongo",
+      "inicio": 34.2,
+      "fin": 34.4
+    },
+    {
+      "texto": "a",
+      "inicio": 34.44,
+      "fin": 34.48
+    },
+    {
+      "texto": "medir",
+      "inicio": 34.52,
+      "fin": 34.8
+    },
+    {
+      "texto": "tapas,",
+      "inicio": 34.9,
+      "fin": 35.6
+    },
+    {
+      "texto": "platos",
+      "inicio": 35.653,
+      "fin": 36.16
+    },
+    {
+      "texto": "y",
+      "inicio": 36.28,
+      "fin": 36.4
+    },
+    {
+      "texto": "baldes",
+      "inicio": 36.464,
+      "fin": 36.88
+    },
+    {
+      "texto": "con",
+      "inicio": 36.92,
+      "fin": 37.04
+    },
+    {
+      "texto": "una",
+      "inicio": 37.08,
+      "fin": 37.2
+    },
+    {
+      "texto": "cuerda.",
+      "inicio": 37.248,
+      "fin": 37.84
+    },
+    {
+      "texto": "Todos",
+      "inicio": 38.013,
+      "fin": 38.88
+    },
+    {
+      "texto": "obtienen",
+      "inicio": 38.94,
+      "fin": 39.28
+    },
+    {
+      "texto": "un",
+      "inicio": 39.333,
+      "fin": 39.44
+    },
+    {
+      "texto": "poquito",
+      "inicio": 39.493,
+      "fin": 39.84
+    },
+    {
+      "texto": "más",
+      "inicio": 39.88,
+      "fin": 40.0
+    },
+    {
+      "texto": "de",
+      "inicio": 40.027,
+      "fin": 40.08
+    },
+    {
+      "texto": "tres.",
+      "inicio": 40.16,
+      "fin": 40.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.12,
+      "fin": 41.44
+    },
+    {
+      "texto": "nadie",
+      "inicio": 41.5,
+      "fin": 41.84
+    },
+    {
+      "texto": "puede",
+      "inicio": 41.893,
+      "fin": 42.16
+    },
+    {
+      "texto": "creer",
+      "inicio": 42.22,
+      "fin": 42.48
+    },
+    {
+      "texto": "que",
+      "inicio": 42.54,
+      "fin": 42.72
+    },
+    {
+      "texto": "sea",
+      "inicio": 42.78,
+      "fin": 42.96
+    },
+    {
+      "texto": "el",
+      "inicio": 42.987,
+      "fin": 43.04
+    },
+    {
+      "texto": "mismo",
+      "inicio": 43.093,
+      "fin": 43.36
+    },
+    {
+      "texto": "número",
+      "inicio": 43.429,
+      "fin": 43.84
+    },
+    {
+      "texto": "para",
+      "inicio": 43.888,
+      "fin": 44.08
+    },
+    {
+      "texto": "todos",
+      "inicio": 44.133,
+      "fin": 44.4
+    },
+    {
+      "texto": "los",
+      "inicio": 44.44,
+      "fin": 44.56
+    },
+    {
+      "texto": "círculos.",
+      "inicio": 44.613,
+      "fin": 45.44
+    }
+  ]
+}

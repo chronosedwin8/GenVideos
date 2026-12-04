@@ -1,0 +1,320 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Es mediodía. De repente, el cielo se pone oscuro, aparecen algunas estrellas y los pájaros se quedan callados. ¡Parece de noche! Es un eclipse total de Sol: la Luna tapó al Sol por completo. Pero aquí hay un misterio. El Sol es gigantesco, y la Luna es muchísimo más pequeña. ¿Cómo puede algo tan pequeño tapar algo tan enorme? Hoy lo resolvemos.",
+  "texto_tts": "Es mediodía. De repente, el cielo se pone oscuro, aparecen algunas estrellas y los pájaros se quedan callados. ¡Parece de noche! Es un eclipse total de Sol: la Luna tapó al Sol por completo. Pero aquí hay un misterio. El Sol es gigantesco, y la Luna es muchísimo más pequeña. ¿Cómo puede algo tan pequeño tapar algo tan enorme? Hoy lo resolvemos.",
+  "modelo": "eleven_v3",
+  "duracion": 31.6,
+  "palabras": [
+    {
+      "texto": "Es",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "mediodía.",
+      "inicio": 0.14,
+      "fin": 0.96
+    },
+    {
+      "texto": "De",
+      "inicio": 1.307,
+      "fin": 2.0
+    },
+    {
+      "texto": "repente,",
+      "inicio": 2.06,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.853,
+      "fin": 2.96
+    },
+    {
+      "texto": "cielo",
+      "inicio": 3.04,
+      "fin": 3.36
+    },
+    {
+      "texto": "se",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "pone",
+      "inicio": 3.56,
+      "fin": 3.76
+    },
+    {
+      "texto": "oscuro,",
+      "inicio": 3.82,
+      "fin": 5.04
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 5.093,
+      "fin": 5.6
+    },
+    {
+      "texto": "algunas",
+      "inicio": 5.65,
+      "fin": 6.0
+    },
+    {
+      "texto": "estrellas",
+      "inicio": 6.08,
+      "fin": 7.04
+    },
+    {
+      "texto": "y",
+      "inicio": 7.32,
+      "fin": 7.6
+    },
+    {
+      "texto": "los",
+      "inicio": 7.64,
+      "fin": 7.76
+    },
+    {
+      "texto": "pájaros",
+      "inicio": 7.84,
+      "fin": 8.24
+    },
+    {
+      "texto": "se",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "quedan",
+      "inicio": 8.368,
+      "fin": 8.64
+    },
+    {
+      "texto": "callados.",
+      "inicio": 8.688,
+      "fin": 9.36
+    },
+    {
+      "texto": "¡Parece",
+      "inicio": 9.8,
+      "fin": 10.56
+    },
+    {
+      "texto": "de",
+      "inicio": 10.613,
+      "fin": 10.72
+    },
+    {
+      "texto": "noche!",
+      "inicio": 10.8,
+      "fin": 11.36
+    },
+    {
+      "texto": "Es",
+      "inicio": 11.707,
+      "fin": 12.4
+    },
+    {
+      "texto": "un",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 12.55,
+      "fin": 13.04
+    },
+    {
+      "texto": "total",
+      "inicio": 13.12,
+      "fin": 13.52
+    },
+    {
+      "texto": "de",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "Sol:",
+      "inicio": 13.72,
+      "fin": 14.88
+    },
+    {
+      "texto": "la",
+      "inicio": 14.933,
+      "fin": 15.04
+    },
+    {
+      "texto": "Luna",
+      "inicio": 15.104,
+      "fin": 15.36
+    },
+    {
+      "texto": "tapó",
+      "inicio": 15.42,
+      "fin": 15.68
+    },
+    {
+      "texto": "al",
+      "inicio": 15.733,
+      "fin": 15.84
+    },
+    {
+      "texto": "Sol",
+      "inicio": 15.9,
+      "fin": 16.08
+    },
+    {
+      "texto": "por",
+      "inicio": 16.12,
+      "fin": 16.24
+    },
+    {
+      "texto": "completo.",
+      "inicio": 16.311,
+      "fin": 16.96
+    },
+    {
+      "texto": "Pero",
+      "inicio": 17.168,
+      "fin": 18.0
+    },
+    {
+      "texto": "aquí",
+      "inicio": 18.032,
+      "fin": 18.16
+    },
+    {
+      "texto": "hay",
+      "inicio": 18.2,
+      "fin": 18.32
+    },
+    {
+      "texto": "un",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "misterio.",
+      "inicio": 18.44,
+      "fin": 19.2
+    },
+    {
+      "texto": "El",
+      "inicio": 19.493,
+      "fin": 20.08
+    },
+    {
+      "texto": "Sol",
+      "inicio": 20.18,
+      "fin": 20.48
+    },
+    {
+      "texto": "es",
+      "inicio": 20.587,
+      "fin": 20.8
+    },
+    {
+      "texto": "gigantesco,",
+      "inicio": 20.88,
+      "fin": 21.84
+    },
+    {
+      "texto": "y",
+      "inicio": 22.16,
+      "fin": 22.48
+    },
+    {
+      "texto": "la",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "Luna",
+      "inicio": 22.704,
+      "fin": 22.96
+    },
+    {
+      "texto": "es",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "texto": "muchísimo",
+      "inicio": 23.28,
+      "fin": 23.92
+    },
+    {
+      "texto": "más",
+      "inicio": 23.98,
+      "fin": 24.16
+    },
+    {
+      "texto": "pequeña.",
+      "inicio": 24.213,
+      "fin": 24.8
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 25.28,
+      "fin": 25.92
+    },
+    {
+      "texto": "puede",
+      "inicio": 25.987,
+      "fin": 26.32
+    },
+    {
+      "texto": "algo",
+      "inicio": 26.384,
+      "fin": 26.64
+    },
+    {
+      "texto": "tan",
+      "inicio": 26.7,
+      "fin": 26.88
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 26.947,
+      "fin": 27.6
+    },
+    {
+      "texto": "tapar",
+      "inicio": 27.72,
+      "fin": 28.24
+    },
+    {
+      "texto": "algo",
+      "inicio": 28.336,
+      "fin": 28.72
+    },
+    {
+      "texto": "tan",
+      "inicio": 28.76,
+      "fin": 28.88
+    },
+    {
+      "texto": "enorme?",
+      "inicio": 28.949,
+      "fin": 29.52
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 29.78,
+      "fin": 30.56
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.587,
+      "fin": 30.64
+    },
+    {
+      "texto": "resolvemos.",
+      "inicio": 30.7,
+      "fin": 31.6
+    }
+  ]
+}

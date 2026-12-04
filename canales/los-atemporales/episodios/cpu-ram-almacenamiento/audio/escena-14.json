@@ -1,0 +1,365 @@
+{
+  "num": "14",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. En nuestra cocina, la CPU es… A, la despensa. B, el chef. C, el mesón. ¡Es la B, el chef! Pregunta dos. ¿Qué se borra cuando apagas el computador? A, la RAM. B, el almacenamiento. ¡La A, la RAM! Por eso hay que guardar. Pregunta tres, para Mateo. Los ciento veintiocho gigas del celular, ¿son RAM o almacenamiento? ¡Almacenamiento! Muy bien, Mateo. ¿Y tú, cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. En nuestra cocina, la CPU es… A, la despensa. B, el chef. C, el mesón. ¡Es la B, el chef! Pregunta dos. ¿Qué se borra cuando apagas el computador? A, la RAM. B, el almacenamiento. ¡La A, la RAM! Por eso hay que guardar. Pregunta tres, para Mateo. Los ciento veintiocho gigas del celular, ¿son RAM o almacenamiento? [cheerfully] ¡Almacenamiento! Muy bien, Mateo. ¿Y tú, cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 42.651,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.373,
+      "fin": 0.48
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.608,
+      "fin": 1.2
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.4,
+      "fin": 2.08
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.18,
+      "fin": 2.56
+    },
+    {
+      "texto": "En",
+      "inicio": 2.8,
+      "fin": 3.28
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 3.33,
+      "fin": 3.68
+    },
+    {
+      "texto": "cocina,",
+      "inicio": 3.76,
+      "fin": 4.4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.453,
+      "fin": 4.56
+    },
+    {
+      "texto": "CPU",
+      "inicio": 4.72,
+      "fin": 5.2
+    },
+    {
+      "texto": "es…",
+      "inicio": 5.36,
+      "fin": 5.92
+    },
+    {
+      "texto": "A,",
+      "inicio": 6.08,
+      "fin": 6.32
+    },
+    {
+      "texto": "la",
+      "inicio": 6.48,
+      "fin": 6.8
+    },
+    {
+      "texto": "despensa.",
+      "inicio": 6.864,
+      "fin": 7.68
+    },
+    {
+      "texto": "B,",
+      "inicio": 8.08,
+      "fin": 8.64
+    },
+    {
+      "texto": "el",
+      "inicio": 8.773,
+      "fin": 9.04
+    },
+    {
+      "texto": "chef.",
+      "inicio": 9.152,
+      "fin": 10.12
+    },
+    {
+      "texto": "C,",
+      "inicio": 10.38,
+      "fin": 10.92
+    },
+    {
+      "texto": "el",
+      "inicio": 11.013,
+      "fin": 11.2
+    },
+    {
+      "texto": "mesón.",
+      "inicio": 11.28,
+      "fin": 11.92
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 12.44,
+      "fin": 13.12
+    },
+    {
+      "texto": "la",
+      "inicio": 13.173,
+      "fin": 13.28
+    },
+    {
+      "texto": "B,",
+      "inicio": 13.48,
+      "fin": 13.76
+    },
+    {
+      "texto": "el",
+      "inicio": 13.867,
+      "fin": 14.08
+    },
+    {
+      "texto": "chef!",
+      "inicio": 14.208,
+      "fin": 14.8
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 15.24,
+      "fin": 16.08
+    },
+    {
+      "texto": "dos.",
+      "inicio": 16.2,
+      "fin": 16.72
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 17.0,
+      "fin": 17.36
+    },
+    {
+      "texto": "se",
+      "inicio": 17.413,
+      "fin": 17.52
+    },
+    {
+      "texto": "borra",
+      "inicio": 17.58,
+      "fin": 17.92
+    },
+    {
+      "texto": "cuando",
+      "inicio": 17.966,
+      "fin": 18.24
+    },
+    {
+      "texto": "apagas",
+      "inicio": 18.293,
+      "fin": 18.72
+    },
+    {
+      "texto": "el",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "computador?",
+      "inicio": 18.857,
+      "fin": 19.68
+    },
+    {
+      "texto": "A,",
+      "inicio": 20.12,
+      "fin": 20.64
+    },
+    {
+      "texto": "la",
+      "inicio": 20.8,
+      "fin": 21.12
+    },
+    {
+      "texto": "RAM.",
+      "inicio": 21.24,
+      "fin": 21.601
+    },
+    {
+      "texto": "B,",
+      "inicio": 22.12,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.96,
+      "fin": 23.12
+    },
+    {
+      "texto": "almacenamiento.",
+      "inicio": 23.18,
+      "fin": 24.24
+    },
+    {
+      "texto": "¡La",
+      "inicio": 24.64,
+      "fin": 25.12
+    },
+    {
+      "texto": "A,",
+      "inicio": 25.32,
+      "fin": 25.68
+    },
+    {
+      "texto": "la",
+      "inicio": 25.76,
+      "fin": 25.92
+    },
+    {
+      "texto": "RAM!",
+      "inicio": 26.04,
+      "fin": 26.56
+    },
+    {
+      "texto": "Por",
+      "inicio": 26.66,
+      "fin": 26.96
+    },
+    {
+      "texto": "eso",
+      "inicio": 27.02,
+      "fin": 27.2
+    },
+    {
+      "texto": "hay",
+      "inicio": 27.22,
+      "fin": 27.28
+    },
+    {
+      "texto": "que",
+      "inicio": 27.32,
+      "fin": 27.44
+    },
+    {
+      "texto": "guardar.",
+      "inicio": 27.51,
+      "fin": 28.08
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 28.52,
+      "fin": 29.36
+    },
+    {
+      "texto": "tres,",
+      "inicio": 29.456,
+      "fin": 29.92
+    },
+    {
+      "texto": "para",
+      "inicio": 29.968,
+      "fin": 30.16
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 30.24,
+      "fin": 30.8
+    },
+    {
+      "texto": "Los",
+      "inicio": 31.0,
+      "fin": 31.6
+    },
+    {
+      "texto": "ciento",
+      "inicio": 31.68,
+      "fin": 31.92
+    },
+    {
+      "texto": "veintiocho",
+      "inicio": 31.973,
+      "fin": 32.48
+    },
+    {
+      "texto": "gigas",
+      "inicio": 32.58,
+      "fin": 33.04
+    },
+    {
+      "texto": "del",
+      "inicio": 33.1,
+      "fin": 33.28
+    },
+    {
+      "texto": "celular,",
+      "inicio": 33.35,
+      "fin": 34.32
+    },
+    {
+      "texto": "¿son",
+      "inicio": 34.36,
+      "fin": 34.56
+    },
+    {
+      "texto": "RAM",
+      "inicio": 34.68,
+      "fin": 35.04
+    },
+    {
+      "texto": "o",
+      "inicio": 35.2,
+      "fin": 35.36
+    },
+    {
+      "texto": "almacenamiento?",
+      "inicio": 35.42,
+      "fin": 36.48
+    },
+    {
+      "texto": "¡Almacenamiento!",
+      "inicio": 37.371,
+      "fin": 38.651
+    },
+    {
+      "texto": "Muy",
+      "inicio": 38.811,
+      "fin": 39.051
+    },
+    {
+      "texto": "bien,",
+      "inicio": 39.115,
+      "fin": 39.451
+    },
+    {
+      "texto": "Mateo.",
+      "inicio": 39.515,
+      "fin": 40.011
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 40.291,
+      "fin": 40.571
+    },
+    {
+      "texto": "tú,",
+      "inicio": 40.678,
+      "fin": 40.971
+    },
+    {
+      "texto": "cuántas",
+      "inicio": 41.158,
+      "fin": 41.771
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 41.824,
+      "fin": 42.651
+    }
+  ]
+}

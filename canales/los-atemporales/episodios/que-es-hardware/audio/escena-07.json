@@ -1,0 +1,410 @@
+{
+  "num": "07",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo dice que esta caja grande se llama CPU. ¡Casi, Mateo! Y no eres el único. En mis clases pregunto: ¿dónde está la CPU? Y casi todos mis estudiantes señalan la torre completa. Pero la caja se llama gabinete, o case. La CPU es un chip pequeñito que vive adentro de esa caja. Es como decir que la casa es el cerebro de la familia. La casa guarda a la familia, pero no piensa. Ahora vamos a abrir esa caja.",
+  "texto_tts": "[laughs] Mateo dice que esta caja grande se llama CPU. ¡Casi, Mateo! Y no eres el único.  En mis clases pregunto: ¿dónde está la CPU? Y casi todos mis estudiantes señalan la torre completa. Pero la caja se llama gabinete, o case. La CPU es un chip pequeñito que vive adentro de esa caja. Es como decir que la casa es el cerebro de la familia. La casa guarda a la familia, pero no piensa. Ahora vamos a abrir esa caja.",
+  "modelo": "eleven_v3",
+  "duracion": 35.52,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.448,
+      "fin": 1.04
+    },
+    {
+      "texto": "dice",
+      "inicio": 1.104,
+      "fin": 1.36
+    },
+    {
+      "texto": "que",
+      "inicio": 1.42,
+      "fin": 1.6
+    },
+    {
+      "texto": "esta",
+      "inicio": 1.648,
+      "fin": 1.84
+    },
+    {
+      "texto": "caja",
+      "inicio": 1.92,
+      "fin": 2.24
+    },
+    {
+      "texto": "grande",
+      "inicio": 2.297,
+      "fin": 2.64
+    },
+    {
+      "texto": "se",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "llama",
+      "inicio": 2.92,
+      "fin": 3.12
+    },
+    {
+      "texto": "CPU.",
+      "inicio": 3.32,
+      "fin": 4.0
+    },
+    {
+      "texto": "¡Casi,",
+      "inicio": 4.04,
+      "fin": 4.48
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 4.544,
+      "fin": 5.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 5.28,
+      "fin": 5.52
+    },
+    {
+      "texto": "no",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "eres",
+      "inicio": 5.653,
+      "fin": 5.92
+    },
+    {
+      "texto": "el",
+      "inicio": 5.973,
+      "fin": 6.08
+    },
+    {
+      "texto": "único.",
+      "inicio": 6.147,
+      "fin": 6.56
+    },
+    {
+      "texto": "En",
+      "inicio": 7.093,
+      "fin": 7.36
+    },
+    {
+      "texto": "mis",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "clases",
+      "inicio": 7.577,
+      "fin": 7.92
+    },
+    {
+      "texto": "pregunto:",
+      "inicio": 8.0,
+      "fin": 8.8
+    },
+    {
+      "texto": "¿dónde",
+      "inicio": 8.92,
+      "fin": 9.28
+    },
+    {
+      "texto": "está",
+      "inicio": 9.328,
+      "fin": 9.52
+    },
+    {
+      "texto": "la",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "CPU?",
+      "inicio": 9.82,
+      "fin": 10.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.64,
+      "fin": 10.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 11.04,
+      "fin": 11.36
+    },
+    {
+      "texto": "todos",
+      "inicio": 11.427,
+      "fin": 11.76
+    },
+    {
+      "texto": "mis",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 11.987,
+      "fin": 12.72
+    },
+    {
+      "texto": "señalan",
+      "inicio": 12.8,
+      "fin": 13.28
+    },
+    {
+      "texto": "la",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "torre",
+      "inicio": 13.5,
+      "fin": 13.84
+    },
+    {
+      "texto": "completa.",
+      "inicio": 13.92,
+      "fin": 14.64
+    },
+    {
+      "texto": "Pero",
+      "inicio": 14.816,
+      "fin": 15.52
+    },
+    {
+      "texto": "la",
+      "inicio": 15.547,
+      "fin": 15.6
+    },
+    {
+      "texto": "caja",
+      "inicio": 15.68,
+      "fin": 16.0
+    },
+    {
+      "texto": "se",
+      "inicio": 16.08,
+      "fin": 16.24
+    },
+    {
+      "texto": "llama",
+      "inicio": 16.293,
+      "fin": 16.56
+    },
+    {
+      "texto": "gabinete,",
+      "inicio": 16.68,
+      "fin": 17.92
+    },
+    {
+      "texto": "o",
+      "inicio": 17.96,
+      "fin": 18.0
+    },
+    {
+      "texto": "case.",
+      "inicio": 18.16,
+      "fin": 18.96
+    },
+    {
+      "texto": "La",
+      "inicio": 19.173,
+      "fin": 19.6
+    },
+    {
+      "texto": "CPU",
+      "inicio": 19.76,
+      "fin": 20.24
+    },
+    {
+      "texto": "es",
+      "inicio": 20.347,
+      "fin": 20.56
+    },
+    {
+      "texto": "un",
+      "inicio": 20.64,
+      "fin": 20.8
+    },
+    {
+      "texto": "chip",
+      "inicio": 20.88,
+      "fin": 21.2
+    },
+    {
+      "texto": "pequeñito",
+      "inicio": 21.267,
+      "fin": 22.0
+    },
+    {
+      "texto": "que",
+      "inicio": 22.06,
+      "fin": 22.24
+    },
+    {
+      "texto": "vive",
+      "inicio": 22.32,
+      "fin": 22.64
+    },
+    {
+      "texto": "adentro",
+      "inicio": 22.773,
+      "fin": 23.36
+    },
+    {
+      "texto": "de",
+      "inicio": 23.413,
+      "fin": 23.52
+    },
+    {
+      "texto": "esa",
+      "inicio": 23.56,
+      "fin": 23.68
+    },
+    {
+      "texto": "caja.",
+      "inicio": 23.76,
+      "fin": 24.24
+    },
+    {
+      "texto": "Es",
+      "inicio": 24.48,
+      "fin": 24.96
+    },
+    {
+      "texto": "como",
+      "inicio": 25.024,
+      "fin": 25.28
+    },
+    {
+      "texto": "decir",
+      "inicio": 25.347,
+      "fin": 25.68
+    },
+    {
+      "texto": "que",
+      "inicio": 25.74,
+      "fin": 25.92
+    },
+    {
+      "texto": "la",
+      "inicio": 25.973,
+      "fin": 26.08
+    },
+    {
+      "texto": "casa",
+      "inicio": 26.192,
+      "fin": 26.64
+    },
+    {
+      "texto": "es",
+      "inicio": 26.773,
+      "fin": 27.04
+    },
+    {
+      "texto": "el",
+      "inicio": 27.093,
+      "fin": 27.2
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 27.296,
+      "fin": 27.84
+    },
+    {
+      "texto": "de",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "la",
+      "inicio": 27.947,
+      "fin": 28.0
+    },
+    {
+      "texto": "familia.",
+      "inicio": 28.08,
+      "fin": 28.72
+    },
+    {
+      "texto": "La",
+      "inicio": 28.96,
+      "fin": 29.44
+    },
+    {
+      "texto": "casa",
+      "inicio": 29.536,
+      "fin": 29.92
+    },
+    {
+      "texto": "guarda",
+      "inicio": 30.0,
+      "fin": 30.48
+    },
+    {
+      "texto": "a",
+      "inicio": 30.52,
+      "fin": 30.56
+    },
+    {
+      "texto": "la",
+      "inicio": 30.587,
+      "fin": 30.64
+    },
+    {
+      "texto": "familia,",
+      "inicio": 30.72,
+      "fin": 31.52
+    },
+    {
+      "texto": "pero",
+      "inicio": 31.568,
+      "fin": 31.76
+    },
+    {
+      "texto": "no",
+      "inicio": 31.813,
+      "fin": 31.92
+    },
+    {
+      "texto": "piensa.",
+      "inicio": 32.0,
+      "fin": 32.72
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 32.96,
+      "fin": 33.68
+    },
+    {
+      "texto": "vamos",
+      "inicio": 33.773,
+      "fin": 34.24
+    },
+    {
+      "texto": "a",
+      "inicio": 34.28,
+      "fin": 34.32
+    },
+    {
+      "texto": "abrir",
+      "inicio": 34.387,
+      "fin": 34.72
+    },
+    {
+      "texto": "esa",
+      "inicio": 34.78,
+      "fin": 34.96
+    },
+    {
+      "texto": "caja.",
+      "inicio": 35.04,
+      "fin": 35.52
+    }
+  ]
+}

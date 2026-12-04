@@ -1,0 +1,79 @@
+{
+  "titulo": "¿Cómo encender un LED con una pila? Construye tu primer circuito eléctrico (para niños)",
+  "titulos_alternativos": [],
+  "creado_para_ninos": true,
+  "intro": "Mateo tiene un LED, dos pilas y unos cables. Los conecta… y nada. ¡Está dañado!, dice. Pero Sofi le da la vuelta al LED, y ¡se enciende! ¿Qué pasó? Un LED tiene un lado correcto, y la electricidad necesita un camino completo. Hoy vas a construir tu primer circuito eléctrico, y vas a entender cada una de sus partes. Un video animado de ciencia para niños y niñas de 4.º a 6.º grado.",
+  "aprenderas": [
+    "¿Qué es un circuito?",
+    "Las partes del circuito",
+    "El LED tiene un lado correcto",
+    "La resistencia: el guardián del LED",
+    "El error de Mateo: ¡está dañado!",
+    "¡Manos a la obra! Construye el circuito"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "¿Qué es un circuito?",
+    "04": "Las partes del circuito",
+    "05": "El LED tiene un lado correcto",
+    "06": "La resistencia: el guardián del LED",
+    "07": "El error de Mateo: ¡está dañado!",
+    "08": "¡Manos a la obra! Construye el circuito",
+    "09": "Detectives: ¿qué conduce la electricidad?",
+    "10": "Caso actual: el mundo cambió sus bombillos",
+    "11": "Curiosidad histórica: la primera lucecita roja",
+    "12": "Reto final",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Un circuito necesita una fuente (pila), un camino cerrado (cables) y un receptor (LED). Si se abre, la corriente se detiene. Fuente: https://www.colombiaaprende.edu.co/ (DBA de Ciencias, energía eléctrica) · https://learn.sparkfun.com/tutorials/what-is-a-circuit",
+    "El LED es un diodo: deja pasar la corriente en un solo sentido. La pata larga (ánodo) va al + y el lado plano del borde marca el cátodo (−). Fuente: https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds",
+    "Los LED gastan al menos un 75 % menos de energía que los bombillos incandescentes. Fuente: https://www.energy.gov/energysaver/led-lighting",
+    "Caso actual — según IEA-4E (2025), la iluminación pasó de ~19 % del consumo eléctrico mundial en 2000 a ~12 % en 2025, en gran parte gracias a los LED. Fuente: https://www.iea-4e.org/ssl/news/the-role-of-led-lighting-in-climate/",
+    "Nick Holonyak creó el primer LED de luz visible (rojo) en 1962. El LED azul (Akasaki, Amano y Nakamura) ganó el Nobel de Física de 2014 y permitió hacer luz blanca. Fuentes: https://www.britannica.com/biography/Nick-Holonyak-Jr · https://www.nobelprize.org/prizes/physics/2014/summary/"
+  ],
+  "hashtags": [
+    "#ParaNiños",
+    "#Ciencias",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "cómo encender un LED",
+    "circuito eléctrico para niños",
+    "ciencias para niños",
+    "circuito simple",
+    "polaridad del LED",
+    "resistencia",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Electrónica básica",
+  "programar": "2027-03-13 09:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "¿Tu LED no enciende? Pata larga al más 💡 #shorts",
+      "descripcion": "Un LED es como una calle de un solo sentido: la electricidad solo pasa en una dirección. Su pata larga va al más de la pila, y la corta, al menos. Si lo pones al revés, no se enciende, pero con dos pilas tampoco se daña. Dale la vuelta y listo. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "cómo encender un LED",
+        "circuito eléctrico para niños",
+        "ciencias para niños"
+      ],
+      "programar": "2027-03-14 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "¿Qué conduce la electricidad? Haz la prueba #shorts",
+      "descripcion": "Abre tu circuito y pon cada objeto en el hueco. Con el clip, ¡se enciende! Con la moneda, también. Los metales son conductores: dejan pasar la electricidad. Con la goma de borrar o con una regla de plástico, no se enciende: son aislantes. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "cómo encender un LED",
+        "circuito eléctrico para niños",
+        "ciencias para niños"
+      ],
+      "programar": "2027-03-15 18:00"
+    }
+  ]
+}

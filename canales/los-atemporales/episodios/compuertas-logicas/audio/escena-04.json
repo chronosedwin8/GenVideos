@@ -1,0 +1,545 @@
+{
+  "num": "04",
+  "titulo": "La compuerta NOT: la que lleva la contraria",
+  "texto": "Ahora las compuertas. Una compuerta lógica es un circuito pequeño, hecho con transistores, que recibe bits y entrega un bit como respuesta. La más sencilla es la compuerta NOT, que en español quiere decir no. Lleva la contraria. Si le entra un uno, sale un cero. Si le entra un cero, sale un uno. ¿Dónde se usa? Piensa en el alumbrado público. Tiene un sensor que detecta si es de día. Si es de día, el sensor da uno, y la compuerta NOT lo convierte en cero: la lámpara se apaga. Cuando llega la noche, el sensor da cero, y la lámpara recibe un uno: se enciende.",
+  "texto_tts": "Ahora las compuertas. Una compuerta lógica es un circuito pequeño, hecho con transistores, que recibe bits y entrega un bit como respuesta. La más sencilla es la compuerta NOT, que en español quiere decir no. Lleva la contraria. Si le entra un uno, sale un cero. Si le entra un cero, sale un uno. ¿Dónde se usa? Piensa en el alumbrado público. Tiene un sensor que detecta si es de día. Si es de día, el sensor da uno, y la compuerta NOT lo convierte en cero: la lámpara se apaga. Cuando llega la noche, el sensor da cero, y la lámpara recibe un uno: se enciende.",
+  "modelo": "eleven_v3",
+  "duracion": 42.32,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "las",
+      "inicio": 0.32,
+      "fin": 0.56
+    },
+    {
+      "texto": "compuertas.",
+      "inicio": 0.624,
+      "fin": 1.36
+    },
+    {
+      "texto": "Una",
+      "inicio": 1.44,
+      "fin": 1.68
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 1.744,
+      "fin": 2.32
+    },
+    {
+      "texto": "lógica",
+      "inicio": 2.4,
+      "fin": 2.88
+    },
+    {
+      "texto": "es",
+      "inicio": 3.013,
+      "fin": 3.28
+    },
+    {
+      "texto": "un",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "circuito",
+      "inicio": 3.43,
+      "fin": 4.0
+    },
+    {
+      "texto": "pequeño,",
+      "inicio": 4.067,
+      "fin": 4.72
+    },
+    {
+      "texto": "hecho",
+      "inicio": 4.76,
+      "fin": 4.96
+    },
+    {
+      "texto": "con",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "transistores,",
+      "inicio": 5.173,
+      "fin": 6.56
+    },
+    {
+      "texto": "que",
+      "inicio": 6.58,
+      "fin": 6.64
+    },
+    {
+      "texto": "recibe",
+      "inicio": 6.72,
+      "fin": 7.2
+    },
+    {
+      "texto": "bits",
+      "inicio": 7.312,
+      "fin": 7.76
+    },
+    {
+      "texto": "y",
+      "inicio": 7.88,
+      "fin": 8.0
+    },
+    {
+      "texto": "entrega",
+      "inicio": 8.07,
+      "fin": 8.56
+    },
+    {
+      "texto": "un",
+      "inicio": 8.64,
+      "fin": 8.8
+    },
+    {
+      "texto": "bit",
+      "inicio": 8.86,
+      "fin": 9.04
+    },
+    {
+      "texto": "como",
+      "inicio": 9.088,
+      "fin": 9.28
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 9.344,
+      "fin": 10.0
+    },
+    {
+      "texto": "La",
+      "inicio": 10.293,
+      "fin": 10.88
+    },
+    {
+      "texto": "más",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "sencilla",
+      "inicio": 11.12,
+      "fin": 11.68
+    },
+    {
+      "texto": "es",
+      "inicio": 11.787,
+      "fin": 12.0
+    },
+    {
+      "texto": "la",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 12.144,
+      "fin": 12.8
+    },
+    {
+      "texto": "NOT,",
+      "inicio": 12.96,
+      "fin": 13.76
+    },
+    {
+      "texto": "que",
+      "inicio": 13.78,
+      "fin": 13.84
+    },
+    {
+      "texto": "en",
+      "inicio": 13.867,
+      "fin": 13.92
+    },
+    {
+      "texto": "español",
+      "inicio": 13.98,
+      "fin": 14.4
+    },
+    {
+      "texto": "quiere",
+      "inicio": 14.434,
+      "fin": 14.64
+    },
+    {
+      "texto": "decir",
+      "inicio": 14.707,
+      "fin": 15.04
+    },
+    {
+      "texto": "no.",
+      "inicio": 15.227,
+      "fin": 15.68
+    },
+    {
+      "texto": "Lleva",
+      "inicio": 16.08,
+      "fin": 16.64
+    },
+    {
+      "texto": "la",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "contraria.",
+      "inicio": 16.84,
+      "fin": 17.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 17.547,
+      "fin": 17.76
+    },
+    {
+      "texto": "le",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "entra",
+      "inicio": 17.893,
+      "fin": 18.16
+    },
+    {
+      "texto": "un",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "uno,",
+      "inicio": 18.38,
+      "fin": 19.04
+    },
+    {
+      "texto": "sale",
+      "inicio": 19.088,
+      "fin": 19.28
+    },
+    {
+      "texto": "un",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "cero.",
+      "inicio": 19.44,
+      "fin": 19.84
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.027,
+      "fin": 20.4
+    },
+    {
+      "texto": "le",
+      "inicio": 20.427,
+      "fin": 20.48
+    },
+    {
+      "texto": "entra",
+      "inicio": 20.52,
+      "fin": 20.72
+    },
+    {
+      "texto": "un",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "cero,",
+      "inicio": 20.88,
+      "fin": 21.28
+    },
+    {
+      "texto": "sale",
+      "inicio": 21.408,
+      "fin": 21.92
+    },
+    {
+      "texto": "un",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "uno.",
+      "inicio": 22.08,
+      "fin": 22.4
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 22.96,
+      "fin": 23.76
+    },
+    {
+      "texto": "se",
+      "inicio": 23.813,
+      "fin": 23.92
+    },
+    {
+      "texto": "usa?",
+      "inicio": 24.02,
+      "fin": 24.4
+    },
+    {
+      "texto": "Piensa",
+      "inicio": 24.667,
+      "fin": 25.44
+    },
+    {
+      "texto": "en",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "el",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "alumbrado",
+      "inicio": 25.728,
+      "fin": 26.16
+    },
+    {
+      "texto": "público.",
+      "inicio": 26.23,
+      "fin": 27.0
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 27.093,
+      "fin": 27.36
+    },
+    {
+      "texto": "un",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "sensor",
+      "inicio": 27.509,
+      "fin": 27.92
+    },
+    {
+      "texto": "que",
+      "inicio": 27.96,
+      "fin": 28.08
+    },
+    {
+      "texto": "detecta",
+      "inicio": 28.137,
+      "fin": 28.56
+    },
+    {
+      "texto": "si",
+      "inicio": 28.613,
+      "fin": 28.72
+    },
+    {
+      "texto": "es",
+      "inicio": 28.747,
+      "fin": 28.8
+    },
+    {
+      "texto": "de",
+      "inicio": 28.853,
+      "fin": 28.96
+    },
+    {
+      "texto": "día.",
+      "inicio": 29.06,
+      "fin": 29.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 29.653,
+      "fin": 30.08
+    },
+    {
+      "texto": "es",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "de",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "día,",
+      "inicio": 30.4,
+      "fin": 30.8
+    },
+    {
+      "texto": "el",
+      "inicio": 30.827,
+      "fin": 30.88
+    },
+    {
+      "texto": "sensor",
+      "inicio": 30.937,
+      "fin": 31.28
+    },
+    {
+      "texto": "da",
+      "inicio": 31.36,
+      "fin": 31.52
+    },
+    {
+      "texto": "uno,",
+      "inicio": 31.6,
+      "fin": 32.32
+    },
+    {
+      "texto": "y",
+      "inicio": 32.36,
+      "fin": 32.4
+    },
+    {
+      "texto": "la",
+      "inicio": 32.427,
+      "fin": 32.48
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 32.544,
+      "fin": 33.12
+    },
+    {
+      "texto": "NOT",
+      "inicio": 33.22,
+      "fin": 33.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 33.573,
+      "fin": 33.68
+    },
+    {
+      "texto": "convierte",
+      "inicio": 33.712,
+      "fin": 34.08
+    },
+    {
+      "texto": "en",
+      "inicio": 34.107,
+      "fin": 34.16
+    },
+    {
+      "texto": "cero:",
+      "inicio": 34.24,
+      "fin": 34.88
+    },
+    {
+      "texto": "la",
+      "inicio": 34.907,
+      "fin": 34.96
+    },
+    {
+      "texto": "lámpara",
+      "inicio": 35.013,
+      "fin": 35.36
+    },
+    {
+      "texto": "se",
+      "inicio": 35.387,
+      "fin": 35.44
+    },
+    {
+      "texto": "apaga.",
+      "inicio": 35.493,
+      "fin": 36.0
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 36.149,
+      "fin": 37.04
+    },
+    {
+      "texto": "llega",
+      "inicio": 37.072,
+      "fin": 37.28
+    },
+    {
+      "texto": "la",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "noche,",
+      "inicio": 37.44,
+      "fin": 37.92
+    },
+    {
+      "texto": "el",
+      "inicio": 37.973,
+      "fin": 38.08
+    },
+    {
+      "texto": "sensor",
+      "inicio": 38.149,
+      "fin": 38.56
+    },
+    {
+      "texto": "da",
+      "inicio": 38.613,
+      "fin": 38.72
+    },
+    {
+      "texto": "cero,",
+      "inicio": 38.76,
+      "fin": 39.2
+    },
+    {
+      "texto": "y",
+      "inicio": 39.44,
+      "fin": 39.68
+    },
+    {
+      "texto": "la",
+      "inicio": 39.707,
+      "fin": 39.76
+    },
+    {
+      "texto": "lámpara",
+      "inicio": 39.813,
+      "fin": 40.16
+    },
+    {
+      "texto": "recibe",
+      "inicio": 40.22,
+      "fin": 40.64
+    },
+    {
+      "texto": "un",
+      "inicio": 40.747,
+      "fin": 40.96
+    },
+    {
+      "texto": "uno:",
+      "inicio": 41.04,
+      "fin": 41.6
+    },
+    {
+      "texto": "se",
+      "inicio": 41.627,
+      "fin": 41.68
+    },
+    {
+      "texto": "enciende.",
+      "inicio": 41.74,
+      "fin": 42.32
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Este rayo está cinco veces más caliente que la superficie del Sol.",
+  "texto_tts": "[surprised] Este rayo está cinco veces más caliente que la superficie del Sol.",
+  "modelo": "eleven_v3",
+  "duracion": 4.72,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.282,
+      "fin": 0.32
+    },
+    {
+      "texto": "rayo",
+      "inicio": 0.4,
+      "fin": 0.8
+    },
+    {
+      "texto": "está",
+      "inicio": 0.832,
+      "fin": 0.96
+    },
+    {
+      "texto": "cinco",
+      "inicio": 1.093,
+      "fin": 1.76
+    },
+    {
+      "texto": "veces",
+      "inicio": 1.84,
+      "fin": 2.24
+    },
+    {
+      "texto": "más",
+      "inicio": 2.32,
+      "fin": 2.56
+    },
+    {
+      "texto": "caliente",
+      "inicio": 2.622,
+      "fin": 3.12
+    },
+    {
+      "texto": "que",
+      "inicio": 3.14,
+      "fin": 3.2
+    },
+    {
+      "texto": "la",
+      "inicio": 3.253,
+      "fin": 3.36
+    },
+    {
+      "texto": "superficie",
+      "inicio": 3.417,
+      "fin": 4.0
+    },
+    {
+      "texto": "del",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "Sol.",
+      "inicio": 4.26,
+      "fin": 4.72
+    }
+  ]
+}

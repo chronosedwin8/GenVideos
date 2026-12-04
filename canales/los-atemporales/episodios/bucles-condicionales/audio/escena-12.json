@@ -1,0 +1,505 @@
+{
+  "num": "12",
+  "titulo": "Misión 3: bucles y condicionales en tu ciudad",
+  "texto": "Misión número tres. Tempo nos trae un ejemplo de la vida real. En septiembre de este año empezaron a funcionar unos semáforos nuevos en una glorieta de Bogotá, en la calle sesenta y tres con carrera cincuenta. Tienen semáforos para bicicletas, y pasos peatonales con un botón. ¿Ves los bucles y los condicionales? Una idea sencilla de cómo funciona sería esta. El semáforo repite su ciclo de colores, una y otra vez: eso es un bucle. Y si alguien presiona el botón, entonces le llega el turno al peatón: eso es un condicional. Alguien tuvo que programar esas decisiones.",
+  "texto_tts": "Misión número tres. Tempo nos trae un ejemplo de la vida real. En septiembre de este año empezaron a funcionar unos semáforos nuevos en una glorieta de Bogotá, en la calle sesenta y tres con carrera cincuenta. Tienen semáforos para bicicletas, y pasos peatonales con un botón. ¿Ves los bucles y los condicionales? Una idea sencilla de cómo funciona sería esta. El semáforo repite su ciclo de colores, una y otra vez: eso es un bucle. Y si alguien presiona el botón, entonces le llega el turno al peatón: eso es un condicional. Alguien tuvo que programar esas decisiones.",
+  "modelo": "eleven_v3",
+  "duracion": 37.76,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "número",
+      "inicio": 0.457,
+      "fin": 0.8
+    },
+    {
+      "texto": "tres.",
+      "inicio": 0.88,
+      "fin": 1.28
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.4,
+      "fin": 2.0
+    },
+    {
+      "texto": "nos",
+      "inicio": 2.04,
+      "fin": 2.16
+    },
+    {
+      "texto": "trae",
+      "inicio": 2.187,
+      "fin": 2.4
+    },
+    {
+      "texto": "un",
+      "inicio": 2.427,
+      "fin": 2.48
+    },
+    {
+      "texto": "ejemplo",
+      "inicio": 2.53,
+      "fin": 2.88
+    },
+    {
+      "texto": "de",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "la",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "vida",
+      "inicio": 3.168,
+      "fin": 3.36
+    },
+    {
+      "texto": "real.",
+      "inicio": 3.456,
+      "fin": 3.92
+    },
+    {
+      "texto": "En",
+      "inicio": 4.187,
+      "fin": 4.72
+    },
+    {
+      "texto": "septiembre",
+      "inicio": 4.768,
+      "fin": 5.2
+    },
+    {
+      "texto": "de",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "este",
+      "inicio": 5.328,
+      "fin": 5.52
+    },
+    {
+      "texto": "año",
+      "inicio": 5.6,
+      "fin": 5.84
+    },
+    {
+      "texto": "empezaron",
+      "inicio": 5.92,
+      "fin": 6.48
+    },
+    {
+      "texto": "a",
+      "inicio": 6.52,
+      "fin": 6.56
+    },
+    {
+      "texto": "funcionar",
+      "inicio": 6.61,
+      "fin": 7.04
+    },
+    {
+      "texto": "unos",
+      "inicio": 7.088,
+      "fin": 7.28
+    },
+    {
+      "texto": "semáforos",
+      "inicio": 7.32,
+      "fin": 7.76
+    },
+    {
+      "texto": "nuevos",
+      "inicio": 7.829,
+      "fin": 8.24
+    },
+    {
+      "texto": "en",
+      "inicio": 8.32,
+      "fin": 8.48
+    },
+    {
+      "texto": "una",
+      "inicio": 8.52,
+      "fin": 8.64
+    },
+    {
+      "texto": "glorieta",
+      "inicio": 8.693,
+      "fin": 9.12
+    },
+    {
+      "texto": "de",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "Bogotá,",
+      "inicio": 9.24,
+      "fin": 10.08
+    },
+    {
+      "texto": "en",
+      "inicio": 10.133,
+      "fin": 10.24
+    },
+    {
+      "texto": "la",
+      "inicio": 10.267,
+      "fin": 10.32
+    },
+    {
+      "texto": "calle",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 10.62,
+      "fin": 11.04
+    },
+    {
+      "texto": "y",
+      "inicio": 11.12,
+      "fin": 11.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.216,
+      "fin": 11.28
+    },
+    {
+      "texto": "con",
+      "inicio": 11.34,
+      "fin": 11.52
+    },
+    {
+      "texto": "carrera",
+      "inicio": 11.57,
+      "fin": 11.92
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 11.96,
+      "fin": 13.28
+    },
+    {
+      "texto": "Tienen",
+      "inicio": 13.34,
+      "fin": 13.52
+    },
+    {
+      "texto": "semáforos",
+      "inicio": 13.58,
+      "fin": 14.08
+    },
+    {
+      "texto": "para",
+      "inicio": 14.112,
+      "fin": 14.24
+    },
+    {
+      "texto": "bicicletas,",
+      "inicio": 14.3,
+      "fin": 15.08
+    },
+    {
+      "texto": "y",
+      "inicio": 15.14,
+      "fin": 15.2
+    },
+    {
+      "texto": "pasos",
+      "inicio": 15.26,
+      "fin": 15.52
+    },
+    {
+      "texto": "peatonales",
+      "inicio": 15.573,
+      "fin": 16.08
+    },
+    {
+      "texto": "con",
+      "inicio": 16.12,
+      "fin": 16.24
+    },
+    {
+      "texto": "un",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "botón.",
+      "inicio": 16.44,
+      "fin": 16.8
+    },
+    {
+      "texto": "¿Ves",
+      "inicio": 17.24,
+      "fin": 17.84
+    },
+    {
+      "texto": "los",
+      "inicio": 17.88,
+      "fin": 18.0
+    },
+    {
+      "texto": "bucles",
+      "inicio": 18.053,
+      "fin": 18.4
+    },
+    {
+      "texto": "y",
+      "inicio": 18.48,
+      "fin": 18.56
+    },
+    {
+      "texto": "los",
+      "inicio": 18.58,
+      "fin": 18.64
+    },
+    {
+      "texto": "condicionales?",
+      "inicio": 18.688,
+      "fin": 19.6
+    },
+    {
+      "texto": "Una",
+      "inicio": 19.78,
+      "fin": 20.32
+    },
+    {
+      "texto": "idea",
+      "inicio": 20.368,
+      "fin": 20.56
+    },
+    {
+      "texto": "sencilla",
+      "inicio": 20.64,
+      "fin": 21.2
+    },
+    {
+      "texto": "de",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "cómo",
+      "inicio": 21.328,
+      "fin": 21.52
+    },
+    {
+      "texto": "funciona",
+      "inicio": 21.573,
+      "fin": 22.0
+    },
+    {
+      "texto": "sería",
+      "inicio": 22.06,
+      "fin": 22.32
+    },
+    {
+      "texto": "esta.",
+      "inicio": 22.4,
+      "fin": 23.08
+    },
+    {
+      "texto": "El",
+      "inicio": 23.2,
+      "fin": 23.44
+    },
+    {
+      "texto": "semáforo",
+      "inicio": 23.5,
+      "fin": 24.0
+    },
+    {
+      "texto": "repite",
+      "inicio": 24.04,
+      "fin": 24.4
+    },
+    {
+      "texto": "su",
+      "inicio": 24.453,
+      "fin": 24.56
+    },
+    {
+      "texto": "ciclo",
+      "inicio": 24.613,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "colores,",
+      "inicio": 25.02,
+      "fin": 25.68
+    },
+    {
+      "texto": "una",
+      "inicio": 25.76,
+      "fin": 26.0
+    },
+    {
+      "texto": "y",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "otra",
+      "inicio": 26.288,
+      "fin": 26.48
+    },
+    {
+      "texto": "vez:",
+      "inicio": 26.58,
+      "fin": 27.52
+    },
+    {
+      "texto": "eso",
+      "inicio": 27.6,
+      "fin": 27.84
+    },
+    {
+      "texto": "es",
+      "inicio": 27.92,
+      "fin": 28.08
+    },
+    {
+      "texto": "un",
+      "inicio": 28.133,
+      "fin": 28.24
+    },
+    {
+      "texto": "bucle.",
+      "inicio": 28.293,
+      "fin": 28.72
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.0,
+      "fin": 29.28
+    },
+    {
+      "texto": "si",
+      "inicio": 29.333,
+      "fin": 29.44
+    },
+    {
+      "texto": "alguien",
+      "inicio": 29.47,
+      "fin": 29.68
+    },
+    {
+      "texto": "presiona",
+      "inicio": 29.744,
+      "fin": 30.16
+    },
+    {
+      "texto": "el",
+      "inicio": 30.187,
+      "fin": 30.24
+    },
+    {
+      "texto": "botón,",
+      "inicio": 30.28,
+      "fin": 30.88
+    },
+    {
+      "texto": "entonces",
+      "inicio": 30.933,
+      "fin": 31.36
+    },
+    {
+      "texto": "le",
+      "inicio": 31.387,
+      "fin": 31.44
+    },
+    {
+      "texto": "llega",
+      "inicio": 31.472,
+      "fin": 31.68
+    },
+    {
+      "texto": "el",
+      "inicio": 31.707,
+      "fin": 31.76
+    },
+    {
+      "texto": "turno",
+      "inicio": 31.813,
+      "fin": 32.08
+    },
+    {
+      "texto": "al",
+      "inicio": 32.107,
+      "fin": 32.16
+    },
+    {
+      "texto": "peatón:",
+      "inicio": 32.213,
+      "fin": 33.28
+    },
+    {
+      "texto": "eso",
+      "inicio": 33.36,
+      "fin": 33.6
+    },
+    {
+      "texto": "es",
+      "inicio": 33.68,
+      "fin": 33.84
+    },
+    {
+      "texto": "un",
+      "inicio": 33.867,
+      "fin": 33.92
+    },
+    {
+      "texto": "condicional.",
+      "inicio": 33.968,
+      "fin": 35.12
+    },
+    {
+      "texto": "Alguien",
+      "inicio": 35.28,
+      "fin": 35.76
+    },
+    {
+      "texto": "tuvo",
+      "inicio": 35.813,
+      "fin": 36.0
+    },
+    {
+      "texto": "que",
+      "inicio": 36.04,
+      "fin": 36.16
+    },
+    {
+      "texto": "programar",
+      "inicio": 36.21,
+      "fin": 36.64
+    },
+    {
+      "texto": "esas",
+      "inicio": 36.688,
+      "fin": 36.88
+    },
+    {
+      "texto": "decisiones.",
+      "inicio": 36.942,
+      "fin": 37.76
+    }
+  ]
+}

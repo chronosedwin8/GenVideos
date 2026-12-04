@@ -1,0 +1,485 @@
+{
+  "num": "11",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! Si tu corazón late ochenta veces en un minuto, ¿cuántas veces late en una hora? A: ciento cuarenta. B: cuatro mil ochocientas. C: ochocientas. Mateo dice: ochenta más sesenta. ¡Cuidado, Mateo! Una hora tiene sesenta minutos, y en cada minuto late ochenta veces. Entonces hay que multiplicar. Cinco segundos. ¡La respuesta es la B! Ochenta por sesenta es cuatro mil ochocientos. Reto extra para tu libreta: ¿cuántas veces late en un día? Pista: un día tiene veinticuatro horas. Haz la cuenta con un adulto y compárala con lo que dijimos al principio.",
+  "texto_tts": "¡Llegó el reto! Si tu corazón late ochenta veces en un minuto, ¿cuántas veces late en una hora? A: ciento cuarenta. B: cuatro mil ochocientas. C: ochocientas. Mateo dice: ochenta más sesenta. ¡Cuidado, Mateo! Una hora tiene sesenta minutos, y en cada minuto late ochenta veces. Entonces hay que multiplicar. Cinco segundos. ¡La respuesta es la B! Ochenta por sesenta es cuatro mil ochocientos. Reto extra para tu libreta: ¿cuántas veces late en un día? Pista: un día tiene veinticuatro horas. Haz la cuenta con un adulto y compárala con lo que dijimos al principio.",
+  "modelo": "eleven_v3",
+  "duracion": 52.72,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.453,
+      "fin": 1.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "corazón",
+      "inicio": 1.747,
+      "fin": 2.24
+    },
+    {
+      "texto": "late",
+      "inicio": 2.32,
+      "fin": 2.64
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 2.74,
+      "fin": 3.28
+    },
+    {
+      "texto": "veces",
+      "inicio": 3.347,
+      "fin": 3.68
+    },
+    {
+      "texto": "en",
+      "inicio": 3.733,
+      "fin": 3.84
+    },
+    {
+      "texto": "un",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "minuto,",
+      "inicio": 4.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 5.16,
+      "fin": 5.6
+    },
+    {
+      "texto": "veces",
+      "inicio": 5.667,
+      "fin": 6.0
+    },
+    {
+      "texto": "late",
+      "inicio": 6.064,
+      "fin": 6.32
+    },
+    {
+      "texto": "en",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "una",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "hora?",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "texto": "A:",
+      "inicio": 7.52,
+      "fin": 7.84
+    },
+    {
+      "texto": "ciento",
+      "inicio": 8.12,
+      "fin": 8.64
+    },
+    {
+      "texto": "cuarenta.",
+      "inicio": 8.693,
+      "fin": 9.36
+    },
+    {
+      "texto": "B:",
+      "inicio": 9.76,
+      "fin": 10.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.32,
+      "fin": 10.8
+    },
+    {
+      "texto": "mil",
+      "inicio": 10.86,
+      "fin": 11.04
+    },
+    {
+      "texto": "ochocientas.",
+      "inicio": 11.08,
+      "fin": 11.92
+    },
+    {
+      "texto": "C:",
+      "inicio": 12.36,
+      "fin": 12.88
+    },
+    {
+      "texto": "ochocientas.",
+      "inicio": 13.02,
+      "fin": 14.32
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 14.48,
+      "fin": 15.2
+    },
+    {
+      "texto": "dice:",
+      "inicio": 15.28,
+      "fin": 15.68
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 15.82,
+      "fin": 16.64
+    },
+    {
+      "texto": "más",
+      "inicio": 16.8,
+      "fin": 17.28
+    },
+    {
+      "texto": "sesenta.",
+      "inicio": 17.34,
+      "fin": 18.16
+    },
+    {
+      "texto": "¡Cuidado,",
+      "inicio": 18.36,
+      "fin": 19.04
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 19.12,
+      "fin": 20.08
+    },
+    {
+      "texto": "Una",
+      "inicio": 20.18,
+      "fin": 20.48
+    },
+    {
+      "texto": "hora",
+      "inicio": 20.528,
+      "fin": 20.72
+    },
+    {
+      "texto": "tiene",
+      "inicio": 20.787,
+      "fin": 21.12
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 21.22,
+      "fin": 21.84
+    },
+    {
+      "texto": "minutos,",
+      "inicio": 21.92,
+      "fin": 22.96
+    },
+    {
+      "texto": "y",
+      "inicio": 23.0,
+      "fin": 23.04
+    },
+    {
+      "texto": "en",
+      "inicio": 23.067,
+      "fin": 23.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 23.184,
+      "fin": 23.44
+    },
+    {
+      "texto": "minuto",
+      "inicio": 23.5,
+      "fin": 24.08
+    },
+    {
+      "texto": "late",
+      "inicio": 24.192,
+      "fin": 24.64
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 24.76,
+      "fin": 25.36
+    },
+    {
+      "texto": "veces.",
+      "inicio": 25.467,
+      "fin": 26.32
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 26.42,
+      "fin": 27.12
+    },
+    {
+      "texto": "hay",
+      "inicio": 27.2,
+      "fin": 27.44
+    },
+    {
+      "texto": "que",
+      "inicio": 27.46,
+      "fin": 27.52
+    },
+    {
+      "texto": "multiplicar.",
+      "inicio": 27.584,
+      "fin": 28.72
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 28.86,
+      "fin": 29.36
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 29.449,
+      "fin": 30.24
+    },
+    {
+      "texto": "¡La",
+      "inicio": 30.52,
+      "fin": 31.2
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 31.24,
+      "fin": 31.6
+    },
+    {
+      "texto": "es",
+      "inicio": 31.76,
+      "fin": 32.08
+    },
+    {
+      "texto": "la",
+      "inicio": 32.267,
+      "fin": 32.64
+    },
+    {
+      "texto": "B!",
+      "inicio": 32.8,
+      "fin": 33.12
+    },
+    {
+      "texto": "Ochenta",
+      "inicio": 33.44,
+      "fin": 34.16
+    },
+    {
+      "texto": "por",
+      "inicio": 34.22,
+      "fin": 34.4
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 34.48,
+      "fin": 35.04
+    },
+    {
+      "texto": "es",
+      "inicio": 35.307,
+      "fin": 35.84
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 35.909,
+      "fin": 36.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 36.42,
+      "fin": 36.72
+    },
+    {
+      "texto": "ochocientos.",
+      "inicio": 36.82,
+      "fin": 38.4
+    },
+    {
+      "texto": "Reto",
+      "inicio": 38.56,
+      "fin": 39.12
+    },
+    {
+      "texto": "extra",
+      "inicio": 39.187,
+      "fin": 39.52
+    },
+    {
+      "texto": "para",
+      "inicio": 39.568,
+      "fin": 39.76
+    },
+    {
+      "texto": "tu",
+      "inicio": 39.813,
+      "fin": 39.92
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 39.96,
+      "fin": 40.56
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 40.92,
+      "fin": 41.68
+    },
+    {
+      "texto": "veces",
+      "inicio": 41.76,
+      "fin": 42.16
+    },
+    {
+      "texto": "late",
+      "inicio": 42.24,
+      "fin": 42.56
+    },
+    {
+      "texto": "en",
+      "inicio": 42.64,
+      "fin": 42.8
+    },
+    {
+      "texto": "un",
+      "inicio": 42.853,
+      "fin": 42.96
+    },
+    {
+      "texto": "día?",
+      "inicio": 43.06,
+      "fin": 43.76
+    },
+    {
+      "texto": "Pista:",
+      "inicio": 43.96,
+      "fin": 44.72
+    },
+    {
+      "texto": "un",
+      "inicio": 44.907,
+      "fin": 45.28
+    },
+    {
+      "texto": "día",
+      "inicio": 45.36,
+      "fin": 45.6
+    },
+    {
+      "texto": "tiene",
+      "inicio": 45.667,
+      "fin": 46.0
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 46.107,
+      "fin": 46.96
+    },
+    {
+      "texto": "horas.",
+      "inicio": 47.053,
+      "fin": 47.6
+    },
+    {
+      "texto": "Haz",
+      "inicio": 47.76,
+      "fin": 48.24
+    },
+    {
+      "texto": "la",
+      "inicio": 48.293,
+      "fin": 48.4
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 48.457,
+      "fin": 48.8
+    },
+    {
+      "texto": "con",
+      "inicio": 48.84,
+      "fin": 48.96
+    },
+    {
+      "texto": "un",
+      "inicio": 49.013,
+      "fin": 49.12
+    },
+    {
+      "texto": "adulto",
+      "inicio": 49.2,
+      "fin": 49.68
+    },
+    {
+      "texto": "y",
+      "inicio": 49.92,
+      "fin": 50.16
+    },
+    {
+      "texto": "compárala",
+      "inicio": 50.224,
+      "fin": 50.8
+    },
+    {
+      "texto": "con",
+      "inicio": 50.84,
+      "fin": 50.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 50.987,
+      "fin": 51.04
+    },
+    {
+      "texto": "que",
+      "inicio": 51.08,
+      "fin": 51.2
+    },
+    {
+      "texto": "dijimos",
+      "inicio": 51.26,
+      "fin": 51.76
+    },
+    {
+      "texto": "al",
+      "inicio": 51.813,
+      "fin": 51.92
+    },
+    {
+      "texto": "principio.",
+      "inicio": 51.984,
+      "fin": 52.72
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "num": "09",
+  "titulo": "Aplicación: construye tu pirámide a escala",
+  "texto": "Te propongo construir la Gran Pirámide a escala uno a mil. Es decir, cada metro real será un milímetro. En una cartulina, dibuja un cuadrado de veintitrés centímetros de lado: esa es la base. Sobre cada lado, dibuja un triángulo isósceles cuya altura sea de dieciocho coma seis centímetros, la apotema a escala. A ese dibujo, con la base y las cuatro caras desplegadas, se le llama desarrollo plano. Recórtalo, dobla y pega. Tu pirámide medirá casi quince centímetros de alto. Y si quieres comprobar lo del volumen, haz una caja sin tapa con la misma base y la misma altura. Llena la pirámide de arroz y vacíala en la caja. Tres veces.",
+  "texto_tts": "Te propongo construir la Gran Pirámide a escala uno a mil. Es decir, cada metro real será un milímetro. En una cartulina, dibuja un cuadrado de veintitrés centímetros de lado: esa es la base. Sobre cada lado, dibuja un triángulo isósceles cuya altura sea de dieciocho coma seis centímetros, la apotema a escala. A ese dibujo, con la base y las cuatro caras desplegadas, se le llama desarrollo plano. Recórtalo, dobla y pega. Tu pirámide medirá casi quince centímetros de alto. Y si quieres comprobar lo del volumen, haz una caja sin tapa con la misma base y la misma altura. Llena la pirámide de arroz y vacíala en la caja. Tres veces.",
+  "modelo": "eleven_v3",
+  "duracion": 53.68,
+  "palabras": [
+    {
+      "texto": "Te",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "propongo",
+      "inicio": 0.22,
+      "fin": 0.8
+    },
+    {
+      "texto": "construir",
+      "inicio": 0.914,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 2.08,
+      "fin": 2.4
+    },
+    {
+      "texto": "Gran",
+      "inicio": 2.464,
+      "fin": 2.72
+    },
+    {
+      "texto": "Pirámide",
+      "inicio": 2.78,
+      "fin": 3.52
+    },
+    {
+      "texto": "a",
+      "inicio": 3.76,
+      "fin": 4.0
+    },
+    {
+      "texto": "escala",
+      "inicio": 4.06,
+      "fin": 4.48
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.6,
+      "fin": 4.96
+    },
+    {
+      "texto": "a",
+      "inicio": 5.24,
+      "fin": 5.52
+    },
+    {
+      "texto": "mil.",
+      "inicio": 5.62,
+      "fin": 6.08
+    },
+    {
+      "texto": "Es",
+      "inicio": 6.453,
+      "fin": 7.2
+    },
+    {
+      "texto": "decir,",
+      "inicio": 7.267,
+      "fin": 7.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 7.76,
+      "fin": 8.08
+    },
+    {
+      "texto": "metro",
+      "inicio": 8.147,
+      "fin": 8.48
+    },
+    {
+      "texto": "real",
+      "inicio": 8.56,
+      "fin": 8.88
+    },
+    {
+      "texto": "será",
+      "inicio": 8.96,
+      "fin": 9.28
+    },
+    {
+      "texto": "un",
+      "inicio": 9.307,
+      "fin": 9.36
+    },
+    {
+      "texto": "milímetro.",
+      "inicio": 9.4,
+      "fin": 10.88
+    },
+    {
+      "texto": "En",
+      "inicio": 11.173,
+      "fin": 11.76
+    },
+    {
+      "texto": "una",
+      "inicio": 11.82,
+      "fin": 12.0
+    },
+    {
+      "texto": "cartulina,",
+      "inicio": 12.064,
+      "fin": 13.12
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 13.16,
+      "fin": 13.52
+    },
+    {
+      "texto": "un",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 13.653,
+      "fin": 14.08
+    },
+    {
+      "texto": "de",
+      "inicio": 14.107,
+      "fin": 14.16
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 14.187,
+      "fin": 14.64
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 14.704,
+      "fin": 15.28
+    },
+    {
+      "texto": "de",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "lado:",
+      "inicio": 15.44,
+      "fin": 16.16
+    },
+    {
+      "texto": "esa",
+      "inicio": 16.22,
+      "fin": 16.4
+    },
+    {
+      "texto": "es",
+      "inicio": 16.427,
+      "fin": 16.48
+    },
+    {
+      "texto": "la",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "base.",
+      "inicio": 16.64,
+      "fin": 17.04
+    },
+    {
+      "texto": "Sobre",
+      "inicio": 17.6,
+      "fin": 18.32
+    },
+    {
+      "texto": "cada",
+      "inicio": 18.384,
+      "fin": 18.64
+    },
+    {
+      "texto": "lado,",
+      "inicio": 18.72,
+      "fin": 19.28
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 19.34,
+      "fin": 19.68
+    },
+    {
+      "texto": "un",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 19.82,
+      "fin": 20.32
+    },
+    {
+      "texto": "isósceles",
+      "inicio": 20.4,
+      "fin": 21.04
+    },
+    {
+      "texto": "cuya",
+      "inicio": 21.16,
+      "fin": 21.44
+    },
+    {
+      "texto": "altura",
+      "inicio": 21.509,
+      "fin": 21.92
+    },
+    {
+      "texto": "sea",
+      "inicio": 21.98,
+      "fin": 22.16
+    },
+    {
+      "texto": "de",
+      "inicio": 22.213,
+      "fin": 22.32
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 22.38,
+      "fin": 23.0
+    },
+    {
+      "texto": "coma",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "texto": "seis",
+      "inicio": 23.232,
+      "fin": 23.36
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 23.424,
+      "fin": 24.8
+    },
+    {
+      "texto": "la",
+      "inicio": 24.827,
+      "fin": 24.88
+    },
+    {
+      "texto": "apotema",
+      "inicio": 24.96,
+      "fin": 25.6
+    },
+    {
+      "texto": "a",
+      "inicio": 25.68,
+      "fin": 25.76
+    },
+    {
+      "texto": "escala.",
+      "inicio": 25.84,
+      "fin": 27.08
+    },
+    {
+      "texto": "A",
+      "inicio": 27.42,
+      "fin": 27.76
+    },
+    {
+      "texto": "ese",
+      "inicio": 27.82,
+      "fin": 28.0
+    },
+    {
+      "texto": "dibujo,",
+      "inicio": 28.06,
+      "fin": 28.8
+    },
+    {
+      "texto": "con",
+      "inicio": 28.84,
+      "fin": 28.96
+    },
+    {
+      "texto": "la",
+      "inicio": 28.987,
+      "fin": 29.04
+    },
+    {
+      "texto": "base",
+      "inicio": 29.104,
+      "fin": 29.36
+    },
+    {
+      "texto": "y",
+      "inicio": 29.4,
+      "fin": 29.44
+    },
+    {
+      "texto": "las",
+      "inicio": 29.46,
+      "fin": 29.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 29.577,
+      "fin": 29.92
+    },
+    {
+      "texto": "caras",
+      "inicio": 29.98,
+      "fin": 30.24
+    },
+    {
+      "texto": "desplegadas,",
+      "inicio": 30.3,
+      "fin": 31.52
+    },
+    {
+      "texto": "se",
+      "inicio": 31.573,
+      "fin": 31.68
+    },
+    {
+      "texto": "le",
+      "inicio": 31.733,
+      "fin": 31.84
+    },
+    {
+      "texto": "llama",
+      "inicio": 31.893,
+      "fin": 32.16
+    },
+    {
+      "texto": "desarrollo",
+      "inicio": 32.225,
+      "fin": 32.88
+    },
+    {
+      "texto": "plano.",
+      "inicio": 32.96,
+      "fin": 33.361
+    },
+    {
+      "texto": "Recórtalo,",
+      "inicio": 33.7,
+      "fin": 35.6
+    },
+    {
+      "texto": "dobla",
+      "inicio": 35.653,
+      "fin": 36.08
+    },
+    {
+      "texto": "y",
+      "inicio": 36.24,
+      "fin": 36.4
+    },
+    {
+      "texto": "pega.",
+      "inicio": 36.48,
+      "fin": 36.88
+    },
+    {
+      "texto": "Tu",
+      "inicio": 37.253,
+      "fin": 38.0
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 38.04,
+      "fin": 38.48
+    },
+    {
+      "texto": "medirá",
+      "inicio": 38.54,
+      "fin": 38.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 39.024,
+      "fin": 39.28
+    },
+    {
+      "texto": "quince",
+      "inicio": 39.36,
+      "fin": 39.76
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 39.824,
+      "fin": 40.48
+    },
+    {
+      "texto": "de",
+      "inicio": 40.507,
+      "fin": 40.56
+    },
+    {
+      "texto": "alto.",
+      "inicio": 40.624,
+      "fin": 41.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.72,
+      "fin": 42.0
+    },
+    {
+      "texto": "si",
+      "inicio": 42.053,
+      "fin": 42.16
+    },
+    {
+      "texto": "quieres",
+      "inicio": 42.2,
+      "fin": 42.48
+    },
+    {
+      "texto": "comprobar",
+      "inicio": 42.52,
+      "fin": 42.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 43.013,
+      "fin": 43.12
+    },
+    {
+      "texto": "del",
+      "inicio": 43.16,
+      "fin": 43.28
+    },
+    {
+      "texto": "volumen,",
+      "inicio": 43.333,
+      "fin": 44.32
+    },
+    {
+      "texto": "haz",
+      "inicio": 44.36,
+      "fin": 44.48
+    },
+    {
+      "texto": "una",
+      "inicio": 44.54,
+      "fin": 44.72
+    },
+    {
+      "texto": "caja",
+      "inicio": 44.76,
+      "fin": 45.04
+    },
+    {
+      "texto": "sin",
+      "inicio": 45.12,
+      "fin": 45.36
+    },
+    {
+      "texto": "tapa",
+      "inicio": 45.44,
+      "fin": 45.76
+    },
+    {
+      "texto": "con",
+      "inicio": 45.84,
+      "fin": 46.08
+    },
+    {
+      "texto": "la",
+      "inicio": 46.107,
+      "fin": 46.16
+    },
+    {
+      "texto": "misma",
+      "inicio": 46.213,
+      "fin": 46.48
+    },
+    {
+      "texto": "base",
+      "inicio": 46.56,
+      "fin": 46.88
+    },
+    {
+      "texto": "y",
+      "inicio": 47.0,
+      "fin": 47.12
+    },
+    {
+      "texto": "la",
+      "inicio": 47.147,
+      "fin": 47.2
+    },
+    {
+      "texto": "misma",
+      "inicio": 47.253,
+      "fin": 47.52
+    },
+    {
+      "texto": "altura.",
+      "inicio": 47.589,
+      "fin": 48.08
+    },
+    {
+      "texto": "Llena",
+      "inicio": 48.6,
+      "fin": 49.36
+    },
+    {
+      "texto": "la",
+      "inicio": 49.387,
+      "fin": 49.44
+    },
+    {
+      "texto": "pirámide",
+      "inicio": 49.5,
+      "fin": 50.0
+    },
+    {
+      "texto": "de",
+      "inicio": 50.027,
+      "fin": 50.08
+    },
+    {
+      "texto": "arroz",
+      "inicio": 50.133,
+      "fin": 50.56
+    },
+    {
+      "texto": "y",
+      "inicio": 50.68,
+      "fin": 50.8
+    },
+    {
+      "texto": "vacíala",
+      "inicio": 50.88,
+      "fin": 51.36
+    },
+    {
+      "texto": "en",
+      "inicio": 51.387,
+      "fin": 51.44
+    },
+    {
+      "texto": "la",
+      "inicio": 51.467,
+      "fin": 51.52
+    },
+    {
+      "texto": "caja.",
+      "inicio": 51.6,
+      "fin": 52.0
+    },
+    {
+      "texto": "Tres",
+      "inicio": 52.4,
+      "fin": 52.88
+    },
+    {
+      "texto": "veces.",
+      "inicio": 52.987,
+      "fin": 53.68
+    }
+  ]
+}

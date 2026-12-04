@@ -1,0 +1,565 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: estudiantes que repiten a Eratóstenes",
+  "texto": "Archivo de marzo de dos mil veintiséis: estudiantes de Brasil midieron la Tierra con sombras. ¡Así es! En marzo de dos mil veintiséis, el Proyecto Eratóstenes de Brasil reunió a estudiantes de distintas regiones del país. Cada colegio midió la sombra de un palo, compartieron sus datos y calcularon el tamaño de la Tierra. Hay proyectos parecidos en muchos países, y se hacen casi siempre en los equinoccios. Lo increíble es que, con un palo de escoba y una regla, los resultados suelen acercarse bastante a los cuarenta mil kilómetros. Es el mismo método de hace más de dos mil años, pero ahora con estudiantes conectados por internet.",
+  "texto_tts": "{tempo}Archivo de marzo de dos mil veintiséis: estudiantes de Brasil midieron la Tierra con sombras.{/tempo} ¡Así es! En marzo de dos mil veintiséis, el Proyecto Eratóstenes de Brasil reunió a estudiantes de distintas regiones del país. Cada colegio midió la sombra de un palo, compartieron sus datos y calcularon el tamaño de la Tierra. Hay proyectos parecidos en muchos países, y se hacen casi siempre en los equinoccios. Lo increíble es que, con un palo de escoba y una regla, los resultados suelen acercarse bastante a los cuarenta mil kilómetros. Es el mismo método de hace más de dos mil años, pero ahora con estudiantes conectados por internet.",
+  "modelo": "eleven_v3",
+  "duracion": 47.787,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.533,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "marzo",
+      "inicio": 0.72,
+      "fin": 1.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 1.147,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.26,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.5,
+      "fin": 1.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis:",
+      "inicio": 1.733,
+      "fin": 3.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 3.333,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 3.947,
+      "fin": 4.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Brasil",
+      "inicio": 4.069,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "midieron",
+      "inicio": 4.58,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "la",
+      "inicio": 5.227,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 5.36,
+      "fin": 5.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 5.86,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "sombras.",
+      "inicio": 6.26,
+      "fin": 7.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 7.307,
+      "fin": 7.707
+    },
+    {
+      "texto": "es!",
+      "inicio": 7.787,
+      "fin": 8.027
+    },
+    {
+      "texto": "En",
+      "inicio": 8.16,
+      "fin": 8.427
+    },
+    {
+      "texto": "marzo",
+      "inicio": 8.507,
+      "fin": 8.907
+    },
+    {
+      "texto": "de",
+      "inicio": 9.014,
+      "fin": 9.227
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.267,
+      "fin": 9.387
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.427,
+      "fin": 9.547
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 9.6,
+      "fin": 10.827
+    },
+    {
+      "texto": "el",
+      "inicio": 10.907,
+      "fin": 11.067
+    },
+    {
+      "texto": "Proyecto",
+      "inicio": 11.127,
+      "fin": 11.547
+    },
+    {
+      "texto": "Eratóstenes",
+      "inicio": 11.6,
+      "fin": 12.267
+    },
+    {
+      "texto": "de",
+      "inicio": 12.294,
+      "fin": 12.347
+    },
+    {
+      "texto": "Brasil",
+      "inicio": 12.461,
+      "fin": 13.147
+    },
+    {
+      "texto": "reunió",
+      "inicio": 13.334,
+      "fin": 13.947
+    },
+    {
+      "texto": "a",
+      "inicio": 14.107,
+      "fin": 14.267
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 14.294,
+      "fin": 14.587
+    },
+    {
+      "texto": "de",
+      "inicio": 14.64,
+      "fin": 14.747
+    },
+    {
+      "texto": "distintas",
+      "inicio": 14.817,
+      "fin": 15.387
+    },
+    {
+      "texto": "regiones",
+      "inicio": 15.444,
+      "fin": 15.867
+    },
+    {
+      "texto": "del",
+      "inicio": 15.887,
+      "fin": 15.947
+    },
+    {
+      "texto": "país.",
+      "inicio": 16.043,
+      "fin": 16.587
+    },
+    {
+      "texto": "Cada",
+      "inicio": 16.947,
+      "fin": 17.467
+    },
+    {
+      "texto": "colegio",
+      "inicio": 17.547,
+      "fin": 18.267
+    },
+    {
+      "texto": "midió",
+      "inicio": 18.327,
+      "fin": 18.667
+    },
+    {
+      "texto": "la",
+      "inicio": 18.694,
+      "fin": 18.747
+    },
+    {
+      "texto": "sombra",
+      "inicio": 18.827,
+      "fin": 19.147
+    },
+    {
+      "texto": "de",
+      "inicio": 19.174,
+      "fin": 19.227
+    },
+    {
+      "texto": "un",
+      "inicio": 19.28,
+      "fin": 19.387
+    },
+    {
+      "texto": "palo,",
+      "inicio": 19.467,
+      "fin": 20.427
+    },
+    {
+      "texto": "compartieron",
+      "inicio": 20.487,
+      "fin": 21.067
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.127,
+      "fin": 21.307
+    },
+    {
+      "texto": "datos",
+      "inicio": 21.427,
+      "fin": 22.027
+    },
+    {
+      "texto": "y",
+      "inicio": 22.147,
+      "fin": 22.267
+    },
+    {
+      "texto": "calcularon",
+      "inicio": 22.338,
+      "fin": 22.987
+    },
+    {
+      "texto": "el",
+      "inicio": 23.04,
+      "fin": 23.147
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 23.204,
+      "fin": 23.547
+    },
+    {
+      "texto": "de",
+      "inicio": 23.574,
+      "fin": 23.627
+    },
+    {
+      "texto": "la",
+      "inicio": 23.654,
+      "fin": 23.707
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 23.787,
+      "fin": 24.667
+    },
+    {
+      "texto": "Hay",
+      "inicio": 24.787,
+      "fin": 25.147
+    },
+    {
+      "texto": "proyectos",
+      "inicio": 25.203,
+      "fin": 25.707
+    },
+    {
+      "texto": "parecidos",
+      "inicio": 25.771,
+      "fin": 26.427
+    },
+    {
+      "texto": "en",
+      "inicio": 26.534,
+      "fin": 26.747
+    },
+    {
+      "texto": "muchos",
+      "inicio": 26.804,
+      "fin": 27.147
+    },
+    {
+      "texto": "países,",
+      "inicio": 27.227,
+      "fin": 27.867
+    },
+    {
+      "texto": "y",
+      "inicio": 28.027,
+      "fin": 28.187
+    },
+    {
+      "texto": "se",
+      "inicio": 28.267,
+      "fin": 28.427
+    },
+    {
+      "texto": "hacen",
+      "inicio": 28.48,
+      "fin": 28.747
+    },
+    {
+      "texto": "casi",
+      "inicio": 28.827,
+      "fin": 29.147
+    },
+    {
+      "texto": "siempre",
+      "inicio": 29.207,
+      "fin": 29.627
+    },
+    {
+      "texto": "en",
+      "inicio": 29.654,
+      "fin": 29.707
+    },
+    {
+      "texto": "los",
+      "inicio": 29.747,
+      "fin": 29.867
+    },
+    {
+      "texto": "equinoccios.",
+      "inicio": 29.927,
+      "fin": 30.747
+    },
+    {
+      "texto": "Lo",
+      "inicio": 31.014,
+      "fin": 31.547
+    },
+    {
+      "texto": "increíble",
+      "inicio": 31.614,
+      "fin": 32.347
+    },
+    {
+      "texto": "es",
+      "inicio": 32.454,
+      "fin": 32.667
+    },
+    {
+      "texto": "que,",
+      "inicio": 32.707,
+      "fin": 32.907
+    },
+    {
+      "texto": "con",
+      "inicio": 32.927,
+      "fin": 32.987
+    },
+    {
+      "texto": "un",
+      "inicio": 33.04,
+      "fin": 33.147
+    },
+    {
+      "texto": "palo",
+      "inicio": 33.247,
+      "fin": 33.587
+    },
+    {
+      "texto": "de",
+      "inicio": 33.6,
+      "fin": 33.627
+    },
+    {
+      "texto": "escoba",
+      "inicio": 33.707,
+      "fin": 34.347
+    },
+    {
+      "texto": "y",
+      "inicio": 34.467,
+      "fin": 34.587
+    },
+    {
+      "texto": "una",
+      "inicio": 34.647,
+      "fin": 34.827
+    },
+    {
+      "texto": "regla,",
+      "inicio": 34.907,
+      "fin": 35.787
+    },
+    {
+      "texto": "los",
+      "inicio": 35.827,
+      "fin": 35.947
+    },
+    {
+      "texto": "resultados",
+      "inicio": 36.012,
+      "fin": 36.667
+    },
+    {
+      "texto": "suelen",
+      "inicio": 36.72,
+      "fin": 37.067
+    },
+    {
+      "texto": "acercarse",
+      "inicio": 37.12,
+      "fin": 37.707
+    },
+    {
+      "texto": "bastante",
+      "inicio": 37.805,
+      "fin": 38.587
+    },
+    {
+      "texto": "a",
+      "inicio": 38.747,
+      "fin": 38.907
+    },
+    {
+      "texto": "los",
+      "inicio": 38.927,
+      "fin": 38.987
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 39.04,
+      "fin": 39.467
+    },
+    {
+      "texto": "mil",
+      "inicio": 39.507,
+      "fin": 39.627
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 39.707,
+      "fin": 40.907
+    },
+    {
+      "texto": "Es",
+      "inicio": 41.067,
+      "fin": 41.387
+    },
+    {
+      "texto": "el",
+      "inicio": 41.44,
+      "fin": 41.547
+    },
+    {
+      "texto": "mismo",
+      "inicio": 41.614,
+      "fin": 41.947
+    },
+    {
+      "texto": "método",
+      "inicio": 42.027,
+      "fin": 42.507
+    },
+    {
+      "texto": "de",
+      "inicio": 42.587,
+      "fin": 42.747
+    },
+    {
+      "texto": "hace",
+      "inicio": 42.795,
+      "fin": 42.987
+    },
+    {
+      "texto": "más",
+      "inicio": 43.047,
+      "fin": 43.227
+    },
+    {
+      "texto": "de",
+      "inicio": 43.254,
+      "fin": 43.307
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.347,
+      "fin": 43.467
+    },
+    {
+      "texto": "mil",
+      "inicio": 43.547,
+      "fin": 43.787
+    },
+    {
+      "texto": "años,",
+      "inicio": 43.867,
+      "fin": 44.747
+    },
+    {
+      "texto": "pero",
+      "inicio": 44.779,
+      "fin": 44.907
+    },
+    {
+      "texto": "ahora",
+      "inicio": 44.987,
+      "fin": 45.387
+    },
+    {
+      "texto": "con",
+      "inicio": 45.467,
+      "fin": 45.707
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 45.76,
+      "fin": 46.347
+    },
+    {
+      "texto": "conectados",
+      "inicio": 46.404,
+      "fin": 46.987
+    },
+    {
+      "texto": "por",
+      "inicio": 47.007,
+      "fin": 47.067
+    },
+    {
+      "texto": "internet.",
+      "inicio": 47.147,
+      "fin": 47.787
+    }
+  ]
+}

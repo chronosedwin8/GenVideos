@@ -1,0 +1,485 @@
+{
+  "num": "04",
+  "titulo": "Las partes del circuito",
+  "texto": "Ahora conozcamos el equipo. Primero, la pila. Es la fuente de energía, la que empuja a la electricidad. Usaremos dos pilas AA en un portapilas. Segundo, los cables. Son el camino, y por dentro tienen metal, que deja pasar la electricidad. Tercero, el LED. Es el receptor: recibe la electricidad y la convierte en luz. Cuarto, una resistencia, que protege al LED. Y quinto, si quieres, un interruptor, que abre y cierra el camino. Los ingenieros dibujan cada pieza con un símbolo, como en este plano. Así cualquier persona del mundo puede entender el circuito.",
+  "texto_tts": "Ahora conozcamos el equipo. Primero, la pila. Es la fuente de energía, la que empuja a la electricidad. Usaremos dos pilas AA en un portapilas. Segundo, los cables. Son el camino, y por dentro tienen metal, que deja pasar la electricidad. Tercero, el LED. Es el receptor: recibe la electricidad y la convierte en luz. Cuarto, una resistencia, que protege al LED. Y quinto, si quieres, un interruptor, que abre y cierra el camino. Los ingenieros dibujan cada pieza con un símbolo, como en este plano. Así cualquier persona del mundo puede entender el circuito.",
+  "modelo": "eleven_v3",
+  "duracion": 42.16,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "conozcamos",
+      "inicio": 0.4,
+      "fin": 1.04
+    },
+    {
+      "texto": "el",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "equipo.",
+      "inicio": 1.177,
+      "fin": 1.6
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 1.68,
+      "fin": 2.4
+    },
+    {
+      "texto": "la",
+      "inicio": 2.533,
+      "fin": 2.8
+    },
+    {
+      "texto": "pila.",
+      "inicio": 2.88,
+      "fin": 3.36
+    },
+    {
+      "texto": "Es",
+      "inicio": 3.6,
+      "fin": 4.08
+    },
+    {
+      "texto": "la",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "fuente",
+      "inicio": 4.213,
+      "fin": 4.56
+    },
+    {
+      "texto": "de",
+      "inicio": 4.613,
+      "fin": 4.72
+    },
+    {
+      "texto": "energía,",
+      "inicio": 4.747,
+      "fin": 5.28
+    },
+    {
+      "texto": "la",
+      "inicio": 5.333,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.46,
+      "fin": 5.52
+    },
+    {
+      "texto": "empuja",
+      "inicio": 5.6,
+      "fin": 6.0
+    },
+    {
+      "texto": "a",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "la",
+      "inicio": 6.107,
+      "fin": 6.16
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 6.204,
+      "fin": 6.96
+    },
+    {
+      "texto": "Usaremos",
+      "inicio": 7.2,
+      "fin": 8.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.22,
+      "fin": 8.4
+    },
+    {
+      "texto": "pilas",
+      "inicio": 8.46,
+      "fin": 8.72
+    },
+    {
+      "texto": "AA",
+      "inicio": 8.853,
+      "fin": 9.12
+    },
+    {
+      "texto": "en",
+      "inicio": 9.227,
+      "fin": 9.44
+    },
+    {
+      "texto": "un",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "portapilas.",
+      "inicio": 9.648,
+      "fin": 10.4
+    },
+    {
+      "texto": "Segundo,",
+      "inicio": 10.68,
+      "fin": 12.0
+    },
+    {
+      "texto": "los",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "cables.",
+      "inicio": 12.24,
+      "fin": 12.8
+    },
+    {
+      "texto": "Son",
+      "inicio": 12.92,
+      "fin": 13.28
+    },
+    {
+      "texto": "el",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "camino,",
+      "inicio": 13.429,
+      "fin": 13.92
+    },
+    {
+      "texto": "y",
+      "inicio": 14.08,
+      "fin": 14.24
+    },
+    {
+      "texto": "por",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "dentro",
+      "inicio": 14.469,
+      "fin": 14.88
+    },
+    {
+      "texto": "tienen",
+      "inicio": 14.937,
+      "fin": 15.28
+    },
+    {
+      "texto": "metal,",
+      "inicio": 15.347,
+      "fin": 16.08
+    },
+    {
+      "texto": "que",
+      "inicio": 16.12,
+      "fin": 16.24
+    },
+    {
+      "texto": "deja",
+      "inicio": 16.304,
+      "fin": 16.56
+    },
+    {
+      "texto": "pasar",
+      "inicio": 16.613,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "electricidad.",
+      "inicio": 17.013,
+      "fin": 17.68
+    },
+    {
+      "texto": "Tercero,",
+      "inicio": 18.24,
+      "fin": 19.28
+    },
+    {
+      "texto": "el",
+      "inicio": 19.413,
+      "fin": 19.68
+    },
+    {
+      "texto": "LED.",
+      "inicio": 19.76,
+      "fin": 20.24
+    },
+    {
+      "texto": "Es",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "el",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "receptor:",
+      "inicio": 20.862,
+      "fin": 21.52
+    },
+    {
+      "texto": "recibe",
+      "inicio": 21.7,
+      "fin": 22.48
+    },
+    {
+      "texto": "la",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "electricidad",
+      "inicio": 22.604,
+      "fin": 23.2
+    },
+    {
+      "texto": "y",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "texto": "la",
+      "inicio": 23.467,
+      "fin": 23.52
+    },
+    {
+      "texto": "convierte",
+      "inicio": 23.568,
+      "fin": 24.0
+    },
+    {
+      "texto": "en",
+      "inicio": 24.053,
+      "fin": 24.16
+    },
+    {
+      "texto": "luz.",
+      "inicio": 24.24,
+      "fin": 24.56
+    },
+    {
+      "texto": "Cuarto,",
+      "inicio": 24.933,
+      "fin": 26.0
+    },
+    {
+      "texto": "una",
+      "inicio": 26.1,
+      "fin": 26.4
+    },
+    {
+      "texto": "resistencia,",
+      "inicio": 26.446,
+      "fin": 27.2
+    },
+    {
+      "texto": "que",
+      "inicio": 27.28,
+      "fin": 27.52
+    },
+    {
+      "texto": "protege",
+      "inicio": 27.587,
+      "fin": 28.0
+    },
+    {
+      "texto": "al",
+      "inicio": 28.053,
+      "fin": 28.16
+    },
+    {
+      "texto": "LED.",
+      "inicio": 28.24,
+      "fin": 28.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.08,
+      "fin": 29.28
+    },
+    {
+      "texto": "quinto,",
+      "inicio": 29.333,
+      "fin": 30.0
+    },
+    {
+      "texto": "si",
+      "inicio": 30.027,
+      "fin": 30.08
+    },
+    {
+      "texto": "quieres,",
+      "inicio": 30.14,
+      "fin": 30.8
+    },
+    {
+      "texto": "un",
+      "inicio": 30.827,
+      "fin": 30.88
+    },
+    {
+      "texto": "interruptor,",
+      "inicio": 30.936,
+      "fin": 31.68
+    },
+    {
+      "texto": "que",
+      "inicio": 31.82,
+      "fin": 32.24
+    },
+    {
+      "texto": "abre",
+      "inicio": 32.32,
+      "fin": 32.64
+    },
+    {
+      "texto": "y",
+      "inicio": 32.76,
+      "fin": 32.88
+    },
+    {
+      "texto": "cierra",
+      "inicio": 32.96,
+      "fin": 33.28
+    },
+    {
+      "texto": "el",
+      "inicio": 33.36,
+      "fin": 33.52
+    },
+    {
+      "texto": "camino.",
+      "inicio": 33.554,
+      "fin": 33.84
+    },
+    {
+      "texto": "Los",
+      "inicio": 34.14,
+      "fin": 35.04
+    },
+    {
+      "texto": "ingenieros",
+      "inicio": 35.093,
+      "fin": 35.52
+    },
+    {
+      "texto": "dibujan",
+      "inicio": 35.56,
+      "fin": 35.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 36.0,
+      "fin": 36.32
+    },
+    {
+      "texto": "pieza",
+      "inicio": 36.38,
+      "fin": 36.64
+    },
+    {
+      "texto": "con",
+      "inicio": 36.68,
+      "fin": 36.8
+    },
+    {
+      "texto": "un",
+      "inicio": 36.853,
+      "fin": 36.96
+    },
+    {
+      "texto": "símbolo,",
+      "inicio": 37.013,
+      "fin": 37.6
+    },
+    {
+      "texto": "como",
+      "inicio": 37.632,
+      "fin": 37.76
+    },
+    {
+      "texto": "en",
+      "inicio": 37.787,
+      "fin": 37.84
+    },
+    {
+      "texto": "este",
+      "inicio": 37.872,
+      "fin": 38.0
+    },
+    {
+      "texto": "plano.",
+      "inicio": 38.067,
+      "fin": 38.48
+    },
+    {
+      "texto": "Así",
+      "inicio": 38.72,
+      "fin": 39.28
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 39.32,
+      "fin": 39.68
+    },
+    {
+      "texto": "persona",
+      "inicio": 39.74,
+      "fin": 40.16
+    },
+    {
+      "texto": "del",
+      "inicio": 40.2,
+      "fin": 40.32
+    },
+    {
+      "texto": "mundo",
+      "inicio": 40.387,
+      "fin": 40.72
+    },
+    {
+      "texto": "puede",
+      "inicio": 40.8,
+      "fin": 41.2
+    },
+    {
+      "texto": "entender",
+      "inicio": 41.236,
+      "fin": 41.52
+    },
+    {
+      "texto": "el",
+      "inicio": 41.573,
+      "fin": 41.68
+    },
+    {
+      "texto": "circuito.",
+      "inicio": 41.73,
+      "fin": 42.16
+    }
+  ]
+}

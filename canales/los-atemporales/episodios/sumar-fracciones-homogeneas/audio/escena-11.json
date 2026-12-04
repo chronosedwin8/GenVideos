@@ -1,0 +1,460 @@
+{
+  "num": "11",
+  "titulo": "Pregunta de Tempo: la torta de cumpleaños",
+  "texto": "Ahora, una pregunta de Tempo para ti. La torta de cumpleaños tenía seis porciones iguales. Tempo se comió un sexto, Sofi se comió dos sextos y Mateo, otros dos sextos. ¿Cuánta torta se comieron entre los tres? Y, ¿cuánta torta quedó? Piénsalo antes de que te diga la respuesta. ¿Listo? Uno más dos más dos, cinco. Se comieron cinco sextos. Y como la torta completa son seis sextos, quedó un sexto: una sola porción. Fíjate que, para saber cuánto quedó, restamos fracciones homogéneas. ¡Y sin darte cuenta, ya lo hiciste!",
+  "texto_tts": "Ahora, una pregunta de Tempo para ti. La torta de cumpleaños tenía seis porciones iguales. Tempo se comió un sexto, Sofi se comió dos sextos y Mateo, otros dos sextos. ¿Cuánta torta se comieron entre los tres? Y, ¿cuánta torta quedó? Piénsalo antes de que te diga la respuesta. ¿Listo? Uno más dos más dos, cinco. Se comieron cinco sextos. Y como la torta completa son seis sextos, quedó un sexto: una sola porción. Fíjate que, para saber cuánto quedó, restamos fracciones homogéneas. ¡Y sin darte cuenta, ya lo hiciste!",
+  "modelo": "eleven_v3",
+  "duracion": 48.16,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "una",
+      "inicio": 0.3,
+      "fin": 0.48
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.533,
+      "fin": 0.96
+    },
+    {
+      "texto": "de",
+      "inicio": 1.067,
+      "fin": 1.28
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.347,
+      "fin": 1.68
+    },
+    {
+      "texto": "para",
+      "inicio": 1.728,
+      "fin": 1.92
+    },
+    {
+      "texto": "ti.",
+      "inicio": 2.0,
+      "fin": 2.24
+    },
+    {
+      "texto": "La",
+      "inicio": 2.427,
+      "fin": 2.8
+    },
+    {
+      "texto": "torta",
+      "inicio": 2.88,
+      "fin": 3.28
+    },
+    {
+      "texto": "de",
+      "inicio": 3.307,
+      "fin": 3.36
+    },
+    {
+      "texto": "cumpleaños",
+      "inicio": 3.42,
+      "fin": 4.16
+    },
+    {
+      "texto": "tenía",
+      "inicio": 4.267,
+      "fin": 4.8
+    },
+    {
+      "texto": "seis",
+      "inicio": 4.912,
+      "fin": 5.36
+    },
+    {
+      "texto": "porciones",
+      "inicio": 5.44,
+      "fin": 5.92
+    },
+    {
+      "texto": "iguales.",
+      "inicio": 6.0,
+      "fin": 6.64
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 6.853,
+      "fin": 7.92
+    },
+    {
+      "texto": "se",
+      "inicio": 7.947,
+      "fin": 8.0
+    },
+    {
+      "texto": "comió",
+      "inicio": 8.04,
+      "fin": 8.32
+    },
+    {
+      "texto": "un",
+      "inicio": 8.4,
+      "fin": 8.56
+    },
+    {
+      "texto": "sexto,",
+      "inicio": 8.672,
+      "fin": 9.84
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 9.94,
+      "fin": 10.4
+    },
+    {
+      "texto": "se",
+      "inicio": 10.48,
+      "fin": 10.64
+    },
+    {
+      "texto": "comió",
+      "inicio": 10.68,
+      "fin": 10.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.08,
+      "fin": 11.44
+    },
+    {
+      "texto": "sextos",
+      "inicio": 11.536,
+      "fin": 12.32
+    },
+    {
+      "texto": "y",
+      "inicio": 12.48,
+      "fin": 12.64
+    },
+    {
+      "texto": "Mateo,",
+      "inicio": 12.736,
+      "fin": 13.28
+    },
+    {
+      "texto": "otros",
+      "inicio": 13.387,
+      "fin": 13.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.96,
+      "fin": 14.08
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 14.176,
+      "fin": 14.96
+    },
+    {
+      "texto": "¿Cuánta",
+      "inicio": 15.32,
+      "fin": 16.0
+    },
+    {
+      "texto": "torta",
+      "inicio": 16.08,
+      "fin": 16.48
+    },
+    {
+      "texto": "se",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "comieron",
+      "inicio": 16.62,
+      "fin": 17.04
+    },
+    {
+      "texto": "entre",
+      "inicio": 17.12,
+      "fin": 17.52
+    },
+    {
+      "texto": "los",
+      "inicio": 17.58,
+      "fin": 17.76
+    },
+    {
+      "texto": "tres?",
+      "inicio": 17.872,
+      "fin": 18.48
+    },
+    {
+      "texto": "Y,",
+      "inicio": 18.8,
+      "fin": 19.2
+    },
+    {
+      "texto": "¿cuánta",
+      "inicio": 19.24,
+      "fin": 19.8
+    },
+    {
+      "texto": "torta",
+      "inicio": 19.84,
+      "fin": 20.08
+    },
+    {
+      "texto": "quedó?",
+      "inicio": 20.128,
+      "fin": 20.56
+    },
+    {
+      "texto": "Piénsalo",
+      "inicio": 20.827,
+      "fin": 21.68
+    },
+    {
+      "texto": "antes",
+      "inicio": 21.707,
+      "fin": 21.84
+    },
+    {
+      "texto": "de",
+      "inicio": 21.893,
+      "fin": 22.0
+    },
+    {
+      "texto": "que",
+      "inicio": 22.02,
+      "fin": 22.08
+    },
+    {
+      "texto": "te",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "diga",
+      "inicio": 22.2,
+      "fin": 22.4
+    },
+    {
+      "texto": "la",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 22.528,
+      "fin": 23.04
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 23.1,
+      "fin": 23.6
+    },
+    {
+      "texto": "Uno",
+      "inicio": 23.9,
+      "fin": 24.8
+    },
+    {
+      "texto": "más",
+      "inicio": 24.98,
+      "fin": 25.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.66,
+      "fin": 26.08
+    },
+    {
+      "texto": "más",
+      "inicio": 26.24,
+      "fin": 26.72
+    },
+    {
+      "texto": "dos,",
+      "inicio": 26.84,
+      "fin": 27.36
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 27.587,
+      "fin": 28.88
+    },
+    {
+      "texto": "Se",
+      "inicio": 29.093,
+      "fin": 29.52
+    },
+    {
+      "texto": "comieron",
+      "inicio": 29.58,
+      "fin": 30.08
+    },
+    {
+      "texto": "cinco",
+      "inicio": 30.213,
+      "fin": 30.88
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 30.976,
+      "fin": 31.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.96,
+      "fin": 32.24
+    },
+    {
+      "texto": "como",
+      "inicio": 32.288,
+      "fin": 32.48
+    },
+    {
+      "texto": "la",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "torta",
+      "inicio": 32.704,
+      "fin": 33.28
+    },
+    {
+      "texto": "completa",
+      "inicio": 33.316,
+      "fin": 33.6
+    },
+    {
+      "texto": "son",
+      "inicio": 33.68,
+      "fin": 33.92
+    },
+    {
+      "texto": "seis",
+      "inicio": 34.048,
+      "fin": 34.56
+    },
+    {
+      "texto": "sextos,",
+      "inicio": 34.656,
+      "fin": 35.68
+    },
+    {
+      "texto": "quedó",
+      "inicio": 35.744,
+      "fin": 36.24
+    },
+    {
+      "texto": "un",
+      "inicio": 36.4,
+      "fin": 36.72
+    },
+    {
+      "texto": "sexto:",
+      "inicio": 36.832,
+      "fin": 37.44
+    },
+    {
+      "texto": "una",
+      "inicio": 37.64,
+      "fin": 38.24
+    },
+    {
+      "texto": "sola",
+      "inicio": 38.304,
+      "fin": 38.56
+    },
+    {
+      "texto": "porción.",
+      "inicio": 38.62,
+      "fin": 39.2
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 39.8,
+      "fin": 40.64
+    },
+    {
+      "texto": "que,",
+      "inicio": 40.7,
+      "fin": 41.12
+    },
+    {
+      "texto": "para",
+      "inicio": 41.152,
+      "fin": 41.28
+    },
+    {
+      "texto": "saber",
+      "inicio": 41.333,
+      "fin": 41.6
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 41.68,
+      "fin": 42.08
+    },
+    {
+      "texto": "quedó,",
+      "inicio": 42.128,
+      "fin": 42.96
+    },
+    {
+      "texto": "restamos",
+      "inicio": 43.024,
+      "fin": 43.52
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 43.547,
+      "fin": 44.24
+    },
+    {
+      "texto": "homogéneas.",
+      "inicio": 44.34,
+      "fin": 45.36
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 45.56,
+      "fin": 45.84
+    },
+    {
+      "texto": "sin",
+      "inicio": 45.9,
+      "fin": 46.08
+    },
+    {
+      "texto": "darte",
+      "inicio": 46.12,
+      "fin": 46.4
+    },
+    {
+      "texto": "cuenta,",
+      "inicio": 46.469,
+      "fin": 47.16
+    },
+    {
+      "texto": "ya",
+      "inicio": 47.253,
+      "fin": 47.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 47.467,
+      "fin": 47.52
+    },
+    {
+      "texto": "hiciste!",
+      "inicio": 47.56,
+      "fin": 48.16
+    }
+  ]
+}

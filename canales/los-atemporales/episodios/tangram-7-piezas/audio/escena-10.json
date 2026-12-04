@@ -1,0 +1,597 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: niños campeones de los rompecabezas",
+  "texto": "Archivo de dos mil veinticinco: un niño de once años batió un récord mundial con un rompecabezas. ¡Así es! En febrero de dos mil veinticinco, un niño de China, de solo once años, resolvió el cubo de Rubik en poco más de tres segundos, y batió el récord del mundo. ¡Tres segundos! El cubo de Rubik y el tangram son distintos, pero los dos entrenan una habilidad muy importante: el razonamiento espacial. Es la capacidad de imaginar cómo se mueven y encajan las formas en tu cabeza. Esa habilidad la usan los arquitectos, los ingenieros, los pilotos, los cirujanos y los diseñadores de videojuegos. Y se entrena jugando, como tú con tus siete piezas.",
+  "texto_tts": "{tempo}Archivo de dos mil veinticinco: un niño de once años batió un récord mundial con un rompecabezas.{/tempo} ¡Así es! En febrero de dos mil veinticinco, un niño de China, de solo once años, resolvió el cubo de Rubik en poco más de tres segundos, y batió el récord del mundo. ¡Tres segundos! El cubo de Rubik y el tangram son distintos, pero los dos entrenan una habilidad muy importante: el razonamiento espacial. Es la capacidad de imaginar cómo se mueven y encajan las formas en tu cabeza. Esa habilidad la usan los arquitectos, los ingenieros, los pilotos, los cirujanos y los diseñadores de videojuegos. Y se entrena jugando, como tú con tus siete piezas.",
+  "modelo": "eleven_v3",
+  "duracion": 52.827,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.373,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.427,
+      "fin": 0.533,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 0.587,
+      "fin": 0.747,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 0.8,
+      "fin": 0.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veinticinco:",
+      "inicio": 0.96,
+      "fin": 1.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 1.64,
+      "fin": 1.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "niño",
+      "inicio": 1.76,
+      "fin": 2.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 2.8,
+      "fin": 2.96,
+      "voz": "tempo"
+    },
+    {
+      "texto": "once",
+      "inicio": 3.0,
+      "fin": 3.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años",
+      "inicio": 3.536,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "batió",
+      "inicio": 4.04,
+      "fin": 4.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 4.507,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "récord",
+      "inicio": 4.587,
+      "fin": 4.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mundial",
+      "inicio": 4.93,
+      "fin": 5.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 5.34,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "un",
+      "inicio": 5.547,
+      "fin": 5.6,
+      "voz": "tempo"
+    },
+    {
+      "texto": "rompecabezas.",
+      "inicio": 5.66,
+      "fin": 6.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 6.907,
+      "fin": 7.147
+    },
+    {
+      "texto": "es!",
+      "inicio": 7.254,
+      "fin": 7.547
+    },
+    {
+      "texto": "En",
+      "inicio": 7.814,
+      "fin": 8.347
+    },
+    {
+      "texto": "febrero",
+      "inicio": 8.427,
+      "fin": 8.907
+    },
+    {
+      "texto": "de",
+      "inicio": 8.934,
+      "fin": 8.987
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.027,
+      "fin": 9.147
+    },
+    {
+      "texto": "mil",
+      "inicio": 9.207,
+      "fin": 9.387
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 9.44,
+      "fin": 11.067
+    },
+    {
+      "texto": "un",
+      "inicio": 11.12,
+      "fin": 11.227
+    },
+    {
+      "texto": "niño",
+      "inicio": 11.307,
+      "fin": 11.547
+    },
+    {
+      "texto": "de",
+      "inicio": 11.6,
+      "fin": 11.707
+    },
+    {
+      "texto": "China,",
+      "inicio": 11.774,
+      "fin": 12.427
+    },
+    {
+      "texto": "de",
+      "inicio": 12.454,
+      "fin": 12.507
+    },
+    {
+      "texto": "solo",
+      "inicio": 12.587,
+      "fin": 12.907
+    },
+    {
+      "texto": "once",
+      "inicio": 13.019,
+      "fin": 13.467
+    },
+    {
+      "texto": "años,",
+      "inicio": 13.547,
+      "fin": 14.347
+    },
+    {
+      "texto": "resolvió",
+      "inicio": 14.427,
+      "fin": 14.907
+    },
+    {
+      "texto": "el",
+      "inicio": 14.934,
+      "fin": 14.987
+    },
+    {
+      "texto": "cubo",
+      "inicio": 15.067,
+      "fin": 15.387
+    },
+    {
+      "texto": "de",
+      "inicio": 15.414,
+      "fin": 15.467
+    },
+    {
+      "texto": "Rubik",
+      "inicio": 15.547,
+      "fin": 15.947
+    },
+    {
+      "texto": "en",
+      "inicio": 16.054,
+      "fin": 16.267
+    },
+    {
+      "texto": "poco",
+      "inicio": 16.347,
+      "fin": 16.667
+    },
+    {
+      "texto": "más",
+      "inicio": 16.727,
+      "fin": 16.907
+    },
+    {
+      "texto": "de",
+      "inicio": 16.934,
+      "fin": 16.987
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.035,
+      "fin": 17.227
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 17.298,
+      "fin": 18.507
+    },
+    {
+      "texto": "y",
+      "inicio": 18.547,
+      "fin": 18.587
+    },
+    {
+      "texto": "batió",
+      "inicio": 18.627,
+      "fin": 19.067
+    },
+    {
+      "texto": "el",
+      "inicio": 19.2,
+      "fin": 19.467
+    },
+    {
+      "texto": "récord",
+      "inicio": 19.547,
+      "fin": 19.947
+    },
+    {
+      "texto": "del",
+      "inicio": 19.987,
+      "fin": 20.107
+    },
+    {
+      "texto": "mundo.",
+      "inicio": 20.174,
+      "fin": 20.667
+    },
+    {
+      "texto": "¡Tres",
+      "inicio": 20.827,
+      "fin": 21.227
+    },
+    {
+      "texto": "segundos!",
+      "inicio": 21.343,
+      "fin": 22.707
+    },
+    {
+      "texto": "El",
+      "inicio": 22.854,
+      "fin": 23.147
+    },
+    {
+      "texto": "cubo",
+      "inicio": 23.227,
+      "fin": 23.547
+    },
+    {
+      "texto": "de",
+      "inicio": 23.574,
+      "fin": 23.627
+    },
+    {
+      "texto": "Rubik",
+      "inicio": 23.707,
+      "fin": 24.187
+    },
+    {
+      "texto": "y",
+      "inicio": 24.267,
+      "fin": 24.347
+    },
+    {
+      "texto": "el",
+      "inicio": 24.374,
+      "fin": 24.427
+    },
+    {
+      "texto": "tangram",
+      "inicio": 24.523,
+      "fin": 25.227
+    },
+    {
+      "texto": "son",
+      "inicio": 25.287,
+      "fin": 25.467
+    },
+    {
+      "texto": "distintos,",
+      "inicio": 25.537,
+      "fin": 26.827
+    },
+    {
+      "texto": "pero",
+      "inicio": 26.859,
+      "fin": 26.987
+    },
+    {
+      "texto": "los",
+      "inicio": 27.047,
+      "fin": 27.227
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.307,
+      "fin": 27.547
+    },
+    {
+      "texto": "entrenan",
+      "inicio": 27.638,
+      "fin": 28.347
+    },
+    {
+      "texto": "una",
+      "inicio": 28.427,
+      "fin": 28.667
+    },
+    {
+      "texto": "habilidad",
+      "inicio": 28.707,
+      "fin": 29.227
+    },
+    {
+      "texto": "muy",
+      "inicio": 29.327,
+      "fin": 29.627
+    },
+    {
+      "texto": "importante:",
+      "inicio": 29.7,
+      "fin": 31.067
+    },
+    {
+      "texto": "el",
+      "inicio": 31.12,
+      "fin": 31.227
+    },
+    {
+      "texto": "razonamiento",
+      "inicio": 31.267,
+      "fin": 32.027
+    },
+    {
+      "texto": "espacial.",
+      "inicio": 32.067,
+      "fin": 32.747
+    },
+    {
+      "texto": "Es",
+      "inicio": 33.04,
+      "fin": 33.627
+    },
+    {
+      "texto": "la",
+      "inicio": 33.68,
+      "fin": 33.787
+    },
+    {
+      "texto": "capacidad",
+      "inicio": 33.835,
+      "fin": 34.267
+    },
+    {
+      "texto": "de",
+      "inicio": 34.32,
+      "fin": 34.427
+    },
+    {
+      "texto": "imaginar",
+      "inicio": 34.491,
+      "fin": 35.067
+    },
+    {
+      "texto": "cómo",
+      "inicio": 35.179,
+      "fin": 35.627
+    },
+    {
+      "texto": "se",
+      "inicio": 35.68,
+      "fin": 35.787
+    },
+    {
+      "texto": "mueven",
+      "inicio": 35.867,
+      "fin": 36.347
+    },
+    {
+      "texto": "y",
+      "inicio": 36.427,
+      "fin": 36.507
+    },
+    {
+      "texto": "encajan",
+      "inicio": 36.587,
+      "fin": 37.067
+    },
+    {
+      "texto": "las",
+      "inicio": 37.107,
+      "fin": 37.227
+    },
+    {
+      "texto": "formas",
+      "inicio": 37.307,
+      "fin": 37.787
+    },
+    {
+      "texto": "en",
+      "inicio": 37.867,
+      "fin": 38.027
+    },
+    {
+      "texto": "tu",
+      "inicio": 38.107,
+      "fin": 38.267
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 38.336,
+      "fin": 38.907
+    },
+    {
+      "texto": "Esa",
+      "inicio": 39.387,
+      "fin": 39.947
+    },
+    {
+      "texto": "habilidad",
+      "inicio": 39.987,
+      "fin": 40.587
+    },
+    {
+      "texto": "la",
+      "inicio": 40.694,
+      "fin": 40.907
+    },
+    {
+      "texto": "usan",
+      "inicio": 40.96,
+      "fin": 41.227
+    },
+    {
+      "texto": "los",
+      "inicio": 41.267,
+      "fin": 41.387
+    },
+    {
+      "texto": "arquitectos,",
+      "inicio": 41.44,
+      "fin": 42.427
+    },
+    {
+      "texto": "los",
+      "inicio": 42.467,
+      "fin": 42.587
+    },
+    {
+      "texto": "ingenieros,",
+      "inicio": 42.654,
+      "fin": 43.867
+    },
+    {
+      "texto": "los",
+      "inicio": 43.907,
+      "fin": 44.027
+    },
+    {
+      "texto": "pilotos,",
+      "inicio": 44.107,
+      "fin": 44.987
+    },
+    {
+      "texto": "los",
+      "inicio": 45.027,
+      "fin": 45.147
+    },
+    {
+      "texto": "cirujanos",
+      "inicio": 45.207,
+      "fin": 45.947
+    },
+    {
+      "texto": "y",
+      "inicio": 46.187,
+      "fin": 46.427
+    },
+    {
+      "texto": "los",
+      "inicio": 46.467,
+      "fin": 46.587
+    },
+    {
+      "texto": "diseñadores",
+      "inicio": 46.654,
+      "fin": 47.387
+    },
+    {
+      "texto": "de",
+      "inicio": 47.414,
+      "fin": 47.467
+    },
+    {
+      "texto": "videojuegos.",
+      "inicio": 47.534,
+      "fin": 48.507
+    },
+    {
+      "texto": "Y",
+      "inicio": 48.867,
+      "fin": 49.227
+    },
+    {
+      "texto": "se",
+      "inicio": 49.254,
+      "fin": 49.307
+    },
+    {
+      "texto": "entrena",
+      "inicio": 49.367,
+      "fin": 49.787
+    },
+    {
+      "texto": "jugando,",
+      "inicio": 49.847,
+      "fin": 50.667
+    },
+    {
+      "texto": "como",
+      "inicio": 50.715,
+      "fin": 50.907
+    },
+    {
+      "texto": "tú",
+      "inicio": 51.014,
+      "fin": 51.227
+    },
+    {
+      "texto": "con",
+      "inicio": 51.327,
+      "fin": 51.627
+    },
+    {
+      "texto": "tus",
+      "inicio": 51.667,
+      "fin": 51.787
+    },
+    {
+      "texto": "siete",
+      "inicio": 51.867,
+      "fin": 52.107
+    },
+    {
+      "texto": "piezas.",
+      "inicio": 52.187,
+      "fin": 52.827
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "num": "16",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. Cero coma siete es… A, siete décimos. B, siete centésimos. Cinco segundos. ¡Es la A! Una cifra, un cero. Pregunta dos. Cero coma veinticinco, simplificado, es… A, un cuarto. B, dos quintos. ¡La A! Pregunta tres. Cero coma cinco es… A, un quinto. B, un medio. ¡La B! Esta vez Mateo no cayó en la trampa. ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. Cero coma siete es… A, siete décimos. B, siete centésimos. Cinco segundos. ¡Es la A! Una cifra, un cero. Pregunta dos. Cero coma veinticinco, simplificado, es… A, un cuarto. B, dos quintos. ¡La A! Pregunta tres. Cero coma cinco es… A, un quinto. B, un medio. ¡La B! Esta vez Mateo no cayó en la trampa. ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 46.8,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.44
+    },
+    {
+      "texto": "el",
+      "inicio": 0.48,
+      "fin": 0.56
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.72,
+      "fin": 1.44
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.84,
+      "fin": 2.8
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.94,
+      "fin": 3.52
+    },
+    {
+      "texto": "Cero",
+      "inicio": 3.96,
+      "fin": 4.56
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.624,
+      "fin": 4.88
+    },
+    {
+      "texto": "siete",
+      "inicio": 4.96,
+      "fin": 5.36
+    },
+    {
+      "texto": "es…",
+      "inicio": 5.573,
+      "fin": 6.16
+    },
+    {
+      "texto": "A,",
+      "inicio": 6.44,
+      "fin": 6.88
+    },
+    {
+      "texto": "siete",
+      "inicio": 7.28,
+      "fin": 7.92
+    },
+    {
+      "texto": "décimos.",
+      "inicio": 8.0,
+      "fin": 8.72
+    },
+    {
+      "texto": "B,",
+      "inicio": 9.16,
+      "fin": 9.68
+    },
+    {
+      "texto": "siete",
+      "inicio": 9.96,
+      "fin": 10.48
+    },
+    {
+      "texto": "centésimos.",
+      "inicio": 10.56,
+      "fin": 12.04
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 12.17,
+      "fin": 12.64
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 12.729,
+      "fin": 13.52
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 14.0,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.853,
+      "fin": 15.12
+    },
+    {
+      "texto": "A!",
+      "inicio": 15.36,
+      "fin": 15.76
+    },
+    {
+      "texto": "Una",
+      "inicio": 15.9,
+      "fin": 16.32
+    },
+    {
+      "texto": "cifra,",
+      "inicio": 16.42,
+      "fin": 17.12
+    },
+    {
+      "texto": "un",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "cero.",
+      "inicio": 17.32,
+      "fin": 17.76
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 18.28,
+      "fin": 19.36
+    },
+    {
+      "texto": "dos.",
+      "inicio": 19.52,
+      "fin": 20.48
+    },
+    {
+      "texto": "Cero",
+      "inicio": 20.72,
+      "fin": 21.04
+    },
+    {
+      "texto": "coma",
+      "inicio": 21.104,
+      "fin": 21.36
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 21.413,
+      "fin": 22.56
+    },
+    {
+      "texto": "simplificado,",
+      "inicio": 22.627,
+      "fin": 23.84
+    },
+    {
+      "texto": "es…",
+      "inicio": 24.0,
+      "fin": 24.4
+    },
+    {
+      "texto": "A,",
+      "inicio": 24.84,
+      "fin": 25.36
+    },
+    {
+      "texto": "un",
+      "inicio": 25.52,
+      "fin": 25.84
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 25.947,
+      "fin": 26.72
+    },
+    {
+      "texto": "B,",
+      "inicio": 27.12,
+      "fin": 27.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.76,
+      "fin": 28.24
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 28.32,
+      "fin": 29.12
+    },
+    {
+      "texto": "¡La",
+      "inicio": 29.52,
+      "fin": 30.08
+    },
+    {
+      "texto": "A!",
+      "inicio": 30.28,
+      "fin": 30.88
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 31.32,
+      "fin": 32.32
+    },
+    {
+      "texto": "tres.",
+      "inicio": 32.448,
+      "fin": 33.04
+    },
+    {
+      "texto": "Cero",
+      "inicio": 33.52,
+      "fin": 34.08
+    },
+    {
+      "texto": "coma",
+      "inicio": 34.144,
+      "fin": 34.4
+    },
+    {
+      "texto": "cinco",
+      "inicio": 34.493,
+      "fin": 34.96
+    },
+    {
+      "texto": "es…",
+      "inicio": 35.253,
+      "fin": 36.24
+    },
+    {
+      "texto": "A,",
+      "inicio": 36.44,
+      "fin": 36.8
+    },
+    {
+      "texto": "un",
+      "inicio": 36.933,
+      "fin": 37.2
+    },
+    {
+      "texto": "quinto.",
+      "inicio": 37.28,
+      "fin": 38.16
+    },
+    {
+      "texto": "B,",
+      "inicio": 38.52,
+      "fin": 39.16
+    },
+    {
+      "texto": "un",
+      "inicio": 39.253,
+      "fin": 39.44
+    },
+    {
+      "texto": "medio.",
+      "inicio": 39.547,
+      "fin": 40.24
+    },
+    {
+      "texto": "¡La",
+      "inicio": 40.68,
+      "fin": 41.28
+    },
+    {
+      "texto": "B!",
+      "inicio": 41.44,
+      "fin": 41.68
+    },
+    {
+      "texto": "Esta",
+      "inicio": 41.808,
+      "fin": 42.32
+    },
+    {
+      "texto": "vez",
+      "inicio": 42.38,
+      "fin": 42.56
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 42.624,
+      "fin": 43.04
+    },
+    {
+      "texto": "no",
+      "inicio": 43.173,
+      "fin": 43.44
+    },
+    {
+      "texto": "cayó",
+      "inicio": 43.48,
+      "fin": 43.76
+    },
+    {
+      "texto": "en",
+      "inicio": 43.787,
+      "fin": 43.84
+    },
+    {
+      "texto": "la",
+      "inicio": 43.867,
+      "fin": 43.92
+    },
+    {
+      "texto": "trampa.",
+      "inicio": 43.973,
+      "fin": 44.48
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 44.92,
+      "fin": 45.68
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 45.76,
+      "fin": 46.8
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "num": "10",
+  "titulo": "Curiosidad histórica: el médico que siguió a la sangre",
+  "texto": "¡Portal del tiempo, activado! Destino: Inglaterra, año mil seiscientos veintiocho. Aquí está William Harvey, un médico muy curioso. Hace mucho tiempo, la gente creía que la sangre se fabricaba todo el tiempo en el hígado, y que el cuerpo la gastaba. Harvey hizo una cuenta sencilla. Calculó cuánta sangre empujaba el corazón en cada latido, y vio que en una hora salía muchísima. Era demasiada para fabricarla toda. Entonces pensó: la sangre no se gasta, ¡da vueltas! Sale del corazón y regresa. Lo escribió en un libro en mil seiscientos veintiocho. Sofi, como ves, lo descubrió observando y haciendo cuentas, igual que tú con tu pulso.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Inglaterra, año mil seiscientos veintiocho.{/tempo} Aquí está William Harvey, un médico muy curioso. Hace mucho tiempo, la gente creía que la sangre se fabricaba todo el tiempo en el hígado, y que el cuerpo la gastaba. Harvey hizo una cuenta sencilla. Calculó cuánta sangre empujaba el corazón en cada latido, y vio que en una hora salía muchísima. Era demasiada para fabricarla toda. Entonces pensó: la sangre no se gasta, ¡da vueltas! Sale del corazón y regresa. Lo escribió en un libro en mil seiscientos veintiocho. Sofi, como ves, lo descubrió observando y haciendo cuentas, igual que tú con tu pulso.",
+  "modelo": "eleven_v3",
+  "duracion": 56.347,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.72,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.44,
+      "fin": 2.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.496,
+      "fin": 3.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Inglaterra,",
+      "inicio": 3.64,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 4.78,
+      "fin": 5.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.6,
+      "fin": 6.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 6.16,
+      "fin": 6.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiocho.",
+      "inicio": 6.933,
+      "fin": 7.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.947,
+      "fin": 8.307
+    },
+    {
+      "texto": "está",
+      "inicio": 8.347,
+      "fin": 8.507
+    },
+    {
+      "texto": "William",
+      "inicio": 8.607,
+      "fin": 9.307
+    },
+    {
+      "texto": "Harvey,",
+      "inicio": 9.398,
+      "fin": 10.667
+    },
+    {
+      "texto": "un",
+      "inicio": 10.72,
+      "fin": 10.827
+    },
+    {
+      "texto": "médico",
+      "inicio": 10.887,
+      "fin": 11.227
+    },
+    {
+      "texto": "muy",
+      "inicio": 11.267,
+      "fin": 11.387
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 11.447,
+      "fin": 12.187
+    },
+    {
+      "texto": "Hace",
+      "inicio": 12.947,
+      "fin": 13.867
+    },
+    {
+      "texto": "mucho",
+      "inicio": 13.92,
+      "fin": 14.187
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 14.256,
+      "fin": 15.227
+    },
+    {
+      "texto": "la",
+      "inicio": 15.254,
+      "fin": 15.307
+    },
+    {
+      "texto": "gente",
+      "inicio": 15.374,
+      "fin": 15.707
+    },
+    {
+      "texto": "creía",
+      "inicio": 15.767,
+      "fin": 16.107
+    },
+    {
+      "texto": "que",
+      "inicio": 16.147,
+      "fin": 16.267
+    },
+    {
+      "texto": "la",
+      "inicio": 16.294,
+      "fin": 16.347
+    },
+    {
+      "texto": "sangre",
+      "inicio": 16.427,
+      "fin": 16.827
+    },
+    {
+      "texto": "se",
+      "inicio": 16.88,
+      "fin": 16.987
+    },
+    {
+      "texto": "fabricaba",
+      "inicio": 17.044,
+      "fin": 17.627
+    },
+    {
+      "texto": "todo",
+      "inicio": 17.691,
+      "fin": 17.947
+    },
+    {
+      "texto": "el",
+      "inicio": 17.974,
+      "fin": 18.027
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 18.084,
+      "fin": 18.427
+    },
+    {
+      "texto": "en",
+      "inicio": 18.454,
+      "fin": 18.507
+    },
+    {
+      "texto": "el",
+      "inicio": 18.56,
+      "fin": 18.667
+    },
+    {
+      "texto": "hígado,",
+      "inicio": 18.707,
+      "fin": 19.067
+    },
+    {
+      "texto": "y",
+      "inicio": 19.467,
+      "fin": 19.867
+    },
+    {
+      "texto": "que",
+      "inicio": 19.907,
+      "fin": 20.027
+    },
+    {
+      "texto": "el",
+      "inicio": 20.054,
+      "fin": 20.107
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 20.164,
+      "fin": 20.507
+    },
+    {
+      "texto": "la",
+      "inicio": 20.534,
+      "fin": 20.587
+    },
+    {
+      "texto": "gastaba.",
+      "inicio": 20.651,
+      "fin": 21.307
+    },
+    {
+      "texto": "Harvey",
+      "inicio": 21.57,
+      "fin": 23.147
+    },
+    {
+      "texto": "hizo",
+      "inicio": 23.195,
+      "fin": 23.387
+    },
+    {
+      "texto": "una",
+      "inicio": 23.407,
+      "fin": 23.467
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 23.524,
+      "fin": 23.867
+    },
+    {
+      "texto": "sencilla.",
+      "inicio": 23.907,
+      "fin": 25.267
+    },
+    {
+      "texto": "Calculó",
+      "inicio": 25.364,
+      "fin": 26.027
+    },
+    {
+      "texto": "cuánta",
+      "inicio": 26.134,
+      "fin": 26.587
+    },
+    {
+      "texto": "sangre",
+      "inicio": 26.651,
+      "fin": 26.987
+    },
+    {
+      "texto": "empujaba",
+      "inicio": 27.04,
+      "fin": 27.467
+    },
+    {
+      "texto": "el",
+      "inicio": 27.52,
+      "fin": 27.627
+    },
+    {
+      "texto": "corazón",
+      "inicio": 27.68,
+      "fin": 28.107
+    },
+    {
+      "texto": "en",
+      "inicio": 28.134,
+      "fin": 28.187
+    },
+    {
+      "texto": "cada",
+      "inicio": 28.267,
+      "fin": 28.587
+    },
+    {
+      "texto": "latido,",
+      "inicio": 28.647,
+      "fin": 30.027
+    },
+    {
+      "texto": "y",
+      "inicio": 30.107,
+      "fin": 30.187
+    },
+    {
+      "texto": "vio",
+      "inicio": 30.227,
+      "fin": 30.427
+    },
+    {
+      "texto": "que",
+      "inicio": 30.447,
+      "fin": 30.507
+    },
+    {
+      "texto": "en",
+      "inicio": 30.56,
+      "fin": 30.667
+    },
+    {
+      "texto": "una",
+      "inicio": 30.747,
+      "fin": 30.987
+    },
+    {
+      "texto": "hora",
+      "inicio": 31.051,
+      "fin": 31.307
+    },
+    {
+      "texto": "salía",
+      "inicio": 31.367,
+      "fin": 31.707
+    },
+    {
+      "texto": "muchísima.",
+      "inicio": 31.755,
+      "fin": 32.507
+    },
+    {
+      "texto": "Era",
+      "inicio": 32.727,
+      "fin": 33.387
+    },
+    {
+      "texto": "demasiada",
+      "inicio": 33.456,
+      "fin": 34.027
+    },
+    {
+      "texto": "para",
+      "inicio": 34.075,
+      "fin": 34.267
+    },
+    {
+      "texto": "fabricarla",
+      "inicio": 34.324,
+      "fin": 34.907
+    },
+    {
+      "texto": "toda.",
+      "inicio": 34.971,
+      "fin": 35.307
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 35.607,
+      "fin": 36.827
+    },
+    {
+      "texto": "pensó:",
+      "inicio": 36.891,
+      "fin": 37.307
+    },
+    {
+      "texto": "la",
+      "inicio": 37.574,
+      "fin": 38.107
+    },
+    {
+      "texto": "sangre",
+      "inicio": 38.171,
+      "fin": 38.507
+    },
+    {
+      "texto": "no",
+      "inicio": 38.56,
+      "fin": 38.667
+    },
+    {
+      "texto": "se",
+      "inicio": 38.72,
+      "fin": 38.827
+    },
+    {
+      "texto": "gasta,",
+      "inicio": 38.867,
+      "fin": 39.547
+    },
+    {
+      "texto": "¡da",
+      "inicio": 39.587,
+      "fin": 39.707
+    },
+    {
+      "texto": "vueltas!",
+      "inicio": 39.76,
+      "fin": 40.507
+    },
+    {
+      "texto": "Sale",
+      "inicio": 40.715,
+      "fin": 41.547
+    },
+    {
+      "texto": "del",
+      "inicio": 41.587,
+      "fin": 41.707
+    },
+    {
+      "texto": "corazón",
+      "inicio": 41.76,
+      "fin": 42.267
+    },
+    {
+      "texto": "y",
+      "inicio": 42.467,
+      "fin": 42.667
+    },
+    {
+      "texto": "regresa.",
+      "inicio": 42.727,
+      "fin": 43.308
+    },
+    {
+      "texto": "Lo",
+      "inicio": 43.707,
+      "fin": 44.507
+    },
+    {
+      "texto": "escribió",
+      "inicio": 44.56,
+      "fin": 44.987
+    },
+    {
+      "texto": "en",
+      "inicio": 45.04,
+      "fin": 45.147
+    },
+    {
+      "texto": "un",
+      "inicio": 45.174,
+      "fin": 45.227
+    },
+    {
+      "texto": "libro",
+      "inicio": 45.307,
+      "fin": 45.707
+    },
+    {
+      "texto": "en",
+      "inicio": 45.814,
+      "fin": 46.027
+    },
+    {
+      "texto": "mil",
+      "inicio": 46.107,
+      "fin": 46.347
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 46.454,
+      "fin": 47.307
+    },
+    {
+      "texto": "veintiocho.",
+      "inicio": 47.387,
+      "fin": 48.267
+    },
+    {
+      "texto": "Sofi,",
+      "inicio": 48.707,
+      "fin": 50.227
+    },
+    {
+      "texto": "como",
+      "inicio": 50.251,
+      "fin": 50.347
+    },
+    {
+      "texto": "ves,",
+      "inicio": 50.427,
+      "fin": 51.067
+    },
+    {
+      "texto": "lo",
+      "inicio": 51.094,
+      "fin": 51.147
+    },
+    {
+      "texto": "descubrió",
+      "inicio": 51.211,
+      "fin": 51.787
+    },
+    {
+      "texto": "observando",
+      "inicio": 51.878,
+      "fin": 52.987
+    },
+    {
+      "texto": "y",
+      "inicio": 53.107,
+      "fin": 53.227
+    },
+    {
+      "texto": "haciendo",
+      "inicio": 53.28,
+      "fin": 53.707
+    },
+    {
+      "texto": "cuentas,",
+      "inicio": 53.774,
+      "fin": 54.507
+    },
+    {
+      "texto": "igual",
+      "inicio": 54.56,
+      "fin": 54.827
+    },
+    {
+      "texto": "que",
+      "inicio": 54.867,
+      "fin": 54.987
+    },
+    {
+      "texto": "tú",
+      "inicio": 55.067,
+      "fin": 55.227
+    },
+    {
+      "texto": "con",
+      "inicio": 55.327,
+      "fin": 55.627
+    },
+    {
+      "texto": "tu",
+      "inicio": 55.68,
+      "fin": 55.787
+    },
+    {
+      "texto": "pulso.",
+      "inicio": 55.867,
+      "fin": 56.347
+    }
+  ]
+}

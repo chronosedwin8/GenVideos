@@ -1,0 +1,535 @@
+{
+  "num": "06",
+  "titulo": "Mover, girar y voltear",
+  "texto": "Para armar figuras, tienes que mover las piezas de tres maneras. La primera es deslizar, sin girar: eso se llama traslación. La segunda es girar, como las manecillas del reloj: eso se llama rotación. Y la tercera es voltear la pieza, como si la vieras en un espejo: eso se llama reflexión. Ninguna de las tres cambia el tamaño de la pieza, solo su posición. Y aquí hay un secreto. Si volteas un triángulo o el cuadrado, se ven igual. ¡Pero si volteas el romboide, queda inclinado hacia el otro lado! Es la única pieza así. Muchas figuras solo salen si te acuerdas de voltearlo.",
+  "texto_tts": "Para armar figuras, tienes que mover las piezas de tres maneras. La primera es deslizar, sin girar: eso se llama traslación. La segunda es girar, como las manecillas del reloj: eso se llama rotación. Y la tercera es voltear la pieza, como si la vieras en un espejo: eso se llama reflexión. Ninguna de las tres cambia el tamaño de la pieza, solo su posición. Y aquí hay un secreto. Si volteas un triángulo o el cuadrado, se ven igual. ¡Pero si volteas el romboide, queda inclinado hacia el otro lado! Es la única pieza así. Muchas figuras solo salen si te acuerdas de voltearlo.",
+  "modelo": "eleven_v3",
+  "duracion": 47.44,
+  "palabras": [
+    {
+      "texto": "Para",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "armar",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "figuras,",
+      "inicio": 0.46,
+      "fin": 1.92
+    },
+    {
+      "texto": "tienes",
+      "inicio": 1.954,
+      "fin": 2.16
+    },
+    {
+      "texto": "que",
+      "inicio": 2.2,
+      "fin": 2.32
+    },
+    {
+      "texto": "mover",
+      "inicio": 2.387,
+      "fin": 2.72
+    },
+    {
+      "texto": "las",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "piezas",
+      "inicio": 2.94,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.552,
+      "fin": 3.68
+    },
+    {
+      "texto": "maneras.",
+      "inicio": 3.74,
+      "fin": 4.4
+    },
+    {
+      "texto": "La",
+      "inicio": 4.72,
+      "fin": 5.36
+    },
+    {
+      "texto": "primera",
+      "inicio": 5.42,
+      "fin": 5.84
+    },
+    {
+      "texto": "es",
+      "inicio": 5.947,
+      "fin": 6.16
+    },
+    {
+      "texto": "deslizar,",
+      "inicio": 6.22,
+      "fin": 7.2
+    },
+    {
+      "texto": "sin",
+      "inicio": 7.24,
+      "fin": 7.36
+    },
+    {
+      "texto": "girar:",
+      "inicio": 7.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "eso",
+      "inicio": 8.62,
+      "fin": 8.8
+    },
+    {
+      "texto": "se",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "llama",
+      "inicio": 9.0,
+      "fin": 9.2
+    },
+    {
+      "texto": "traslación.",
+      "inicio": 9.264,
+      "fin": 10.08
+    },
+    {
+      "texto": "La",
+      "inicio": 10.48,
+      "fin": 11.28
+    },
+    {
+      "texto": "segunda",
+      "inicio": 11.35,
+      "fin": 11.84
+    },
+    {
+      "texto": "es",
+      "inicio": 11.947,
+      "fin": 12.16
+    },
+    {
+      "texto": "girar,",
+      "inicio": 12.2,
+      "fin": 12.8
+    },
+    {
+      "texto": "como",
+      "inicio": 12.848,
+      "fin": 13.04
+    },
+    {
+      "texto": "las",
+      "inicio": 13.06,
+      "fin": 13.12
+    },
+    {
+      "texto": "manecillas",
+      "inicio": 13.18,
+      "fin": 13.76
+    },
+    {
+      "texto": "del",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "reloj:",
+      "inicio": 13.973,
+      "fin": 14.4
+    },
+    {
+      "texto": "eso",
+      "inicio": 14.64,
+      "fin": 15.36
+    },
+    {
+      "texto": "se",
+      "inicio": 15.387,
+      "fin": 15.44
+    },
+    {
+      "texto": "llama",
+      "inicio": 15.493,
+      "fin": 15.76
+    },
+    {
+      "texto": "rotación.",
+      "inicio": 15.82,
+      "fin": 16.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "texto": "la",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "tercera",
+      "inicio": 17.68,
+      "fin": 18.24
+    },
+    {
+      "texto": "es",
+      "inicio": 18.32,
+      "fin": 18.48
+    },
+    {
+      "texto": "voltear",
+      "inicio": 18.56,
+      "fin": 19.04
+    },
+    {
+      "texto": "la",
+      "inicio": 19.093,
+      "fin": 19.2
+    },
+    {
+      "texto": "pieza,",
+      "inicio": 19.26,
+      "fin": 19.84
+    },
+    {
+      "texto": "como",
+      "inicio": 19.888,
+      "fin": 20.08
+    },
+    {
+      "texto": "si",
+      "inicio": 20.133,
+      "fin": 20.24
+    },
+    {
+      "texto": "la",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "vieras",
+      "inicio": 20.368,
+      "fin": 20.72
+    },
+    {
+      "texto": "en",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "un",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "espejo:",
+      "inicio": 21.013,
+      "fin": 22.24
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.3,
+      "fin": 22.48
+    },
+    {
+      "texto": "se",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "llama",
+      "inicio": 22.693,
+      "fin": 22.96
+    },
+    {
+      "texto": "reflexión.",
+      "inicio": 23.051,
+      "fin": 23.92
+    },
+    {
+      "texto": "Ninguna",
+      "inicio": 24.208,
+      "fin": 25.52
+    },
+    {
+      "texto": "de",
+      "inicio": 25.547,
+      "fin": 25.6
+    },
+    {
+      "texto": "las",
+      "inicio": 25.64,
+      "fin": 25.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 25.84,
+      "fin": 26.16
+    },
+    {
+      "texto": "cambia",
+      "inicio": 26.24,
+      "fin": 26.64
+    },
+    {
+      "texto": "el",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 26.789,
+      "fin": 27.2
+    },
+    {
+      "texto": "de",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "la",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "pieza,",
+      "inicio": 27.44,
+      "fin": 28.4
+    },
+    {
+      "texto": "solo",
+      "inicio": 28.464,
+      "fin": 28.72
+    },
+    {
+      "texto": "su",
+      "inicio": 28.773,
+      "fin": 28.88
+    },
+    {
+      "texto": "posición.",
+      "inicio": 28.951,
+      "fin": 29.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.2,
+      "fin": 30.8
+    },
+    {
+      "texto": "aquí",
+      "inicio": 30.848,
+      "fin": 31.04
+    },
+    {
+      "texto": "hay",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "texto": "un",
+      "inicio": 31.253,
+      "fin": 31.36
+    },
+    {
+      "texto": "secreto.",
+      "inicio": 31.413,
+      "fin": 32.0
+    },
+    {
+      "texto": "Si",
+      "inicio": 32.24,
+      "fin": 32.72
+    },
+    {
+      "texto": "volteas",
+      "inicio": 32.787,
+      "fin": 33.28
+    },
+    {
+      "texto": "un",
+      "inicio": 33.333,
+      "fin": 33.44
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 33.5,
+      "fin": 34.08
+    },
+    {
+      "texto": "o",
+      "inicio": 34.2,
+      "fin": 34.32
+    },
+    {
+      "texto": "el",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 34.48,
+      "fin": 35.28
+    },
+    {
+      "texto": "se",
+      "inicio": 35.333,
+      "fin": 35.44
+    },
+    {
+      "texto": "ven",
+      "inicio": 35.48,
+      "fin": 35.6
+    },
+    {
+      "texto": "igual.",
+      "inicio": 35.667,
+      "fin": 36.08
+    },
+    {
+      "texto": "¡Pero",
+      "inicio": 36.52,
+      "fin": 37.12
+    },
+    {
+      "texto": "si",
+      "inicio": 37.173,
+      "fin": 37.28
+    },
+    {
+      "texto": "volteas",
+      "inicio": 37.347,
+      "fin": 37.84
+    },
+    {
+      "texto": "el",
+      "inicio": 37.867,
+      "fin": 37.92
+    },
+    {
+      "texto": "romboide,",
+      "inicio": 37.98,
+      "fin": 39.04
+    },
+    {
+      "texto": "queda",
+      "inicio": 39.08,
+      "fin": 39.28
+    },
+    {
+      "texto": "inclinado",
+      "inicio": 39.328,
+      "fin": 39.84
+    },
+    {
+      "texto": "hacia",
+      "inicio": 39.867,
+      "fin": 40.0
+    },
+    {
+      "texto": "el",
+      "inicio": 40.027,
+      "fin": 40.08
+    },
+    {
+      "texto": "otro",
+      "inicio": 40.128,
+      "fin": 40.32
+    },
+    {
+      "texto": "lado!",
+      "inicio": 40.4,
+      "fin": 40.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 41.12,
+      "fin": 41.76
+    },
+    {
+      "texto": "la",
+      "inicio": 41.813,
+      "fin": 41.92
+    },
+    {
+      "texto": "única",
+      "inicio": 41.987,
+      "fin": 42.32
+    },
+    {
+      "texto": "pieza",
+      "inicio": 42.36,
+      "fin": 42.64
+    },
+    {
+      "texto": "así.",
+      "inicio": 42.7,
+      "fin": 43.04
+    },
+    {
+      "texto": "Muchas",
+      "inicio": 43.248,
+      "fin": 44.16
+    },
+    {
+      "texto": "figuras",
+      "inicio": 44.22,
+      "fin": 44.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 45.024,
+      "fin": 45.28
+    },
+    {
+      "texto": "salen",
+      "inicio": 45.34,
+      "fin": 45.68
+    },
+    {
+      "texto": "si",
+      "inicio": 45.787,
+      "fin": 46.0
+    },
+    {
+      "texto": "te",
+      "inicio": 46.027,
+      "fin": 46.08
+    },
+    {
+      "texto": "acuerdas",
+      "inicio": 46.133,
+      "fin": 46.56
+    },
+    {
+      "texto": "de",
+      "inicio": 46.587,
+      "fin": 46.64
+    },
+    {
+      "texto": "voltearlo.",
+      "inicio": 46.707,
+      "fin": 47.44
+    }
+  ]
+}

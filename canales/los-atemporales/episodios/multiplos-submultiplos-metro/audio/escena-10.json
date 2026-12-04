@@ -1,0 +1,385 @@
+{
+  "num": "10",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo convirtió tres kilómetros a metros, y le dio cero coma cero cero tres metros. ¡Eso son tres milímetros! Dividió cuando tenía que multiplicar. Para no confundirse, en mis clases usamos una frase para recordar el orden de la escalera: Kiko Hace Dulces Mientras Doña Carmen Mira. Kilo, hecto, deca, metro, deci, centi, mili. Y otra pista: si pasas a una unidad más pequeña, necesitas más de ellas, así que el número tiene que crecer.",
+  "texto_tts": "Mateo convirtió tres kilómetros a metros, y le dio cero coma cero cero tres metros. ¡Eso son tres milímetros! Dividió cuando tenía que multiplicar.  Para no confundirse, en mis clases usamos una frase para recordar el orden de la escalera: Kiko Hace Dulces Mientras Doña Carmen Mira. Kilo, hecto, deca, metro, deci, centi, mili. Y otra pista: si pasas a una unidad más pequeña, necesitas más de ellas, así que el número tiene que crecer.",
+  "modelo": "eleven_v3",
+  "duracion": 37.28,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "convirtió",
+      "inicio": 0.448,
+      "fin": 0.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.008,
+      "fin": 1.2
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 1.26,
+      "fin": 1.92
+    },
+    {
+      "texto": "a",
+      "inicio": 2.04,
+      "fin": 2.16
+    },
+    {
+      "texto": "metros,",
+      "inicio": 2.229,
+      "fin": 2.8
+    },
+    {
+      "texto": "y",
+      "inicio": 2.92,
+      "fin": 3.04
+    },
+    {
+      "texto": "le",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "dio",
+      "inicio": 3.26,
+      "fin": 3.44
+    },
+    {
+      "texto": "cero",
+      "inicio": 3.6,
+      "fin": 3.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "cero",
+      "inicio": 4.48,
+      "fin": 4.72
+    },
+    {
+      "texto": "cero",
+      "inicio": 4.84,
+      "fin": 5.04
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.12,
+      "fin": 5.44
+    },
+    {
+      "texto": "metros.",
+      "inicio": 5.566,
+      "fin": 6.4
+    },
+    {
+      "texto": "¡Eso",
+      "inicio": 6.76,
+      "fin": 7.28
+    },
+    {
+      "texto": "son",
+      "inicio": 7.34,
+      "fin": 7.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 7.6,
+      "fin": 7.92
+    },
+    {
+      "texto": "milímetros!",
+      "inicio": 8.02,
+      "fin": 9.28
+    },
+    {
+      "texto": "Dividió",
+      "inicio": 9.52,
+      "fin": 10.56
+    },
+    {
+      "texto": "cuando",
+      "inicio": 10.606,
+      "fin": 10.88
+    },
+    {
+      "texto": "tenía",
+      "inicio": 10.933,
+      "fin": 11.2
+    },
+    {
+      "texto": "que",
+      "inicio": 11.24,
+      "fin": 11.36
+    },
+    {
+      "texto": "multiplicar.",
+      "inicio": 11.416,
+      "fin": 12.32
+    },
+    {
+      "texto": "Para",
+      "inicio": 12.528,
+      "fin": 13.36
+    },
+    {
+      "texto": "no",
+      "inicio": 13.413,
+      "fin": 13.52
+    },
+    {
+      "texto": "confundirse,",
+      "inicio": 13.568,
+      "fin": 14.64
+    },
+    {
+      "texto": "en",
+      "inicio": 14.667,
+      "fin": 14.72
+    },
+    {
+      "texto": "mis",
+      "inicio": 14.76,
+      "fin": 14.88
+    },
+    {
+      "texto": "clases",
+      "inicio": 14.937,
+      "fin": 15.28
+    },
+    {
+      "texto": "usamos",
+      "inicio": 15.333,
+      "fin": 15.76
+    },
+    {
+      "texto": "una",
+      "inicio": 15.84,
+      "fin": 16.08
+    },
+    {
+      "texto": "frase",
+      "inicio": 16.147,
+      "fin": 16.48
+    },
+    {
+      "texto": "para",
+      "inicio": 16.528,
+      "fin": 16.72
+    },
+    {
+      "texto": "recordar",
+      "inicio": 16.777,
+      "fin": 17.2
+    },
+    {
+      "texto": "el",
+      "inicio": 17.253,
+      "fin": 17.36
+    },
+    {
+      "texto": "orden",
+      "inicio": 17.4,
+      "fin": 17.6
+    },
+    {
+      "texto": "de",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "la",
+      "inicio": 17.707,
+      "fin": 17.76
+    },
+    {
+      "texto": "escalera:",
+      "inicio": 17.813,
+      "fin": 19.04
+    },
+    {
+      "texto": "Kiko",
+      "inicio": 19.08,
+      "fin": 19.44
+    },
+    {
+      "texto": "Hace",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "Dulces",
+      "inicio": 19.9,
+      "fin": 20.4
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 20.48,
+      "fin": 20.8
+    },
+    {
+      "texto": "Doña",
+      "inicio": 20.853,
+      "fin": 21.04
+    },
+    {
+      "texto": "Carmen",
+      "inicio": 21.109,
+      "fin": 21.52
+    },
+    {
+      "texto": "Mira.",
+      "inicio": 21.64,
+      "fin": 22.68
+    },
+    {
+      "texto": "Kilo,",
+      "inicio": 22.98,
+      "fin": 24.0
+    },
+    {
+      "texto": "hecto,",
+      "inicio": 24.08,
+      "fin": 24.56
+    },
+    {
+      "texto": "deca,",
+      "inicio": 24.747,
+      "fin": 25.36
+    },
+    {
+      "texto": "metro,",
+      "inicio": 25.48,
+      "fin": 26.4
+    },
+    {
+      "texto": "deci,",
+      "inicio": 26.5,
+      "fin": 27.28
+    },
+    {
+      "texto": "centi,",
+      "inicio": 27.376,
+      "fin": 28.24
+    },
+    {
+      "texto": "mili.",
+      "inicio": 28.336,
+      "fin": 29.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.38,
+      "fin": 29.6
+    },
+    {
+      "texto": "otra",
+      "inicio": 29.648,
+      "fin": 29.84
+    },
+    {
+      "texto": "pista:",
+      "inicio": 29.88,
+      "fin": 30.32
+    },
+    {
+      "texto": "si",
+      "inicio": 30.507,
+      "fin": 30.88
+    },
+    {
+      "texto": "pasas",
+      "inicio": 30.96,
+      "fin": 31.36
+    },
+    {
+      "texto": "a",
+      "inicio": 31.4,
+      "fin": 31.44
+    },
+    {
+      "texto": "una",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "unidad",
+      "inicio": 31.657,
+      "fin": 32.0
+    },
+    {
+      "texto": "más",
+      "inicio": 32.04,
+      "fin": 32.16
+    },
+    {
+      "texto": "pequeña,",
+      "inicio": 32.213,
+      "fin": 32.96
+    },
+    {
+      "texto": "necesitas",
+      "inicio": 33.027,
+      "fin": 33.76
+    },
+    {
+      "texto": "más",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "de",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "ellas,",
+      "inicio": 34.32,
+      "fin": 35.28
+    },
+    {
+      "texto": "así",
+      "inicio": 35.34,
+      "fin": 35.52
+    },
+    {
+      "texto": "que",
+      "inicio": 35.54,
+      "fin": 35.6
+    },
+    {
+      "texto": "el",
+      "inicio": 35.627,
+      "fin": 35.68
+    },
+    {
+      "texto": "número",
+      "inicio": 35.771,
+      "fin": 36.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 36.373,
+      "fin": 36.64
+    },
+    {
+      "texto": "que",
+      "inicio": 36.66,
+      "fin": 36.72
+    },
+    {
+      "texto": "crecer.",
+      "inicio": 36.78,
+      "fin": 37.28
+    }
+  ]
+}

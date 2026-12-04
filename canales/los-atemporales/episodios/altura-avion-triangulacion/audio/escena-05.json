@@ -1,0 +1,575 @@
+{
+  "num": "05",
+  "titulo": "La fórmula de la triangulación",
+  "texto": "Vamos con las ecuaciones. En el triángulo de A, la tangente de alfa es la altura sobre el primer pedazo de la base. Entonces, ese pedazo es la altura dividida entre la tangente de alfa. A uno dividido entre la tangente se le llama cotangente. Con B pasa lo mismo: el segundo pedazo es la altura por la cotangente de beta. Ahora, los dos pedazos juntos forman la base completa. Sumamos, y la base es igual a la altura por la suma de las dos cotangentes. Despejamos: la altura es la base dividida entre la suma de las cotangentes. Con dos ángulos y una distancia en el suelo, tenemos la altura del avión.",
+  "texto_tts": "Vamos con las ecuaciones. En el triángulo de A, la tangente de alfa es la altura sobre el primer pedazo de la base. Entonces, ese pedazo es la altura dividida entre la tangente de alfa. A uno dividido entre la tangente se le llama cotangente. Con B pasa lo mismo: el segundo pedazo es la altura por la cotangente de beta. Ahora, los dos pedazos juntos forman la base completa. Sumamos, y la base es igual a la altura por la suma de las dos cotangentes. Despejamos: la altura es la base dividida entre la suma de las cotangentes. Con dos ángulos y una distancia en el suelo, tenemos la altura del avión.",
+  "modelo": "eleven_v3",
+  "duracion": 57.44,
+  "palabras": [
+    {
+      "texto": "Vamos",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "con",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "las",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "ecuaciones.",
+      "inicio": 0.587,
+      "fin": 2.08
+    },
+    {
+      "texto": "En",
+      "inicio": 2.32,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 2.92,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.413,
+      "fin": 3.52
+    },
+    {
+      "texto": "A,",
+      "inicio": 3.64,
+      "fin": 4.48
+    },
+    {
+      "texto": "la",
+      "inicio": 4.507,
+      "fin": 4.56
+    },
+    {
+      "texto": "tangente",
+      "inicio": 4.624,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "alfa",
+      "inicio": 5.467,
+      "fin": 6.0
+    },
+    {
+      "texto": "es",
+      "inicio": 6.24,
+      "fin": 6.72
+    },
+    {
+      "texto": "la",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "altura",
+      "inicio": 6.88,
+      "fin": 7.36
+    },
+    {
+      "texto": "sobre",
+      "inicio": 7.493,
+      "fin": 8.16
+    },
+    {
+      "texto": "el",
+      "inicio": 8.213,
+      "fin": 8.32
+    },
+    {
+      "texto": "primer",
+      "inicio": 8.366,
+      "fin": 8.64
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 8.7,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "la",
+      "inicio": 9.333,
+      "fin": 9.44
+    },
+    {
+      "texto": "base.",
+      "inicio": 9.536,
+      "fin": 10.08
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 10.32,
+      "fin": 11.6
+    },
+    {
+      "texto": "ese",
+      "inicio": 11.78,
+      "fin": 12.32
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 12.38,
+      "fin": 12.96
+    },
+    {
+      "texto": "es",
+      "inicio": 13.093,
+      "fin": 13.36
+    },
+    {
+      "texto": "la",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "altura",
+      "inicio": 13.566,
+      "fin": 14.32
+    },
+    {
+      "texto": "dividida",
+      "inicio": 14.44,
+      "fin": 15.36
+    },
+    {
+      "texto": "entre",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "texto": "la",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "tangente",
+      "inicio": 15.984,
+      "fin": 16.56
+    },
+    {
+      "texto": "de",
+      "inicio": 16.613,
+      "fin": 16.72
+    },
+    {
+      "texto": "alfa.",
+      "inicio": 16.8,
+      "fin": 17.36
+    },
+    {
+      "texto": "A",
+      "inicio": 17.92,
+      "fin": 18.48
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.54,
+      "fin": 18.72
+    },
+    {
+      "texto": "dividido",
+      "inicio": 18.88,
+      "fin": 19.84
+    },
+    {
+      "texto": "entre",
+      "inicio": 19.88,
+      "fin": 20.08
+    },
+    {
+      "texto": "la",
+      "inicio": 20.107,
+      "fin": 20.16
+    },
+    {
+      "texto": "tangente",
+      "inicio": 20.224,
+      "fin": 20.88
+    },
+    {
+      "texto": "se",
+      "inicio": 20.987,
+      "fin": 21.2
+    },
+    {
+      "texto": "le",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "llama",
+      "inicio": 21.347,
+      "fin": 21.68
+    },
+    {
+      "texto": "cotangente.",
+      "inicio": 21.82,
+      "fin": 22.96
+    },
+    {
+      "texto": "Con",
+      "inicio": 23.36,
+      "fin": 24.56
+    },
+    {
+      "texto": "B",
+      "inicio": 24.84,
+      "fin": 25.12
+    },
+    {
+      "texto": "pasa",
+      "inicio": 25.2,
+      "fin": 25.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 25.747,
+      "fin": 26.8
+    },
+    {
+      "texto": "el",
+      "inicio": 26.827,
+      "fin": 26.88
+    },
+    {
+      "texto": "segundo",
+      "inicio": 26.94,
+      "fin": 27.36
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 27.42,
+      "fin": 27.92
+    },
+    {
+      "texto": "es",
+      "inicio": 28.027,
+      "fin": 28.24
+    },
+    {
+      "texto": "la",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "altura",
+      "inicio": 28.48,
+      "fin": 28.96
+    },
+    {
+      "texto": "por",
+      "inicio": 29.08,
+      "fin": 29.44
+    },
+    {
+      "texto": "la",
+      "inicio": 29.493,
+      "fin": 29.6
+    },
+    {
+      "texto": "cotangente",
+      "inicio": 29.68,
+      "fin": 30.48
+    },
+    {
+      "texto": "de",
+      "inicio": 30.507,
+      "fin": 30.56
+    },
+    {
+      "texto": "beta.",
+      "inicio": 30.656,
+      "fin": 31.12
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 31.547,
+      "fin": 32.88
+    },
+    {
+      "texto": "los",
+      "inicio": 32.98,
+      "fin": 33.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.32,
+      "fin": 33.44
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 33.5,
+      "fin": 33.92
+    },
+    {
+      "texto": "juntos",
+      "inicio": 34.0,
+      "fin": 34.56
+    },
+    {
+      "texto": "forman",
+      "inicio": 34.672,
+      "fin": 35.2
+    },
+    {
+      "texto": "la",
+      "inicio": 35.227,
+      "fin": 35.28
+    },
+    {
+      "texto": "base",
+      "inicio": 35.344,
+      "fin": 35.6
+    },
+    {
+      "texto": "completa.",
+      "inicio": 35.662,
+      "fin": 36.48
+    },
+    {
+      "texto": "Sumamos,",
+      "inicio": 36.66,
+      "fin": 37.68
+    },
+    {
+      "texto": "y",
+      "inicio": 38.0,
+      "fin": 38.32
+    },
+    {
+      "texto": "la",
+      "inicio": 38.373,
+      "fin": 38.48
+    },
+    {
+      "texto": "base",
+      "inicio": 38.576,
+      "fin": 38.96
+    },
+    {
+      "texto": "es",
+      "inicio": 39.093,
+      "fin": 39.36
+    },
+    {
+      "texto": "igual",
+      "inicio": 39.427,
+      "fin": 39.76
+    },
+    {
+      "texto": "a",
+      "inicio": 39.92,
+      "fin": 40.08
+    },
+    {
+      "texto": "la",
+      "inicio": 40.107,
+      "fin": 40.16
+    },
+    {
+      "texto": "altura",
+      "inicio": 40.286,
+      "fin": 41.04
+    },
+    {
+      "texto": "por",
+      "inicio": 41.14,
+      "fin": 41.44
+    },
+    {
+      "texto": "la",
+      "inicio": 41.493,
+      "fin": 41.6
+    },
+    {
+      "texto": "suma",
+      "inicio": 41.696,
+      "fin": 42.08
+    },
+    {
+      "texto": "de",
+      "inicio": 42.187,
+      "fin": 42.4
+    },
+    {
+      "texto": "las",
+      "inicio": 42.44,
+      "fin": 42.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 42.6,
+      "fin": 42.72
+    },
+    {
+      "texto": "cotangentes.",
+      "inicio": 42.78,
+      "fin": 43.92
+    },
+    {
+      "texto": "Despejamos:",
+      "inicio": 44.22,
+      "fin": 46.4
+    },
+    {
+      "texto": "la",
+      "inicio": 46.427,
+      "fin": 46.48
+    },
+    {
+      "texto": "altura",
+      "inicio": 46.56,
+      "fin": 47.04
+    },
+    {
+      "texto": "es",
+      "inicio": 47.227,
+      "fin": 47.6
+    },
+    {
+      "texto": "la",
+      "inicio": 47.653,
+      "fin": 47.76
+    },
+    {
+      "texto": "base",
+      "inicio": 47.84,
+      "fin": 48.16
+    },
+    {
+      "texto": "dividida",
+      "inicio": 48.227,
+      "fin": 48.8
+    },
+    {
+      "texto": "entre",
+      "inicio": 48.88,
+      "fin": 49.28
+    },
+    {
+      "texto": "la",
+      "inicio": 49.333,
+      "fin": 49.44
+    },
+    {
+      "texto": "suma",
+      "inicio": 49.504,
+      "fin": 49.76
+    },
+    {
+      "texto": "de",
+      "inicio": 49.787,
+      "fin": 49.84
+    },
+    {
+      "texto": "las",
+      "inicio": 49.88,
+      "fin": 50.0
+    },
+    {
+      "texto": "cotangentes.",
+      "inicio": 50.06,
+      "fin": 51.12
+    },
+    {
+      "texto": "Con",
+      "inicio": 51.56,
+      "fin": 52.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 52.94,
+      "fin": 53.12
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 53.16,
+      "fin": 53.68
+    },
+    {
+      "texto": "y",
+      "inicio": 53.84,
+      "fin": 54.0
+    },
+    {
+      "texto": "una",
+      "inicio": 54.04,
+      "fin": 54.16
+    },
+    {
+      "texto": "distancia",
+      "inicio": 54.208,
+      "fin": 54.64
+    },
+    {
+      "texto": "en",
+      "inicio": 54.667,
+      "fin": 54.72
+    },
+    {
+      "texto": "el",
+      "inicio": 54.773,
+      "fin": 54.88
+    },
+    {
+      "texto": "suelo,",
+      "inicio": 54.933,
+      "fin": 55.68
+    },
+    {
+      "texto": "tenemos",
+      "inicio": 55.74,
+      "fin": 56.16
+    },
+    {
+      "texto": "la",
+      "inicio": 56.187,
+      "fin": 56.24
+    },
+    {
+      "texto": "altura",
+      "inicio": 56.309,
+      "fin": 56.72
+    },
+    {
+      "texto": "del",
+      "inicio": 56.76,
+      "fin": 56.88
+    },
+    {
+      "texto": "avión.",
+      "inicio": 56.933,
+      "fin": 57.44
+    }
+  ]
+}

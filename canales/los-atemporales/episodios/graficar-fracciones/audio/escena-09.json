@@ -1,0 +1,535 @@
+{
+  "num": "09",
+  "titulo": "El error de Mateo",
+  "texto": "Ahora Mateo quiere graficar un tercio. Traza dos líneas rectas, una al lado de la otra, como si cortara un pan. ¿Ves el problema? La parte del medio quedó mucho más grande que las de los bordes. En un círculo, las líneas siempre salen del centro. En mis clases uso un truco con el reloj. Un reloj tiene doce números. Para hacer tercios, trazo líneas desde el centro hasta el doce, el cuatro y el ocho, porque doce dividido entre tres da cuatro. Para cuartos uso el doce, el tres, el seis y el nueve. Y los niños nunca más vuelven a cortar círculos torcidos.",
+  "texto_tts": "Ahora Mateo quiere graficar un tercio. Traza dos líneas rectas, una al lado de la otra, como si cortara un pan. ¿Ves el problema? La parte del medio quedó mucho más grande que las de los bordes. En un círculo, las líneas siempre salen del centro.  En mis clases uso un truco con el reloj. Un reloj tiene doce números. Para hacer tercios, trazo líneas desde el centro hasta el doce, el cuatro y el ocho, porque doce dividido entre tres da cuatro. Para cuartos uso el doce, el tres, el seis y el nueve. Y los niños nunca más vuelven a cortar círculos torcidos.",
+  "modelo": "eleven_v3",
+  "duracion": 42.48,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 0.224,
+      "fin": 0.56
+    },
+    {
+      "texto": "quiere",
+      "inicio": 0.594,
+      "fin": 0.8
+    },
+    {
+      "texto": "graficar",
+      "inicio": 0.848,
+      "fin": 1.28
+    },
+    {
+      "texto": "un",
+      "inicio": 1.307,
+      "fin": 1.36
+    },
+    {
+      "texto": "tercio.",
+      "inicio": 1.42,
+      "fin": 1.92
+    },
+    {
+      "texto": "Traza",
+      "inicio": 2.18,
+      "fin": 3.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "líneas",
+      "inicio": 3.333,
+      "fin": 3.6
+    },
+    {
+      "texto": "rectas,",
+      "inicio": 3.664,
+      "fin": 4.24
+    },
+    {
+      "texto": "una",
+      "inicio": 4.28,
+      "fin": 4.4
+    },
+    {
+      "texto": "al",
+      "inicio": 4.427,
+      "fin": 4.48
+    },
+    {
+      "texto": "lado",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "de",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "la",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "otra,",
+      "inicio": 5.024,
+      "fin": 5.52
+    },
+    {
+      "texto": "como",
+      "inicio": 5.552,
+      "fin": 5.68
+    },
+    {
+      "texto": "si",
+      "inicio": 5.733,
+      "fin": 5.84
+    },
+    {
+      "texto": "cortara",
+      "inicio": 5.888,
+      "fin": 6.24
+    },
+    {
+      "texto": "un",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "pan.",
+      "inicio": 6.4,
+      "fin": 6.72
+    },
+    {
+      "texto": "¿Ves",
+      "inicio": 7.16,
+      "fin": 7.76
+    },
+    {
+      "texto": "el",
+      "inicio": 7.787,
+      "fin": 7.84
+    },
+    {
+      "texto": "problema?",
+      "inicio": 7.902,
+      "fin": 8.48
+    },
+    {
+      "texto": "La",
+      "inicio": 8.72,
+      "fin": 9.2
+    },
+    {
+      "texto": "parte",
+      "inicio": 9.253,
+      "fin": 9.52
+    },
+    {
+      "texto": "del",
+      "inicio": 9.56,
+      "fin": 9.68
+    },
+    {
+      "texto": "medio",
+      "inicio": 9.733,
+      "fin": 10.0
+    },
+    {
+      "texto": "quedó",
+      "inicio": 10.048,
+      "fin": 10.32
+    },
+    {
+      "texto": "mucho",
+      "inicio": 10.373,
+      "fin": 10.64
+    },
+    {
+      "texto": "más",
+      "inicio": 10.68,
+      "fin": 10.8
+    },
+    {
+      "texto": "grande",
+      "inicio": 10.857,
+      "fin": 11.2
+    },
+    {
+      "texto": "que",
+      "inicio": 11.26,
+      "fin": 11.44
+    },
+    {
+      "texto": "las",
+      "inicio": 11.48,
+      "fin": 11.6
+    },
+    {
+      "texto": "de",
+      "inicio": 11.627,
+      "fin": 11.68
+    },
+    {
+      "texto": "los",
+      "inicio": 11.72,
+      "fin": 11.84
+    },
+    {
+      "texto": "bordes.",
+      "inicio": 11.904,
+      "fin": 12.48
+    },
+    {
+      "texto": "En",
+      "inicio": 12.747,
+      "fin": 13.28
+    },
+    {
+      "texto": "un",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "círculo,",
+      "inicio": 13.493,
+      "fin": 14.16
+    },
+    {
+      "texto": "las",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "líneas",
+      "inicio": 14.373,
+      "fin": 14.72
+    },
+    {
+      "texto": "siempre",
+      "inicio": 14.77,
+      "fin": 15.12
+    },
+    {
+      "texto": "salen",
+      "inicio": 15.18,
+      "fin": 15.52
+    },
+    {
+      "texto": "del",
+      "inicio": 15.56,
+      "fin": 15.68
+    },
+    {
+      "texto": "centro.",
+      "inicio": 15.749,
+      "fin": 16.693
+    },
+    {
+      "texto": "En",
+      "inicio": 17.404,
+      "fin": 17.76
+    },
+    {
+      "texto": "mis",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "clases",
+      "inicio": 18.0,
+      "fin": 18.48
+    },
+    {
+      "texto": "uso",
+      "inicio": 18.54,
+      "fin": 18.72
+    },
+    {
+      "texto": "un",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "truco",
+      "inicio": 18.853,
+      "fin": 19.12
+    },
+    {
+      "texto": "con",
+      "inicio": 19.16,
+      "fin": 19.28
+    },
+    {
+      "texto": "el",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "reloj.",
+      "inicio": 19.413,
+      "fin": 20.24
+    },
+    {
+      "texto": "Un",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "reloj",
+      "inicio": 20.72,
+      "fin": 21.12
+    },
+    {
+      "texto": "tiene",
+      "inicio": 21.173,
+      "fin": 21.44
+    },
+    {
+      "texto": "doce",
+      "inicio": 21.493,
+      "fin": 21.76
+    },
+    {
+      "texto": "números.",
+      "inicio": 21.82,
+      "fin": 22.32
+    },
+    {
+      "texto": "Para",
+      "inicio": 22.512,
+      "fin": 23.28
+    },
+    {
+      "texto": "hacer",
+      "inicio": 23.32,
+      "fin": 23.52
+    },
+    {
+      "texto": "tercios,",
+      "inicio": 23.58,
+      "fin": 24.48
+    },
+    {
+      "texto": "trazo",
+      "inicio": 24.507,
+      "fin": 24.8
+    },
+    {
+      "texto": "líneas",
+      "inicio": 24.853,
+      "fin": 25.12
+    },
+    {
+      "texto": "desde",
+      "inicio": 25.16,
+      "fin": 25.36
+    },
+    {
+      "texto": "el",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "centro",
+      "inicio": 25.52,
+      "fin": 26.0
+    },
+    {
+      "texto": "hasta",
+      "inicio": 26.08,
+      "fin": 26.48
+    },
+    {
+      "texto": "el",
+      "inicio": 26.507,
+      "fin": 26.56
+    },
+    {
+      "texto": "doce,",
+      "inicio": 26.667,
+      "fin": 27.28
+    },
+    {
+      "texto": "el",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 27.44,
+      "fin": 27.92
+    },
+    {
+      "texto": "y",
+      "inicio": 28.08,
+      "fin": 28.24
+    },
+    {
+      "texto": "el",
+      "inicio": 28.267,
+      "fin": 28.32
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 28.4,
+      "fin": 28.72
+    },
+    {
+      "texto": "porque",
+      "inicio": 28.869,
+      "fin": 29.76
+    },
+    {
+      "texto": "doce",
+      "inicio": 29.84,
+      "fin": 30.08
+    },
+    {
+      "texto": "dividido",
+      "inicio": 30.133,
+      "fin": 30.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 30.587,
+      "fin": 30.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.8,
+      "fin": 31.12
+    },
+    {
+      "texto": "da",
+      "inicio": 31.253,
+      "fin": 31.52
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 31.589,
+      "fin": 32.08
+    },
+    {
+      "texto": "Para",
+      "inicio": 32.32,
+      "fin": 33.28
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 33.36,
+      "fin": 34.0
+    },
+    {
+      "texto": "uso",
+      "inicio": 34.12,
+      "fin": 34.48
+    },
+    {
+      "texto": "el",
+      "inicio": 34.507,
+      "fin": 34.56
+    },
+    {
+      "texto": "doce,",
+      "inicio": 34.693,
+      "fin": 35.36
+    },
+    {
+      "texto": "el",
+      "inicio": 35.44,
+      "fin": 35.6
+    },
+    {
+      "texto": "tres,",
+      "inicio": 35.68,
+      "fin": 36.24
+    },
+    {
+      "texto": "el",
+      "inicio": 36.267,
+      "fin": 36.32
+    },
+    {
+      "texto": "seis",
+      "inicio": 36.432,
+      "fin": 36.88
+    },
+    {
+      "texto": "y",
+      "inicio": 37.0,
+      "fin": 37.12
+    },
+    {
+      "texto": "el",
+      "inicio": 37.173,
+      "fin": 37.28
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 37.32,
+      "fin": 37.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.16,
+      "fin": 38.56
+    },
+    {
+      "texto": "los",
+      "inicio": 38.6,
+      "fin": 38.72
+    },
+    {
+      "texto": "niños",
+      "inicio": 38.8,
+      "fin": 39.2
+    },
+    {
+      "texto": "nunca",
+      "inicio": 39.28,
+      "fin": 39.68
+    },
+    {
+      "texto": "más",
+      "inicio": 39.78,
+      "fin": 40.08
+    },
+    {
+      "texto": "vuelven",
+      "inicio": 40.16,
+      "fin": 40.64
+    },
+    {
+      "texto": "a",
+      "inicio": 40.68,
+      "fin": 40.72
+    },
+    {
+      "texto": "cortar",
+      "inicio": 40.768,
+      "fin": 41.12
+    },
+    {
+      "texto": "círculos",
+      "inicio": 41.2,
+      "fin": 41.68
+    },
+    {
+      "texto": "torcidos.",
+      "inicio": 41.74,
+      "fin": 42.48
+    }
+  ]
+}

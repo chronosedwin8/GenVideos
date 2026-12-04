@@ -1,0 +1,585 @@
+{
+  "num": "12",
+  "titulo": "Reto final: un salón de treinta",
+  "texto": "Tu reto. En un salón hay treinta estudiantes. ¿Cuál es la probabilidad de que al menos dos cumplan el mismo día? A: más o menos ocho por ciento. B: más o menos cincuenta por ciento. C: más o menos setenta y uno por ciento. Cinco segundos. ¡La respuesta es la C! Con treinta personas hay cuatrocientas treinta y cinco parejas, y la probabilidad sube al setenta por ciento. Ahora, la pregunta trampa: ¿y la probabilidad de que alguno de los otros veintinueve cumpla el mismo día que tú? Solo un siete coma seis por ciento. Esa era la opción A. Haz la prueba en tu salón y cuéntame en los comentarios si encontraron una pareja.",
+  "texto_tts": "Tu reto. En un salón hay treinta estudiantes. ¿Cuál es la probabilidad de que al menos dos cumplan el mismo día? A: más o menos ocho por ciento. B: más o menos cincuenta por ciento. C: más o menos setenta y uno por ciento. Cinco segundos. ¡La respuesta es la C! Con treinta personas hay cuatrocientas treinta y cinco parejas, y la probabilidad sube al setenta por ciento. Ahora, la pregunta trampa: ¿y la probabilidad de que alguno de los otros veintinueve cumpla el mismo día que tú? Solo un siete coma seis por ciento. Esa era la opción A. Haz la prueba en tu salón y cuéntame en los comentarios si encontraron una pareja.",
+  "modelo": "eleven_v3",
+  "duracion": 48.8,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.213,
+      "fin": 1.04
+    },
+    {
+      "texto": "En",
+      "inicio": 1.173,
+      "fin": 1.44
+    },
+    {
+      "texto": "un",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "salón",
+      "inicio": 1.58,
+      "fin": 2.0
+    },
+    {
+      "texto": "hay",
+      "inicio": 2.08,
+      "fin": 2.32
+    },
+    {
+      "texto": "treinta",
+      "inicio": 2.38,
+      "fin": 2.72
+    },
+    {
+      "texto": "estudiantes.",
+      "inicio": 2.793,
+      "fin": 3.76
+    },
+    {
+      "texto": "¿Cuál",
+      "inicio": 4.04,
+      "fin": 4.4
+    },
+    {
+      "texto": "es",
+      "inicio": 4.453,
+      "fin": 4.56
+    },
+    {
+      "texto": "la",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 4.704,
+      "fin": 5.44
+    },
+    {
+      "texto": "de",
+      "inicio": 5.547,
+      "fin": 5.76
+    },
+    {
+      "texto": "que",
+      "inicio": 5.78,
+      "fin": 5.84
+    },
+    {
+      "texto": "al",
+      "inicio": 5.893,
+      "fin": 6.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 6.053,
+      "fin": 6.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.42,
+      "fin": 6.72
+    },
+    {
+      "texto": "cumplan",
+      "inicio": 6.82,
+      "fin": 7.28
+    },
+    {
+      "texto": "el",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "mismo",
+      "inicio": 7.413,
+      "fin": 7.68
+    },
+    {
+      "texto": "día?",
+      "inicio": 7.78,
+      "fin": 8.16
+    },
+    {
+      "texto": "A:",
+      "inicio": 8.68,
+      "fin": 9.28
+    },
+    {
+      "texto": "más",
+      "inicio": 9.42,
+      "fin": 9.84
+    },
+    {
+      "texto": "o",
+      "inicio": 9.88,
+      "fin": 9.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 9.96,
+      "fin": 10.16
+    },
+    {
+      "texto": "ocho",
+      "inicio": 10.28,
+      "fin": 10.48
+    },
+    {
+      "texto": "por",
+      "inicio": 10.56,
+      "fin": 10.8
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 10.9,
+      "fin": 11.28
+    },
+    {
+      "texto": "B:",
+      "inicio": 11.56,
+      "fin": 12.0
+    },
+    {
+      "texto": "más",
+      "inicio": 12.1,
+      "fin": 12.4
+    },
+    {
+      "texto": "o",
+      "inicio": 12.44,
+      "fin": 12.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 12.52,
+      "fin": 12.72
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 12.8,
+      "fin": 13.36
+    },
+    {
+      "texto": "por",
+      "inicio": 13.4,
+      "fin": 13.52
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 13.6,
+      "fin": 14.16
+    },
+    {
+      "texto": "C:",
+      "inicio": 14.48,
+      "fin": 14.88
+    },
+    {
+      "texto": "más",
+      "inicio": 14.96,
+      "fin": 15.2
+    },
+    {
+      "texto": "o",
+      "inicio": 15.24,
+      "fin": 15.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.333,
+      "fin": 15.6
+    },
+    {
+      "texto": "setenta",
+      "inicio": 15.66,
+      "fin": 16.08
+    },
+    {
+      "texto": "y",
+      "inicio": 16.16,
+      "fin": 16.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 16.26,
+      "fin": 16.32
+    },
+    {
+      "texto": "por",
+      "inicio": 16.38,
+      "fin": 16.56
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 16.64,
+      "fin": 17.12
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 17.3,
+      "fin": 18.0
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 18.071,
+      "fin": 18.72
+    },
+    {
+      "texto": "¡La",
+      "inicio": 19.48,
+      "fin": 20.32
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 20.376,
+      "fin": 20.88
+    },
+    {
+      "texto": "es",
+      "inicio": 20.907,
+      "fin": 20.96
+    },
+    {
+      "texto": "la",
+      "inicio": 21.013,
+      "fin": 21.12
+    },
+    {
+      "texto": "C!",
+      "inicio": 21.32,
+      "fin": 21.68
+    },
+    {
+      "texto": "Con",
+      "inicio": 21.88,
+      "fin": 22.48
+    },
+    {
+      "texto": "treinta",
+      "inicio": 22.54,
+      "fin": 22.96
+    },
+    {
+      "texto": "personas",
+      "inicio": 23.04,
+      "fin": 23.68
+    },
+    {
+      "texto": "hay",
+      "inicio": 23.78,
+      "fin": 24.08
+    },
+    {
+      "texto": "cuatrocientas",
+      "inicio": 24.149,
+      "fin": 24.96
+    },
+    {
+      "texto": "treinta",
+      "inicio": 25.02,
+      "fin": 25.44
+    },
+    {
+      "texto": "y",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25.747,
+      "fin": 26.08
+    },
+    {
+      "texto": "parejas,",
+      "inicio": 26.16,
+      "fin": 27.28
+    },
+    {
+      "texto": "y",
+      "inicio": 27.32,
+      "fin": 27.36
+    },
+    {
+      "texto": "la",
+      "inicio": 27.413,
+      "fin": 27.52
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 27.568,
+      "fin": 28.32
+    },
+    {
+      "texto": "sube",
+      "inicio": 28.38,
+      "fin": 28.64
+    },
+    {
+      "texto": "al",
+      "inicio": 28.667,
+      "fin": 28.72
+    },
+    {
+      "texto": "setenta",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "por",
+      "inicio": 29.32,
+      "fin": 29.44
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 29.52,
+      "fin": 30.72
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 30.773,
+      "fin": 31.0
+    },
+    {
+      "texto": "la",
+      "inicio": 31.013,
+      "fin": 31.04
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 31.093,
+      "fin": 31.52
+    },
+    {
+      "texto": "trampa:",
+      "inicio": 31.573,
+      "fin": 32.16
+    },
+    {
+      "texto": "¿y",
+      "inicio": 32.48,
+      "fin": 32.88
+    },
+    {
+      "texto": "la",
+      "inicio": 32.933,
+      "fin": 33.04
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 33.104,
+      "fin": 33.92
+    },
+    {
+      "texto": "de",
+      "inicio": 34.027,
+      "fin": 34.24
+    },
+    {
+      "texto": "que",
+      "inicio": 34.26,
+      "fin": 34.32
+    },
+    {
+      "texto": "alguno",
+      "inicio": 34.387,
+      "fin": 34.8
+    },
+    {
+      "texto": "de",
+      "inicio": 34.827,
+      "fin": 34.88
+    },
+    {
+      "texto": "los",
+      "inicio": 34.94,
+      "fin": 35.12
+    },
+    {
+      "texto": "otros",
+      "inicio": 35.187,
+      "fin": 35.52
+    },
+    {
+      "texto": "veintinueve",
+      "inicio": 35.573,
+      "fin": 36.4
+    },
+    {
+      "texto": "cumpla",
+      "inicio": 36.54,
+      "fin": 37.04
+    },
+    {
+      "texto": "el",
+      "inicio": 37.093,
+      "fin": 37.2
+    },
+    {
+      "texto": "mismo",
+      "inicio": 37.253,
+      "fin": 37.52
+    },
+    {
+      "texto": "día",
+      "inicio": 37.6,
+      "fin": 37.84
+    },
+    {
+      "texto": "que",
+      "inicio": 37.88,
+      "fin": 38.0
+    },
+    {
+      "texto": "tú?",
+      "inicio": 38.08,
+      "fin": 38.4
+    },
+    {
+      "texto": "Solo",
+      "inicio": 38.608,
+      "fin": 39.44
+    },
+    {
+      "texto": "un",
+      "inicio": 39.547,
+      "fin": 39.76
+    },
+    {
+      "texto": "siete",
+      "inicio": 39.88,
+      "fin": 40.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 40.224,
+      "fin": 40.48
+    },
+    {
+      "texto": "seis",
+      "inicio": 40.544,
+      "fin": 40.8
+    },
+    {
+      "texto": "por",
+      "inicio": 40.9,
+      "fin": 41.2
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 41.24,
+      "fin": 41.76
+    },
+    {
+      "texto": "Esa",
+      "inicio": 41.92,
+      "fin": 42.24
+    },
+    {
+      "texto": "era",
+      "inicio": 42.28,
+      "fin": 42.4
+    },
+    {
+      "texto": "la",
+      "inicio": 42.427,
+      "fin": 42.48
+    },
+    {
+      "texto": "opción",
+      "inicio": 42.537,
+      "fin": 42.88
+    },
+    {
+      "texto": "A.",
+      "inicio": 43.0,
+      "fin": 43.28
+    },
+    {
+      "texto": "Haz",
+      "inicio": 43.5,
+      "fin": 44.16
+    },
+    {
+      "texto": "la",
+      "inicio": 44.187,
+      "fin": 44.24
+    },
+    {
+      "texto": "prueba",
+      "inicio": 44.286,
+      "fin": 44.56
+    },
+    {
+      "texto": "en",
+      "inicio": 44.587,
+      "fin": 44.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 44.693,
+      "fin": 44.8
+    },
+    {
+      "texto": "salón",
+      "inicio": 44.86,
+      "fin": 45.2
+    },
+    {
+      "texto": "y",
+      "inicio": 45.44,
+      "fin": 45.68
+    },
+    {
+      "texto": "cuéntame",
+      "inicio": 45.76,
+      "fin": 46.24
+    },
+    {
+      "texto": "en",
+      "inicio": 46.267,
+      "fin": 46.32
+    },
+    {
+      "texto": "los",
+      "inicio": 46.34,
+      "fin": 46.4
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 46.46,
+      "fin": 47.12
+    },
+    {
+      "texto": "si",
+      "inicio": 47.147,
+      "fin": 47.2
+    },
+    {
+      "texto": "encontraron",
+      "inicio": 47.26,
+      "fin": 48.0
+    },
+    {
+      "texto": "una",
+      "inicio": 48.06,
+      "fin": 48.24
+    },
+    {
+      "texto": "pareja.",
+      "inicio": 48.309,
+      "fin": 48.8
+    }
+  ]
+}

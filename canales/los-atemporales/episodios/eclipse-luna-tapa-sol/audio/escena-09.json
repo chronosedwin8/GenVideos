@@ -1,0 +1,555 @@
+{
+  "num": "09",
+  "titulo": "El anillo de fuego",
+  "texto": "Hay un tipo de eclipse todavía más curioso. La Luna no da vueltas a la Tierra en un círculo perfecto. Su camino es un poquito ovalado. Por eso, a veces está un poco más cerca de nosotros, y a veces un poco más lejos. Cuando está cerca, se ve un poquito más grande, y tapa el Sol completo: eclipse total. Pero cuando está más lejos, se ve un poquito más pequeña, y no alcanza a taparlo todo. Queda un borde de luz alrededor, como un anillo brillante. ¡Mateo lo llama anillo de fuego! Y así le dicen también los científicos. Se llama eclipse anular, porque anular viene de anillo.",
+  "texto_tts": "Hay un tipo de eclipse todavía más curioso. La Luna no da vueltas a la Tierra en un círculo perfecto. Su camino es un poquito ovalado. Por eso, a veces está un poco más cerca de nosotros, y a veces un poco más lejos. Cuando está cerca, se ve un poquito más grande, y tapa el Sol completo: eclipse total. Pero cuando está más lejos, se ve un poquito más pequeña, y no alcanza a taparlo todo. Queda un borde de luz alrededor, como un anillo brillante. ¡Mateo lo llama anillo de fuego! Y así le dicen también los científicos. Se llama eclipse anular, porque anular viene de anillo.",
+  "modelo": "eleven_v3",
+  "duracion": 47.92,
+  "palabras": [
+    {
+      "texto": "Hay",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "un",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "tipo",
+      "inicio": 0.304,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 0.69,
+      "fin": 1.04
+    },
+    {
+      "texto": "todavía",
+      "inicio": 1.08,
+      "fin": 1.44
+    },
+    {
+      "texto": "más",
+      "inicio": 1.48,
+      "fin": 1.6
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 1.66,
+      "fin": 2.24
+    },
+    {
+      "texto": "La",
+      "inicio": 2.613,
+      "fin": 3.36
+    },
+    {
+      "texto": "Luna",
+      "inicio": 3.456,
+      "fin": 3.84
+    },
+    {
+      "texto": "no",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "texto": "da",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 4.293,
+      "fin": 4.72
+    },
+    {
+      "texto": "a",
+      "inicio": 4.76,
+      "fin": 4.8
+    },
+    {
+      "texto": "la",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 5.013,
+      "fin": 5.36
+    },
+    {
+      "texto": "en",
+      "inicio": 5.44,
+      "fin": 5.6
+    },
+    {
+      "texto": "un",
+      "inicio": 5.653,
+      "fin": 5.76
+    },
+    {
+      "texto": "círculo",
+      "inicio": 5.813,
+      "fin": 6.24
+    },
+    {
+      "texto": "perfecto.",
+      "inicio": 6.31,
+      "fin": 6.96
+    },
+    {
+      "texto": "Su",
+      "inicio": 7.067,
+      "fin": 7.28
+    },
+    {
+      "texto": "camino",
+      "inicio": 7.349,
+      "fin": 7.76
+    },
+    {
+      "texto": "es",
+      "inicio": 7.84,
+      "fin": 8.0
+    },
+    {
+      "texto": "un",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "poquito",
+      "inicio": 8.213,
+      "fin": 8.64
+    },
+    {
+      "texto": "ovalado.",
+      "inicio": 8.752,
+      "fin": 10.08
+    },
+    {
+      "texto": "Por",
+      "inicio": 10.22,
+      "fin": 10.64
+    },
+    {
+      "texto": "eso,",
+      "inicio": 10.7,
+      "fin": 11.04
+    },
+    {
+      "texto": "a",
+      "inicio": 11.08,
+      "fin": 11.12
+    },
+    {
+      "texto": "veces",
+      "inicio": 11.187,
+      "fin": 11.52
+    },
+    {
+      "texto": "está",
+      "inicio": 11.6,
+      "fin": 11.92
+    },
+    {
+      "texto": "un",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "poco",
+      "inicio": 12.048,
+      "fin": 12.24
+    },
+    {
+      "texto": "más",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "cerca",
+      "inicio": 12.453,
+      "fin": 12.72
+    },
+    {
+      "texto": "de",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "nosotros,",
+      "inicio": 12.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "y",
+      "inicio": 14.04,
+      "fin": 14.08
+    },
+    {
+      "texto": "a",
+      "inicio": 14.12,
+      "fin": 14.16
+    },
+    {
+      "texto": "veces",
+      "inicio": 14.213,
+      "fin": 14.48
+    },
+    {
+      "texto": "un",
+      "inicio": 14.587,
+      "fin": 14.8
+    },
+    {
+      "texto": "poco",
+      "inicio": 14.848,
+      "fin": 15.04
+    },
+    {
+      "texto": "más",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "lejos.",
+      "inicio": 15.28,
+      "fin": 15.92
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 16.057,
+      "fin": 16.88
+    },
+    {
+      "texto": "está",
+      "inicio": 16.928,
+      "fin": 17.12
+    },
+    {
+      "texto": "cerca,",
+      "inicio": 17.2,
+      "fin": 17.84
+    },
+    {
+      "texto": "se",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "ve",
+      "inicio": 18.027,
+      "fin": 18.08
+    },
+    {
+      "texto": "un",
+      "inicio": 18.133,
+      "fin": 18.24
+    },
+    {
+      "texto": "poquito",
+      "inicio": 18.293,
+      "fin": 18.56
+    },
+    {
+      "texto": "más",
+      "inicio": 18.6,
+      "fin": 18.72
+    },
+    {
+      "texto": "grande,",
+      "inicio": 18.8,
+      "fin": 19.44
+    },
+    {
+      "texto": "y",
+      "inicio": 19.68,
+      "fin": 19.92
+    },
+    {
+      "texto": "tapa",
+      "inicio": 19.98,
+      "fin": 20.24
+    },
+    {
+      "texto": "el",
+      "inicio": 20.32,
+      "fin": 20.48
+    },
+    {
+      "texto": "Sol",
+      "inicio": 20.56,
+      "fin": 20.8
+    },
+    {
+      "texto": "completo:",
+      "inicio": 20.889,
+      "fin": 22.08
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 22.15,
+      "fin": 22.64
+    },
+    {
+      "texto": "total.",
+      "inicio": 22.733,
+      "fin": 23.36
+    },
+    {
+      "texto": "Pero",
+      "inicio": 23.568,
+      "fin": 24.4
+    },
+    {
+      "texto": "cuando",
+      "inicio": 24.434,
+      "fin": 24.64
+    },
+    {
+      "texto": "está",
+      "inicio": 24.688,
+      "fin": 24.88
+    },
+    {
+      "texto": "más",
+      "inicio": 24.92,
+      "fin": 25.04
+    },
+    {
+      "texto": "lejos,",
+      "inicio": 25.12,
+      "fin": 25.68
+    },
+    {
+      "texto": "se",
+      "inicio": 25.733,
+      "fin": 25.84
+    },
+    {
+      "texto": "ve",
+      "inicio": 25.893,
+      "fin": 26.0
+    },
+    {
+      "texto": "un",
+      "inicio": 26.107,
+      "fin": 26.32
+    },
+    {
+      "texto": "poquito",
+      "inicio": 26.347,
+      "fin": 26.64
+    },
+    {
+      "texto": "más",
+      "inicio": 26.7,
+      "fin": 26.88
+    },
+    {
+      "texto": "pequeña,",
+      "inicio": 26.92,
+      "fin": 27.44
+    },
+    {
+      "texto": "y",
+      "inicio": 27.76,
+      "fin": 28.08
+    },
+    {
+      "texto": "no",
+      "inicio": 28.133,
+      "fin": 28.24
+    },
+    {
+      "texto": "alcanza",
+      "inicio": 28.307,
+      "fin": 28.88
+    },
+    {
+      "texto": "a",
+      "inicio": 28.96,
+      "fin": 29.04
+    },
+    {
+      "texto": "taparlo",
+      "inicio": 29.1,
+      "fin": 29.52
+    },
+    {
+      "texto": "todo.",
+      "inicio": 29.6,
+      "fin": 30.36
+    },
+    {
+      "texto": "Queda",
+      "inicio": 30.58,
+      "fin": 30.96
+    },
+    {
+      "texto": "un",
+      "inicio": 31.013,
+      "fin": 31.12
+    },
+    {
+      "texto": "borde",
+      "inicio": 31.18,
+      "fin": 31.52
+    },
+    {
+      "texto": "de",
+      "inicio": 31.573,
+      "fin": 31.68
+    },
+    {
+      "texto": "luz",
+      "inicio": 31.8,
+      "fin": 32.16
+    },
+    {
+      "texto": "alrededor,",
+      "inicio": 32.24,
+      "fin": 33.36
+    },
+    {
+      "texto": "como",
+      "inicio": 33.408,
+      "fin": 33.6
+    },
+    {
+      "texto": "un",
+      "inicio": 33.627,
+      "fin": 33.68
+    },
+    {
+      "texto": "anillo",
+      "inicio": 33.733,
+      "fin": 34.16
+    },
+    {
+      "texto": "brillante.",
+      "inicio": 34.227,
+      "fin": 35.12
+    },
+    {
+      "texto": "¡Mateo",
+      "inicio": 35.56,
+      "fin": 36.4
+    },
+    {
+      "texto": "lo",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "llama",
+      "inicio": 36.613,
+      "fin": 36.88
+    },
+    {
+      "texto": "anillo",
+      "inicio": 37.04,
+      "fin": 37.68
+    },
+    {
+      "texto": "de",
+      "inicio": 37.733,
+      "fin": 37.84
+    },
+    {
+      "texto": "fuego!",
+      "inicio": 37.92,
+      "fin": 38.8
+    },
+    {
+      "texto": "Y",
+      "inicio": 39.0,
+      "fin": 39.2
+    },
+    {
+      "texto": "así",
+      "inicio": 39.26,
+      "fin": 39.44
+    },
+    {
+      "texto": "le",
+      "inicio": 39.493,
+      "fin": 39.6
+    },
+    {
+      "texto": "dicen",
+      "inicio": 39.64,
+      "fin": 39.92
+    },
+    {
+      "texto": "también",
+      "inicio": 39.98,
+      "fin": 40.4
+    },
+    {
+      "texto": "los",
+      "inicio": 40.48,
+      "fin": 40.72
+    },
+    {
+      "texto": "científicos.",
+      "inicio": 40.773,
+      "fin": 41.76
+    },
+    {
+      "texto": "Se",
+      "inicio": 42.08,
+      "fin": 42.72
+    },
+    {
+      "texto": "llama",
+      "inicio": 42.787,
+      "fin": 43.12
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 43.22,
+      "fin": 43.92
+    },
+    {
+      "texto": "anular,",
+      "inicio": 44.0,
+      "fin": 45.28
+    },
+    {
+      "texto": "porque",
+      "inicio": 45.326,
+      "fin": 45.6
+    },
+    {
+      "texto": "anular",
+      "inicio": 45.707,
+      "fin": 46.4
+    },
+    {
+      "texto": "viene",
+      "inicio": 46.507,
+      "fin": 47.04
+    },
+    {
+      "texto": "de",
+      "inicio": 47.147,
+      "fin": 47.36
+    },
+    {
+      "texto": "anillo.",
+      "inicio": 47.413,
+      "fin": 47.92
+    }
+  ]
+}

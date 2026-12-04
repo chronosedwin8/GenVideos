@@ -1,0 +1,515 @@
+{
+  "num": "06",
+  "titulo": "El error de Mateo: el trueno",
+  "texto": "Mateo tiene una idea sobre el trueno. Dice que es el ruido de las nubes cuando chocan. ¡Casi, Mateo! Muchos lo piensan. En Barranquilla, cuando hay tormenta, mis estudiantes me dicen lo mismo. Entonces hacemos una prueba. Frotamos un globo en el pelo y lo acercamos a algo de metal. ¡Tic! Suena un chasquido. El trueno es ese mismo chasquido, pero gigante. El rayo calienta el aire tan rápido que el aire se infla de golpe. Ese empujón viaja como una ola de sonido. ¡Eso es el trueno! Las nubes son de gotitas y aire: no pueden chocar como dos carros.",
+  "texto_tts": "Mateo tiene una idea sobre el trueno. Dice que es el ruido de las nubes cuando chocan. ¡Casi, Mateo! Muchos lo piensan. En Barranquilla, cuando hay tormenta, mis estudiantes me dicen lo mismo. Entonces hacemos una prueba. Frotamos un globo en el pelo y lo acercamos a algo de metal. ¡Tic! Suena un chasquido. El trueno es ese mismo chasquido, pero gigante. El rayo calienta el aire tan rápido que el aire se infla de golpe. Ese empujón viaja como una ola de sonido. ¡Eso es el trueno! Las nubes son de gotitas y aire: no pueden chocar como dos carros.",
+  "modelo": "eleven_v3",
+  "duracion": 42.88,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.36,
+      "fin": 0.56
+    },
+    {
+      "texto": "una",
+      "inicio": 0.58,
+      "fin": 0.64
+    },
+    {
+      "texto": "idea",
+      "inicio": 0.72,
+      "fin": 1.04
+    },
+    {
+      "texto": "sobre",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "el",
+      "inicio": 1.387,
+      "fin": 1.44
+    },
+    {
+      "texto": "trueno.",
+      "inicio": 1.52,
+      "fin": 2.08
+    },
+    {
+      "texto": "Dice",
+      "inicio": 2.176,
+      "fin": 2.56
+    },
+    {
+      "texto": "que",
+      "inicio": 2.58,
+      "fin": 2.64
+    },
+    {
+      "texto": "es",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "el",
+      "inicio": 2.853,
+      "fin": 2.96
+    },
+    {
+      "texto": "ruido",
+      "inicio": 3.04,
+      "fin": 3.44
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.76
+    },
+    {
+      "texto": "las",
+      "inicio": 3.82,
+      "fin": 4.0
+    },
+    {
+      "texto": "nubes",
+      "inicio": 4.04,
+      "fin": 4.32
+    },
+    {
+      "texto": "cuando",
+      "inicio": 4.377,
+      "fin": 4.72
+    },
+    {
+      "texto": "chocan.",
+      "inicio": 4.8,
+      "fin": 5.44
+    },
+    {
+      "texto": "¡Casi,",
+      "inicio": 5.84,
+      "fin": 6.72
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 6.784,
+      "fin": 7.28
+    },
+    {
+      "texto": "Muchos",
+      "inicio": 7.44,
+      "fin": 8.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 8.213,
+      "fin": 8.32
+    },
+    {
+      "texto": "piensan.",
+      "inicio": 8.373,
+      "fin": 9.04
+    },
+    {
+      "texto": "En",
+      "inicio": 9.147,
+      "fin": 9.36
+    },
+    {
+      "texto": "Barranquilla,",
+      "inicio": 9.408,
+      "fin": 10.16
+    },
+    {
+      "texto": "cuando",
+      "inicio": 10.194,
+      "fin": 10.4
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.42,
+      "fin": 10.48
+    },
+    {
+      "texto": "tormenta,",
+      "inicio": 10.56,
+      "fin": 11.36
+    },
+    {
+      "texto": "mis",
+      "inicio": 11.4,
+      "fin": 11.52
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 11.58,
+      "fin": 12.24
+    },
+    {
+      "texto": "me",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "dicen",
+      "inicio": 12.38,
+      "fin": 12.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.693,
+      "fin": 12.8
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 12.867,
+      "fin": 13.28
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 13.4,
+      "fin": 14.08
+    },
+    {
+      "texto": "hacemos",
+      "inicio": 14.14,
+      "fin": 14.48
+    },
+    {
+      "texto": "una",
+      "inicio": 14.54,
+      "fin": 14.72
+    },
+    {
+      "texto": "prueba.",
+      "inicio": 14.777,
+      "fin": 15.2
+    },
+    {
+      "texto": "Frotamos",
+      "inicio": 15.48,
+      "fin": 16.24
+    },
+    {
+      "texto": "un",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "globo",
+      "inicio": 16.46,
+      "fin": 16.641
+    },
+    {
+      "texto": "en",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "el",
+      "inicio": 16.827,
+      "fin": 16.88
+    },
+    {
+      "texto": "pelo",
+      "inicio": 16.976,
+      "fin": 17.36
+    },
+    {
+      "texto": "y",
+      "inicio": 17.44,
+      "fin": 17.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.573,
+      "fin": 17.68
+    },
+    {
+      "texto": "acercamos",
+      "inicio": 17.733,
+      "fin": 18.32
+    },
+    {
+      "texto": "a",
+      "inicio": 18.4,
+      "fin": 18.48
+    },
+    {
+      "texto": "algo",
+      "inicio": 18.544,
+      "fin": 18.8
+    },
+    {
+      "texto": "de",
+      "inicio": 18.827,
+      "fin": 18.88
+    },
+    {
+      "texto": "metal.",
+      "inicio": 18.96,
+      "fin": 19.44
+    },
+    {
+      "texto": "¡Tic!",
+      "inicio": 19.84,
+      "fin": 20.4
+    },
+    {
+      "texto": "Suena",
+      "inicio": 20.48,
+      "fin": 20.8
+    },
+    {
+      "texto": "un",
+      "inicio": 20.827,
+      "fin": 20.88
+    },
+    {
+      "texto": "chasquido.",
+      "inicio": 20.933,
+      "fin": 21.68
+    },
+    {
+      "texto": "El",
+      "inicio": 21.893,
+      "fin": 22.32
+    },
+    {
+      "texto": "trueno",
+      "inicio": 22.4,
+      "fin": 22.88
+    },
+    {
+      "texto": "es",
+      "inicio": 22.96,
+      "fin": 23.12
+    },
+    {
+      "texto": "ese",
+      "inicio": 23.18,
+      "fin": 23.36
+    },
+    {
+      "texto": "mismo",
+      "inicio": 23.427,
+      "fin": 23.76
+    },
+    {
+      "texto": "chasquido,",
+      "inicio": 23.813,
+      "fin": 24.72
+    },
+    {
+      "texto": "pero",
+      "inicio": 24.768,
+      "fin": 24.96
+    },
+    {
+      "texto": "gigante.",
+      "inicio": 25.04,
+      "fin": 25.84
+    },
+    {
+      "texto": "El",
+      "inicio": 26.187,
+      "fin": 26.88
+    },
+    {
+      "texto": "rayo",
+      "inicio": 26.98,
+      "fin": 27.36
+    },
+    {
+      "texto": "calienta",
+      "inicio": 27.44,
+      "fin": 28.0
+    },
+    {
+      "texto": "el",
+      "inicio": 28.027,
+      "fin": 28.08
+    },
+    {
+      "texto": "aire",
+      "inicio": 28.144,
+      "fin": 28.4
+    },
+    {
+      "texto": "tan",
+      "inicio": 28.48,
+      "fin": 28.72
+    },
+    {
+      "texto": "rápido",
+      "inicio": 28.811,
+      "fin": 29.36
+    },
+    {
+      "texto": "que",
+      "inicio": 29.42,
+      "fin": 29.6
+    },
+    {
+      "texto": "el",
+      "inicio": 29.653,
+      "fin": 29.76
+    },
+    {
+      "texto": "aire",
+      "inicio": 29.824,
+      "fin": 30.08
+    },
+    {
+      "texto": "se",
+      "inicio": 30.16,
+      "fin": 30.32
+    },
+    {
+      "texto": "infla",
+      "inicio": 30.384,
+      "fin": 30.72
+    },
+    {
+      "texto": "de",
+      "inicio": 30.773,
+      "fin": 30.88
+    },
+    {
+      "texto": "golpe.",
+      "inicio": 30.96,
+      "fin": 31.44
+    },
+    {
+      "texto": "Ese",
+      "inicio": 31.72,
+      "fin": 32.08
+    },
+    {
+      "texto": "empujón",
+      "inicio": 32.16,
+      "fin": 32.72
+    },
+    {
+      "texto": "viaja",
+      "inicio": 32.82,
+      "fin": 33.2
+    },
+    {
+      "texto": "como",
+      "inicio": 33.248,
+      "fin": 33.44
+    },
+    {
+      "texto": "una",
+      "inicio": 33.5,
+      "fin": 33.68
+    },
+    {
+      "texto": "ola",
+      "inicio": 33.76,
+      "fin": 34.0
+    },
+    {
+      "texto": "de",
+      "inicio": 34.053,
+      "fin": 34.16
+    },
+    {
+      "texto": "sonido.",
+      "inicio": 34.22,
+      "fin": 34.8
+    },
+    {
+      "texto": "¡Eso",
+      "inicio": 35.08,
+      "fin": 35.68
+    },
+    {
+      "texto": "es",
+      "inicio": 35.733,
+      "fin": 35.84
+    },
+    {
+      "texto": "el",
+      "inicio": 35.867,
+      "fin": 35.92
+    },
+    {
+      "texto": "trueno!",
+      "inicio": 36.0,
+      "fin": 36.64
+    },
+    {
+      "texto": "Las",
+      "inicio": 36.84,
+      "fin": 37.44
+    },
+    {
+      "texto": "nubes",
+      "inicio": 37.52,
+      "fin": 38.0
+    },
+    {
+      "texto": "son",
+      "inicio": 38.1,
+      "fin": 38.4
+    },
+    {
+      "texto": "de",
+      "inicio": 38.453,
+      "fin": 38.56
+    },
+    {
+      "texto": "gotitas",
+      "inicio": 38.64,
+      "fin": 39.28
+    },
+    {
+      "texto": "y",
+      "inicio": 39.4,
+      "fin": 39.52
+    },
+    {
+      "texto": "aire:",
+      "inicio": 39.6,
+      "fin": 40.4
+    },
+    {
+      "texto": "no",
+      "inicio": 40.453,
+      "fin": 40.56
+    },
+    {
+      "texto": "pueden",
+      "inicio": 40.629,
+      "fin": 41.04
+    },
+    {
+      "texto": "chocar",
+      "inicio": 41.093,
+      "fin": 41.52
+    },
+    {
+      "texto": "como",
+      "inicio": 41.584,
+      "fin": 41.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 41.9,
+      "fin": 42.08
+    },
+    {
+      "texto": "carros.",
+      "inicio": 42.16,
+      "fin": 42.88
+    }
+  ]
+}

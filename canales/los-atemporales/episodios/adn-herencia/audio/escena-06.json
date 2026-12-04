@@ -1,0 +1,535 @@
+{
+  "num": "06",
+  "titulo": "Por qué te pareces, y por qué no eres igual",
+  "texto": "Entonces, ¿por qué tu hermano no es igual a ti, si tienen los mismos padres? Porque cada óvulo y cada espermatozoide lleva una combinación diferente. De cada par, la célula guarda solo uno de los dos cromosomas, y lo escoge al azar, como en una tómbola. Con veintitrés pares, cada persona puede formar más de ocho millones de combinaciones distintas. Y una pareja, juntando las dos, ¡unos setenta billones! Además, antes de separarse, los cromosomas de cada par intercambian pedacitos entre ellos. Eso mezcla todavía más. Por eso cada hermano es único. La excepción son los gemelos idénticos, que vienen de la misma primera célula.",
+  "texto_tts": "Entonces, ¿por qué tu hermano no es igual a ti, si tienen los mismos padres? Porque cada óvulo y cada espermatozoide lleva una combinación diferente. De cada par, la célula guarda solo uno de los dos cromosomas, y lo escoge al azar, como en una tómbola. Con veintitrés pares, cada persona puede formar más de ocho millones de combinaciones distintas. Y una pareja, juntando las dos, ¡unos setenta billones! Además, antes de separarse, los cromosomas de cada par intercambian pedacitos entre ellos. Eso mezcla todavía más. Por eso cada hermano es único. La excepción son los gemelos idénticos, que vienen de la misma primera célula.",
+  "modelo": "eleven_v3",
+  "duracion": 49.2,
+  "palabras": [
+    {
+      "texto": "Entonces,",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "¿por",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.7,
+      "fin": 0.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "hermano",
+      "inicio": 1.08,
+      "fin": 1.52
+    },
+    {
+      "texto": "no",
+      "inicio": 1.627,
+      "fin": 1.84
+    },
+    {
+      "texto": "es",
+      "inicio": 1.893,
+      "fin": 2.0
+    },
+    {
+      "texto": "igual",
+      "inicio": 2.04,
+      "fin": 2.24
+    },
+    {
+      "texto": "a",
+      "inicio": 2.28,
+      "fin": 2.32
+    },
+    {
+      "texto": "ti,",
+      "inicio": 2.4,
+      "fin": 2.72
+    },
+    {
+      "texto": "si",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "tienen",
+      "inicio": 2.846,
+      "fin": 3.12
+    },
+    {
+      "texto": "los",
+      "inicio": 3.14,
+      "fin": 3.2
+    },
+    {
+      "texto": "mismos",
+      "inicio": 3.248,
+      "fin": 3.52
+    },
+    {
+      "texto": "padres?",
+      "inicio": 3.58,
+      "fin": 4.16
+    },
+    {
+      "texto": "Porque",
+      "inicio": 4.46,
+      "fin": 5.44
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.52,
+      "fin": 5.84
+    },
+    {
+      "texto": "óvulo",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "y",
+      "inicio": 6.48,
+      "fin": 6.64
+    },
+    {
+      "texto": "cada",
+      "inicio": 6.688,
+      "fin": 6.88
+    },
+    {
+      "texto": "espermatozoide",
+      "inicio": 6.907,
+      "fin": 7.76
+    },
+    {
+      "texto": "lleva",
+      "inicio": 7.824,
+      "fin": 8.16
+    },
+    {
+      "texto": "una",
+      "inicio": 8.18,
+      "fin": 8.24
+    },
+    {
+      "texto": "combinación",
+      "inicio": 8.286,
+      "fin": 8.88
+    },
+    {
+      "texto": "diferente.",
+      "inicio": 8.952,
+      "fin": 9.68
+    },
+    {
+      "texto": "De",
+      "inicio": 10.0,
+      "fin": 10.64
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.704,
+      "fin": 10.96
+    },
+    {
+      "texto": "par,",
+      "inicio": 11.06,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.893,
+      "fin": 12.0
+    },
+    {
+      "texto": "célula",
+      "inicio": 12.08,
+      "fin": 12.48
+    },
+    {
+      "texto": "guarda",
+      "inicio": 12.549,
+      "fin": 12.96
+    },
+    {
+      "texto": "solo",
+      "inicio": 13.04,
+      "fin": 13.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 13.48,
+      "fin": 13.84
+    },
+    {
+      "texto": "de",
+      "inicio": 13.92,
+      "fin": 14.08
+    },
+    {
+      "texto": "los",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "cromosomas,",
+      "inicio": 14.44,
+      "fin": 15.68
+    },
+    {
+      "texto": "y",
+      "inicio": 15.72,
+      "fin": 15.76
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "escoge",
+      "inicio": 15.96,
+      "fin": 16.24
+    },
+    {
+      "texto": "al",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "azar,",
+      "inicio": 16.373,
+      "fin": 16.88
+    },
+    {
+      "texto": "como",
+      "inicio": 16.912,
+      "fin": 17.04
+    },
+    {
+      "texto": "en",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "una",
+      "inicio": 17.16,
+      "fin": 17.28
+    },
+    {
+      "texto": "tómbola.",
+      "inicio": 17.36,
+      "fin": 17.84
+    },
+    {
+      "texto": "Con",
+      "inicio": 18.12,
+      "fin": 18.96
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 19.013,
+      "fin": 19.6
+    },
+    {
+      "texto": "pares,",
+      "inicio": 19.68,
+      "fin": 20.24
+    },
+    {
+      "texto": "cada",
+      "inicio": 20.288,
+      "fin": 20.48
+    },
+    {
+      "texto": "persona",
+      "inicio": 20.54,
+      "fin": 20.96
+    },
+    {
+      "texto": "puede",
+      "inicio": 21.0,
+      "fin": 21.2
+    },
+    {
+      "texto": "formar",
+      "inicio": 21.264,
+      "fin": 21.6
+    },
+    {
+      "texto": "más",
+      "inicio": 21.68,
+      "fin": 21.92
+    },
+    {
+      "texto": "de",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "ocho",
+      "inicio": 22.32,
+      "fin": 22.8
+    },
+    {
+      "texto": "millones",
+      "inicio": 22.88,
+      "fin": 23.52
+    },
+    {
+      "texto": "de",
+      "inicio": 23.573,
+      "fin": 23.68
+    },
+    {
+      "texto": "combinaciones",
+      "inicio": 23.726,
+      "fin": 24.4
+    },
+    {
+      "texto": "distintas.",
+      "inicio": 24.47,
+      "fin": 25.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.72,
+      "fin": 26.08
+    },
+    {
+      "texto": "una",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "pareja,",
+      "inicio": 26.309,
+      "fin": 27.04
+    },
+    {
+      "texto": "juntando",
+      "inicio": 27.08,
+      "fin": 27.6
+    },
+    {
+      "texto": "las",
+      "inicio": 27.64,
+      "fin": 27.76
+    },
+    {
+      "texto": "dos,",
+      "inicio": 27.86,
+      "fin": 28.88
+    },
+    {
+      "texto": "¡unos",
+      "inicio": 28.94,
+      "fin": 29.12
+    },
+    {
+      "texto": "setenta",
+      "inicio": 29.22,
+      "fin": 30.0
+    },
+    {
+      "texto": "billones!",
+      "inicio": 30.128,
+      "fin": 31.2
+    },
+    {
+      "texto": "Además,",
+      "inicio": 31.406,
+      "fin": 32.88
+    },
+    {
+      "texto": "antes",
+      "inicio": 32.933,
+      "fin": 33.2
+    },
+    {
+      "texto": "de",
+      "inicio": 33.253,
+      "fin": 33.36
+    },
+    {
+      "texto": "separarse,",
+      "inicio": 33.413,
+      "fin": 34.16
+    },
+    {
+      "texto": "los",
+      "inicio": 34.2,
+      "fin": 34.32
+    },
+    {
+      "texto": "cromosomas",
+      "inicio": 34.4,
+      "fin": 34.96
+    },
+    {
+      "texto": "de",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "cada",
+      "inicio": 35.168,
+      "fin": 35.36
+    },
+    {
+      "texto": "par",
+      "inicio": 35.46,
+      "fin": 35.76
+    },
+    {
+      "texto": "intercambian",
+      "inicio": 35.867,
+      "fin": 36.72
+    },
+    {
+      "texto": "pedacitos",
+      "inicio": 36.78,
+      "fin": 37.36
+    },
+    {
+      "texto": "entre",
+      "inicio": 37.413,
+      "fin": 37.68
+    },
+    {
+      "texto": "ellos.",
+      "inicio": 37.76,
+      "fin": 38.24
+    },
+    {
+      "texto": "Eso",
+      "inicio": 38.64,
+      "fin": 39.12
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 39.18,
+      "fin": 39.52
+    },
+    {
+      "texto": "todavía",
+      "inicio": 39.58,
+      "fin": 40.08
+    },
+    {
+      "texto": "más.",
+      "inicio": 40.18,
+      "fin": 40.56
+    },
+    {
+      "texto": "Por",
+      "inicio": 40.76,
+      "fin": 41.36
+    },
+    {
+      "texto": "eso",
+      "inicio": 41.46,
+      "fin": 41.76
+    },
+    {
+      "texto": "cada",
+      "inicio": 41.84,
+      "fin": 42.16
+    },
+    {
+      "texto": "hermano",
+      "inicio": 42.2,
+      "fin": 42.56
+    },
+    {
+      "texto": "es",
+      "inicio": 42.587,
+      "fin": 42.64
+    },
+    {
+      "texto": "único.",
+      "inicio": 42.707,
+      "fin": 43.52
+    },
+    {
+      "texto": "La",
+      "inicio": 43.68,
+      "fin": 44.0
+    },
+    {
+      "texto": "excepción",
+      "inicio": 44.048,
+      "fin": 44.64
+    },
+    {
+      "texto": "son",
+      "inicio": 44.72,
+      "fin": 44.96
+    },
+    {
+      "texto": "los",
+      "inicio": 44.98,
+      "fin": 45.04
+    },
+    {
+      "texto": "gemelos",
+      "inicio": 45.1,
+      "fin": 45.52
+    },
+    {
+      "texto": "idénticos,",
+      "inicio": 45.573,
+      "fin": 46.72
+    },
+    {
+      "texto": "que",
+      "inicio": 46.76,
+      "fin": 46.88
+    },
+    {
+      "texto": "vienen",
+      "inicio": 46.907,
+      "fin": 47.2
+    },
+    {
+      "texto": "de",
+      "inicio": 47.227,
+      "fin": 47.28
+    },
+    {
+      "texto": "la",
+      "inicio": 47.333,
+      "fin": 47.44
+    },
+    {
+      "texto": "misma",
+      "inicio": 47.52,
+      "fin": 47.92
+    },
+    {
+      "texto": "primera",
+      "inicio": 48.0,
+      "fin": 48.56
+    },
+    {
+      "texto": "célula.",
+      "inicio": 48.64,
+      "fin": 49.2
+    }
+  ]
+}

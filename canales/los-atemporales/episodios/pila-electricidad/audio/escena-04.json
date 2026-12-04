@@ -1,0 +1,505 @@
+{
+  "num": "04",
+  "titulo": "Oxidación y reducción",
+  "texto": "A este intercambio se le llama reacción de oxidación y reducción. En el polo negativo, el cinc se oxida: pierde electrones. Esos electrones salen de la pila, viajan por el cable, pasan por la bombilla o el motor, y llegan al polo positivo. Allí, el dióxido de manganeso los recibe: se reduce. Mientras tanto, por dentro de la pila, unas partículas con carga llamadas iones se mueven por el electrolito para equilibrar todo. Es un circuito cerrado: electrones por fuera, iones por dentro. Si quitas el cable, la reacción casi se detiene. Por eso una pila guardada dura años.",
+  "texto_tts": "A este intercambio se le llama reacción de oxidación y reducción. En el polo negativo, el cinc se oxida: pierde electrones. Esos electrones salen de la pila, viajan por el cable, pasan por la bombilla o el motor, y llegan al polo positivo. Allí, el dióxido de manganeso los recibe: se reduce. Mientras tanto, por dentro de la pila, unas partículas con carga llamadas iones se mueven por el electrolito para equilibrar todo. Es un circuito cerrado: electrones por fuera, iones por dentro. Si quitas el cable, la reacción casi se detiene. Por eso una pila guardada dura años.",
+  "modelo": "eleven_v3",
+  "duracion": 55.68,
+  "palabras": [
+    {
+      "texto": "A",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "este",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "intercambio",
+      "inicio": 0.373,
+      "fin": 1.12
+    },
+    {
+      "texto": "se",
+      "inicio": 1.227,
+      "fin": 1.44
+    },
+    {
+      "texto": "le",
+      "inicio": 1.493,
+      "fin": 1.6
+    },
+    {
+      "texto": "llama",
+      "inicio": 1.653,
+      "fin": 1.92
+    },
+    {
+      "texto": "reacción",
+      "inicio": 2.053,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.933,
+      "fin": 3.2
+    },
+    {
+      "texto": "oxidación",
+      "inicio": 3.312,
+      "fin": 4.24
+    },
+    {
+      "texto": "y",
+      "inicio": 4.4,
+      "fin": 4.56
+    },
+    {
+      "texto": "reducción.",
+      "inicio": 4.64,
+      "fin": 5.44
+    },
+    {
+      "texto": "En",
+      "inicio": 5.84,
+      "fin": 6.64
+    },
+    {
+      "texto": "el",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "polo",
+      "inicio": 6.8,
+      "fin": 7.12
+    },
+    {
+      "texto": "negativo,",
+      "inicio": 7.16,
+      "fin": 7.92
+    },
+    {
+      "texto": "el",
+      "inicio": 7.973,
+      "fin": 8.08
+    },
+    {
+      "texto": "cinc",
+      "inicio": 8.2,
+      "fin": 8.64
+    },
+    {
+      "texto": "se",
+      "inicio": 8.773,
+      "fin": 9.04
+    },
+    {
+      "texto": "oxida:",
+      "inicio": 9.12,
+      "fin": 10.4
+    },
+    {
+      "texto": "pierde",
+      "inicio": 10.448,
+      "fin": 10.8
+    },
+    {
+      "texto": "electrones.",
+      "inicio": 10.862,
+      "fin": 11.76
+    },
+    {
+      "texto": "Esos",
+      "inicio": 12.027,
+      "fin": 12.64
+    },
+    {
+      "texto": "electrones",
+      "inicio": 12.711,
+      "fin": 13.44
+    },
+    {
+      "texto": "salen",
+      "inicio": 13.6,
+      "fin": 14.16
+    },
+    {
+      "texto": "de",
+      "inicio": 14.213,
+      "fin": 14.32
+    },
+    {
+      "texto": "la",
+      "inicio": 14.347,
+      "fin": 14.4
+    },
+    {
+      "texto": "pila,",
+      "inicio": 14.48,
+      "fin": 15.12
+    },
+    {
+      "texto": "viajan",
+      "inicio": 15.32,
+      "fin": 16.16
+    },
+    {
+      "texto": "por",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "el",
+      "inicio": 16.373,
+      "fin": 16.48
+    },
+    {
+      "texto": "cable,",
+      "inicio": 16.573,
+      "fin": 17.12
+    },
+    {
+      "texto": "pasan",
+      "inicio": 17.36,
+      "fin": 18.24
+    },
+    {
+      "texto": "por",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "la",
+      "inicio": 18.533,
+      "fin": 18.64
+    },
+    {
+      "texto": "bombilla",
+      "inicio": 18.704,
+      "fin": 19.2
+    },
+    {
+      "texto": "o",
+      "inicio": 19.28,
+      "fin": 19.36
+    },
+    {
+      "texto": "el",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "motor,",
+      "inicio": 19.587,
+      "fin": 20.64
+    },
+    {
+      "texto": "y",
+      "inicio": 20.68,
+      "fin": 20.72
+    },
+    {
+      "texto": "llegan",
+      "inicio": 20.784,
+      "fin": 21.2
+    },
+    {
+      "texto": "al",
+      "inicio": 21.307,
+      "fin": 21.52
+    },
+    {
+      "texto": "polo",
+      "inicio": 21.6,
+      "fin": 21.92
+    },
+    {
+      "texto": "positivo.",
+      "inicio": 21.987,
+      "fin": 22.8
+    },
+    {
+      "texto": "Allí,",
+      "inicio": 23.1,
+      "fin": 24.4
+    },
+    {
+      "texto": "el",
+      "inicio": 24.453,
+      "fin": 24.56
+    },
+    {
+      "texto": "dióxido",
+      "inicio": 24.64,
+      "fin": 25.12
+    },
+    {
+      "texto": "de",
+      "inicio": 25.173,
+      "fin": 25.28
+    },
+    {
+      "texto": "manganeso",
+      "inicio": 25.312,
+      "fin": 25.84
+    },
+    {
+      "texto": "los",
+      "inicio": 25.94,
+      "fin": 26.24
+    },
+    {
+      "texto": "recibe:",
+      "inicio": 26.32,
+      "fin": 27.6
+    },
+    {
+      "texto": "se",
+      "inicio": 27.653,
+      "fin": 27.76
+    },
+    {
+      "texto": "reduce.",
+      "inicio": 27.851,
+      "fin": 28.64
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 29.2,
+      "fin": 30.08
+    },
+    {
+      "texto": "tanto,",
+      "inicio": 30.16,
+      "fin": 30.96
+    },
+    {
+      "texto": "por",
+      "inicio": 31.0,
+      "fin": 31.12
+    },
+    {
+      "texto": "dentro",
+      "inicio": 31.189,
+      "fin": 31.6
+    },
+    {
+      "texto": "de",
+      "inicio": 31.627,
+      "fin": 31.68
+    },
+    {
+      "texto": "la",
+      "inicio": 31.733,
+      "fin": 31.84
+    },
+    {
+      "texto": "pila,",
+      "inicio": 31.88,
+      "fin": 32.96
+    },
+    {
+      "texto": "unas",
+      "inicio": 33.008,
+      "fin": 33.2
+    },
+    {
+      "texto": "partículas",
+      "inicio": 33.28,
+      "fin": 34.08
+    },
+    {
+      "texto": "con",
+      "inicio": 34.12,
+      "fin": 34.24
+    },
+    {
+      "texto": "carga",
+      "inicio": 34.347,
+      "fin": 34.88
+    },
+    {
+      "texto": "llamadas",
+      "inicio": 34.976,
+      "fin": 35.68
+    },
+    {
+      "texto": "iones",
+      "inicio": 36.0,
+      "fin": 36.56
+    },
+    {
+      "texto": "se",
+      "inicio": 36.667,
+      "fin": 36.88
+    },
+    {
+      "texto": "mueven",
+      "inicio": 36.96,
+      "fin": 37.36
+    },
+    {
+      "texto": "por",
+      "inicio": 37.42,
+      "fin": 37.6
+    },
+    {
+      "texto": "el",
+      "inicio": 37.653,
+      "fin": 37.76
+    },
+    {
+      "texto": "electrolito",
+      "inicio": 37.813,
+      "fin": 38.56
+    },
+    {
+      "texto": "para",
+      "inicio": 38.656,
+      "fin": 39.04
+    },
+    {
+      "texto": "equilibrar",
+      "inicio": 39.08,
+      "fin": 39.6
+    },
+    {
+      "texto": "todo.",
+      "inicio": 39.696,
+      "fin": 40.32
+    },
+    {
+      "texto": "Es",
+      "inicio": 40.667,
+      "fin": 41.36
+    },
+    {
+      "texto": "un",
+      "inicio": 41.413,
+      "fin": 41.52
+    },
+    {
+      "texto": "circuito",
+      "inicio": 41.58,
+      "fin": 42.08
+    },
+    {
+      "texto": "cerrado:",
+      "inicio": 42.192,
+      "fin": 42.96
+    },
+    {
+      "texto": "electrones",
+      "inicio": 43.102,
+      "fin": 44.4
+    },
+    {
+      "texto": "por",
+      "inicio": 44.44,
+      "fin": 44.56
+    },
+    {
+      "texto": "fuera,",
+      "inicio": 44.627,
+      "fin": 45.44
+    },
+    {
+      "texto": "iones",
+      "inicio": 45.68,
+      "fin": 45.92
+    },
+    {
+      "texto": "por",
+      "inicio": 45.94,
+      "fin": 46.0
+    },
+    {
+      "texto": "dentro.",
+      "inicio": 46.08,
+      "fin": 46.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 47.147,
+      "fin": 47.84
+    },
+    {
+      "texto": "quitas",
+      "inicio": 47.888,
+      "fin": 48.24
+    },
+    {
+      "texto": "el",
+      "inicio": 48.293,
+      "fin": 48.4
+    },
+    {
+      "texto": "cable,",
+      "inicio": 48.493,
+      "fin": 49.2
+    },
+    {
+      "texto": "la",
+      "inicio": 49.253,
+      "fin": 49.36
+    },
+    {
+      "texto": "reacción",
+      "inicio": 49.413,
+      "fin": 50.0
+    },
+    {
+      "texto": "casi",
+      "inicio": 50.16,
+      "fin": 50.8
+    },
+    {
+      "texto": "se",
+      "inicio": 50.88,
+      "fin": 51.04
+    },
+    {
+      "texto": "detiene.",
+      "inicio": 51.1,
+      "fin": 51.76
+    },
+    {
+      "texto": "Por",
+      "inicio": 52.0,
+      "fin": 52.72
+    },
+    {
+      "texto": "eso",
+      "inicio": 52.78,
+      "fin": 52.96
+    },
+    {
+      "texto": "una",
+      "inicio": 53.0,
+      "fin": 53.12
+    },
+    {
+      "texto": "pila",
+      "inicio": 53.16,
+      "fin": 53.36
+    },
+    {
+      "texto": "guardada",
+      "inicio": 53.427,
+      "fin": 54.08
+    },
+    {
+      "texto": "dura",
+      "inicio": 54.24,
+      "fin": 54.64
+    },
+    {
+      "texto": "años.",
+      "inicio": 54.8,
+      "fin": 55.68
+    }
+  ]
+}

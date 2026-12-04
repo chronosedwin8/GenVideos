@@ -1,0 +1,495 @@
+{
+  "num": "03",
+  "titulo": "Contar sin contar",
+  "texto": "Antes de hablar del infinito, pensemos cómo comparamos cantidades. Imagina un salón con estudiantes y sillas. ¿Hay más estudiantes o más sillas? Podrías contar las dos cosas. Pero hay una forma más inteligente: pedirle a cada estudiante que se siente. Si no sobra ninguna silla y nadie queda de pie, hay la misma cantidad, aunque no sepas cuántos son. Eso se llama correspondencia uno a uno: emparejar cada elemento de un grupo con un elemento del otro. Y esta idea es poderosísima, porque funciona incluso cuando no puedes terminar de contar. Es decir, funciona con el infinito.",
+  "texto_tts": "Antes de hablar del infinito, pensemos cómo comparamos cantidades. Imagina un salón con estudiantes y sillas. ¿Hay más estudiantes o más sillas? Podrías contar las dos cosas. Pero hay una forma más inteligente: pedirle a cada estudiante que se siente. Si no sobra ninguna silla y nadie queda de pie, hay la misma cantidad, aunque no sepas cuántos son. Eso se llama correspondencia uno a uno: emparejar cada elemento de un grupo con un elemento del otro. Y esta idea es poderosísima, porque funciona incluso cuando no puedes terminar de contar. Es decir, funciona con el infinito.",
+  "modelo": "eleven_v3",
+  "duracion": 49.04,
+  "palabras": [
+    {
+      "texto": "Antes",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "de",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "hablar",
+      "inicio": 0.423,
+      "fin": 0.56
+    },
+    {
+      "texto": "del",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "infinito,",
+      "inicio": 0.79,
+      "fin": 1.6
+    },
+    {
+      "texto": "pensemos",
+      "inicio": 1.68,
+      "fin": 2.32
+    },
+    {
+      "texto": "cómo",
+      "inicio": 2.4,
+      "fin": 2.72
+    },
+    {
+      "texto": "comparamos",
+      "inicio": 2.8,
+      "fin": 3.36
+    },
+    {
+      "texto": "cantidades.",
+      "inicio": 3.44,
+      "fin": 4.32
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 4.56,
+      "fin": 5.68
+    },
+    {
+      "texto": "un",
+      "inicio": 5.733,
+      "fin": 5.84
+    },
+    {
+      "texto": "salón",
+      "inicio": 5.9,
+      "fin": 6.16
+    },
+    {
+      "texto": "con",
+      "inicio": 6.22,
+      "fin": 6.4
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 6.487,
+      "fin": 7.44
+    },
+    {
+      "texto": "y",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "texto": "sillas.",
+      "inicio": 7.68,
+      "fin": 8.32
+    },
+    {
+      "texto": "¿Hay",
+      "inicio": 8.8,
+      "fin": 9.44
+    },
+    {
+      "texto": "más",
+      "inicio": 9.5,
+      "fin": 9.68
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 9.773,
+      "fin": 10.8
+    },
+    {
+      "texto": "o",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "más",
+      "inicio": 11.1,
+      "fin": 11.28
+    },
+    {
+      "texto": "sillas?",
+      "inicio": 11.32,
+      "fin": 11.92
+    },
+    {
+      "texto": "Podrías",
+      "inicio": 12.24,
+      "fin": 13.44
+    },
+    {
+      "texto": "contar",
+      "inicio": 13.497,
+      "fin": 13.84
+    },
+    {
+      "texto": "las",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.04,
+      "fin": 14.16
+    },
+    {
+      "texto": "cosas.",
+      "inicio": 14.253,
+      "fin": 14.8
+    },
+    {
+      "texto": "Pero",
+      "inicio": 14.992,
+      "fin": 15.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 15.78,
+      "fin": 15.84
+    },
+    {
+      "texto": "una",
+      "inicio": 15.88,
+      "fin": 16.0
+    },
+    {
+      "texto": "forma",
+      "inicio": 16.053,
+      "fin": 16.32
+    },
+    {
+      "texto": "más",
+      "inicio": 16.38,
+      "fin": 16.56
+    },
+    {
+      "texto": "inteligente:",
+      "inicio": 16.61,
+      "fin": 18.16
+    },
+    {
+      "texto": "pedirle",
+      "inicio": 18.22,
+      "fin": 18.64
+    },
+    {
+      "texto": "a",
+      "inicio": 18.68,
+      "fin": 18.72
+    },
+    {
+      "texto": "cada",
+      "inicio": 18.768,
+      "fin": 18.96
+    },
+    {
+      "texto": "estudiante",
+      "inicio": 19.02,
+      "fin": 19.68
+    },
+    {
+      "texto": "que",
+      "inicio": 19.76,
+      "fin": 20.0
+    },
+    {
+      "texto": "se",
+      "inicio": 20.053,
+      "fin": 20.16
+    },
+    {
+      "texto": "siente.",
+      "inicio": 20.24,
+      "fin": 21.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 21.573,
+      "fin": 22.0
+    },
+    {
+      "texto": "no",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "sobra",
+      "inicio": 22.22,
+      "fin": 22.56
+    },
+    {
+      "texto": "ninguna",
+      "inicio": 22.61,
+      "fin": 22.96
+    },
+    {
+      "texto": "silla",
+      "inicio": 23.04,
+      "fin": 23.44
+    },
+    {
+      "texto": "y",
+      "inicio": 23.6,
+      "fin": 23.76
+    },
+    {
+      "texto": "nadie",
+      "inicio": 23.84,
+      "fin": 24.16
+    },
+    {
+      "texto": "queda",
+      "inicio": 24.213,
+      "fin": 24.48
+    },
+    {
+      "texto": "de",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "pie,",
+      "inicio": 24.64,
+      "fin": 25.36
+    },
+    {
+      "texto": "hay",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "la",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "misma",
+      "inicio": 25.733,
+      "fin": 26.0
+    },
+    {
+      "texto": "cantidad,",
+      "inicio": 26.053,
+      "fin": 27.2
+    },
+    {
+      "texto": "aunque",
+      "inicio": 27.246,
+      "fin": 27.52
+    },
+    {
+      "texto": "no",
+      "inicio": 27.547,
+      "fin": 27.6
+    },
+    {
+      "texto": "sepas",
+      "inicio": 27.66,
+      "fin": 28.0
+    },
+    {
+      "texto": "cuántos",
+      "inicio": 28.027,
+      "fin": 28.32
+    },
+    {
+      "texto": "son.",
+      "inicio": 28.4,
+      "fin": 29.2
+    },
+    {
+      "texto": "Eso",
+      "inicio": 29.48,
+      "fin": 29.92
+    },
+    {
+      "texto": "se",
+      "inicio": 29.973,
+      "fin": 30.08
+    },
+    {
+      "texto": "llama",
+      "inicio": 30.133,
+      "fin": 30.4
+    },
+    {
+      "texto": "correspondencia",
+      "inicio": 30.465,
+      "fin": 31.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 31.78,
+      "fin": 32.32
+    },
+    {
+      "texto": "a",
+      "inicio": 32.48,
+      "fin": 32.64
+    },
+    {
+      "texto": "uno:",
+      "inicio": 32.72,
+      "fin": 33.76
+    },
+    {
+      "texto": "emparejar",
+      "inicio": 33.84,
+      "fin": 34.4
+    },
+    {
+      "texto": "cada",
+      "inicio": 34.48,
+      "fin": 34.8
+    },
+    {
+      "texto": "elemento",
+      "inicio": 34.853,
+      "fin": 35.28
+    },
+    {
+      "texto": "de",
+      "inicio": 35.307,
+      "fin": 35.36
+    },
+    {
+      "texto": "un",
+      "inicio": 35.413,
+      "fin": 35.52
+    },
+    {
+      "texto": "grupo",
+      "inicio": 35.587,
+      "fin": 35.92
+    },
+    {
+      "texto": "con",
+      "inicio": 36.04,
+      "fin": 36.4
+    },
+    {
+      "texto": "un",
+      "inicio": 36.453,
+      "fin": 36.56
+    },
+    {
+      "texto": "elemento",
+      "inicio": 36.622,
+      "fin": 37.12
+    },
+    {
+      "texto": "del",
+      "inicio": 37.16,
+      "fin": 37.28
+    },
+    {
+      "texto": "otro.",
+      "inicio": 37.344,
+      "fin": 37.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.24,
+      "fin": 38.72
+    },
+    {
+      "texto": "esta",
+      "inicio": 38.768,
+      "fin": 38.96
+    },
+    {
+      "texto": "idea",
+      "inicio": 39.088,
+      "fin": 39.6
+    },
+    {
+      "texto": "es",
+      "inicio": 39.707,
+      "fin": 39.92
+    },
+    {
+      "texto": "poderosísima,",
+      "inicio": 39.973,
+      "fin": 41.44
+    },
+    {
+      "texto": "porque",
+      "inicio": 41.486,
+      "fin": 41.76
+    },
+    {
+      "texto": "funciona",
+      "inicio": 41.831,
+      "fin": 42.4
+    },
+    {
+      "texto": "incluso",
+      "inicio": 42.51,
+      "fin": 43.28
+    },
+    {
+      "texto": "cuando",
+      "inicio": 43.337,
+      "fin": 43.68
+    },
+    {
+      "texto": "no",
+      "inicio": 43.733,
+      "fin": 43.84
+    },
+    {
+      "texto": "puedes",
+      "inicio": 43.886,
+      "fin": 44.16
+    },
+    {
+      "texto": "terminar",
+      "inicio": 44.217,
+      "fin": 44.64
+    },
+    {
+      "texto": "de",
+      "inicio": 44.667,
+      "fin": 44.72
+    },
+    {
+      "texto": "contar.",
+      "inicio": 44.8,
+      "fin": 45.36
+    },
+    {
+      "texto": "Es",
+      "inicio": 45.6,
+      "fin": 46.08
+    },
+    {
+      "texto": "decir,",
+      "inicio": 46.147,
+      "fin": 47.04
+    },
+    {
+      "texto": "funciona",
+      "inicio": 47.12,
+      "fin": 47.76
+    },
+    {
+      "texto": "con",
+      "inicio": 47.86,
+      "fin": 48.16
+    },
+    {
+      "texto": "el",
+      "inicio": 48.187,
+      "fin": 48.24
+    },
+    {
+      "texto": "infinito.",
+      "inicio": 48.32,
+      "fin": 49.04
+    }
+  ]
+}

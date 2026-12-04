@@ -1,0 +1,320 @@
+{
+  "num": "11",
+  "titulo": "¿Cuál unidad uso?",
+  "texto": "¿Cuál unidad conviene usar? Depende del tamaño de lo que mides. La distancia entre dos ciudades, en kilómetros. El largo de tu salón, en metros. Un lápiz, en centímetros. Y el grosor de una moneda, en milímetros. Los decámetros y hectómetros casi no se usan en la vida diaria, pero hacen parte de la familia y te ayudan a no saltarte escalones.",
+  "texto_tts": "¿Cuál unidad conviene usar? Depende del tamaño de lo que mides. La distancia entre dos ciudades, en kilómetros. El largo de tu salón, en metros. Un lápiz, en centímetros. Y el grosor de una moneda, en milímetros. Los decámetros y hectómetros casi no se usan en la vida diaria, pero hacen parte de la familia y te ayudan a no saltarte escalones.",
+  "modelo": "eleven_v3",
+  "duracion": 29.92,
+  "palabras": [
+    {
+      "texto": "¿Cuál",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "unidad",
+      "inicio": 0.297,
+      "fin": 0.64
+    },
+    {
+      "texto": "conviene",
+      "inicio": 0.688,
+      "fin": 1.04
+    },
+    {
+      "texto": "usar?",
+      "inicio": 1.12,
+      "fin": 1.52
+    },
+    {
+      "texto": "Depende",
+      "inicio": 1.68,
+      "fin": 2.4
+    },
+    {
+      "texto": "del",
+      "inicio": 2.42,
+      "fin": 2.48
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 2.56,
+      "fin": 3.04
+    },
+    {
+      "texto": "de",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.333,
+      "fin": 3.44
+    },
+    {
+      "texto": "que",
+      "inicio": 3.48,
+      "fin": 3.6
+    },
+    {
+      "texto": "mides.",
+      "inicio": 3.64,
+      "fin": 4.16
+    },
+    {
+      "texto": "La",
+      "inicio": 4.64,
+      "fin": 5.6
+    },
+    {
+      "texto": "distancia",
+      "inicio": 5.664,
+      "fin": 6.24
+    },
+    {
+      "texto": "entre",
+      "inicio": 6.28,
+      "fin": 6.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.52,
+      "fin": 6.64
+    },
+    {
+      "texto": "ciudades,",
+      "inicio": 6.693,
+      "fin": 7.64
+    },
+    {
+      "texto": "en",
+      "inicio": 7.707,
+      "fin": 7.84
+    },
+    {
+      "texto": "kilómetros.",
+      "inicio": 7.9,
+      "fin": 8.8
+    },
+    {
+      "texto": "El",
+      "inicio": 9.093,
+      "fin": 9.68
+    },
+    {
+      "texto": "largo",
+      "inicio": 9.747,
+      "fin": 10.08
+    },
+    {
+      "texto": "de",
+      "inicio": 10.107,
+      "fin": 10.16
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.213,
+      "fin": 10.32
+    },
+    {
+      "texto": "salón,",
+      "inicio": 10.38,
+      "fin": 10.88
+    },
+    {
+      "texto": "en",
+      "inicio": 11.147,
+      "fin": 11.68
+    },
+    {
+      "texto": "metros.",
+      "inicio": 11.771,
+      "fin": 12.4
+    },
+    {
+      "texto": "Un",
+      "inicio": 12.72,
+      "fin": 13.36
+    },
+    {
+      "texto": "lápiz,",
+      "inicio": 13.467,
+      "fin": 14.08
+    },
+    {
+      "texto": "en",
+      "inicio": 14.267,
+      "fin": 14.64
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 14.704,
+      "fin": 15.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.08,
+      "fin": 16.48
+    },
+    {
+      "texto": "el",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "grosor",
+      "inicio": 16.64,
+      "fin": 17.04
+    },
+    {
+      "texto": "de",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "una",
+      "inicio": 17.18,
+      "fin": 17.36
+    },
+    {
+      "texto": "moneda,",
+      "inicio": 17.42,
+      "fin": 17.92
+    },
+    {
+      "texto": "en",
+      "inicio": 18.16,
+      "fin": 18.64
+    },
+    {
+      "texto": "milímetros.",
+      "inicio": 18.7,
+      "fin": 19.6
+    },
+    {
+      "texto": "Los",
+      "inicio": 19.92,
+      "fin": 20.88
+    },
+    {
+      "texto": "decámetros",
+      "inicio": 20.94,
+      "fin": 21.6
+    },
+    {
+      "texto": "y",
+      "inicio": 21.64,
+      "fin": 21.68
+    },
+    {
+      "texto": "hectómetros",
+      "inicio": 21.744,
+      "fin": 22.56
+    },
+    {
+      "texto": "casi",
+      "inicio": 22.656,
+      "fin": 23.04
+    },
+    {
+      "texto": "no",
+      "inicio": 23.093,
+      "fin": 23.2
+    },
+    {
+      "texto": "se",
+      "inicio": 23.253,
+      "fin": 23.36
+    },
+    {
+      "texto": "usan",
+      "inicio": 23.413,
+      "fin": 23.68
+    },
+    {
+      "texto": "en",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "la",
+      "inicio": 23.787,
+      "fin": 23.84
+    },
+    {
+      "texto": "vida",
+      "inicio": 23.888,
+      "fin": 24.08
+    },
+    {
+      "texto": "diaria,",
+      "inicio": 24.16,
+      "fin": 25.36
+    },
+    {
+      "texto": "pero",
+      "inicio": 25.392,
+      "fin": 25.52
+    },
+    {
+      "texto": "hacen",
+      "inicio": 25.573,
+      "fin": 25.84
+    },
+    {
+      "texto": "parte",
+      "inicio": 25.893,
+      "fin": 26.16
+    },
+    {
+      "texto": "de",
+      "inicio": 26.187,
+      "fin": 26.24
+    },
+    {
+      "texto": "la",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "familia",
+      "inicio": 26.4,
+      "fin": 26.96
+    },
+    {
+      "texto": "y",
+      "inicio": 27.28,
+      "fin": 27.6
+    },
+    {
+      "texto": "te",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "ayudan",
+      "inicio": 27.744,
+      "fin": 28.16
+    },
+    {
+      "texto": "a",
+      "inicio": 28.28,
+      "fin": 28.4
+    },
+    {
+      "texto": "no",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "saltarte",
+      "inicio": 28.624,
+      "fin": 29.12
+    },
+    {
+      "texto": "escalones.",
+      "inicio": 29.173,
+      "fin": 29.92
+    }
+  ]
+}

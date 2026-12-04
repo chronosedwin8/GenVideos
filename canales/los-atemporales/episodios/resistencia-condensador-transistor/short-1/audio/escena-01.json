@@ -1,0 +1,50 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Cómo sabe tu celular exactamente dónde lo tocaste?",
+  "texto_tts": "[curious] ¿Cómo sabe tu celular exactamente dónde lo tocaste?",
+  "modelo": "eleven_v3",
+  "duracion": 3.36,
+  "palabras": [
+    {
+      "texto": "¿Cómo",
+      "inicio": 0.168,
+      "fin": 0.24
+    },
+    {
+      "texto": "sabe",
+      "inicio": 0.304,
+      "fin": 0.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "celular",
+      "inicio": 0.78,
+      "fin": 1.2
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 1.293,
+      "fin": 2.16
+    },
+    {
+      "texto": "dónde",
+      "inicio": 2.213,
+      "fin": 2.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "tocaste?",
+      "inicio": 2.693,
+      "fin": 3.36
+    }
+  ]
+}

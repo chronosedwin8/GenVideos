@@ -1,0 +1,365 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Toma una moneda, una tapa, una rueda de bicicleta o el planeta Tierra. Mide el borde, y divídelo entre lo que mide de lado a lado. Siempre te dará el mismo número: tres coma uno cuatro uno cinco nueve… y sigue, y sigue, y nunca termina. Ni se repite. Ese número se llama pi. Está en todos los círculos del universo. Y hoy vamos a ver por qué es tan especial.",
+  "texto_tts": "Toma una moneda, una tapa, una rueda de bicicleta o el planeta Tierra. Mide el borde, y divídelo entre lo que mide de lado a lado. Siempre te dará el mismo número: tres coma uno cuatro uno cinco nueve… y sigue, y sigue, y nunca termina. Ni se repite. Ese número se llama pi. Está en todos los círculos del universo. Y hoy vamos a ver por qué es tan especial.",
+  "modelo": "eleven_v3",
+  "duracion": 32.0,
+  "palabras": [
+    {
+      "texto": "Toma",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "una",
+      "inicio": 0.3,
+      "fin": 0.48
+    },
+    {
+      "texto": "moneda,",
+      "inicio": 0.54,
+      "fin": 1.68
+    },
+    {
+      "texto": "una",
+      "inicio": 1.72,
+      "fin": 1.84
+    },
+    {
+      "texto": "tapa,",
+      "inicio": 1.94,
+      "fin": 2.96
+    },
+    {
+      "texto": "una",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "rueda",
+      "inicio": 3.2,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "bicicleta",
+      "inicio": 3.64,
+      "fin": 4.32
+    },
+    {
+      "texto": "o",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "texto": "el",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "planeta",
+      "inicio": 4.768,
+      "fin": 5.2
+    },
+    {
+      "texto": "Tierra.",
+      "inicio": 5.253,
+      "fin": 5.84
+    },
+    {
+      "texto": "Mide",
+      "inicio": 6.24,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.827,
+      "fin": 6.88
+    },
+    {
+      "texto": "borde,",
+      "inicio": 6.96,
+      "fin": 7.84
+    },
+    {
+      "texto": "y",
+      "inicio": 8.04,
+      "fin": 8.24
+    },
+    {
+      "texto": "divídelo",
+      "inicio": 8.28,
+      "fin": 8.8
+    },
+    {
+      "texto": "entre",
+      "inicio": 8.867,
+      "fin": 9.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 9.227,
+      "fin": 9.28
+    },
+    {
+      "texto": "que",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "mide",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "de",
+      "inicio": 9.92,
+      "fin": 10.08
+    },
+    {
+      "texto": "lado",
+      "inicio": 10.144,
+      "fin": 10.4
+    },
+    {
+      "texto": "a",
+      "inicio": 10.44,
+      "fin": 10.48
+    },
+    {
+      "texto": "lado.",
+      "inicio": 10.544,
+      "fin": 10.88
+    },
+    {
+      "texto": "Siempre",
+      "inicio": 11.227,
+      "fin": 12.16
+    },
+    {
+      "texto": "te",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "dará",
+      "inicio": 12.36,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "mismo",
+      "inicio": 12.68,
+      "fin": 12.88
+    },
+    {
+      "texto": "número:",
+      "inicio": 12.949,
+      "fin": 14.24
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.304,
+      "fin": 14.56
+    },
+    {
+      "texto": "coma",
+      "inicio": 14.688,
+      "fin": 15.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 15.3,
+      "fin": 15.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 15.714,
+      "fin": 16.4
+    },
+    {
+      "texto": "uno",
+      "inicio": 16.6,
+      "fin": 17.2
+    },
+    {
+      "texto": "cinco",
+      "inicio": 17.28,
+      "fin": 17.68
+    },
+    {
+      "texto": "nueve…",
+      "inicio": 17.74,
+      "fin": 18.32
+    },
+    {
+      "texto": "y",
+      "inicio": 18.56,
+      "fin": 18.8
+    },
+    {
+      "texto": "sigue,",
+      "inicio": 18.893,
+      "fin": 19.68
+    },
+    {
+      "texto": "y",
+      "inicio": 19.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "sigue,",
+      "inicio": 19.84,
+      "fin": 20.56
+    },
+    {
+      "texto": "y",
+      "inicio": 20.6,
+      "fin": 20.64
+    },
+    {
+      "texto": "nunca",
+      "inicio": 20.693,
+      "fin": 20.96
+    },
+    {
+      "texto": "termina.",
+      "inicio": 21.04,
+      "fin": 21.68
+    },
+    {
+      "texto": "Ni",
+      "inicio": 21.92,
+      "fin": 22.4
+    },
+    {
+      "texto": "se",
+      "inicio": 22.453,
+      "fin": 22.56
+    },
+    {
+      "texto": "repite.",
+      "inicio": 22.64,
+      "fin": 23.28
+    },
+    {
+      "texto": "Ese",
+      "inicio": 23.76,
+      "fin": 24.32
+    },
+    {
+      "texto": "número",
+      "inicio": 24.389,
+      "fin": 24.8
+    },
+    {
+      "texto": "se",
+      "inicio": 24.907,
+      "fin": 25.12
+    },
+    {
+      "texto": "llama",
+      "inicio": 25.173,
+      "fin": 25.44
+    },
+    {
+      "texto": "pi.",
+      "inicio": 25.573,
+      "fin": 25.92
+    },
+    {
+      "texto": "Está",
+      "inicio": 26.2,
+      "fin": 27.12
+    },
+    {
+      "texto": "en",
+      "inicio": 27.147,
+      "fin": 27.2
+    },
+    {
+      "texto": "todos",
+      "inicio": 27.24,
+      "fin": 27.44
+    },
+    {
+      "texto": "los",
+      "inicio": 27.48,
+      "fin": 27.6
+    },
+    {
+      "texto": "círculos",
+      "inicio": 27.653,
+      "fin": 28.08
+    },
+    {
+      "texto": "del",
+      "inicio": 28.1,
+      "fin": 28.16
+    },
+    {
+      "texto": "universo.",
+      "inicio": 28.23,
+      "fin": 29.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.48,
+      "fin": 29.68
+    },
+    {
+      "texto": "hoy",
+      "inicio": 29.72,
+      "fin": 29.84
+    },
+    {
+      "texto": "vamos",
+      "inicio": 29.893,
+      "fin": 30.16
+    },
+    {
+      "texto": "a",
+      "inicio": 30.2,
+      "fin": 30.24
+    },
+    {
+      "texto": "ver",
+      "inicio": 30.32,
+      "fin": 30.56
+    },
+    {
+      "texto": "por",
+      "inicio": 30.66,
+      "fin": 30.96
+    },
+    {
+      "texto": "qué",
+      "inicio": 30.98,
+      "fin": 31.04
+    },
+    {
+      "texto": "es",
+      "inicio": 31.067,
+      "fin": 31.12
+    },
+    {
+      "texto": "tan",
+      "inicio": 31.18,
+      "fin": 31.36
+    },
+    {
+      "texto": "especial.",
+      "inicio": 31.431,
+      "fin": 32.0
+    }
+  ]
+}

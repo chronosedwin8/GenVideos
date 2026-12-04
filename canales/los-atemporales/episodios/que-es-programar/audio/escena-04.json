@@ -1,0 +1,455 @@
+{
+  "num": "04",
+  "titulo": "Los algoritmos están en todas partes",
+  "texto": "¿Sabes qué? Tú usas algoritmos todos los días. Una receta de cocina es un algoritmo. Primero amasas, después le das forma a la arepa, después la pones en el fuego y al final le pones el queso. Lavarse las manos también es un algoritmo. Abrir la llave, mojarse las manos, echarse jabón, frotar, enjuagar y secar. Y el camino de tu casa al colegio también. Camina dos cuadras, gira a la derecha, cruza la calle. Si cambias el orden, el resultado cambia. Imagínate secarte las manos antes de mojarlas.",
+  "texto_tts": "¿Sabes qué? Tú usas algoritmos todos los días. Una receta de cocina es un algoritmo. Primero amasas, después le das forma a la arepa, después la pones en el fuego y al final le pones el queso. Lavarse las manos también es un algoritmo. Abrir la llave, mojarse las manos, echarse jabón, frotar, enjuagar y secar. Y el camino de tu casa al colegio también. Camina dos cuadras, gira a la derecha, cruza la calle. Si cambias el orden, el resultado cambia. Imagínate secarte las manos antes de mojarlas.",
+  "modelo": "eleven_v3",
+  "duracion": 35.84,
+  "palabras": [
+    {
+      "texto": "¿Sabes",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "qué?",
+      "inicio": 0.36,
+      "fin": 0.56
+    },
+    {
+      "texto": "Tú",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "usas",
+      "inicio": 0.747,
+      "fin": 0.88
+    },
+    {
+      "texto": "algoritmos",
+      "inicio": 0.96,
+      "fin": 1.52
+    },
+    {
+      "texto": "todos",
+      "inicio": 1.573,
+      "fin": 1.84
+    },
+    {
+      "texto": "los",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "días.",
+      "inicio": 2.064,
+      "fin": 2.4
+    },
+    {
+      "texto": "Una",
+      "inicio": 2.5,
+      "fin": 2.8
+    },
+    {
+      "texto": "receta",
+      "inicio": 2.86,
+      "fin": 3.2
+    },
+    {
+      "texto": "de",
+      "inicio": 3.227,
+      "fin": 3.28
+    },
+    {
+      "texto": "cocina",
+      "inicio": 3.349,
+      "fin": 3.76
+    },
+    {
+      "texto": "es",
+      "inicio": 3.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "un",
+      "inicio": 4.053,
+      "fin": 4.16
+    },
+    {
+      "texto": "algoritmo.",
+      "inicio": 4.213,
+      "fin": 4.8
+    },
+    {
+      "texto": "Primero",
+      "inicio": 4.976,
+      "fin": 5.84
+    },
+    {
+      "texto": "amasas,",
+      "inicio": 5.893,
+      "fin": 6.56
+    },
+    {
+      "texto": "después",
+      "inicio": 6.66,
+      "fin": 7.36
+    },
+    {
+      "texto": "le",
+      "inicio": 7.413,
+      "fin": 7.52
+    },
+    {
+      "texto": "das",
+      "inicio": 7.56,
+      "fin": 7.68
+    },
+    {
+      "texto": "forma",
+      "inicio": 7.733,
+      "fin": 8.0
+    },
+    {
+      "texto": "a",
+      "inicio": 8.02,
+      "fin": 8.04
+    },
+    {
+      "texto": "la",
+      "inicio": 8.053,
+      "fin": 8.08
+    },
+    {
+      "texto": "arepa,",
+      "inicio": 8.16,
+      "fin": 9.12
+    },
+    {
+      "texto": "después",
+      "inicio": 9.16,
+      "fin": 9.44
+    },
+    {
+      "texto": "la",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "pones",
+      "inicio": 9.56,
+      "fin": 9.92
+    },
+    {
+      "texto": "en",
+      "inicio": 9.947,
+      "fin": 10.0
+    },
+    {
+      "texto": "el",
+      "inicio": 10.027,
+      "fin": 10.08
+    },
+    {
+      "texto": "fuego",
+      "inicio": 10.16,
+      "fin": 10.56
+    },
+    {
+      "texto": "y",
+      "inicio": 10.64,
+      "fin": 10.72
+    },
+    {
+      "texto": "al",
+      "inicio": 10.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "final",
+      "inicio": 10.92,
+      "fin": 11.12
+    },
+    {
+      "texto": "le",
+      "inicio": 11.147,
+      "fin": 11.2
+    },
+    {
+      "texto": "pones",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "texto": "el",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "queso.",
+      "inicio": 11.787,
+      "fin": 12.161
+    },
+    {
+      "texto": "Lavarse",
+      "inicio": 12.52,
+      "fin": 13.84
+    },
+    {
+      "texto": "las",
+      "inicio": 13.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "manos",
+      "inicio": 14.08,
+      "fin": 14.48
+    },
+    {
+      "texto": "también",
+      "inicio": 14.54,
+      "fin": 14.96
+    },
+    {
+      "texto": "es",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "un",
+      "inicio": 15.173,
+      "fin": 15.28
+    },
+    {
+      "texto": "algoritmo.",
+      "inicio": 15.333,
+      "fin": 15.92
+    },
+    {
+      "texto": "Abrir",
+      "inicio": 16.0,
+      "fin": 16.4
+    },
+    {
+      "texto": "la",
+      "inicio": 16.453,
+      "fin": 16.56
+    },
+    {
+      "texto": "llave,",
+      "inicio": 16.613,
+      "fin": 17.2
+    },
+    {
+      "texto": "mojarse",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "las",
+      "inicio": 17.78,
+      "fin": 17.84
+    },
+    {
+      "texto": "manos,",
+      "inicio": 17.92,
+      "fin": 18.48
+    },
+    {
+      "texto": "echarse",
+      "inicio": 18.56,
+      "fin": 18.96
+    },
+    {
+      "texto": "jabón,",
+      "inicio": 19.04,
+      "fin": 19.92
+    },
+    {
+      "texto": "frotar,",
+      "inicio": 19.96,
+      "fin": 20.56
+    },
+    {
+      "texto": "enjuagar",
+      "inicio": 20.613,
+      "fin": 21.04
+    },
+    {
+      "texto": "y",
+      "inicio": 21.08,
+      "fin": 21.12
+    },
+    {
+      "texto": "secar.",
+      "inicio": 21.18,
+      "fin": 21.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.08,
+      "fin": 22.48
+    },
+    {
+      "texto": "el",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "camino",
+      "inicio": 22.629,
+      "fin": 23.04
+    },
+    {
+      "texto": "de",
+      "inicio": 23.093,
+      "fin": 23.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.227,
+      "fin": 23.28
+    },
+    {
+      "texto": "casa",
+      "inicio": 23.344,
+      "fin": 23.6
+    },
+    {
+      "texto": "al",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "colegio",
+      "inicio": 23.747,
+      "fin": 24.16
+    },
+    {
+      "texto": "también.",
+      "inicio": 24.24,
+      "fin": 24.88
+    },
+    {
+      "texto": "Camina",
+      "inicio": 25.02,
+      "fin": 25.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.66,
+      "fin": 25.84
+    },
+    {
+      "texto": "cuadras,",
+      "inicio": 25.92,
+      "fin": 26.88
+    },
+    {
+      "texto": "gira",
+      "inicio": 26.92,
+      "fin": 27.12
+    },
+    {
+      "texto": "a",
+      "inicio": 27.16,
+      "fin": 27.2
+    },
+    {
+      "texto": "la",
+      "inicio": 27.227,
+      "fin": 27.28
+    },
+    {
+      "texto": "derecha,",
+      "inicio": 27.344,
+      "fin": 28.08
+    },
+    {
+      "texto": "cruza",
+      "inicio": 28.14,
+      "fin": 28.4
+    },
+    {
+      "texto": "la",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "calle.",
+      "inicio": 28.64,
+      "fin": 29.12
+    },
+    {
+      "texto": "Si",
+      "inicio": 29.307,
+      "fin": 29.68
+    },
+    {
+      "texto": "cambias",
+      "inicio": 29.744,
+      "fin": 30.16
+    },
+    {
+      "texto": "el",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "orden,",
+      "inicio": 30.4,
+      "fin": 31.04
+    },
+    {
+      "texto": "el",
+      "inicio": 31.067,
+      "fin": 31.12
+    },
+    {
+      "texto": "resultado",
+      "inicio": 31.176,
+      "fin": 31.68
+    },
+    {
+      "texto": "cambia.",
+      "inicio": 31.744,
+      "fin": 32.64
+    },
+    {
+      "texto": "Imagínate",
+      "inicio": 32.736,
+      "fin": 33.44
+    },
+    {
+      "texto": "secarte",
+      "inicio": 33.5,
+      "fin": 33.92
+    },
+    {
+      "texto": "las",
+      "inicio": 33.96,
+      "fin": 34.08
+    },
+    {
+      "texto": "manos",
+      "inicio": 34.147,
+      "fin": 34.48
+    },
+    {
+      "texto": "antes",
+      "inicio": 34.547,
+      "fin": 34.88
+    },
+    {
+      "texto": "de",
+      "inicio": 34.933,
+      "fin": 35.04
+    },
+    {
+      "texto": "mojarlas.",
+      "inicio": 35.093,
+      "fin": 35.84
+    }
+  ]
+}

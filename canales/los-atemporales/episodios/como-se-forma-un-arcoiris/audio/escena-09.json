@@ -1,0 +1,565 @@
+{
+  "num": "09",
+  "titulo": "El doble arcoíris",
+  "texto": "A veces ves algo increíble: ¡dos arcoíris! Mateo dice: ¡hay dos, y uno está al revés! ¡Excelente observación, Mateo! El de arriba se llama arcoíris secundario. Se forma cuando la luz rebota dos veces dentro de la gota, en lugar de una. En cada rebote se pierde un poco de luz, por eso se ve más débil. Y como da una vuelta extra, sus colores salen al revés: el rojo abajo y el violeta arriba. Y mira bien entre los dos arcos: el cielo se ve más oscuro. Esa franja tiene nombre propio: la banda de Alejandro, en honor a un sabio griego que la describió hace casi dos mil años.",
+  "texto_tts": "A veces ves algo increíble: ¡dos arcoíris! Mateo dice: ¡hay dos, y uno está al revés! ¡Excelente observación, Mateo! El de arriba se llama arcoíris secundario. Se forma cuando la luz rebota dos veces dentro de la gota, en lugar de una. En cada rebote se pierde un poco de luz, por eso se ve más débil. Y como da una vuelta extra, sus colores salen al revés: el rojo abajo y el violeta arriba. Y mira bien entre los dos arcos: el cielo se ve más oscuro. Esa franja tiene nombre propio: la banda de Alejandro, en honor a un sabio griego que la describió hace casi dos mil años.",
+  "modelo": "eleven_v3",
+  "duracion": 44.16,
+  "palabras": [
+    {
+      "texto": "A",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "veces",
+      "inicio": 0.133,
+      "fin": 0.4
+    },
+    {
+      "texto": "ves",
+      "inicio": 0.46,
+      "fin": 0.64
+    },
+    {
+      "texto": "algo",
+      "inicio": 0.688,
+      "fin": 0.88
+    },
+    {
+      "texto": "increíble:",
+      "inicio": 0.933,
+      "fin": 1.6
+    },
+    {
+      "texto": "¡dos",
+      "inicio": 1.64,
+      "fin": 1.84
+    },
+    {
+      "texto": "arcoíris!",
+      "inicio": 1.92,
+      "fin": 2.8
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 3.024,
+      "fin": 4.0
+    },
+    {
+      "texto": "dice:",
+      "inicio": 4.048,
+      "fin": 4.32
+    },
+    {
+      "texto": "¡hay",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "dos,",
+      "inicio": 4.54,
+      "fin": 4.8
+    },
+    {
+      "texto": "y",
+      "inicio": 4.84,
+      "fin": 4.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.92,
+      "fin": 5.04
+    },
+    {
+      "texto": "está",
+      "inicio": 5.072,
+      "fin": 5.2
+    },
+    {
+      "texto": "al",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "revés!",
+      "inicio": 5.34,
+      "fin": 5.84
+    },
+    {
+      "texto": "¡Excelente",
+      "inicio": 5.92,
+      "fin": 6.64
+    },
+    {
+      "texto": "observación,",
+      "inicio": 6.686,
+      "fin": 7.36
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 7.424,
+      "fin": 8.0
+    },
+    {
+      "texto": "El",
+      "inicio": 8.24,
+      "fin": 8.72
+    },
+    {
+      "texto": "de",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "arriba",
+      "inicio": 8.853,
+      "fin": 9.28
+    },
+    {
+      "texto": "se",
+      "inicio": 9.36,
+      "fin": 9.52
+    },
+    {
+      "texto": "llama",
+      "inicio": 9.573,
+      "fin": 9.84
+    },
+    {
+      "texto": "arcoíris",
+      "inicio": 9.947,
+      "fin": 10.56
+    },
+    {
+      "texto": "secundario.",
+      "inicio": 10.62,
+      "fin": 11.36
+    },
+    {
+      "texto": "Se",
+      "inicio": 11.6,
+      "fin": 12.08
+    },
+    {
+      "texto": "forma",
+      "inicio": 12.147,
+      "fin": 12.48
+    },
+    {
+      "texto": "cuando",
+      "inicio": 12.526,
+      "fin": 12.8
+    },
+    {
+      "texto": "la",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "luz",
+      "inicio": 12.98,
+      "fin": 13.28
+    },
+    {
+      "texto": "rebota",
+      "inicio": 13.42,
+      "fin": 14.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.16,
+      "fin": 14.4
+    },
+    {
+      "texto": "veces",
+      "inicio": 14.48,
+      "fin": 14.88
+    },
+    {
+      "texto": "dentro",
+      "inicio": 14.926,
+      "fin": 15.2
+    },
+    {
+      "texto": "de",
+      "inicio": 15.227,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "gota,",
+      "inicio": 15.52,
+      "fin": 15.92
+    },
+    {
+      "texto": "en",
+      "inicio": 15.973,
+      "fin": 16.08
+    },
+    {
+      "texto": "lugar",
+      "inicio": 16.133,
+      "fin": 16.4
+    },
+    {
+      "texto": "de",
+      "inicio": 16.453,
+      "fin": 16.56
+    },
+    {
+      "texto": "una.",
+      "inicio": 16.62,
+      "fin": 16.96
+    },
+    {
+      "texto": "En",
+      "inicio": 17.2,
+      "fin": 17.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 17.744,
+      "fin": 18.0
+    },
+    {
+      "texto": "rebote",
+      "inicio": 18.06,
+      "fin": 18.48
+    },
+    {
+      "texto": "se",
+      "inicio": 18.56,
+      "fin": 18.72
+    },
+    {
+      "texto": "pierde",
+      "inicio": 18.752,
+      "fin": 18.96
+    },
+    {
+      "texto": "un",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "poco",
+      "inicio": 19.168,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.413,
+      "fin": 19.52
+    },
+    {
+      "texto": "luz,",
+      "inicio": 19.62,
+      "fin": 20.32
+    },
+    {
+      "texto": "por",
+      "inicio": 20.36,
+      "fin": 20.48
+    },
+    {
+      "texto": "eso",
+      "inicio": 20.54,
+      "fin": 20.72
+    },
+    {
+      "texto": "se",
+      "inicio": 20.773,
+      "fin": 20.88
+    },
+    {
+      "texto": "ve",
+      "inicio": 20.933,
+      "fin": 21.04
+    },
+    {
+      "texto": "más",
+      "inicio": 21.1,
+      "fin": 21.28
+    },
+    {
+      "texto": "débil.",
+      "inicio": 21.36,
+      "fin": 22.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.24,
+      "fin": 22.4
+    },
+    {
+      "texto": "como",
+      "inicio": 22.464,
+      "fin": 22.72
+    },
+    {
+      "texto": "da",
+      "inicio": 22.773,
+      "fin": 22.88
+    },
+    {
+      "texto": "una",
+      "inicio": 22.92,
+      "fin": 23.04
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 23.104,
+      "fin": 23.44
+    },
+    {
+      "texto": "extra,",
+      "inicio": 23.533,
+      "fin": 24.16
+    },
+    {
+      "texto": "sus",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "colores",
+      "inicio": 24.38,
+      "fin": 24.8
+    },
+    {
+      "texto": "salen",
+      "inicio": 24.84,
+      "fin": 25.04
+    },
+    {
+      "texto": "al",
+      "inicio": 25.093,
+      "fin": 25.2
+    },
+    {
+      "texto": "revés:",
+      "inicio": 25.26,
+      "fin": 26.08
+    },
+    {
+      "texto": "el",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "rojo",
+      "inicio": 26.267,
+      "fin": 26.56
+    },
+    {
+      "texto": "abajo",
+      "inicio": 26.613,
+      "fin": 26.96
+    },
+    {
+      "texto": "y",
+      "inicio": 27.08,
+      "fin": 27.2
+    },
+    {
+      "texto": "el",
+      "inicio": 27.253,
+      "fin": 27.36
+    },
+    {
+      "texto": "violeta",
+      "inicio": 27.417,
+      "fin": 27.84
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 27.867,
+      "fin": 28.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.72,
+      "fin": 29.12
+    },
+    {
+      "texto": "mira",
+      "inicio": 29.18,
+      "fin": 29.44
+    },
+    {
+      "texto": "bien",
+      "inicio": 29.488,
+      "fin": 29.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 29.72,
+      "fin": 29.92
+    },
+    {
+      "texto": "los",
+      "inicio": 29.96,
+      "fin": 30.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.14,
+      "fin": 30.32
+    },
+    {
+      "texto": "arcos:",
+      "inicio": 30.4,
+      "fin": 31.44
+    },
+    {
+      "texto": "el",
+      "inicio": 31.493,
+      "fin": 31.6
+    },
+    {
+      "texto": "cielo",
+      "inicio": 31.68,
+      "fin": 32.0
+    },
+    {
+      "texto": "se",
+      "inicio": 32.053,
+      "fin": 32.16
+    },
+    {
+      "texto": "ve",
+      "inicio": 32.24,
+      "fin": 32.4
+    },
+    {
+      "texto": "más",
+      "inicio": 32.5,
+      "fin": 32.8
+    },
+    {
+      "texto": "oscuro.",
+      "inicio": 32.88,
+      "fin": 33.44
+    },
+    {
+      "texto": "Esa",
+      "inicio": 33.84,
+      "fin": 34.4
+    },
+    {
+      "texto": "franja",
+      "inicio": 34.48,
+      "fin": 35.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 35.107,
+      "fin": 35.44
+    },
+    {
+      "texto": "nombre",
+      "inicio": 35.497,
+      "fin": 35.84
+    },
+    {
+      "texto": "propio:",
+      "inicio": 35.92,
+      "fin": 37.04
+    },
+    {
+      "texto": "la",
+      "inicio": 37.093,
+      "fin": 37.2
+    },
+    {
+      "texto": "banda",
+      "inicio": 37.28,
+      "fin": 37.68
+    },
+    {
+      "texto": "de",
+      "inicio": 37.733,
+      "fin": 37.84
+    },
+    {
+      "texto": "Alejandro,",
+      "inicio": 37.912,
+      "fin": 39.12
+    },
+    {
+      "texto": "en",
+      "inicio": 39.173,
+      "fin": 39.28
+    },
+    {
+      "texto": "honor",
+      "inicio": 39.333,
+      "fin": 39.6
+    },
+    {
+      "texto": "a",
+      "inicio": 39.72,
+      "fin": 39.84
+    },
+    {
+      "texto": "un",
+      "inicio": 39.893,
+      "fin": 40.0
+    },
+    {
+      "texto": "sabio",
+      "inicio": 40.08,
+      "fin": 40.4
+    },
+    {
+      "texto": "griego",
+      "inicio": 40.48,
+      "fin": 40.96
+    },
+    {
+      "texto": "que",
+      "inicio": 41.02,
+      "fin": 41.2
+    },
+    {
+      "texto": "la",
+      "inicio": 41.227,
+      "fin": 41.28
+    },
+    {
+      "texto": "describió",
+      "inicio": 41.337,
+      "fin": 42.0
+    },
+    {
+      "texto": "hace",
+      "inicio": 42.08,
+      "fin": 42.4
+    },
+    {
+      "texto": "casi",
+      "inicio": 42.48,
+      "fin": 42.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 42.9,
+      "fin": 43.2
+    },
+    {
+      "texto": "mil",
+      "inicio": 43.26,
+      "fin": 43.44
+    },
+    {
+      "texto": "años.",
+      "inicio": 43.568,
+      "fin": 44.16
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "num": "12",
+  "titulo": "Pregunta de Tempo: ordena las distancias",
+  "texto": "Una pregunta de Tempo para ti. Ordena estas distancias de la más corta a la más larga: un kilómetro, novecientos metros y noventa y cinco mil centímetros. Pausa y piénsalo. El truco es pasarlas todas a la misma unidad. Un kilómetro son mil metros. Novecientos metros ya están en metros. Y noventa y cinco mil centímetros, subiendo dos escalones, son novecientos cincuenta metros. Ahora es fácil: primero novecientos metros, después los noventa y cinco mil centímetros, y al final el kilómetro.",
+  "texto_tts": "Una pregunta de Tempo para ti. Ordena estas distancias de la más corta a la más larga: un kilómetro, novecientos metros y noventa y cinco mil centímetros. Pausa y piénsalo. El truco es pasarlas todas a la misma unidad. Un kilómetro son mil metros. Novecientos metros ya están en metros. Y noventa y cinco mil centímetros, subiendo dos escalones, son novecientos cincuenta metros. Ahora es fácil: primero novecientos metros, después los noventa y cinco mil centímetros, y al final el kilómetro.",
+  "modelo": "eleven_v3",
+  "duracion": 41.92,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.204,
+      "fin": 0.56
+    },
+    {
+      "texto": "de",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 0.72,
+      "fin": 1.12
+    },
+    {
+      "texto": "para",
+      "inicio": 1.216,
+      "fin": 1.6
+    },
+    {
+      "texto": "ti.",
+      "inicio": 1.68,
+      "fin": 2.0
+    },
+    {
+      "texto": "Ordena",
+      "inicio": 2.24,
+      "fin": 3.52
+    },
+    {
+      "texto": "estas",
+      "inicio": 3.6,
+      "fin": 4.0
+    },
+    {
+      "texto": "distancias",
+      "inicio": 4.064,
+      "fin": 4.8
+    },
+    {
+      "texto": "de",
+      "inicio": 4.88,
+      "fin": 5.04
+    },
+    {
+      "texto": "la",
+      "inicio": 5.093,
+      "fin": 5.2
+    },
+    {
+      "texto": "más",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "corta",
+      "inicio": 5.456,
+      "fin": 5.92
+    },
+    {
+      "texto": "a",
+      "inicio": 6.0,
+      "fin": 6.08
+    },
+    {
+      "texto": "la",
+      "inicio": 6.133,
+      "fin": 6.24
+    },
+    {
+      "texto": "más",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "larga:",
+      "inicio": 6.464,
+      "fin": 7.52
+    },
+    {
+      "texto": "un",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "kilómetro,",
+      "inicio": 7.68,
+      "fin": 8.72
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 8.773,
+      "fin": 9.44
+    },
+    {
+      "texto": "metros",
+      "inicio": 9.554,
+      "fin": 10.24
+    },
+    {
+      "texto": "y",
+      "inicio": 10.44,
+      "fin": 10.64
+    },
+    {
+      "texto": "noventa",
+      "inicio": 10.693,
+      "fin": 11.12
+    },
+    {
+      "texto": "y",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "texto": "cinco",
+      "inicio": 11.333,
+      "fin": 11.6
+    },
+    {
+      "texto": "mil",
+      "inicio": 11.68,
+      "fin": 11.92
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 12.032,
+      "fin": 13.36
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 13.52,
+      "fin": 14.08
+    },
+    {
+      "texto": "y",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "piénsalo.",
+      "inicio": 14.4,
+      "fin": 15.36
+    },
+    {
+      "texto": "El",
+      "inicio": 15.467,
+      "fin": 15.68
+    },
+    {
+      "texto": "truco",
+      "inicio": 15.707,
+      "fin": 16.08
+    },
+    {
+      "texto": "es",
+      "inicio": 16.16,
+      "fin": 16.32
+    },
+    {
+      "texto": "pasarlas",
+      "inicio": 16.373,
+      "fin": 16.8
+    },
+    {
+      "texto": "todas",
+      "inicio": 16.84,
+      "fin": 17.04
+    },
+    {
+      "texto": "a",
+      "inicio": 17.08,
+      "fin": 17.12
+    },
+    {
+      "texto": "la",
+      "inicio": 17.173,
+      "fin": 17.28
+    },
+    {
+      "texto": "misma",
+      "inicio": 17.32,
+      "fin": 17.52
+    },
+    {
+      "texto": "unidad.",
+      "inicio": 17.589,
+      "fin": 18.48
+    },
+    {
+      "texto": "Un",
+      "inicio": 18.64,
+      "fin": 18.96
+    },
+    {
+      "texto": "kilómetro",
+      "inicio": 19.02,
+      "fin": 19.52
+    },
+    {
+      "texto": "son",
+      "inicio": 19.6,
+      "fin": 19.84
+    },
+    {
+      "texto": "mil",
+      "inicio": 19.98,
+      "fin": 20.4
+    },
+    {
+      "texto": "metros.",
+      "inicio": 20.48,
+      "fin": 21.12
+    },
+    {
+      "texto": "Novecientos",
+      "inicio": 21.44,
+      "fin": 22.32
+    },
+    {
+      "texto": "metros",
+      "inicio": 22.411,
+      "fin": 22.96
+    },
+    {
+      "texto": "ya",
+      "inicio": 23.067,
+      "fin": 23.28
+    },
+    {
+      "texto": "están",
+      "inicio": 23.333,
+      "fin": 23.6
+    },
+    {
+      "texto": "en",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "metros.",
+      "inicio": 23.76,
+      "fin": 24.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.68,
+      "fin": 24.96
+    },
+    {
+      "texto": "noventa",
+      "inicio": 25.013,
+      "fin": 25.36
+    },
+    {
+      "texto": "y",
+      "inicio": 25.44,
+      "fin": 25.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 25.56,
+      "fin": 25.76
+    },
+    {
+      "texto": "mil",
+      "inicio": 25.82,
+      "fin": 26.0
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 26.064,
+      "fin": 27.2
+    },
+    {
+      "texto": "subiendo",
+      "inicio": 27.26,
+      "fin": 27.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.84,
+      "fin": 28.08
+    },
+    {
+      "texto": "escalones,",
+      "inicio": 28.147,
+      "fin": 29.36
+    },
+    {
+      "texto": "son",
+      "inicio": 29.42,
+      "fin": 29.6
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 29.76,
+      "fin": 30.72
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 30.76,
+      "fin": 31.28
+    },
+    {
+      "texto": "metros.",
+      "inicio": 31.371,
+      "fin": 32.0
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 32.293,
+      "fin": 33.04
+    },
+    {
+      "texto": "es",
+      "inicio": 33.067,
+      "fin": 33.12
+    },
+    {
+      "texto": "fácil:",
+      "inicio": 33.187,
+      "fin": 34.08
+    },
+    {
+      "texto": "primero",
+      "inicio": 34.14,
+      "fin": 34.56
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 34.693,
+      "fin": 35.44
+    },
+    {
+      "texto": "metros,",
+      "inicio": 35.52,
+      "fin": 36.56
+    },
+    {
+      "texto": "después",
+      "inicio": 36.63,
+      "fin": 37.12
+    },
+    {
+      "texto": "los",
+      "inicio": 37.2,
+      "fin": 37.44
+    },
+    {
+      "texto": "noventa",
+      "inicio": 37.493,
+      "fin": 37.84
+    },
+    {
+      "texto": "y",
+      "inicio": 37.94,
+      "fin": 38.04
+    },
+    {
+      "texto": "cinco",
+      "inicio": 38.073,
+      "fin": 38.24
+    },
+    {
+      "texto": "mil",
+      "inicio": 38.3,
+      "fin": 38.48
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 38.544,
+      "fin": 39.52
+    },
+    {
+      "texto": "y",
+      "inicio": 39.72,
+      "fin": 39.92
+    },
+    {
+      "texto": "al",
+      "inicio": 39.973,
+      "fin": 40.08
+    },
+    {
+      "texto": "final",
+      "inicio": 40.147,
+      "fin": 40.48
+    },
+    {
+      "texto": "el",
+      "inicio": 40.693,
+      "fin": 41.12
+    },
+    {
+      "texto": "kilómetro.",
+      "inicio": 41.18,
+      "fin": 41.92
+    }
+  ]
+}

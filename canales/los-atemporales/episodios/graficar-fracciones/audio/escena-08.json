@@ -1,0 +1,375 @@
+{
+  "num": "08",
+  "titulo": "Misión 2: fracciones en forma circular",
+  "texto": "Misión número dos: graficar en forma circular, como una pizza o una torta. Mira esta pizza: está cortada en ocho porciones iguales. Para dividir un círculo en mitades, trazamos una línea por el centro. Para cuartos, dos líneas en cruz, también por el centro. Y para octavos, cuatro líneas, como cuando cortas la pizza para muchos amigos. Ahora grafiquemos cinco octavos: divido el círculo en ocho partes iguales y coloreo cinco. ¡Ahí está!",
+  "texto_tts": "Misión número dos: graficar en forma circular, como una pizza o una torta. Mira esta pizza: está cortada en ocho porciones iguales. Para dividir un círculo en mitades, trazamos una línea por el centro. Para cuartos, dos líneas en cruz, también por el centro. Y para octavos, cuatro líneas, como cuando cortas la pizza para muchos amigos. Ahora grafiquemos cinco octavos: divido el círculo en ocho partes iguales y coloreo cinco. ¡Ahí está!",
+  "modelo": "eleven_v3",
+  "duracion": 35.84,
+  "palabras": [
+    {
+      "texto": "Misión",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "número",
+      "inicio": 0.366,
+      "fin": 0.64
+    },
+    {
+      "texto": "dos:",
+      "inicio": 0.74,
+      "fin": 1.12
+    },
+    {
+      "texto": "graficar",
+      "inicio": 1.312,
+      "fin": 2.4
+    },
+    {
+      "texto": "en",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "forma",
+      "inicio": 2.707,
+      "fin": 3.04
+    },
+    {
+      "texto": "circular,",
+      "inicio": 3.129,
+      "fin": 4.04
+    },
+    {
+      "texto": "como",
+      "inicio": 4.08,
+      "fin": 4.24
+    },
+    {
+      "texto": "una",
+      "inicio": 4.3,
+      "fin": 4.48
+    },
+    {
+      "texto": "pizza",
+      "inicio": 4.573,
+      "fin": 5.04
+    },
+    {
+      "texto": "o",
+      "inicio": 5.16,
+      "fin": 5.28
+    },
+    {
+      "texto": "una",
+      "inicio": 5.32,
+      "fin": 5.44
+    },
+    {
+      "texto": "torta.",
+      "inicio": 5.536,
+      "fin": 6.16
+    },
+    {
+      "texto": "Mira",
+      "inicio": 6.56,
+      "fin": 7.12
+    },
+    {
+      "texto": "esta",
+      "inicio": 7.168,
+      "fin": 7.36
+    },
+    {
+      "texto": "pizza:",
+      "inicio": 7.427,
+      "fin": 7.84
+    },
+    {
+      "texto": "está",
+      "inicio": 7.92,
+      "fin": 8.24
+    },
+    {
+      "texto": "cortada",
+      "inicio": 8.32,
+      "fin": 8.88
+    },
+    {
+      "texto": "en",
+      "inicio": 8.987,
+      "fin": 9.2
+    },
+    {
+      "texto": "ocho",
+      "inicio": 9.28,
+      "fin": 9.44
+    },
+    {
+      "texto": "porciones",
+      "inicio": 9.5,
+      "fin": 10.0
+    },
+    {
+      "texto": "iguales.",
+      "inicio": 10.053,
+      "fin": 10.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 11.056,
+      "fin": 11.76
+    },
+    {
+      "texto": "dividir",
+      "inicio": 11.813,
+      "fin": 12.16
+    },
+    {
+      "texto": "un",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "círculo",
+      "inicio": 12.4,
+      "fin": 12.8
+    },
+    {
+      "texto": "en",
+      "inicio": 12.853,
+      "fin": 12.96
+    },
+    {
+      "texto": "mitades,",
+      "inicio": 13.02,
+      "fin": 13.68
+    },
+    {
+      "texto": "trazamos",
+      "inicio": 13.787,
+      "fin": 14.56
+    },
+    {
+      "texto": "una",
+      "inicio": 14.62,
+      "fin": 14.8
+    },
+    {
+      "texto": "línea",
+      "inicio": 14.853,
+      "fin": 15.12
+    },
+    {
+      "texto": "por",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "el",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "centro.",
+      "inicio": 15.52,
+      "fin": 16.24
+    },
+    {
+      "texto": "Para",
+      "inicio": 16.4,
+      "fin": 17.04
+    },
+    {
+      "texto": "cuartos,",
+      "inicio": 17.093,
+      "fin": 18.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 18.16,
+      "fin": 18.4
+    },
+    {
+      "texto": "líneas",
+      "inicio": 18.48,
+      "fin": 18.88
+    },
+    {
+      "texto": "en",
+      "inicio": 18.933,
+      "fin": 19.04
+    },
+    {
+      "texto": "cruz,",
+      "inicio": 19.12,
+      "fin": 19.68
+    },
+    {
+      "texto": "también",
+      "inicio": 19.73,
+      "fin": 20.08
+    },
+    {
+      "texto": "por",
+      "inicio": 20.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "el",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "centro.",
+      "inicio": 20.411,
+      "fin": 21.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.44,
+      "fin": 21.68
+    },
+    {
+      "texto": "para",
+      "inicio": 21.712,
+      "fin": 21.84
+    },
+    {
+      "texto": "octavos,",
+      "inicio": 21.92,
+      "fin": 22.64
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 22.743,
+      "fin": 23.36
+    },
+    {
+      "texto": "líneas,",
+      "inicio": 23.44,
+      "fin": 24.0
+    },
+    {
+      "texto": "como",
+      "inicio": 24.064,
+      "fin": 24.32
+    },
+    {
+      "texto": "cuando",
+      "inicio": 24.366,
+      "fin": 24.64
+    },
+    {
+      "texto": "cortas",
+      "inicio": 24.704,
+      "fin": 25.12
+    },
+    {
+      "texto": "la",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "pizza",
+      "inicio": 25.267,
+      "fin": 25.6
+    },
+    {
+      "texto": "para",
+      "inicio": 25.648,
+      "fin": 25.84
+    },
+    {
+      "texto": "muchos",
+      "inicio": 25.886,
+      "fin": 26.16
+    },
+    {
+      "texto": "amigos.",
+      "inicio": 26.251,
+      "fin": 27.04
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 27.36,
+      "fin": 28.16
+    },
+    {
+      "texto": "grafiquemos",
+      "inicio": 28.208,
+      "fin": 28.88
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.96,
+      "fin": 29.36
+    },
+    {
+      "texto": "octavos:",
+      "inicio": 29.44,
+      "fin": 30.8
+    },
+    {
+      "texto": "divido",
+      "inicio": 30.86,
+      "fin": 31.2
+    },
+    {
+      "texto": "el",
+      "inicio": 31.227,
+      "fin": 31.28
+    },
+    {
+      "texto": "círculo",
+      "inicio": 31.36,
+      "fin": 31.76
+    },
+    {
+      "texto": "en",
+      "inicio": 31.813,
+      "fin": 31.92
+    },
+    {
+      "texto": "ocho",
+      "inicio": 32.0,
+      "fin": 32.16
+    },
+    {
+      "texto": "partes",
+      "inicio": 32.217,
+      "fin": 32.56
+    },
+    {
+      "texto": "iguales",
+      "inicio": 32.613,
+      "fin": 33.12
+    },
+    {
+      "texto": "y",
+      "inicio": 33.28,
+      "fin": 33.44
+    },
+    {
+      "texto": "coloreo",
+      "inicio": 33.509,
+      "fin": 34.0
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 34.093,
+      "fin": 34.64
+    },
+    {
+      "texto": "¡Ahí",
+      "inicio": 34.88,
+      "fin": 35.4
+    },
+    {
+      "texto": "está!",
+      "inicio": 35.44,
+      "fin": 35.84
+    }
+  ]
+}

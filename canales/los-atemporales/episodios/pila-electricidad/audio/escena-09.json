@@ -1,0 +1,545 @@
+{
+  "num": "09",
+  "titulo": "Experimento: la pila de limón",
+  "texto": "Ahora puedes construir una pila tú mismo. Necesitas tres limones, tres clavos galvanizados, que están recubiertos de cinc, y tres trozos de alambre de cobre. Clava en cada limón un clavo y un alambre de cobre, separados unos tres centímetros. El jugo de limón es el electrolito. Si tienes un multímetro, mide: cada limón da casi un voltio. Ahora conéctalos en serie: el cobre de un limón con el clavo del siguiente. Con los tres juntos tienes unos dos coma siete voltios, suficiente para encender un LED rojo, aunque débil. Acabas de repetir la idea de Volta, con fruta. No te comas los limones después del experimento.",
+  "texto_tts": "Ahora puedes construir una pila tú mismo. Necesitas tres limones, tres clavos galvanizados, que están recubiertos de cinc, y tres trozos de alambre de cobre. Clava en cada limón un clavo y un alambre de cobre, separados unos tres centímetros. El jugo de limón es el electrolito. Si tienes un multímetro, mide: cada limón da casi un voltio. Ahora conéctalos en serie: el cobre de un limón con el clavo del siguiente. Con los tres juntos tienes unos dos coma siete voltios, suficiente para encender un LED rojo, aunque débil. Acabas de repetir la idea de Volta, con fruta. No te comas los limones después del experimento.",
+  "modelo": "eleven_v3",
+  "duracion": 49.04,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "puedes",
+      "inicio": 0.377,
+      "fin": 0.72
+    },
+    {
+      "texto": "construir",
+      "inicio": 0.754,
+      "fin": 1.12
+    },
+    {
+      "texto": "una",
+      "inicio": 1.18,
+      "fin": 1.36
+    },
+    {
+      "texto": "pila",
+      "inicio": 1.44,
+      "fin": 1.76
+    },
+    {
+      "texto": "tú",
+      "inicio": 1.867,
+      "fin": 2.08
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 2.147,
+      "fin": 2.64
+    },
+    {
+      "texto": "Necesitas",
+      "inicio": 2.84,
+      "fin": 4.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.048,
+      "fin": 4.24
+    },
+    {
+      "texto": "limones,",
+      "inicio": 4.32,
+      "fin": 5.6
+    },
+    {
+      "texto": "tres",
+      "inicio": 5.648,
+      "fin": 5.84
+    },
+    {
+      "texto": "clavos",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "galvanizados,",
+      "inicio": 6.38,
+      "fin": 7.36
+    },
+    {
+      "texto": "que",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "están",
+      "inicio": 7.56,
+      "fin": 7.76
+    },
+    {
+      "texto": "recubiertos",
+      "inicio": 7.82,
+      "fin": 8.4
+    },
+    {
+      "texto": "de",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "cinc,",
+      "inicio": 8.56,
+      "fin": 9.2
+    },
+    {
+      "texto": "y",
+      "inicio": 9.28,
+      "fin": 9.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.408,
+      "fin": 9.6
+    },
+    {
+      "texto": "trozos",
+      "inicio": 9.68,
+      "fin": 10.08
+    },
+    {
+      "texto": "de",
+      "inicio": 10.107,
+      "fin": 10.16
+    },
+    {
+      "texto": "alambre",
+      "inicio": 10.213,
+      "fin": 10.56
+    },
+    {
+      "texto": "de",
+      "inicio": 10.587,
+      "fin": 10.64
+    },
+    {
+      "texto": "cobre.",
+      "inicio": 10.72,
+      "fin": 11.28
+    },
+    {
+      "texto": "Clava",
+      "inicio": 11.573,
+      "fin": 12.4
+    },
+    {
+      "texto": "en",
+      "inicio": 12.427,
+      "fin": 12.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 12.544,
+      "fin": 12.8
+    },
+    {
+      "texto": "limón",
+      "inicio": 12.88,
+      "fin": 13.28
+    },
+    {
+      "texto": "un",
+      "inicio": 13.413,
+      "fin": 13.68
+    },
+    {
+      "texto": "clavo",
+      "inicio": 13.76,
+      "fin": 14.16
+    },
+    {
+      "texto": "y",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "un",
+      "inicio": 14.427,
+      "fin": 14.48
+    },
+    {
+      "texto": "alambre",
+      "inicio": 14.533,
+      "fin": 14.96
+    },
+    {
+      "texto": "de",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "cobre,",
+      "inicio": 15.14,
+      "fin": 15.92
+    },
+    {
+      "texto": "separados",
+      "inicio": 15.987,
+      "fin": 16.64
+    },
+    {
+      "texto": "unos",
+      "inicio": 16.704,
+      "fin": 16.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.008,
+      "fin": 17.2
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 17.264,
+      "fin": 18.08
+    },
+    {
+      "texto": "El",
+      "inicio": 18.32,
+      "fin": 18.8
+    },
+    {
+      "texto": "jugo",
+      "inicio": 18.88,
+      "fin": 19.2
+    },
+    {
+      "texto": "de",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "limón",
+      "inicio": 19.42,
+      "fin": 19.76
+    },
+    {
+      "texto": "es",
+      "inicio": 19.92,
+      "fin": 20.24
+    },
+    {
+      "texto": "el",
+      "inicio": 20.293,
+      "fin": 20.4
+    },
+    {
+      "texto": "electrolito.",
+      "inicio": 20.453,
+      "fin": 21.28
+    },
+    {
+      "texto": "Si",
+      "inicio": 21.52,
+      "fin": 22.0
+    },
+    {
+      "texto": "tienes",
+      "inicio": 22.057,
+      "fin": 22.4
+    },
+    {
+      "texto": "un",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "multímetro,",
+      "inicio": 22.544,
+      "fin": 23.6
+    },
+    {
+      "texto": "mide:",
+      "inicio": 23.68,
+      "fin": 24.48
+    },
+    {
+      "texto": "cada",
+      "inicio": 24.528,
+      "fin": 24.72
+    },
+    {
+      "texto": "limón",
+      "inicio": 24.8,
+      "fin": 25.2
+    },
+    {
+      "texto": "da",
+      "inicio": 25.333,
+      "fin": 25.6
+    },
+    {
+      "texto": "casi",
+      "inicio": 25.68,
+      "fin": 26.0
+    },
+    {
+      "texto": "un",
+      "inicio": 26.133,
+      "fin": 26.4
+    },
+    {
+      "texto": "voltio.",
+      "inicio": 26.496,
+      "fin": 27.12
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 27.413,
+      "fin": 28.16
+    },
+    {
+      "texto": "conéctalos",
+      "inicio": 28.22,
+      "fin": 28.88
+    },
+    {
+      "texto": "en",
+      "inicio": 28.933,
+      "fin": 29.04
+    },
+    {
+      "texto": "serie:",
+      "inicio": 29.12,
+      "fin": 29.92
+    },
+    {
+      "texto": "el",
+      "inicio": 29.947,
+      "fin": 30.0
+    },
+    {
+      "texto": "cobre",
+      "inicio": 30.1,
+      "fin": 30.48
+    },
+    {
+      "texto": "de",
+      "inicio": 30.533,
+      "fin": 30.64
+    },
+    {
+      "texto": "un",
+      "inicio": 30.667,
+      "fin": 30.72
+    },
+    {
+      "texto": "limón",
+      "inicio": 30.78,
+      "fin": 31.2
+    },
+    {
+      "texto": "con",
+      "inicio": 31.3,
+      "fin": 31.6
+    },
+    {
+      "texto": "el",
+      "inicio": 31.653,
+      "fin": 31.76
+    },
+    {
+      "texto": "clavo",
+      "inicio": 31.84,
+      "fin": 32.16
+    },
+    {
+      "texto": "del",
+      "inicio": 32.2,
+      "fin": 32.32
+    },
+    {
+      "texto": "siguiente.",
+      "inicio": 32.392,
+      "fin": 33.12
+    },
+    {
+      "texto": "Con",
+      "inicio": 33.3,
+      "fin": 33.84
+    },
+    {
+      "texto": "los",
+      "inicio": 33.88,
+      "fin": 34.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 34.048,
+      "fin": 34.24
+    },
+    {
+      "texto": "juntos",
+      "inicio": 34.32,
+      "fin": 34.88
+    },
+    {
+      "texto": "tienes",
+      "inicio": 34.971,
+      "fin": 35.52
+    },
+    {
+      "texto": "unos",
+      "inicio": 35.6,
+      "fin": 35.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.98,
+      "fin": 36.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 36.24,
+      "fin": 36.56
+    },
+    {
+      "texto": "siete",
+      "inicio": 36.64,
+      "fin": 36.96
+    },
+    {
+      "texto": "voltios,",
+      "inicio": 37.04,
+      "fin": 38.0
+    },
+    {
+      "texto": "suficiente",
+      "inicio": 38.08,
+      "fin": 38.88
+    },
+    {
+      "texto": "para",
+      "inicio": 38.928,
+      "fin": 39.12
+    },
+    {
+      "texto": "encender",
+      "inicio": 39.18,
+      "fin": 39.68
+    },
+    {
+      "texto": "un",
+      "inicio": 39.733,
+      "fin": 39.84
+    },
+    {
+      "texto": "LED",
+      "inicio": 39.92,
+      "fin": 40.16
+    },
+    {
+      "texto": "rojo,",
+      "inicio": 40.32,
+      "fin": 41.12
+    },
+    {
+      "texto": "aunque",
+      "inicio": 41.166,
+      "fin": 41.44
+    },
+    {
+      "texto": "débil.",
+      "inicio": 41.52,
+      "fin": 42.4
+    },
+    {
+      "texto": "Acabas",
+      "inicio": 42.507,
+      "fin": 42.96
+    },
+    {
+      "texto": "de",
+      "inicio": 43.013,
+      "fin": 43.12
+    },
+    {
+      "texto": "repetir",
+      "inicio": 43.173,
+      "fin": 43.6
+    },
+    {
+      "texto": "la",
+      "inicio": 43.627,
+      "fin": 43.68
+    },
+    {
+      "texto": "idea",
+      "inicio": 43.76,
+      "fin": 44.08
+    },
+    {
+      "texto": "de",
+      "inicio": 44.107,
+      "fin": 44.16
+    },
+    {
+      "texto": "Volta,",
+      "inicio": 44.26,
+      "fin": 45.04
+    },
+    {
+      "texto": "con",
+      "inicio": 45.08,
+      "fin": 45.2
+    },
+    {
+      "texto": "fruta.",
+      "inicio": 45.28,
+      "fin": 45.84
+    },
+    {
+      "texto": "No",
+      "inicio": 46.08,
+      "fin": 46.56
+    },
+    {
+      "texto": "te",
+      "inicio": 46.613,
+      "fin": 46.72
+    },
+    {
+      "texto": "comas",
+      "inicio": 46.76,
+      "fin": 47.04
+    },
+    {
+      "texto": "los",
+      "inicio": 47.08,
+      "fin": 47.2
+    },
+    {
+      "texto": "limones",
+      "inicio": 47.26,
+      "fin": 47.68
+    },
+    {
+      "texto": "después",
+      "inicio": 47.72,
+      "fin": 48.0
+    },
+    {
+      "texto": "del",
+      "inicio": 48.02,
+      "fin": 48.08
+    },
+    {
+      "texto": "experimento.",
+      "inicio": 48.153,
+      "fin": 49.04
+    }
+  ]
+}

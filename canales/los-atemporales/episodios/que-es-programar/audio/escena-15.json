@@ -1,0 +1,355 @@
+{
+  "num": "15",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. Un algoritmo es… A, un robot. B, una lista de pasos en orden. C, un videojuego. Cinco segundos. ¡Es la B! Pregunta dos. Un error en un programa se llama… A, bug. B, byte. ¡Es la A, bug! Como la polilla de mil novecientos cuarenta y siete. Pregunta tres. ¿Los computadores adivinan lo que quieres? ¡No! Hacen exactamente lo que les dices. ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. Un algoritmo es… A, un robot. B, una lista de pasos en orden. C, un videojuego. Cinco segundos. ¡Es la B! Pregunta dos. Un error en un programa se llama… A, bug. B, byte. ¡Es la A, bug! Como la polilla de mil novecientos cuarenta y siete. Pregunta tres. ¿Los computadores adivinan lo que quieres? [laughs] ¡No! Hacen exactamente lo que les dices. ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 42.88,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.704,
+      "fin": 1.36
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.56,
+      "fin": 2.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.32,
+      "fin": 2.72
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.987,
+      "fin": 3.52
+    },
+    {
+      "texto": "algoritmo",
+      "inicio": 3.573,
+      "fin": 4.32
+    },
+    {
+      "texto": "es…",
+      "inicio": 4.533,
+      "fin": 5.04
+    },
+    {
+      "texto": "A,",
+      "inicio": 5.4,
+      "fin": 5.92
+    },
+    {
+      "texto": "un",
+      "inicio": 6.053,
+      "fin": 6.32
+    },
+    {
+      "texto": "robot.",
+      "inicio": 6.413,
+      "fin": 6.96
+    },
+    {
+      "texto": "B,",
+      "inicio": 7.48,
+      "fin": 8.08
+    },
+    {
+      "texto": "una",
+      "inicio": 8.2,
+      "fin": 8.56
+    },
+    {
+      "texto": "lista",
+      "inicio": 8.627,
+      "fin": 8.96
+    },
+    {
+      "texto": "de",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "pasos",
+      "inicio": 9.18,
+      "fin": 9.44
+    },
+    {
+      "texto": "en",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "orden.",
+      "inicio": 9.68,
+      "fin": 10.64
+    },
+    {
+      "texto": "C,",
+      "inicio": 10.92,
+      "fin": 11.28
+    },
+    {
+      "texto": "un",
+      "inicio": 11.413,
+      "fin": 11.68
+    },
+    {
+      "texto": "videojuego.",
+      "inicio": 11.747,
+      "fin": 12.56
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 12.76,
+      "fin": 13.44
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 13.529,
+      "fin": 14.32
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 14.76,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.333,
+      "fin": 15.44
+    },
+    {
+      "texto": "B!",
+      "inicio": 15.64,
+      "fin": 16.0
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 16.4,
+      "fin": 17.28
+    },
+    {
+      "texto": "dos.",
+      "inicio": 17.38,
+      "fin": 17.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 18.133,
+      "fin": 18.56
+    },
+    {
+      "texto": "error",
+      "inicio": 18.627,
+      "fin": 18.96
+    },
+    {
+      "texto": "en",
+      "inicio": 19.04,
+      "fin": 19.2
+    },
+    {
+      "texto": "un",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "programa",
+      "inicio": 19.422,
+      "fin": 19.92
+    },
+    {
+      "texto": "se",
+      "inicio": 19.973,
+      "fin": 20.08
+    },
+    {
+      "texto": "llama…",
+      "inicio": 20.16,
+      "fin": 20.72
+    },
+    {
+      "texto": "A,",
+      "inicio": 21.08,
+      "fin": 21.52
+    },
+    {
+      "texto": "bug.",
+      "inicio": 21.72,
+      "fin": 22.4
+    },
+    {
+      "texto": "B,",
+      "inicio": 22.96,
+      "fin": 23.68
+    },
+    {
+      "texto": "byte.",
+      "inicio": 23.856,
+      "fin": 24.64
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 25.04,
+      "fin": 25.6
+    },
+    {
+      "texto": "la",
+      "inicio": 25.653,
+      "fin": 25.76
+    },
+    {
+      "texto": "A,",
+      "inicio": 26.0,
+      "fin": 26.4
+    },
+    {
+      "texto": "bug!",
+      "inicio": 26.6,
+      "fin": 27.28
+    },
+    {
+      "texto": "Como",
+      "inicio": 27.392,
+      "fin": 27.84
+    },
+    {
+      "texto": "la",
+      "inicio": 27.893,
+      "fin": 28.0
+    },
+    {
+      "texto": "polilla",
+      "inicio": 28.06,
+      "fin": 28.48
+    },
+    {
+      "texto": "de",
+      "inicio": 28.507,
+      "fin": 28.56
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.6,
+      "fin": 28.72
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 28.773,
+      "fin": 29.36
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 29.413,
+      "fin": 29.84
+    },
+    {
+      "texto": "y",
+      "inicio": 29.88,
+      "fin": 29.92
+    },
+    {
+      "texto": "siete.",
+      "inicio": 29.96,
+      "fin": 30.4
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 30.88,
+      "fin": 31.76
+    },
+    {
+      "texto": "tres.",
+      "inicio": 31.84,
+      "fin": 32.32
+    },
+    {
+      "texto": "¿Los",
+      "inicio": 32.76,
+      "fin": 33.28
+    },
+    {
+      "texto": "computadores",
+      "inicio": 33.349,
+      "fin": 34.16
+    },
+    {
+      "texto": "adivinan",
+      "inicio": 34.36,
+      "fin": 34.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "que",
+      "inicio": 35.16,
+      "fin": 35.28
+    },
+    {
+      "texto": "quieres?",
+      "inicio": 35.34,
+      "fin": 35.84
+    },
+    {
+      "texto": "¡No!",
+      "inicio": 36.84,
+      "fin": 37.84
+    },
+    {
+      "texto": "Hacen",
+      "inicio": 37.96,
+      "fin": 38.32
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 38.427,
+      "fin": 39.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.653,
+      "fin": 39.92
+    },
+    {
+      "texto": "que",
+      "inicio": 39.96,
+      "fin": 40.08
+    },
+    {
+      "texto": "les",
+      "inicio": 40.12,
+      "fin": 40.24
+    },
+    {
+      "texto": "dices.",
+      "inicio": 40.28,
+      "fin": 40.88
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 41.24,
+      "fin": 41.92
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 42.0,
+      "fin": 42.88
+    }
+  ]
+}

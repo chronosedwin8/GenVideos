@@ -1,0 +1,345 @@
+{
+  "num": "06",
+  "titulo": "Pregunta de Tempo",
+  "texto": "Una pregunta de Tempo para ti. ¿Cuánto es uno y tres cuartos más dos y dos cuartos? Pausa y piénsalo, y fíjate si hay que llevar. ¿Listo? Enteros: uno más dos, tres. Fracciones: tres cuartos más dos cuartos, cinco cuartos. Cinco cuartos se pasa de uno: es un entero y un cuarto. Llevamos uno a los enteros: cuatro y un cuarto. ¡Muy bien si te dio eso!",
+  "texto_tts": "Una pregunta de Tempo para ti. ¿Cuánto es uno y tres cuartos más dos y dos cuartos? Pausa y piénsalo, y fíjate si hay que llevar. ¿Listo? Enteros: uno más dos, tres. Fracciones: tres cuartos más dos cuartos, cinco cuartos. Cinco cuartos se pasa de uno: es un entero y un cuarto. Llevamos uno a los enteros: cuatro y un cuarto. ¡Muy bien si te dio eso!",
+  "modelo": "eleven_v3",
+  "duracion": 33.6,
+  "palabras": [
+    {
+      "texto": "Una",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 0.302,
+      "fin": 0.8
+    },
+    {
+      "texto": "de",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "Tempo",
+      "inicio": 1.053,
+      "fin": 1.52
+    },
+    {
+      "texto": "para",
+      "inicio": 1.584,
+      "fin": 1.84
+    },
+    {
+      "texto": "ti.",
+      "inicio": 1.947,
+      "fin": 2.24
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 2.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "es",
+      "inicio": 4.24,
+      "fin": 4.4
+    },
+    {
+      "texto": "uno",
+      "inicio": 4.5,
+      "fin": 4.8
+    },
+    {
+      "texto": "y",
+      "inicio": 4.84,
+      "fin": 4.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.944,
+      "fin": 5.2
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 5.28,
+      "fin": 5.92
+    },
+    {
+      "texto": "más",
+      "inicio": 6.02,
+      "fin": 6.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.42,
+      "fin": 6.72
+    },
+    {
+      "texto": "y",
+      "inicio": 6.88,
+      "fin": 7.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "cuartos?",
+      "inicio": 7.28,
+      "fin": 8.08
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 8.2,
+      "fin": 8.72
+    },
+    {
+      "texto": "y",
+      "inicio": 8.84,
+      "fin": 8.96
+    },
+    {
+      "texto": "piénsalo,",
+      "inicio": 9.04,
+      "fin": 9.76
+    },
+    {
+      "texto": "y",
+      "inicio": 9.8,
+      "fin": 9.84
+    },
+    {
+      "texto": "fíjate",
+      "inicio": 9.88,
+      "fin": 10.32
+    },
+    {
+      "texto": "si",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "hay",
+      "inicio": 10.44,
+      "fin": 10.56
+    },
+    {
+      "texto": "que",
+      "inicio": 10.6,
+      "fin": 10.72
+    },
+    {
+      "texto": "llevar.",
+      "inicio": 10.777,
+      "fin": 11.2
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 11.48,
+      "fin": 12.16
+    },
+    {
+      "texto": "Enteros:",
+      "inicio": 12.48,
+      "fin": 14.08
+    },
+    {
+      "texto": "uno",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "más",
+      "inicio": 14.3,
+      "fin": 14.48
+    },
+    {
+      "texto": "dos,",
+      "inicio": 14.58,
+      "fin": 15.36
+    },
+    {
+      "texto": "tres.",
+      "inicio": 15.44,
+      "fin": 15.92
+    },
+    {
+      "texto": "Fracciones:",
+      "inicio": 16.213,
+      "fin": 17.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.648,
+      "fin": 18.16
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 18.267,
+      "fin": 18.88
+    },
+    {
+      "texto": "más",
+      "inicio": 18.98,
+      "fin": 19.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.36,
+      "fin": 19.6
+    },
+    {
+      "texto": "cuartos,",
+      "inicio": 19.653,
+      "fin": 20.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.48,
+      "fin": 21.28
+    },
+    {
+      "texto": "cuartos.",
+      "inicio": 21.36,
+      "fin": 22.16
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 22.34,
+      "fin": 22.96
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 23.04,
+      "fin": 23.52
+    },
+    {
+      "texto": "se",
+      "inicio": 23.6,
+      "fin": 23.76
+    },
+    {
+      "texto": "pasa",
+      "inicio": 23.84,
+      "fin": 24.16
+    },
+    {
+      "texto": "de",
+      "inicio": 24.213,
+      "fin": 24.32
+    },
+    {
+      "texto": "uno:",
+      "inicio": 24.4,
+      "fin": 24.88
+    },
+    {
+      "texto": "es",
+      "inicio": 24.933,
+      "fin": 25.04
+    },
+    {
+      "texto": "un",
+      "inicio": 25.147,
+      "fin": 25.36
+    },
+    {
+      "texto": "entero",
+      "inicio": 25.44,
+      "fin": 26.0
+    },
+    {
+      "texto": "y",
+      "inicio": 26.12,
+      "fin": 26.24
+    },
+    {
+      "texto": "un",
+      "inicio": 26.293,
+      "fin": 26.4
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 26.453,
+      "fin": 27.04
+    },
+    {
+      "texto": "Llevamos",
+      "inicio": 27.48,
+      "fin": 28.32
+    },
+    {
+      "texto": "uno",
+      "inicio": 28.38,
+      "fin": 28.56
+    },
+    {
+      "texto": "a",
+      "inicio": 28.6,
+      "fin": 28.64
+    },
+    {
+      "texto": "los",
+      "inicio": 28.66,
+      "fin": 28.72
+    },
+    {
+      "texto": "enteros:",
+      "inicio": 28.8,
+      "fin": 29.84
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 29.909,
+      "fin": 30.32
+    },
+    {
+      "texto": "y",
+      "inicio": 30.52,
+      "fin": 30.72
+    },
+    {
+      "texto": "un",
+      "inicio": 30.773,
+      "fin": 30.88
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 30.96,
+      "fin": 31.6
+    },
+    {
+      "texto": "¡Muy",
+      "inicio": 31.84,
+      "fin": 32.32
+    },
+    {
+      "texto": "bien",
+      "inicio": 32.384,
+      "fin": 32.64
+    },
+    {
+      "texto": "si",
+      "inicio": 32.72,
+      "fin": 32.88
+    },
+    {
+      "texto": "te",
+      "inicio": 32.933,
+      "fin": 33.04
+    },
+    {
+      "texto": "dio",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "texto": "eso!",
+      "inicio": 33.28,
+      "fin": 33.6
+    }
+  ]
+}

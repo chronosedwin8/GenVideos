@@ -1,0 +1,350 @@
+{
+  "num": "05",
+  "titulo": "La regla de oro",
+  "texto": "Y aquí está la regla de oro. Para sumar fracciones homogéneas, sumas los numeradores y dejas el mismo denominador. Dos más tres es cinco. Y el denominador, ocho, se queda igual. Cinco octavos. ¿Por qué el denominador no se suma? Porque el denominador dice el tamaño de los pedazos. Y al juntar los pedazos, la pizza no se corta de nuevo. Los pedazos siguen siendo del mismo tamaño.",
+  "texto_tts": "Y aquí está la regla de oro. Para sumar fracciones homogéneas, sumas los numeradores y dejas el mismo denominador. Dos más tres es cinco. Y el denominador, ocho, se queda igual. Cinco octavos. ¿Por qué el denominador no se suma? Porque el denominador dice el tamaño de los pedazos. Y al juntar los pedazos, la pizza no se corta de nuevo. Los pedazos siguen siendo del mismo tamaño.",
+  "modelo": "eleven_v3",
+  "duracion": 29.04,
+  "palabras": [
+    {
+      "texto": "Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "aquí",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "está",
+      "inicio": 0.368,
+      "fin": 0.56
+    },
+    {
+      "texto": "la",
+      "inicio": 0.613,
+      "fin": 0.72
+    },
+    {
+      "texto": "regla",
+      "inicio": 0.78,
+      "fin": 1.04
+    },
+    {
+      "texto": "de",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "oro.",
+      "inicio": 1.2,
+      "fin": 1.52
+    },
+    {
+      "texto": "Para",
+      "inicio": 1.744,
+      "fin": 2.64
+    },
+    {
+      "texto": "sumar",
+      "inicio": 2.7,
+      "fin": 2.96
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 3.013,
+      "fin": 3.6
+    },
+    {
+      "texto": "homogéneas,",
+      "inicio": 3.66,
+      "fin": 4.96
+    },
+    {
+      "texto": "sumas",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "los",
+      "inicio": 5.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "numeradores",
+      "inicio": 5.573,
+      "fin": 6.24
+    },
+    {
+      "texto": "y",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "dejas",
+      "inicio": 6.533,
+      "fin": 6.88
+    },
+    {
+      "texto": "el",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "mismo",
+      "inicio": 7.013,
+      "fin": 7.28
+    },
+    {
+      "texto": "denominador.",
+      "inicio": 7.33,
+      "fin": 8.16
+    },
+    {
+      "texto": "Dos",
+      "inicio": 8.32,
+      "fin": 8.8
+    },
+    {
+      "texto": "más",
+      "inicio": 8.88,
+      "fin": 9.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 9.184,
+      "fin": 9.44
+    },
+    {
+      "texto": "es",
+      "inicio": 9.547,
+      "fin": 9.76
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 9.827,
+      "fin": 10.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "el",
+      "inicio": 10.507,
+      "fin": 10.56
+    },
+    {
+      "texto": "denominador,",
+      "inicio": 10.61,
+      "fin": 11.28
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 11.4,
+      "fin": 11.92
+    },
+    {
+      "texto": "se",
+      "inicio": 11.947,
+      "fin": 12.0
+    },
+    {
+      "texto": "queda",
+      "inicio": 12.04,
+      "fin": 12.24
+    },
+    {
+      "texto": "igual.",
+      "inicio": 12.307,
+      "fin": 12.88
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 13.04,
+      "fin": 13.68
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 13.74,
+      "fin": 14.48
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 14.92,
+      "fin": 15.44
+    },
+    {
+      "texto": "qué",
+      "inicio": 15.48,
+      "fin": 15.6
+    },
+    {
+      "texto": "el",
+      "inicio": 15.627,
+      "fin": 15.68
+    },
+    {
+      "texto": "denominador",
+      "inicio": 15.74,
+      "fin": 16.48
+    },
+    {
+      "texto": "no",
+      "inicio": 16.587,
+      "fin": 16.8
+    },
+    {
+      "texto": "se",
+      "inicio": 16.88,
+      "fin": 17.04
+    },
+    {
+      "texto": "suma?",
+      "inicio": 17.12,
+      "fin": 17.68
+    },
+    {
+      "texto": "Porque",
+      "inicio": 17.84,
+      "fin": 18.4
+    },
+    {
+      "texto": "el",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "denominador",
+      "inicio": 18.54,
+      "fin": 19.2
+    },
+    {
+      "texto": "dice",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "el",
+      "inicio": 19.707,
+      "fin": 19.92
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 20.0,
+      "fin": 20.48
+    },
+    {
+      "texto": "de",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "los",
+      "inicio": 20.6,
+      "fin": 20.72
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 20.8,
+      "fin": 21.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.92,
+      "fin": 22.16
+    },
+    {
+      "texto": "al",
+      "inicio": 22.213,
+      "fin": 22.32
+    },
+    {
+      "texto": "juntar",
+      "inicio": 22.36,
+      "fin": 22.72
+    },
+    {
+      "texto": "los",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "pedazos,",
+      "inicio": 22.96,
+      "fin": 23.76
+    },
+    {
+      "texto": "la",
+      "inicio": 23.787,
+      "fin": 23.84
+    },
+    {
+      "texto": "pizza",
+      "inicio": 23.907,
+      "fin": 24.24
+    },
+    {
+      "texto": "no",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "se",
+      "inicio": 24.4,
+      "fin": 24.56
+    },
+    {
+      "texto": "corta",
+      "inicio": 24.608,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 24.907,
+      "fin": 24.96
+    },
+    {
+      "texto": "nuevo.",
+      "inicio": 25.027,
+      "fin": 25.6
+    },
+    {
+      "texto": "Los",
+      "inicio": 25.72,
+      "fin": 26.08
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 26.14,
+      "fin": 26.8
+    },
+    {
+      "texto": "siguen",
+      "inicio": 26.86,
+      "fin": 27.2
+    },
+    {
+      "texto": "siendo",
+      "inicio": 27.28,
+      "fin": 27.76
+    },
+    {
+      "texto": "del",
+      "inicio": 27.86,
+      "fin": 28.16
+    },
+    {
+      "texto": "mismo",
+      "inicio": 28.213,
+      "fin": 28.48
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 28.549,
+      "fin": 29.04
+    }
+  ]
+}

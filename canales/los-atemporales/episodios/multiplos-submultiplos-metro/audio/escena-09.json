@@ -1,0 +1,450 @@
+{
+  "num": "09",
+  "titulo": "La tabla de posiciones",
+  "texto": "Otra herramienta muy útil: la tabla de posiciones. Haces siete columnas, una por cada unidad, en el orden de la escalera. Escribes el número con cada cifra en su columna, y la unidad de la coma en la columna que te dicen. Tres coma veinticinco metros: el tres va en los metros, el dos en los decímetros y el cinco en los centímetros. Si quieres pasarlo a centímetros, mueves la coma hasta la columna de los centímetros: trescientos veinticinco centímetros. Es la escalera, pero en forma de tabla.",
+  "texto_tts": "Otra herramienta muy útil: la tabla de posiciones. Haces siete columnas, una por cada unidad, en el orden de la escalera. Escribes el número con cada cifra en su columna, y la unidad de la coma en la columna que te dicen. Tres coma veinticinco metros: el tres va en los metros, el dos en los decímetros y el cinco en los centímetros. Si quieres pasarlo a centímetros, mueves la coma hasta la columna de los centímetros: trescientos veinticinco centímetros. Es la escalera, pero en forma de tabla.",
+  "modelo": "eleven_v3",
+  "duracion": 32.08,
+  "palabras": [
+    {
+      "texto": "Otra",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "herramienta",
+      "inicio": 0.196,
+      "fin": 0.68
+    },
+    {
+      "texto": "muy",
+      "inicio": 0.71,
+      "fin": 0.8
+    },
+    {
+      "texto": "útil:",
+      "inicio": 0.84,
+      "fin": 1.36
+    },
+    {
+      "texto": "la",
+      "inicio": 1.413,
+      "fin": 1.52
+    },
+    {
+      "texto": "tabla",
+      "inicio": 1.573,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "posiciones.",
+      "inicio": 1.98,
+      "fin": 2.88
+    },
+    {
+      "texto": "Haces",
+      "inicio": 3.48,
+      "fin": 4.24
+    },
+    {
+      "texto": "siete",
+      "inicio": 4.32,
+      "fin": 4.56
+    },
+    {
+      "texto": "columnas,",
+      "inicio": 4.629,
+      "fin": 5.28
+    },
+    {
+      "texto": "una",
+      "inicio": 5.4,
+      "fin": 5.76
+    },
+    {
+      "texto": "por",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.968,
+      "fin": 6.16
+    },
+    {
+      "texto": "unidad,",
+      "inicio": 6.217,
+      "fin": 6.72
+    },
+    {
+      "texto": "en",
+      "inicio": 6.747,
+      "fin": 6.8
+    },
+    {
+      "texto": "el",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "orden",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "de",
+      "inicio": 7.227,
+      "fin": 7.28
+    },
+    {
+      "texto": "la",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "escalera.",
+      "inicio": 7.413,
+      "fin": 8.0
+    },
+    {
+      "texto": "Escribes",
+      "inicio": 8.267,
+      "fin": 9.12
+    },
+    {
+      "texto": "el",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "número",
+      "inicio": 9.246,
+      "fin": 9.52
+    },
+    {
+      "texto": "con",
+      "inicio": 9.56,
+      "fin": 9.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 9.744,
+      "fin": 10.0
+    },
+    {
+      "texto": "cifra",
+      "inicio": 10.08,
+      "fin": 10.4
+    },
+    {
+      "texto": "en",
+      "inicio": 10.48,
+      "fin": 10.64
+    },
+    {
+      "texto": "su",
+      "inicio": 10.693,
+      "fin": 10.8
+    },
+    {
+      "texto": "columna,",
+      "inicio": 10.87,
+      "fin": 11.44
+    },
+    {
+      "texto": "y",
+      "inicio": 11.76,
+      "fin": 12.08
+    },
+    {
+      "texto": "la",
+      "inicio": 12.107,
+      "fin": 12.16
+    },
+    {
+      "texto": "unidad",
+      "inicio": 12.206,
+      "fin": 12.48
+    },
+    {
+      "texto": "de",
+      "inicio": 12.507,
+      "fin": 12.56
+    },
+    {
+      "texto": "la",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.72,
+      "fin": 13.04
+    },
+    {
+      "texto": "en",
+      "inicio": 13.12,
+      "fin": 13.28
+    },
+    {
+      "texto": "la",
+      "inicio": 13.307,
+      "fin": 13.36
+    },
+    {
+      "texto": "columna",
+      "inicio": 13.41,
+      "fin": 13.76
+    },
+    {
+      "texto": "que",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "te",
+      "inicio": 13.973,
+      "fin": 14.08
+    },
+    {
+      "texto": "dicen.",
+      "inicio": 14.14,
+      "fin": 14.48
+    },
+    {
+      "texto": "Tres",
+      "inicio": 14.76,
+      "fin": 15.12
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.184,
+      "fin": 15.44
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 15.493,
+      "fin": 16.08
+    },
+    {
+      "texto": "metros:",
+      "inicio": 16.16,
+      "fin": 17.28
+    },
+    {
+      "texto": "el",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.408,
+      "fin": 17.6
+    },
+    {
+      "texto": "va",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "en",
+      "inicio": 17.733,
+      "fin": 17.84
+    },
+    {
+      "texto": "los",
+      "inicio": 17.86,
+      "fin": 17.92
+    },
+    {
+      "texto": "metros,",
+      "inicio": 18.0,
+      "fin": 18.64
+    },
+    {
+      "texto": "el",
+      "inicio": 18.693,
+      "fin": 18.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 18.86,
+      "fin": 19.04
+    },
+    {
+      "texto": "en",
+      "inicio": 19.093,
+      "fin": 19.2
+    },
+    {
+      "texto": "los",
+      "inicio": 19.22,
+      "fin": 19.28
+    },
+    {
+      "texto": "decímetros",
+      "inicio": 19.34,
+      "fin": 20.0
+    },
+    {
+      "texto": "y",
+      "inicio": 20.08,
+      "fin": 20.16
+    },
+    {
+      "texto": "el",
+      "inicio": 20.213,
+      "fin": 20.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "en",
+      "inicio": 20.667,
+      "fin": 20.72
+    },
+    {
+      "texto": "los",
+      "inicio": 20.74,
+      "fin": 20.8
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 20.864,
+      "fin": 21.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 21.947,
+      "fin": 22.48
+    },
+    {
+      "texto": "quieres",
+      "inicio": 22.51,
+      "fin": 22.72
+    },
+    {
+      "texto": "pasarlo",
+      "inicio": 22.78,
+      "fin": 23.12
+    },
+    {
+      "texto": "a",
+      "inicio": 23.2,
+      "fin": 23.28
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 23.312,
+      "fin": 24.16
+    },
+    {
+      "texto": "mueves",
+      "inicio": 24.2,
+      "fin": 24.48
+    },
+    {
+      "texto": "la",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "coma",
+      "inicio": 24.72,
+      "fin": 25.04
+    },
+    {
+      "texto": "hasta",
+      "inicio": 25.107,
+      "fin": 25.44
+    },
+    {
+      "texto": "la",
+      "inicio": 25.467,
+      "fin": 25.52
+    },
+    {
+      "texto": "columna",
+      "inicio": 25.57,
+      "fin": 25.92
+    },
+    {
+      "texto": "de",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "los",
+      "inicio": 26.02,
+      "fin": 26.08
+    },
+    {
+      "texto": "centímetros:",
+      "inicio": 26.144,
+      "fin": 27.28
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 27.344,
+      "fin": 27.92
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 27.947,
+      "fin": 28.48
+    },
+    {
+      "texto": "centímetros.",
+      "inicio": 28.544,
+      "fin": 29.44
+    },
+    {
+      "texto": "Es",
+      "inicio": 29.653,
+      "fin": 30.08
+    },
+    {
+      "texto": "la",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "escalera,",
+      "inicio": 30.213,
+      "fin": 30.96
+    },
+    {
+      "texto": "pero",
+      "inicio": 30.992,
+      "fin": 31.12
+    },
+    {
+      "texto": "en",
+      "inicio": 31.147,
+      "fin": 31.2
+    },
+    {
+      "texto": "forma",
+      "inicio": 31.253,
+      "fin": 31.52
+    },
+    {
+      "texto": "de",
+      "inicio": 31.547,
+      "fin": 31.6
+    },
+    {
+      "texto": "tabla.",
+      "inicio": 31.667,
+      "fin": 32.08
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "En la fiesta, Sofi se comió dos pedazos de pizza y Mateo se comió tres. La pizza tenía ocho pedazos. Mateo hizo la cuenta y dijo: nos comimos cinco dieciseisavos. ¡Pero eso es menos pizza de la que había en la mesa! Algo salió mal. Hoy vas a aprender a sumar fracciones que tienen el mismo denominador, sin equivocarte nunca. Y al final te pongo un quiz.",
+  "texto_tts": "[laughs] En la fiesta, Sofi se comió dos pedazos de pizza y Mateo se comió tres. La pizza tenía ocho pedazos. Mateo hizo la cuenta y dijo: nos comimos cinco dieciseisavos. ¡Pero eso es menos pizza de la que había en la mesa! Algo salió mal. Hoy vas a aprender a sumar fracciones que tienen el mismo denominador, sin equivocarte nunca. Y al final te pongo un quiz.",
+  "modelo": "eleven_v3",
+  "duracion": 33.2,
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.067,
+      "fin": 0.08
+    },
+    {
+      "texto": "la",
+      "inicio": 0.16,
+      "fin": 0.32
+    },
+    {
+      "texto": "fiesta,",
+      "inicio": 0.373,
+      "fin": 1.2
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 1.28,
+      "fin": 1.6
+    },
+    {
+      "texto": "se",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "comió",
+      "inicio": 1.82,
+      "fin": 2.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.28,
+      "fin": 2.64
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 2.7,
+      "fin": 3.12
+    },
+    {
+      "texto": "de",
+      "inicio": 3.147,
+      "fin": 3.2
+    },
+    {
+      "texto": "pizza",
+      "inicio": 3.28,
+      "fin": 3.68
+    },
+    {
+      "texto": "y",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 4.416,
+      "fin": 4.96
+    },
+    {
+      "texto": "se",
+      "inicio": 5.093,
+      "fin": 5.36
+    },
+    {
+      "texto": "comió",
+      "inicio": 5.4,
+      "fin": 5.68
+    },
+    {
+      "texto": "tres.",
+      "inicio": 5.776,
+      "fin": 6.32
+    },
+    {
+      "texto": "La",
+      "inicio": 6.667,
+      "fin": 7.36
+    },
+    {
+      "texto": "pizza",
+      "inicio": 7.427,
+      "fin": 7.76
+    },
+    {
+      "texto": "tenía",
+      "inicio": 7.827,
+      "fin": 8.16
+    },
+    {
+      "texto": "ocho",
+      "inicio": 8.4,
+      "fin": 8.8
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 8.86,
+      "fin": 9.6
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 9.856,
+      "fin": 10.96
+    },
+    {
+      "texto": "hizo",
+      "inicio": 11.008,
+      "fin": 11.2
+    },
+    {
+      "texto": "la",
+      "inicio": 11.253,
+      "fin": 11.36
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 11.417,
+      "fin": 11.76
+    },
+    {
+      "texto": "y",
+      "inicio": 11.8,
+      "fin": 11.84
+    },
+    {
+      "texto": "dijo:",
+      "inicio": 11.92,
+      "fin": 12.32
+    },
+    {
+      "texto": "nos",
+      "inicio": 12.48,
+      "fin": 12.96
+    },
+    {
+      "texto": "comimos",
+      "inicio": 13.02,
+      "fin": 13.6
+    },
+    {
+      "texto": "cinco",
+      "inicio": 13.733,
+      "fin": 14.4
+    },
+    {
+      "texto": "dieciseisavos.",
+      "inicio": 14.48,
+      "fin": 15.76
+    },
+    {
+      "texto": "¡Pero",
+      "inicio": 16.2,
+      "fin": 16.72
+    },
+    {
+      "texto": "eso",
+      "inicio": 16.78,
+      "fin": 16.96
+    },
+    {
+      "texto": "es",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.093,
+      "fin": 17.36
+    },
+    {
+      "texto": "pizza",
+      "inicio": 17.427,
+      "fin": 17.76
+    },
+    {
+      "texto": "de",
+      "inicio": 17.787,
+      "fin": 17.84
+    },
+    {
+      "texto": "la",
+      "inicio": 17.893,
+      "fin": 18.0
+    },
+    {
+      "texto": "que",
+      "inicio": 18.02,
+      "fin": 18.08
+    },
+    {
+      "texto": "había",
+      "inicio": 18.12,
+      "fin": 18.32
+    },
+    {
+      "texto": "en",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "la",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "mesa!",
+      "inicio": 18.576,
+      "fin": 19.04
+    },
+    {
+      "texto": "Algo",
+      "inicio": 19.36,
+      "fin": 20.16
+    },
+    {
+      "texto": "salió",
+      "inicio": 20.22,
+      "fin": 20.48
+    },
+    {
+      "texto": "mal.",
+      "inicio": 20.58,
+      "fin": 21.04
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 21.38,
+      "fin": 22.4
+    },
+    {
+      "texto": "vas",
+      "inicio": 22.58,
+      "fin": 23.12
+    },
+    {
+      "texto": "a",
+      "inicio": 23.16,
+      "fin": 23.2
+    },
+    {
+      "texto": "aprender",
+      "inicio": 23.271,
+      "fin": 23.84
+    },
+    {
+      "texto": "a",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "sumar",
+      "inicio": 24.14,
+      "fin": 24.4
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 24.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "que",
+      "inicio": 25.66,
+      "fin": 25.84
+    },
+    {
+      "texto": "tienen",
+      "inicio": 25.897,
+      "fin": 26.24
+    },
+    {
+      "texto": "el",
+      "inicio": 26.347,
+      "fin": 26.56
+    },
+    {
+      "texto": "mismo",
+      "inicio": 26.627,
+      "fin": 26.96
+    },
+    {
+      "texto": "denominador,",
+      "inicio": 27.02,
+      "fin": 28.24
+    },
+    {
+      "texto": "sin",
+      "inicio": 28.36,
+      "fin": 28.72
+    },
+    {
+      "texto": "equivocarte",
+      "inicio": 28.8,
+      "fin": 29.76
+    },
+    {
+      "texto": "nunca.",
+      "inicio": 29.867,
+      "fin": 30.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.88,
+      "fin": 31.2
+    },
+    {
+      "texto": "al",
+      "inicio": 31.253,
+      "fin": 31.36
+    },
+    {
+      "texto": "final",
+      "inicio": 31.44,
+      "fin": 31.84
+    },
+    {
+      "texto": "te",
+      "inicio": 31.973,
+      "fin": 32.24
+    },
+    {
+      "texto": "pongo",
+      "inicio": 32.28,
+      "fin": 32.48
+    },
+    {
+      "texto": "un",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "quiz.",
+      "inicio": 32.736,
+      "fin": 33.2
+    }
+  ]
+}

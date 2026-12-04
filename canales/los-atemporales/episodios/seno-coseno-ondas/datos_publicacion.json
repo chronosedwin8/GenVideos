@@ -1,0 +1,83 @@
+{
+  "titulo": "Seno y coseno: ¿qué tienen en común el sonido, las olas y las matemáticas?",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "Súbete a una rueda de la fortuna y anota tu altura cada segundo. Si haces la gráfica, aparece una curva suave que sube, baja, y se repite. Ahora toca una nota en una flauta y mírala en un osciloscopio: aparece una curva muy parecida. Un péndulo, un resorte, la corriente de tu casa: todos dibujan la misma forma. Un video animado de ciencia para estudiantes de bachillerato (10.º a 11.º).",
+  "aprenderas": [
+    "Del triángulo al círculo",
+    "Desenrollar el círculo: nace la onda",
+    "Amplitud, frecuencia y período",
+    "El sonido como onda",
+    "Volumen y tono, y las olas «perfectas»",
+    "Mira tu voz en el celular"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "Del triángulo al círculo",
+    "04": "Desenrollar el círculo: nace la onda",
+    "05": "Amplitud, frecuencia y período",
+    "06": "El sonido como onda",
+    "07": "El error típico: volumen y tono, y las olas «perfectas»",
+    "08": "Experimento: mira tu voz en el celular",
+    "09": "Sumar senos: el timbre y las mareas",
+    "10": "Caso actual: la onda más clara del universo",
+    "11": "Curiosidad histórica: el bolsillo de Aryabhata y las ondas de Fourier",
+    "12": "Reto final",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Círculo unitario: sen θ = altura y cos θ = coordenada horizontal del punto que gira. Fuente: https://es.khanacademy.org/math/trigonometry/unit-circle-trig-func",
+    "Amplitud, frecuencia y período del sonido. Fuente: https://www.physicsclassroom.com/class/sound · https://www.britannica.com/science/sound-physics",
+    "Timbre y armónicos: un instrumento produce la frecuencia fundamental más sus múltiplos. Fuente: https://www.britannica.com/science/sound-physics/Timbre",
+    "Las olas reales no son senoidales (ondas de Stokes, crestas agudas). Fuente: https://www.britannica.com/science/ocean-wave · NOAA Ocean Service, https://oceanservice.noaa.gov/facts/wavesinocean.html",
+    "Las mareas se predicen como una suma de componentes senoidales («constituyentes armónicas»). Fuente: https://tidesandcurrents.noaa.gov/education.html",
+    "Fourier (1822, Théorie analytique de la chaleur): una señal periódica se puede escribir como una suma de senos y cosenos. Fuente: https://www.britannica.com/biography/Joseph-Baron-Fourier",
+    "Etimología de «seno»: el jya o jiva de Aryabhata (499 d. C.) pasó al árabe como jiba, se leyó jaib («bolsillo» o «pliegue») y se tradujo al latín como sinus (siglo XII). Fuente: https://mathshistory.st-andrews.ac.uk/HistTopics/Trigonometric_functions/",
+    "phyphox (app gratuita de la Universidad RWTH Aachen) tiene generador de tonos y osciloscopio de audio. Fuente: https://phyphox.org/",
+    "Caso actual — la señal GW250114 de ondas gravitacionales, detectada el 14 ene 2025 y anunciada el 10 sep 2025, es la más clara registrada. En su final («ringdown») se midieron oscilaciones amortiguadas que confirmaron el teorema del área de Hawking. Fuentes: https://www.aps.org/about/news/2025/09/clearest-signal-hawkings-area-theorem · https://ligo.org/detections/gw250114-10-years-of-gravitational-wave-astronomy/"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Trigonometría",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "función seno",
+    "función coseno",
+    "ondas senoidales",
+    "amplitud frecuencia período",
+    "círculo unitario",
+    "ondas de sonido",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Trigonometría en el mundo real",
+  "programar": "2027-05-12 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Volumen vs. tono: lo que cambia en la onda 🔊 #shorts",
+      "descripcion": "Un sonido puro se ve como una onda senoidal. Si subes el volumen, la onda crece en altura: eso es la amplitud. Si subes el tono, la onda se aprieta, porque vibra más veces por segundo: eso es la frecuencia. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "función seno",
+        "función coseno",
+        "ondas senoidales"
+      ],
+      "programar": "2027-05-13 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "¿De dónde viene la palabra «seno»? Un error de traducción #shorts",
+      "descripcion": "El astrónomo indio Aryabhata usaba una palabra para la media cuerda de un círculo. Los traductores árabes la escribieron sin vocales, y más tarde se leyó como otra palabra que significaba bolsillo o pliegue. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "función seno",
+        "función coseno",
+        "ondas senoidales"
+      ],
+      "programar": "2027-05-14 18:00"
+    }
+  ]
+}

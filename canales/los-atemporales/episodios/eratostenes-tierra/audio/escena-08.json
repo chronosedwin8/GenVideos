@@ -1,0 +1,580 @@
+{
+  "num": "08",
+  "titulo": "Experimento: mide la Tierra este equinoccio",
+  "texto": "Ahora te toca a ti. Este sábado veinte de marzo es el equinoccio. Ese día, al mediodía solar, el Sol está justo encima del ecuador. Clava un palo de un metro en un suelo plano, y revisa con una plomada que quede bien vertical. Cerca del mediodía, marca la punta de la sombra cada cinco minutos. La sombra más corta es la del mediodía solar. Mide su longitud. El ángulo de la sombra es el arco tangente de la sombra dividida entre la altura del palo. Y aquí viene lo bonito: en el equinoccio, ese ángulo es casi igual a la latitud de tu ciudad, es decir, a qué tan lejos estás del ecuador.",
+  "texto_tts": "Ahora te toca a ti. Este sábado veinte de marzo es el equinoccio. Ese día, al mediodía solar, el Sol está justo encima del ecuador. Clava un palo de un metro en un suelo plano, y revisa con una plomada que quede bien vertical. Cerca del mediodía, marca la punta de la sombra cada cinco minutos. La sombra más corta es la del mediodía solar. Mide su longitud. El ángulo de la sombra es el arco tangente de la sombra dividida entre la altura del palo. Y aquí viene lo bonito: en el equinoccio, ese ángulo es casi igual a la latitud de tu ciudad, es decir, a qué tan lejos estás del ecuador.",
+  "modelo": "eleven_v3",
+  "duracion": 50.4,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "te",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "toca",
+      "inicio": 0.453,
+      "fin": 0.64
+    },
+    {
+      "texto": "a",
+      "inicio": 0.68,
+      "fin": 0.72
+    },
+    {
+      "texto": "ti.",
+      "inicio": 0.8,
+      "fin": 1.04
+    },
+    {
+      "texto": "Este",
+      "inicio": 1.168,
+      "fin": 1.68
+    },
+    {
+      "texto": "sábado",
+      "inicio": 1.737,
+      "fin": 2.08
+    },
+    {
+      "texto": "veinte",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "de",
+      "inicio": 2.587,
+      "fin": 2.64
+    },
+    {
+      "texto": "marzo",
+      "inicio": 2.72,
+      "fin": 3.12
+    },
+    {
+      "texto": "es",
+      "inicio": 3.28,
+      "fin": 3.6
+    },
+    {
+      "texto": "el",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "equinoccio.",
+      "inicio": 3.74,
+      "fin": 4.48
+    },
+    {
+      "texto": "Ese",
+      "inicio": 4.96,
+      "fin": 5.6
+    },
+    {
+      "texto": "día,",
+      "inicio": 5.68,
+      "fin": 6.16
+    },
+    {
+      "texto": "al",
+      "inicio": 6.213,
+      "fin": 6.32
+    },
+    {
+      "texto": "mediodía",
+      "inicio": 6.38,
+      "fin": 6.88
+    },
+    {
+      "texto": "solar,",
+      "inicio": 6.96,
+      "fin": 8.0
+    },
+    {
+      "texto": "el",
+      "inicio": 8.053,
+      "fin": 8.16
+    },
+    {
+      "texto": "Sol",
+      "inicio": 8.22,
+      "fin": 8.4
+    },
+    {
+      "texto": "está",
+      "inicio": 8.464,
+      "fin": 8.72
+    },
+    {
+      "texto": "justo",
+      "inicio": 8.827,
+      "fin": 9.36
+    },
+    {
+      "texto": "encima",
+      "inicio": 9.42,
+      "fin": 9.76
+    },
+    {
+      "texto": "del",
+      "inicio": 9.8,
+      "fin": 9.92
+    },
+    {
+      "texto": "ecuador.",
+      "inicio": 9.973,
+      "fin": 10.48
+    },
+    {
+      "texto": "Clava",
+      "inicio": 10.96,
+      "fin": 12.08
+    },
+    {
+      "texto": "un",
+      "inicio": 12.107,
+      "fin": 12.16
+    },
+    {
+      "texto": "palo",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "texto": "de",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "un",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "metro",
+      "inicio": 12.8,
+      "fin": 13.2
+    },
+    {
+      "texto": "en",
+      "inicio": 13.36,
+      "fin": 13.68
+    },
+    {
+      "texto": "un",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "suelo",
+      "inicio": 13.813,
+      "fin": 14.08
+    },
+    {
+      "texto": "plano,",
+      "inicio": 14.147,
+      "fin": 15.0
+    },
+    {
+      "texto": "y",
+      "inicio": 15.26,
+      "fin": 15.52
+    },
+    {
+      "texto": "revisa",
+      "inicio": 15.587,
+      "fin": 16.0
+    },
+    {
+      "texto": "con",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "una",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "plomada",
+      "inicio": 16.373,
+      "fin": 16.8
+    },
+    {
+      "texto": "que",
+      "inicio": 16.84,
+      "fin": 16.96
+    },
+    {
+      "texto": "quede",
+      "inicio": 17.013,
+      "fin": 17.28
+    },
+    {
+      "texto": "bien",
+      "inicio": 17.376,
+      "fin": 17.76
+    },
+    {
+      "texto": "vertical.",
+      "inicio": 17.831,
+      "fin": 19.16
+    },
+    {
+      "texto": "Cerca",
+      "inicio": 19.35,
+      "fin": 20.0
+    },
+    {
+      "texto": "del",
+      "inicio": 20.04,
+      "fin": 20.16
+    },
+    {
+      "texto": "mediodía,",
+      "inicio": 20.2,
+      "fin": 21.28
+    },
+    {
+      "texto": "marca",
+      "inicio": 21.333,
+      "fin": 21.6
+    },
+    {
+      "texto": "la",
+      "inicio": 21.653,
+      "fin": 21.76
+    },
+    {
+      "texto": "punta",
+      "inicio": 21.82,
+      "fin": 22.16
+    },
+    {
+      "texto": "de",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "la",
+      "inicio": 22.267,
+      "fin": 22.32
+    },
+    {
+      "texto": "sombra",
+      "inicio": 22.4,
+      "fin": 22.8
+    },
+    {
+      "texto": "cada",
+      "inicio": 22.864,
+      "fin": 23.12
+    },
+    {
+      "texto": "cinco",
+      "inicio": 23.187,
+      "fin": 23.52
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 23.6,
+      "fin": 24.24
+    },
+    {
+      "texto": "La",
+      "inicio": 24.613,
+      "fin": 25.36
+    },
+    {
+      "texto": "sombra",
+      "inicio": 25.42,
+      "fin": 25.76
+    },
+    {
+      "texto": "más",
+      "inicio": 25.84,
+      "fin": 26.08
+    },
+    {
+      "texto": "corta",
+      "inicio": 26.16,
+      "fin": 26.56
+    },
+    {
+      "texto": "es",
+      "inicio": 26.667,
+      "fin": 26.88
+    },
+    {
+      "texto": "la",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "del",
+      "inicio": 27.06,
+      "fin": 27.12
+    },
+    {
+      "texto": "mediodía",
+      "inicio": 27.18,
+      "fin": 27.68
+    },
+    {
+      "texto": "solar.",
+      "inicio": 27.747,
+      "fin": 28.16
+    },
+    {
+      "texto": "Mide",
+      "inicio": 28.68,
+      "fin": 29.36
+    },
+    {
+      "texto": "su",
+      "inicio": 29.413,
+      "fin": 29.52
+    },
+    {
+      "texto": "longitud.",
+      "inicio": 29.6,
+      "fin": 30.241
+    },
+    {
+      "texto": "El",
+      "inicio": 30.64,
+      "fin": 31.44
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 31.48,
+      "fin": 31.84
+    },
+    {
+      "texto": "de",
+      "inicio": 31.867,
+      "fin": 31.92
+    },
+    {
+      "texto": "la",
+      "inicio": 31.947,
+      "fin": 32.0
+    },
+    {
+      "texto": "sombra",
+      "inicio": 32.08,
+      "fin": 32.64
+    },
+    {
+      "texto": "es",
+      "inicio": 32.853,
+      "fin": 33.28
+    },
+    {
+      "texto": "el",
+      "inicio": 33.307,
+      "fin": 33.36
+    },
+    {
+      "texto": "arco",
+      "inicio": 33.413,
+      "fin": 33.68
+    },
+    {
+      "texto": "tangente",
+      "inicio": 33.76,
+      "fin": 34.56
+    },
+    {
+      "texto": "de",
+      "inicio": 34.667,
+      "fin": 34.88
+    },
+    {
+      "texto": "la",
+      "inicio": 34.907,
+      "fin": 34.96
+    },
+    {
+      "texto": "sombra",
+      "inicio": 35.06,
+      "fin": 35.68
+    },
+    {
+      "texto": "dividida",
+      "inicio": 35.773,
+      "fin": 36.4
+    },
+    {
+      "texto": "entre",
+      "inicio": 36.44,
+      "fin": 36.64
+    },
+    {
+      "texto": "la",
+      "inicio": 36.667,
+      "fin": 36.72
+    },
+    {
+      "texto": "altura",
+      "inicio": 36.777,
+      "fin": 37.12
+    },
+    {
+      "texto": "del",
+      "inicio": 37.16,
+      "fin": 37.28
+    },
+    {
+      "texto": "palo.",
+      "inicio": 37.36,
+      "fin": 37.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.4,
+      "fin": 38.96
+    },
+    {
+      "texto": "aquí",
+      "inicio": 39.024,
+      "fin": 39.28
+    },
+    {
+      "texto": "viene",
+      "inicio": 39.32,
+      "fin": 39.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 39.573,
+      "fin": 39.68
+    },
+    {
+      "texto": "bonito:",
+      "inicio": 39.72,
+      "fin": 40.8
+    },
+    {
+      "texto": "en",
+      "inicio": 40.827,
+      "fin": 40.88
+    },
+    {
+      "texto": "el",
+      "inicio": 40.933,
+      "fin": 41.04
+    },
+    {
+      "texto": "equinoccio,",
+      "inicio": 41.08,
+      "fin": 42.32
+    },
+    {
+      "texto": "ese",
+      "inicio": 42.38,
+      "fin": 42.56
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 42.6,
+      "fin": 42.96
+    },
+    {
+      "texto": "es",
+      "inicio": 43.067,
+      "fin": 43.28
+    },
+    {
+      "texto": "casi",
+      "inicio": 43.36,
+      "fin": 43.68
+    },
+    {
+      "texto": "igual",
+      "inicio": 43.787,
+      "fin": 44.32
+    },
+    {
+      "texto": "a",
+      "inicio": 44.44,
+      "fin": 44.56
+    },
+    {
+      "texto": "la",
+      "inicio": 44.613,
+      "fin": 44.72
+    },
+    {
+      "texto": "latitud",
+      "inicio": 44.78,
+      "fin": 45.2
+    },
+    {
+      "texto": "de",
+      "inicio": 45.227,
+      "fin": 45.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 45.333,
+      "fin": 45.44
+    },
+    {
+      "texto": "ciudad,",
+      "inicio": 45.497,
+      "fin": 46.56
+    },
+    {
+      "texto": "es",
+      "inicio": 46.613,
+      "fin": 46.72
+    },
+    {
+      "texto": "decir,",
+      "inicio": 46.787,
+      "fin": 47.76
+    },
+    {
+      "texto": "a",
+      "inicio": 47.8,
+      "fin": 47.84
+    },
+    {
+      "texto": "qué",
+      "inicio": 47.92,
+      "fin": 48.16
+    },
+    {
+      "texto": "tan",
+      "inicio": 48.2,
+      "fin": 48.32
+    },
+    {
+      "texto": "lejos",
+      "inicio": 48.4,
+      "fin": 48.88
+    },
+    {
+      "texto": "estás",
+      "inicio": 49.0,
+      "fin": 49.52
+    },
+    {
+      "texto": "del",
+      "inicio": 49.6,
+      "fin": 49.84
+    },
+    {
+      "texto": "ecuador.",
+      "inicio": 49.893,
+      "fin": 50.4
+    }
+  ]
+}

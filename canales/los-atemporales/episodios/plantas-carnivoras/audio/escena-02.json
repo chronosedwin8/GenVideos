@@ -1,0 +1,463 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Mateo está un poco asustado: ¿y si la planta lo come a él? Tranquilo, Mateo, ya verás que no. Hoy vamos a conocer cuatro tipos de trampas y por qué estas plantas necesitan comer insectos. Y al final, un reto para contar como una planta. Análisis completo: la planta mide menos que mi antena. Riesgo para Mateo: cero.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Mateo está un poco asustado: ¿y si la planta lo come a él? Tranquilo, Mateo, ya verás que no. Hoy vamos a conocer cuatro tipos de trampas y por qué estas plantas necesitan comer insectos. Y al final, un reto para contar como una planta. {tempo}Análisis completo: la planta mide menos que mi antena. Riesgo para Mateo: cero.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 39.45,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.189,
+      "fin": 0.28
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.293,
+      "fin": 1.28
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.328,
+      "fin": 1.92
+    },
+    {
+      "texto": "al",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.067,
+      "fin": 2.4
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.453,
+      "fin": 2.72
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "que",
+      "inicio": 2.9,
+      "fin": 2.96
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 3.017,
+      "fin": 3.6
+    },
+    {
+      "texto": "no",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "texto": "pasa",
+      "inicio": 3.92,
+      "fin": 4.24
+    },
+    {
+      "texto": "de",
+      "inicio": 4.267,
+      "fin": 4.32
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.4,
+      "fin": 5.2
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.24,
+      "fin": 5.36
+    },
+    {
+      "texto": "el",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.5,
+      "fin": 5.84
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 5.907,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.52,
+      "fin": 6.56
+    },
+    {
+      "texto": "este",
+      "inicio": 6.624,
+      "fin": 6.88
+    },
+    {
+      "texto": "video",
+      "inicio": 6.947,
+      "fin": 7.28
+    },
+    {
+      "texto": "es",
+      "inicio": 7.387,
+      "fin": 7.6
+    },
+    {
+      "texto": "para",
+      "inicio": 7.648,
+      "fin": 7.84
+    },
+    {
+      "texto": "niños",
+      "inicio": 7.92,
+      "fin": 8.32
+    },
+    {
+      "texto": "y",
+      "inicio": 8.4,
+      "fin": 8.48
+    },
+    {
+      "texto": "niñas",
+      "inicio": 8.56,
+      "fin": 8.96
+    },
+    {
+      "texto": "de",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 9.227,
+      "fin": 9.76
+    },
+    {
+      "texto": "a",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "sexto",
+      "inicio": 10.064,
+      "fin": 10.4
+    },
+    {
+      "texto": "grado.",
+      "inicio": 10.467,
+      "fin": 10.88
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 11.168,
+      "fin": 12.4
+    },
+    {
+      "texto": "está",
+      "inicio": 12.448,
+      "fin": 12.64
+    },
+    {
+      "texto": "un",
+      "inicio": 12.693,
+      "fin": 12.8
+    },
+    {
+      "texto": "poco",
+      "inicio": 12.848,
+      "fin": 13.04
+    },
+    {
+      "texto": "asustado:",
+      "inicio": 13.093,
+      "fin": 14.12
+    },
+    {
+      "texto": "¿y",
+      "inicio": 14.3,
+      "fin": 14.56
+    },
+    {
+      "texto": "si",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "la",
+      "inicio": 14.773,
+      "fin": 14.88
+    },
+    {
+      "texto": "planta",
+      "inicio": 14.949,
+      "fin": 15.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "come",
+      "inicio": 15.584,
+      "fin": 15.84
+    },
+    {
+      "texto": "a",
+      "inicio": 15.88,
+      "fin": 15.92
+    },
+    {
+      "texto": "él?",
+      "inicio": 16.027,
+      "fin": 16.4
+    },
+    {
+      "texto": "Tranquilo,",
+      "inicio": 16.688,
+      "fin": 18.44
+    },
+    {
+      "texto": "Mateo,",
+      "inicio": 18.48,
+      "fin": 19.04
+    },
+    {
+      "texto": "ya",
+      "inicio": 19.093,
+      "fin": 19.2
+    },
+    {
+      "texto": "verás",
+      "inicio": 19.26,
+      "fin": 19.52
+    },
+    {
+      "texto": "que",
+      "inicio": 19.56,
+      "fin": 19.68
+    },
+    {
+      "texto": "no.",
+      "inicio": 19.76,
+      "fin": 20.36
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 20.47,
+      "fin": 20.8
+    },
+    {
+      "texto": "vamos",
+      "inicio": 20.853,
+      "fin": 21.12
+    },
+    {
+      "texto": "a",
+      "inicio": 21.16,
+      "fin": 21.2
+    },
+    {
+      "texto": "conocer",
+      "inicio": 21.27,
+      "fin": 21.76
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 21.863,
+      "fin": 22.48
+    },
+    {
+      "texto": "tipos",
+      "inicio": 22.547,
+      "fin": 22.88
+    },
+    {
+      "texto": "de",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "trampas",
+      "inicio": 23.013,
+      "fin": 23.68
+    },
+    {
+      "texto": "y",
+      "inicio": 23.8,
+      "fin": 23.92
+    },
+    {
+      "texto": "por",
+      "inicio": 24.0,
+      "fin": 24.24
+    },
+    {
+      "texto": "qué",
+      "inicio": 24.3,
+      "fin": 24.48
+    },
+    {
+      "texto": "estas",
+      "inicio": 24.533,
+      "fin": 24.8
+    },
+    {
+      "texto": "plantas",
+      "inicio": 24.867,
+      "fin": 25.36
+    },
+    {
+      "texto": "necesitan",
+      "inicio": 25.453,
+      "fin": 26.16
+    },
+    {
+      "texto": "comer",
+      "inicio": 26.213,
+      "fin": 26.48
+    },
+    {
+      "texto": "insectos.",
+      "inicio": 26.549,
+      "fin": 27.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.52,
+      "fin": 27.76
+    },
+    {
+      "texto": "al",
+      "inicio": 27.813,
+      "fin": 27.92
+    },
+    {
+      "texto": "final,",
+      "inicio": 27.987,
+      "fin": 28.48
+    },
+    {
+      "texto": "un",
+      "inicio": 28.667,
+      "fin": 29.04
+    },
+    {
+      "texto": "reto",
+      "inicio": 29.147,
+      "fin": 29.52
+    },
+    {
+      "texto": "para",
+      "inicio": 29.584,
+      "fin": 29.84
+    },
+    {
+      "texto": "contar",
+      "inicio": 29.92,
+      "fin": 30.4
+    },
+    {
+      "texto": "como",
+      "inicio": 30.48,
+      "fin": 30.8
+    },
+    {
+      "texto": "una",
+      "inicio": 30.86,
+      "fin": 31.04
+    },
+    {
+      "texto": "planta.",
+      "inicio": 31.12,
+      "fin": 31.68
+    },
+    {
+      "texto": "Análisis",
+      "inicio": 31.93,
+      "fin": 32.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "completo:",
+      "inicio": 32.552,
+      "fin": 33.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "la",
+      "inicio": 33.503,
+      "fin": 33.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "planta",
+      "inicio": 33.713,
+      "fin": 34.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mide",
+      "inicio": 34.41,
+      "fin": 34.73,
+      "voz": "tempo"
+    },
+    {
+      "texto": "menos",
+      "inicio": 34.81,
+      "fin": 35.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "que",
+      "inicio": 35.25,
+      "fin": 35.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mi",
+      "inicio": 35.423,
+      "fin": 35.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "antena.",
+      "inicio": 35.57,
+      "fin": 36.01,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Riesgo",
+      "inicio": 36.61,
+      "fin": 37.53,
+      "voz": "tempo"
+    },
+    {
+      "texto": "para",
+      "inicio": 37.594,
+      "fin": 37.85,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Mateo:",
+      "inicio": 37.914,
+      "fin": 38.33,
+      "voz": "tempo"
+    },
+    {
+      "texto": "cero.",
+      "inicio": 38.73,
+      "fin": 39.45,
+      "voz": "tempo"
+    }
+  ]
+}

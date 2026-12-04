@@ -1,0 +1,425 @@
+{
+  "num": "04",
+  "titulo": "Misión 1: pedazos del mismo tamaño",
+  "texto": "¡Tempo, activa la máquina del tiempo! Misión número uno: lograr pedazos del mismo tamaño. Tomamos el círculo del medio y cortamos cada mitad en tres pedazos. Ahora el círculo tiene seis pedazos, y la mitad son tres de ellos. Un medio es igual a tres sextos. Después tomamos el círculo del tercio y cortamos cada tercio en dos. Ahora también tiene seis pedazos, y un tercio son dos de ellos. Un tercio es igual a dos sextos. ¡Ahora los dos están en sextos!",
+  "texto_tts": "[excited] ¡Tempo, activa la máquina del tiempo! Misión número uno: lograr pedazos del mismo tamaño. Tomamos el círculo del medio y cortamos cada mitad en tres pedazos. Ahora el círculo tiene seis pedazos, y la mitad son tres de ellos. Un medio es igual a tres sextos. Después tomamos el círculo del tercio y cortamos cada tercio en dos. Ahora también tiene seis pedazos, y un tercio son dos de ellos. Un tercio es igual a dos sextos. ¡Ahora los dos están en sextos!",
+  "modelo": "eleven_v3",
+  "duracion": 37.04,
+  "palabras": [
+    {
+      "texto": "¡Tempo,",
+      "inicio": 0.24,
+      "fin": 0.48
+    },
+    {
+      "texto": "activa",
+      "inicio": 0.56,
+      "fin": 1.04
+    },
+    {
+      "texto": "la",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "máquina",
+      "inicio": 1.173,
+      "fin": 1.52
+    },
+    {
+      "texto": "del",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "tiempo!",
+      "inicio": 1.76,
+      "fin": 2.32
+    },
+    {
+      "texto": "Misión",
+      "inicio": 2.46,
+      "fin": 3.04
+    },
+    {
+      "texto": "número",
+      "inicio": 3.097,
+      "fin": 3.44
+    },
+    {
+      "texto": "uno:",
+      "inicio": 3.52,
+      "fin": 3.84
+    },
+    {
+      "texto": "lograr",
+      "inicio": 4.02,
+      "fin": 4.8
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 4.86,
+      "fin": 5.44
+    },
+    {
+      "texto": "del",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "mismo",
+      "inicio": 5.68,
+      "fin": 6.08
+    },
+    {
+      "texto": "tamaño.",
+      "inicio": 6.16,
+      "fin": 6.88
+    },
+    {
+      "texto": "Tomamos",
+      "inicio": 7.06,
+      "fin": 7.84
+    },
+    {
+      "texto": "el",
+      "inicio": 7.893,
+      "fin": 8.0
+    },
+    {
+      "texto": "círculo",
+      "inicio": 8.053,
+      "fin": 8.4
+    },
+    {
+      "texto": "del",
+      "inicio": 8.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "medio",
+      "inicio": 8.627,
+      "fin": 8.96
+    },
+    {
+      "texto": "y",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "cortamos",
+      "inicio": 9.264,
+      "fin": 9.84
+    },
+    {
+      "texto": "cada",
+      "inicio": 9.888,
+      "fin": 10.08
+    },
+    {
+      "texto": "mitad",
+      "inicio": 10.14,
+      "fin": 10.56
+    },
+    {
+      "texto": "en",
+      "inicio": 10.667,
+      "fin": 10.88
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.944,
+      "fin": 11.2
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 11.26,
+      "fin": 12.16
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 12.293,
+      "fin": 12.72
+    },
+    {
+      "texto": "el",
+      "inicio": 12.747,
+      "fin": 12.8
+    },
+    {
+      "texto": "círculo",
+      "inicio": 12.853,
+      "fin": 13.28
+    },
+    {
+      "texto": "tiene",
+      "inicio": 13.333,
+      "fin": 13.6
+    },
+    {
+      "texto": "seis",
+      "inicio": 13.696,
+      "fin": 14.08
+    },
+    {
+      "texto": "pedazos,",
+      "inicio": 14.16,
+      "fin": 15.12
+    },
+    {
+      "texto": "y",
+      "inicio": 15.2,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "mitad",
+      "inicio": 15.42,
+      "fin": 15.84
+    },
+    {
+      "texto": "son",
+      "inicio": 15.96,
+      "fin": 16.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 16.384,
+      "fin": 16.64
+    },
+    {
+      "texto": "de",
+      "inicio": 16.693,
+      "fin": 16.8
+    },
+    {
+      "texto": "ellos.",
+      "inicio": 16.867,
+      "fin": 17.44
+    },
+    {
+      "texto": "Un",
+      "inicio": 17.6,
+      "fin": 17.92
+    },
+    {
+      "texto": "medio",
+      "inicio": 17.987,
+      "fin": 18.32
+    },
+    {
+      "texto": "es",
+      "inicio": 18.427,
+      "fin": 18.64
+    },
+    {
+      "texto": "igual",
+      "inicio": 18.693,
+      "fin": 18.96
+    },
+    {
+      "texto": "a",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.28,
+      "fin": 19.6
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 19.712,
+      "fin": 20.56
+    },
+    {
+      "texto": "Después",
+      "inicio": 20.8,
+      "fin": 21.68
+    },
+    {
+      "texto": "tomamos",
+      "inicio": 21.72,
+      "fin": 22.08
+    },
+    {
+      "texto": "el",
+      "inicio": 22.133,
+      "fin": 22.24
+    },
+    {
+      "texto": "círculo",
+      "inicio": 22.293,
+      "fin": 22.64
+    },
+    {
+      "texto": "del",
+      "inicio": 22.68,
+      "fin": 22.8
+    },
+    {
+      "texto": "tercio",
+      "inicio": 22.9,
+      "fin": 23.44
+    },
+    {
+      "texto": "y",
+      "inicio": 23.56,
+      "fin": 23.68
+    },
+    {
+      "texto": "cortamos",
+      "inicio": 23.744,
+      "fin": 24.24
+    },
+    {
+      "texto": "cada",
+      "inicio": 24.32,
+      "fin": 24.64
+    },
+    {
+      "texto": "tercio",
+      "inicio": 24.7,
+      "fin": 25.12
+    },
+    {
+      "texto": "en",
+      "inicio": 25.2,
+      "fin": 25.36
+    },
+    {
+      "texto": "dos.",
+      "inicio": 25.48,
+      "fin": 26.08
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 26.24,
+      "fin": 26.72
+    },
+    {
+      "texto": "también",
+      "inicio": 26.76,
+      "fin": 27.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 27.107,
+      "fin": 27.44
+    },
+    {
+      "texto": "seis",
+      "inicio": 27.536,
+      "fin": 27.92
+    },
+    {
+      "texto": "pedazos,",
+      "inicio": 27.98,
+      "fin": 28.72
+    },
+    {
+      "texto": "y",
+      "inicio": 28.76,
+      "fin": 28.8
+    },
+    {
+      "texto": "un",
+      "inicio": 28.853,
+      "fin": 28.96
+    },
+    {
+      "texto": "tercio",
+      "inicio": 29.06,
+      "fin": 29.6
+    },
+    {
+      "texto": "son",
+      "inicio": 29.7,
+      "fin": 30.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.06,
+      "fin": 30.24
+    },
+    {
+      "texto": "de",
+      "inicio": 30.293,
+      "fin": 30.4
+    },
+    {
+      "texto": "ellos.",
+      "inicio": 30.467,
+      "fin": 31.04
+    },
+    {
+      "texto": "Un",
+      "inicio": 31.2,
+      "fin": 31.52
+    },
+    {
+      "texto": "tercio",
+      "inicio": 31.6,
+      "fin": 32.08
+    },
+    {
+      "texto": "es",
+      "inicio": 32.16,
+      "fin": 32.32
+    },
+    {
+      "texto": "igual",
+      "inicio": 32.387,
+      "fin": 32.72
+    },
+    {
+      "texto": "a",
+      "inicio": 32.84,
+      "fin": 32.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.04,
+      "fin": 33.28
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 33.376,
+      "fin": 34.16
+    },
+    {
+      "texto": "¡Ahora",
+      "inicio": 34.36,
+      "fin": 34.8
+    },
+    {
+      "texto": "los",
+      "inicio": 34.86,
+      "fin": 35.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.14,
+      "fin": 35.44
+    },
+    {
+      "texto": "están",
+      "inicio": 35.507,
+      "fin": 35.84
+    },
+    {
+      "texto": "en",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "sextos!",
+      "inicio": 36.096,
+      "fin": 37.04
+    }
+  ]
+}

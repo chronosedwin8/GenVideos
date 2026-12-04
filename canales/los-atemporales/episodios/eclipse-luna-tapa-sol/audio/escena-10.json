@@ -1,0 +1,679 @@
+{
+  "num": "10",
+  "titulo": "Caso actual: el eclipse del siglo",
+  "texto": "Archivo de agosto de dos mil veintiséis, y una alerta para dos mil veintisiete. ¡Así es! El doce de agosto de dos mil veintiséis, millones de personas en España, Islandia y Groenlandia vieron un eclipse total. En España, el Sol quedó tapado casi dos minutos. ¡Era la primera vez en más de cien años que se veía uno total allá! Y viene uno todavía más especial: el dos de agosto de dos mil veintisiete, dentro de tres meses. Se verá en el sur de España, en el norte de África y en Egipto, y en algunos lugares la oscuridad durará más de seis minutos. Será el eclipse total más largo visible desde tierra hasta el año dos mil ciento catorce. Desde Colombia no se verá, pero se podrá seguir por internet.",
+  "texto_tts": "{tempo}Archivo de agosto de dos mil veintiséis, y una alerta para dos mil veintisiete.{/tempo} ¡Así es! El doce de agosto de dos mil veintiséis, millones de personas en España, Islandia y Groenlandia vieron un eclipse total. En España, el Sol quedó tapado casi dos minutos. ¡Era la primera vez en más de cien años que se veía uno total allá! Y viene uno todavía más especial: el dos de agosto de dos mil veintisiete, dentro de tres meses. Se verá en el sur de España, en el norte de África y en Egipto, y en algunos lugares la oscuridad durará más de seis minutos. Será el eclipse total más largo visible desde tierra hasta el año dos mil ciento catorce. Desde Colombia no se verá, pero se podrá seguir por internet.",
+  "modelo": "eleven_v3",
+  "duracion": 53.627,
+  "palabras": [
+    {
+      "texto": "Archivo",
+      "inicio": 0.0,
+      "fin": 0.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.373,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "agosto",
+      "inicio": 0.537,
+      "fin": 0.88,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 0.933,
+      "fin": 1.04,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 1.08,
+      "fin": 1.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 1.24,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 1.413,
+      "fin": 2.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "y",
+      "inicio": 2.44,
+      "fin": 2.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 2.54,
+      "fin": 2.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "alerta",
+      "inicio": 2.787,
+      "fin": 3.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "para",
+      "inicio": 3.248,
+      "fin": 3.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.5,
+      "fin": 3.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 3.74,
+      "fin": 3.92,
+      "voz": "tempo"
+    },
+    {
+      "texto": "veintisiete.",
+      "inicio": 3.973,
+      "fin": 4.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 4.987,
+      "fin": 5.467
+    },
+    {
+      "texto": "es!",
+      "inicio": 5.574,
+      "fin": 5.867
+    },
+    {
+      "texto": "El",
+      "inicio": 5.974,
+      "fin": 6.187
+    },
+    {
+      "texto": "doce",
+      "inicio": 6.294,
+      "fin": 6.587
+    },
+    {
+      "texto": "de",
+      "inicio": 6.614,
+      "fin": 6.667
+    },
+    {
+      "texto": "agosto",
+      "inicio": 6.747,
+      "fin": 7.227
+    },
+    {
+      "texto": "de",
+      "inicio": 7.28,
+      "fin": 7.387
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.427,
+      "fin": 7.547
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.587,
+      "fin": 7.707
+    },
+    {
+      "texto": "veintiséis,",
+      "inicio": 7.787,
+      "fin": 8.827
+    },
+    {
+      "texto": "millones",
+      "inicio": 8.889,
+      "fin": 9.387
+    },
+    {
+      "texto": "de",
+      "inicio": 9.414,
+      "fin": 9.467
+    },
+    {
+      "texto": "personas",
+      "inicio": 9.529,
+      "fin": 10.027
+    },
+    {
+      "texto": "en",
+      "inicio": 10.08,
+      "fin": 10.187
+    },
+    {
+      "texto": "España,",
+      "inicio": 10.256,
+      "fin": 10.907
+    },
+    {
+      "texto": "Islandia",
+      "inicio": 10.987,
+      "fin": 11.627
+    },
+    {
+      "texto": "y",
+      "inicio": 11.747,
+      "fin": 11.867
+    },
+    {
+      "texto": "Groenlandia",
+      "inicio": 11.927,
+      "fin": 13.067
+    },
+    {
+      "texto": "vieron",
+      "inicio": 13.227,
+      "fin": 13.707
+    },
+    {
+      "texto": "un",
+      "inicio": 13.76,
+      "fin": 13.867
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 13.927,
+      "fin": 14.347
+    },
+    {
+      "texto": "total.",
+      "inicio": 14.414,
+      "fin": 14.827
+    },
+    {
+      "texto": "En",
+      "inicio": 15.067,
+      "fin": 15.547
+    },
+    {
+      "texto": "España,",
+      "inicio": 15.616,
+      "fin": 16.187
+    },
+    {
+      "texto": "el",
+      "inicio": 16.24,
+      "fin": 16.347
+    },
+    {
+      "texto": "Sol",
+      "inicio": 16.407,
+      "fin": 16.587
+    },
+    {
+      "texto": "quedó",
+      "inicio": 16.651,
+      "fin": 16.907
+    },
+    {
+      "texto": "tapado",
+      "inicio": 16.967,
+      "fin": 17.307
+    },
+    {
+      "texto": "casi",
+      "inicio": 17.387,
+      "fin": 17.707
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.807,
+      "fin": 18.107
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 18.207,
+      "fin": 19.227
+    },
+    {
+      "texto": "¡Era",
+      "inicio": 19.347,
+      "fin": 19.547
+    },
+    {
+      "texto": "la",
+      "inicio": 19.6,
+      "fin": 19.707
+    },
+    {
+      "texto": "primera",
+      "inicio": 19.767,
+      "fin": 20.187
+    },
+    {
+      "texto": "vez",
+      "inicio": 20.247,
+      "fin": 20.427
+    },
+    {
+      "texto": "en",
+      "inicio": 20.48,
+      "fin": 20.587
+    },
+    {
+      "texto": "más",
+      "inicio": 20.627,
+      "fin": 20.747
+    },
+    {
+      "texto": "de",
+      "inicio": 20.8,
+      "fin": 20.907
+    },
+    {
+      "texto": "cien",
+      "inicio": 21.067,
+      "fin": 21.387
+    },
+    {
+      "texto": "años",
+      "inicio": 21.451,
+      "fin": 21.707
+    },
+    {
+      "texto": "que",
+      "inicio": 21.747,
+      "fin": 21.867
+    },
+    {
+      "texto": "se",
+      "inicio": 21.92,
+      "fin": 22.027
+    },
+    {
+      "texto": "veía",
+      "inicio": 22.08,
+      "fin": 22.427
+    },
+    {
+      "texto": "uno",
+      "inicio": 22.507,
+      "fin": 22.747
+    },
+    {
+      "texto": "total",
+      "inicio": 22.814,
+      "fin": 23.147
+    },
+    {
+      "texto": "allá!",
+      "inicio": 23.187,
+      "fin": 23.787
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.147,
+      "fin": 24.507
+    },
+    {
+      "texto": "viene",
+      "inicio": 24.56,
+      "fin": 24.827
+    },
+    {
+      "texto": "uno",
+      "inicio": 24.887,
+      "fin": 25.067
+    },
+    {
+      "texto": "todavía",
+      "inicio": 25.127,
+      "fin": 25.627
+    },
+    {
+      "texto": "más",
+      "inicio": 25.747,
+      "fin": 26.107
+    },
+    {
+      "texto": "especial:",
+      "inicio": 26.178,
+      "fin": 27.387
+    },
+    {
+      "texto": "el",
+      "inicio": 27.44,
+      "fin": 27.547
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.607,
+      "fin": 27.787
+    },
+    {
+      "texto": "de",
+      "inicio": 27.84,
+      "fin": 27.947
+    },
+    {
+      "texto": "agosto",
+      "inicio": 28.016,
+      "fin": 28.427
+    },
+    {
+      "texto": "de",
+      "inicio": 28.454,
+      "fin": 28.507
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.547,
+      "fin": 28.667
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.707,
+      "fin": 28.827
+    },
+    {
+      "texto": "veintisiete,",
+      "inicio": 28.907,
+      "fin": 29.947
+    },
+    {
+      "texto": "dentro",
+      "inicio": 30.004,
+      "fin": 30.347
+    },
+    {
+      "texto": "de",
+      "inicio": 30.4,
+      "fin": 30.507
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.587,
+      "fin": 30.907
+    },
+    {
+      "texto": "meses.",
+      "inicio": 31.0,
+      "fin": 31.787
+    },
+    {
+      "texto": "Se",
+      "inicio": 31.92,
+      "fin": 32.187
+    },
+    {
+      "texto": "verá",
+      "inicio": 32.227,
+      "fin": 32.507
+    },
+    {
+      "texto": "en",
+      "inicio": 32.587,
+      "fin": 32.747
+    },
+    {
+      "texto": "el",
+      "inicio": 32.8,
+      "fin": 32.907
+    },
+    {
+      "texto": "sur",
+      "inicio": 32.967,
+      "fin": 33.147
+    },
+    {
+      "texto": "de",
+      "inicio": 33.174,
+      "fin": 33.227
+    },
+    {
+      "texto": "España,",
+      "inicio": 33.296,
+      "fin": 34.107
+    },
+    {
+      "texto": "en",
+      "inicio": 34.16,
+      "fin": 34.267
+    },
+    {
+      "texto": "el",
+      "inicio": 34.32,
+      "fin": 34.427
+    },
+    {
+      "texto": "norte",
+      "inicio": 34.507,
+      "fin": 34.907
+    },
+    {
+      "texto": "de",
+      "inicio": 34.934,
+      "fin": 34.987
+    },
+    {
+      "texto": "África",
+      "inicio": 35.107,
+      "fin": 35.547
+    },
+    {
+      "texto": "y",
+      "inicio": 35.707,
+      "fin": 35.867
+    },
+    {
+      "texto": "en",
+      "inicio": 35.894,
+      "fin": 35.947
+    },
+    {
+      "texto": "Egipto,",
+      "inicio": 36.027,
+      "fin": 36.987
+    },
+    {
+      "texto": "y",
+      "inicio": 37.027,
+      "fin": 37.067
+    },
+    {
+      "texto": "en",
+      "inicio": 37.094,
+      "fin": 37.147
+    },
+    {
+      "texto": "algunos",
+      "inicio": 37.207,
+      "fin": 37.627
+    },
+    {
+      "texto": "lugares",
+      "inicio": 37.697,
+      "fin": 38.187
+    },
+    {
+      "texto": "la",
+      "inicio": 38.24,
+      "fin": 38.347
+    },
+    {
+      "texto": "oscuridad",
+      "inicio": 38.4,
+      "fin": 38.987
+    },
+    {
+      "texto": "durará",
+      "inicio": 39.047,
+      "fin": 39.467
+    },
+    {
+      "texto": "más",
+      "inicio": 39.527,
+      "fin": 39.707
+    },
+    {
+      "texto": "de",
+      "inicio": 39.787,
+      "fin": 39.947
+    },
+    {
+      "texto": "seis",
+      "inicio": 40.059,
+      "fin": 40.507
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 40.597,
+      "fin": 41.547
+    },
+    {
+      "texto": "Será",
+      "inicio": 41.687,
+      "fin": 42.187
+    },
+    {
+      "texto": "el",
+      "inicio": 42.267,
+      "fin": 42.427
+    },
+    {
+      "texto": "eclipse",
+      "inicio": 42.487,
+      "fin": 42.907
+    },
+    {
+      "texto": "total",
+      "inicio": 42.974,
+      "fin": 43.307
+    },
+    {
+      "texto": "más",
+      "inicio": 43.447,
+      "fin": 43.867
+    },
+    {
+      "texto": "largo",
+      "inicio": 43.96,
+      "fin": 44.427
+    },
+    {
+      "texto": "visible",
+      "inicio": 44.497,
+      "fin": 44.987
+    },
+    {
+      "texto": "desde",
+      "inicio": 45.04,
+      "fin": 45.307
+    },
+    {
+      "texto": "tierra",
+      "inicio": 45.36,
+      "fin": 45.787
+    },
+    {
+      "texto": "hasta",
+      "inicio": 45.88,
+      "fin": 46.347
+    },
+    {
+      "texto": "el",
+      "inicio": 46.374,
+      "fin": 46.427
+    },
+    {
+      "texto": "año",
+      "inicio": 46.487,
+      "fin": 46.667
+    },
+    {
+      "texto": "dos",
+      "inicio": 46.767,
+      "fin": 47.067
+    },
+    {
+      "texto": "mil",
+      "inicio": 47.127,
+      "fin": 47.307
+    },
+    {
+      "texto": "ciento",
+      "inicio": 47.507,
+      "fin": 47.947
+    },
+    {
+      "texto": "catorce.",
+      "inicio": 48.027,
+      "fin": 49.307
+    },
+    {
+      "texto": "Desde",
+      "inicio": 49.347,
+      "fin": 49.547
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 49.618,
+      "fin": 50.187
+    },
+    {
+      "texto": "no",
+      "inicio": 50.267,
+      "fin": 50.427
+    },
+    {
+      "texto": "se",
+      "inicio": 50.48,
+      "fin": 50.587
+    },
+    {
+      "texto": "verá,",
+      "inicio": 50.647,
+      "fin": 51.147
+    },
+    {
+      "texto": "pero",
+      "inicio": 51.195,
+      "fin": 51.387
+    },
+    {
+      "texto": "se",
+      "inicio": 51.44,
+      "fin": 51.547
+    },
+    {
+      "texto": "podrá",
+      "inicio": 51.607,
+      "fin": 51.947
+    },
+    {
+      "texto": "seguir",
+      "inicio": 52.016,
+      "fin": 52.427
+    },
+    {
+      "texto": "por",
+      "inicio": 52.507,
+      "fin": 52.747
+    },
+    {
+      "texto": "internet.",
+      "inicio": 52.827,
+      "fin": 53.627
+    }
+  ]
+}

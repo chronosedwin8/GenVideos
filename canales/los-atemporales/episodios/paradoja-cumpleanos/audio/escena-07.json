@@ -1,0 +1,630 @@
+{
+  "num": "07",
+  "titulo": "El error típico: la mitad de 365",
+  "texto": "El error más común es pensar: si el año tiene trescientos sesenta y cinco días, necesito la mitad, unas ciento ochenta y tres personas, para tener el cincuenta por ciento. Ese razonamiento sería correcto si preguntaras por una fecha fija. Pero estamos comparando todas las parejas. Y aquí está la otra confusión. Con veintitrés personas, la probabilidad de que alguien cumpla el mismo día que tú es apenas de un cinco coma nueve por ciento. Es baja, porque ahí solo cuentan las veintidós parejas que te incluyen a ti. Cada año hago la prueba en un salón de treinta. Casi siempre aparece una pareja, y el salón estalla. Una vez no hubo ninguna, y también sirvió: setenta por ciento no es cien por ciento.",
+  "texto_tts": "El error más común es pensar: si el año tiene trescientos sesenta y cinco días, necesito la mitad, unas ciento ochenta y tres personas, para tener el cincuenta por ciento. Ese razonamiento sería correcto si preguntaras por una fecha fija. Pero estamos comparando todas las parejas. Y aquí está la otra confusión. Con veintitrés personas, la probabilidad de que alguien cumpla el mismo día que tú es apenas de un cinco coma nueve por ciento. Es baja, porque ahí solo cuentan las veintidós parejas que te incluyen a ti. Cada año hago la prueba en un salón de treinta. Casi siempre aparece una pareja, y el salón estalla. Una vez no hubo ninguna, y también sirvió: setenta por ciento no es cien por ciento.",
+  "modelo": "eleven_v3",
+  "duracion": 45.52,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "error",
+      "inicio": 0.2,
+      "fin": 0.4
+    },
+    {
+      "texto": "más",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "común",
+      "inicio": 0.62,
+      "fin": 0.96
+    },
+    {
+      "texto": "es",
+      "inicio": 1.067,
+      "fin": 1.28
+    },
+    {
+      "texto": "pensar:",
+      "inicio": 1.349,
+      "fin": 1.84
+    },
+    {
+      "texto": "si",
+      "inicio": 1.92,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "año",
+      "inicio": 2.22,
+      "fin": 2.4
+    },
+    {
+      "texto": "tiene",
+      "inicio": 2.427,
+      "fin": 2.56
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 2.624,
+      "fin": 3.12
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 3.16,
+      "fin": 3.52
+    },
+    {
+      "texto": "y",
+      "inicio": 3.56,
+      "fin": 3.6
+    },
+    {
+      "texto": "cinco",
+      "inicio": 3.64,
+      "fin": 3.84
+    },
+    {
+      "texto": "días,",
+      "inicio": 3.904,
+      "fin": 4.32
+    },
+    {
+      "texto": "necesito",
+      "inicio": 4.373,
+      "fin": 4.88
+    },
+    {
+      "texto": "la",
+      "inicio": 4.907,
+      "fin": 4.96
+    },
+    {
+      "texto": "mitad,",
+      "inicio": 5.02,
+      "fin": 5.44
+    },
+    {
+      "texto": "unas",
+      "inicio": 5.488,
+      "fin": 5.68
+    },
+    {
+      "texto": "ciento",
+      "inicio": 5.72,
+      "fin": 5.92
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 5.98,
+      "fin": 6.24
+    },
+    {
+      "texto": "y",
+      "inicio": 6.28,
+      "fin": 6.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.352,
+      "fin": 6.48
+    },
+    {
+      "texto": "personas,",
+      "inicio": 6.542,
+      "fin": 7.36
+    },
+    {
+      "texto": "para",
+      "inicio": 7.392,
+      "fin": 7.52
+    },
+    {
+      "texto": "tener",
+      "inicio": 7.573,
+      "fin": 7.84
+    },
+    {
+      "texto": "el",
+      "inicio": 7.867,
+      "fin": 7.92
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 7.96,
+      "fin": 8.32
+    },
+    {
+      "texto": "por",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 8.56,
+      "fin": 9.04
+    },
+    {
+      "texto": "Ese",
+      "inicio": 9.48,
+      "fin": 10.08
+    },
+    {
+      "texto": "razonamiento",
+      "inicio": 10.12,
+      "fin": 10.72
+    },
+    {
+      "texto": "sería",
+      "inicio": 10.76,
+      "fin": 11.04
+    },
+    {
+      "texto": "correcto",
+      "inicio": 11.09,
+      "fin": 11.52
+    },
+    {
+      "texto": "si",
+      "inicio": 11.573,
+      "fin": 11.68
+    },
+    {
+      "texto": "preguntaras",
+      "inicio": 11.728,
+      "fin": 12.24
+    },
+    {
+      "texto": "por",
+      "inicio": 12.28,
+      "fin": 12.4
+    },
+    {
+      "texto": "una",
+      "inicio": 12.44,
+      "fin": 12.56
+    },
+    {
+      "texto": "fecha",
+      "inicio": 12.613,
+      "fin": 12.88
+    },
+    {
+      "texto": "fija.",
+      "inicio": 12.96,
+      "fin": 13.36
+    },
+    {
+      "texto": "Pero",
+      "inicio": 13.536,
+      "fin": 14.24
+    },
+    {
+      "texto": "estamos",
+      "inicio": 14.28,
+      "fin": 14.56
+    },
+    {
+      "texto": "comparando",
+      "inicio": 14.606,
+      "fin": 15.12
+    },
+    {
+      "texto": "todas",
+      "inicio": 15.187,
+      "fin": 15.52
+    },
+    {
+      "texto": "las",
+      "inicio": 15.56,
+      "fin": 15.68
+    },
+    {
+      "texto": "parejas.",
+      "inicio": 15.728,
+      "fin": 16.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 16.48,
+      "fin": 16.64
+    },
+    {
+      "texto": "aquí",
+      "inicio": 16.672,
+      "fin": 16.8
+    },
+    {
+      "texto": "está",
+      "inicio": 16.848,
+      "fin": 17.04
+    },
+    {
+      "texto": "la",
+      "inicio": 17.067,
+      "fin": 17.12
+    },
+    {
+      "texto": "otra",
+      "inicio": 17.152,
+      "fin": 17.28
+    },
+    {
+      "texto": "confusión.",
+      "inicio": 17.344,
+      "fin": 18.0
+    },
+    {
+      "texto": "Con",
+      "inicio": 18.22,
+      "fin": 18.88
+    },
+    {
+      "texto": "veintitrés",
+      "inicio": 18.907,
+      "fin": 19.36
+    },
+    {
+      "texto": "personas,",
+      "inicio": 19.44,
+      "fin": 20.32
+    },
+    {
+      "texto": "la",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 20.448,
+      "fin": 20.96
+    },
+    {
+      "texto": "de",
+      "inicio": 20.987,
+      "fin": 21.04
+    },
+    {
+      "texto": "que",
+      "inicio": 21.08,
+      "fin": 21.2
+    },
+    {
+      "texto": "alguien",
+      "inicio": 21.26,
+      "fin": 21.68
+    },
+    {
+      "texto": "cumpla",
+      "inicio": 21.78,
+      "fin": 22.16
+    },
+    {
+      "texto": "el",
+      "inicio": 22.187,
+      "fin": 22.24
+    },
+    {
+      "texto": "mismo",
+      "inicio": 22.307,
+      "fin": 22.64
+    },
+    {
+      "texto": "día",
+      "inicio": 22.7,
+      "fin": 22.88
+    },
+    {
+      "texto": "que",
+      "inicio": 22.92,
+      "fin": 23.04
+    },
+    {
+      "texto": "tú",
+      "inicio": 23.173,
+      "fin": 23.44
+    },
+    {
+      "texto": "es",
+      "inicio": 23.6,
+      "fin": 23.92
+    },
+    {
+      "texto": "apenas",
+      "inicio": 23.977,
+      "fin": 24.32
+    },
+    {
+      "texto": "de",
+      "inicio": 24.347,
+      "fin": 24.4
+    },
+    {
+      "texto": "un",
+      "inicio": 24.48,
+      "fin": 24.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 24.693,
+      "fin": 24.96
+    },
+    {
+      "texto": "coma",
+      "inicio": 25.024,
+      "fin": 25.28
+    },
+    {
+      "texto": "nueve",
+      "inicio": 25.34,
+      "fin": 25.6
+    },
+    {
+      "texto": "por",
+      "inicio": 25.64,
+      "fin": 25.76
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 25.84,
+      "fin": 26.96
+    },
+    {
+      "texto": "Es",
+      "inicio": 27.013,
+      "fin": 27.12
+    },
+    {
+      "texto": "baja,",
+      "inicio": 27.216,
+      "fin": 27.68
+    },
+    {
+      "texto": "porque",
+      "inicio": 27.737,
+      "fin": 28.08
+    },
+    {
+      "texto": "ahí",
+      "inicio": 28.107,
+      "fin": 28.24
+    },
+    {
+      "texto": "solo",
+      "inicio": 28.288,
+      "fin": 28.48
+    },
+    {
+      "texto": "cuentan",
+      "inicio": 28.533,
+      "fin": 28.88
+    },
+    {
+      "texto": "las",
+      "inicio": 28.92,
+      "fin": 29.04
+    },
+    {
+      "texto": "veintidós",
+      "inicio": 29.093,
+      "fin": 29.52
+    },
+    {
+      "texto": "parejas",
+      "inicio": 29.584,
+      "fin": 30.08
+    },
+    {
+      "texto": "que",
+      "inicio": 30.12,
+      "fin": 30.24
+    },
+    {
+      "texto": "te",
+      "inicio": 30.267,
+      "fin": 30.32
+    },
+    {
+      "texto": "incluyen",
+      "inicio": 30.368,
+      "fin": 30.8
+    },
+    {
+      "texto": "a",
+      "inicio": 30.84,
+      "fin": 30.88
+    },
+    {
+      "texto": "ti.",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "texto": "Cada",
+      "inicio": 31.76,
+      "fin": 32.48
+    },
+    {
+      "texto": "año",
+      "inicio": 32.6,
+      "fin": 32.96
+    },
+    {
+      "texto": "hago",
+      "inicio": 33.0,
+      "fin": 33.2
+    },
+    {
+      "texto": "la",
+      "inicio": 33.227,
+      "fin": 33.28
+    },
+    {
+      "texto": "prueba",
+      "inicio": 33.326,
+      "fin": 33.6
+    },
+    {
+      "texto": "en",
+      "inicio": 33.627,
+      "fin": 33.68
+    },
+    {
+      "texto": "un",
+      "inicio": 33.733,
+      "fin": 33.84
+    },
+    {
+      "texto": "salón",
+      "inicio": 33.88,
+      "fin": 34.08
+    },
+    {
+      "texto": "de",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "treinta.",
+      "inicio": 34.28,
+      "fin": 34.8
+    },
+    {
+      "texto": "Casi",
+      "inicio": 35.16,
+      "fin": 35.76
+    },
+    {
+      "texto": "siempre",
+      "inicio": 35.82,
+      "fin": 36.24
+    },
+    {
+      "texto": "aparece",
+      "inicio": 36.32,
+      "fin": 36.88
+    },
+    {
+      "texto": "una",
+      "inicio": 36.96,
+      "fin": 37.2
+    },
+    {
+      "texto": "pareja,",
+      "inicio": 37.269,
+      "fin": 38.08
+    },
+    {
+      "texto": "y",
+      "inicio": 38.12,
+      "fin": 38.16
+    },
+    {
+      "texto": "el",
+      "inicio": 38.187,
+      "fin": 38.24
+    },
+    {
+      "texto": "salón",
+      "inicio": 38.3,
+      "fin": 38.56
+    },
+    {
+      "texto": "estalla.",
+      "inicio": 38.62,
+      "fin": 39.12
+    },
+    {
+      "texto": "Una",
+      "inicio": 39.36,
+      "fin": 40.08
+    },
+    {
+      "texto": "vez",
+      "inicio": 40.18,
+      "fin": 40.48
+    },
+    {
+      "texto": "no",
+      "inicio": 40.533,
+      "fin": 40.64
+    },
+    {
+      "texto": "hubo",
+      "inicio": 40.68,
+      "fin": 41.04
+    },
+    {
+      "texto": "ninguna,",
+      "inicio": 41.07,
+      "fin": 41.52
+    },
+    {
+      "texto": "y",
+      "inicio": 41.56,
+      "fin": 41.6
+    },
+    {
+      "texto": "también",
+      "inicio": 41.64,
+      "fin": 41.92
+    },
+    {
+      "texto": "sirvió:",
+      "inicio": 41.98,
+      "fin": 42.96
+    },
+    {
+      "texto": "setenta",
+      "inicio": 43.02,
+      "fin": 43.36
+    },
+    {
+      "texto": "por",
+      "inicio": 43.42,
+      "fin": 43.6
+    },
+    {
+      "texto": "ciento",
+      "inicio": 43.64,
+      "fin": 44.0
+    },
+    {
+      "texto": "no",
+      "inicio": 44.133,
+      "fin": 44.4
+    },
+    {
+      "texto": "es",
+      "inicio": 44.453,
+      "fin": 44.56
+    },
+    {
+      "texto": "cien",
+      "inicio": 44.6,
+      "fin": 44.72
+    },
+    {
+      "texto": "por",
+      "inicio": 44.8,
+      "fin": 45.04
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 45.08,
+      "fin": 45.52
+    }
+  ]
+}

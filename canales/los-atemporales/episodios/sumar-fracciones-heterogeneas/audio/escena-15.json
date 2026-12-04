@@ -1,0 +1,295 @@
+{
+  "num": "15",
+  "titulo": "Quiz",
+  "texto": "¡Llegó el quiz! Pregunta uno. Un medio más un tercio es… A, dos quintos. B, cinco sextos. Cinco segundos. ¡Es la B! Pregunta dos. Para sumar fracciones heterogéneas, primero… A, igualo los denominadores. B, sumo los denominadores. ¡La A! Pregunta tres. Un cuarto más tres octavos es… A, cuatro doceavos. B, cinco octavos. ¡La B! ¿Cuántas acertaste?",
+  "texto_tts": "¡Llegó el quiz! Pregunta uno. Un medio más un tercio es… A, dos quintos. B, cinco sextos. Cinco segundos. ¡Es la B! Pregunta dos. Para sumar fracciones heterogéneas, primero… A, igualo los denominadores. B, sumo los denominadores. ¡La A! Pregunta tres. Un cuarto más tres octavos es… A, cuatro doceavos. B, cinco octavos. ¡La B! ¿Cuántas acertaste?",
+  "modelo": "eleven_v3",
+  "duracion": 40.08,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "quiz!",
+      "inicio": 0.512,
+      "fin": 1.12
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 1.36,
+      "fin": 2.0
+    },
+    {
+      "texto": "uno.",
+      "inicio": 2.08,
+      "fin": 2.64
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.773,
+      "fin": 3.04
+    },
+    {
+      "texto": "medio",
+      "inicio": 3.12,
+      "fin": 3.52
+    },
+    {
+      "texto": "más",
+      "inicio": 3.62,
+      "fin": 3.92
+    },
+    {
+      "texto": "un",
+      "inicio": 3.947,
+      "fin": 4.0
+    },
+    {
+      "texto": "tercio",
+      "inicio": 4.1,
+      "fin": 4.64
+    },
+    {
+      "texto": "es…",
+      "inicio": 4.853,
+      "fin": 5.52
+    },
+    {
+      "texto": "A,",
+      "inicio": 5.84,
+      "fin": 6.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.56,
+      "fin": 6.8
+    },
+    {
+      "texto": "quintos.",
+      "inicio": 6.88,
+      "fin": 7.6
+    },
+    {
+      "texto": "B,",
+      "inicio": 8.0,
+      "fin": 8.48
+    },
+    {
+      "texto": "cinco",
+      "inicio": 8.627,
+      "fin": 9.36
+    },
+    {
+      "texto": "sextos.",
+      "inicio": 9.456,
+      "fin": 10.16
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 10.34,
+      "fin": 10.96
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 11.04,
+      "fin": 12.0
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 12.08,
+      "fin": 12.4
+    },
+    {
+      "texto": "la",
+      "inicio": 12.48,
+      "fin": 12.64
+    },
+    {
+      "texto": "B!",
+      "inicio": 12.84,
+      "fin": 13.28
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 13.84,
+      "fin": 14.8
+    },
+    {
+      "texto": "dos.",
+      "inicio": 14.9,
+      "fin": 15.6
+    },
+    {
+      "texto": "Para",
+      "inicio": 15.664,
+      "fin": 15.92
+    },
+    {
+      "texto": "sumar",
+      "inicio": 15.96,
+      "fin": 16.24
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 16.267,
+      "fin": 16.72
+    },
+    {
+      "texto": "heterogéneas,",
+      "inicio": 16.773,
+      "fin": 17.84
+    },
+    {
+      "texto": "primero…",
+      "inicio": 17.91,
+      "fin": 19.12
+    },
+    {
+      "texto": "A,",
+      "inicio": 19.24,
+      "fin": 19.6
+    },
+    {
+      "texto": "igualo",
+      "inicio": 19.693,
+      "fin": 20.24
+    },
+    {
+      "texto": "los",
+      "inicio": 20.26,
+      "fin": 20.32
+    },
+    {
+      "texto": "denominadores.",
+      "inicio": 20.37,
+      "fin": 21.36
+    },
+    {
+      "texto": "B,",
+      "inicio": 21.8,
+      "fin": 22.32
+    },
+    {
+      "texto": "sumo",
+      "inicio": 22.46,
+      "fin": 22.96
+    },
+    {
+      "texto": "los",
+      "inicio": 23.0,
+      "fin": 23.12
+    },
+    {
+      "texto": "denominadores.",
+      "inicio": 23.17,
+      "fin": 24.16
+    },
+    {
+      "texto": "¡La",
+      "inicio": 24.48,
+      "fin": 24.96
+    },
+    {
+      "texto": "A!",
+      "inicio": 25.12,
+      "fin": 25.76
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 26.28,
+      "fin": 27.12
+    },
+    {
+      "texto": "tres.",
+      "inicio": 27.2,
+      "fin": 27.68
+    },
+    {
+      "texto": "Un",
+      "inicio": 27.893,
+      "fin": 28.32
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 28.4,
+      "fin": 28.96
+    },
+    {
+      "texto": "más",
+      "inicio": 29.06,
+      "fin": 29.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 29.424,
+      "fin": 29.68
+    },
+    {
+      "texto": "octavos",
+      "inicio": 29.74,
+      "fin": 30.32
+    },
+    {
+      "texto": "es…",
+      "inicio": 30.533,
+      "fin": 31.28
+    },
+    {
+      "texto": "A,",
+      "inicio": 31.56,
+      "fin": 31.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 32.023,
+      "fin": 32.64
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 32.72,
+      "fin": 33.52
+    },
+    {
+      "texto": "B,",
+      "inicio": 34.0,
+      "fin": 34.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 34.667,
+      "fin": 35.2
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 35.28,
+      "fin": 36.08
+    },
+    {
+      "texto": "¡La",
+      "inicio": 36.44,
+      "fin": 36.88
+    },
+    {
+      "texto": "B!",
+      "inicio": 37.04,
+      "fin": 37.6
+    },
+    {
+      "texto": "¿Cuántas",
+      "inicio": 38.0,
+      "fin": 38.72
+    },
+    {
+      "texto": "acertaste?",
+      "inicio": 38.773,
+      "fin": 40.08
+    }
+  ]
+}

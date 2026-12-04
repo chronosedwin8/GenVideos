@@ -1,0 +1,65 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Este balde está de cabeza, ¡y el agua no se cae!",
+  "texto_tts": "[surprised] Este balde está de cabeza, ¡y el agua no se cae!",
+  "modelo": "eleven_v3",
+  "duracion": 3.92,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.282,
+      "fin": 0.32
+    },
+    {
+      "texto": "balde",
+      "inicio": 0.38,
+      "fin": 0.64
+    },
+    {
+      "texto": "está",
+      "inicio": 0.688,
+      "fin": 0.88
+    },
+    {
+      "texto": "de",
+      "inicio": 0.933,
+      "fin": 1.04
+    },
+    {
+      "texto": "cabeza,",
+      "inicio": 1.12,
+      "fin": 1.68
+    },
+    {
+      "texto": "¡y",
+      "inicio": 1.96,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "agua",
+      "inicio": 2.464,
+      "fin": 2.72
+    },
+    {
+      "texto": "no",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "se",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "cae!",
+      "inicio": 3.147,
+      "fin": 3.92
+    }
+  ]
+}

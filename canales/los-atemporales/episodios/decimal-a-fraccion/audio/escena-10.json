@@ -1,0 +1,395 @@
+{
+  "num": "10",
+  "titulo": "Los ceros que engañan",
+  "texto": "Cuidado con los ceros que están después de la coma. Cero coma cero cinco no es lo mismo que cero coma cinco. En cero coma cero cinco hay dos cifras después de la coma: el cero y el cinco. Entonces es cinco sobre cien, cinco centésimos, que simplificado es un veinteavo. Es diez veces más pequeño que cero coma cinco. Si tuvieras mil pesos, cero coma cinco serían quinientos pesos, y cero coma cero cinco, apenas cincuenta.",
+  "texto_tts": "Cuidado con los ceros que están después de la coma. Cero coma cero cinco no es lo mismo que cero coma cinco. En cero coma cero cinco hay dos cifras después de la coma: el cero y el cinco. Entonces es cinco sobre cien, cinco centésimos, que simplificado es un veinteavo. Es diez veces más pequeño que cero coma cinco. Si tuvieras mil pesos, cero coma cinco serían quinientos pesos, y cero coma cero cinco, apenas cincuenta.",
+  "modelo": "eleven_v3",
+  "duracion": 28.08,
+  "palabras": [
+    {
+      "texto": "Cuidado",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "con",
+      "inicio": 0.36,
+      "fin": 0.48
+    },
+    {
+      "texto": "los",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "ceros",
+      "inicio": 0.68,
+      "fin": 0.88
+    },
+    {
+      "texto": "que",
+      "inicio": 0.9,
+      "fin": 0.96
+    },
+    {
+      "texto": "están",
+      "inicio": 1.0,
+      "fin": 1.2
+    },
+    {
+      "texto": "después",
+      "inicio": 1.23,
+      "fin": 1.44
+    },
+    {
+      "texto": "de",
+      "inicio": 1.467,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.573,
+      "fin": 1.68
+    },
+    {
+      "texto": "coma.",
+      "inicio": 1.744,
+      "fin": 2.16
+    },
+    {
+      "texto": "Cero",
+      "inicio": 2.28,
+      "fin": 2.56
+    },
+    {
+      "texto": "coma",
+      "inicio": 2.608,
+      "fin": 2.8
+    },
+    {
+      "texto": "cero",
+      "inicio": 2.84,
+      "fin": 3.04
+    },
+    {
+      "texto": "cinco",
+      "inicio": 3.107,
+      "fin": 3.44
+    },
+    {
+      "texto": "no",
+      "inicio": 3.547,
+      "fin": 3.76
+    },
+    {
+      "texto": "es",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "lo",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "mismo",
+      "inicio": 3.96,
+      "fin": 4.16
+    },
+    {
+      "texto": "que",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "cero",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 4.528,
+      "fin": 4.72
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 4.787,
+      "fin": 5.2
+    },
+    {
+      "texto": "En",
+      "inicio": 5.387,
+      "fin": 5.76
+    },
+    {
+      "texto": "cero",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 5.984,
+      "fin": 6.24
+    },
+    {
+      "texto": "cero",
+      "inicio": 6.26,
+      "fin": 6.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 6.4,
+      "fin": 6.8
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.92,
+      "fin": 7.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "cifras",
+      "inicio": 7.5,
+      "fin": 7.76
+    },
+    {
+      "texto": "después",
+      "inicio": 7.8,
+      "fin": 8.08
+    },
+    {
+      "texto": "de",
+      "inicio": 8.107,
+      "fin": 8.16
+    },
+    {
+      "texto": "la",
+      "inicio": 8.213,
+      "fin": 8.32
+    },
+    {
+      "texto": "coma:",
+      "inicio": 8.4,
+      "fin": 9.12
+    },
+    {
+      "texto": "el",
+      "inicio": 9.147,
+      "fin": 9.2
+    },
+    {
+      "texto": "cero",
+      "inicio": 9.28,
+      "fin": 9.6
+    },
+    {
+      "texto": "y",
+      "inicio": 9.76,
+      "fin": 9.92
+    },
+    {
+      "texto": "el",
+      "inicio": 9.973,
+      "fin": 10.08
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 10.16,
+      "fin": 10.64
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 10.78,
+      "fin": 11.36
+    },
+    {
+      "texto": "es",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 11.6,
+      "fin": 12.0
+    },
+    {
+      "texto": "sobre",
+      "inicio": 12.093,
+      "fin": 12.56
+    },
+    {
+      "texto": "cien,",
+      "inicio": 12.6,
+      "fin": 13.36
+    },
+    {
+      "texto": "cinco",
+      "inicio": 13.413,
+      "fin": 13.68
+    },
+    {
+      "texto": "centésimos,",
+      "inicio": 13.76,
+      "fin": 14.96
+    },
+    {
+      "texto": "que",
+      "inicio": 14.98,
+      "fin": 15.04
+    },
+    {
+      "texto": "simplificado",
+      "inicio": 15.093,
+      "fin": 15.76
+    },
+    {
+      "texto": "es",
+      "inicio": 15.813,
+      "fin": 15.92
+    },
+    {
+      "texto": "un",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "veinteavo.",
+      "inicio": 16.053,
+      "fin": 16.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 16.987,
+      "fin": 17.36
+    },
+    {
+      "texto": "diez",
+      "inicio": 17.42,
+      "fin": 17.68
+    },
+    {
+      "texto": "veces",
+      "inicio": 17.747,
+      "fin": 18.08
+    },
+    {
+      "texto": "más",
+      "inicio": 18.14,
+      "fin": 18.32
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 18.36,
+      "fin": 18.8
+    },
+    {
+      "texto": "que",
+      "inicio": 18.82,
+      "fin": 18.88
+    },
+    {
+      "texto": "cero",
+      "inicio": 18.96,
+      "fin": 19.12
+    },
+    {
+      "texto": "coma",
+      "inicio": 19.168,
+      "fin": 19.36
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 19.427,
+      "fin": 19.92
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.107,
+      "fin": 20.48
+    },
+    {
+      "texto": "tuvieras",
+      "inicio": 20.533,
+      "fin": 20.88
+    },
+    {
+      "texto": "mil",
+      "inicio": 20.96,
+      "fin": 21.2
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 21.28,
+      "fin": 22.08
+    },
+    {
+      "texto": "cero",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 22.304,
+      "fin": 22.56
+    },
+    {
+      "texto": "cinco",
+      "inicio": 22.627,
+      "fin": 22.96
+    },
+    {
+      "texto": "serían",
+      "inicio": 23.1,
+      "fin": 23.76
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 23.787,
+      "fin": 24.24
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 24.32,
+      "fin": 25.12
+    },
+    {
+      "texto": "y",
+      "inicio": 25.16,
+      "fin": 25.2
+    },
+    {
+      "texto": "cero",
+      "inicio": 25.28,
+      "fin": 25.44
+    },
+    {
+      "texto": "coma",
+      "inicio": 25.504,
+      "fin": 25.76
+    },
+    {
+      "texto": "cero",
+      "inicio": 25.84,
+      "fin": 26.0
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 26.08,
+      "fin": 26.8
+    },
+    {
+      "texto": "apenas",
+      "inicio": 26.869,
+      "fin": 27.28
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 27.32,
+      "fin": 28.08
+    }
+  ]
+}

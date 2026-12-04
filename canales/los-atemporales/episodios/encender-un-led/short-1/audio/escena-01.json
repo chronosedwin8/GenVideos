@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "¿Conectaste un LED y no prendió? Seguro no está dañado.",
+  "texto_tts": "[curious] ¿Conectaste un LED y no prendió? Seguro no está dañado.",
+  "modelo": "eleven_v3",
+  "duracion": 4.32,
+  "palabras": [
+    {
+      "texto": "¿Conectaste",
+      "inicio": 0.18,
+      "fin": 0.64
+    },
+    {
+      "texto": "un",
+      "inicio": 0.667,
+      "fin": 0.72
+    },
+    {
+      "texto": "LED",
+      "inicio": 0.84,
+      "fin": 1.2
+    },
+    {
+      "texto": "y",
+      "inicio": 1.32,
+      "fin": 1.44
+    },
+    {
+      "texto": "no",
+      "inicio": 1.493,
+      "fin": 1.6
+    },
+    {
+      "texto": "prendió?",
+      "inicio": 1.667,
+      "fin": 2.68
+    },
+    {
+      "texto": "Seguro",
+      "inicio": 2.79,
+      "fin": 3.36
+    },
+    {
+      "texto": "no",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "está",
+      "inicio": 3.488,
+      "fin": 3.68
+    },
+    {
+      "texto": "dañado.",
+      "inicio": 3.733,
+      "fin": 4.32
+    }
+  ]
+}

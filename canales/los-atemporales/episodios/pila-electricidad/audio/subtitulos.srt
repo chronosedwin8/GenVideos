@@ -1,0 +1,1107 @@
+1
+00:00:00,000 --> 00:00:02,080
+El control remoto deja de funcionar.
+
+2
+00:00:02,300 --> 00:00:05,120
+Sacas las pilas, las calientas un
+
+3
+00:00:05,168 --> 00:00:07,360
+poco con las manos, las vuelves a
+
+4
+00:00:07,427 --> 00:00:09,920
+poner, y funciona un ratito más.
+
+5
+00:00:10,280 --> 00:00:11,440
+¿Te ha pasado?
+
+6
+00:00:11,880 --> 00:00:14,480
+Esa pila no tiene cables, no está
+
+7
+00:00:14,549 --> 00:00:16,800
+conectada a la pared, y aun así
+
+8
+00:00:16,920 --> 00:00:19,200
+enciende cosas durante meses.
+
+9
+00:00:19,560 --> 00:00:21,680
+¿De dónde sale su electricidad?
+
+10
+00:00:21,960 --> 00:00:23,920
+¿Y qué es exactamente lo que se
+
+11
+00:00:23,960 --> 00:00:24,480
+gasta?
+
+12
+00:00:25,040 --> 00:00:27,920
+Vamos a abrir una pila, en plano,
+
+13
+00:00:27,952 --> 00:00:29,120
+para verlo por dentro.
+
+14
+00:00:29,834 --> 00:00:30,880
+¡Hola, atemporales!
+
+15
+00:00:30,976 --> 00:00:33,680
+Bienvenidos al canal donde lo que aprendes
+
+16
+00:00:33,813 --> 00:00:34,960
+no pasa de moda.
+
+17
+00:00:35,160 --> 00:00:37,520
+Soy el profe Edwin, y este video
+
+18
+00:00:37,573 --> 00:00:40,240
+es para estudiantes de octavo a once.
+
+19
+00:00:40,320 --> 00:00:42,080
+Es el primero de una serie de
+
+20
+00:00:42,126 --> 00:00:43,360
+electrónica básica.
+
+21
+00:00:43,540 --> 00:00:44,160
+Hoy:
+
+22
+00:00:44,320 --> 00:00:45,120
+la pila.
+
+23
+00:00:45,300 --> 00:00:48,160
+Después vendrán los componentes y las compuertas
+
+24
+00:00:48,200 --> 00:00:48,960
+lógicas.
+
+25
+00:00:49,210 --> 00:00:50,250
+Tema delicado.
+
+26
+00:00:50,543 --> 00:00:53,050
+Yo funciono con baterías.
+
+27
+00:00:53,162 --> 00:00:55,130
+Esto es personal.
+
+28
+00:00:55,397 --> 00:00:57,637
+Tranquilo, Tempo, al final vas a entenderte
+
+29
+00:00:57,704 --> 00:00:58,197
+mejor.
+
+30
+00:00:58,437 --> 00:01:00,197
+Y al final del video también hay
+
+31
+00:01:00,250 --> 00:01:02,357
+un reto con pilas al revés.
+
+32
+00:01:02,757 --> 00:01:03,957
+Empecemos por dentro.
+
+33
+00:01:04,057 --> 00:01:06,677
+Una pila es una reacción química
+
+34
+00:01:06,797 --> 00:01:08,357
+encerrada en un cilindro.
+
+35
+00:01:08,730 --> 00:01:11,477
+En una pila alcalina común hay dos
+
+36
+00:01:11,527 --> 00:01:13,637
+materiales distintos:
+
+37
+00:01:13,697 --> 00:01:16,277
+polvo de cinc en el centro, y
+
+38
+00:01:16,357 --> 00:01:18,357
+dióxido de manganeso alrededor.
+
+39
+00:01:18,557 --> 00:01:21,317
+Entre ellos hay una pasta llamada
+
+40
+00:01:21,410 --> 00:01:24,277
+electrolito, y una capa que los separa.
+
+41
+00:01:24,837 --> 00:01:27,237
+Cada material tiene distinta
+
+42
+00:01:27,317 --> 00:01:29,477
+tendencia a ganar o perder
+
+43
+00:01:29,539 --> 00:01:30,517
+electrones.
+
+44
+00:01:30,757 --> 00:01:33,237
+El cinc quiere soltarlos.
+
+45
+00:01:33,450 --> 00:01:35,637
+El dióxido de manganeso quiere
+
+46
+00:01:35,707 --> 00:01:36,677
+recibirlos.
+
+47
+00:01:36,805 --> 00:01:39,157
+Pero el separador no los deja pasar
+
+48
+00:01:39,217 --> 00:01:39,957
+por dentro.
+
+49
+00:01:40,250 --> 00:01:42,757
+La única forma de que los electrones
+
+50
+00:01:42,821 --> 00:01:45,637
+lleguen al otro lado es por afuera,
+
+51
+00:01:45,657 --> 00:01:46,597
+por un cable.
+
+52
+00:01:46,997 --> 00:01:49,877
+Y cuando conectas algo, abres ese
+
+53
+00:01:49,957 --> 00:01:50,437
+camino.
+
+54
+00:01:50,837 --> 00:01:53,637
+A este intercambio se le llama reacción
+
+55
+00:01:53,770 --> 00:01:56,277
+de oxidación y reducción.
+
+56
+00:01:56,677 --> 00:01:59,477
+En el polo negativo, el cinc
+
+57
+00:01:59,610 --> 00:02:01,237
+se oxida:
+
+58
+00:02:01,285 --> 00:02:02,597
+pierde electrones.
+
+59
+00:02:02,864 --> 00:02:05,237
+Esos electrones salen de la
+
+60
+00:02:05,317 --> 00:02:07,957
+pila, viajan por el cable,
+
+61
+00:02:08,197 --> 00:02:10,357
+pasan por la bombilla o el
+
+62
+00:02:10,424 --> 00:02:12,757
+motor, y llegan al polo
+
+63
+00:02:12,824 --> 00:02:13,637
+positivo.
+
+64
+00:02:13,937 --> 00:02:16,677
+Allí, el dióxido de manganeso
+
+65
+00:02:16,777 --> 00:02:18,437
+los recibe:
+
+66
+00:02:18,490 --> 00:02:19,477
+se reduce.
+
+67
+00:02:20,037 --> 00:02:22,677
+Mientras tanto, por dentro de la
+
+68
+00:02:22,717 --> 00:02:25,717
+pila, unas partículas con carga
+
+69
+00:02:25,813 --> 00:02:28,597
+llamadas iones se mueven por el
+
+70
+00:02:28,650 --> 00:02:31,157
+electrolito para equilibrar todo.
+
+71
+00:02:31,504 --> 00:02:33,797
+Es un circuito cerrado:
+
+72
+00:02:33,939 --> 00:02:36,837
+electrones por fuera, iones por
+
+73
+00:02:36,917 --> 00:02:37,637
+dentro.
+
+74
+00:02:37,984 --> 00:02:40,837
+Si quitas el cable, la reacción
+
+75
+00:02:40,997 --> 00:02:42,597
+casi se detiene.
+
+76
+00:02:42,837 --> 00:02:45,477
+Por eso una pila guardada dura
+
+77
+00:02:45,637 --> 00:02:46,517
+años.
+
+78
+00:02:46,917 --> 00:02:49,237
+Ahora, ¿qué significa que una pila tenga
+
+79
+00:02:49,297 --> 00:02:50,917
+uno coma cinco voltios?
+
+80
+00:02:51,210 --> 00:02:53,877
+El voltaje es como la diferencia de
+
+81
+00:02:53,946 --> 00:02:55,877
+altura entre dos tanques de agua.
+
+82
+00:02:56,197 --> 00:02:58,757
+Cuanto más alto está un tanque respecto
+
+83
+00:02:58,784 --> 00:03:00,597
+al otro, con más fuerza baja el
+
+84
+00:03:00,661 --> 00:03:00,997
+agua.
+
+85
+00:03:01,317 --> 00:03:04,197
+El voltaje es la presión que empuja
+
+86
+00:03:04,237 --> 00:03:05,237
+a los electrones.
+
+87
+00:03:05,504 --> 00:03:07,957
+La cantidad de electrones que pasa cada
+
+88
+00:03:08,027 --> 00:03:09,637
+segundo es la corriente.
+
+89
+00:03:10,117 --> 00:03:12,357
+Y lo que dificulta el paso, como
+
+90
+00:03:12,384 --> 00:03:15,157
+un tubo delgado, es la resistencia.
+
+91
+00:03:15,344 --> 00:03:17,557
+El voltaje de una pila no depende
+
+92
+00:03:17,584 --> 00:03:18,357
+de su tamaño.
+
+93
+00:03:18,557 --> 00:03:20,517
+Depende de los materiales.
+
+94
+00:03:20,697 --> 00:03:23,237
+Por eso una pila pequeña AA
+
+95
+00:03:23,477 --> 00:03:25,877
+y una pila grande tipo D dan
+
+96
+00:03:25,917 --> 00:03:28,357
+los mismos uno coma cinco voltios.
+
+97
+00:03:28,597 --> 00:03:30,997
+La grande no empuja más fuerte.
+
+98
+00:03:31,157 --> 00:03:33,397
+Simplemente tiene más material para
+
+99
+00:03:33,450 --> 00:03:35,397
+reaccionar, y dura más.
+
+100
+00:03:35,797 --> 00:03:37,717
+¿Y una batería de nueve voltios?
+
+101
+00:03:37,744 --> 00:03:39,637
+Si la abrieras, cosa que no debes
+
+102
+00:03:39,690 --> 00:03:42,677
+hacer, encontrarías seis celdas pequeñas
+
+103
+00:03:42,784 --> 00:03:45,717
+de uno coma cinco voltios, conectadas en
+
+104
+00:03:45,813 --> 00:03:46,597
+fila.
+
+105
+00:03:46,797 --> 00:03:49,157
+A eso se le llama conexión en
+
+106
+00:03:49,250 --> 00:03:49,797
+serie.
+
+107
+00:03:50,090 --> 00:03:52,677
+El polo positivo de una
+
+108
+00:03:52,864 --> 00:03:55,397
+toca el negativo de la siguiente, y
+
+109
+00:03:55,437 --> 00:03:56,837
+los voltajes se suman.
+
+110
+00:03:57,130 --> 00:03:59,477
+Seis por uno coma cinco:
+
+111
+00:03:59,517 --> 00:04:00,517
+nueve voltios.
+
+112
+00:04:00,757 --> 00:04:03,397
+Es como apilar tanques uno encima de
+
+113
+00:04:03,461 --> 00:04:04,117
+otro:
+
+114
+00:04:04,165 --> 00:04:05,957
+cada uno agrega altura.
+
+115
+00:04:06,224 --> 00:04:08,437
+Tu control remoto hace lo mismo.
+
+116
+00:04:08,637 --> 00:04:11,397
+Usa dos pilas en serie, y así
+
+117
+00:04:11,497 --> 00:04:13,077
+recibe tres voltios.
+
+118
+00:04:13,277 --> 00:04:15,477
+Por eso las pilas tienen que ir
+
+119
+00:04:15,504 --> 00:04:18,197
+en la posición correcta, como muestran los
+
+120
+00:04:18,257 --> 00:04:20,037
+dibujitos del compartimiento.
+
+121
+00:04:20,437 --> 00:04:21,877
+Aquí está el error más común.
+
+122
+00:04:22,083 --> 00:04:25,077
+Cuando pregunto en clase qué hay dentro
+
+123
+00:04:25,104 --> 00:04:27,797
+de una pila, casi siempre me responden:
+
+124
+00:04:27,837 --> 00:04:30,357
+corriente, o electricidad
+
+125
+00:04:30,410 --> 00:04:32,357
+guardada, como si fuera un tanque que
+
+126
+00:04:32,410 --> 00:04:33,317
+se vacía.
+
+127
+00:04:33,577 --> 00:04:36,117
+Entonces les dibujo el circuito como un
+
+128
+00:04:36,163 --> 00:04:37,557
+collar de cuentas.
+
+129
+00:04:37,717 --> 00:04:40,677
+Las cuentas son los electrones, y ya
+
+130
+00:04:40,717 --> 00:04:42,837
+estaban en el cable desde antes.
+
+131
+00:04:43,024 --> 00:04:44,677
+La pila no los fabrica ni los
+
+132
+00:04:44,737 --> 00:04:45,717
+regala:
+
+133
+00:04:45,757 --> 00:04:48,197
+los empuja para que el collar gire.
+
+134
+00:04:48,490 --> 00:04:50,837
+Lo que realmente se gasta es la
+
+135
+00:04:50,890 --> 00:04:52,117
+energía química.
+
+136
+00:04:52,250 --> 00:04:54,997
+El cinc se va oxidando, y cuando
+
+137
+00:04:55,050 --> 00:04:58,037
+ya no queda cinc disponible para reaccionar,
+
+138
+00:04:58,064 --> 00:04:59,797
+la pila deja de empujar.
+
+139
+00:04:59,997 --> 00:05:02,277
+Los electrones no se acaban.
+
+140
+00:05:02,330 --> 00:05:04,437
+Lo que se acaba es la reacción.
+
+141
+00:05:04,837 --> 00:05:06,357
+Entonces, ¿por qué se descarga?
+
+142
+00:05:06,405 --> 00:05:08,917
+Primero, porque se van gastando los reactivos.
+
+143
+00:05:09,117 --> 00:05:11,877
+Segundo, porque se forman productos de la
+
+144
+00:05:11,930 --> 00:05:14,677
+reacción que estorban, y aumenta la
+
+145
+00:05:14,734 --> 00:05:15,957
+resistencia interna.
+
+146
+00:05:16,010 --> 00:05:18,277
+La pila empuja con menos fuerza, y
+
+147
+00:05:18,330 --> 00:05:19,877
+el voltaje baja.
+
+148
+00:05:20,003 --> 00:05:22,757
+Cuando una pila alcalina llega a unos
+
+149
+00:05:22,797 --> 00:05:25,477
+cero coma nueve voltios, la mayoría de
+
+150
+00:05:25,497 --> 00:05:27,157
+los aparatos ya no funcionan.
+
+151
+00:05:27,597 --> 00:05:29,877
+¿Y el truco de sacarla y ponerla
+
+152
+00:05:29,925 --> 00:05:30,597
+otra vez?
+
+153
+00:05:30,864 --> 00:05:33,317
+Al descansar, los químicos de
+
+154
+00:05:33,370 --> 00:05:35,957
+adentro se reacomodan un poco
+
+155
+00:05:36,037 --> 00:05:38,517
+cerca de los electrodos, y la pila
+
+156
+00:05:38,577 --> 00:05:40,517
+recupera un poquito de fuerza.
+
+157
+00:05:40,677 --> 00:05:42,477
+Pero dura poco.
+
+158
+00:05:42,697 --> 00:05:44,197
+Y algo importante:
+
+159
+00:05:44,237 --> 00:05:46,597
+las pilas usadas no van a la
+
+160
+00:05:46,677 --> 00:05:47,637
+basura común.
+
+161
+00:05:47,997 --> 00:05:50,517
+Llévalas a un punto de recolección.
+
+162
+00:05:50,917 --> 00:05:53,557
+Ahora puedes construir una pila tú mismo.
+
+163
+00:05:53,757 --> 00:05:56,757
+Necesitas tres limones, tres
+
+164
+00:05:56,837 --> 00:05:59,397
+clavos galvanizados, que están recubiertos de
+
+165
+00:05:59,477 --> 00:06:01,557
+cinc, y tres trozos de alambre de
+
+166
+00:06:01,637 --> 00:06:02,197
+cobre.
+
+167
+00:06:02,490 --> 00:06:05,317
+Clava en cada limón un clavo y
+
+168
+00:06:05,344 --> 00:06:08,117
+un alambre de cobre, separados unos tres
+
+169
+00:06:08,181 --> 00:06:08,997
+centímetros.
+
+170
+00:06:09,237 --> 00:06:12,197
+El jugo de limón es el electrolito.
+
+171
+00:06:12,437 --> 00:06:15,397
+Si tienes un multímetro, mide:
+
+172
+00:06:15,445 --> 00:06:18,037
+cada limón da casi un voltio.
+
+173
+00:06:18,330 --> 00:06:20,837
+Ahora conéctalos en serie:
+
+174
+00:06:20,864 --> 00:06:22,677
+el cobre de un limón con el
+
+175
+00:06:22,757 --> 00:06:24,037
+clavo del siguiente.
+
+176
+00:06:24,217 --> 00:06:27,077
+Con los tres juntos tienes unos dos
+
+177
+00:06:27,157 --> 00:06:30,037
+coma siete voltios, suficiente para
+
+178
+00:06:30,097 --> 00:06:32,357
+encender un LED rojo, aunque
+
+179
+00:06:32,437 --> 00:06:33,317
+débil.
+
+180
+00:06:33,424 --> 00:06:35,957
+Acabas de repetir la idea de Volta,
+
+181
+00:06:35,997 --> 00:06:36,757
+con fruta.
+
+182
+00:06:36,997 --> 00:06:38,997
+No te comas los limones después del
+
+183
+00:06:39,070 --> 00:06:39,957
+experimento.
+
+184
+00:06:40,357 --> 00:06:42,917
+Archivo de dos mil veinticinco:
+
+185
+00:06:42,977 --> 00:06:45,557
+una batería fabricada con un elemento de
+
+186
+00:06:45,637 --> 00:06:46,757
+la sal de cocina.
+
+187
+00:06:47,024 --> 00:06:47,584
+Así es.
+
+188
+00:06:47,724 --> 00:06:50,464
+Las baterías de tu celular son de
+
+189
+00:06:50,524 --> 00:06:53,504
+ion de litio, que en Sudamérica conocemos
+
+190
+00:06:53,552 --> 00:06:56,304
+bien, porque Argentina, Bolivia y
+
+191
+00:06:56,371 --> 00:06:58,464
+Chile tienen gran parte del litio del
+
+192
+00:06:58,531 --> 00:06:59,024
+mundo.
+
+193
+00:06:59,216 --> 00:07:01,104
+Pero el litio es escaso.
+
+194
+00:07:01,397 --> 00:07:03,904
+En abril de dos mil veinticinco,
+
+195
+00:07:04,171 --> 00:07:06,304
+la empresa china CATL
+
+196
+00:07:06,444 --> 00:07:08,944
+presentó baterías de ion de
+
+197
+00:07:09,044 --> 00:07:10,864
+sodio para carros.
+
+198
+00:07:11,237 --> 00:07:13,344
+El sodio es abundante:
+
+199
+00:07:13,397 --> 00:07:14,944
+es uno de los elementos de la
+
+200
+00:07:15,024 --> 00:07:15,984
+sal de cocina.
+
+201
+00:07:16,384 --> 00:07:19,344
+En septiembre pasaron las pruebas de seguridad
+
+202
+00:07:19,371 --> 00:07:21,504
+de China, y a comienzos de dos
+
+203
+00:07:21,544 --> 00:07:24,064
+mil veintiséis empezaron a llegar a autos
+
+204
+00:07:24,091 --> 00:07:25,024
+de pasajeros.
+
+205
+00:07:25,424 --> 00:07:27,664
+El principio es el mismo de la
+
+206
+00:07:27,744 --> 00:07:29,264
+pila de Volta:
+
+207
+00:07:29,324 --> 00:07:31,984
+dos materiales, un electrolito
+
+208
+00:07:32,264 --> 00:07:34,544
+y electrones que viajan por afuera.
+
+209
+00:07:34,944 --> 00:07:37,104
+¡Portal del tiempo, activado!
+
+210
+00:07:37,328 --> 00:07:38,624
+Destino:
+
+211
+00:07:38,738 --> 00:07:40,864
+Italia, año mil
+
+212
+00:07:40,924 --> 00:07:41,824
+ochocientos.
+
+213
+00:07:42,091 --> 00:07:45,051
+Antes de Volta, otro científico italiano, Luigi
+
+214
+00:07:45,111 --> 00:07:48,011
+Galvani, vio que las patas de una
+
+215
+00:07:48,051 --> 00:07:50,731
+rana se movían al tocarlas con dos
+
+216
+00:07:50,795 --> 00:07:51,931
+metales distintos.
+
+217
+00:07:52,139 --> 00:07:54,651
+Pensó que la electricidad venía del
+
+218
+00:07:54,708 --> 00:07:55,211
+animal.
+
+219
+00:07:55,438 --> 00:07:58,091
+Alessandro Volta no estuvo de
+
+220
+00:07:58,141 --> 00:07:58,571
+acuerdo.
+
+221
+00:07:58,811 --> 00:08:01,211
+Creía que la electricidad venía de los
+
+222
+00:08:01,251 --> 00:08:02,171
+dos metales.
+
+223
+00:08:02,363 --> 00:08:05,051
+Para demostrarlo, apiló discos de
+
+224
+00:08:05,171 --> 00:08:08,011
+cinc y de cobre, separados por
+
+225
+00:08:08,091 --> 00:08:11,051
+cartón empapado en agua con sal.
+
+226
+00:08:11,291 --> 00:08:14,091
+Y obtuvo una corriente continua, sin
+
+227
+00:08:14,171 --> 00:08:15,131
+ninguna rana.
+
+228
+00:08:15,478 --> 00:08:18,411
+Lo anunció en el año mil ochocientos,
+
+229
+00:08:18,438 --> 00:08:20,731
+en una carta a la Royal Society
+
+230
+00:08:20,811 --> 00:08:21,691
+de Londres.
+
+231
+00:08:22,131 --> 00:08:24,331
+Fue la primera pila de la historia.
+
+232
+00:08:24,611 --> 00:08:27,451
+Por eso, la unidad del voltaje se
+
+233
+00:08:27,491 --> 00:08:29,771
+llama voltio, en su honor.
+
+234
+00:08:30,171 --> 00:08:30,731
+Tu reto.
+
+235
+00:08:30,838 --> 00:08:33,371
+Un control remoto tiene dos pilas
+
+236
+00:08:33,558 --> 00:08:36,171
+AA de uno coma cinco voltios,
+
+237
+00:08:36,228 --> 00:08:39,051
+conectadas en serie y bien puestas.
+
+238
+00:08:39,411 --> 00:08:41,411
+¿Qué voltaje recibe?
+
+239
+00:08:41,631 --> 00:08:41,931
+A:
+
+240
+00:08:42,071 --> 00:08:43,771
+uno coma cinco voltios.
+
+241
+00:08:44,211 --> 00:08:45,051
+B:
+
+242
+00:08:45,131 --> 00:08:46,331
+tres voltios.
+
+243
+00:08:46,731 --> 00:08:47,291
+C:
+
+244
+00:08:47,491 --> 00:08:49,851
+cero coma setenta y cinco voltios.
+
+245
+00:08:50,011 --> 00:08:52,331
+Cinco segundos.
+
+246
+00:08:53,571 --> 00:08:56,011
+¡La respuesta es la
+
+247
+00:08:56,211 --> 00:08:56,651
+B!
+
+248
+00:08:56,864 --> 00:08:59,291
+En serie, los voltajes se suman.
+
+249
+00:08:59,558 --> 00:09:01,371
+Ahora la pregunta difícil:
+
+250
+00:09:01,571 --> 00:09:03,291
+¿y si pones una de las dos
+
+251
+00:09:03,424 --> 00:09:04,331
+al revés?
+
+252
+00:09:04,598 --> 00:09:05,931
+Piénsalo.
+
+253
+00:09:06,011 --> 00:09:08,811
+Los voltajes se restan, uno coma cinco
+
+254
+00:09:08,931 --> 00:09:11,131
+menos uno coma cinco:
+
+255
+00:09:11,171 --> 00:09:12,091
+cero voltios.
+
+256
+00:09:12,251 --> 00:09:14,171
+El control no funciona.
+
+257
+00:09:14,518 --> 00:09:16,891
+Cuéntame en los comentarios si alguna vez
+
+258
+00:09:16,918 --> 00:09:19,211
+te pasó esto, y cuánto tardaste en
+
+259
+00:09:19,243 --> 00:09:19,931
+descubrirlo.
+
+260
+00:09:20,331 --> 00:09:21,331
+Repasemos.
+
+261
+00:09:21,401 --> 00:09:22,411
+Uno:
+
+262
+00:09:22,451 --> 00:09:24,731
+una pila es una reacción química de
+
+263
+00:09:24,795 --> 00:09:27,451
+oxidación y reducción, con los
+
+264
+00:09:27,504 --> 00:09:29,371
+electrones viajando por afuera.
+
+265
+00:09:29,691 --> 00:09:31,291
+Dos:
+
+266
+00:09:31,344 --> 00:09:33,291
+el voltaje es la presión que los
+
+267
+00:09:33,371 --> 00:09:35,931
+empuja, y depende de los materiales.
+
+268
+00:09:36,531 --> 00:09:37,771
+Tres:
+
+269
+00:09:37,904 --> 00:09:40,091
+la pila se descarga porque se gastan
+
+270
+00:09:40,111 --> 00:09:42,731
+los reactivos, no porque se acaben los
+
+271
+00:09:42,784 --> 00:09:43,531
+electrones.
+
+272
+00:09:43,931 --> 00:09:46,411
+En el próximo video de electrónica
+
+273
+00:09:46,481 --> 00:09:48,971
+conocerás tres componentes básicos.
+
+274
+00:09:49,099 --> 00:09:51,611
+Pero antes, vamos a medir un árbol
+
+275
+00:09:51,731 --> 00:09:52,891
+sin treparlo.
+
+276
+00:09:54,060 --> 00:09:54,580
+Recuerda:
+
+277
+00:09:54,660 --> 00:09:57,220
+lo que aprendes hoy, te sirve siempre.

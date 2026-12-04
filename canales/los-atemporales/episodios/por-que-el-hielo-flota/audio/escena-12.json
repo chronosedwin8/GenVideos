@@ -1,0 +1,657 @@
+{
+  "num": "12",
+  "titulo": "Curiosidad histórica y reto final",
+  "texto": "¡Portal del tiempo, activado! Destino: Siracusa, hace unos dos mil doscientos años. Aquí está Arquímedes. Cuenta una leyenda que, al meterse en una tina, vio que el agua subía, y gritó: ¡Eureka!, que quiere decir lo encontré. Descubrió que el agua empuja hacia arriba a todo lo que se mete en ella. Ese empujón es igual al peso del agua que el objeto aparta. Y ahora, ¡el reto! Un vaso está lleno hasta el borde, con un hielo flotando. Cuando el hielo se derrita, ¿qué pasará? A: el agua se derrama. B: el nivel baja. C: el nivel queda igual. Mateo dice: ¡se va a derramar! Cinco segundos. ¡Es la C! El hielo ya apartaba exactamente la misma agua en la que se convierte. Pruébalo en casa.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Siracusa, hace unos dos mil doscientos años.{/tempo} Aquí está Arquímedes. Cuenta una leyenda que, al meterse en una tina, vio que el agua subía, y gritó: ¡Eureka!, que quiere decir lo encontré. Descubrió que el agua empuja hacia arriba a todo lo que se mete en ella. Ese empujón es igual al peso del agua que el objeto aparta. Y ahora, ¡el reto! Un vaso está lleno hasta el borde, con un hielo flotando. Cuando el hielo se derrita, ¿qué pasará? A: el agua se derrama. B: el nivel baja. C: el nivel queda igual. Mateo dice: ¡se va a derramar! Cinco segundos. ¡Es la C! El hielo ya apartaba exactamente la misma agua en la que se convierte. Pruébalo en casa.",
+  "modelo": "eleven_v3",
+  "duracion": 63.227,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.709,
+      "fin": 1.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.347,
+      "fin": 2.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.224,
+      "fin": 3.441,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Siracusa,",
+      "inicio": 3.58,
+      "fin": 4.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hace",
+      "inicio": 4.688,
+      "fin": 5.2,
+      "voz": "tempo"
+    },
+    {
+      "texto": "unos",
+      "inicio": 5.264,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos",
+      "inicio": 5.6,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 5.92,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 6.22,
+      "fin": 6.72,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años.",
+      "inicio": 6.816,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.547,
+      "fin": 7.907
+    },
+    {
+      "texto": "está",
+      "inicio": 7.931,
+      "fin": 8.027
+    },
+    {
+      "texto": "Arquímedes.",
+      "inicio": 8.08,
+      "fin": 8.827
+    },
+    {
+      "texto": "Cuenta",
+      "inicio": 9.267,
+      "fin": 9.947
+    },
+    {
+      "texto": "una",
+      "inicio": 9.987,
+      "fin": 10.107
+    },
+    {
+      "texto": "leyenda",
+      "inicio": 10.187,
+      "fin": 10.907
+    },
+    {
+      "texto": "que,",
+      "inicio": 10.987,
+      "fin": 11.267
+    },
+    {
+      "texto": "al",
+      "inicio": 11.28,
+      "fin": 11.307
+    },
+    {
+      "texto": "meterse",
+      "inicio": 11.374,
+      "fin": 11.787
+    },
+    {
+      "texto": "en",
+      "inicio": 11.814,
+      "fin": 11.867
+    },
+    {
+      "texto": "una",
+      "inicio": 11.927,
+      "fin": 12.107
+    },
+    {
+      "texto": "tina,",
+      "inicio": 12.187,
+      "fin": 12.587
+    },
+    {
+      "texto": "vio",
+      "inicio": 12.867,
+      "fin": 13.227
+    },
+    {
+      "texto": "que",
+      "inicio": 13.267,
+      "fin": 13.387
+    },
+    {
+      "texto": "el",
+      "inicio": 13.414,
+      "fin": 13.467
+    },
+    {
+      "texto": "agua",
+      "inicio": 13.515,
+      "fin": 13.707
+    },
+    {
+      "texto": "subía,",
+      "inicio": 13.787,
+      "fin": 14.347
+    },
+    {
+      "texto": "y",
+      "inicio": 14.747,
+      "fin": 15.147
+    },
+    {
+      "texto": "gritó:",
+      "inicio": 15.227,
+      "fin": 15.787
+    },
+    {
+      "texto": "¡Eureka!,",
+      "inicio": 15.947,
+      "fin": 17.467
+    },
+    {
+      "texto": "que",
+      "inicio": 17.507,
+      "fin": 17.627
+    },
+    {
+      "texto": "quiere",
+      "inicio": 17.661,
+      "fin": 17.867
+    },
+    {
+      "texto": "decir",
+      "inicio": 17.947,
+      "fin": 18.347
+    },
+    {
+      "texto": "lo",
+      "inicio": 18.454,
+      "fin": 18.667
+    },
+    {
+      "texto": "encontré.",
+      "inicio": 18.737,
+      "fin": 19.387
+    },
+    {
+      "texto": "Descubrió",
+      "inicio": 19.643,
+      "fin": 20.907
+    },
+    {
+      "texto": "que",
+      "inicio": 20.947,
+      "fin": 21.067
+    },
+    {
+      "texto": "el",
+      "inicio": 21.094,
+      "fin": 21.147
+    },
+    {
+      "texto": "agua",
+      "inicio": 21.195,
+      "fin": 21.387
+    },
+    {
+      "texto": "empuja",
+      "inicio": 21.467,
+      "fin": 21.867
+    },
+    {
+      "texto": "hacia",
+      "inicio": 21.907,
+      "fin": 22.107
+    },
+    {
+      "texto": "arriba",
+      "inicio": 22.134,
+      "fin": 22.507
+    },
+    {
+      "texto": "a",
+      "inicio": 22.667,
+      "fin": 22.827
+    },
+    {
+      "texto": "todo",
+      "inicio": 22.923,
+      "fin": 23.307
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.36,
+      "fin": 23.467
+    },
+    {
+      "texto": "que",
+      "inicio": 23.487,
+      "fin": 23.547
+    },
+    {
+      "texto": "se",
+      "inicio": 23.6,
+      "fin": 23.707
+    },
+    {
+      "texto": "mete",
+      "inicio": 23.767,
+      "fin": 24.027
+    },
+    {
+      "texto": "en",
+      "inicio": 24.054,
+      "fin": 24.107
+    },
+    {
+      "texto": "ella.",
+      "inicio": 24.155,
+      "fin": 24.427
+    },
+    {
+      "texto": "Ese",
+      "inicio": 24.867,
+      "fin": 25.387
+    },
+    {
+      "texto": "empujón",
+      "inicio": 25.467,
+      "fin": 26.107
+    },
+    {
+      "texto": "es",
+      "inicio": 26.294,
+      "fin": 26.667
+    },
+    {
+      "texto": "igual",
+      "inicio": 26.734,
+      "fin": 27.067
+    },
+    {
+      "texto": "al",
+      "inicio": 27.12,
+      "fin": 27.227
+    },
+    {
+      "texto": "peso",
+      "inicio": 27.307,
+      "fin": 27.627
+    },
+    {
+      "texto": "del",
+      "inicio": 27.667,
+      "fin": 27.787
+    },
+    {
+      "texto": "agua",
+      "inicio": 27.867,
+      "fin": 28.187
+    },
+    {
+      "texto": "que",
+      "inicio": 28.247,
+      "fin": 28.427
+    },
+    {
+      "texto": "el",
+      "inicio": 28.454,
+      "fin": 28.507
+    },
+    {
+      "texto": "objeto",
+      "inicio": 28.564,
+      "fin": 28.907
+    },
+    {
+      "texto": "aparta.",
+      "inicio": 28.974,
+      "fin": 29.467
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.027,
+      "fin": 30.587
+    },
+    {
+      "texto": "ahora,",
+      "inicio": 30.654,
+      "fin": 31.067
+    },
+    {
+      "texto": "¡el",
+      "inicio": 31.227,
+      "fin": 31.467
+    },
+    {
+      "texto": "reto!",
+      "inicio": 31.547,
+      "fin": 32.027
+    },
+    {
+      "texto": "Un",
+      "inicio": 32.4,
+      "fin": 33.147
+    },
+    {
+      "texto": "vaso",
+      "inicio": 33.227,
+      "fin": 33.467
+    },
+    {
+      "texto": "está",
+      "inicio": 33.515,
+      "fin": 33.707
+    },
+    {
+      "texto": "lleno",
+      "inicio": 33.755,
+      "fin": 34.067
+    },
+    {
+      "texto": "hasta",
+      "inicio": 34.087,
+      "fin": 34.187
+    },
+    {
+      "texto": "el",
+      "inicio": 34.214,
+      "fin": 34.267
+    },
+    {
+      "texto": "borde,",
+      "inicio": 34.327,
+      "fin": 35.067
+    },
+    {
+      "texto": "con",
+      "inicio": 35.107,
+      "fin": 35.227
+    },
+    {
+      "texto": "un",
+      "inicio": 35.28,
+      "fin": 35.387
+    },
+    {
+      "texto": "hielo",
+      "inicio": 35.427,
+      "fin": 35.707
+    },
+    {
+      "texto": "flotando.",
+      "inicio": 35.76,
+      "fin": 36.427
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 36.587,
+      "fin": 37.547
+    },
+    {
+      "texto": "el",
+      "inicio": 37.574,
+      "fin": 37.627
+    },
+    {
+      "texto": "hielo",
+      "inicio": 37.667,
+      "fin": 37.947
+    },
+    {
+      "texto": "se",
+      "inicio": 38.0,
+      "fin": 38.107
+    },
+    {
+      "texto": "derrita,",
+      "inicio": 38.147,
+      "fin": 38.747
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 38.907,
+      "fin": 39.147
+    },
+    {
+      "texto": "pasará?",
+      "inicio": 39.207,
+      "fin": 39.787
+    },
+    {
+      "texto": "A:",
+      "inicio": 40.507,
+      "fin": 41.587
+    },
+    {
+      "texto": "el",
+      "inicio": 41.707,
+      "fin": 41.947
+    },
+    {
+      "texto": "agua",
+      "inicio": 42.011,
+      "fin": 42.267
+    },
+    {
+      "texto": "se",
+      "inicio": 42.32,
+      "fin": 42.427
+    },
+    {
+      "texto": "derrama.",
+      "inicio": 42.467,
+      "fin": 42.987
+    },
+    {
+      "texto": "B:",
+      "inicio": 43.627,
+      "fin": 44.347
+    },
+    {
+      "texto": "el",
+      "inicio": 44.587,
+      "fin": 45.067
+    },
+    {
+      "texto": "nivel",
+      "inicio": 45.134,
+      "fin": 45.467
+    },
+    {
+      "texto": "baja.",
+      "inicio": 45.563,
+      "fin": 46.027
+    },
+    {
+      "texto": "C:",
+      "inicio": 46.707,
+      "fin": 47.467
+    },
+    {
+      "texto": "el",
+      "inicio": 47.707,
+      "fin": 48.187
+    },
+    {
+      "texto": "nivel",
+      "inicio": 48.267,
+      "fin": 48.667
+    },
+    {
+      "texto": "queda",
+      "inicio": 48.734,
+      "fin": 49.067
+    },
+    {
+      "texto": "igual.",
+      "inicio": 49.134,
+      "fin": 49.547
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 49.851,
+      "fin": 51.147
+    },
+    {
+      "texto": "dice:",
+      "inicio": 51.227,
+      "fin": 51.627
+    },
+    {
+      "texto": "¡se",
+      "inicio": 51.787,
+      "fin": 52.027
+    },
+    {
+      "texto": "va",
+      "inicio": 52.08,
+      "fin": 52.187
+    },
+    {
+      "texto": "a",
+      "inicio": 52.207,
+      "fin": 52.227
+    },
+    {
+      "texto": "derramar!",
+      "inicio": 52.247,
+      "fin": 52.827
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 52.967,
+      "fin": 53.547
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 53.627,
+      "fin": 54.347
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 54.987,
+      "fin": 55.787
+    },
+    {
+      "texto": "la",
+      "inicio": 55.84,
+      "fin": 55.947
+    },
+    {
+      "texto": "C!",
+      "inicio": 56.107,
+      "fin": 56.427
+    },
+    {
+      "texto": "El",
+      "inicio": 56.747,
+      "fin": 57.387
+    },
+    {
+      "texto": "hielo",
+      "inicio": 57.467,
+      "fin": 57.787
+    },
+    {
+      "texto": "ya",
+      "inicio": 57.84,
+      "fin": 57.947
+    },
+    {
+      "texto": "apartaba",
+      "inicio": 58.014,
+      "fin": 58.507
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 58.6,
+      "fin": 59.467
+    },
+    {
+      "texto": "la",
+      "inicio": 59.52,
+      "fin": 59.627
+    },
+    {
+      "texto": "misma",
+      "inicio": 59.68,
+      "fin": 59.947
+    },
+    {
+      "texto": "agua",
+      "inicio": 60.027,
+      "fin": 60.347
+    },
+    {
+      "texto": "en",
+      "inicio": 60.427,
+      "fin": 60.587
+    },
+    {
+      "texto": "la",
+      "inicio": 60.614,
+      "fin": 60.667
+    },
+    {
+      "texto": "que",
+      "inicio": 60.707,
+      "fin": 60.827
+    },
+    {
+      "texto": "se",
+      "inicio": 60.88,
+      "fin": 60.987
+    },
+    {
+      "texto": "convierte.",
+      "inicio": 61.035,
+      "fin": 61.707
+    },
+    {
+      "texto": "Pruébalo",
+      "inicio": 61.867,
+      "fin": 62.587
+    },
+    {
+      "texto": "en",
+      "inicio": 62.64,
+      "fin": 62.747
+    },
+    {
+      "texto": "casa.",
+      "inicio": 62.811,
+      "fin": 63.227
+    }
+  ]
+}

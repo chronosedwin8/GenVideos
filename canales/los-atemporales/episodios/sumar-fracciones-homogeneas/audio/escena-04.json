@@ -1,0 +1,380 @@
+{
+  "num": "04",
+  "titulo": "Misión 1: juntar pedazos",
+  "texto": "¡Tempo, activa la máquina del tiempo! Misión número uno: juntar pedazos. Volvamos a la pizza. Tiene ocho pedazos iguales, así que cada pedazo es un octavo. Sofi se comió dos octavos. Pintamos dos pedazos de azul. Mateo se comió tres octavos. Pintamos tres pedazos de naranja. Ahora cuenta todos los pedazos pintados. Uno, dos, tres, cuatro, cinco. ¡Cinco! ¿Y siguen siendo octavos? Sí, la pizza sigue cortada en ocho. Entonces se comieron cinco octavos.",
+  "texto_tts": "[excited] ¡Tempo, activa la máquina del tiempo! Misión número uno: juntar pedazos. Volvamos a la pizza. Tiene ocho pedazos iguales, así que cada pedazo es un octavo. Sofi se comió dos octavos. Pintamos dos pedazos de azul. Mateo se comió tres octavos. Pintamos tres pedazos de naranja. Ahora cuenta todos los pedazos pintados. Uno, dos, tres, cuatro, cinco. ¡Cinco! ¿Y siguen siendo octavos? Sí, la pizza sigue cortada en ocho. Entonces se comieron cinco octavos.",
+  "modelo": "eleven_v3",
+  "duracion": 42.8,
+  "palabras": [
+    {
+      "texto": "¡Tempo,",
+      "inicio": 0.3,
+      "fin": 0.72
+    },
+    {
+      "texto": "activa",
+      "inicio": 0.84,
+      "fin": 1.52
+    },
+    {
+      "texto": "la",
+      "inicio": 1.547,
+      "fin": 1.6
+    },
+    {
+      "texto": "máquina",
+      "inicio": 1.653,
+      "fin": 2.0
+    },
+    {
+      "texto": "del",
+      "inicio": 2.04,
+      "fin": 2.16
+    },
+    {
+      "texto": "tiempo!",
+      "inicio": 2.24,
+      "fin": 2.8
+    },
+    {
+      "texto": "Misión",
+      "inicio": 2.96,
+      "fin": 3.68
+    },
+    {
+      "texto": "número",
+      "inicio": 3.737,
+      "fin": 4.08
+    },
+    {
+      "texto": "uno:",
+      "inicio": 4.16,
+      "fin": 4.48
+    },
+    {
+      "texto": "juntar",
+      "inicio": 4.6,
+      "fin": 5.2
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 5.28,
+      "fin": 6.24
+    },
+    {
+      "texto": "Volvamos",
+      "inicio": 6.38,
+      "fin": 7.04
+    },
+    {
+      "texto": "a",
+      "inicio": 7.08,
+      "fin": 7.12
+    },
+    {
+      "texto": "la",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "pizza.",
+      "inicio": 7.347,
+      "fin": 7.84
+    },
+    {
+      "texto": "Tiene",
+      "inicio": 7.973,
+      "fin": 8.4
+    },
+    {
+      "texto": "ocho",
+      "inicio": 8.56,
+      "fin": 8.88
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 8.94,
+      "fin": 9.36
+    },
+    {
+      "texto": "iguales,",
+      "inicio": 9.413,
+      "fin": 10.08
+    },
+    {
+      "texto": "así",
+      "inicio": 10.14,
+      "fin": 10.32
+    },
+    {
+      "texto": "que",
+      "inicio": 10.38,
+      "fin": 10.56
+    },
+    {
+      "texto": "cada",
+      "inicio": 10.608,
+      "fin": 10.8
+    },
+    {
+      "texto": "pedazo",
+      "inicio": 10.86,
+      "fin": 11.36
+    },
+    {
+      "texto": "es",
+      "inicio": 11.493,
+      "fin": 11.76
+    },
+    {
+      "texto": "un",
+      "inicio": 11.787,
+      "fin": 11.84
+    },
+    {
+      "texto": "octavo.",
+      "inicio": 11.92,
+      "fin": 12.48
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 12.7,
+      "fin": 13.44
+    },
+    {
+      "texto": "se",
+      "inicio": 13.52,
+      "fin": 13.68
+    },
+    {
+      "texto": "comió",
+      "inicio": 13.72,
+      "fin": 14.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 14.1,
+      "fin": 14.4
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 14.48,
+      "fin": 15.28
+    },
+    {
+      "texto": "Pintamos",
+      "inicio": 15.48,
+      "fin": 16.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.34,
+      "fin": 16.64
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 16.7,
+      "fin": 17.12
+    },
+    {
+      "texto": "de",
+      "inicio": 17.147,
+      "fin": 17.2
+    },
+    {
+      "texto": "azul.",
+      "inicio": 17.253,
+      "fin": 17.68
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 17.872,
+      "fin": 18.8
+    },
+    {
+      "texto": "se",
+      "inicio": 18.907,
+      "fin": 19.12
+    },
+    {
+      "texto": "comió",
+      "inicio": 19.18,
+      "fin": 19.6
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.696,
+      "fin": 20.08
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 20.16,
+      "fin": 20.88
+    },
+    {
+      "texto": "Pintamos",
+      "inicio": 21.08,
+      "fin": 21.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 21.92,
+      "fin": 22.24
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 22.3,
+      "fin": 22.72
+    },
+    {
+      "texto": "de",
+      "inicio": 22.747,
+      "fin": 22.8
+    },
+    {
+      "texto": "naranja.",
+      "inicio": 22.84,
+      "fin": 23.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 23.76,
+      "fin": 24.4
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 24.457,
+      "fin": 24.8
+    },
+    {
+      "texto": "todos",
+      "inicio": 24.893,
+      "fin": 25.36
+    },
+    {
+      "texto": "los",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "pedazos",
+      "inicio": 25.56,
+      "fin": 25.92
+    },
+    {
+      "texto": "pintados.",
+      "inicio": 26.0,
+      "fin": 26.8
+    },
+    {
+      "texto": "Uno,",
+      "inicio": 27.0,
+      "fin": 28.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 28.36,
+      "fin": 29.36
+    },
+    {
+      "texto": "tres,",
+      "inicio": 29.456,
+      "fin": 30.48
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 30.549,
+      "fin": 31.76
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 31.88,
+      "fin": 32.56
+    },
+    {
+      "texto": "¡Cinco!",
+      "inicio": 32.8,
+      "fin": 33.76
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 33.96,
+      "fin": 34.32
+    },
+    {
+      "texto": "siguen",
+      "inicio": 34.36,
+      "fin": 34.64
+    },
+    {
+      "texto": "siendo",
+      "inicio": 34.686,
+      "fin": 34.96
+    },
+    {
+      "texto": "octavos?",
+      "inicio": 35.02,
+      "fin": 35.84
+    },
+    {
+      "texto": "Sí,",
+      "inicio": 36.08,
+      "fin": 36.56
+    },
+    {
+      "texto": "la",
+      "inicio": 36.693,
+      "fin": 36.96
+    },
+    {
+      "texto": "pizza",
+      "inicio": 37.04,
+      "fin": 37.44
+    },
+    {
+      "texto": "sigue",
+      "inicio": 37.507,
+      "fin": 37.84
+    },
+    {
+      "texto": "cortada",
+      "inicio": 37.904,
+      "fin": 38.32
+    },
+    {
+      "texto": "en",
+      "inicio": 38.347,
+      "fin": 38.4
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 38.52,
+      "fin": 38.88
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 39.02,
+      "fin": 39.92
+    },
+    {
+      "texto": "se",
+      "inicio": 40.0,
+      "fin": 40.16
+    },
+    {
+      "texto": "comieron",
+      "inicio": 40.22,
+      "fin": 40.8
+    },
+    {
+      "texto": "cinco",
+      "inicio": 40.947,
+      "fin": 41.68
+    },
+    {
+      "texto": "octavos.",
+      "inicio": 41.8,
+      "fin": 42.8
+    }
+  ]
+}

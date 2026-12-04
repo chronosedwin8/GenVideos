@@ -1,0 +1,400 @@
+{
+  "num": "10",
+  "titulo": "Cuidado: la mariposa a veces da números grandes",
+  "texto": "Pero ojo con la mariposa. Sumemos un cuarto más un sexto. Uno por seis, seis. Cuatro por uno, cuatro. Seis más cuatro, diez. Y cuatro por seis, veinticuatro. Diez veinticuatroavos. Está bien, pero se puede simplificar: divido arriba y abajo entre dos, y me da cinco doceavos. Con el mínimo común múltiplo, que es doce, llegaba directo: tres doceavos más dos doceavos, cinco doceavos. Los dos caminos sirven. Si usas la mariposa, al final revisa si puedes simplificar.",
+  "texto_tts": "Pero ojo con la mariposa. Sumemos un cuarto más un sexto. Uno por seis, seis. Cuatro por uno, cuatro. Seis más cuatro, diez. Y cuatro por seis, veinticuatro. Diez veinticuatroavos. Está bien, pero se puede simplificar: divido arriba y abajo entre dos, y me da cinco doceavos. Con el mínimo común múltiplo, que es doce, llegaba directo: tres doceavos más dos doceavos, cinco doceavos. Los dos caminos sirven. Si usas la mariposa, al final revisa si puedes simplificar.",
+  "modelo": "eleven_v3",
+  "duracion": 36.16,
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "ojo",
+      "inicio": 0.24,
+      "fin": 0.4
+    },
+    {
+      "texto": "con",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "la",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "mariposa.",
+      "inicio": 0.68,
+      "fin": 1.28
+    },
+    {
+      "texto": "Sumemos",
+      "inicio": 1.38,
+      "fin": 1.84
+    },
+    {
+      "texto": "un",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 1.973,
+      "fin": 2.32
+    },
+    {
+      "texto": "más",
+      "inicio": 2.36,
+      "fin": 2.48
+    },
+    {
+      "texto": "un",
+      "inicio": 2.533,
+      "fin": 2.64
+    },
+    {
+      "texto": "sexto.",
+      "inicio": 2.72,
+      "fin": 3.28
+    },
+    {
+      "texto": "Uno",
+      "inicio": 3.48,
+      "fin": 4.08
+    },
+    {
+      "texto": "por",
+      "inicio": 4.12,
+      "fin": 4.24
+    },
+    {
+      "texto": "seis,",
+      "inicio": 4.32,
+      "fin": 4.88
+    },
+    {
+      "texto": "seis.",
+      "inicio": 4.96,
+      "fin": 5.36
+    },
+    {
+      "texto": "Cuatro",
+      "inicio": 5.493,
+      "fin": 5.92
+    },
+    {
+      "texto": "por",
+      "inicio": 5.98,
+      "fin": 6.16
+    },
+    {
+      "texto": "uno,",
+      "inicio": 6.22,
+      "fin": 6.64
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 6.697,
+      "fin": 7.52
+    },
+    {
+      "texto": "Seis",
+      "inicio": 7.547,
+      "fin": 7.68
+    },
+    {
+      "texto": "más",
+      "inicio": 7.74,
+      "fin": 7.92
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 7.966,
+      "fin": 8.72
+    },
+    {
+      "texto": "diez.",
+      "inicio": 8.78,
+      "fin": 9.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 9.52,
+      "fin": 9.76
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 9.806,
+      "fin": 10.08
+    },
+    {
+      "texto": "por",
+      "inicio": 10.14,
+      "fin": 10.32
+    },
+    {
+      "texto": "seis,",
+      "inicio": 10.384,
+      "fin": 11.12
+    },
+    {
+      "texto": "veinticuatro.",
+      "inicio": 11.147,
+      "fin": 11.92
+    },
+    {
+      "texto": "Diez",
+      "inicio": 12.18,
+      "fin": 13.04
+    },
+    {
+      "texto": "veinticuatroavos.",
+      "inicio": 13.2,
+      "fin": 14.72
+    },
+    {
+      "texto": "Está",
+      "inicio": 14.82,
+      "fin": 15.2
+    },
+    {
+      "texto": "bien,",
+      "inicio": 15.248,
+      "fin": 16.08
+    },
+    {
+      "texto": "pero",
+      "inicio": 16.112,
+      "fin": 16.24
+    },
+    {
+      "texto": "se",
+      "inicio": 16.267,
+      "fin": 16.32
+    },
+    {
+      "texto": "puede",
+      "inicio": 16.36,
+      "fin": 16.56
+    },
+    {
+      "texto": "simplificar:",
+      "inicio": 16.6,
+      "fin": 17.52
+    },
+    {
+      "texto": "divido",
+      "inicio": 17.56,
+      "fin": 17.84
+    },
+    {
+      "texto": "arriba",
+      "inicio": 17.893,
+      "fin": 18.16
+    },
+    {
+      "texto": "y",
+      "inicio": 18.24,
+      "fin": 18.32
+    },
+    {
+      "texto": "abajo",
+      "inicio": 18.347,
+      "fin": 18.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 18.613,
+      "fin": 18.88
+    },
+    {
+      "texto": "dos,",
+      "inicio": 18.96,
+      "fin": 19.44
+    },
+    {
+      "texto": "y",
+      "inicio": 19.48,
+      "fin": 19.52
+    },
+    {
+      "texto": "me",
+      "inicio": 19.573,
+      "fin": 19.68
+    },
+    {
+      "texto": "da",
+      "inicio": 19.813,
+      "fin": 20.08
+    },
+    {
+      "texto": "cinco",
+      "inicio": 20.2,
+      "fin": 20.8
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 20.907,
+      "fin": 21.84
+    },
+    {
+      "texto": "Con",
+      "inicio": 22.04,
+      "fin": 22.64
+    },
+    {
+      "texto": "el",
+      "inicio": 22.693,
+      "fin": 22.8
+    },
+    {
+      "texto": "mínimo",
+      "inicio": 22.857,
+      "fin": 23.2
+    },
+    {
+      "texto": "común",
+      "inicio": 23.26,
+      "fin": 23.52
+    },
+    {
+      "texto": "múltiplo,",
+      "inicio": 23.573,
+      "fin": 24.08
+    },
+    {
+      "texto": "que",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "es",
+      "inicio": 24.267,
+      "fin": 24.32
+    },
+    {
+      "texto": "doce,",
+      "inicio": 24.4,
+      "fin": 24.96
+    },
+    {
+      "texto": "llegaba",
+      "inicio": 25.008,
+      "fin": 25.36
+    },
+    {
+      "texto": "directo:",
+      "inicio": 25.429,
+      "fin": 26.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 26.512,
+      "fin": 26.64
+    },
+    {
+      "texto": "doceavos",
+      "inicio": 26.693,
+      "fin": 27.36
+    },
+    {
+      "texto": "más",
+      "inicio": 27.42,
+      "fin": 27.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.66,
+      "fin": 27.84
+    },
+    {
+      "texto": "doceavos,",
+      "inicio": 27.92,
+      "fin": 29.04
+    },
+    {
+      "texto": "cinco",
+      "inicio": 29.093,
+      "fin": 29.36
+    },
+    {
+      "texto": "doceavos.",
+      "inicio": 29.44,
+      "fin": 30.24
+    },
+    {
+      "texto": "Los",
+      "inicio": 30.4,
+      "fin": 30.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.92,
+      "fin": 31.04
+    },
+    {
+      "texto": "caminos",
+      "inicio": 31.1,
+      "fin": 31.52
+    },
+    {
+      "texto": "sirven.",
+      "inicio": 31.58,
+      "fin": 32.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 32.48,
+      "fin": 32.72
+    },
+    {
+      "texto": "usas",
+      "inicio": 32.8,
+      "fin": 33.04
+    },
+    {
+      "texto": "la",
+      "inicio": 33.067,
+      "fin": 33.12
+    },
+    {
+      "texto": "mariposa,",
+      "inicio": 33.16,
+      "fin": 33.92
+    },
+    {
+      "texto": "al",
+      "inicio": 33.973,
+      "fin": 34.08
+    },
+    {
+      "texto": "final",
+      "inicio": 34.133,
+      "fin": 34.4
+    },
+    {
+      "texto": "revisa",
+      "inicio": 34.48,
+      "fin": 34.96
+    },
+    {
+      "texto": "si",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "puedes",
+      "inicio": 35.166,
+      "fin": 35.44
+    },
+    {
+      "texto": "simplificar.",
+      "inicio": 35.48,
+      "fin": 36.16
+    }
+  ]
+}

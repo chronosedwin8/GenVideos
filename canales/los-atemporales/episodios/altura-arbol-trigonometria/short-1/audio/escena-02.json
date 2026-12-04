@@ -1,0 +1,340 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Párate a veinte metros y mide el ángulo hasta la punta: treinta y cinco grados. La tangente de treinta y cinco es cero coma siete. Veinte por cero coma siete da catorce metros. Súmale la altura de tus ojos, un metro y medio, y el árbol mide quince metros y medio. Eso es trigonometría. Revisa que tu calculadora esté en grados, no en radianes.",
+  "texto_tts": "Párate a veinte metros y mide el ángulo hasta la punta: treinta y cinco grados. La tangente de treinta y cinco es cero coma siete. Veinte por cero coma siete da catorce metros. Súmale la altura de tus ojos, un metro y medio, y el árbol mide quince metros y medio. Eso es trigonometría. {tempo}Revisa que tu calculadora esté en grados, no en radianes.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 25.69,
+  "palabras": [
+    {
+      "texto": "Párate",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "a",
+      "inicio": 0.36,
+      "fin": 0.4
+    },
+    {
+      "texto": "veinte",
+      "inicio": 0.427,
+      "fin": 0.64
+    },
+    {
+      "texto": "metros",
+      "inicio": 0.72,
+      "fin": 1.2
+    },
+    {
+      "texto": "y",
+      "inicio": 1.32,
+      "fin": 1.44
+    },
+    {
+      "texto": "mide",
+      "inicio": 1.52,
+      "fin": 1.76
+    },
+    {
+      "texto": "el",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 1.88,
+      "fin": 2.24
+    },
+    {
+      "texto": "hasta",
+      "inicio": 2.28,
+      "fin": 2.48
+    },
+    {
+      "texto": "la",
+      "inicio": 2.507,
+      "fin": 2.56
+    },
+    {
+      "texto": "punta:",
+      "inicio": 2.66,
+      "fin": 3.6
+    },
+    {
+      "texto": "treinta",
+      "inicio": 3.62,
+      "fin": 3.92
+    },
+    {
+      "texto": "y",
+      "inicio": 4.0,
+      "fin": 4.08
+    },
+    {
+      "texto": "cinco",
+      "inicio": 4.133,
+      "fin": 4.4
+    },
+    {
+      "texto": "grados.",
+      "inicio": 4.48,
+      "fin": 5.12
+    },
+    {
+      "texto": "La",
+      "inicio": 5.387,
+      "fin": 5.92
+    },
+    {
+      "texto": "tangente",
+      "inicio": 5.968,
+      "fin": 6.4
+    },
+    {
+      "texto": "de",
+      "inicio": 6.427,
+      "fin": 6.48
+    },
+    {
+      "texto": "treinta",
+      "inicio": 6.52,
+      "fin": 6.8
+    },
+    {
+      "texto": "y",
+      "inicio": 6.88,
+      "fin": 6.96
+    },
+    {
+      "texto": "cinco",
+      "inicio": 7.0,
+      "fin": 7.2
+    },
+    {
+      "texto": "es",
+      "inicio": 7.28,
+      "fin": 7.44
+    },
+    {
+      "texto": "cero",
+      "inicio": 7.441,
+      "fin": 7.601
+    },
+    {
+      "texto": "coma",
+      "inicio": 7.665,
+      "fin": 7.921
+    },
+    {
+      "texto": "siete.",
+      "inicio": 7.961,
+      "fin": 8.481
+    },
+    {
+      "texto": "Veinte",
+      "inicio": 8.774,
+      "fin": 9.521
+    },
+    {
+      "texto": "por",
+      "inicio": 9.581,
+      "fin": 9.761
+    },
+    {
+      "texto": "cero",
+      "inicio": 9.841,
+      "fin": 10.001
+    },
+    {
+      "texto": "coma",
+      "inicio": 10.065,
+      "fin": 10.321
+    },
+    {
+      "texto": "siete",
+      "inicio": 10.361,
+      "fin": 10.561
+    },
+    {
+      "texto": "da",
+      "inicio": 10.668,
+      "fin": 10.881
+    },
+    {
+      "texto": "catorce",
+      "inicio": 10.921,
+      "fin": 11.361
+    },
+    {
+      "texto": "metros.",
+      "inicio": 11.452,
+      "fin": 12.081
+    },
+    {
+      "texto": "Súmale",
+      "inicio": 12.481,
+      "fin": 13.121
+    },
+    {
+      "texto": "la",
+      "inicio": 13.148,
+      "fin": 13.201
+    },
+    {
+      "texto": "altura",
+      "inicio": 13.247,
+      "fin": 13.521
+    },
+    {
+      "texto": "de",
+      "inicio": 13.548,
+      "fin": 13.601
+    },
+    {
+      "texto": "tus",
+      "inicio": 13.641,
+      "fin": 13.761
+    },
+    {
+      "texto": "ojos,",
+      "inicio": 13.841,
+      "fin": 14.321
+    },
+    {
+      "texto": "un",
+      "inicio": 14.374,
+      "fin": 14.481
+    },
+    {
+      "texto": "metro",
+      "inicio": 14.534,
+      "fin": 14.801
+    },
+    {
+      "texto": "y",
+      "inicio": 14.841,
+      "fin": 14.881
+    },
+    {
+      "texto": "medio,",
+      "inicio": 14.948,
+      "fin": 15.761
+    },
+    {
+      "texto": "y",
+      "inicio": 15.801,
+      "fin": 15.841
+    },
+    {
+      "texto": "el",
+      "inicio": 15.894,
+      "fin": 16.001
+    },
+    {
+      "texto": "árbol",
+      "inicio": 16.041,
+      "fin": 16.321
+    },
+    {
+      "texto": "mide",
+      "inicio": 16.401,
+      "fin": 16.721
+    },
+    {
+      "texto": "quince",
+      "inicio": 16.854,
+      "fin": 17.361
+    },
+    {
+      "texto": "metros",
+      "inicio": 17.441,
+      "fin": 17.921
+    },
+    {
+      "texto": "y",
+      "inicio": 18.041,
+      "fin": 18.161
+    },
+    {
+      "texto": "medio.",
+      "inicio": 18.228,
+      "fin": 18.641
+    },
+    {
+      "texto": "Eso",
+      "inicio": 18.921,
+      "fin": 19.441
+    },
+    {
+      "texto": "es",
+      "inicio": 19.574,
+      "fin": 19.841
+    },
+    {
+      "texto": "trigonometría.",
+      "inicio": 19.889,
+      "fin": 20.721
+    },
+    {
+      "texto": "Revisa",
+      "inicio": 20.97,
+      "fin": 21.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "que",
+      "inicio": 21.49,
+      "fin": 21.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.69,
+      "fin": 21.85,
+      "voz": "tempo"
+    },
+    {
+      "texto": "calculadora",
+      "inicio": 21.907,
+      "fin": 22.57,
+      "voz": "tempo"
+    },
+    {
+      "texto": "esté",
+      "inicio": 22.67,
+      "fin": 23.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 23.103,
+      "fin": 23.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "grados,",
+      "inicio": 23.263,
+      "fin": 24.17,
+      "voz": "tempo"
+    },
+    {
+      "texto": "no",
+      "inicio": 24.277,
+      "fin": 24.49,
+      "voz": "tempo"
+    },
+    {
+      "texto": "en",
+      "inicio": 24.543,
+      "fin": 24.65,
+      "voz": "tempo"
+    },
+    {
+      "texto": "radianes.",
+      "inicio": 24.71,
+      "fin": 25.69,
+      "voz": "tempo"
+    }
+  ]
+}

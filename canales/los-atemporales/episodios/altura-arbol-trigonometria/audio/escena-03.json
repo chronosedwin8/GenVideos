@@ -1,0 +1,600 @@
+{
+  "num": "03",
+  "titulo": "El triángulo escondido",
+  "texto": "El primer paso es ver el triángulo que está escondido. Párate a cierta distancia del árbol y mira hacia la punta. Tu mirada es una línea inclinada. El suelo, entre tú y el árbol, es una línea horizontal. Y el tronco es una línea vertical. Las tres forman un triángulo rectángulo, porque el tronco y el suelo forman un ángulo de noventa grados. En ese triángulo, la altura del árbol es el cateto opuesto al ángulo de tu mirada. La distancia en el suelo es el cateto adyacente. Y la línea de tu mirada es la hipotenusa, el lado más largo. Tú puedes medir la distancia en el suelo. Lo que no puedes medir directamente es la altura.",
+  "texto_tts": "El primer paso es ver el triángulo que está escondido. Párate a cierta distancia del árbol y mira hacia la punta. Tu mirada es una línea inclinada. El suelo, entre tú y el árbol, es una línea horizontal. Y el tronco es una línea vertical. Las tres forman un triángulo rectángulo, porque el tronco y el suelo forman un ángulo de noventa grados. En ese triángulo, la altura del árbol es el cateto opuesto al ángulo de tu mirada. La distancia en el suelo es el cateto adyacente. Y la línea de tu mirada es la hipotenusa, el lado más largo. Tú puedes medir la distancia en el suelo. Lo que no puedes medir directamente es la altura.",
+  "modelo": "eleven_v3",
+  "duracion": 48.32,
+  "palabras": [
+    {
+      "texto": "El",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "primer",
+      "inicio": 0.137,
+      "fin": 0.48
+    },
+    {
+      "texto": "paso",
+      "inicio": 0.544,
+      "fin": 0.8
+    },
+    {
+      "texto": "es",
+      "inicio": 0.853,
+      "fin": 0.96
+    },
+    {
+      "texto": "ver",
+      "inicio": 1.0,
+      "fin": 1.12
+    },
+    {
+      "texto": "el",
+      "inicio": 1.173,
+      "fin": 1.28
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 1.34,
+      "fin": 1.92
+    },
+    {
+      "texto": "que",
+      "inicio": 1.96,
+      "fin": 2.08
+    },
+    {
+      "texto": "está",
+      "inicio": 2.112,
+      "fin": 2.24
+    },
+    {
+      "texto": "escondido.",
+      "inicio": 2.293,
+      "fin": 3.64
+    },
+    {
+      "texto": "Párate",
+      "inicio": 3.98,
+      "fin": 4.56
+    },
+    {
+      "texto": "a",
+      "inicio": 4.6,
+      "fin": 4.64
+    },
+    {
+      "texto": "cierta",
+      "inicio": 4.667,
+      "fin": 5.04
+    },
+    {
+      "texto": "distancia",
+      "inicio": 5.096,
+      "fin": 5.6
+    },
+    {
+      "texto": "del",
+      "inicio": 5.66,
+      "fin": 5.84
+    },
+    {
+      "texto": "árbol",
+      "inicio": 5.88,
+      "fin": 6.48
+    },
+    {
+      "texto": "y",
+      "inicio": 6.52,
+      "fin": 6.56
+    },
+    {
+      "texto": "mira",
+      "inicio": 6.6,
+      "fin": 6.8
+    },
+    {
+      "texto": "hacia",
+      "inicio": 6.84,
+      "fin": 7.04
+    },
+    {
+      "texto": "la",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "punta.",
+      "inicio": 7.2,
+      "fin": 8.4
+    },
+    {
+      "texto": "Tu",
+      "inicio": 8.613,
+      "fin": 9.04
+    },
+    {
+      "texto": "mirada",
+      "inicio": 9.08,
+      "fin": 9.36
+    },
+    {
+      "texto": "es",
+      "inicio": 9.413,
+      "fin": 9.52
+    },
+    {
+      "texto": "una",
+      "inicio": 9.56,
+      "fin": 9.68
+    },
+    {
+      "texto": "línea",
+      "inicio": 9.72,
+      "fin": 9.92
+    },
+    {
+      "texto": "inclinada.",
+      "inicio": 9.968,
+      "fin": 10.641
+    },
+    {
+      "texto": "El",
+      "inicio": 11.013,
+      "fin": 11.76
+    },
+    {
+      "texto": "suelo,",
+      "inicio": 11.84,
+      "fin": 12.48
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.507,
+      "fin": 12.64
+    },
+    {
+      "texto": "tú",
+      "inicio": 12.72,
+      "fin": 12.88
+    },
+    {
+      "texto": "y",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "texto": "el",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "árbol,",
+      "inicio": 13.08,
+      "fin": 13.68
+    },
+    {
+      "texto": "es",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "una",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "línea",
+      "inicio": 13.973,
+      "fin": 14.24
+    },
+    {
+      "texto": "horizontal.",
+      "inicio": 14.313,
+      "fin": 15.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.56,
+      "fin": 16.0
+    },
+    {
+      "texto": "el",
+      "inicio": 16.053,
+      "fin": 16.16
+    },
+    {
+      "texto": "tronco",
+      "inicio": 16.24,
+      "fin": 16.8
+    },
+    {
+      "texto": "es",
+      "inicio": 16.907,
+      "fin": 17.12
+    },
+    {
+      "texto": "una",
+      "inicio": 17.16,
+      "fin": 17.28
+    },
+    {
+      "texto": "línea",
+      "inicio": 17.32,
+      "fin": 17.52
+    },
+    {
+      "texto": "vertical.",
+      "inicio": 17.6,
+      "fin": 18.32
+    },
+    {
+      "texto": "Las",
+      "inicio": 18.66,
+      "fin": 19.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 19.76,
+      "fin": 20.08
+    },
+    {
+      "texto": "forman",
+      "inicio": 20.144,
+      "fin": 20.56
+    },
+    {
+      "texto": "un",
+      "inicio": 20.587,
+      "fin": 20.64
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 20.68,
+      "fin": 21.12
+    },
+    {
+      "texto": "rectángulo,",
+      "inicio": 21.2,
+      "fin": 22.0
+    },
+    {
+      "texto": "porque",
+      "inicio": 22.126,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "tronco",
+      "inicio": 23.067,
+      "fin": 23.6
+    },
+    {
+      "texto": "y",
+      "inicio": 23.64,
+      "fin": 23.68
+    },
+    {
+      "texto": "el",
+      "inicio": 23.707,
+      "fin": 23.76
+    },
+    {
+      "texto": "suelo",
+      "inicio": 23.84,
+      "fin": 24.24
+    },
+    {
+      "texto": "forman",
+      "inicio": 24.32,
+      "fin": 24.8
+    },
+    {
+      "texto": "un",
+      "inicio": 24.827,
+      "fin": 24.88
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 24.92,
+      "fin": 25.28
+    },
+    {
+      "texto": "de",
+      "inicio": 25.333,
+      "fin": 25.44
+    },
+    {
+      "texto": "noventa",
+      "inicio": 25.467,
+      "fin": 25.84
+    },
+    {
+      "texto": "grados.",
+      "inicio": 25.92,
+      "fin": 26.56
+    },
+    {
+      "texto": "En",
+      "inicio": 26.933,
+      "fin": 27.68
+    },
+    {
+      "texto": "ese",
+      "inicio": 27.74,
+      "fin": 27.92
+    },
+    {
+      "texto": "triángulo,",
+      "inicio": 27.98,
+      "fin": 28.8
+    },
+    {
+      "texto": "la",
+      "inicio": 28.827,
+      "fin": 28.88
+    },
+    {
+      "texto": "altura",
+      "inicio": 28.937,
+      "fin": 29.28
+    },
+    {
+      "texto": "del",
+      "inicio": 29.32,
+      "fin": 29.44
+    },
+    {
+      "texto": "árbol",
+      "inicio": 29.52,
+      "fin": 30.08
+    },
+    {
+      "texto": "es",
+      "inicio": 30.187,
+      "fin": 30.4
+    },
+    {
+      "texto": "el",
+      "inicio": 30.453,
+      "fin": 30.56
+    },
+    {
+      "texto": "cateto",
+      "inicio": 30.62,
+      "fin": 31.04
+    },
+    {
+      "texto": "opuesto",
+      "inicio": 31.12,
+      "fin": 31.84
+    },
+    {
+      "texto": "al",
+      "inicio": 31.893,
+      "fin": 32.0
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 32.04,
+      "fin": 32.4
+    },
+    {
+      "texto": "de",
+      "inicio": 32.427,
+      "fin": 32.48
+    },
+    {
+      "texto": "tu",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "mirada.",
+      "inicio": 32.68,
+      "fin": 33.8
+    },
+    {
+      "texto": "La",
+      "inicio": 34.027,
+      "fin": 34.48
+    },
+    {
+      "texto": "distancia",
+      "inicio": 34.536,
+      "fin": 35.04
+    },
+    {
+      "texto": "en",
+      "inicio": 35.067,
+      "fin": 35.12
+    },
+    {
+      "texto": "el",
+      "inicio": 35.147,
+      "fin": 35.2
+    },
+    {
+      "texto": "suelo",
+      "inicio": 35.307,
+      "fin": 35.84
+    },
+    {
+      "texto": "es",
+      "inicio": 35.893,
+      "fin": 36.0
+    },
+    {
+      "texto": "el",
+      "inicio": 36.053,
+      "fin": 36.16
+    },
+    {
+      "texto": "cateto",
+      "inicio": 36.2,
+      "fin": 36.48
+    },
+    {
+      "texto": "adyacente.",
+      "inicio": 36.533,
+      "fin": 38.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.28,
+      "fin": 38.32
+    },
+    {
+      "texto": "la",
+      "inicio": 38.347,
+      "fin": 38.4
+    },
+    {
+      "texto": "línea",
+      "inicio": 38.453,
+      "fin": 38.72
+    },
+    {
+      "texto": "de",
+      "inicio": 38.747,
+      "fin": 38.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 38.853,
+      "fin": 38.96
+    },
+    {
+      "texto": "mirada",
+      "inicio": 39.02,
+      "fin": 39.44
+    },
+    {
+      "texto": "es",
+      "inicio": 39.547,
+      "fin": 39.76
+    },
+    {
+      "texto": "la",
+      "inicio": 39.787,
+      "fin": 39.84
+    },
+    {
+      "texto": "hipotenusa,",
+      "inicio": 39.88,
+      "fin": 40.8
+    },
+    {
+      "texto": "el",
+      "inicio": 40.853,
+      "fin": 40.96
+    },
+    {
+      "texto": "lado",
+      "inicio": 41.008,
+      "fin": 41.2
+    },
+    {
+      "texto": "más",
+      "inicio": 41.24,
+      "fin": 41.36
+    },
+    {
+      "texto": "largo.",
+      "inicio": 41.44,
+      "fin": 42.56
+    },
+    {
+      "texto": "Tú",
+      "inicio": 42.92,
+      "fin": 43.28
+    },
+    {
+      "texto": "puedes",
+      "inicio": 43.337,
+      "fin": 43.68
+    },
+    {
+      "texto": "medir",
+      "inicio": 43.72,
+      "fin": 44.0
+    },
+    {
+      "texto": "la",
+      "inicio": 44.027,
+      "fin": 44.08
+    },
+    {
+      "texto": "distancia",
+      "inicio": 44.128,
+      "fin": 44.56
+    },
+    {
+      "texto": "en",
+      "inicio": 44.587,
+      "fin": 44.64
+    },
+    {
+      "texto": "el",
+      "inicio": 44.667,
+      "fin": 44.72
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 44.773,
+      "fin": 45.52
+    },
+    {
+      "texto": "Lo",
+      "inicio": 45.627,
+      "fin": 45.84
+    },
+    {
+      "texto": "que",
+      "inicio": 45.86,
+      "fin": 45.92
+    },
+    {
+      "texto": "no",
+      "inicio": 45.973,
+      "fin": 46.08
+    },
+    {
+      "texto": "puedes",
+      "inicio": 46.126,
+      "fin": 46.4
+    },
+    {
+      "texto": "medir",
+      "inicio": 46.46,
+      "fin": 46.72
+    },
+    {
+      "texto": "directamente",
+      "inicio": 46.777,
+      "fin": 47.52
+    },
+    {
+      "texto": "es",
+      "inicio": 47.547,
+      "fin": 47.6
+    },
+    {
+      "texto": "la",
+      "inicio": 47.627,
+      "fin": 47.68
+    },
+    {
+      "texto": "altura.",
+      "inicio": 47.749,
+      "fin": 48.32
+    }
+  ]
+}

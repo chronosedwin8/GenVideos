@@ -1,0 +1,460 @@
+{
+  "num": "07",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo llegó a tres y cinco cuartos, y ahí se quedó. No está mal del todo, pero no está terminado. En un número mixto, la fracción tiene que ser menor que uno. Si la fracción se pasa, hay que llevar. Yo lo explico con monedas. Si tienes cinco monedas de doscientos pesos, tienes mil pesos, y en la tienda te las cambian por un billete de mil. Con los cuartos pasa igual: cuatro cuartos se cambian por un entero. Tres y cinco cuartos se convierte en cuatro y un cuarto.",
+  "texto_tts": "Mateo llegó a tres y cinco cuartos, y ahí se quedó. No está mal del todo, pero no está terminado. En un número mixto, la fracción tiene que ser menor que uno. Si la fracción se pasa, hay que llevar.  Yo lo explico con monedas. Si tienes cinco monedas de doscientos pesos, tienes mil pesos, y en la tienda te las cambian por un billete de mil. Con los cuartos pasa igual: cuatro cuartos se cambian por un entero. Tres y cinco cuartos se convierte en cuatro y un cuarto.",
+  "modelo": "eleven_v3",
+  "duracion": 39.12,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "llegó",
+      "inicio": 0.512,
+      "fin": 0.72
+    },
+    {
+      "texto": "a",
+      "inicio": 0.84,
+      "fin": 0.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.024,
+      "fin": 1.28
+    },
+    {
+      "texto": "y",
+      "inicio": 1.4,
+      "fin": 1.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 1.587,
+      "fin": 1.92
+    },
+    {
+      "texto": "cuartos,",
+      "inicio": 1.973,
+      "fin": 3.04
+    },
+    {
+      "texto": "y",
+      "inicio": 3.08,
+      "fin": 3.12
+    },
+    {
+      "texto": "ahí",
+      "inicio": 3.173,
+      "fin": 3.36
+    },
+    {
+      "texto": "se",
+      "inicio": 3.387,
+      "fin": 3.44
+    },
+    {
+      "texto": "quedó.",
+      "inicio": 3.488,
+      "fin": 3.92
+    },
+    {
+      "texto": "No",
+      "inicio": 4.4,
+      "fin": 5.36
+    },
+    {
+      "texto": "está",
+      "inicio": 5.408,
+      "fin": 5.6
+    },
+    {
+      "texto": "mal",
+      "inicio": 5.64,
+      "fin": 5.76
+    },
+    {
+      "texto": "del",
+      "inicio": 5.82,
+      "fin": 6.0
+    },
+    {
+      "texto": "todo,",
+      "inicio": 6.064,
+      "fin": 6.56
+    },
+    {
+      "texto": "pero",
+      "inicio": 6.608,
+      "fin": 6.8
+    },
+    {
+      "texto": "no",
+      "inicio": 6.827,
+      "fin": 6.88
+    },
+    {
+      "texto": "está",
+      "inicio": 6.928,
+      "fin": 7.12
+    },
+    {
+      "texto": "terminado.",
+      "inicio": 7.177,
+      "fin": 7.84
+    },
+    {
+      "texto": "En",
+      "inicio": 8.213,
+      "fin": 8.96
+    },
+    {
+      "texto": "un",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "número",
+      "inicio": 9.177,
+      "fin": 9.52
+    },
+    {
+      "texto": "mixto,",
+      "inicio": 9.6,
+      "fin": 10.4
+    },
+    {
+      "texto": "la",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "fracción",
+      "inicio": 10.533,
+      "fin": 11.04
+    },
+    {
+      "texto": "tiene",
+      "inicio": 11.08,
+      "fin": 11.28
+    },
+    {
+      "texto": "que",
+      "inicio": 11.3,
+      "fin": 11.36
+    },
+    {
+      "texto": "ser",
+      "inicio": 11.44,
+      "fin": 11.68
+    },
+    {
+      "texto": "menor",
+      "inicio": 11.76,
+      "fin": 12.16
+    },
+    {
+      "texto": "que",
+      "inicio": 12.22,
+      "fin": 12.4
+    },
+    {
+      "texto": "uno.",
+      "inicio": 12.48,
+      "fin": 12.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 13.093,
+      "fin": 13.68
+    },
+    {
+      "texto": "la",
+      "inicio": 13.733,
+      "fin": 13.84
+    },
+    {
+      "texto": "fracción",
+      "inicio": 13.893,
+      "fin": 14.32
+    },
+    {
+      "texto": "se",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "pasa,",
+      "inicio": 14.576,
+      "fin": 15.2
+    },
+    {
+      "texto": "hay",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "que",
+      "inicio": 15.4,
+      "fin": 15.52
+    },
+    {
+      "texto": "llevar.",
+      "inicio": 15.577,
+      "fin": 16.0
+    },
+    {
+      "texto": "Yo",
+      "inicio": 16.8,
+      "fin": 17.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 17.227,
+      "fin": 17.28
+    },
+    {
+      "texto": "explico",
+      "inicio": 17.34,
+      "fin": 17.76
+    },
+    {
+      "texto": "con",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "monedas.",
+      "inicio": 17.98,
+      "fin": 18.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 18.827,
+      "fin": 19.2
+    },
+    {
+      "texto": "tienes",
+      "inicio": 19.269,
+      "fin": 19.68
+    },
+    {
+      "texto": "cinco",
+      "inicio": 19.773,
+      "fin": 20.24
+    },
+    {
+      "texto": "monedas",
+      "inicio": 20.3,
+      "fin": 20.88
+    },
+    {
+      "texto": "de",
+      "inicio": 20.96,
+      "fin": 21.12
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 21.16,
+      "fin": 21.6
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 21.693,
+      "fin": 22.56
+    },
+    {
+      "texto": "tienes",
+      "inicio": 22.606,
+      "fin": 22.88
+    },
+    {
+      "texto": "mil",
+      "inicio": 22.96,
+      "fin": 23.2
+    },
+    {
+      "texto": "pesos,",
+      "inicio": 23.293,
+      "fin": 23.92
+    },
+    {
+      "texto": "y",
+      "inicio": 24.32,
+      "fin": 24.72
+    },
+    {
+      "texto": "en",
+      "inicio": 24.747,
+      "fin": 24.8
+    },
+    {
+      "texto": "la",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "tienda",
+      "inicio": 25.013,
+      "fin": 25.36
+    },
+    {
+      "texto": "te",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "las",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "cambian",
+      "inicio": 25.664,
+      "fin": 26.08
+    },
+    {
+      "texto": "por",
+      "inicio": 26.14,
+      "fin": 26.32
+    },
+    {
+      "texto": "un",
+      "inicio": 26.373,
+      "fin": 26.48
+    },
+    {
+      "texto": "billete",
+      "inicio": 26.52,
+      "fin": 26.88
+    },
+    {
+      "texto": "de",
+      "inicio": 26.907,
+      "fin": 26.96
+    },
+    {
+      "texto": "mil.",
+      "inicio": 27.04,
+      "fin": 27.44
+    },
+    {
+      "texto": "Con",
+      "inicio": 27.72,
+      "fin": 28.56
+    },
+    {
+      "texto": "los",
+      "inicio": 28.6,
+      "fin": 28.72
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 28.773,
+      "fin": 29.2
+    },
+    {
+      "texto": "pasa",
+      "inicio": 29.248,
+      "fin": 29.44
+    },
+    {
+      "texto": "igual:",
+      "inicio": 29.493,
+      "fin": 30.48
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 30.526,
+      "fin": 30.8
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 30.853,
+      "fin": 31.44
+    },
+    {
+      "texto": "se",
+      "inicio": 31.52,
+      "fin": 31.68
+    },
+    {
+      "texto": "cambian",
+      "inicio": 31.728,
+      "fin": 32.08
+    },
+    {
+      "texto": "por",
+      "inicio": 32.12,
+      "fin": 32.24
+    },
+    {
+      "texto": "un",
+      "inicio": 32.293,
+      "fin": 32.4
+    },
+    {
+      "texto": "entero.",
+      "inicio": 32.46,
+      "fin": 33.04
+    },
+    {
+      "texto": "Tres",
+      "inicio": 33.6,
+      "fin": 34.48
+    },
+    {
+      "texto": "y",
+      "inicio": 34.6,
+      "fin": 34.72
+    },
+    {
+      "texto": "cinco",
+      "inicio": 34.787,
+      "fin": 35.12
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 35.173,
+      "fin": 35.76
+    },
+    {
+      "texto": "se",
+      "inicio": 35.867,
+      "fin": 36.08
+    },
+    {
+      "texto": "convierte",
+      "inicio": 36.144,
+      "fin": 36.8
+    },
+    {
+      "texto": "en",
+      "inicio": 36.88,
+      "fin": 37.04
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 37.12,
+      "fin": 37.6
+    },
+    {
+      "texto": "y",
+      "inicio": 37.8,
+      "fin": 38.0
+    },
+    {
+      "texto": "un",
+      "inicio": 38.08,
+      "fin": 38.24
+    },
+    {
+      "texto": "cuarto.",
+      "inicio": 38.373,
+      "fin": 39.12
+    }
+  ]
+}

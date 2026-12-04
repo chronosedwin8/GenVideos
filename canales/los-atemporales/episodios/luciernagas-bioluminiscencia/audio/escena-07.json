@@ -1,0 +1,505 @@
+{
+  "num": "07",
+  "titulo": "El error de Mateo: la pila",
+  "texto": "¿Recuerdas lo que buscaba Mateo? ¡Una pila! ¡Casi, Mateo! En una salida de campo, uno de mis estudiantes me preguntó lo mismo: profe, ¿dónde tienen la pila las luciérnagas? Y me encantó, porque es una pregunta de científico. Desde entonces, empiezo este tema con esa pregunta. La respuesta es que su luz no es eléctrica, como la de un bombillo. Es química. En su colita hay unas células especiales llenas de luciferina y luciferasa. Cuando la luciérnaga deja entrar oxígeno, la luz se prende. Y cuando lo corta, se apaga. ¡Así hace sus destellos! Mateo, tu pregunta fue genial.",
+  "texto_tts": "¿Recuerdas lo que buscaba Mateo? ¡Una pila! ¡Casi, Mateo! En una salida de campo, uno de mis estudiantes me preguntó lo mismo: profe, ¿dónde tienen la pila las luciérnagas? Y me encantó, porque es una pregunta de científico. Desde entonces, empiezo este tema con esa pregunta. La respuesta es que su luz no es eléctrica, como la de un bombillo. Es química. En su colita hay unas células especiales llenas de luciferina y luciferasa. Cuando la luciérnaga deja entrar oxígeno, la luz se prende. Y cuando lo corta, se apaga. ¡Así hace sus destellos! Mateo, tu pregunta fue genial.",
+  "modelo": "eleven_v3",
+  "duracion": 49.12,
+  "palabras": [
+    {
+      "texto": "¿Recuerdas",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.507,
+      "fin": 0.56
+    },
+    {
+      "texto": "que",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "buscaba",
+      "inicio": 0.768,
+      "fin": 1.2
+    },
+    {
+      "texto": "Mateo?",
+      "inicio": 1.264,
+      "fin": 1.76
+    },
+    {
+      "texto": "¡Una",
+      "inicio": 2.12,
+      "fin": 2.64
+    },
+    {
+      "texto": "pila!",
+      "inicio": 2.8,
+      "fin": 3.6
+    },
+    {
+      "texto": "¡Casi,",
+      "inicio": 3.84,
+      "fin": 4.64
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 4.736,
+      "fin": 5.36
+    },
+    {
+      "texto": "En",
+      "inicio": 5.627,
+      "fin": 6.16
+    },
+    {
+      "texto": "una",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "salida",
+      "inicio": 6.377,
+      "fin": 6.72
+    },
+    {
+      "texto": "de",
+      "inicio": 6.773,
+      "fin": 6.88
+    },
+    {
+      "texto": "campo,",
+      "inicio": 6.947,
+      "fin": 7.36
+    },
+    {
+      "texto": "uno",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "de",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "mis",
+      "inicio": 7.66,
+      "fin": 7.84
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 7.893,
+      "fin": 8.48
+    },
+    {
+      "texto": "me",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "preguntó",
+      "inicio": 8.688,
+      "fin": 9.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 9.28,
+      "fin": 9.36
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 9.427,
+      "fin": 9.84
+    },
+    {
+      "texto": "profe,",
+      "inicio": 10.04,
+      "fin": 11.36
+    },
+    {
+      "texto": "¿dónde",
+      "inicio": 11.4,
+      "fin": 11.76
+    },
+    {
+      "texto": "tienen",
+      "inicio": 11.817,
+      "fin": 12.16
+    },
+    {
+      "texto": "la",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "pila",
+      "inicio": 12.4,
+      "fin": 12.72
+    },
+    {
+      "texto": "las",
+      "inicio": 12.78,
+      "fin": 12.96
+    },
+    {
+      "texto": "luciérnagas?",
+      "inicio": 13.02,
+      "fin": 14.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 14.28,
+      "fin": 14.56
+    },
+    {
+      "texto": "me",
+      "inicio": 14.587,
+      "fin": 14.64
+    },
+    {
+      "texto": "encantó,",
+      "inicio": 14.7,
+      "fin": 15.36
+    },
+    {
+      "texto": "porque",
+      "inicio": 15.451,
+      "fin": 16.0
+    },
+    {
+      "texto": "es",
+      "inicio": 16.027,
+      "fin": 16.08
+    },
+    {
+      "texto": "una",
+      "inicio": 16.14,
+      "fin": 16.32
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 16.373,
+      "fin": 16.8
+    },
+    {
+      "texto": "de",
+      "inicio": 16.853,
+      "fin": 16.96
+    },
+    {
+      "texto": "científico.",
+      "inicio": 17.027,
+      "fin": 17.92
+    },
+    {
+      "texto": "Desde",
+      "inicio": 18.027,
+      "fin": 18.56
+    },
+    {
+      "texto": "entonces,",
+      "inicio": 18.631,
+      "fin": 19.6
+    },
+    {
+      "texto": "empiezo",
+      "inicio": 19.68,
+      "fin": 20.24
+    },
+    {
+      "texto": "este",
+      "inicio": 20.32,
+      "fin": 20.64
+    },
+    {
+      "texto": "tema",
+      "inicio": 20.704,
+      "fin": 20.96
+    },
+    {
+      "texto": "con",
+      "inicio": 21.0,
+      "fin": 21.12
+    },
+    {
+      "texto": "esa",
+      "inicio": 21.18,
+      "fin": 21.36
+    },
+    {
+      "texto": "pregunta.",
+      "inicio": 21.44,
+      "fin": 22.16
+    },
+    {
+      "texto": "La",
+      "inicio": 22.4,
+      "fin": 22.88
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 22.944,
+      "fin": 23.52
+    },
+    {
+      "texto": "es",
+      "inicio": 23.707,
+      "fin": 24.08
+    },
+    {
+      "texto": "que",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "su",
+      "inicio": 24.32,
+      "fin": 24.48
+    },
+    {
+      "texto": "luz",
+      "inicio": 24.62,
+      "fin": 25.04
+    },
+    {
+      "texto": "no",
+      "inicio": 25.173,
+      "fin": 25.44
+    },
+    {
+      "texto": "es",
+      "inicio": 25.493,
+      "fin": 25.6
+    },
+    {
+      "texto": "eléctrica,",
+      "inicio": 25.66,
+      "fin": 26.56
+    },
+    {
+      "texto": "como",
+      "inicio": 26.592,
+      "fin": 26.72
+    },
+    {
+      "texto": "la",
+      "inicio": 26.773,
+      "fin": 26.88
+    },
+    {
+      "texto": "de",
+      "inicio": 26.933,
+      "fin": 27.04
+    },
+    {
+      "texto": "un",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "bombillo.",
+      "inicio": 27.184,
+      "fin": 27.92
+    },
+    {
+      "texto": "Es",
+      "inicio": 28.133,
+      "fin": 28.56
+    },
+    {
+      "texto": "química.",
+      "inicio": 28.64,
+      "fin": 29.36
+    },
+    {
+      "texto": "En",
+      "inicio": 29.573,
+      "fin": 30.0
+    },
+    {
+      "texto": "su",
+      "inicio": 30.08,
+      "fin": 30.24
+    },
+    {
+      "texto": "colita",
+      "inicio": 30.3,
+      "fin": 30.8
+    },
+    {
+      "texto": "hay",
+      "inicio": 30.96,
+      "fin": 31.44
+    },
+    {
+      "texto": "unas",
+      "inicio": 31.488,
+      "fin": 31.68
+    },
+    {
+      "texto": "células",
+      "inicio": 31.74,
+      "fin": 32.16
+    },
+    {
+      "texto": "especiales",
+      "inicio": 32.24,
+      "fin": 33.12
+    },
+    {
+      "texto": "llenas",
+      "inicio": 33.28,
+      "fin": 34.08
+    },
+    {
+      "texto": "de",
+      "inicio": 34.133,
+      "fin": 34.24
+    },
+    {
+      "texto": "luciferina",
+      "inicio": 34.32,
+      "fin": 35.12
+    },
+    {
+      "texto": "y",
+      "inicio": 35.28,
+      "fin": 35.44
+    },
+    {
+      "texto": "luciferasa.",
+      "inicio": 35.5,
+      "fin": 36.48
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 36.594,
+      "fin": 37.28
+    },
+    {
+      "texto": "la",
+      "inicio": 37.307,
+      "fin": 37.36
+    },
+    {
+      "texto": "luciérnaga",
+      "inicio": 37.44,
+      "fin": 38.16
+    },
+    {
+      "texto": "deja",
+      "inicio": 38.224,
+      "fin": 38.48
+    },
+    {
+      "texto": "entrar",
+      "inicio": 38.526,
+      "fin": 38.8
+    },
+    {
+      "texto": "oxígeno,",
+      "inicio": 38.907,
+      "fin": 39.92
+    },
+    {
+      "texto": "la",
+      "inicio": 39.973,
+      "fin": 40.08
+    },
+    {
+      "texto": "luz",
+      "inicio": 40.14,
+      "fin": 40.32
+    },
+    {
+      "texto": "se",
+      "inicio": 40.373,
+      "fin": 40.48
+    },
+    {
+      "texto": "prende.",
+      "inicio": 40.547,
+      "fin": 41.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.36,
+      "fin": 41.6
+    },
+    {
+      "texto": "cuando",
+      "inicio": 41.646,
+      "fin": 41.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 41.947,
+      "fin": 42.0
+    },
+    {
+      "texto": "corta,",
+      "inicio": 42.08,
+      "fin": 42.96
+    },
+    {
+      "texto": "se",
+      "inicio": 43.013,
+      "fin": 43.12
+    },
+    {
+      "texto": "apaga.",
+      "inicio": 43.173,
+      "fin": 43.76
+    },
+    {
+      "texto": "¡Así",
+      "inicio": 43.96,
+      "fin": 44.64
+    },
+    {
+      "texto": "hace",
+      "inicio": 44.704,
+      "fin": 44.96
+    },
+    {
+      "texto": "sus",
+      "inicio": 45.0,
+      "fin": 45.12
+    },
+    {
+      "texto": "destellos!",
+      "inicio": 45.2,
+      "fin": 46.08
+    },
+    {
+      "texto": "Mateo,",
+      "inicio": 46.224,
+      "fin": 47.36
+    },
+    {
+      "texto": "tu",
+      "inicio": 47.387,
+      "fin": 47.44
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 47.511,
+      "fin": 48.08
+    },
+    {
+      "texto": "fue",
+      "inicio": 48.14,
+      "fin": 48.32
+    },
+    {
+      "texto": "genial.",
+      "inicio": 48.4,
+      "fin": 49.12
+    }
+  ]
+}

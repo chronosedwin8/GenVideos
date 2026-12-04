@@ -1,0 +1,505 @@
+{
+  "num": "03",
+  "titulo": "Una pila es una reacción química encerrada",
+  "texto": "Empecemos por dentro. Una pila es una reacción química encerrada en un cilindro. En una pila alcalina común hay dos materiales distintos: polvo de cinc en el centro, y dióxido de manganeso alrededor. Entre ellos hay una pasta llamada electrolito, y una capa que los separa. Cada material tiene distinta tendencia a ganar o perder electrones. El cinc quiere soltarlos. El dióxido de manganeso quiere recibirlos. Pero el separador no los deja pasar por dentro. La única forma de que los electrones lleguen al otro lado es por afuera, por un cable. Y cuando conectas algo, abres ese camino.",
+  "texto_tts": "Empecemos por dentro. Una pila es una reacción química encerrada en un cilindro. En una pila alcalina común hay dos materiales distintos: polvo de cinc en el centro, y dióxido de manganeso alrededor. Entre ellos hay una pasta llamada electrolito, y una capa que los separa. Cada material tiene distinta tendencia a ganar o perder electrones. El cinc quiere soltarlos. El dióxido de manganeso quiere recibirlos. Pero el separador no los deja pasar por dentro. La única forma de que los electrones lleguen al otro lado es por afuera, por un cable. Y cuando conectas algo, abres ese camino.",
+  "modelo": "eleven_v3",
+  "duracion": 47.68,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "por",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "dentro.",
+      "inicio": 0.709,
+      "fin": 1.2
+    },
+    {
+      "texto": "Una",
+      "inicio": 1.3,
+      "fin": 1.6
+    },
+    {
+      "texto": "pila",
+      "inicio": 1.68,
+      "fin": 2.32
+    },
+    {
+      "texto": "es",
+      "inicio": 2.4,
+      "fin": 2.56
+    },
+    {
+      "texto": "una",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "reacción",
+      "inicio": 2.773,
+      "fin": 3.28
+    },
+    {
+      "texto": "química",
+      "inicio": 3.333,
+      "fin": 3.92
+    },
+    {
+      "texto": "encerrada",
+      "inicio": 4.04,
+      "fin": 4.64
+    },
+    {
+      "texto": "en",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "un",
+      "inicio": 4.773,
+      "fin": 4.88
+    },
+    {
+      "texto": "cilindro.",
+      "inicio": 4.94,
+      "fin": 5.6
+    },
+    {
+      "texto": "En",
+      "inicio": 5.973,
+      "fin": 6.72
+    },
+    {
+      "texto": "una",
+      "inicio": 6.76,
+      "fin": 6.88
+    },
+    {
+      "texto": "pila",
+      "inicio": 6.92,
+      "fin": 7.12
+    },
+    {
+      "texto": "alcalina",
+      "inicio": 7.173,
+      "fin": 7.6
+    },
+    {
+      "texto": "común",
+      "inicio": 7.68,
+      "fin": 8.08
+    },
+    {
+      "texto": "hay",
+      "inicio": 8.18,
+      "fin": 8.48
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.54,
+      "fin": 8.72
+    },
+    {
+      "texto": "materiales",
+      "inicio": 8.77,
+      "fin": 9.28
+    },
+    {
+      "texto": "distintos:",
+      "inicio": 9.35,
+      "fin": 10.88
+    },
+    {
+      "texto": "polvo",
+      "inicio": 10.94,
+      "fin": 11.2
+    },
+    {
+      "texto": "de",
+      "inicio": 11.253,
+      "fin": 11.36
+    },
+    {
+      "texto": "cinc",
+      "inicio": 11.48,
+      "fin": 11.92
+    },
+    {
+      "texto": "en",
+      "inicio": 12.0,
+      "fin": 12.16
+    },
+    {
+      "texto": "el",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "centro,",
+      "inicio": 12.4,
+      "fin": 13.12
+    },
+    {
+      "texto": "y",
+      "inicio": 13.32,
+      "fin": 13.52
+    },
+    {
+      "texto": "dióxido",
+      "inicio": 13.6,
+      "fin": 14.16
+    },
+    {
+      "texto": "de",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "manganeso",
+      "inicio": 14.288,
+      "fin": 14.92
+    },
+    {
+      "texto": "alrededor.",
+      "inicio": 14.96,
+      "fin": 15.6
+    },
+    {
+      "texto": "Entre",
+      "inicio": 15.8,
+      "fin": 16.8
+    },
+    {
+      "texto": "ellos",
+      "inicio": 16.867,
+      "fin": 17.2
+    },
+    {
+      "texto": "hay",
+      "inicio": 17.28,
+      "fin": 17.52
+    },
+    {
+      "texto": "una",
+      "inicio": 17.56,
+      "fin": 17.68
+    },
+    {
+      "texto": "pasta",
+      "inicio": 17.747,
+      "fin": 18.08
+    },
+    {
+      "texto": "llamada",
+      "inicio": 18.144,
+      "fin": 18.56
+    },
+    {
+      "texto": "electrolito,",
+      "inicio": 18.653,
+      "fin": 20.0
+    },
+    {
+      "texto": "y",
+      "inicio": 20.04,
+      "fin": 20.08
+    },
+    {
+      "texto": "una",
+      "inicio": 20.12,
+      "fin": 20.24
+    },
+    {
+      "texto": "capa",
+      "inicio": 20.32,
+      "fin": 20.64
+    },
+    {
+      "texto": "que",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "los",
+      "inicio": 20.82,
+      "fin": 20.88
+    },
+    {
+      "texto": "separa.",
+      "inicio": 20.96,
+      "fin": 21.52
+    },
+    {
+      "texto": "Cada",
+      "inicio": 22.08,
+      "fin": 22.8
+    },
+    {
+      "texto": "material",
+      "inicio": 22.871,
+      "fin": 23.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 23.507,
+      "fin": 23.84
+    },
+    {
+      "texto": "distinta",
+      "inicio": 23.904,
+      "fin": 24.48
+    },
+    {
+      "texto": "tendencia",
+      "inicio": 24.56,
+      "fin": 25.28
+    },
+    {
+      "texto": "a",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "ganar",
+      "inicio": 25.6,
+      "fin": 26.0
+    },
+    {
+      "texto": "o",
+      "inicio": 26.16,
+      "fin": 26.32
+    },
+    {
+      "texto": "perder",
+      "inicio": 26.377,
+      "fin": 26.72
+    },
+    {
+      "texto": "electrones.",
+      "inicio": 26.782,
+      "fin": 27.76
+    },
+    {
+      "texto": "El",
+      "inicio": 28.0,
+      "fin": 28.48
+    },
+    {
+      "texto": "cinc",
+      "inicio": 28.6,
+      "fin": 29.04
+    },
+    {
+      "texto": "quiere",
+      "inicio": 29.109,
+      "fin": 29.52
+    },
+    {
+      "texto": "soltarlos.",
+      "inicio": 29.6,
+      "fin": 30.48
+    },
+    {
+      "texto": "El",
+      "inicio": 30.693,
+      "fin": 31.12
+    },
+    {
+      "texto": "dióxido",
+      "inicio": 31.2,
+      "fin": 31.6
+    },
+    {
+      "texto": "de",
+      "inicio": 31.627,
+      "fin": 31.68
+    },
+    {
+      "texto": "manganeso",
+      "inicio": 31.728,
+      "fin": 32.4
+    },
+    {
+      "texto": "quiere",
+      "inicio": 32.469,
+      "fin": 32.88
+    },
+    {
+      "texto": "recibirlos.",
+      "inicio": 32.95,
+      "fin": 33.92
+    },
+    {
+      "texto": "Pero",
+      "inicio": 34.048,
+      "fin": 34.56
+    },
+    {
+      "texto": "el",
+      "inicio": 34.587,
+      "fin": 34.64
+    },
+    {
+      "texto": "separador",
+      "inicio": 34.693,
+      "fin": 35.28
+    },
+    {
+      "texto": "no",
+      "inicio": 35.387,
+      "fin": 35.6
+    },
+    {
+      "texto": "los",
+      "inicio": 35.64,
+      "fin": 35.76
+    },
+    {
+      "texto": "deja",
+      "inicio": 35.824,
+      "fin": 36.08
+    },
+    {
+      "texto": "pasar",
+      "inicio": 36.133,
+      "fin": 36.4
+    },
+    {
+      "texto": "por",
+      "inicio": 36.46,
+      "fin": 36.64
+    },
+    {
+      "texto": "dentro.",
+      "inicio": 36.709,
+      "fin": 37.2
+    },
+    {
+      "texto": "La",
+      "inicio": 37.493,
+      "fin": 38.08
+    },
+    {
+      "texto": "única",
+      "inicio": 38.147,
+      "fin": 38.48
+    },
+    {
+      "texto": "forma",
+      "inicio": 38.547,
+      "fin": 38.88
+    },
+    {
+      "texto": "de",
+      "inicio": 38.907,
+      "fin": 38.96
+    },
+    {
+      "texto": "que",
+      "inicio": 39.0,
+      "fin": 39.12
+    },
+    {
+      "texto": "los",
+      "inicio": 39.16,
+      "fin": 39.28
+    },
+    {
+      "texto": "electrones",
+      "inicio": 39.342,
+      "fin": 40.0
+    },
+    {
+      "texto": "lleguen",
+      "inicio": 40.064,
+      "fin": 40.4
+    },
+    {
+      "texto": "al",
+      "inicio": 40.453,
+      "fin": 40.56
+    },
+    {
+      "texto": "otro",
+      "inicio": 40.608,
+      "fin": 40.8
+    },
+    {
+      "texto": "lado",
+      "inicio": 40.912,
+      "fin": 41.36
+    },
+    {
+      "texto": "es",
+      "inicio": 41.493,
+      "fin": 41.76
+    },
+    {
+      "texto": "por",
+      "inicio": 41.8,
+      "fin": 41.92
+    },
+    {
+      "texto": "afuera,",
+      "inicio": 41.973,
+      "fin": 42.88
+    },
+    {
+      "texto": "por",
+      "inicio": 42.9,
+      "fin": 42.96
+    },
+    {
+      "texto": "un",
+      "inicio": 43.013,
+      "fin": 43.12
+    },
+    {
+      "texto": "cable.",
+      "inicio": 43.227,
+      "fin": 43.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 44.24,
+      "fin": 44.64
+    },
+    {
+      "texto": "cuando",
+      "inicio": 44.686,
+      "fin": 44.96
+    },
+    {
+      "texto": "conectas",
+      "inicio": 45.017,
+      "fin": 45.52
+    },
+    {
+      "texto": "algo,",
+      "inicio": 45.6,
+      "fin": 46.24
+    },
+    {
+      "texto": "abres",
+      "inicio": 46.347,
+      "fin": 46.88
+    },
+    {
+      "texto": "ese",
+      "inicio": 46.94,
+      "fin": 47.12
+    },
+    {
+      "texto": "camino.",
+      "inicio": 47.2,
+      "fin": 47.68
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Uno, uno, dos, tres, cinco, ocho… ¿Adivinas qué número sigue?",
+  "texto_tts": "[curious] Uno, uno, dos, tres, cinco, ocho… ¿Adivinas qué número sigue?",
+  "modelo": "eleven_v3",
+  "duracion": 5.04,
+  "palabras": [
+    {
+      "texto": "Uno,",
+      "inicio": 0.26,
+      "fin": 0.48
+    },
+    {
+      "texto": "uno,",
+      "inicio": 0.54,
+      "fin": 0.88
+    },
+    {
+      "texto": "dos,",
+      "inicio": 0.96,
+      "fin": 1.36
+    },
+    {
+      "texto": "tres,",
+      "inicio": 1.424,
+      "fin": 1.92
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 1.987,
+      "fin": 2.48
+    },
+    {
+      "texto": "ocho…",
+      "inicio": 2.56,
+      "fin": 3.6
+    },
+    {
+      "texto": "¿Adivinas",
+      "inicio": 3.62,
+      "fin": 4.08
+    },
+    {
+      "texto": "qué",
+      "inicio": 4.1,
+      "fin": 4.16
+    },
+    {
+      "texto": "número",
+      "inicio": 4.217,
+      "fin": 4.56
+    },
+    {
+      "texto": "sigue?",
+      "inicio": 4.613,
+      "fin": 5.04
+    }
+  ]
+}

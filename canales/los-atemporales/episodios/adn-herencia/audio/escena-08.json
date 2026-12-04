@@ -1,0 +1,590 @@
+{
+  "num": "08",
+  "titulo": "Experimento: saca ADN de una fresa",
+  "texto": "Puedes ver ADN con tus propios ojos, en tu cocina, con ayuda de un adulto. Mete tres fresas en una bolsa con cierre. Agrega media taza de agua, una cucharadita de sal y una cucharada de jabón para lavar platos. Aplasta todo durante un par de minutos. El jabón rompe las membranas de las células, y la sal ayuda a que el ADN se suelte. Cuela la mezcla en un vaso. Ahora, el adulto deja caer despacio, por el borde, alcohol muy frío. En unos minutos aparece una nube de hilos blancos flotando. ¡Eso es ADN! Millones de hebras juntas. Enróllalas con un palito. Y recuerda: el alcohol es inflamable, así que nada de fuego cerca.",
+  "texto_tts": "Puedes ver ADN con tus propios ojos, en tu cocina, con ayuda de un adulto. Mete tres fresas en una bolsa con cierre. Agrega media taza de agua, una cucharadita de sal y una cucharada de jabón para lavar platos. Aplasta todo durante un par de minutos. El jabón rompe las membranas de las células, y la sal ayuda a que el ADN se suelte. Cuela la mezcla en un vaso. Ahora, el adulto deja caer despacio, por el borde, alcohol muy frío. En unos minutos aparece una nube de hilos blancos flotando. ¡Eso es ADN! Millones de hebras juntas. Enróllalas con un palito. Y recuerda: el alcohol es inflamable, así que nada de fuego cerca.",
+  "modelo": "eleven_v3",
+  "duracion": 56.56,
+  "palabras": [
+    {
+      "texto": "Puedes",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "ver",
+      "inicio": 0.38,
+      "fin": 0.56
+    },
+    {
+      "texto": "ADN",
+      "inicio": 0.747,
+      "fin": 1.28
+    },
+    {
+      "texto": "con",
+      "inicio": 1.34,
+      "fin": 1.52
+    },
+    {
+      "texto": "tus",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "propios",
+      "inicio": 1.728,
+      "fin": 2.08
+    },
+    {
+      "texto": "ojos,",
+      "inicio": 2.16,
+      "fin": 2.72
+    },
+    {
+      "texto": "en",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "cocina,",
+      "inicio": 3.12,
+      "fin": 4.0
+    },
+    {
+      "texto": "con",
+      "inicio": 4.04,
+      "fin": 4.16
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 4.24,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "un",
+      "inicio": 4.747,
+      "fin": 4.8
+    },
+    {
+      "texto": "adulto.",
+      "inicio": 4.867,
+      "fin": 5.44
+    },
+    {
+      "texto": "Mete",
+      "inicio": 5.66,
+      "fin": 6.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.512,
+      "fin": 6.64
+    },
+    {
+      "texto": "fresas",
+      "inicio": 6.68,
+      "fin": 7.2
+    },
+    {
+      "texto": "en",
+      "inicio": 7.28,
+      "fin": 7.44
+    },
+    {
+      "texto": "una",
+      "inicio": 7.5,
+      "fin": 7.68
+    },
+    {
+      "texto": "bolsa",
+      "inicio": 7.744,
+      "fin": 8.08
+    },
+    {
+      "texto": "con",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "cierre.",
+      "inicio": 8.36,
+      "fin": 9.32
+    },
+    {
+      "texto": "Agrega",
+      "inicio": 9.493,
+      "fin": 10.24
+    },
+    {
+      "texto": "media",
+      "inicio": 10.333,
+      "fin": 10.8
+    },
+    {
+      "texto": "taza",
+      "inicio": 10.88,
+      "fin": 11.2
+    },
+    {
+      "texto": "de",
+      "inicio": 11.227,
+      "fin": 11.28
+    },
+    {
+      "texto": "agua,",
+      "inicio": 11.36,
+      "fin": 11.84
+    },
+    {
+      "texto": "una",
+      "inicio": 12.06,
+      "fin": 12.72
+    },
+    {
+      "texto": "cucharadita",
+      "inicio": 12.76,
+      "fin": 13.44
+    },
+    {
+      "texto": "de",
+      "inicio": 13.493,
+      "fin": 13.6
+    },
+    {
+      "texto": "sal",
+      "inicio": 13.7,
+      "fin": 14.0
+    },
+    {
+      "texto": "y",
+      "inicio": 14.4,
+      "fin": 14.8
+    },
+    {
+      "texto": "una",
+      "inicio": 14.86,
+      "fin": 15.04
+    },
+    {
+      "texto": "cucharada",
+      "inicio": 15.08,
+      "fin": 15.68
+    },
+    {
+      "texto": "de",
+      "inicio": 15.76,
+      "fin": 15.92
+    },
+    {
+      "texto": "jabón",
+      "inicio": 15.98,
+      "fin": 16.32
+    },
+    {
+      "texto": "para",
+      "inicio": 16.368,
+      "fin": 16.56
+    },
+    {
+      "texto": "lavar",
+      "inicio": 16.6,
+      "fin": 16.8
+    },
+    {
+      "texto": "platos.",
+      "inicio": 16.88,
+      "fin": 17.52
+    },
+    {
+      "texto": "Aplasta",
+      "inicio": 18.0,
+      "fin": 18.88
+    },
+    {
+      "texto": "todo",
+      "inicio": 18.96,
+      "fin": 19.28
+    },
+    {
+      "texto": "durante",
+      "inicio": 19.35,
+      "fin": 19.84
+    },
+    {
+      "texto": "un",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "par",
+      "inicio": 20.04,
+      "fin": 20.16
+    },
+    {
+      "texto": "de",
+      "inicio": 20.213,
+      "fin": 20.32
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 20.4,
+      "fin": 21.12
+    },
+    {
+      "texto": "El",
+      "inicio": 21.44,
+      "fin": 22.08
+    },
+    {
+      "texto": "jabón",
+      "inicio": 22.14,
+      "fin": 22.56
+    },
+    {
+      "texto": "rompe",
+      "inicio": 22.72,
+      "fin": 23.36
+    },
+    {
+      "texto": "las",
+      "inicio": 23.4,
+      "fin": 23.52
+    },
+    {
+      "texto": "membranas",
+      "inicio": 23.573,
+      "fin": 24.08
+    },
+    {
+      "texto": "de",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "las",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "células,",
+      "inicio": 24.4,
+      "fin": 25.6
+    },
+    {
+      "texto": "y",
+      "inicio": 25.64,
+      "fin": 25.68
+    },
+    {
+      "texto": "la",
+      "inicio": 25.733,
+      "fin": 25.84
+    },
+    {
+      "texto": "sal",
+      "inicio": 25.94,
+      "fin": 26.24
+    },
+    {
+      "texto": "ayuda",
+      "inicio": 26.333,
+      "fin": 26.8
+    },
+    {
+      "texto": "a",
+      "inicio": 26.84,
+      "fin": 26.88
+    },
+    {
+      "texto": "que",
+      "inicio": 26.92,
+      "fin": 27.04
+    },
+    {
+      "texto": "el",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "ADN",
+      "inicio": 27.253,
+      "fin": 27.68
+    },
+    {
+      "texto": "se",
+      "inicio": 27.733,
+      "fin": 27.84
+    },
+    {
+      "texto": "suelte.",
+      "inicio": 27.893,
+      "fin": 28.48
+    },
+    {
+      "texto": "Cuela",
+      "inicio": 29.04,
+      "fin": 29.84
+    },
+    {
+      "texto": "la",
+      "inicio": 29.867,
+      "fin": 29.92
+    },
+    {
+      "texto": "mezcla",
+      "inicio": 30.0,
+      "fin": 30.4
+    },
+    {
+      "texto": "en",
+      "inicio": 30.48,
+      "fin": 30.64
+    },
+    {
+      "texto": "un",
+      "inicio": 30.693,
+      "fin": 30.8
+    },
+    {
+      "texto": "vaso.",
+      "inicio": 30.84,
+      "fin": 31.36
+    },
+    {
+      "texto": "Ahora,",
+      "inicio": 31.653,
+      "fin": 33.04
+    },
+    {
+      "texto": "el",
+      "inicio": 33.093,
+      "fin": 33.2
+    },
+    {
+      "texto": "adulto",
+      "inicio": 33.267,
+      "fin": 33.68
+    },
+    {
+      "texto": "deja",
+      "inicio": 33.744,
+      "fin": 34.0
+    },
+    {
+      "texto": "caer",
+      "inicio": 34.08,
+      "fin": 34.32
+    },
+    {
+      "texto": "despacio,",
+      "inicio": 34.4,
+      "fin": 35.36
+    },
+    {
+      "texto": "por",
+      "inicio": 35.4,
+      "fin": 35.52
+    },
+    {
+      "texto": "el",
+      "inicio": 35.547,
+      "fin": 35.6
+    },
+    {
+      "texto": "borde,",
+      "inicio": 35.68,
+      "fin": 36.32
+    },
+    {
+      "texto": "alcohol",
+      "inicio": 36.43,
+      "fin": 37.2
+    },
+    {
+      "texto": "muy",
+      "inicio": 37.3,
+      "fin": 37.6
+    },
+    {
+      "texto": "frío.",
+      "inicio": 37.68,
+      "fin": 38.64
+    },
+    {
+      "texto": "En",
+      "inicio": 38.827,
+      "fin": 39.2
+    },
+    {
+      "texto": "unos",
+      "inicio": 39.248,
+      "fin": 39.44
+    },
+    {
+      "texto": "minutos",
+      "inicio": 39.52,
+      "fin": 40.08
+    },
+    {
+      "texto": "aparece",
+      "inicio": 40.147,
+      "fin": 40.64
+    },
+    {
+      "texto": "una",
+      "inicio": 40.68,
+      "fin": 40.8
+    },
+    {
+      "texto": "nube",
+      "inicio": 40.88,
+      "fin": 41.2
+    },
+    {
+      "texto": "de",
+      "inicio": 41.253,
+      "fin": 41.36
+    },
+    {
+      "texto": "hilos",
+      "inicio": 41.4,
+      "fin": 41.6
+    },
+    {
+      "texto": "blancos",
+      "inicio": 41.667,
+      "fin": 42.08
+    },
+    {
+      "texto": "flotando.",
+      "inicio": 42.133,
+      "fin": 42.8
+    },
+    {
+      "texto": "¡Eso",
+      "inicio": 43.2,
+      "fin": 43.84
+    },
+    {
+      "texto": "es",
+      "inicio": 43.947,
+      "fin": 44.16
+    },
+    {
+      "texto": "ADN!",
+      "inicio": 44.347,
+      "fin": 45.04
+    },
+    {
+      "texto": "Millones",
+      "inicio": 45.264,
+      "fin": 46.4
+    },
+    {
+      "texto": "de",
+      "inicio": 46.453,
+      "fin": 46.56
+    },
+    {
+      "texto": "hebras",
+      "inicio": 46.613,
+      "fin": 46.88
+    },
+    {
+      "texto": "juntas.",
+      "inicio": 46.96,
+      "fin": 47.76
+    },
+    {
+      "texto": "Enróllalas",
+      "inicio": 48.027,
+      "fin": 49.12
+    },
+    {
+      "texto": "con",
+      "inicio": 49.18,
+      "fin": 49.36
+    },
+    {
+      "texto": "un",
+      "inicio": 49.413,
+      "fin": 49.52
+    },
+    {
+      "texto": "palito.",
+      "inicio": 49.58,
+      "fin": 50.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 50.44,
+      "fin": 50.72
+    },
+    {
+      "texto": "recuerda:",
+      "inicio": 50.8,
+      "fin": 51.84
+    },
+    {
+      "texto": "el",
+      "inicio": 51.973,
+      "fin": 52.24
+    },
+    {
+      "texto": "alcohol",
+      "inicio": 52.3,
+      "fin": 52.72
+    },
+    {
+      "texto": "es",
+      "inicio": 52.827,
+      "fin": 53.04
+    },
+    {
+      "texto": "inflamable,",
+      "inicio": 53.104,
+      "fin": 54.32
+    },
+    {
+      "texto": "así",
+      "inicio": 54.4,
+      "fin": 54.64
+    },
+    {
+      "texto": "que",
+      "inicio": 54.7,
+      "fin": 54.88
+    },
+    {
+      "texto": "nada",
+      "inicio": 54.992,
+      "fin": 55.44
+    },
+    {
+      "texto": "de",
+      "inicio": 55.493,
+      "fin": 55.6
+    },
+    {
+      "texto": "fuego",
+      "inicio": 55.66,
+      "fin": 56.0
+    },
+    {
+      "texto": "cerca.",
+      "inicio": 56.08,
+      "fin": 56.56
+    }
+  ]
+}

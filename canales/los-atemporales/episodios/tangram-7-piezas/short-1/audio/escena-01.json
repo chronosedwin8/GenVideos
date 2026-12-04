@@ -1,0 +1,75 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Con una sola hoja cuadrada puedes hacer un juego de siete piezas. ¿Listo?",
+  "texto_tts": "[curious] Con una sola hoja cuadrada puedes hacer un juego de siete piezas. ¿Listo?",
+  "modelo": "eleven_v3",
+  "duracion": 5.52,
+  "palabras": [
+    {
+      "texto": "Con",
+      "inicio": 0.14,
+      "fin": 0.16
+    },
+    {
+      "texto": "una",
+      "inicio": 0.22,
+      "fin": 0.4
+    },
+    {
+      "texto": "sola",
+      "inicio": 0.464,
+      "fin": 0.72
+    },
+    {
+      "texto": "hoja",
+      "inicio": 0.773,
+      "fin": 0.96
+    },
+    {
+      "texto": "cuadrada",
+      "inicio": 1.04,
+      "fin": 1.6
+    },
+    {
+      "texto": "puedes",
+      "inicio": 1.669,
+      "fin": 2.08
+    },
+    {
+      "texto": "hacer",
+      "inicio": 2.12,
+      "fin": 2.32
+    },
+    {
+      "texto": "un",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "juego",
+      "inicio": 2.467,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.88,
+      "fin": 3.04
+    },
+    {
+      "texto": "siete",
+      "inicio": 3.12,
+      "fin": 3.36
+    },
+    {
+      "texto": "piezas.",
+      "inicio": 3.44,
+      "fin": 4.08
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 4.4,
+      "fin": 5.52
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Tienes cinco segundos para memorizar estos números. ¿Listo?",
+  "texto_tts": "[curious] Tienes cinco segundos para memorizar estos números. ¿Listo?",
+  "modelo": "eleven_v3",
+  "duracion": 3.84,
+  "palabras": [
+    {
+      "texto": "Tienes",
+      "inicio": 0.2,
+      "fin": 0.32
+    },
+    {
+      "texto": "cinco",
+      "inicio": 0.373,
+      "fin": 0.64
+    },
+    {
+      "texto": "segundos",
+      "inicio": 0.711,
+      "fin": 1.28
+    },
+    {
+      "texto": "para",
+      "inicio": 1.36,
+      "fin": 1.68
+    },
+    {
+      "texto": "memorizar",
+      "inicio": 1.733,
+      "fin": 2.24
+    },
+    {
+      "texto": "estos",
+      "inicio": 2.293,
+      "fin": 2.56
+    },
+    {
+      "texto": "números.",
+      "inicio": 2.61,
+      "fin": 3.04
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 3.2,
+      "fin": 3.84
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "num": "03",
+  "titulo": "Un pozo sin sombra",
+  "texto": "Todo empezó con un dato curioso. Eratóstenes vivía en Alejandría, en Egipto, y dirigía la biblioteca más famosa del mundo antiguo. Allí leyó que en una ciudad del sur, llamada Siena, hoy Asuán, pasaba algo especial. El día más largo del año, al mediodía, el Sol iluminaba el fondo de los pozos. Y los objetos verticales casi no hacían sombra. Eso significaba que en Siena, ese día, el Sol estaba justo encima de la cabeza. Eratóstenes se hizo una pregunta: ¿y en Alejandría, ese mismo día y a esa misma hora, también desaparecen las sombras? Decidió medirlo.",
+  "texto_tts": "Todo empezó con un dato curioso. Eratóstenes vivía en Alejandría, en Egipto, y dirigía la biblioteca más famosa del mundo antiguo. Allí leyó que en una ciudad del sur, llamada Siena, hoy Asuán, pasaba algo especial. El día más largo del año, al mediodía, el Sol iluminaba el fondo de los pozos. Y los objetos verticales casi no hacían sombra. Eso significaba que en Siena, ese día, el Sol estaba justo encima de la cabeza. Eratóstenes se hizo una pregunta: ¿y en Alejandría, ese mismo día y a esa misma hora, también desaparecen las sombras? Decidió medirlo.",
+  "modelo": "eleven_v3",
+  "duracion": 46.32,
+  "palabras": [
+    {
+      "texto": "Todo",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "empezó",
+      "inicio": 0.227,
+      "fin": 0.64
+    },
+    {
+      "texto": "con",
+      "inicio": 0.72,
+      "fin": 0.96
+    },
+    {
+      "texto": "un",
+      "inicio": 1.253,
+      "fin": 1.84
+    },
+    {
+      "texto": "dato",
+      "inicio": 1.904,
+      "fin": 2.16
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 2.2,
+      "fin": 2.8
+    },
+    {
+      "texto": "Eratóstenes",
+      "inicio": 3.093,
+      "fin": 4.56
+    },
+    {
+      "texto": "vivía",
+      "inicio": 4.7,
+      "fin": 5.36
+    },
+    {
+      "texto": "en",
+      "inicio": 5.467,
+      "fin": 5.68
+    },
+    {
+      "texto": "Alejandría,",
+      "inicio": 5.74,
+      "fin": 6.64
+    },
+    {
+      "texto": "en",
+      "inicio": 6.667,
+      "fin": 6.72
+    },
+    {
+      "texto": "Egipto,",
+      "inicio": 6.8,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.2,
+      "fin": 8.24
+    },
+    {
+      "texto": "dirigía",
+      "inicio": 8.293,
+      "fin": 8.72
+    },
+    {
+      "texto": "la",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "biblioteca",
+      "inicio": 8.853,
+      "fin": 9.44
+    },
+    {
+      "texto": "más",
+      "inicio": 9.5,
+      "fin": 9.68
+    },
+    {
+      "texto": "famosa",
+      "inicio": 9.74,
+      "fin": 10.16
+    },
+    {
+      "texto": "del",
+      "inicio": 10.18,
+      "fin": 10.24
+    },
+    {
+      "texto": "mundo",
+      "inicio": 10.28,
+      "fin": 10.48
+    },
+    {
+      "texto": "antiguo.",
+      "inicio": 10.547,
+      "fin": 11.64
+    },
+    {
+      "texto": "Allí",
+      "inicio": 11.79,
+      "fin": 12.32
+    },
+    {
+      "texto": "leyó",
+      "inicio": 12.4,
+      "fin": 12.8
+    },
+    {
+      "texto": "que",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "texto": "en",
+      "inicio": 13.147,
+      "fin": 13.2
+    },
+    {
+      "texto": "una",
+      "inicio": 13.24,
+      "fin": 13.36
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 13.406,
+      "fin": 13.68
+    },
+    {
+      "texto": "del",
+      "inicio": 13.72,
+      "fin": 13.84
+    },
+    {
+      "texto": "sur,",
+      "inicio": 13.94,
+      "fin": 14.48
+    },
+    {
+      "texto": "llamada",
+      "inicio": 14.528,
+      "fin": 14.88
+    },
+    {
+      "texto": "Siena,",
+      "inicio": 14.96,
+      "fin": 15.68
+    },
+    {
+      "texto": "hoy",
+      "inicio": 15.74,
+      "fin": 15.92
+    },
+    {
+      "texto": "Asuán,",
+      "inicio": 15.973,
+      "fin": 16.96
+    },
+    {
+      "texto": "pasaba",
+      "inicio": 17.0,
+      "fin": 17.28
+    },
+    {
+      "texto": "algo",
+      "inicio": 17.312,
+      "fin": 17.44
+    },
+    {
+      "texto": "especial.",
+      "inicio": 17.511,
+      "fin": 18.16
+    },
+    {
+      "texto": "El",
+      "inicio": 18.453,
+      "fin": 19.04
+    },
+    {
+      "texto": "día",
+      "inicio": 19.1,
+      "fin": 19.28
+    },
+    {
+      "texto": "más",
+      "inicio": 19.34,
+      "fin": 19.52
+    },
+    {
+      "texto": "largo",
+      "inicio": 19.573,
+      "fin": 19.84
+    },
+    {
+      "texto": "del",
+      "inicio": 19.88,
+      "fin": 20.0
+    },
+    {
+      "texto": "año,",
+      "inicio": 20.08,
+      "fin": 20.64
+    },
+    {
+      "texto": "al",
+      "inicio": 20.693,
+      "fin": 20.8
+    },
+    {
+      "texto": "mediodía,",
+      "inicio": 20.86,
+      "fin": 22.0
+    },
+    {
+      "texto": "el",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "Sol",
+      "inicio": 22.28,
+      "fin": 22.64
+    },
+    {
+      "texto": "iluminaba",
+      "inicio": 22.72,
+      "fin": 23.28
+    },
+    {
+      "texto": "el",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "fondo",
+      "inicio": 23.507,
+      "fin": 23.84
+    },
+    {
+      "texto": "de",
+      "inicio": 23.867,
+      "fin": 23.92
+    },
+    {
+      "texto": "los",
+      "inicio": 23.94,
+      "fin": 24.0
+    },
+    {
+      "texto": "pozos.",
+      "inicio": 24.08,
+      "fin": 24.72
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.04,
+      "fin": 25.36
+    },
+    {
+      "texto": "los",
+      "inicio": 25.42,
+      "fin": 25.6
+    },
+    {
+      "texto": "objetos",
+      "inicio": 25.65,
+      "fin": 26.0
+    },
+    {
+      "texto": "verticales",
+      "inicio": 26.048,
+      "fin": 26.8
+    },
+    {
+      "texto": "casi",
+      "inicio": 26.928,
+      "fin": 27.44
+    },
+    {
+      "texto": "no",
+      "inicio": 27.467,
+      "fin": 27.52
+    },
+    {
+      "texto": "hacían",
+      "inicio": 27.56,
+      "fin": 27.84
+    },
+    {
+      "texto": "sombra.",
+      "inicio": 27.94,
+      "fin": 28.92
+    },
+    {
+      "texto": "Eso",
+      "inicio": 29.18,
+      "fin": 29.52
+    },
+    {
+      "texto": "significaba",
+      "inicio": 29.582,
+      "fin": 30.24
+    },
+    {
+      "texto": "que",
+      "inicio": 30.28,
+      "fin": 30.4
+    },
+    {
+      "texto": "en",
+      "inicio": 30.453,
+      "fin": 30.56
+    },
+    {
+      "texto": "Siena,",
+      "inicio": 30.64,
+      "fin": 31.28
+    },
+    {
+      "texto": "ese",
+      "inicio": 31.36,
+      "fin": 31.6
+    },
+    {
+      "texto": "día,",
+      "inicio": 31.68,
+      "fin": 32.48
+    },
+    {
+      "texto": "el",
+      "inicio": 32.533,
+      "fin": 32.64
+    },
+    {
+      "texto": "Sol",
+      "inicio": 32.72,
+      "fin": 32.96
+    },
+    {
+      "texto": "estaba",
+      "inicio": 33.017,
+      "fin": 33.36
+    },
+    {
+      "texto": "justo",
+      "inicio": 33.44,
+      "fin": 33.84
+    },
+    {
+      "texto": "encima",
+      "inicio": 33.9,
+      "fin": 34.24
+    },
+    {
+      "texto": "de",
+      "inicio": 34.267,
+      "fin": 34.32
+    },
+    {
+      "texto": "la",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 34.549,
+      "fin": 35.04
+    },
+    {
+      "texto": "Eratóstenes",
+      "inicio": 35.413,
+      "fin": 36.72
+    },
+    {
+      "texto": "se",
+      "inicio": 36.773,
+      "fin": 36.88
+    },
+    {
+      "texto": "hizo",
+      "inicio": 36.928,
+      "fin": 37.12
+    },
+    {
+      "texto": "una",
+      "inicio": 37.14,
+      "fin": 37.2
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 37.271,
+      "fin": 37.92
+    },
+    {
+      "texto": "¿y",
+      "inicio": 38.32,
+      "fin": 38.8
+    },
+    {
+      "texto": "en",
+      "inicio": 38.827,
+      "fin": 38.88
+    },
+    {
+      "texto": "Alejandría,",
+      "inicio": 38.94,
+      "fin": 39.84
+    },
+    {
+      "texto": "ese",
+      "inicio": 39.9,
+      "fin": 40.08
+    },
+    {
+      "texto": "mismo",
+      "inicio": 40.147,
+      "fin": 40.48
+    },
+    {
+      "texto": "día",
+      "inicio": 40.56,
+      "fin": 40.8
+    },
+    {
+      "texto": "y",
+      "inicio": 40.96,
+      "fin": 41.12
+    },
+    {
+      "texto": "a",
+      "inicio": 41.16,
+      "fin": 41.2
+    },
+    {
+      "texto": "esa",
+      "inicio": 41.26,
+      "fin": 41.44
+    },
+    {
+      "texto": "misma",
+      "inicio": 41.493,
+      "fin": 41.76
+    },
+    {
+      "texto": "hora,",
+      "inicio": 41.824,
+      "fin": 42.64
+    },
+    {
+      "texto": "también",
+      "inicio": 42.69,
+      "fin": 43.04
+    },
+    {
+      "texto": "desaparecen",
+      "inicio": 43.08,
+      "fin": 43.6
+    },
+    {
+      "texto": "las",
+      "inicio": 43.64,
+      "fin": 43.76
+    },
+    {
+      "texto": "sombras?",
+      "inicio": 43.82,
+      "fin": 44.48
+    },
+    {
+      "texto": "Decidió",
+      "inicio": 44.72,
+      "fin": 45.68
+    },
+    {
+      "texto": "medirlo.",
+      "inicio": 45.74,
+      "fin": 46.32
+    }
+  ]
+}

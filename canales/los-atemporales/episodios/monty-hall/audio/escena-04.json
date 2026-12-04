@@ -1,0 +1,820 @@
+{
+  "num": "04",
+  "titulo": "Tu primera elección",
+  "texto": "Al principio, cada puerta tiene una probabilidad de un tercio. Cuando eliges la puerta uno, tienes un tercio de acertar. Eso significa que hay dos tercios de que el carro esté en alguna de las otras dos puertas. Ahora viene el truco. El presentador abre una de esas dos puertas, y siempre muestra una cabra. Pero eso no cambia tu primera elección: sigues teniendo un tercio. Lo que hace el presentador es darte información. Los dos tercios que estaban repartidos entre dos puertas ahora se concentran en una sola: la que quedó cerrada. Por eso, si cambias, tu probabilidad sube a dos tercios. Piénsalo así: cambiar de puerta es como poder abrir las dos puertas que no elegiste. Si el carro estaba en cualquiera de ellas, lo ganas. Y que el presentador te muestre una cabra no cambia eso, porque ya sabías que al menos una de esas dos tenía cabra. ¿Tú qué crees? Pausa el video y piénsalo antes de seguir.",
+  "texto_tts": "Al principio, cada puerta tiene una probabilidad de un tercio. Cuando eliges la puerta uno, tienes un tercio de acertar. Eso significa que hay dos tercios de que el carro esté en alguna de las otras dos puertas. Ahora viene el truco. El presentador abre una de esas dos puertas, y siempre muestra una cabra. Pero eso no cambia tu primera elección: sigues teniendo un tercio. Lo que hace el presentador es darte información. Los dos tercios que estaban repartidos entre dos puertas ahora se concentran en una sola: la que quedó cerrada. Por eso, si cambias, tu probabilidad sube a dos tercios. Piénsalo así: cambiar de puerta es como poder abrir las dos puertas que no elegiste. Si el carro estaba en cualquiera de ellas, lo ganas. Y que el presentador te muestre una cabra no cambia eso, porque ya sabías que al menos una de esas dos tenía cabra. ¿Tú qué crees? Pausa el video y piénsalo antes de seguir.",
+  "modelo": "eleven_v3",
+  "duracion": 69.84,
+  "palabras": [
+    {
+      "texto": "Al",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "principio,",
+      "inicio": 0.216,
+      "fin": 0.8
+    },
+    {
+      "texto": "cada",
+      "inicio": 0.848,
+      "fin": 1.04
+    },
+    {
+      "texto": "puerta",
+      "inicio": 1.12,
+      "fin": 1.52
+    },
+    {
+      "texto": "tiene",
+      "inicio": 1.573,
+      "fin": 1.84
+    },
+    {
+      "texto": "una",
+      "inicio": 1.88,
+      "fin": 2.0
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 2.048,
+      "fin": 2.56
+    },
+    {
+      "texto": "de",
+      "inicio": 2.587,
+      "fin": 2.64
+    },
+    {
+      "texto": "un",
+      "inicio": 2.667,
+      "fin": 2.72
+    },
+    {
+      "texto": "tercio.",
+      "inicio": 2.82,
+      "fin": 3.44
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 3.577,
+      "fin": 4.4
+    },
+    {
+      "texto": "eliges",
+      "inicio": 4.448,
+      "fin": 4.72
+    },
+    {
+      "texto": "la",
+      "inicio": 4.773,
+      "fin": 4.88
+    },
+    {
+      "texto": "puerta",
+      "inicio": 4.933,
+      "fin": 5.28
+    },
+    {
+      "texto": "uno,",
+      "inicio": 5.38,
+      "fin": 5.76
+    },
+    {
+      "texto": "tienes",
+      "inicio": 5.851,
+      "fin": 6.4
+    },
+    {
+      "texto": "un",
+      "inicio": 6.48,
+      "fin": 6.64
+    },
+    {
+      "texto": "tercio",
+      "inicio": 6.74,
+      "fin": 7.28
+    },
+    {
+      "texto": "de",
+      "inicio": 7.36,
+      "fin": 7.52
+    },
+    {
+      "texto": "acertar.",
+      "inicio": 7.6,
+      "fin": 8.24
+    },
+    {
+      "texto": "Eso",
+      "inicio": 8.28,
+      "fin": 8.48
+    },
+    {
+      "texto": "significa",
+      "inicio": 8.52,
+      "fin": 8.88
+    },
+    {
+      "texto": "que",
+      "inicio": 8.92,
+      "fin": 9.04
+    },
+    {
+      "texto": "hay",
+      "inicio": 9.08,
+      "fin": 9.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.28,
+      "fin": 9.52
+    },
+    {
+      "texto": "tercios",
+      "inicio": 9.62,
+      "fin": 10.4
+    },
+    {
+      "texto": "de",
+      "inicio": 10.56,
+      "fin": 10.88
+    },
+    {
+      "texto": "que",
+      "inicio": 10.9,
+      "fin": 10.96
+    },
+    {
+      "texto": "el",
+      "inicio": 11.013,
+      "fin": 11.12
+    },
+    {
+      "texto": "carro",
+      "inicio": 11.16,
+      "fin": 11.36
+    },
+    {
+      "texto": "esté",
+      "inicio": 11.4,
+      "fin": 11.56
+    },
+    {
+      "texto": "en",
+      "inicio": 11.573,
+      "fin": 11.6
+    },
+    {
+      "texto": "alguna",
+      "inicio": 11.657,
+      "fin": 12.0
+    },
+    {
+      "texto": "de",
+      "inicio": 12.027,
+      "fin": 12.08
+    },
+    {
+      "texto": "las",
+      "inicio": 12.12,
+      "fin": 12.24
+    },
+    {
+      "texto": "otras",
+      "inicio": 12.293,
+      "fin": 12.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.6,
+      "fin": 12.72
+    },
+    {
+      "texto": "puertas.",
+      "inicio": 12.773,
+      "fin": 13.44
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 13.627,
+      "fin": 14.16
+    },
+    {
+      "texto": "viene",
+      "inicio": 14.187,
+      "fin": 14.32
+    },
+    {
+      "texto": "el",
+      "inicio": 14.373,
+      "fin": 14.48
+    },
+    {
+      "texto": "truco.",
+      "inicio": 14.533,
+      "fin": 15.12
+    },
+    {
+      "texto": "El",
+      "inicio": 15.387,
+      "fin": 15.92
+    },
+    {
+      "texto": "presentador",
+      "inicio": 15.99,
+      "fin": 16.96
+    },
+    {
+      "texto": "abre",
+      "inicio": 17.2,
+      "fin": 18.16
+    },
+    {
+      "texto": "una",
+      "inicio": 18.28,
+      "fin": 18.64
+    },
+    {
+      "texto": "de",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "esas",
+      "inicio": 18.768,
+      "fin": 18.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.02,
+      "fin": 19.2
+    },
+    {
+      "texto": "puertas,",
+      "inicio": 19.253,
+      "fin": 19.92
+    },
+    {
+      "texto": "y",
+      "inicio": 19.96,
+      "fin": 20.0
+    },
+    {
+      "texto": "siempre",
+      "inicio": 20.05,
+      "fin": 20.4
+    },
+    {
+      "texto": "muestra",
+      "inicio": 20.45,
+      "fin": 20.8
+    },
+    {
+      "texto": "una",
+      "inicio": 20.86,
+      "fin": 21.04
+    },
+    {
+      "texto": "cabra.",
+      "inicio": 21.14,
+      "fin": 21.6
+    },
+    {
+      "texto": "Pero",
+      "inicio": 21.792,
+      "fin": 22.56
+    },
+    {
+      "texto": "eso",
+      "inicio": 22.62,
+      "fin": 22.8
+    },
+    {
+      "texto": "no",
+      "inicio": 22.853,
+      "fin": 22.96
+    },
+    {
+      "texto": "cambia",
+      "inicio": 23.024,
+      "fin": 23.36
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.44,
+      "fin": 23.6
+    },
+    {
+      "texto": "primera",
+      "inicio": 23.65,
+      "fin": 24.0
+    },
+    {
+      "texto": "elección:",
+      "inicio": 24.04,
+      "fin": 24.72
+    },
+    {
+      "texto": "sigues",
+      "inicio": 24.76,
+      "fin": 25.04
+    },
+    {
+      "texto": "teniendo",
+      "inicio": 25.1,
+      "fin": 25.6
+    },
+    {
+      "texto": "un",
+      "inicio": 25.733,
+      "fin": 26.0
+    },
+    {
+      "texto": "tercio.",
+      "inicio": 26.1,
+      "fin": 26.72
+    },
+    {
+      "texto": "Lo",
+      "inicio": 27.04,
+      "fin": 27.68
+    },
+    {
+      "texto": "que",
+      "inicio": 27.72,
+      "fin": 27.84
+    },
+    {
+      "texto": "hace",
+      "inicio": 27.872,
+      "fin": 28.0
+    },
+    {
+      "texto": "el",
+      "inicio": 28.027,
+      "fin": 28.08
+    },
+    {
+      "texto": "presentador",
+      "inicio": 28.15,
+      "fin": 29.04
+    },
+    {
+      "texto": "es",
+      "inicio": 29.173,
+      "fin": 29.44
+    },
+    {
+      "texto": "darte",
+      "inicio": 29.48,
+      "fin": 29.76
+    },
+    {
+      "texto": "información.",
+      "inicio": 29.833,
+      "fin": 30.641
+    },
+    {
+      "texto": "Los",
+      "inicio": 30.84,
+      "fin": 31.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.5,
+      "fin": 31.68
+    },
+    {
+      "texto": "tercios",
+      "inicio": 31.76,
+      "fin": 32.24
+    },
+    {
+      "texto": "que",
+      "inicio": 32.26,
+      "fin": 32.32
+    },
+    {
+      "texto": "estaban",
+      "inicio": 32.36,
+      "fin": 32.72
+    },
+    {
+      "texto": "repartidos",
+      "inicio": 32.78,
+      "fin": 33.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 33.76,
+      "fin": 34.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 34.22,
+      "fin": 34.4
+    },
+    {
+      "texto": "puertas",
+      "inicio": 34.453,
+      "fin": 35.28
+    },
+    {
+      "texto": "ahora",
+      "inicio": 35.36,
+      "fin": 35.76
+    },
+    {
+      "texto": "se",
+      "inicio": 35.813,
+      "fin": 35.92
+    },
+    {
+      "texto": "concentran",
+      "inicio": 35.98,
+      "fin": 36.64
+    },
+    {
+      "texto": "en",
+      "inicio": 36.72,
+      "fin": 36.88
+    },
+    {
+      "texto": "una",
+      "inicio": 36.94,
+      "fin": 37.12
+    },
+    {
+      "texto": "sola:",
+      "inicio": 37.216,
+      "fin": 38.0
+    },
+    {
+      "texto": "la",
+      "inicio": 38.053,
+      "fin": 38.16
+    },
+    {
+      "texto": "que",
+      "inicio": 38.2,
+      "fin": 38.32
+    },
+    {
+      "texto": "quedó",
+      "inicio": 38.368,
+      "fin": 38.76
+    },
+    {
+      "texto": "cerrada.",
+      "inicio": 38.8,
+      "fin": 39.28
+    },
+    {
+      "texto": "Por",
+      "inicio": 39.52,
+      "fin": 40.24
+    },
+    {
+      "texto": "eso,",
+      "inicio": 40.3,
+      "fin": 40.56
+    },
+    {
+      "texto": "si",
+      "inicio": 40.613,
+      "fin": 40.72
+    },
+    {
+      "texto": "cambias,",
+      "inicio": 40.8,
+      "fin": 41.84
+    },
+    {
+      "texto": "tu",
+      "inicio": 41.893,
+      "fin": 42.0
+    },
+    {
+      "texto": "probabilidad",
+      "inicio": 42.048,
+      "fin": 42.96
+    },
+    {
+      "texto": "sube",
+      "inicio": 43.04,
+      "fin": 43.36
+    },
+    {
+      "texto": "a",
+      "inicio": 43.4,
+      "fin": 43.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 43.5,
+      "fin": 43.68
+    },
+    {
+      "texto": "tercios.",
+      "inicio": 43.78,
+      "fin": 44.56
+    },
+    {
+      "texto": "Piénsalo",
+      "inicio": 44.853,
+      "fin": 45.76
+    },
+    {
+      "texto": "así:",
+      "inicio": 45.82,
+      "fin": 46.16
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 46.27,
+      "fin": 47.04
+    },
+    {
+      "texto": "de",
+      "inicio": 47.067,
+      "fin": 47.12
+    },
+    {
+      "texto": "puerta",
+      "inicio": 47.2,
+      "fin": 47.76
+    },
+    {
+      "texto": "es",
+      "inicio": 47.893,
+      "fin": 48.16
+    },
+    {
+      "texto": "como",
+      "inicio": 48.224,
+      "fin": 48.48
+    },
+    {
+      "texto": "poder",
+      "inicio": 48.547,
+      "fin": 48.88
+    },
+    {
+      "texto": "abrir",
+      "inicio": 48.933,
+      "fin": 49.2
+    },
+    {
+      "texto": "las",
+      "inicio": 49.26,
+      "fin": 49.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 49.5,
+      "fin": 49.68
+    },
+    {
+      "texto": "puertas",
+      "inicio": 49.76,
+      "fin": 50.24
+    },
+    {
+      "texto": "que",
+      "inicio": 50.26,
+      "fin": 50.32
+    },
+    {
+      "texto": "no",
+      "inicio": 50.373,
+      "fin": 50.48
+    },
+    {
+      "texto": "elegiste.",
+      "inicio": 50.528,
+      "fin": 51.2
+    },
+    {
+      "texto": "Si",
+      "inicio": 51.493,
+      "fin": 52.08
+    },
+    {
+      "texto": "el",
+      "inicio": 52.107,
+      "fin": 52.16
+    },
+    {
+      "texto": "carro",
+      "inicio": 52.213,
+      "fin": 52.48
+    },
+    {
+      "texto": "estaba",
+      "inicio": 52.526,
+      "fin": 52.8
+    },
+    {
+      "texto": "en",
+      "inicio": 52.827,
+      "fin": 52.88
+    },
+    {
+      "texto": "cualquiera",
+      "inicio": 52.928,
+      "fin": 53.36
+    },
+    {
+      "texto": "de",
+      "inicio": 53.413,
+      "fin": 53.52
+    },
+    {
+      "texto": "ellas,",
+      "inicio": 53.6,
+      "fin": 54.24
+    },
+    {
+      "texto": "lo",
+      "inicio": 54.293,
+      "fin": 54.4
+    },
+    {
+      "texto": "ganas.",
+      "inicio": 54.48,
+      "fin": 55.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 55.4,
+      "fin": 55.76
+    },
+    {
+      "texto": "que",
+      "inicio": 55.8,
+      "fin": 55.92
+    },
+    {
+      "texto": "el",
+      "inicio": 55.947,
+      "fin": 56.0
+    },
+    {
+      "texto": "presentador",
+      "inicio": 56.06,
+      "fin": 56.72
+    },
+    {
+      "texto": "te",
+      "inicio": 56.773,
+      "fin": 56.88
+    },
+    {
+      "texto": "muestre",
+      "inicio": 56.92,
+      "fin": 57.28
+    },
+    {
+      "texto": "una",
+      "inicio": 57.34,
+      "fin": 57.52
+    },
+    {
+      "texto": "cabra",
+      "inicio": 57.6,
+      "fin": 58.16
+    },
+    {
+      "texto": "no",
+      "inicio": 58.293,
+      "fin": 58.56
+    },
+    {
+      "texto": "cambia",
+      "inicio": 58.64,
+      "fin": 59.12
+    },
+    {
+      "texto": "eso,",
+      "inicio": 59.2,
+      "fin": 59.92
+    },
+    {
+      "texto": "porque",
+      "inicio": 59.954,
+      "fin": 60.16
+    },
+    {
+      "texto": "ya",
+      "inicio": 60.213,
+      "fin": 60.32
+    },
+    {
+      "texto": "sabías",
+      "inicio": 60.4,
+      "fin": 60.8
+    },
+    {
+      "texto": "que",
+      "inicio": 60.84,
+      "fin": 60.96
+    },
+    {
+      "texto": "al",
+      "inicio": 60.987,
+      "fin": 61.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 61.107,
+      "fin": 61.44
+    },
+    {
+      "texto": "una",
+      "inicio": 61.54,
+      "fin": 61.84
+    },
+    {
+      "texto": "de",
+      "inicio": 61.893,
+      "fin": 62.0
+    },
+    {
+      "texto": "esas",
+      "inicio": 62.048,
+      "fin": 62.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 62.38,
+      "fin": 62.8
+    },
+    {
+      "texto": "tenía",
+      "inicio": 62.907,
+      "fin": 63.44
+    },
+    {
+      "texto": "cabra.",
+      "inicio": 63.52,
+      "fin": 64.0
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 64.48,
+      "fin": 65.04
+    },
+    {
+      "texto": "qué",
+      "inicio": 65.08,
+      "fin": 65.2
+    },
+    {
+      "texto": "crees?",
+      "inicio": 65.26,
+      "fin": 65.92
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 66.28,
+      "fin": 66.96
+    },
+    {
+      "texto": "el",
+      "inicio": 66.987,
+      "fin": 67.04
+    },
+    {
+      "texto": "video",
+      "inicio": 67.133,
+      "fin": 67.6
+    },
+    {
+      "texto": "y",
+      "inicio": 67.72,
+      "fin": 67.84
+    },
+    {
+      "texto": "piénsalo",
+      "inicio": 67.92,
+      "fin": 68.56
+    },
+    {
+      "texto": "antes",
+      "inicio": 68.653,
+      "fin": 69.12
+    },
+    {
+      "texto": "de",
+      "inicio": 69.173,
+      "fin": 69.28
+    },
+    {
+      "texto": "seguir.",
+      "inicio": 69.337,
+      "fin": 69.84
+    }
+  ]
+}

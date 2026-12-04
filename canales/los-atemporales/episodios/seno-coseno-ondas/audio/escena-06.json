@@ -1,0 +1,520 @@
+{
+  "num": "06",
+  "titulo": "El sonido como onda",
+  "texto": "Ahora el sonido. Cuando golpeas un diapasón, sus brazos vibran y empujan el aire, que se aprieta y se suelta, una y otra vez. Esas variaciones de presión viajan hasta tu oído. Si las mides con un micrófono, ¡aparece una onda senoidal casi perfecta! La amplitud de esa onda es el volumen: a más amplitud, más fuerte suena. Y la frecuencia es el tono: a más frecuencia, más agudo. La nota la, que usan los músicos para afinar, vibra cuatrocientas cuarenta veces por segundo: cuatrocientos cuarenta hercios. Y el oído humano puede escuchar, más o menos, desde veinte hasta veinte mil hercios.",
+  "texto_tts": "Ahora el sonido. Cuando golpeas un diapasón, sus brazos vibran y empujan el aire, que se aprieta y se suelta, una y otra vez. Esas variaciones de presión viajan hasta tu oído. Si las mides con un micrófono, ¡aparece una onda senoidal casi perfecta! La amplitud de esa onda es el volumen: a más amplitud, más fuerte suena. Y la frecuencia es el tono: a más frecuencia, más agudo. La nota la, que usan los músicos para afinar, vibra cuatrocientas cuarenta veces por segundo: cuatrocientos cuarenta hercios. Y el oído humano puede escuchar, más o menos, desde veinte hasta veinte mil hercios.",
+  "modelo": "eleven_v3",
+  "duracion": 46.88,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "el",
+      "inicio": 0.187,
+      "fin": 0.24
+    },
+    {
+      "texto": "sonido.",
+      "inicio": 0.3,
+      "fin": 0.8
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 0.949,
+      "fin": 1.84
+    },
+    {
+      "texto": "golpeas",
+      "inicio": 1.88,
+      "fin": 2.32
+    },
+    {
+      "texto": "un",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "diapasón,",
+      "inicio": 2.453,
+      "fin": 3.36
+    },
+    {
+      "texto": "sus",
+      "inicio": 3.4,
+      "fin": 3.52
+    },
+    {
+      "texto": "brazos",
+      "inicio": 3.568,
+      "fin": 3.92
+    },
+    {
+      "texto": "vibran",
+      "inicio": 4.0,
+      "fin": 4.48
+    },
+    {
+      "texto": "y",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "texto": "empujan",
+      "inicio": 4.72,
+      "fin": 5.12
+    },
+    {
+      "texto": "el",
+      "inicio": 5.173,
+      "fin": 5.28
+    },
+    {
+      "texto": "aire,",
+      "inicio": 5.36,
+      "fin": 6.08
+    },
+    {
+      "texto": "que",
+      "inicio": 6.1,
+      "fin": 6.16
+    },
+    {
+      "texto": "se",
+      "inicio": 6.213,
+      "fin": 6.32
+    },
+    {
+      "texto": "aprieta",
+      "inicio": 6.373,
+      "fin": 6.8
+    },
+    {
+      "texto": "y",
+      "inicio": 6.84,
+      "fin": 6.88
+    },
+    {
+      "texto": "se",
+      "inicio": 6.907,
+      "fin": 6.96
+    },
+    {
+      "texto": "suelta,",
+      "inicio": 7.04,
+      "fin": 7.76
+    },
+    {
+      "texto": "una",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "y",
+      "inicio": 8.04,
+      "fin": 8.08
+    },
+    {
+      "texto": "otra",
+      "inicio": 8.144,
+      "fin": 8.4
+    },
+    {
+      "texto": "vez.",
+      "inicio": 8.48,
+      "fin": 8.88
+    },
+    {
+      "texto": "Esas",
+      "inicio": 9.147,
+      "fin": 9.76
+    },
+    {
+      "texto": "variaciones",
+      "inicio": 9.792,
+      "fin": 10.32
+    },
+    {
+      "texto": "de",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "presión",
+      "inicio": 10.464,
+      "fin": 10.96
+    },
+    {
+      "texto": "viajan",
+      "inicio": 11.06,
+      "fin": 11.52
+    },
+    {
+      "texto": "hasta",
+      "inicio": 11.547,
+      "fin": 11.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 11.76,
+      "fin": 11.92
+    },
+    {
+      "texto": "oído.",
+      "inicio": 11.96,
+      "fin": 12.8
+    },
+    {
+      "texto": "Si",
+      "inicio": 12.96,
+      "fin": 13.28
+    },
+    {
+      "texto": "las",
+      "inicio": 13.32,
+      "fin": 13.44
+    },
+    {
+      "texto": "mides",
+      "inicio": 13.48,
+      "fin": 13.76
+    },
+    {
+      "texto": "con",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "un",
+      "inicio": 13.947,
+      "fin": 14.0
+    },
+    {
+      "texto": "micrófono,",
+      "inicio": 14.06,
+      "fin": 14.96
+    },
+    {
+      "texto": "¡aparece",
+      "inicio": 15.0,
+      "fin": 15.44
+    },
+    {
+      "texto": "una",
+      "inicio": 15.5,
+      "fin": 15.68
+    },
+    {
+      "texto": "onda",
+      "inicio": 15.76,
+      "fin": 16.08
+    },
+    {
+      "texto": "senoidal",
+      "inicio": 16.16,
+      "fin": 16.8
+    },
+    {
+      "texto": "casi",
+      "inicio": 16.88,
+      "fin": 17.2
+    },
+    {
+      "texto": "perfecta!",
+      "inicio": 17.29,
+      "fin": 18.08
+    },
+    {
+      "texto": "La",
+      "inicio": 18.453,
+      "fin": 19.2
+    },
+    {
+      "texto": "amplitud",
+      "inicio": 19.253,
+      "fin": 19.68
+    },
+    {
+      "texto": "de",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "esa",
+      "inicio": 19.82,
+      "fin": 20.0
+    },
+    {
+      "texto": "onda",
+      "inicio": 20.08,
+      "fin": 20.4
+    },
+    {
+      "texto": "es",
+      "inicio": 20.507,
+      "fin": 20.72
+    },
+    {
+      "texto": "el",
+      "inicio": 20.773,
+      "fin": 20.88
+    },
+    {
+      "texto": "volumen:",
+      "inicio": 20.933,
+      "fin": 21.92
+    },
+    {
+      "texto": "a",
+      "inicio": 21.96,
+      "fin": 22.0
+    },
+    {
+      "texto": "más",
+      "inicio": 22.06,
+      "fin": 22.24
+    },
+    {
+      "texto": "amplitud,",
+      "inicio": 22.293,
+      "fin": 23.2
+    },
+    {
+      "texto": "más",
+      "inicio": 23.24,
+      "fin": 23.36
+    },
+    {
+      "texto": "fuerte",
+      "inicio": 23.413,
+      "fin": 23.76
+    },
+    {
+      "texto": "suena.",
+      "inicio": 23.813,
+      "fin": 24.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 24.6,
+      "fin": 24.96
+    },
+    {
+      "texto": "la",
+      "inicio": 24.987,
+      "fin": 25.04
+    },
+    {
+      "texto": "frecuencia",
+      "inicio": 25.104,
+      "fin": 25.84
+    },
+    {
+      "texto": "es",
+      "inicio": 25.92,
+      "fin": 26.08
+    },
+    {
+      "texto": "el",
+      "inicio": 26.133,
+      "fin": 26.24
+    },
+    {
+      "texto": "tono:",
+      "inicio": 26.34,
+      "fin": 27.28
+    },
+    {
+      "texto": "a",
+      "inicio": 27.32,
+      "fin": 27.36
+    },
+    {
+      "texto": "más",
+      "inicio": 27.4,
+      "fin": 27.52
+    },
+    {
+      "texto": "frecuencia,",
+      "inicio": 27.584,
+      "fin": 28.48
+    },
+    {
+      "texto": "más",
+      "inicio": 28.54,
+      "fin": 28.72
+    },
+    {
+      "texto": "agudo.",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "La",
+      "inicio": 29.627,
+      "fin": 30.32
+    },
+    {
+      "texto": "nota",
+      "inicio": 30.384,
+      "fin": 30.64
+    },
+    {
+      "texto": "la,",
+      "inicio": 30.8,
+      "fin": 31.2
+    },
+    {
+      "texto": "que",
+      "inicio": 31.28,
+      "fin": 31.52
+    },
+    {
+      "texto": "usan",
+      "inicio": 31.573,
+      "fin": 31.76
+    },
+    {
+      "texto": "los",
+      "inicio": 31.82,
+      "fin": 32.0
+    },
+    {
+      "texto": "músicos",
+      "inicio": 32.06,
+      "fin": 32.48
+    },
+    {
+      "texto": "para",
+      "inicio": 32.528,
+      "fin": 32.72
+    },
+    {
+      "texto": "afinar,",
+      "inicio": 32.784,
+      "fin": 33.76
+    },
+    {
+      "texto": "vibra",
+      "inicio": 33.84,
+      "fin": 34.16
+    },
+    {
+      "texto": "cuatrocientas",
+      "inicio": 34.24,
+      "fin": 35.16
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 35.2,
+      "fin": 35.76
+    },
+    {
+      "texto": "veces",
+      "inicio": 35.787,
+      "fin": 35.92
+    },
+    {
+      "texto": "por",
+      "inicio": 35.98,
+      "fin": 36.16
+    },
+    {
+      "texto": "segundo:",
+      "inicio": 36.23,
+      "fin": 37.28
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 37.326,
+      "fin": 38.08
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 38.133,
+      "fin": 38.88
+    },
+    {
+      "texto": "hercios.",
+      "inicio": 38.94,
+      "fin": 39.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 40.08,
+      "fin": 40.48
+    },
+    {
+      "texto": "el",
+      "inicio": 40.507,
+      "fin": 40.56
+    },
+    {
+      "texto": "oído",
+      "inicio": 40.64,
+      "fin": 40.88
+    },
+    {
+      "texto": "humano",
+      "inicio": 40.926,
+      "fin": 41.2
+    },
+    {
+      "texto": "puede",
+      "inicio": 41.253,
+      "fin": 41.52
+    },
+    {
+      "texto": "escuchar,",
+      "inicio": 41.56,
+      "fin": 42.4
+    },
+    {
+      "texto": "más",
+      "inicio": 42.46,
+      "fin": 42.64
+    },
+    {
+      "texto": "o",
+      "inicio": 42.68,
+      "fin": 42.72
+    },
+    {
+      "texto": "menos,",
+      "inicio": 42.787,
+      "fin": 43.28
+    },
+    {
+      "texto": "desde",
+      "inicio": 43.387,
+      "fin": 43.92
+    },
+    {
+      "texto": "veinte",
+      "inicio": 43.973,
+      "fin": 44.4
+    },
+    {
+      "texto": "hasta",
+      "inicio": 44.493,
+      "fin": 44.96
+    },
+    {
+      "texto": "veinte",
+      "inicio": 45.013,
+      "fin": 45.44
+    },
+    {
+      "texto": "mil",
+      "inicio": 45.52,
+      "fin": 45.76
+    },
+    {
+      "texto": "hercios.",
+      "inicio": 45.9,
+      "fin": 46.88
+    }
+  ]
+}

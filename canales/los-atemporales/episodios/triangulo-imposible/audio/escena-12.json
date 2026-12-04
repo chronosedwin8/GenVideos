@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! En el triángulo imposible, cada esquina parece de noventa grados. ¿Cuánto suman sus tres ángulos? A: ciento ochenta grados. B: doscientos setenta grados. C: trescientos sesenta grados. Mateo dice: ¡ciento ochenta, como todos los triángulos! Buena idea, Mateo, pero mira el dibujo. Cinco segundos. ¡La respuesta es la B! Noventa más noventa más noventa da doscientos setenta. Y justo por eso es imposible: un triángulo de verdad siempre suma ciento ochenta. Mateo tenía razón sobre los triángulos reales. Reto extra para tu libreta: dibuja el triángulo imposible y muéstraselo a tu familia, a ver si descubren el truco.",
+  "texto_tts": "¡Llegó el reto! En el triángulo imposible, cada esquina parece de noventa grados. ¿Cuánto suman sus tres ángulos? A: ciento ochenta grados. B: doscientos setenta grados. C: trescientos sesenta grados. Mateo dice: ¡ciento ochenta, como todos los triángulos! Buena idea, Mateo, pero mira el dibujo. Cinco segundos. ¡La respuesta es la B! Noventa más noventa más noventa da doscientos setenta. Y justo por eso es imposible: un triángulo de verdad siempre suma ciento ochenta. Mateo tenía razón sobre los triángulos reales. Reto extra para tu libreta: dibuja el triángulo imposible y muéstraselo a tu familia, a ver si descubren el truco.",
+  "modelo": "eleven_v3",
+  "duracion": 49.12,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.453,
+      "fin": 0.96
+    },
+    {
+      "texto": "En",
+      "inicio": 1.04,
+      "fin": 1.2
+    },
+    {
+      "texto": "el",
+      "inicio": 1.227,
+      "fin": 1.28
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 1.34,
+      "fin": 1.76
+    },
+    {
+      "texto": "imposible,",
+      "inicio": 1.813,
+      "fin": 2.64
+    },
+    {
+      "texto": "cada",
+      "inicio": 2.688,
+      "fin": 2.88
+    },
+    {
+      "texto": "esquina",
+      "inicio": 2.96,
+      "fin": 3.44
+    },
+    {
+      "texto": "parece",
+      "inicio": 3.52,
+      "fin": 4.0
+    },
+    {
+      "texto": "de",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "noventa",
+      "inicio": 4.133,
+      "fin": 4.48
+    },
+    {
+      "texto": "grados.",
+      "inicio": 4.533,
+      "fin": 5.36
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 5.48,
+      "fin": 5.92
+    },
+    {
+      "texto": "suman",
+      "inicio": 5.98,
+      "fin": 6.24
+    },
+    {
+      "texto": "sus",
+      "inicio": 6.28,
+      "fin": 6.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 6.448,
+      "fin": 6.64
+    },
+    {
+      "texto": "ángulos?",
+      "inicio": 6.72,
+      "fin": 7.28
+    },
+    {
+      "texto": "A:",
+      "inicio": 7.56,
+      "fin": 8.0
+    },
+    {
+      "texto": "ciento",
+      "inicio": 8.12,
+      "fin": 8.4
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 8.46,
+      "fin": 8.8
+    },
+    {
+      "texto": "grados.",
+      "inicio": 8.853,
+      "fin": 9.44
+    },
+    {
+      "texto": "B:",
+      "inicio": 9.68,
+      "fin": 10.0
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 10.1,
+      "fin": 10.72
+    },
+    {
+      "texto": "setenta",
+      "inicio": 10.76,
+      "fin": 11.12
+    },
+    {
+      "texto": "grados.",
+      "inicio": 11.173,
+      "fin": 12.04
+    },
+    {
+      "texto": "C:",
+      "inicio": 12.22,
+      "fin": 12.48
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 12.56,
+      "fin": 13.28
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 13.32,
+      "fin": 13.68
+    },
+    {
+      "texto": "grados.",
+      "inicio": 13.76,
+      "fin": 14.32
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 14.512,
+      "fin": 15.36
+    },
+    {
+      "texto": "dice:",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "texto": "¡ciento",
+      "inicio": 16.0,
+      "fin": 16.48
+    },
+    {
+      "texto": "ochenta,",
+      "inicio": 16.56,
+      "fin": 17.28
+    },
+    {
+      "texto": "como",
+      "inicio": 17.312,
+      "fin": 17.44
+    },
+    {
+      "texto": "todos",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "los",
+      "inicio": 17.72,
+      "fin": 17.84
+    },
+    {
+      "texto": "triángulos!",
+      "inicio": 17.9,
+      "fin": 18.88
+    },
+    {
+      "texto": "Buena",
+      "inicio": 19.12,
+      "fin": 19.76
+    },
+    {
+      "texto": "idea,",
+      "inicio": 19.808,
+      "fin": 20.08
+    },
+    {
+      "texto": "Mateo,",
+      "inicio": 20.144,
+      "fin": 20.56
+    },
+    {
+      "texto": "pero",
+      "inicio": 20.624,
+      "fin": 20.88
+    },
+    {
+      "texto": "mira",
+      "inicio": 20.98,
+      "fin": 21.32
+    },
+    {
+      "texto": "el",
+      "inicio": 21.333,
+      "fin": 21.36
+    },
+    {
+      "texto": "dibujo.",
+      "inicio": 21.42,
+      "fin": 22.16
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 22.26,
+      "fin": 22.72
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 22.809,
+      "fin": 23.6
+    },
+    {
+      "texto": "¡La",
+      "inicio": 24.2,
+      "fin": 24.88
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 24.928,
+      "fin": 25.36
+    },
+    {
+      "texto": "es",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "la",
+      "inicio": 25.493,
+      "fin": 25.6
+    },
+    {
+      "texto": "B!",
+      "inicio": 25.72,
+      "fin": 26.32
+    },
+    {
+      "texto": "Noventa",
+      "inicio": 26.453,
+      "fin": 27.12
+    },
+    {
+      "texto": "más",
+      "inicio": 27.22,
+      "fin": 27.52
+    },
+    {
+      "texto": "noventa",
+      "inicio": 27.573,
+      "fin": 28.0
+    },
+    {
+      "texto": "más",
+      "inicio": 28.08,
+      "fin": 28.32
+    },
+    {
+      "texto": "noventa",
+      "inicio": 28.373,
+      "fin": 28.88
+    },
+    {
+      "texto": "da",
+      "inicio": 29.013,
+      "fin": 29.28
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 29.4,
+      "fin": 30.24
+    },
+    {
+      "texto": "setenta.",
+      "inicio": 30.3,
+      "fin": 31.2
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.36,
+      "fin": 31.52
+    },
+    {
+      "texto": "justo",
+      "inicio": 31.587,
+      "fin": 31.92
+    },
+    {
+      "texto": "por",
+      "inicio": 31.96,
+      "fin": 32.08
+    },
+    {
+      "texto": "eso",
+      "inicio": 32.14,
+      "fin": 32.32
+    },
+    {
+      "texto": "es",
+      "inicio": 32.347,
+      "fin": 32.4
+    },
+    {
+      "texto": "imposible:",
+      "inicio": 32.48,
+      "fin": 33.6
+    },
+    {
+      "texto": "un",
+      "inicio": 33.653,
+      "fin": 33.76
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 33.82,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "verdad",
+      "inicio": 34.48,
+      "fin": 34.96
+    },
+    {
+      "texto": "siempre",
+      "inicio": 35.05,
+      "fin": 35.68
+    },
+    {
+      "texto": "suma",
+      "inicio": 35.744,
+      "fin": 36.0
+    },
+    {
+      "texto": "ciento",
+      "inicio": 36.08,
+      "fin": 36.32
+    },
+    {
+      "texto": "ochenta.",
+      "inicio": 36.38,
+      "fin": 37.04
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 37.2,
+      "fin": 37.92
+    },
+    {
+      "texto": "tenía",
+      "inicio": 37.987,
+      "fin": 38.32
+    },
+    {
+      "texto": "razón",
+      "inicio": 38.4,
+      "fin": 38.8
+    },
+    {
+      "texto": "sobre",
+      "inicio": 38.853,
+      "fin": 39.12
+    },
+    {
+      "texto": "los",
+      "inicio": 39.16,
+      "fin": 39.28
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 39.34,
+      "fin": 39.84
+    },
+    {
+      "texto": "reales.",
+      "inicio": 39.893,
+      "fin": 40.72
+    },
+    {
+      "texto": "Reto",
+      "inicio": 40.94,
+      "fin": 41.68
+    },
+    {
+      "texto": "extra",
+      "inicio": 41.747,
+      "fin": 42.08
+    },
+    {
+      "texto": "para",
+      "inicio": 42.112,
+      "fin": 42.24
+    },
+    {
+      "texto": "tu",
+      "inicio": 42.293,
+      "fin": 42.4
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 42.46,
+      "fin": 43.04
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 43.24,
+      "fin": 44.0
+    },
+    {
+      "texto": "el",
+      "inicio": 44.027,
+      "fin": 44.08
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 44.14,
+      "fin": 44.56
+    },
+    {
+      "texto": "imposible",
+      "inicio": 44.64,
+      "fin": 45.36
+    },
+    {
+      "texto": "y",
+      "inicio": 45.44,
+      "fin": 45.52
+    },
+    {
+      "texto": "muéstraselo",
+      "inicio": 45.6,
+      "fin": 46.24
+    },
+    {
+      "texto": "a",
+      "inicio": 46.28,
+      "fin": 46.32
+    },
+    {
+      "texto": "tu",
+      "inicio": 46.347,
+      "fin": 46.4
+    },
+    {
+      "texto": "familia,",
+      "inicio": 46.47,
+      "fin": 47.44
+    },
+    {
+      "texto": "a",
+      "inicio": 47.48,
+      "fin": 47.52
+    },
+    {
+      "texto": "ver",
+      "inicio": 47.56,
+      "fin": 47.68
+    },
+    {
+      "texto": "si",
+      "inicio": 47.76,
+      "fin": 47.92
+    },
+    {
+      "texto": "descubren",
+      "inicio": 47.968,
+      "fin": 48.4
+    },
+    {
+      "texto": "el",
+      "inicio": 48.453,
+      "fin": 48.56
+    },
+    {
+      "texto": "truco.",
+      "inicio": 48.613,
+      "fin": 49.12
+    }
+  ]
+}

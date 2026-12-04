@@ -1,0 +1,335 @@
+{
+  "num": "15",
+  "titulo": "Reto: tu metro de papel",
+  "texto": "Tu reto. Fabrica tu propio metro. Con una regla, corta diez tiras de papel de diez centímetros cada una, y pégalas una detrás de otra. Diez veces diez: cien centímetros, ¡un metro! Ahora busca cosas en tu casa y clasifícalas: ¿miden más de un metro o menos de un metro? La mesa, la cama, la nevera, tu mascota. ¡Y cuidado con empezar en el cero!",
+  "texto_tts": "Tu reto. Fabrica tu propio metro. Con una regla, corta diez tiras de papel de diez centímetros cada una, y pégalas una detrás de otra. Diez veces diez: cien centímetros, ¡un metro! Ahora busca cosas en tu casa y clasifícalas: ¿miden más de un metro o menos de un metro? La mesa, la cama, la nevera, tu mascota. ¡Y cuidado con empezar en el cero!",
+  "modelo": "eleven_v3",
+  "duracion": 26.64,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "Fabrica",
+      "inicio": 0.777,
+      "fin": 1.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "propio",
+      "inicio": 1.886,
+      "fin": 2.16
+    },
+    {
+      "texto": "metro.",
+      "inicio": 2.227,
+      "fin": 2.64
+    },
+    {
+      "texto": "Con",
+      "inicio": 2.86,
+      "fin": 3.52
+    },
+    {
+      "texto": "una",
+      "inicio": 3.56,
+      "fin": 3.68
+    },
+    {
+      "texto": "regla,",
+      "inicio": 3.76,
+      "fin": 4.4
+    },
+    {
+      "texto": "corta",
+      "inicio": 4.448,
+      "fin": 4.8
+    },
+    {
+      "texto": "diez",
+      "inicio": 4.84,
+      "fin": 5.04
+    },
+    {
+      "texto": "tiras",
+      "inicio": 5.1,
+      "fin": 5.36
+    },
+    {
+      "texto": "de",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "papel",
+      "inicio": 5.507,
+      "fin": 5.84
+    },
+    {
+      "texto": "de",
+      "inicio": 5.893,
+      "fin": 6.0
+    },
+    {
+      "texto": "diez",
+      "inicio": 6.04,
+      "fin": 6.161
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 6.208,
+      "fin": 6.72
+    },
+    {
+      "texto": "cada",
+      "inicio": 6.784,
+      "fin": 7.04
+    },
+    {
+      "texto": "una,",
+      "inicio": 7.12,
+      "fin": 7.44
+    },
+    {
+      "texto": "y",
+      "inicio": 7.72,
+      "fin": 8.0
+    },
+    {
+      "texto": "pégalas",
+      "inicio": 8.08,
+      "fin": 8.64
+    },
+    {
+      "texto": "una",
+      "inicio": 8.74,
+      "fin": 9.04
+    },
+    {
+      "texto": "detrás",
+      "inicio": 9.104,
+      "fin": 9.44
+    },
+    {
+      "texto": "de",
+      "inicio": 9.467,
+      "fin": 9.52
+    },
+    {
+      "texto": "otra.",
+      "inicio": 9.584,
+      "fin": 9.92
+    },
+    {
+      "texto": "Diez",
+      "inicio": 10.14,
+      "fin": 11.0
+    },
+    {
+      "texto": "veces",
+      "inicio": 11.033,
+      "fin": 11.2
+    },
+    {
+      "texto": "diez:",
+      "inicio": 11.24,
+      "fin": 12.0
+    },
+    {
+      "texto": "cien",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "centímetros,",
+      "inicio": 12.224,
+      "fin": 13.2
+    },
+    {
+      "texto": "¡un",
+      "inicio": 13.22,
+      "fin": 13.28
+    },
+    {
+      "texto": "metro!",
+      "inicio": 13.36,
+      "fin": 13.84
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 14.213,
+      "fin": 15.12
+    },
+    {
+      "texto": "busca",
+      "inicio": 15.173,
+      "fin": 15.44
+    },
+    {
+      "texto": "cosas",
+      "inicio": 15.493,
+      "fin": 15.76
+    },
+    {
+      "texto": "en",
+      "inicio": 15.787,
+      "fin": 15.84
+    },
+    {
+      "texto": "tu",
+      "inicio": 15.893,
+      "fin": 16.0
+    },
+    {
+      "texto": "casa",
+      "inicio": 16.064,
+      "fin": 16.32
+    },
+    {
+      "texto": "y",
+      "inicio": 16.36,
+      "fin": 16.4
+    },
+    {
+      "texto": "clasifícalas:",
+      "inicio": 16.448,
+      "fin": 17.36
+    },
+    {
+      "texto": "¿miden",
+      "inicio": 17.6,
+      "fin": 18.16
+    },
+    {
+      "texto": "más",
+      "inicio": 18.22,
+      "fin": 18.4
+    },
+    {
+      "texto": "de",
+      "inicio": 18.427,
+      "fin": 18.48
+    },
+    {
+      "texto": "un",
+      "inicio": 18.507,
+      "fin": 18.56
+    },
+    {
+      "texto": "metro",
+      "inicio": 18.627,
+      "fin": 18.96
+    },
+    {
+      "texto": "o",
+      "inicio": 19.12,
+      "fin": 19.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.333,
+      "fin": 19.6
+    },
+    {
+      "texto": "de",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "un",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "metro?",
+      "inicio": 19.827,
+      "fin": 20.6
+    },
+    {
+      "texto": "La",
+      "inicio": 20.747,
+      "fin": 21.04
+    },
+    {
+      "texto": "mesa,",
+      "inicio": 21.136,
+      "fin": 21.76
+    },
+    {
+      "texto": "la",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "cama,",
+      "inicio": 22.0,
+      "fin": 22.64
+    },
+    {
+      "texto": "la",
+      "inicio": 22.667,
+      "fin": 22.72
+    },
+    {
+      "texto": "nevera,",
+      "inicio": 22.8,
+      "fin": 23.6
+    },
+    {
+      "texto": "tu",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "mascota.",
+      "inicio": 23.744,
+      "fin": 24.48
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 24.68,
+      "fin": 24.96
+    },
+    {
+      "texto": "cuidado",
+      "inicio": 25.008,
+      "fin": 25.44
+    },
+    {
+      "texto": "con",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "empezar",
+      "inicio": 25.653,
+      "fin": 26.0
+    },
+    {
+      "texto": "en",
+      "inicio": 26.027,
+      "fin": 26.08
+    },
+    {
+      "texto": "el",
+      "inicio": 26.133,
+      "fin": 26.24
+    },
+    {
+      "texto": "cero!",
+      "inicio": 26.28,
+      "fin": 26.64
+    }
+  ]
+}

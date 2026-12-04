@@ -1,0 +1,486 @@
+{
+  "num": "02",
+  "titulo": "Presentación",
+  "texto": "¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Es el último video de esta temporada de ciencia curiosa, ¡y lo cerramos con fútbol! Sofi pregunta: ¿cuántas caras tiene el balón? Lo vamos a contar. Hoy aprenderemos qué es un poliedro, qué son las caras, las aristas y los vértices, y una fórmula mágica. Y al final, un reto de contar. Yo juego de portero. Con mi propulsor, ningún balón me pasa.",
+  "texto_tts": "[cheerfully] ¡Hola, atemporales! Bienvenidos al canal donde lo que aprendes no pasa de moda. Soy el profe Edwin, y este video es para niños y niñas de cuarto a sexto grado. Es el último video de esta temporada de ciencia curiosa, ¡y lo cerramos con fútbol! Sofi pregunta: ¿cuántas caras tiene el balón? Lo vamos a contar. Hoy aprenderemos qué es un poliedro, qué son las caras, las aristas y los vértices, y una fórmula mágica. Y al final, un reto de contar. {tempo}Yo juego de portero. Con mi propulsor, ningún balón me pasa.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 39.93,
+  "palabras": [
+    {
+      "texto": "¡Hola,",
+      "inicio": 0.189,
+      "fin": 0.28
+    },
+    {
+      "texto": "atemporales!",
+      "inicio": 0.293,
+      "fin": 1.04
+    },
+    {
+      "texto": "Bienvenidos",
+      "inicio": 1.136,
+      "fin": 1.92
+    },
+    {
+      "texto": "al",
+      "inicio": 1.973,
+      "fin": 2.08
+    },
+    {
+      "texto": "canal",
+      "inicio": 2.133,
+      "fin": 2.4
+    },
+    {
+      "texto": "donde",
+      "inicio": 2.44,
+      "fin": 2.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.693,
+      "fin": 2.8
+    },
+    {
+      "texto": "que",
+      "inicio": 2.82,
+      "fin": 2.88
+    },
+    {
+      "texto": "aprendes",
+      "inicio": 2.937,
+      "fin": 3.52
+    },
+    {
+      "texto": "no",
+      "inicio": 3.653,
+      "fin": 3.92
+    },
+    {
+      "texto": "pasa",
+      "inicio": 4.0,
+      "fin": 4.32
+    },
+    {
+      "texto": "de",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "moda.",
+      "inicio": 4.48,
+      "fin": 5.52
+    },
+    {
+      "texto": "Soy",
+      "inicio": 5.56,
+      "fin": 5.68
+    },
+    {
+      "texto": "el",
+      "inicio": 5.707,
+      "fin": 5.76
+    },
+    {
+      "texto": "profe",
+      "inicio": 5.8,
+      "fin": 6.08
+    },
+    {
+      "texto": "Edwin,",
+      "inicio": 6.16,
+      "fin": 6.72
+    },
+    {
+      "texto": "y",
+      "inicio": 6.8,
+      "fin": 6.88
+    },
+    {
+      "texto": "este",
+      "inicio": 6.928,
+      "fin": 7.12
+    },
+    {
+      "texto": "video",
+      "inicio": 7.187,
+      "fin": 7.52
+    },
+    {
+      "texto": "es",
+      "inicio": 7.653,
+      "fin": 7.92
+    },
+    {
+      "texto": "para",
+      "inicio": 7.952,
+      "fin": 8.08
+    },
+    {
+      "texto": "niños",
+      "inicio": 8.16,
+      "fin": 8.56
+    },
+    {
+      "texto": "y",
+      "inicio": 8.6,
+      "fin": 8.64
+    },
+    {
+      "texto": "niñas",
+      "inicio": 8.72,
+      "fin": 9.04
+    },
+    {
+      "texto": "de",
+      "inicio": 9.093,
+      "fin": 9.2
+    },
+    {
+      "texto": "cuarto",
+      "inicio": 9.28,
+      "fin": 9.76
+    },
+    {
+      "texto": "a",
+      "inicio": 9.88,
+      "fin": 10.0
+    },
+    {
+      "texto": "sexto",
+      "inicio": 10.096,
+      "fin": 10.48
+    },
+    {
+      "texto": "grado.",
+      "inicio": 10.547,
+      "fin": 10.96
+    },
+    {
+      "texto": "Es",
+      "inicio": 11.28,
+      "fin": 11.92
+    },
+    {
+      "texto": "el",
+      "inicio": 11.973,
+      "fin": 12.08
+    },
+    {
+      "texto": "último",
+      "inicio": 12.137,
+      "fin": 12.48
+    },
+    {
+      "texto": "video",
+      "inicio": 12.533,
+      "fin": 12.8
+    },
+    {
+      "texto": "de",
+      "inicio": 12.827,
+      "fin": 12.88
+    },
+    {
+      "texto": "esta",
+      "inicio": 12.912,
+      "fin": 13.04
+    },
+    {
+      "texto": "temporada",
+      "inicio": 13.096,
+      "fin": 13.6
+    },
+    {
+      "texto": "de",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "ciencia",
+      "inicio": 13.76,
+      "fin": 14.16
+    },
+    {
+      "texto": "curiosa,",
+      "inicio": 14.2,
+      "fin": 14.88
+    },
+    {
+      "texto": "¡y",
+      "inicio": 14.9,
+      "fin": 14.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 15.013,
+      "fin": 15.12
+    },
+    {
+      "texto": "cerramos",
+      "inicio": 15.184,
+      "fin": 15.84
+    },
+    {
+      "texto": "con",
+      "inicio": 15.92,
+      "fin": 16.16
+    },
+    {
+      "texto": "fútbol!",
+      "inicio": 16.24,
+      "fin": 16.8
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 17.1,
+      "fin": 18.08
+    },
+    {
+      "texto": "pregunta:",
+      "inicio": 18.142,
+      "fin": 18.72
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 19.04,
+      "fin": 19.68
+    },
+    {
+      "texto": "caras",
+      "inicio": 19.76,
+      "fin": 20.16
+    },
+    {
+      "texto": "tiene",
+      "inicio": 20.187,
+      "fin": 20.32
+    },
+    {
+      "texto": "el",
+      "inicio": 20.373,
+      "fin": 20.48
+    },
+    {
+      "texto": "balón?",
+      "inicio": 20.52,
+      "fin": 20.88
+    },
+    {
+      "texto": "Lo",
+      "inicio": 21.173,
+      "fin": 21.76
+    },
+    {
+      "texto": "vamos",
+      "inicio": 21.8,
+      "fin": 22.0
+    },
+    {
+      "texto": "a",
+      "inicio": 22.04,
+      "fin": 22.08
+    },
+    {
+      "texto": "contar.",
+      "inicio": 22.16,
+      "fin": 22.72
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 22.92,
+      "fin": 23.52
+    },
+    {
+      "texto": "aprenderemos",
+      "inicio": 23.564,
+      "fin": 24.24
+    },
+    {
+      "texto": "qué",
+      "inicio": 24.32,
+      "fin": 24.56
+    },
+    {
+      "texto": "es",
+      "inicio": 24.613,
+      "fin": 24.72
+    },
+    {
+      "texto": "un",
+      "inicio": 24.747,
+      "fin": 24.8
+    },
+    {
+      "texto": "poliedro,",
+      "inicio": 24.88,
+      "fin": 26.08
+    },
+    {
+      "texto": "qué",
+      "inicio": 26.1,
+      "fin": 26.16
+    },
+    {
+      "texto": "son",
+      "inicio": 26.22,
+      "fin": 26.4
+    },
+    {
+      "texto": "las",
+      "inicio": 26.46,
+      "fin": 26.64
+    },
+    {
+      "texto": "caras,",
+      "inicio": 26.72,
+      "fin": 27.44
+    },
+    {
+      "texto": "las",
+      "inicio": 27.48,
+      "fin": 27.6
+    },
+    {
+      "texto": "aristas",
+      "inicio": 27.68,
+      "fin": 28.32
+    },
+    {
+      "texto": "y",
+      "inicio": 28.44,
+      "fin": 28.56
+    },
+    {
+      "texto": "los",
+      "inicio": 28.6,
+      "fin": 28.72
+    },
+    {
+      "texto": "vértices,",
+      "inicio": 28.773,
+      "fin": 29.52
+    },
+    {
+      "texto": "y",
+      "inicio": 29.8,
+      "fin": 30.08
+    },
+    {
+      "texto": "una",
+      "inicio": 30.14,
+      "fin": 30.32
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 30.4,
+      "fin": 30.88
+    },
+    {
+      "texto": "mágica.",
+      "inicio": 30.96,
+      "fin": 31.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 31.8,
+      "fin": 32.0
+    },
+    {
+      "texto": "al",
+      "inicio": 32.027,
+      "fin": 32.08
+    },
+    {
+      "texto": "final,",
+      "inicio": 32.147,
+      "fin": 32.72
+    },
+    {
+      "texto": "un",
+      "inicio": 32.853,
+      "fin": 33.12
+    },
+    {
+      "texto": "reto",
+      "inicio": 33.2,
+      "fin": 33.52
+    },
+    {
+      "texto": "de",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "contar.",
+      "inicio": 33.669,
+      "fin": 34.24
+    },
+    {
+      "texto": "Yo",
+      "inicio": 34.97,
+      "fin": 35.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "juego",
+      "inicio": 35.277,
+      "fin": 35.61,
+      "voz": "tempo"
+    },
+    {
+      "texto": "de",
+      "inicio": 35.637,
+      "fin": 35.69,
+      "voz": "tempo"
+    },
+    {
+      "texto": "portero.",
+      "inicio": 35.77,
+      "fin": 36.41,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Con",
+      "inicio": 36.61,
+      "fin": 37.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mi",
+      "inicio": 37.263,
+      "fin": 37.37,
+      "voz": "tempo"
+    },
+    {
+      "texto": "propulsor,",
+      "inicio": 37.418,
+      "fin": 38.25,
+      "voz": "tempo"
+    },
+    {
+      "texto": "ningún",
+      "inicio": 38.341,
+      "fin": 38.89,
+      "voz": "tempo"
+    },
+    {
+      "texto": "balón",
+      "inicio": 38.95,
+      "fin": 39.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "me",
+      "inicio": 39.343,
+      "fin": 39.45,
+      "voz": "tempo"
+    },
+    {
+      "texto": "pasa.",
+      "inicio": 39.53,
+      "fin": 39.93,
+      "voz": "tempo"
+    }
+  ]
+}

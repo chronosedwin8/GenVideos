@@ -1,0 +1,560 @@
+{
+  "num": "05",
+  "titulo": "La tangente",
+  "texto": "La razón que nos sirve se llama tangente. La tangente de un ángulo es el cateto opuesto dividido entre el cateto adyacente. En nuestro caso: la altura dividida entre la distancia. Lo genial es que, para un mismo ángulo, esa división siempre da lo mismo, sin importar el tamaño del triángulo. Es una propiedad de los triángulos semejantes. Por eso la calculadora puede darte la tangente de cualquier ángulo. Ahora despejamos: si la tangente es altura sobre distancia, entonces la altura es igual a la distancia por la tangente del ángulo. Esa es la fórmula de hoy. No necesitamos ni el seno ni el coseno, porque no conocemos la hipotenusa.",
+  "texto_tts": "La razón que nos sirve se llama tangente. La tangente de un ángulo es el cateto opuesto dividido entre el cateto adyacente. En nuestro caso: la altura dividida entre la distancia. Lo genial es que, para un mismo ángulo, esa división siempre da lo mismo, sin importar el tamaño del triángulo. Es una propiedad de los triángulos semejantes. Por eso la calculadora puede darte la tangente de cualquier ángulo. Ahora despejamos: si la tangente es altura sobre distancia, entonces la altura es igual a la distancia por la tangente del ángulo. Esa es la fórmula de hoy. No necesitamos ni el seno ni el coseno, porque no conocemos la hipotenusa.",
+  "modelo": "eleven_v3",
+  "duracion": 51.76,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "razón",
+      "inicio": 0.16,
+      "fin": 0.48
+    },
+    {
+      "texto": "que",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "nos",
+      "inicio": 0.7,
+      "fin": 0.88
+    },
+    {
+      "texto": "sirve",
+      "inicio": 0.94,
+      "fin": 1.2
+    },
+    {
+      "texto": "se",
+      "inicio": 1.28,
+      "fin": 1.44
+    },
+    {
+      "texto": "llama",
+      "inicio": 1.48,
+      "fin": 1.68
+    },
+    {
+      "texto": "tangente.",
+      "inicio": 1.76,
+      "fin": 2.64
+    },
+    {
+      "texto": "La",
+      "inicio": 2.907,
+      "fin": 3.44
+    },
+    {
+      "texto": "tangente",
+      "inicio": 3.504,
+      "fin": 4.08
+    },
+    {
+      "texto": "de",
+      "inicio": 4.107,
+      "fin": 4.16
+    },
+    {
+      "texto": "un",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 4.36,
+      "fin": 4.8
+    },
+    {
+      "texto": "es",
+      "inicio": 5.04,
+      "fin": 5.52
+    },
+    {
+      "texto": "el",
+      "inicio": 5.653,
+      "fin": 5.92
+    },
+    {
+      "texto": "cateto",
+      "inicio": 5.98,
+      "fin": 6.32
+    },
+    {
+      "texto": "opuesto",
+      "inicio": 6.373,
+      "fin": 6.88
+    },
+    {
+      "texto": "dividido",
+      "inicio": 6.973,
+      "fin": 7.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.76,
+      "fin": 8.16
+    },
+    {
+      "texto": "el",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "cateto",
+      "inicio": 8.3,
+      "fin": 8.64
+    },
+    {
+      "texto": "adyacente.",
+      "inicio": 8.667,
+      "fin": 9.44
+    },
+    {
+      "texto": "En",
+      "inicio": 9.653,
+      "fin": 10.08
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 10.11,
+      "fin": 10.32
+    },
+    {
+      "texto": "caso:",
+      "inicio": 10.4,
+      "fin": 10.88
+    },
+    {
+      "texto": "la",
+      "inicio": 11.013,
+      "fin": 11.28
+    },
+    {
+      "texto": "altura",
+      "inicio": 11.349,
+      "fin": 11.76
+    },
+    {
+      "texto": "dividida",
+      "inicio": 11.867,
+      "fin": 12.64
+    },
+    {
+      "texto": "entre",
+      "inicio": 12.72,
+      "fin": 13.12
+    },
+    {
+      "texto": "la",
+      "inicio": 13.147,
+      "fin": 13.2
+    },
+    {
+      "texto": "distancia.",
+      "inicio": 13.264,
+      "fin": 14.08
+    },
+    {
+      "texto": "Lo",
+      "inicio": 14.48,
+      "fin": 15.28
+    },
+    {
+      "texto": "genial",
+      "inicio": 15.34,
+      "fin": 15.76
+    },
+    {
+      "texto": "es",
+      "inicio": 15.92,
+      "fin": 16.24
+    },
+    {
+      "texto": "que,",
+      "inicio": 16.26,
+      "fin": 16.44
+    },
+    {
+      "texto": "para",
+      "inicio": 16.464,
+      "fin": 16.56
+    },
+    {
+      "texto": "un",
+      "inicio": 16.587,
+      "fin": 16.64
+    },
+    {
+      "texto": "mismo",
+      "inicio": 16.707,
+      "fin": 17.04
+    },
+    {
+      "texto": "ángulo,",
+      "inicio": 17.08,
+      "fin": 17.92
+    },
+    {
+      "texto": "esa",
+      "inicio": 17.96,
+      "fin": 18.08
+    },
+    {
+      "texto": "división",
+      "inicio": 18.147,
+      "fin": 18.72
+    },
+    {
+      "texto": "siempre",
+      "inicio": 18.81,
+      "fin": 19.44
+    },
+    {
+      "texto": "da",
+      "inicio": 19.493,
+      "fin": 19.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 19.627,
+      "fin": 19.68
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 19.747,
+      "fin": 20.56
+    },
+    {
+      "texto": "sin",
+      "inicio": 20.62,
+      "fin": 20.8
+    },
+    {
+      "texto": "importar",
+      "inicio": 20.869,
+      "fin": 21.44
+    },
+    {
+      "texto": "el",
+      "inicio": 21.52,
+      "fin": 21.68
+    },
+    {
+      "texto": "tamaño",
+      "inicio": 21.737,
+      "fin": 22.08
+    },
+    {
+      "texto": "del",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "triángulo.",
+      "inicio": 22.28,
+      "fin": 23.04
+    },
+    {
+      "texto": "Es",
+      "inicio": 23.253,
+      "fin": 23.68
+    },
+    {
+      "texto": "una",
+      "inicio": 23.72,
+      "fin": 23.84
+    },
+    {
+      "texto": "propiedad",
+      "inicio": 23.904,
+      "fin": 24.48
+    },
+    {
+      "texto": "de",
+      "inicio": 24.56,
+      "fin": 24.72
+    },
+    {
+      "texto": "los",
+      "inicio": 24.74,
+      "fin": 24.8
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 24.86,
+      "fin": 25.28
+    },
+    {
+      "texto": "semejantes.",
+      "inicio": 25.32,
+      "fin": 26.4
+    },
+    {
+      "texto": "Por",
+      "inicio": 26.58,
+      "fin": 27.12
+    },
+    {
+      "texto": "eso",
+      "inicio": 27.18,
+      "fin": 27.36
+    },
+    {
+      "texto": "la",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "calculadora",
+      "inicio": 27.497,
+      "fin": 28.16
+    },
+    {
+      "texto": "puede",
+      "inicio": 28.213,
+      "fin": 28.48
+    },
+    {
+      "texto": "darte",
+      "inicio": 28.52,
+      "fin": 28.8
+    },
+    {
+      "texto": "la",
+      "inicio": 28.827,
+      "fin": 28.88
+    },
+    {
+      "texto": "tangente",
+      "inicio": 28.944,
+      "fin": 29.6
+    },
+    {
+      "texto": "de",
+      "inicio": 29.68,
+      "fin": 29.84
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 29.888,
+      "fin": 30.32
+    },
+    {
+      "texto": "ángulo.",
+      "inicio": 30.36,
+      "fin": 30.88
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 31.387,
+      "fin": 32.56
+    },
+    {
+      "texto": "despejamos:",
+      "inicio": 32.6,
+      "fin": 33.36
+    },
+    {
+      "texto": "si",
+      "inicio": 33.627,
+      "fin": 34.16
+    },
+    {
+      "texto": "la",
+      "inicio": 34.187,
+      "fin": 34.24
+    },
+    {
+      "texto": "tangente",
+      "inicio": 34.304,
+      "fin": 34.96
+    },
+    {
+      "texto": "es",
+      "inicio": 35.067,
+      "fin": 35.28
+    },
+    {
+      "texto": "altura",
+      "inicio": 35.349,
+      "fin": 35.76
+    },
+    {
+      "texto": "sobre",
+      "inicio": 35.813,
+      "fin": 36.08
+    },
+    {
+      "texto": "distancia,",
+      "inicio": 36.152,
+      "fin": 37.52
+    },
+    {
+      "texto": "entonces",
+      "inicio": 37.573,
+      "fin": 38.0
+    },
+    {
+      "texto": "la",
+      "inicio": 38.027,
+      "fin": 38.08
+    },
+    {
+      "texto": "altura",
+      "inicio": 38.149,
+      "fin": 38.56
+    },
+    {
+      "texto": "es",
+      "inicio": 38.747,
+      "fin": 39.12
+    },
+    {
+      "texto": "igual",
+      "inicio": 39.187,
+      "fin": 39.52
+    },
+    {
+      "texto": "a",
+      "inicio": 39.68,
+      "fin": 39.84
+    },
+    {
+      "texto": "la",
+      "inicio": 39.867,
+      "fin": 39.92
+    },
+    {
+      "texto": "distancia",
+      "inicio": 40.0,
+      "fin": 40.72
+    },
+    {
+      "texto": "por",
+      "inicio": 40.84,
+      "fin": 41.2
+    },
+    {
+      "texto": "la",
+      "inicio": 41.227,
+      "fin": 41.28
+    },
+    {
+      "texto": "tangente",
+      "inicio": 41.344,
+      "fin": 41.92
+    },
+    {
+      "texto": "del",
+      "inicio": 41.96,
+      "fin": 42.08
+    },
+    {
+      "texto": "ángulo.",
+      "inicio": 42.12,
+      "fin": 42.72
+    },
+    {
+      "texto": "Esa",
+      "inicio": 43.28,
+      "fin": 44.0
+    },
+    {
+      "texto": "es",
+      "inicio": 44.08,
+      "fin": 44.24
+    },
+    {
+      "texto": "la",
+      "inicio": 44.293,
+      "fin": 44.4
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 44.44,
+      "fin": 44.8
+    },
+    {
+      "texto": "de",
+      "inicio": 44.853,
+      "fin": 44.96
+    },
+    {
+      "texto": "hoy.",
+      "inicio": 45.02,
+      "fin": 45.28
+    },
+    {
+      "texto": "No",
+      "inicio": 45.573,
+      "fin": 46.16
+    },
+    {
+      "texto": "necesitamos",
+      "inicio": 46.213,
+      "fin": 46.88
+    },
+    {
+      "texto": "ni",
+      "inicio": 46.96,
+      "fin": 47.12
+    },
+    {
+      "texto": "el",
+      "inicio": 47.147,
+      "fin": 47.2
+    },
+    {
+      "texto": "seno",
+      "inicio": 47.3,
+      "fin": 47.68
+    },
+    {
+      "texto": "ni",
+      "inicio": 47.787,
+      "fin": 48.0
+    },
+    {
+      "texto": "el",
+      "inicio": 48.027,
+      "fin": 48.08
+    },
+    {
+      "texto": "coseno,",
+      "inicio": 48.16,
+      "fin": 48.88
+    },
+    {
+      "texto": "porque",
+      "inicio": 48.983,
+      "fin": 49.6
+    },
+    {
+      "texto": "no",
+      "inicio": 49.653,
+      "fin": 49.76
+    },
+    {
+      "texto": "conocemos",
+      "inicio": 49.827,
+      "fin": 50.56
+    },
+    {
+      "texto": "la",
+      "inicio": 50.64,
+      "fin": 50.8
+    },
+    {
+      "texto": "hipotenusa.",
+      "inicio": 50.84,
+      "fin": 51.76
+    }
+  ]
+}

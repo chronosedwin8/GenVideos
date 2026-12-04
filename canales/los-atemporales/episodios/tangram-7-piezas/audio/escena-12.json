@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "¡Llegó el reto! ¿Cuántos triángulos pequeños caben en un triángulo grande? A: dos. B: tres. C: cuatro. Mateo dice: ¡dos, porque es el doble! ¿Tú qué piensas? Cinco segundos. ¡La respuesta es la C, cuatro! Mira: los lados del triángulo grande miden el doble que los del pequeño, pero su área es cuatro veces más grande. Cuando agrandas una figura al doble de ancho y al doble de alto, su área se multiplica por cuatro. ¡Esa es una idea de grandes matemáticos! Reto extra para tu libreta: arma un rectángulo con las siete piezas. Es una de las trece figuras convexas.",
+  "texto_tts": "¡Llegó el reto! ¿Cuántos triángulos pequeños caben en un triángulo grande? A: dos. B: tres. C: cuatro. Mateo dice: ¡dos, porque es el doble! ¿Tú qué piensas? Cinco segundos. ¡La respuesta es la C, cuatro! Mira: los lados del triángulo grande miden el doble que los del pequeño, pero su área es cuatro veces más grande. Cuando agrandas una figura al doble de ancho y al doble de alto, su área se multiplica por cuatro. ¡Esa es una idea de grandes matemáticos! Reto extra para tu libreta: arma un rectángulo con las siete piezas. Es una de las trece figuras convexas.",
+  "modelo": "eleven_v3",
+  "duracion": 52.08,
+  "palabras": [
+    {
+      "texto": "¡Llegó",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "reto!",
+      "inicio": 0.667,
+      "fin": 1.28
+    },
+    {
+      "texto": "¿Cuántos",
+      "inicio": 1.6,
+      "fin": 2.32
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 2.38,
+      "fin": 2.88
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 2.947,
+      "fin": 3.6
+    },
+    {
+      "texto": "caben",
+      "inicio": 3.72,
+      "fin": 4.24
+    },
+    {
+      "texto": "en",
+      "inicio": 4.347,
+      "fin": 4.56
+    },
+    {
+      "texto": "un",
+      "inicio": 4.613,
+      "fin": 4.72
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 4.78,
+      "fin": 5.36
+    },
+    {
+      "texto": "grande?",
+      "inicio": 5.451,
+      "fin": 6.32
+    },
+    {
+      "texto": "A:",
+      "inicio": 6.68,
+      "fin": 7.12
+    },
+    {
+      "texto": "dos.",
+      "inicio": 7.32,
+      "fin": 8.36
+    },
+    {
+      "texto": "B:",
+      "inicio": 8.58,
+      "fin": 9.16
+    },
+    {
+      "texto": "tres.",
+      "inicio": 9.232,
+      "fin": 9.6
+    },
+    {
+      "texto": "C:",
+      "inicio": 10.0,
+      "fin": 10.4
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 10.514,
+      "fin": 11.36
+    },
+    {
+      "texto": "Mateo",
+      "inicio": 11.552,
+      "fin": 12.4
+    },
+    {
+      "texto": "dice:",
+      "inicio": 12.48,
+      "fin": 12.88
+    },
+    {
+      "texto": "¡dos,",
+      "inicio": 13.0,
+      "fin": 13.84
+    },
+    {
+      "texto": "porque",
+      "inicio": 13.874,
+      "fin": 14.08
+    },
+    {
+      "texto": "es",
+      "inicio": 14.107,
+      "fin": 14.16
+    },
+    {
+      "texto": "el",
+      "inicio": 14.213,
+      "fin": 14.32
+    },
+    {
+      "texto": "doble!",
+      "inicio": 14.4,
+      "fin": 14.96
+    },
+    {
+      "texto": "¿Tú",
+      "inicio": 15.2,
+      "fin": 15.6
+    },
+    {
+      "texto": "qué",
+      "inicio": 15.62,
+      "fin": 15.68
+    },
+    {
+      "texto": "piensas?",
+      "inicio": 15.76,
+      "fin": 16.48
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 16.62,
+      "fin": 17.2
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 17.298,
+      "fin": 18.32
+    },
+    {
+      "texto": "¡La",
+      "inicio": 18.76,
+      "fin": 19.28
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 19.344,
+      "fin": 19.92
+    },
+    {
+      "texto": "es",
+      "inicio": 20.027,
+      "fin": 20.24
+    },
+    {
+      "texto": "la",
+      "inicio": 20.373,
+      "fin": 20.64
+    },
+    {
+      "texto": "C,",
+      "inicio": 20.84,
+      "fin": 21.28
+    },
+    {
+      "texto": "cuatro!",
+      "inicio": 21.36,
+      "fin": 22.24
+    },
+    {
+      "texto": "Mira:",
+      "inicio": 22.44,
+      "fin": 22.96
+    },
+    {
+      "texto": "los",
+      "inicio": 23.1,
+      "fin": 23.52
+    },
+    {
+      "texto": "lados",
+      "inicio": 23.56,
+      "fin": 23.92
+    },
+    {
+      "texto": "del",
+      "inicio": 23.96,
+      "fin": 24.08
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 24.14,
+      "fin": 24.64
+    },
+    {
+      "texto": "grande",
+      "inicio": 24.72,
+      "fin": 25.2
+    },
+    {
+      "texto": "miden",
+      "inicio": 25.3,
+      "fin": 25.76
+    },
+    {
+      "texto": "el",
+      "inicio": 25.813,
+      "fin": 25.92
+    },
+    {
+      "texto": "doble",
+      "inicio": 26.0,
+      "fin": 26.4
+    },
+    {
+      "texto": "que",
+      "inicio": 26.44,
+      "fin": 26.56
+    },
+    {
+      "texto": "los",
+      "inicio": 26.6,
+      "fin": 26.72
+    },
+    {
+      "texto": "del",
+      "inicio": 26.76,
+      "fin": 26.88
+    },
+    {
+      "texto": "pequeño,",
+      "inicio": 26.947,
+      "fin": 28.0
+    },
+    {
+      "texto": "pero",
+      "inicio": 28.048,
+      "fin": 28.24
+    },
+    {
+      "texto": "su",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "área",
+      "inicio": 28.56,
+      "fin": 28.88
+    },
+    {
+      "texto": "es",
+      "inicio": 29.013,
+      "fin": 29.28
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 29.36,
+      "fin": 29.84
+    },
+    {
+      "texto": "veces",
+      "inicio": 29.907,
+      "fin": 30.24
+    },
+    {
+      "texto": "más",
+      "inicio": 30.28,
+      "fin": 30.4
+    },
+    {
+      "texto": "grande.",
+      "inicio": 30.48,
+      "fin": 31.04
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 31.154,
+      "fin": 31.84
+    },
+    {
+      "texto": "agrandas",
+      "inicio": 31.9,
+      "fin": 32.56
+    },
+    {
+      "texto": "una",
+      "inicio": 32.6,
+      "fin": 32.72
+    },
+    {
+      "texto": "figura",
+      "inicio": 32.789,
+      "fin": 33.2
+    },
+    {
+      "texto": "al",
+      "inicio": 33.307,
+      "fin": 33.52
+    },
+    {
+      "texto": "doble",
+      "inicio": 33.6,
+      "fin": 33.92
+    },
+    {
+      "texto": "de",
+      "inicio": 33.973,
+      "fin": 34.08
+    },
+    {
+      "texto": "ancho",
+      "inicio": 34.213,
+      "fin": 34.64
+    },
+    {
+      "texto": "y",
+      "inicio": 34.76,
+      "fin": 34.88
+    },
+    {
+      "texto": "al",
+      "inicio": 34.933,
+      "fin": 35.04
+    },
+    {
+      "texto": "doble",
+      "inicio": 35.12,
+      "fin": 35.44
+    },
+    {
+      "texto": "de",
+      "inicio": 35.493,
+      "fin": 35.6
+    },
+    {
+      "texto": "alto,",
+      "inicio": 35.712,
+      "fin": 36.56
+    },
+    {
+      "texto": "su",
+      "inicio": 36.64,
+      "fin": 36.8
+    },
+    {
+      "texto": "área",
+      "inicio": 36.88,
+      "fin": 37.2
+    },
+    {
+      "texto": "se",
+      "inicio": 37.253,
+      "fin": 37.36
+    },
+    {
+      "texto": "multiplica",
+      "inicio": 37.417,
+      "fin": 38.0
+    },
+    {
+      "texto": "por",
+      "inicio": 38.06,
+      "fin": 38.24
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 38.32,
+      "fin": 39.04
+    },
+    {
+      "texto": "¡Esa",
+      "inicio": 39.24,
+      "fin": 39.76
+    },
+    {
+      "texto": "es",
+      "inicio": 39.893,
+      "fin": 40.16
+    },
+    {
+      "texto": "una",
+      "inicio": 40.2,
+      "fin": 40.32
+    },
+    {
+      "texto": "idea",
+      "inicio": 40.4,
+      "fin": 40.72
+    },
+    {
+      "texto": "de",
+      "inicio": 40.853,
+      "fin": 41.12
+    },
+    {
+      "texto": "grandes",
+      "inicio": 41.18,
+      "fin": 41.6
+    },
+    {
+      "texto": "matemáticos!",
+      "inicio": 41.66,
+      "fin": 42.8
+    },
+    {
+      "texto": "Reto",
+      "inicio": 43.04,
+      "fin": 43.84
+    },
+    {
+      "texto": "extra",
+      "inicio": 43.907,
+      "fin": 44.24
+    },
+    {
+      "texto": "para",
+      "inicio": 44.288,
+      "fin": 44.48
+    },
+    {
+      "texto": "tu",
+      "inicio": 44.533,
+      "fin": 44.64
+    },
+    {
+      "texto": "libreta:",
+      "inicio": 44.68,
+      "fin": 45.28
+    },
+    {
+      "texto": "arma",
+      "inicio": 45.44,
+      "fin": 46.08
+    },
+    {
+      "texto": "un",
+      "inicio": 46.133,
+      "fin": 46.24
+    },
+    {
+      "texto": "rectángulo",
+      "inicio": 46.304,
+      "fin": 46.96
+    },
+    {
+      "texto": "con",
+      "inicio": 47.02,
+      "fin": 47.2
+    },
+    {
+      "texto": "las",
+      "inicio": 47.24,
+      "fin": 47.36
+    },
+    {
+      "texto": "siete",
+      "inicio": 47.44,
+      "fin": 47.76
+    },
+    {
+      "texto": "piezas.",
+      "inicio": 47.84,
+      "fin": 48.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 48.933,
+      "fin": 49.2
+    },
+    {
+      "texto": "una",
+      "inicio": 49.28,
+      "fin": 49.52
+    },
+    {
+      "texto": "de",
+      "inicio": 49.6,
+      "fin": 49.76
+    },
+    {
+      "texto": "las",
+      "inicio": 49.8,
+      "fin": 49.92
+    },
+    {
+      "texto": "trece",
+      "inicio": 50.0,
+      "fin": 50.4
+    },
+    {
+      "texto": "figuras",
+      "inicio": 50.48,
+      "fin": 50.96
+    },
+    {
+      "texto": "convexas.",
+      "inicio": 51.024,
+      "fin": 52.08
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "num": "04",
+  "titulo": "Trampa 1: el cepo que cuenta",
+  "texto": "La trampa más famosa es la de la Venus atrapamoscas. Sus hojas tienen forma de concha, con dientes en el borde, y adentro tienen unos pelitos muy sensibles. Y aquí está lo increíble: ¡la planta cuenta! Si un insecto toca un pelito, la planta se pone en alerta, pero no se cierra. Si toca otro pelito en menos de unos treinta segundos, ¡zas!, se cierra. ¿Por qué no se cierra con un solo toque? Para no gastar energía con una gota de lluvia o una hojita que cae. Y si el insecto sigue moviéndose adentro, y la planta cuenta unos cinco toques, empieza a soltar unos jugos que lo digieren.",
+  "texto_tts": "La trampa más famosa es la de la Venus atrapamoscas. Sus hojas tienen forma de concha, con dientes en el borde, y adentro tienen unos pelitos muy sensibles. Y aquí está lo increíble: ¡la planta cuenta! Si un insecto toca un pelito, la planta se pone en alerta, pero no se cierra. Si toca otro pelito en menos de unos treinta segundos, ¡zas!, se cierra. ¿Por qué no se cierra con un solo toque? Para no gastar energía con una gota de lluvia o una hojita que cae. Y si el insecto sigue moviéndose adentro, y la planta cuenta unos cinco toques, empieza a soltar unos jugos que lo digieren.",
+  "modelo": "eleven_v3",
+  "duracion": 43.44,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "trampa",
+      "inicio": 0.133,
+      "fin": 0.48
+    },
+    {
+      "texto": "más",
+      "inicio": 0.52,
+      "fin": 0.64
+    },
+    {
+      "texto": "famosa",
+      "inicio": 0.7,
+      "fin": 1.28
+    },
+    {
+      "texto": "es",
+      "inicio": 1.387,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "de",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "la",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "Venus",
+      "inicio": 1.987,
+      "fin": 2.32
+    },
+    {
+      "texto": "atrapamoscas.",
+      "inicio": 2.4,
+      "fin": 3.6
+    },
+    {
+      "texto": "Sus",
+      "inicio": 3.78,
+      "fin": 4.32
+    },
+    {
+      "texto": "hojas",
+      "inicio": 4.373,
+      "fin": 4.8
+    },
+    {
+      "texto": "tienen",
+      "inicio": 4.857,
+      "fin": 5.2
+    },
+    {
+      "texto": "forma",
+      "inicio": 5.253,
+      "fin": 5.52
+    },
+    {
+      "texto": "de",
+      "inicio": 5.547,
+      "fin": 5.6
+    },
+    {
+      "texto": "concha,",
+      "inicio": 5.7,
+      "fin": 6.32
+    },
+    {
+      "texto": "con",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "dientes",
+      "inicio": 6.52,
+      "fin": 7.04
+    },
+    {
+      "texto": "en",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "el",
+      "inicio": 7.173,
+      "fin": 7.28
+    },
+    {
+      "texto": "borde,",
+      "inicio": 7.34,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.2,
+      "fin": 8.24
+    },
+    {
+      "texto": "adentro",
+      "inicio": 8.293,
+      "fin": 8.8
+    },
+    {
+      "texto": "tienen",
+      "inicio": 8.846,
+      "fin": 9.12
+    },
+    {
+      "texto": "unos",
+      "inicio": 9.152,
+      "fin": 9.28
+    },
+    {
+      "texto": "pelitos",
+      "inicio": 9.34,
+      "fin": 9.84
+    },
+    {
+      "texto": "muy",
+      "inicio": 9.96,
+      "fin": 10.32
+    },
+    {
+      "texto": "sensibles.",
+      "inicio": 10.384,
+      "fin": 11.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 11.48,
+      "fin": 11.68
+    },
+    {
+      "texto": "aquí",
+      "inicio": 11.728,
+      "fin": 11.92
+    },
+    {
+      "texto": "está",
+      "inicio": 11.968,
+      "fin": 12.16
+    },
+    {
+      "texto": "lo",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "increíble:",
+      "inicio": 12.293,
+      "fin": 13.52
+    },
+    {
+      "texto": "¡la",
+      "inicio": 13.54,
+      "fin": 13.6
+    },
+    {
+      "texto": "planta",
+      "inicio": 13.68,
+      "fin": 14.16
+    },
+    {
+      "texto": "cuenta!",
+      "inicio": 14.274,
+      "fin": 15.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 15.307,
+      "fin": 15.84
+    },
+    {
+      "texto": "un",
+      "inicio": 15.867,
+      "fin": 15.92
+    },
+    {
+      "texto": "insecto",
+      "inicio": 15.989,
+      "fin": 16.48
+    },
+    {
+      "texto": "toca",
+      "inicio": 16.56,
+      "fin": 16.88
+    },
+    {
+      "texto": "un",
+      "inicio": 16.907,
+      "fin": 16.96
+    },
+    {
+      "texto": "pelito,",
+      "inicio": 17.02,
+      "fin": 17.76
+    },
+    {
+      "texto": "la",
+      "inicio": 17.813,
+      "fin": 17.92
+    },
+    {
+      "texto": "planta",
+      "inicio": 17.977,
+      "fin": 18.32
+    },
+    {
+      "texto": "se",
+      "inicio": 18.373,
+      "fin": 18.48
+    },
+    {
+      "texto": "pone",
+      "inicio": 18.52,
+      "fin": 18.64
+    },
+    {
+      "texto": "en",
+      "inicio": 18.693,
+      "fin": 18.8
+    },
+    {
+      "texto": "alerta,",
+      "inicio": 18.867,
+      "fin": 19.68
+    },
+    {
+      "texto": "pero",
+      "inicio": 19.712,
+      "fin": 19.84
+    },
+    {
+      "texto": "no",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "se",
+      "inicio": 20.053,
+      "fin": 20.16
+    },
+    {
+      "texto": "cierra.",
+      "inicio": 20.213,
+      "fin": 20.64
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.933,
+      "fin": 21.52
+    },
+    {
+      "texto": "toca",
+      "inicio": 21.6,
+      "fin": 21.92
+    },
+    {
+      "texto": "otro",
+      "inicio": 22.0,
+      "fin": 22.32
+    },
+    {
+      "texto": "pelito",
+      "inicio": 22.38,
+      "fin": 22.88
+    },
+    {
+      "texto": "en",
+      "inicio": 22.96,
+      "fin": 23.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 23.173,
+      "fin": 23.44
+    },
+    {
+      "texto": "de",
+      "inicio": 23.467,
+      "fin": 23.52
+    },
+    {
+      "texto": "unos",
+      "inicio": 23.552,
+      "fin": 23.68
+    },
+    {
+      "texto": "treinta",
+      "inicio": 23.74,
+      "fin": 24.16
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 24.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "¡zas!,",
+      "inicio": 25.4,
+      "fin": 26.0
+    },
+    {
+      "texto": "se",
+      "inicio": 26.053,
+      "fin": 26.16
+    },
+    {
+      "texto": "cierra.",
+      "inicio": 26.213,
+      "fin": 26.72
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 27.2,
+      "fin": 27.76
+    },
+    {
+      "texto": "qué",
+      "inicio": 27.8,
+      "fin": 27.92
+    },
+    {
+      "texto": "no",
+      "inicio": 27.947,
+      "fin": 28.0
+    },
+    {
+      "texto": "se",
+      "inicio": 28.053,
+      "fin": 28.16
+    },
+    {
+      "texto": "cierra",
+      "inicio": 28.213,
+      "fin": 28.48
+    },
+    {
+      "texto": "con",
+      "inicio": 28.52,
+      "fin": 28.64
+    },
+    {
+      "texto": "un",
+      "inicio": 28.693,
+      "fin": 28.8
+    },
+    {
+      "texto": "solo",
+      "inicio": 28.848,
+      "fin": 29.04
+    },
+    {
+      "texto": "toque?",
+      "inicio": 29.12,
+      "fin": 29.52
+    },
+    {
+      "texto": "Para",
+      "inicio": 29.696,
+      "fin": 30.4
+    },
+    {
+      "texto": "no",
+      "inicio": 30.453,
+      "fin": 30.56
+    },
+    {
+      "texto": "gastar",
+      "inicio": 30.608,
+      "fin": 30.88
+    },
+    {
+      "texto": "energía",
+      "inicio": 30.947,
+      "fin": 31.44
+    },
+    {
+      "texto": "con",
+      "inicio": 31.5,
+      "fin": 31.68
+    },
+    {
+      "texto": "una",
+      "inicio": 31.72,
+      "fin": 31.84
+    },
+    {
+      "texto": "gota",
+      "inicio": 31.9,
+      "fin": 32.16
+    },
+    {
+      "texto": "de",
+      "inicio": 32.187,
+      "fin": 32.24
+    },
+    {
+      "texto": "lluvia",
+      "inicio": 32.293,
+      "fin": 32.72
+    },
+    {
+      "texto": "o",
+      "inicio": 32.88,
+      "fin": 33.04
+    },
+    {
+      "texto": "una",
+      "inicio": 33.08,
+      "fin": 33.2
+    },
+    {
+      "texto": "hojita",
+      "inicio": 33.253,
+      "fin": 33.6
+    },
+    {
+      "texto": "que",
+      "inicio": 33.62,
+      "fin": 33.68
+    },
+    {
+      "texto": "cae.",
+      "inicio": 33.76,
+      "fin": 34.16
+    },
+    {
+      "texto": "Y",
+      "inicio": 34.56,
+      "fin": 34.96
+    },
+    {
+      "texto": "si",
+      "inicio": 35.013,
+      "fin": 35.12
+    },
+    {
+      "texto": "el",
+      "inicio": 35.147,
+      "fin": 35.2
+    },
+    {
+      "texto": "insecto",
+      "inicio": 35.269,
+      "fin": 35.76
+    },
+    {
+      "texto": "sigue",
+      "inicio": 35.84,
+      "fin": 36.24
+    },
+    {
+      "texto": "moviéndose",
+      "inicio": 36.3,
+      "fin": 36.88
+    },
+    {
+      "texto": "adentro,",
+      "inicio": 36.933,
+      "fin": 37.92
+    },
+    {
+      "texto": "y",
+      "inicio": 37.96,
+      "fin": 38.0
+    },
+    {
+      "texto": "la",
+      "inicio": 38.027,
+      "fin": 38.08
+    },
+    {
+      "texto": "planta",
+      "inicio": 38.137,
+      "fin": 38.48
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 38.537,
+      "fin": 38.88
+    },
+    {
+      "texto": "unos",
+      "inicio": 38.928,
+      "fin": 39.12
+    },
+    {
+      "texto": "cinco",
+      "inicio": 39.2,
+      "fin": 39.6
+    },
+    {
+      "texto": "toques,",
+      "inicio": 39.68,
+      "fin": 40.24
+    },
+    {
+      "texto": "empieza",
+      "inicio": 40.44,
+      "fin": 41.2
+    },
+    {
+      "texto": "a",
+      "inicio": 41.24,
+      "fin": 41.28
+    },
+    {
+      "texto": "soltar",
+      "inicio": 41.34,
+      "fin": 41.68
+    },
+    {
+      "texto": "unos",
+      "inicio": 41.712,
+      "fin": 41.84
+    },
+    {
+      "texto": "jugos",
+      "inicio": 41.94,
+      "fin": 42.4
+    },
+    {
+      "texto": "que",
+      "inicio": 42.46,
+      "fin": 42.64
+    },
+    {
+      "texto": "lo",
+      "inicio": 42.693,
+      "fin": 42.8
+    },
+    {
+      "texto": "digieren.",
+      "inicio": 42.86,
+      "fin": 43.44
+    }
+  ]
+}

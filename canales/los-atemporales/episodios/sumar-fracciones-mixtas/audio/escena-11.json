@@ -1,0 +1,430 @@
+{
+  "num": "11",
+  "titulo": "Bonus: restar mixtos",
+  "texto": "Un regalo extra: restar números mixtos funciona igual. Si tienes tres tazas y tres cuartos de harina, y usas una taza y un cuarto, ¿cuánto te queda? Enteros: tres menos uno, dos. Fracciones: tres cuartos menos un cuarto, dos cuartos, que es un medio. Te quedan dos tazas y media. Y ahora, una pregunta de Tempo: ¿cuánto es dos y medio más uno y medio? Pausa y piénsalo. ¿Listo? Enteros: tres. Fracciones: un medio más un medio, un entero. Tres más uno: ¡cuatro exactos!",
+  "texto_tts": "Un regalo extra: restar números mixtos funciona igual. Si tienes tres tazas y tres cuartos de harina, y usas una taza y un cuarto, ¿cuánto te queda? Enteros: tres menos uno, dos. Fracciones: tres cuartos menos un cuarto, dos cuartos, que es un medio. Te quedan dos tazas y media. Y ahora, una pregunta de Tempo: ¿cuánto es dos y medio más uno y medio? Pausa y piénsalo. ¿Listo? Enteros: tres. Fracciones: un medio más un medio, un entero. Tres más uno: ¡cuatro exactos!",
+  "modelo": "eleven_v3",
+  "duracion": 41.76,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "regalo",
+      "inicio": 0.12,
+      "fin": 0.4
+    },
+    {
+      "texto": "extra:",
+      "inicio": 0.467,
+      "fin": 0.96
+    },
+    {
+      "texto": "restar",
+      "inicio": 1.008,
+      "fin": 1.28
+    },
+    {
+      "texto": "números",
+      "inicio": 1.32,
+      "fin": 1.6
+    },
+    {
+      "texto": "mixtos",
+      "inicio": 1.66,
+      "fin": 2.0
+    },
+    {
+      "texto": "funciona",
+      "inicio": 2.044,
+      "fin": 2.4
+    },
+    {
+      "texto": "igual.",
+      "inicio": 2.467,
+      "fin": 2.88
+    },
+    {
+      "texto": "Si",
+      "inicio": 3.067,
+      "fin": 3.44
+    },
+    {
+      "texto": "tienes",
+      "inicio": 3.486,
+      "fin": 3.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 3.808,
+      "fin": 4.0
+    },
+    {
+      "texto": "tazas",
+      "inicio": 4.08,
+      "fin": 4.64
+    },
+    {
+      "texto": "y",
+      "inicio": 4.72,
+      "fin": 4.8
+    },
+    {
+      "texto": "tres",
+      "inicio": 4.832,
+      "fin": 4.96
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 5.04,
+      "fin": 5.44
+    },
+    {
+      "texto": "de",
+      "inicio": 5.467,
+      "fin": 5.52
+    },
+    {
+      "texto": "harina,",
+      "inicio": 5.56,
+      "fin": 6.0
+    },
+    {
+      "texto": "y",
+      "inicio": 6.2,
+      "fin": 6.4
+    },
+    {
+      "texto": "usas",
+      "inicio": 6.48,
+      "fin": 6.8
+    },
+    {
+      "texto": "una",
+      "inicio": 6.86,
+      "fin": 7.04
+    },
+    {
+      "texto": "taza",
+      "inicio": 7.12,
+      "fin": 7.44
+    },
+    {
+      "texto": "y",
+      "inicio": 7.48,
+      "fin": 7.52
+    },
+    {
+      "texto": "un",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "cuarto,",
+      "inicio": 7.68,
+      "fin": 8.4
+    },
+    {
+      "texto": "¿cuánto",
+      "inicio": 8.42,
+      "fin": 8.72
+    },
+    {
+      "texto": "te",
+      "inicio": 8.747,
+      "fin": 8.8
+    },
+    {
+      "texto": "queda?",
+      "inicio": 8.853,
+      "fin": 9.36
+    },
+    {
+      "texto": "Enteros:",
+      "inicio": 9.58,
+      "fin": 10.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.992,
+      "fin": 11.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.173,
+      "fin": 11.44
+    },
+    {
+      "texto": "uno,",
+      "inicio": 11.52,
+      "fin": 12.24
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.34,
+      "fin": 12.72
+    },
+    {
+      "texto": "Fracciones:",
+      "inicio": 12.907,
+      "fin": 14.32
+    },
+    {
+      "texto": "tres",
+      "inicio": 14.352,
+      "fin": 14.48
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 14.56,
+      "fin": 15.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.093,
+      "fin": 15.36
+    },
+    {
+      "texto": "un",
+      "inicio": 15.413,
+      "fin": 15.52
+    },
+    {
+      "texto": "cuarto,",
+      "inicio": 15.6,
+      "fin": 16.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.33,
+      "fin": 16.48
+    },
+    {
+      "texto": "cuartos,",
+      "inicio": 16.56,
+      "fin": 17.12
+    },
+    {
+      "texto": "que",
+      "inicio": 17.2,
+      "fin": 17.44
+    },
+    {
+      "texto": "es",
+      "inicio": 17.52,
+      "fin": 17.68
+    },
+    {
+      "texto": "un",
+      "inicio": 17.787,
+      "fin": 18.0
+    },
+    {
+      "texto": "medio.",
+      "inicio": 18.067,
+      "fin": 18.56
+    },
+    {
+      "texto": "Te",
+      "inicio": 18.72,
+      "fin": 19.04
+    },
+    {
+      "texto": "quedan",
+      "inicio": 19.088,
+      "fin": 19.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.54,
+      "fin": 19.84
+    },
+    {
+      "texto": "tazas",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "texto": "y",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "media.",
+      "inicio": 20.72,
+      "fin": 21.56
+    },
+    {
+      "texto": "Y",
+      "inicio": 21.78,
+      "fin": 22.0
+    },
+    {
+      "texto": "ahora,",
+      "inicio": 22.053,
+      "fin": 22.4
+    },
+    {
+      "texto": "una",
+      "inicio": 22.5,
+      "fin": 22.8
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 22.844,
+      "fin": 23.2
+    },
+    {
+      "texto": "de",
+      "inicio": 23.253,
+      "fin": 23.36
+    },
+    {
+      "texto": "Tempo:",
+      "inicio": 23.427,
+      "fin": 23.92
+    },
+    {
+      "texto": "¿cuánto",
+      "inicio": 24.24,
+      "fin": 24.96
+    },
+    {
+      "texto": "es",
+      "inicio": 25.067,
+      "fin": 25.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.38,
+      "fin": 25.68
+    },
+    {
+      "texto": "y",
+      "inicio": 25.76,
+      "fin": 25.84
+    },
+    {
+      "texto": "medio",
+      "inicio": 25.907,
+      "fin": 26.24
+    },
+    {
+      "texto": "más",
+      "inicio": 26.34,
+      "fin": 26.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.7,
+      "fin": 26.88
+    },
+    {
+      "texto": "y",
+      "inicio": 27.0,
+      "fin": 27.12
+    },
+    {
+      "texto": "medio?",
+      "inicio": 27.16,
+      "fin": 27.52
+    },
+    {
+      "texto": "Pausa",
+      "inicio": 27.92,
+      "fin": 28.72
+    },
+    {
+      "texto": "y",
+      "inicio": 28.84,
+      "fin": 28.96
+    },
+    {
+      "texto": "piénsalo.",
+      "inicio": 29.013,
+      "fin": 29.84
+    },
+    {
+      "texto": "¿Listo?",
+      "inicio": 30.72,
+      "fin": 32.16
+    },
+    {
+      "texto": "Enteros:",
+      "inicio": 32.36,
+      "fin": 33.44
+    },
+    {
+      "texto": "tres.",
+      "inicio": 33.584,
+      "fin": 34.24
+    },
+    {
+      "texto": "Fracciones:",
+      "inicio": 34.427,
+      "fin": 35.44
+    },
+    {
+      "texto": "un",
+      "inicio": 35.6,
+      "fin": 35.92
+    },
+    {
+      "texto": "medio",
+      "inicio": 36.0,
+      "fin": 36.4
+    },
+    {
+      "texto": "más",
+      "inicio": 36.46,
+      "fin": 36.64
+    },
+    {
+      "texto": "un",
+      "inicio": 36.667,
+      "fin": 36.72
+    },
+    {
+      "texto": "medio,",
+      "inicio": 36.8,
+      "fin": 37.36
+    },
+    {
+      "texto": "un",
+      "inicio": 37.493,
+      "fin": 37.76
+    },
+    {
+      "texto": "entero.",
+      "inicio": 37.82,
+      "fin": 38.32
+    },
+    {
+      "texto": "Tres",
+      "inicio": 38.56,
+      "fin": 38.88
+    },
+    {
+      "texto": "más",
+      "inicio": 38.96,
+      "fin": 39.2
+    },
+    {
+      "texto": "uno:",
+      "inicio": 39.26,
+      "fin": 39.6
+    },
+    {
+      "texto": "¡cuatro",
+      "inicio": 39.84,
+      "fin": 40.48
+    },
+    {
+      "texto": "exactos!",
+      "inicio": 40.613,
+      "fin": 41.76
+    }
+  ]
+}

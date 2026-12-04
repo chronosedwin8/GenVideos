@@ -1,0 +1,581 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: los conejos de Fibonacci",
+  "texto": "¡Portal del tiempo, activado! Destino: Pisa, Italia, año mil doscientos dos. Aquí está Leonardo de Pisa, al que hoy llamamos Fibonacci. En su libro propuso un problema: si una pareja de conejos tiene una nueva pareja cada mes, y las parejas jóvenes esperan un mes antes de tener crías, ¿cuántas parejas habrá cada mes? La respuesta es: uno, uno, dos, tres, cinco, ocho… ¡su sucesión! Sofi se ríe: ¿todo por unos conejos? Sí. Y ese mismo libro hizo algo todavía más importante: ayudó a que en Europa se usaran los números que tú usas hoy, del cero al nueve, en lugar de los números romanos. ¡Imagina hacer tus tareas con números romanos!",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Pisa, Italia, año mil doscientos dos.{/tempo} Aquí está Leonardo de Pisa, al que hoy llamamos Fibonacci. En su libro propuso un problema: si una pareja de conejos tiene una nueva pareja cada mes, y las parejas jóvenes esperan un mes antes de tener crías, ¿cuántas parejas habrá cada mes? La respuesta es: uno, uno, dos, tres, cinco, ocho… ¡su sucesión! Sofi se ríe: ¿todo por unos conejos? Sí. Y ese mismo libro hizo algo todavía más importante: ayudó a que en Europa se usaran los números que tú usas hoy, del cero al nueve, en lugar de los números romanos. ¡Imagina hacer tus tareas con números romanos!",
+  "modelo": "eleven_v3",
+  "duracion": 53.067,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.72,
+      "fin": 1.36,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.427,
+      "fin": 2.08,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.288,
+      "fin": 3.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Pisa,",
+      "inicio": 3.92,
+      "fin": 4.76,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Italia,",
+      "inicio": 4.811,
+      "fin": 5.56,
+      "voz": "tempo"
+    },
+    {
+      "texto": "año",
+      "inicio": 5.67,
+      "fin": 6.0,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.1,
+      "fin": 6.4,
+      "voz": "tempo"
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 6.48,
+      "fin": 7.12,
+      "voz": "tempo"
+    },
+    {
+      "texto": "dos.",
+      "inicio": 7.22,
+      "fin": 7.68,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 7.947,
+      "fin": 8.387
+    },
+    {
+      "texto": "está",
+      "inicio": 8.427,
+      "fin": 8.587
+    },
+    {
+      "texto": "Leonardo",
+      "inicio": 8.667,
+      "fin": 9.307
+    },
+    {
+      "texto": "de",
+      "inicio": 9.334,
+      "fin": 9.387
+    },
+    {
+      "texto": "Pisa,",
+      "inicio": 9.467,
+      "fin": 10.187
+    },
+    {
+      "texto": "al",
+      "inicio": 10.214,
+      "fin": 10.267
+    },
+    {
+      "texto": "que",
+      "inicio": 10.327,
+      "fin": 10.507
+    },
+    {
+      "texto": "hoy",
+      "inicio": 10.547,
+      "fin": 10.667
+    },
+    {
+      "texto": "llamamos",
+      "inicio": 10.699,
+      "fin": 11.147
+    },
+    {
+      "texto": "Fibonacci.",
+      "inicio": 11.235,
+      "fin": 12.107
+    },
+    {
+      "texto": "En",
+      "inicio": 12.427,
+      "fin": 13.067
+    },
+    {
+      "texto": "su",
+      "inicio": 13.12,
+      "fin": 13.227
+    },
+    {
+      "texto": "libro",
+      "inicio": 13.294,
+      "fin": 13.627
+    },
+    {
+      "texto": "propuso",
+      "inicio": 13.723,
+      "fin": 14.267
+    },
+    {
+      "texto": "un",
+      "inicio": 14.294,
+      "fin": 14.347
+    },
+    {
+      "texto": "problema:",
+      "inicio": 14.4,
+      "fin": 14.987
+    },
+    {
+      "texto": "si",
+      "inicio": 15.2,
+      "fin": 15.627
+    },
+    {
+      "texto": "una",
+      "inicio": 15.667,
+      "fin": 15.787
+    },
+    {
+      "texto": "pareja",
+      "inicio": 15.844,
+      "fin": 16.187
+    },
+    {
+      "texto": "de",
+      "inicio": 16.214,
+      "fin": 16.267
+    },
+    {
+      "texto": "conejos",
+      "inicio": 16.331,
+      "fin": 16.827
+    },
+    {
+      "texto": "tiene",
+      "inicio": 16.88,
+      "fin": 17.147
+    },
+    {
+      "texto": "una",
+      "inicio": 17.187,
+      "fin": 17.307
+    },
+    {
+      "texto": "nueva",
+      "inicio": 17.374,
+      "fin": 17.707
+    },
+    {
+      "texto": "pareja",
+      "inicio": 17.764,
+      "fin": 18.107
+    },
+    {
+      "texto": "cada",
+      "inicio": 18.187,
+      "fin": 18.507
+    },
+    {
+      "texto": "mes,",
+      "inicio": 18.587,
+      "fin": 18.987
+    },
+    {
+      "texto": "y",
+      "inicio": 19.187,
+      "fin": 19.387
+    },
+    {
+      "texto": "las",
+      "inicio": 19.427,
+      "fin": 19.547
+    },
+    {
+      "texto": "parejas",
+      "inicio": 19.611,
+      "fin": 20.027
+    },
+    {
+      "texto": "jóvenes",
+      "inicio": 20.08,
+      "fin": 20.507
+    },
+    {
+      "texto": "esperan",
+      "inicio": 20.574,
+      "fin": 21.067
+    },
+    {
+      "texto": "un",
+      "inicio": 21.147,
+      "fin": 21.307
+    },
+    {
+      "texto": "mes",
+      "inicio": 21.407,
+      "fin": 21.707
+    },
+    {
+      "texto": "antes",
+      "inicio": 21.787,
+      "fin": 22.187
+    },
+    {
+      "texto": "de",
+      "inicio": 22.24,
+      "fin": 22.347
+    },
+    {
+      "texto": "tener",
+      "inicio": 22.387,
+      "fin": 22.587
+    },
+    {
+      "texto": "crías,",
+      "inicio": 22.667,
+      "fin": 23.787
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 23.827,
+      "fin": 24.187
+    },
+    {
+      "texto": "parejas",
+      "inicio": 24.251,
+      "fin": 24.747
+    },
+    {
+      "texto": "habrá",
+      "inicio": 24.807,
+      "fin": 25.147
+    },
+    {
+      "texto": "cada",
+      "inicio": 25.211,
+      "fin": 25.467
+    },
+    {
+      "texto": "mes?",
+      "inicio": 25.547,
+      "fin": 25.947
+    },
+    {
+      "texto": "La",
+      "inicio": 26.267,
+      "fin": 26.907
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 26.955,
+      "fin": 27.387
+    },
+    {
+      "texto": "es:",
+      "inicio": 27.494,
+      "fin": 28.027
+    },
+    {
+      "texto": "uno,",
+      "inicio": 28.107,
+      "fin": 28.827
+    },
+    {
+      "texto": "uno,",
+      "inicio": 28.907,
+      "fin": 29.547
+    },
+    {
+      "texto": "dos,",
+      "inicio": 29.647,
+      "fin": 30.427
+    },
+    {
+      "texto": "tres,",
+      "inicio": 30.507,
+      "fin": 31.387
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 31.467,
+      "fin": 32.427
+    },
+    {
+      "texto": "ocho…",
+      "inicio": 32.547,
+      "fin": 33.227
+    },
+    {
+      "texto": "¡su",
+      "inicio": 33.267,
+      "fin": 33.387
+    },
+    {
+      "texto": "sucesión!",
+      "inicio": 33.467,
+      "fin": 34.267
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 34.547,
+      "fin": 35.467
+    },
+    {
+      "texto": "se",
+      "inicio": 35.52,
+      "fin": 35.627
+    },
+    {
+      "texto": "ríe:",
+      "inicio": 35.667,
+      "fin": 36.027
+    },
+    {
+      "texto": "¿todo",
+      "inicio": 36.147,
+      "fin": 36.507
+    },
+    {
+      "texto": "por",
+      "inicio": 36.547,
+      "fin": 36.667
+    },
+    {
+      "texto": "unos",
+      "inicio": 36.715,
+      "fin": 36.907
+    },
+    {
+      "texto": "conejos?",
+      "inicio": 36.955,
+      "fin": 37.627
+    },
+    {
+      "texto": "Sí.",
+      "inicio": 38.147,
+      "fin": 38.774
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.8,
+      "fin": 38.827
+    },
+    {
+      "texto": "ese",
+      "inicio": 38.887,
+      "fin": 39.067
+    },
+    {
+      "texto": "mismo",
+      "inicio": 39.12,
+      "fin": 39.387
+    },
+    {
+      "texto": "libro",
+      "inicio": 39.44,
+      "fin": 39.707
+    },
+    {
+      "texto": "hizo",
+      "inicio": 39.771,
+      "fin": 40.027
+    },
+    {
+      "texto": "algo",
+      "inicio": 40.059,
+      "fin": 40.187
+    },
+    {
+      "texto": "todavía",
+      "inicio": 40.247,
+      "fin": 40.747
+    },
+    {
+      "texto": "más",
+      "inicio": 40.827,
+      "fin": 41.067
+    },
+    {
+      "texto": "importante:",
+      "inicio": 41.132,
+      "fin": 42.427
+    },
+    {
+      "texto": "ayudó",
+      "inicio": 42.507,
+      "fin": 42.907
+    },
+    {
+      "texto": "a",
+      "inicio": 42.947,
+      "fin": 42.987
+    },
+    {
+      "texto": "que",
+      "inicio": 43.027,
+      "fin": 43.147
+    },
+    {
+      "texto": "en",
+      "inicio": 43.174,
+      "fin": 43.227
+    },
+    {
+      "texto": "Europa",
+      "inicio": 43.296,
+      "fin": 43.707
+    },
+    {
+      "texto": "se",
+      "inicio": 43.76,
+      "fin": 43.867
+    },
+    {
+      "texto": "usaran",
+      "inicio": 43.92,
+      "fin": 44.267
+    },
+    {
+      "texto": "los",
+      "inicio": 44.307,
+      "fin": 44.427
+    },
+    {
+      "texto": "números",
+      "inicio": 44.477,
+      "fin": 44.827
+    },
+    {
+      "texto": "que",
+      "inicio": 44.867,
+      "fin": 44.987
+    },
+    {
+      "texto": "tú",
+      "inicio": 45.067,
+      "fin": 45.227
+    },
+    {
+      "texto": "usas",
+      "inicio": 45.28,
+      "fin": 45.547
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 45.607,
+      "fin": 46.267
+    },
+    {
+      "texto": "del",
+      "inicio": 46.327,
+      "fin": 46.507
+    },
+    {
+      "texto": "cero",
+      "inicio": 46.587,
+      "fin": 46.827
+    },
+    {
+      "texto": "al",
+      "inicio": 46.934,
+      "fin": 47.147
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 47.187,
+      "fin": 47.627
+    },
+    {
+      "texto": "en",
+      "inicio": 47.76,
+      "fin": 48.027
+    },
+    {
+      "texto": "lugar",
+      "inicio": 48.094,
+      "fin": 48.427
+    },
+    {
+      "texto": "de",
+      "inicio": 48.454,
+      "fin": 48.507
+    },
+    {
+      "texto": "los",
+      "inicio": 48.547,
+      "fin": 48.667
+    },
+    {
+      "texto": "números",
+      "inicio": 48.707,
+      "fin": 48.987
+    },
+    {
+      "texto": "romanos.",
+      "inicio": 49.047,
+      "fin": 49.907
+    },
+    {
+      "texto": "¡Imagina",
+      "inicio": 50.087,
+      "fin": 50.827
+    },
+    {
+      "texto": "hacer",
+      "inicio": 50.867,
+      "fin": 51.067
+    },
+    {
+      "texto": "tus",
+      "inicio": 51.127,
+      "fin": 51.307
+    },
+    {
+      "texto": "tareas",
+      "inicio": 51.347,
+      "fin": 51.787
+    },
+    {
+      "texto": "con",
+      "inicio": 51.827,
+      "fin": 51.947
+    },
+    {
+      "texto": "números",
+      "inicio": 51.997,
+      "fin": 52.347
+    },
+    {
+      "texto": "romanos!",
+      "inicio": 52.407,
+      "fin": 53.067
+    }
+  ]
+}

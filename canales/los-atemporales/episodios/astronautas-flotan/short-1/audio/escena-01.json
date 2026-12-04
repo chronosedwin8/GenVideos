@@ -1,0 +1,65 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Este astronauta no está flotando. Está cayendo. Y lleva meses así.",
+  "texto_tts": "[curious] Este astronauta no está flotando. Está cayendo. Y lleva meses así.",
+  "modelo": "eleven_v3",
+  "duracion": 6.64,
+  "palabras": [
+    {
+      "texto": "Este",
+      "inicio": 0.197,
+      "fin": 0.24
+    },
+    {
+      "texto": "astronauta",
+      "inicio": 0.296,
+      "fin": 0.88
+    },
+    {
+      "texto": "no",
+      "inicio": 0.96,
+      "fin": 1.12
+    },
+    {
+      "texto": "está",
+      "inicio": 1.184,
+      "fin": 1.44
+    },
+    {
+      "texto": "flotando.",
+      "inicio": 1.493,
+      "fin": 2.16
+    },
+    {
+      "texto": "Está",
+      "inicio": 2.52,
+      "fin": 3.68
+    },
+    {
+      "texto": "cayendo.",
+      "inicio": 3.72,
+      "fin": 4.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.76,
+      "fin": 5.12
+    },
+    {
+      "texto": "lleva",
+      "inicio": 5.184,
+      "fin": 5.52
+    },
+    {
+      "texto": "meses",
+      "inicio": 5.627,
+      "fin": 6.16
+    },
+    {
+      "texto": "así.",
+      "inicio": 6.26,
+      "fin": 6.64
+    }
+  ]
+}

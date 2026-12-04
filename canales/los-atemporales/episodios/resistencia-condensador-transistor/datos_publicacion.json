@@ -1,0 +1,81 @@
+{
+  "titulo": "Resistencia condensador y transistor: los 3 componentes básicos de la electrónica",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "Si abres casi cualquier aparato electrónico, un control remoto, un cargador o un juguete, vas a encontrar una tarjeta verde llena de piezas diminutas. Parece un laberinto imposible. Pero casi todo ese laberinto se construye con unos pocos tipos de piezas. Un video animado de ciencia para estudiantes de bachillerato (9.º a 11.º).",
+  "aprenderas": [
+    "La resistencia: el freno",
+    "Para qué sirve frenar",
+    "El condensador: un tanque rapidísimo",
+    "Para qué sirve un condensador",
+    "«el condensador es una pila»",
+    "El LED que se apaga despacio"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "La resistencia: el freno",
+    "04": "Para qué sirve frenar",
+    "05": "El condensador: un tanque rapidísimo",
+    "06": "Para qué sirve un condensador",
+    "07": "El error típico: «el condensador es una pila»",
+    "08": "Experimento: el LED que se apaga despacio",
+    "09": "El transistor: un interruptor sin manos",
+    "10": "Caso actual: transistores de dos nanómetros",
+    "11": "Curiosidad histórica: diciembre de 1947",
+    "12": "Reto final: calcula tu resistencia",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Resistencia: se opone al paso de la corriente y disipa energía en forma de calor. Código de colores (IEC 60062). Fuente: https://learn.sparkfun.com/tutorials/resistors",
+    "Condensador: dos placas conductoras separadas por un aislante (dieléctrico). Guarda energía en un campo eléctrico y se carga y descarga rápido. Unidad: el faradio. Fuente: https://learn.sparkfun.com/tutorials/capacitors",
+    "Las pantallas táctiles capacitivas detectan el cambio de capacitancia que produce el dedo. Fuente: https://www.britannica.com/technology/touchscreen",
+    "Transistor: un componente de tres terminales que funciona como interruptor o amplificador; una señal pequeña controla una corriente grande. Fuente: https://learn.sparkfun.com/tutorials/transistors",
+    "Bardeen, Brattain y Shockley crearon el transistor de punta de contacto en los Laboratorios Bell (dic 1947) y recibieron el Nobel de Física de 1956. Fuente: https://www.nobelprize.org/prizes/physics/1956/summary/",
+    "La botella de Leyden (1745) fue el primer condensador. Fuente: https://www.britannica.com/technology/Leyden-jar",
+    "Caso actual — TSMC empezó la producción en volumen de su proceso de 2 nm (N2) en el 4.º trimestre de 2025, con transistores de nanohojas («gate-all-around»). Fuentes: https://www.thejakartapost.com/business/2025/12/31/tsmc-says-started-mass-production-of-most-advanced-2nm-chips · https://www.igorslab.de/en/tsmc-takes-up-2-nanometer-production-on-a-regular-basis/",
+    "El chip Nvidia B200 (Blackwell, 2024) tiene 208.000 millones de transistores. Fuente: https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/ (Verificar la cifra en la página oficial antes de aprobar.)"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Electrónica",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "qué es una resistencia",
+    "qué es un condensador",
+    "qué es un transistor",
+    "componentes electrónicos básicos",
+    "ley de Ohm",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Electrónica básica",
+  "programar": "2027-03-24 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Tu pantalla táctil funciona con condensadores 📱 #shorts",
+      "descripcion": "Debajo del vidrio hay una cuadrícula de condensadores diminutos. Un condensador son dos placas que guardan un poquito de carga eléctrica. Tu dedo conduce la electricidad, y cuando tocas la pantalla, cambia la carga de los condensadores de ese punto. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "qué es una resistencia",
+        "qué es un condensador",
+        "qué es un transistor"
+      ],
+      "programar": "2027-03-25 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "El componente que cambió el mundo: el transistor #shorts",
+      "descripcion": "Un transistor es como una llave de agua que se abre con una palanquita diminuta. Una corriente pequeña controla una corriente grande. Así puede amplificar un sonido, o funcionar como un interruptor: abierto o cerrado, uno o cero. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "qué es una resistencia",
+        "qué es un condensador",
+        "qué es un transistor"
+      ],
+      "programar": "2027-03-26 18:00"
+    }
+  ]
+}

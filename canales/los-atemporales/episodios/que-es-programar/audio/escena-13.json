@@ -1,0 +1,380 @@
+{
+  "num": "13",
+  "titulo": "Un dato de esta semana",
+  "texto": "Un dato de esta semana. Del siete al trece de diciembre se celebra la Semana de la Educación en Computación. Es un evento mundial para que los niños prueben la programación. Durante años se hizo una actividad famosa llamada la Hora del Código. Y desde el año dos mil veinticinco se llama la Hora de la Inteligencia Artificial. ¿Sabes por qué? Porque hasta la inteligencia artificial más moderna funciona con programas que escribieron personas.",
+  "texto_tts": "Un dato de esta semana. Del siete al trece de diciembre se celebra la Semana de la Educación en Computación. Es un evento mundial para que los niños prueben la programación. Durante años se hizo una actividad famosa llamada la Hora del Código. Y desde el año dos mil veinticinco se llama la Hora de la Inteligencia Artificial. ¿Sabes por qué? Porque hasta la inteligencia artificial más moderna funciona con programas que escribieron personas.",
+  "modelo": "eleven_v3",
+  "duracion": 27.44,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "dato",
+      "inicio": 0.128,
+      "fin": 0.32
+    },
+    {
+      "texto": "de",
+      "inicio": 0.347,
+      "fin": 0.4
+    },
+    {
+      "texto": "esta",
+      "inicio": 0.432,
+      "fin": 0.56
+    },
+    {
+      "texto": "semana.",
+      "inicio": 0.629,
+      "fin": 1.12
+    },
+    {
+      "texto": "Del",
+      "inicio": 1.32,
+      "fin": 1.92
+    },
+    {
+      "texto": "siete",
+      "inicio": 1.96,
+      "fin": 2.24
+    },
+    {
+      "texto": "al",
+      "inicio": 2.32,
+      "fin": 2.48
+    },
+    {
+      "texto": "trece",
+      "inicio": 2.52,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "diciembre",
+      "inicio": 2.944,
+      "fin": 3.6
+    },
+    {
+      "texto": "se",
+      "inicio": 3.707,
+      "fin": 3.92
+    },
+    {
+      "texto": "celebra",
+      "inicio": 3.968,
+      "fin": 4.32
+    },
+    {
+      "texto": "la",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "Semana",
+      "inicio": 4.56,
+      "fin": 4.96
+    },
+    {
+      "texto": "de",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "la",
+      "inicio": 5.067,
+      "fin": 5.12
+    },
+    {
+      "texto": "Educación",
+      "inicio": 5.168,
+      "fin": 5.6
+    },
+    {
+      "texto": "en",
+      "inicio": 5.627,
+      "fin": 5.68
+    },
+    {
+      "texto": "Computación.",
+      "inicio": 5.737,
+      "fin": 7.28
+    },
+    {
+      "texto": "Es",
+      "inicio": 7.333,
+      "fin": 7.44
+    },
+    {
+      "texto": "un",
+      "inicio": 7.467,
+      "fin": 7.52
+    },
+    {
+      "texto": "evento",
+      "inicio": 7.566,
+      "fin": 7.84
+    },
+    {
+      "texto": "mundial",
+      "inicio": 7.92,
+      "fin": 8.48
+    },
+    {
+      "texto": "para",
+      "inicio": 8.528,
+      "fin": 8.72
+    },
+    {
+      "texto": "que",
+      "inicio": 8.76,
+      "fin": 8.88
+    },
+    {
+      "texto": "los",
+      "inicio": 8.92,
+      "fin": 9.04
+    },
+    {
+      "texto": "niños",
+      "inicio": 9.093,
+      "fin": 9.36
+    },
+    {
+      "texto": "prueben",
+      "inicio": 9.387,
+      "fin": 9.68
+    },
+    {
+      "texto": "la",
+      "inicio": 9.707,
+      "fin": 9.76
+    },
+    {
+      "texto": "programación.",
+      "inicio": 9.81,
+      "fin": 11.36
+    },
+    {
+      "texto": "Durante",
+      "inicio": 11.4,
+      "fin": 11.76
+    },
+    {
+      "texto": "años",
+      "inicio": 11.84,
+      "fin": 12.16
+    },
+    {
+      "texto": "se",
+      "inicio": 12.213,
+      "fin": 12.32
+    },
+    {
+      "texto": "hizo",
+      "inicio": 12.352,
+      "fin": 12.48
+    },
+    {
+      "texto": "una",
+      "inicio": 12.5,
+      "fin": 12.56
+    },
+    {
+      "texto": "actividad",
+      "inicio": 12.608,
+      "fin": 13.04
+    },
+    {
+      "texto": "famosa",
+      "inicio": 13.1,
+      "fin": 13.52
+    },
+    {
+      "texto": "llamada",
+      "inicio": 13.552,
+      "fin": 13.84
+    },
+    {
+      "texto": "la",
+      "inicio": 13.92,
+      "fin": 14.08
+    },
+    {
+      "texto": "Hora",
+      "inicio": 14.12,
+      "fin": 14.24
+    },
+    {
+      "texto": "del",
+      "inicio": 14.28,
+      "fin": 14.4
+    },
+    {
+      "texto": "Código.",
+      "inicio": 14.48,
+      "fin": 15.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.5,
+      "fin": 15.68
+    },
+    {
+      "texto": "desde",
+      "inicio": 15.72,
+      "fin": 15.92
+    },
+    {
+      "texto": "el",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "año",
+      "inicio": 16.04,
+      "fin": 16.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 16.2,
+      "fin": 16.32
+    },
+    {
+      "texto": "mil",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 16.533,
+      "fin": 17.2
+    },
+    {
+      "texto": "se",
+      "inicio": 17.307,
+      "fin": 17.52
+    },
+    {
+      "texto": "llama",
+      "inicio": 17.587,
+      "fin": 17.92
+    },
+    {
+      "texto": "la",
+      "inicio": 18.0,
+      "fin": 18.16
+    },
+    {
+      "texto": "Hora",
+      "inicio": 18.24,
+      "fin": 18.48
+    },
+    {
+      "texto": "de",
+      "inicio": 18.507,
+      "fin": 18.56
+    },
+    {
+      "texto": "la",
+      "inicio": 18.587,
+      "fin": 18.64
+    },
+    {
+      "texto": "Inteligencia",
+      "inicio": 18.693,
+      "fin": 19.28
+    },
+    {
+      "texto": "Artificial.",
+      "inicio": 19.338,
+      "fin": 20.0
+    },
+    {
+      "texto": "¿Sabes",
+      "inicio": 20.2,
+      "fin": 20.64
+    },
+    {
+      "texto": "por",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "qué?",
+      "inicio": 20.86,
+      "fin": 21.12
+    },
+    {
+      "texto": "Porque",
+      "inicio": 21.4,
+      "fin": 22.36
+    },
+    {
+      "texto": "hasta",
+      "inicio": 22.38,
+      "fin": 22.48
+    },
+    {
+      "texto": "la",
+      "inicio": 22.507,
+      "fin": 22.56
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 22.61,
+      "fin": 23.12
+    },
+    {
+      "texto": "artificial",
+      "inicio": 23.178,
+      "fin": 23.76
+    },
+    {
+      "texto": "más",
+      "inicio": 23.82,
+      "fin": 24.0
+    },
+    {
+      "texto": "moderna",
+      "inicio": 24.069,
+      "fin": 24.56
+    },
+    {
+      "texto": "funciona",
+      "inicio": 24.649,
+      "fin": 25.36
+    },
+    {
+      "texto": "con",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "programas",
+      "inicio": 25.568,
+      "fin": 26.0
+    },
+    {
+      "texto": "que",
+      "inicio": 26.04,
+      "fin": 26.16
+    },
+    {
+      "texto": "escribieron",
+      "inicio": 26.187,
+      "fin": 26.64
+    },
+    {
+      "texto": "personas.",
+      "inicio": 26.711,
+      "fin": 27.44
+    }
+  ]
+}

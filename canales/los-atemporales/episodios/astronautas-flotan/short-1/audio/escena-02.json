@@ -1,0 +1,377 @@
+{
+  "num": "02",
+  "titulo": "La idea",
+  "texto": "Allá arriba, a cuatrocientos kilómetros, la gravedad sigue siendo casi del noventa por ciento. Lo que pasa es que la estación va a veintisiete mil seiscientos kilómetros por hora. Cae hacia la Tierra, pero avanza tan rápido que la Tierra se curva debajo de ella. Y como los astronautas caen junto con la nave, nada los empuja contra el piso. Por eso parece que flotan. Caer con estilo. Eso es una órbita.",
+  "texto_tts": "Allá arriba, a cuatrocientos kilómetros, la gravedad sigue siendo casi del noventa por ciento. Lo que pasa es que la estación va a veintisiete mil seiscientos kilómetros por hora. Cae hacia la Tierra, pero avanza tan rápido que la Tierra se curva debajo de ella. Y como los astronautas caen junto con la nave, nada los empuja contra el piso. Por eso parece que flotan. {tempo}Caer con estilo. Eso es una órbita.{/tempo}",
+  "modelo": "eleven_v3",
+  "duracion": 25.77,
+  "palabras": [
+    {
+      "texto": "Allá",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 0.267,
+      "fin": 0.6
+    },
+    {
+      "texto": "a",
+      "inicio": 0.62,
+      "fin": 0.64
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 0.686,
+      "fin": 1.2
+    },
+    {
+      "texto": "kilómetros,",
+      "inicio": 1.26,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.947,
+      "fin": 2.0
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 2.053,
+      "fin": 2.48
+    },
+    {
+      "texto": "sigue",
+      "inicio": 2.533,
+      "fin": 2.8
+    },
+    {
+      "texto": "siendo",
+      "inicio": 2.88,
+      "fin": 3.36
+    },
+    {
+      "texto": "casi",
+      "inicio": 3.456,
+      "fin": 3.84
+    },
+    {
+      "texto": "del",
+      "inicio": 3.88,
+      "fin": 4.0
+    },
+    {
+      "texto": "noventa",
+      "inicio": 4.053,
+      "fin": 4.4
+    },
+    {
+      "texto": "por",
+      "inicio": 4.44,
+      "fin": 4.56
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 4.64,
+      "fin": 5.12
+    },
+    {
+      "texto": "Lo",
+      "inicio": 5.387,
+      "fin": 5.92
+    },
+    {
+      "texto": "que",
+      "inicio": 5.94,
+      "fin": 6.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 6.064,
+      "fin": 6.32
+    },
+    {
+      "texto": "es",
+      "inicio": 6.347,
+      "fin": 6.4
+    },
+    {
+      "texto": "que",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "la",
+      "inicio": 6.587,
+      "fin": 6.64
+    },
+    {
+      "texto": "estación",
+      "inicio": 6.68,
+      "fin": 7.04
+    },
+    {
+      "texto": "va",
+      "inicio": 7.093,
+      "fin": 7.2
+    },
+    {
+      "texto": "a",
+      "inicio": 7.24,
+      "fin": 7.28
+    },
+    {
+      "texto": "veintisiete",
+      "inicio": 7.307,
+      "fin": 7.84
+    },
+    {
+      "texto": "mil",
+      "inicio": 7.9,
+      "fin": 8.08
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 8.133,
+      "fin": 8.72
+    },
+    {
+      "texto": "kilómetros",
+      "inicio": 8.78,
+      "fin": 9.28
+    },
+    {
+      "texto": "por",
+      "inicio": 9.34,
+      "fin": 9.52
+    },
+    {
+      "texto": "hora.",
+      "inicio": 9.568,
+      "fin": 9.84
+    },
+    {
+      "texto": "Cae",
+      "inicio": 10.36,
+      "fin": 11.04
+    },
+    {
+      "texto": "hacia",
+      "inicio": 11.093,
+      "fin": 11.36
+    },
+    {
+      "texto": "la",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "Tierra,",
+      "inicio": 11.573,
+      "fin": 12.0
+    },
+    {
+      "texto": "pero",
+      "inicio": 12.032,
+      "fin": 12.16
+    },
+    {
+      "texto": "avanza",
+      "inicio": 12.187,
+      "fin": 12.56
+    },
+    {
+      "texto": "tan",
+      "inicio": 12.62,
+      "fin": 12.8
+    },
+    {
+      "texto": "rápido",
+      "inicio": 12.857,
+      "fin": 13.2
+    },
+    {
+      "texto": "que",
+      "inicio": 13.24,
+      "fin": 13.36
+    },
+    {
+      "texto": "la",
+      "inicio": 13.413,
+      "fin": 13.52
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 13.573,
+      "fin": 13.84
+    },
+    {
+      "texto": "se",
+      "inicio": 13.893,
+      "fin": 14.0
+    },
+    {
+      "texto": "curva",
+      "inicio": 14.08,
+      "fin": 14.48
+    },
+    {
+      "texto": "debajo",
+      "inicio": 14.52,
+      "fin": 14.88
+    },
+    {
+      "texto": "de",
+      "inicio": 14.933,
+      "fin": 15.04
+    },
+    {
+      "texto": "ella.",
+      "inicio": 15.088,
+      "fin": 15.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 15.76,
+      "fin": 15.92
+    },
+    {
+      "texto": "como",
+      "inicio": 15.952,
+      "fin": 16.08
+    },
+    {
+      "texto": "los",
+      "inicio": 16.14,
+      "fin": 16.32
+    },
+    {
+      "texto": "astronautas",
+      "inicio": 16.376,
+      "fin": 16.96
+    },
+    {
+      "texto": "caen",
+      "inicio": 17.067,
+      "fin": 17.44
+    },
+    {
+      "texto": "junto",
+      "inicio": 17.507,
+      "fin": 17.84
+    },
+    {
+      "texto": "con",
+      "inicio": 17.88,
+      "fin": 18.0
+    },
+    {
+      "texto": "la",
+      "inicio": 18.053,
+      "fin": 18.16
+    },
+    {
+      "texto": "nave,",
+      "inicio": 18.24,
+      "fin": 19.12
+    },
+    {
+      "texto": "nada",
+      "inicio": 19.184,
+      "fin": 19.44
+    },
+    {
+      "texto": "los",
+      "inicio": 19.48,
+      "fin": 19.6
+    },
+    {
+      "texto": "empuja",
+      "inicio": 19.68,
+      "fin": 20.0
+    },
+    {
+      "texto": "contra",
+      "inicio": 20.046,
+      "fin": 20.32
+    },
+    {
+      "texto": "el",
+      "inicio": 20.347,
+      "fin": 20.4
+    },
+    {
+      "texto": "piso.",
+      "inicio": 20.48,
+      "fin": 20.88
+    },
+    {
+      "texto": "Por",
+      "inicio": 20.94,
+      "fin": 21.12
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.16,
+      "fin": 21.28
+    },
+    {
+      "texto": "parece",
+      "inicio": 21.326,
+      "fin": 21.6
+    },
+    {
+      "texto": "que",
+      "inicio": 21.64,
+      "fin": 21.76
+    },
+    {
+      "texto": "flotan.",
+      "inicio": 21.84,
+      "fin": 22.4
+    },
+    {
+      "texto": "Caer",
+      "inicio": 22.65,
+      "fin": 23.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "con",
+      "inicio": 23.11,
+      "fin": 23.29,
+      "voz": "tempo"
+    },
+    {
+      "texto": "estilo.",
+      "inicio": 23.359,
+      "fin": 23.85,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Eso",
+      "inicio": 24.25,
+      "fin": 24.81,
+      "voz": "tempo"
+    },
+    {
+      "texto": "es",
+      "inicio": 24.89,
+      "fin": 25.05,
+      "voz": "tempo"
+    },
+    {
+      "texto": "una",
+      "inicio": 25.09,
+      "fin": 25.21,
+      "voz": "tempo"
+    },
+    {
+      "texto": "órbita.",
+      "inicio": 25.29,
+      "fin": 25.77,
+      "voz": "tempo"
+    }
+  ]
+}

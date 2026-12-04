@@ -1,0 +1,82 @@
+{
+  "titulo": "¿Existen infinitos más grandes que otros? El sorprendente mundo del infinito",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "¿Hay más números naturales, uno, dos, tres, cuatro, o más números pares, dos, cuatro, seis, ocho? La respuesta obvia es: hay más naturales, porque los pares son solo la mitad. Pero los matemáticos demostraron que hay exactamente la misma cantidad. Y no solo eso: también demostraron que existen infinitos más grandes que otros. Un video animado de ciencia para estudiantes de bachillerato (9.º a 11.º).",
+  "aprenderas": [
+    "Contar sin contar",
+    "Naturales y pares: empate",
+    "El hotel infinito",
+    "¿Y las fracciones?",
+    "«la mitad»",
+    "El argumento diagonal: un infinito más grande"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "Contar sin contar",
+    "04": "Naturales y pares: empate",
+    "05": "El hotel infinito",
+    "06": "¿Y las fracciones?",
+    "07": "El error típico: «la mitad»",
+    "08": "El argumento diagonal: un infinito más grande",
+    "09": "Una escalera sin fin de infinitos",
+    "10": "Caso actual: dos infinitos nuevos",
+    "11": "Curiosidad histórica: el paraíso de Cantor",
+    "12": "Reto final",
+    "13": "Resumen"
+  },
+  "fuentes": [
+    "Dos conjuntos tienen el mismo tamaño (cardinal) si se pueden emparejar uno a uno (biyección). Fuente: https://www.britannica.com/science/set-theory/Cardinality-and-transfinite-numbers",
+    "Galileo notó en 1638 (Dos nuevas ciencias) que los cuadrados perfectos se pueden emparejar con todos los naturales. Fuente: https://plato.stanford.edu/entries/infinity/",
+    "El hotel infinito de Hilbert (conferencia de 1924, difundido por Gamow en 1947). Fuente: https://plato.stanford.edu/entries/infinity/",
+    "Los naturales, los pares, los enteros y las fracciones (racionales) tienen el mismo cardinal: ℵ₀ (numerable). Los reales no son numerables: Cantor lo demostró en 1874 y dio el argumento diagonal en 1891. Fuente: https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/",
+    "Teorema de Cantor: el conjunto de todos los subconjuntos de un conjunto siempre es más grande, así que hay una escalera sin fin de infinitos. Fuente: https://www.britannica.com/biography/Georg-Ferdinand-Ludwig-Philipp-Cantor",
+    "La hipótesis del continuo no se puede demostrar ni refutar con los axiomas usuales (Gödel, 1940; Cohen, 1963). Fuente: https://plato.stanford.edu/entries/continuum-hypothesis/",
+    "Hilbert (1926): «Nadie podrá expulsarnos del paraíso que Cantor creó para nosotros». Fuente: «Über das Unendliche», Mathematische Annalen 95 (1926) · https://plato.stanford.edu/entries/hilbert-program/",
+    "Caso actual — Juan Aguilera, Joan Bagaria y Philipp Lücke propusieron en 2024–2025 dos nuevos tipos de «cardinales grandes», los exacting y los ultraexacting, que desafían una conjetura sobre cómo se ordena el universo matemático (la conjetura HOD). Quanta Magazine lo reportó en junio de 2025. Todavía se discute. Fuente: https://www.quantamagazine.org/is-mathematics-mostly-chaos-or-mostly-order-20250620/"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Matemáticas",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "hay infinitos más grandes que otros",
+    "Cantor",
+    "hotel de Hilbert",
+    "argumento diagonal",
+    "infinito numerable",
+    "números reales",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Matemáticas curiosas",
+  "programar": "2027-05-05 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "El hotel infinito que siempre tiene habitación 🏨 #shorts",
+      "descripcion": "¡Sí! El administrador pide que cada huésped se pase a la habitación siguiente: el de la uno a la dos, el de la dos a la tres. Nadie se queda sin cuarto, y la uno queda libre. ¿Y si llega un bus con infinitos pasajeros? Video completo en el canal Los Atemporales.",
+      "tags": [
+        "hay infinitos más grandes que otros",
+        "Cantor",
+        "hotel de Hilbert"
+      ],
+      "programar": "2027-05-06 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Hay tantos números pares como naturales ♾️ #shorts",
+      "descripcion": "Parece que los pares son la mitad. Pero emparejémoslos: el uno con el dos, el dos con el cuatro, el tres con el seis, cada número con su doble. Nadie queda sin pareja, de ningún lado. Entonces hay exactamente la misma cantidad. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "hay infinitos más grandes que otros",
+        "Cantor",
+        "hotel de Hilbert"
+      ],
+      "programar": "2027-05-07 18:00"
+    }
+  ]
+}

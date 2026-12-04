@@ -1,0 +1,350 @@
+{
+  "num": "06",
+  "titulo": "¿Cómo sé en cuántos pedazos cortar?",
+  "texto": "¿Y cómo supe que tenía que cortar en sextos? Busqué un número que esté en la tabla del dos y también en la tabla del tres. Tabla del dos: dos, cuatro, seis, ocho. Tabla del tres: tres, seis, nueve. ¡El seis está en las dos! Es el número más pequeño que comparten, y por eso se llama mínimo común múltiplo. Ese número va a ser el nuevo denominador.",
+  "texto_tts": "¿Y cómo supe que tenía que cortar en sextos? Busqué un número que esté en la tabla del dos y también en la tabla del tres. Tabla del dos: dos, cuatro, seis, ocho. Tabla del tres: tres, seis, nueve. ¡El seis está en las dos! Es el número más pequeño que comparten, y por eso se llama mínimo común múltiplo. Ese número va a ser el nuevo denominador.",
+  "modelo": "eleven_v3",
+  "duracion": 28.16,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "cómo",
+      "inicio": 0.144,
+      "fin": 0.4
+    },
+    {
+      "texto": "supe",
+      "inicio": 0.48,
+      "fin": 0.8
+    },
+    {
+      "texto": "que",
+      "inicio": 0.82,
+      "fin": 0.88
+    },
+    {
+      "texto": "tenía",
+      "inicio": 0.933,
+      "fin": 1.2
+    },
+    {
+      "texto": "que",
+      "inicio": 1.24,
+      "fin": 1.36
+    },
+    {
+      "texto": "cortar",
+      "inicio": 1.408,
+      "fin": 1.68
+    },
+    {
+      "texto": "en",
+      "inicio": 1.733,
+      "fin": 1.84
+    },
+    {
+      "texto": "sextos?",
+      "inicio": 1.92,
+      "fin": 2.64
+    },
+    {
+      "texto": "Busqué",
+      "inicio": 2.82,
+      "fin": 3.52
+    },
+    {
+      "texto": "un",
+      "inicio": 3.547,
+      "fin": 3.6
+    },
+    {
+      "texto": "número",
+      "inicio": 3.68,
+      "fin": 4.16
+    },
+    {
+      "texto": "que",
+      "inicio": 4.36,
+      "fin": 4.96
+    },
+    {
+      "texto": "esté",
+      "inicio": 5.0,
+      "fin": 5.2
+    },
+    {
+      "texto": "en",
+      "inicio": 5.227,
+      "fin": 5.28
+    },
+    {
+      "texto": "la",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "tabla",
+      "inicio": 5.427,
+      "fin": 5.76
+    },
+    {
+      "texto": "del",
+      "inicio": 5.8,
+      "fin": 5.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.02,
+      "fin": 6.32
+    },
+    {
+      "texto": "y",
+      "inicio": 6.44,
+      "fin": 6.56
+    },
+    {
+      "texto": "también",
+      "inicio": 6.6,
+      "fin": 6.88
+    },
+    {
+      "texto": "en",
+      "inicio": 6.933,
+      "fin": 7.04
+    },
+    {
+      "texto": "la",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "tabla",
+      "inicio": 7.173,
+      "fin": 7.44
+    },
+    {
+      "texto": "del",
+      "inicio": 7.48,
+      "fin": 7.6
+    },
+    {
+      "texto": "tres.",
+      "inicio": 7.696,
+      "fin": 8.24
+    },
+    {
+      "texto": "Tabla",
+      "inicio": 8.46,
+      "fin": 9.28
+    },
+    {
+      "texto": "del",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "dos:",
+      "inicio": 9.54,
+      "fin": 10.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 10.3,
+      "fin": 10.72
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 10.766,
+      "fin": 11.2
+    },
+    {
+      "texto": "seis,",
+      "inicio": 11.28,
+      "fin": 11.84
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 11.92,
+      "fin": 12.32
+    },
+    {
+      "texto": "Tabla",
+      "inicio": 12.42,
+      "fin": 12.8
+    },
+    {
+      "texto": "del",
+      "inicio": 12.84,
+      "fin": 12.96
+    },
+    {
+      "texto": "tres:",
+      "inicio": 13.04,
+      "fin": 13.6
+    },
+    {
+      "texto": "tres,",
+      "inicio": 13.648,
+      "fin": 14.08
+    },
+    {
+      "texto": "seis,",
+      "inicio": 14.144,
+      "fin": 14.56
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 14.62,
+      "fin": 15.12
+    },
+    {
+      "texto": "¡El",
+      "inicio": 15.52,
+      "fin": 16.0
+    },
+    {
+      "texto": "seis",
+      "inicio": 16.064,
+      "fin": 16.32
+    },
+    {
+      "texto": "está",
+      "inicio": 16.384,
+      "fin": 16.64
+    },
+    {
+      "texto": "en",
+      "inicio": 16.667,
+      "fin": 16.72
+    },
+    {
+      "texto": "las",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "dos!",
+      "inicio": 16.96,
+      "fin": 17.44
+    },
+    {
+      "texto": "Es",
+      "inicio": 17.68,
+      "fin": 18.16
+    },
+    {
+      "texto": "el",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "número",
+      "inicio": 18.377,
+      "fin": 18.72
+    },
+    {
+      "texto": "más",
+      "inicio": 18.8,
+      "fin": 19.04
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 19.093,
+      "fin": 19.52
+    },
+    {
+      "texto": "que",
+      "inicio": 19.56,
+      "fin": 19.68
+    },
+    {
+      "texto": "comparten,",
+      "inicio": 19.76,
+      "fin": 20.96
+    },
+    {
+      "texto": "y",
+      "inicio": 21.04,
+      "fin": 21.12
+    },
+    {
+      "texto": "por",
+      "inicio": 21.16,
+      "fin": 21.28
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.34,
+      "fin": 21.52
+    },
+    {
+      "texto": "se",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "llama",
+      "inicio": 21.747,
+      "fin": 22.08
+    },
+    {
+      "texto": "mínimo",
+      "inicio": 22.194,
+      "fin": 22.88
+    },
+    {
+      "texto": "común",
+      "inicio": 23.0,
+      "fin": 23.52
+    },
+    {
+      "texto": "múltiplo.",
+      "inicio": 23.68,
+      "fin": 24.56
+    },
+    {
+      "texto": "Ese",
+      "inicio": 24.92,
+      "fin": 25.36
+    },
+    {
+      "texto": "número",
+      "inicio": 25.429,
+      "fin": 25.84
+    },
+    {
+      "texto": "va",
+      "inicio": 25.973,
+      "fin": 26.24
+    },
+    {
+      "texto": "a",
+      "inicio": 26.28,
+      "fin": 26.32
+    },
+    {
+      "texto": "ser",
+      "inicio": 26.36,
+      "fin": 26.48
+    },
+    {
+      "texto": "el",
+      "inicio": 26.533,
+      "fin": 26.64
+    },
+    {
+      "texto": "nuevo",
+      "inicio": 26.707,
+      "fin": 27.04
+    },
+    {
+      "texto": "denominador.",
+      "inicio": 27.13,
+      "fin": 28.16
+    }
+  ]
+}

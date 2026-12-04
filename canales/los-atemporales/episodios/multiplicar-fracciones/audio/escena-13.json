@@ -1,0 +1,395 @@
+{
+  "num": "13",
+  "titulo": "Multiplicar por una fracción que vale uno",
+  "texto": "Un descubrimiento curioso. ¿Qué pasa si multiplicas una fracción por cuatro cuartos? Tres quintos por cuatro cuartos: doce veinteavos. Parece una fracción nueva, pero mira las barras: tres quintos y doce veinteavos ocupan exactamente el mismo espacio. ¿Por qué? Porque cuatro cuartos vale uno, y cualquier número multiplicado por uno se queda igual. Así se fabrican las fracciones equivalentes: multiplicas arriba y abajo por el mismo número. Es el mismo truco que usamos para sumar fracciones heterogéneas.",
+  "texto_tts": "Un descubrimiento curioso. ¿Qué pasa si multiplicas una fracción por cuatro cuartos? Tres quintos por cuatro cuartos: doce veinteavos. Parece una fracción nueva, pero mira las barras: tres quintos y doce veinteavos ocupan exactamente el mismo espacio. ¿Por qué? Porque cuatro cuartos vale uno, y cualquier número multiplicado por uno se queda igual. Así se fabrican las fracciones equivalentes: multiplicas arriba y abajo por el mismo número. Es el mismo truco que usamos para sumar fracciones heterogéneas.",
+  "modelo": "eleven_v3",
+  "duracion": 42.0,
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "descubrimiento",
+      "inicio": 0.144,
+      "fin": 0.88
+    },
+    {
+      "texto": "curioso.",
+      "inicio": 0.92,
+      "fin": 1.52
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 1.88,
+      "fin": 2.4
+    },
+    {
+      "texto": "pasa",
+      "inicio": 2.464,
+      "fin": 2.72
+    },
+    {
+      "texto": "si",
+      "inicio": 2.773,
+      "fin": 2.88
+    },
+    {
+      "texto": "multiplicas",
+      "inicio": 2.949,
+      "fin": 3.68
+    },
+    {
+      "texto": "una",
+      "inicio": 3.76,
+      "fin": 4.0
+    },
+    {
+      "texto": "fracción",
+      "inicio": 4.053,
+      "fin": 4.64
+    },
+    {
+      "texto": "por",
+      "inicio": 4.74,
+      "fin": 5.04
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 5.097,
+      "fin": 5.44
+    },
+    {
+      "texto": "cuartos?",
+      "inicio": 5.493,
+      "fin": 6.32
+    },
+    {
+      "texto": "Tres",
+      "inicio": 6.76,
+      "fin": 7.28
+    },
+    {
+      "texto": "quintos",
+      "inicio": 7.347,
+      "fin": 7.76
+    },
+    {
+      "texto": "por",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 8.046,
+      "fin": 8.32
+    },
+    {
+      "texto": "cuartos:",
+      "inicio": 8.4,
+      "fin": 9.52
+    },
+    {
+      "texto": "doce",
+      "inicio": 9.68,
+      "fin": 10.24
+    },
+    {
+      "texto": "veinteavos.",
+      "inicio": 10.373,
+      "fin": 11.6
+    },
+    {
+      "texto": "Parece",
+      "inicio": 11.776,
+      "fin": 12.56
+    },
+    {
+      "texto": "una",
+      "inicio": 12.6,
+      "fin": 12.72
+    },
+    {
+      "texto": "fracción",
+      "inicio": 12.773,
+      "fin": 13.2
+    },
+    {
+      "texto": "nueva,",
+      "inicio": 13.267,
+      "fin": 14.16
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.208,
+      "fin": 14.4
+    },
+    {
+      "texto": "mira",
+      "inicio": 14.44,
+      "fin": 14.64
+    },
+    {
+      "texto": "las",
+      "inicio": 14.68,
+      "fin": 14.8
+    },
+    {
+      "texto": "barras:",
+      "inicio": 14.864,
+      "fin": 16.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 16.032,
+      "fin": 16.16
+    },
+    {
+      "texto": "quintos",
+      "inicio": 16.267,
+      "fin": 16.96
+    },
+    {
+      "texto": "y",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "doce",
+      "inicio": 17.307,
+      "fin": 17.521
+    },
+    {
+      "texto": "veinteavos",
+      "inicio": 17.6,
+      "fin": 18.4
+    },
+    {
+      "texto": "ocupan",
+      "inicio": 18.56,
+      "fin": 19.36
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 19.48,
+      "fin": 20.48
+    },
+    {
+      "texto": "el",
+      "inicio": 20.533,
+      "fin": 20.64
+    },
+    {
+      "texto": "mismo",
+      "inicio": 20.693,
+      "fin": 20.96
+    },
+    {
+      "texto": "espacio.",
+      "inicio": 21.03,
+      "fin": 21.68
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 22.04,
+      "fin": 22.48
+    },
+    {
+      "texto": "qué?",
+      "inicio": 22.56,
+      "fin": 22.88
+    },
+    {
+      "texto": "Porque",
+      "inicio": 23.08,
+      "fin": 23.76
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 23.817,
+      "fin": 24.16
+    },
+    {
+      "texto": "cuartos",
+      "inicio": 24.24,
+      "fin": 24.72
+    },
+    {
+      "texto": "vale",
+      "inicio": 24.784,
+      "fin": 25.04
+    },
+    {
+      "texto": "uno,",
+      "inicio": 25.14,
+      "fin": 25.68
+    },
+    {
+      "texto": "y",
+      "inicio": 25.88,
+      "fin": 26.08
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 26.136,
+      "fin": 26.64
+    },
+    {
+      "texto": "número",
+      "inicio": 26.72,
+      "fin": 27.2
+    },
+    {
+      "texto": "multiplicado",
+      "inicio": 27.264,
+      "fin": 28.0
+    },
+    {
+      "texto": "por",
+      "inicio": 28.06,
+      "fin": 28.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 28.32,
+      "fin": 28.56
+    },
+    {
+      "texto": "se",
+      "inicio": 28.693,
+      "fin": 28.96
+    },
+    {
+      "texto": "queda",
+      "inicio": 29.013,
+      "fin": 29.28
+    },
+    {
+      "texto": "igual.",
+      "inicio": 29.36,
+      "fin": 29.84
+    },
+    {
+      "texto": "Así",
+      "inicio": 30.187,
+      "fin": 30.96
+    },
+    {
+      "texto": "se",
+      "inicio": 31.04,
+      "fin": 31.2
+    },
+    {
+      "texto": "fabrican",
+      "inicio": 31.257,
+      "fin": 31.76
+    },
+    {
+      "texto": "las",
+      "inicio": 31.8,
+      "fin": 31.92
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 31.947,
+      "fin": 32.4
+    },
+    {
+      "texto": "equivalentes:",
+      "inicio": 32.458,
+      "fin": 33.84
+    },
+    {
+      "texto": "multiplicas",
+      "inicio": 33.897,
+      "fin": 34.64
+    },
+    {
+      "texto": "arriba",
+      "inicio": 34.747,
+      "fin": 35.12
+    },
+    {
+      "texto": "y",
+      "inicio": 35.2,
+      "fin": 35.28
+    },
+    {
+      "texto": "abajo",
+      "inicio": 35.333,
+      "fin": 35.84
+    },
+    {
+      "texto": "por",
+      "inicio": 35.92,
+      "fin": 36.16
+    },
+    {
+      "texto": "el",
+      "inicio": 36.187,
+      "fin": 36.24
+    },
+    {
+      "texto": "mismo",
+      "inicio": 36.307,
+      "fin": 36.64
+    },
+    {
+      "texto": "número.",
+      "inicio": 36.709,
+      "fin": 37.28
+    },
+    {
+      "texto": "Es",
+      "inicio": 37.547,
+      "fin": 38.08
+    },
+    {
+      "texto": "el",
+      "inicio": 38.133,
+      "fin": 38.24
+    },
+    {
+      "texto": "mismo",
+      "inicio": 38.293,
+      "fin": 38.56
+    },
+    {
+      "texto": "truco",
+      "inicio": 38.64,
+      "fin": 39.04
+    },
+    {
+      "texto": "que",
+      "inicio": 39.06,
+      "fin": 39.12
+    },
+    {
+      "texto": "usamos",
+      "inicio": 39.2,
+      "fin": 39.68
+    },
+    {
+      "texto": "para",
+      "inicio": 39.712,
+      "fin": 39.84
+    },
+    {
+      "texto": "sumar",
+      "inicio": 39.9,
+      "fin": 40.16
+    },
+    {
+      "texto": "fracciones",
+      "inicio": 40.213,
+      "fin": 40.8
+    },
+    {
+      "texto": "heterogéneas.",
+      "inicio": 40.84,
+      "fin": 42.0
+    }
+  ]
+}

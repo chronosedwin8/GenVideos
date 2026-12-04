@@ -1,0 +1,55 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Si estudias releyendo y subrayando, tengo una mala noticia.",
+  "texto_tts": "[curious] Si estudias releyendo y subrayando, tengo una mala noticia.",
+  "modelo": "eleven_v3",
+  "duracion": 5.36,
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0.142,
+      "fin": 0.16
+    },
+    {
+      "texto": "estudias",
+      "inicio": 0.213,
+      "fin": 0.64
+    },
+    {
+      "texto": "releyendo",
+      "inicio": 0.693,
+      "fin": 1.36
+    },
+    {
+      "texto": "y",
+      "inicio": 1.44,
+      "fin": 1.52
+    },
+    {
+      "texto": "subrayando,",
+      "inicio": 1.6,
+      "fin": 2.48
+    },
+    {
+      "texto": "tengo",
+      "inicio": 2.56,
+      "fin": 2.96
+    },
+    {
+      "texto": "una",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "mala",
+      "inicio": 3.16,
+      "fin": 3.36
+    },
+    {
+      "texto": "noticia.",
+      "inicio": 3.42,
+      "fin": 5.36
+    }
+  ]
+}

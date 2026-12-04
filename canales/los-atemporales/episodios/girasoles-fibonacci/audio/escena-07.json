@@ -1,0 +1,530 @@
+{
+  "num": "07",
+  "titulo": "El error de Mateo",
+  "texto": "Mateo se emocionó, y cometió dos errores. El primero: escribió uno, uno, dos, cuatro, seis. ¡Casi, Mateo! Ahí sumaste dos. La regla es sumar los dos números anteriores. Uno más dos da tres, no cuatro. El segundo error: dijo que todas las flores del mundo son Fibonacci. No es así. En un estudio, mucha gente contó las espirales de más de seiscientos girasoles. La mayoría cumplía, pero más o menos uno de cada cinco, no. En mis clases contamos espirales de piñas de pino. Si a alguien le sale doce, no lo borramos: contamos otra vez. Así trabajan los científicos: revisan y no inventan.",
+  "texto_tts": "Mateo se emocionó, y cometió dos errores. El primero: escribió uno, uno, dos, cuatro, seis. ¡Casi, Mateo! Ahí sumaste dos. La regla es sumar los dos números anteriores. Uno más dos da tres, no cuatro. El segundo error: dijo que todas las flores del mundo son Fibonacci. No es así. En un estudio, mucha gente contó las espirales de más de seiscientos girasoles. La mayoría cumplía, pero más o menos uno de cada cinco, no. En mis clases contamos espirales de piñas de pino. Si a alguien le sale doce, no lo borramos: contamos otra vez. Así trabajan los científicos: revisan y no inventan.",
+  "modelo": "eleven_v3",
+  "duracion": 66.72,
+  "palabras": [
+    {
+      "texto": "Mateo",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "se",
+      "inicio": 0.587,
+      "fin": 0.8
+    },
+    {
+      "texto": "emocionó,",
+      "inicio": 0.848,
+      "fin": 1.52
+    },
+    {
+      "texto": "y",
+      "inicio": 1.92,
+      "fin": 2.32
+    },
+    {
+      "texto": "cometió",
+      "inicio": 2.387,
+      "fin": 2.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.98,
+      "fin": 3.28
+    },
+    {
+      "texto": "errores.",
+      "inicio": 3.36,
+      "fin": 4.08
+    },
+    {
+      "texto": "El",
+      "inicio": 4.453,
+      "fin": 5.2
+    },
+    {
+      "texto": "primero:",
+      "inicio": 5.27,
+      "fin": 5.92
+    },
+    {
+      "texto": "escribió",
+      "inicio": 6.04,
+      "fin": 6.96
+    },
+    {
+      "texto": "uno,",
+      "inicio": 7.12,
+      "fin": 7.76
+    },
+    {
+      "texto": "uno,",
+      "inicio": 7.82,
+      "fin": 8.48
+    },
+    {
+      "texto": "dos,",
+      "inicio": 8.56,
+      "fin": 9.2
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 9.257,
+      "fin": 10.08
+    },
+    {
+      "texto": "seis.",
+      "inicio": 10.192,
+      "fin": 10.72
+    },
+    {
+      "texto": "¡Casi,",
+      "inicio": 11.24,
+      "fin": 12.16
+    },
+    {
+      "texto": "Mateo!",
+      "inicio": 12.24,
+      "fin": 12.8
+    },
+    {
+      "texto": "Ahí",
+      "inicio": 13.067,
+      "fin": 13.68
+    },
+    {
+      "texto": "sumaste",
+      "inicio": 13.74,
+      "fin": 14.24
+    },
+    {
+      "texto": "dos.",
+      "inicio": 14.34,
+      "fin": 14.8
+    },
+    {
+      "texto": "La",
+      "inicio": 15.093,
+      "fin": 15.68
+    },
+    {
+      "texto": "regla",
+      "inicio": 15.78,
+      "fin": 16.16
+    },
+    {
+      "texto": "es",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "sumar",
+      "inicio": 16.38,
+      "fin": 16.72
+    },
+    {
+      "texto": "los",
+      "inicio": 16.78,
+      "fin": 16.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.08,
+      "fin": 17.44
+    },
+    {
+      "texto": "números",
+      "inicio": 17.52,
+      "fin": 18.08
+    },
+    {
+      "texto": "anteriores.",
+      "inicio": 18.18,
+      "fin": 19.2
+    },
+    {
+      "texto": "Uno",
+      "inicio": 19.46,
+      "fin": 20.24
+    },
+    {
+      "texto": "más",
+      "inicio": 20.42,
+      "fin": 20.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 21.08,
+      "fin": 21.44
+    },
+    {
+      "texto": "da",
+      "inicio": 21.733,
+      "fin": 22.32
+    },
+    {
+      "texto": "tres,",
+      "inicio": 22.432,
+      "fin": 23.44
+    },
+    {
+      "texto": "no",
+      "inicio": 23.547,
+      "fin": 23.76
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 23.84,
+      "fin": 25.08
+    },
+    {
+      "texto": "El",
+      "inicio": 25.333,
+      "fin": 25.84
+    },
+    {
+      "texto": "segundo",
+      "inicio": 25.9,
+      "fin": 26.32
+    },
+    {
+      "texto": "error:",
+      "inicio": 26.387,
+      "fin": 26.88
+    },
+    {
+      "texto": "dijo",
+      "inicio": 27.12,
+      "fin": 28.08
+    },
+    {
+      "texto": "que",
+      "inicio": 28.12,
+      "fin": 28.24
+    },
+    {
+      "texto": "todas",
+      "inicio": 28.36,
+      "fin": 28.96
+    },
+    {
+      "texto": "las",
+      "inicio": 29.04,
+      "fin": 29.28
+    },
+    {
+      "texto": "flores",
+      "inicio": 29.36,
+      "fin": 29.76
+    },
+    {
+      "texto": "del",
+      "inicio": 29.82,
+      "fin": 30.0
+    },
+    {
+      "texto": "mundo",
+      "inicio": 30.107,
+      "fin": 30.64
+    },
+    {
+      "texto": "son",
+      "inicio": 30.8,
+      "fin": 31.28
+    },
+    {
+      "texto": "Fibonacci.",
+      "inicio": 31.368,
+      "fin": 32.32
+    },
+    {
+      "texto": "No",
+      "inicio": 32.667,
+      "fin": 33.36
+    },
+    {
+      "texto": "es",
+      "inicio": 33.44,
+      "fin": 33.6
+    },
+    {
+      "texto": "así.",
+      "inicio": 33.7,
+      "fin": 34.08
+    },
+    {
+      "texto": "En",
+      "inicio": 34.453,
+      "fin": 35.2
+    },
+    {
+      "texto": "un",
+      "inicio": 35.227,
+      "fin": 35.28
+    },
+    {
+      "texto": "estudio,",
+      "inicio": 35.36,
+      "fin": 36.64
+    },
+    {
+      "texto": "mucha",
+      "inicio": 36.704,
+      "fin": 37.04
+    },
+    {
+      "texto": "gente",
+      "inicio": 37.12,
+      "fin": 37.52
+    },
+    {
+      "texto": "contó",
+      "inicio": 37.6,
+      "fin": 38.04
+    },
+    {
+      "texto": "las",
+      "inicio": 38.07,
+      "fin": 38.16
+    },
+    {
+      "texto": "espirales",
+      "inicio": 38.213,
+      "fin": 38.88
+    },
+    {
+      "texto": "de",
+      "inicio": 38.96,
+      "fin": 39.12
+    },
+    {
+      "texto": "más",
+      "inicio": 39.2,
+      "fin": 39.44
+    },
+    {
+      "texto": "de",
+      "inicio": 39.573,
+      "fin": 39.84
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 39.973,
+      "fin": 41.04
+    },
+    {
+      "texto": "girasoles.",
+      "inicio": 41.1,
+      "fin": 42.0
+    },
+    {
+      "texto": "La",
+      "inicio": 42.373,
+      "fin": 43.12
+    },
+    {
+      "texto": "mayoría",
+      "inicio": 43.19,
+      "fin": 43.68
+    },
+    {
+      "texto": "cumplía,",
+      "inicio": 43.76,
+      "fin": 45.12
+    },
+    {
+      "texto": "pero",
+      "inicio": 45.168,
+      "fin": 45.36
+    },
+    {
+      "texto": "más",
+      "inicio": 45.42,
+      "fin": 45.6
+    },
+    {
+      "texto": "o",
+      "inicio": 45.64,
+      "fin": 45.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 45.773,
+      "fin": 46.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 46.38,
+      "fin": 46.8
+    },
+    {
+      "texto": "de",
+      "inicio": 46.853,
+      "fin": 46.96
+    },
+    {
+      "texto": "cada",
+      "inicio": 47.024,
+      "fin": 47.28
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 47.387,
+      "fin": 48.48
+    },
+    {
+      "texto": "no.",
+      "inicio": 48.613,
+      "fin": 48.96
+    },
+    {
+      "texto": "En",
+      "inicio": 49.493,
+      "fin": 50.56
+    },
+    {
+      "texto": "mis",
+      "inicio": 50.62,
+      "fin": 50.8
+    },
+    {
+      "texto": "clases",
+      "inicio": 50.857,
+      "fin": 51.2
+    },
+    {
+      "texto": "contamos",
+      "inicio": 51.264,
+      "fin": 51.76
+    },
+    {
+      "texto": "espirales",
+      "inicio": 51.813,
+      "fin": 52.32
+    },
+    {
+      "texto": "de",
+      "inicio": 52.373,
+      "fin": 52.48
+    },
+    {
+      "texto": "piñas",
+      "inicio": 52.56,
+      "fin": 52.88
+    },
+    {
+      "texto": "de",
+      "inicio": 52.933,
+      "fin": 53.04
+    },
+    {
+      "texto": "pino.",
+      "inicio": 53.12,
+      "fin": 53.52
+    },
+    {
+      "texto": "Si",
+      "inicio": 53.893,
+      "fin": 54.64
+    },
+    {
+      "texto": "a",
+      "inicio": 54.68,
+      "fin": 54.72
+    },
+    {
+      "texto": "alguien",
+      "inicio": 54.77,
+      "fin": 55.12
+    },
+    {
+      "texto": "le",
+      "inicio": 55.173,
+      "fin": 55.28
+    },
+    {
+      "texto": "sale",
+      "inicio": 55.36,
+      "fin": 55.68
+    },
+    {
+      "texto": "doce,",
+      "inicio": 55.787,
+      "fin": 56.8
+    },
+    {
+      "texto": "no",
+      "inicio": 56.907,
+      "fin": 57.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 57.173,
+      "fin": 57.28
+    },
+    {
+      "texto": "borramos:",
+      "inicio": 57.34,
+      "fin": 58.8
+    },
+    {
+      "texto": "contamos",
+      "inicio": 58.896,
+      "fin": 59.68
+    },
+    {
+      "texto": "otra",
+      "inicio": 59.76,
+      "fin": 60.08
+    },
+    {
+      "texto": "vez.",
+      "inicio": 60.18,
+      "fin": 60.64
+    },
+    {
+      "texto": "Así",
+      "inicio": 61.067,
+      "fin": 62.0
+    },
+    {
+      "texto": "trabajan",
+      "inicio": 62.057,
+      "fin": 62.56
+    },
+    {
+      "texto": "los",
+      "inicio": 62.58,
+      "fin": 62.64
+    },
+    {
+      "texto": "científicos:",
+      "inicio": 62.693,
+      "fin": 64.16
+    },
+    {
+      "texto": "revisan",
+      "inicio": 64.253,
+      "fin": 65.04
+    },
+    {
+      "texto": "y",
+      "inicio": 65.36,
+      "fin": 65.68
+    },
+    {
+      "texto": "no",
+      "inicio": 65.76,
+      "fin": 65.92
+    },
+    {
+      "texto": "inventan.",
+      "inicio": 65.989,
+      "fin": 66.72
+    }
+  ]
+}

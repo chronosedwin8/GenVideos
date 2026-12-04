@@ -1,0 +1,560 @@
+{
+  "num": "07",
+  "titulo": "El error típico: la calculadora en radianes",
+  "texto": "Ahora, el error que más veo. Cuando salgo con mis estudiantes a medir el árbol del colegio, siempre hay un grupo al que el árbol le da once metros, en lugar de quince. ¿Por qué? Porque su calculadora estaba en radianes, no en grados. Los radianes son otra forma de medir ángulos, y la calculadora interpreta el treinta y cinco como algo completamente distinto. Desde entonces, lo primero que revisamos es que en la pantalla aparezca la letra D, de grados en inglés. El segundo error típico es olvidar sumar la altura de los ojos. Parece poco, pero en un árbol pequeño, un metro y medio es un error enorme.",
+  "texto_tts": "Ahora, el error que más veo. Cuando salgo con mis estudiantes a medir el árbol del colegio, siempre hay un grupo al que el árbol le da once metros, en lugar de quince. ¿Por qué? Porque su calculadora estaba en radianes, no en grados. Los radianes son otra forma de medir ángulos, y la calculadora interpreta el treinta y cinco como algo completamente distinto. Desde entonces, lo primero que revisamos es que en la pantalla aparezca la letra D, de grados en inglés. El segundo error típico es olvidar sumar la altura de los ojos. Parece poco, pero en un árbol pequeño, un metro y medio es un error enorme.",
+  "modelo": "eleven_v3",
+  "duracion": 42.24,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "error",
+      "inicio": 0.6,
+      "fin": 0.8
+    },
+    {
+      "texto": "que",
+      "inicio": 0.84,
+      "fin": 0.96
+    },
+    {
+      "texto": "más",
+      "inicio": 1.02,
+      "fin": 1.2
+    },
+    {
+      "texto": "veo.",
+      "inicio": 1.28,
+      "fin": 1.6
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 1.691,
+      "fin": 2.24
+    },
+    {
+      "texto": "salgo",
+      "inicio": 2.3,
+      "fin": 2.64
+    },
+    {
+      "texto": "con",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "mis",
+      "inicio": 2.84,
+      "fin": 2.96
+    },
+    {
+      "texto": "estudiantes",
+      "inicio": 3.02,
+      "fin": 3.68
+    },
+    {
+      "texto": "a",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "texto": "medir",
+      "inicio": 3.88,
+      "fin": 4.24
+    },
+    {
+      "texto": "el",
+      "inicio": 4.293,
+      "fin": 4.4
+    },
+    {
+      "texto": "árbol",
+      "inicio": 4.48,
+      "fin": 4.8
+    },
+    {
+      "texto": "del",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "colegio,",
+      "inicio": 5.027,
+      "fin": 6.24
+    },
+    {
+      "texto": "siempre",
+      "inicio": 6.3,
+      "fin": 6.72
+    },
+    {
+      "texto": "hay",
+      "inicio": 6.74,
+      "fin": 6.8
+    },
+    {
+      "texto": "un",
+      "inicio": 6.853,
+      "fin": 6.96
+    },
+    {
+      "texto": "grupo",
+      "inicio": 7.013,
+      "fin": 7.28
+    },
+    {
+      "texto": "al",
+      "inicio": 7.307,
+      "fin": 7.36
+    },
+    {
+      "texto": "que",
+      "inicio": 7.4,
+      "fin": 7.52
+    },
+    {
+      "texto": "el",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "árbol",
+      "inicio": 7.64,
+      "fin": 7.84
+    },
+    {
+      "texto": "le",
+      "inicio": 7.893,
+      "fin": 8.0
+    },
+    {
+      "texto": "da",
+      "inicio": 8.08,
+      "fin": 8.24
+    },
+    {
+      "texto": "once",
+      "inicio": 8.352,
+      "fin": 8.8
+    },
+    {
+      "texto": "metros,",
+      "inicio": 8.869,
+      "fin": 9.36
+    },
+    {
+      "texto": "en",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "lugar",
+      "inicio": 9.88,
+      "fin": 10.08
+    },
+    {
+      "texto": "de",
+      "inicio": 10.133,
+      "fin": 10.24
+    },
+    {
+      "texto": "quince.",
+      "inicio": 10.293,
+      "fin": 10.8
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 11.08,
+      "fin": 11.44
+    },
+    {
+      "texto": "qué?",
+      "inicio": 11.5,
+      "fin": 11.92
+    },
+    {
+      "texto": "Porque",
+      "inicio": 11.96,
+      "fin": 12.16
+    },
+    {
+      "texto": "su",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "calculadora",
+      "inicio": 12.286,
+      "fin": 12.8
+    },
+    {
+      "texto": "estaba",
+      "inicio": 12.834,
+      "fin": 13.04
+    },
+    {
+      "texto": "en",
+      "inicio": 13.093,
+      "fin": 13.2
+    },
+    {
+      "texto": "radianes,",
+      "inicio": 13.24,
+      "fin": 14.0
+    },
+    {
+      "texto": "no",
+      "inicio": 14.053,
+      "fin": 14.16
+    },
+    {
+      "texto": "en",
+      "inicio": 14.187,
+      "fin": 14.24
+    },
+    {
+      "texto": "grados.",
+      "inicio": 14.293,
+      "fin": 14.88
+    },
+    {
+      "texto": "Los",
+      "inicio": 15.1,
+      "fin": 15.76
+    },
+    {
+      "texto": "radianes",
+      "inicio": 15.82,
+      "fin": 16.32
+    },
+    {
+      "texto": "son",
+      "inicio": 16.36,
+      "fin": 16.48
+    },
+    {
+      "texto": "otra",
+      "inicio": 16.576,
+      "fin": 16.96
+    },
+    {
+      "texto": "forma",
+      "inicio": 17.04,
+      "fin": 17.44
+    },
+    {
+      "texto": "de",
+      "inicio": 17.467,
+      "fin": 17.52
+    },
+    {
+      "texto": "medir",
+      "inicio": 17.58,
+      "fin": 17.92
+    },
+    {
+      "texto": "ángulos,",
+      "inicio": 18.04,
+      "fin": 19.36
+    },
+    {
+      "texto": "y",
+      "inicio": 19.4,
+      "fin": 19.44
+    },
+    {
+      "texto": "la",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "calculadora",
+      "inicio": 19.577,
+      "fin": 20.24
+    },
+    {
+      "texto": "interpreta",
+      "inicio": 20.293,
+      "fin": 20.8
+    },
+    {
+      "texto": "el",
+      "inicio": 20.827,
+      "fin": 20.88
+    },
+    {
+      "texto": "treinta",
+      "inicio": 20.94,
+      "fin": 21.36
+    },
+    {
+      "texto": "y",
+      "inicio": 21.44,
+      "fin": 21.52
+    },
+    {
+      "texto": "cinco",
+      "inicio": 21.573,
+      "fin": 21.84
+    },
+    {
+      "texto": "como",
+      "inicio": 21.936,
+      "fin": 22.32
+    },
+    {
+      "texto": "algo",
+      "inicio": 22.384,
+      "fin": 22.64
+    },
+    {
+      "texto": "completamente",
+      "inicio": 22.703,
+      "fin": 23.52
+    },
+    {
+      "texto": "distinto.",
+      "inicio": 23.568,
+      "fin": 24.24
+    },
+    {
+      "texto": "Desde",
+      "inicio": 24.427,
+      "fin": 25.36
+    },
+    {
+      "texto": "entonces,",
+      "inicio": 25.413,
+      "fin": 25.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 25.947,
+      "fin": 26.0
+    },
+    {
+      "texto": "primero",
+      "inicio": 26.04,
+      "fin": 26.32
+    },
+    {
+      "texto": "que",
+      "inicio": 26.36,
+      "fin": 26.48
+    },
+    {
+      "texto": "revisamos",
+      "inicio": 26.533,
+      "fin": 27.04
+    },
+    {
+      "texto": "es",
+      "inicio": 27.093,
+      "fin": 27.2
+    },
+    {
+      "texto": "que",
+      "inicio": 27.22,
+      "fin": 27.28
+    },
+    {
+      "texto": "en",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "la",
+      "inicio": 27.387,
+      "fin": 27.44
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 27.493,
+      "fin": 27.92
+    },
+    {
+      "texto": "aparezca",
+      "inicio": 27.973,
+      "fin": 28.4
+    },
+    {
+      "texto": "la",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "letra",
+      "inicio": 28.613,
+      "fin": 28.88
+    },
+    {
+      "texto": "D,",
+      "inicio": 29.16,
+      "fin": 29.52
+    },
+    {
+      "texto": "de",
+      "inicio": 29.68,
+      "fin": 30.0
+    },
+    {
+      "texto": "grados",
+      "inicio": 30.053,
+      "fin": 30.56
+    },
+    {
+      "texto": "en",
+      "inicio": 30.64,
+      "fin": 30.8
+    },
+    {
+      "texto": "inglés.",
+      "inicio": 30.864,
+      "fin": 31.92
+    },
+    {
+      "texto": "El",
+      "inicio": 32.107,
+      "fin": 32.48
+    },
+    {
+      "texto": "segundo",
+      "inicio": 32.54,
+      "fin": 32.96
+    },
+    {
+      "texto": "error",
+      "inicio": 33.0,
+      "fin": 33.2
+    },
+    {
+      "texto": "típico",
+      "inicio": 33.253,
+      "fin": 33.68
+    },
+    {
+      "texto": "es",
+      "inicio": 33.787,
+      "fin": 34.0
+    },
+    {
+      "texto": "olvidar",
+      "inicio": 34.053,
+      "fin": 34.48
+    },
+    {
+      "texto": "sumar",
+      "inicio": 34.56,
+      "fin": 34.96
+    },
+    {
+      "texto": "la",
+      "inicio": 34.987,
+      "fin": 35.04
+    },
+    {
+      "texto": "altura",
+      "inicio": 35.109,
+      "fin": 35.52
+    },
+    {
+      "texto": "de",
+      "inicio": 35.547,
+      "fin": 35.6
+    },
+    {
+      "texto": "los",
+      "inicio": 35.64,
+      "fin": 35.76
+    },
+    {
+      "texto": "ojos.",
+      "inicio": 35.84,
+      "fin": 36.4
+    },
+    {
+      "texto": "Parece",
+      "inicio": 36.576,
+      "fin": 37.36
+    },
+    {
+      "texto": "poco,",
+      "inicio": 37.44,
+      "fin": 38.08
+    },
+    {
+      "texto": "pero",
+      "inicio": 38.128,
+      "fin": 38.32
+    },
+    {
+      "texto": "en",
+      "inicio": 38.347,
+      "fin": 38.4
+    },
+    {
+      "texto": "un",
+      "inicio": 38.453,
+      "fin": 38.56
+    },
+    {
+      "texto": "árbol",
+      "inicio": 38.6,
+      "fin": 38.88
+    },
+    {
+      "texto": "pequeño,",
+      "inicio": 38.947,
+      "fin": 39.68
+    },
+    {
+      "texto": "un",
+      "inicio": 39.733,
+      "fin": 39.84
+    },
+    {
+      "texto": "metro",
+      "inicio": 39.893,
+      "fin": 40.16
+    },
+    {
+      "texto": "y",
+      "inicio": 40.2,
+      "fin": 40.24
+    },
+    {
+      "texto": "medio",
+      "inicio": 40.307,
+      "fin": 40.64
+    },
+    {
+      "texto": "es",
+      "inicio": 40.747,
+      "fin": 40.96
+    },
+    {
+      "texto": "un",
+      "inicio": 40.987,
+      "fin": 41.04
+    },
+    {
+      "texto": "error",
+      "inicio": 41.107,
+      "fin": 41.44
+    },
+    {
+      "texto": "enorme.",
+      "inicio": 41.543,
+      "fin": 42.24
+    }
+  ]
+}

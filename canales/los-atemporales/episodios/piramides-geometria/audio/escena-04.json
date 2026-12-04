@@ -1,0 +1,555 @@
+{
+  "num": "04",
+  "titulo": "Una base casi perfecta",
+  "texto": "Ahora mira la base desde arriba. Cada lado mide unos doscientos treinta metros, y los cuatro miden casi lo mismo. Además, los lados apuntan a los cuatro puntos cardinales, con un error de apenas una fracción de grado. ¿Cómo hicieron un cuadrado tan grande sin escuadras gigantes? Hay varias hipótesis. Se cree que usaban la observación del cielo para encontrar el norte. Y para trazar ángulos rectos, se suele explicar el método de la cuerda con nudos. Si haces un triángulo con lados de tres, cuatro y cinco unidades, el ángulo entre los lados de tres y cuatro es exactamente recto. Es el teorema de Pitágoras en una cuerda.",
+  "texto_tts": "Ahora mira la base desde arriba. Cada lado mide unos doscientos treinta metros, y los cuatro miden casi lo mismo. Además, los lados apuntan a los cuatro puntos cardinales, con un error de apenas una fracción de grado. ¿Cómo hicieron un cuadrado tan grande sin escuadras gigantes? Hay varias hipótesis. Se cree que usaban la observación del cielo para encontrar el norte. Y para trazar ángulos rectos, se suele explicar el método de la cuerda con nudos. Si haces un triángulo con lados de tres, cuatro y cinco unidades, el ángulo entre los lados de tres y cuatro es exactamente recto. Es el teorema de Pitágoras en una cuerda.",
+  "modelo": "eleven_v3",
+  "duracion": 46.32,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "mira",
+      "inicio": 0.28,
+      "fin": 0.48
+    },
+    {
+      "texto": "la",
+      "inicio": 0.533,
+      "fin": 0.64
+    },
+    {
+      "texto": "base",
+      "inicio": 0.72,
+      "fin": 1.04
+    },
+    {
+      "texto": "desde",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "arriba.",
+      "inicio": 1.413,
+      "fin": 1.92
+    },
+    {
+      "texto": "Cada",
+      "inicio": 2.32,
+      "fin": 2.88
+    },
+    {
+      "texto": "lado",
+      "inicio": 2.944,
+      "fin": 3.2
+    },
+    {
+      "texto": "mide",
+      "inicio": 3.24,
+      "fin": 3.44
+    },
+    {
+      "texto": "unos",
+      "inicio": 3.488,
+      "fin": 3.68
+    },
+    {
+      "texto": "doscientos",
+      "inicio": 3.74,
+      "fin": 4.32
+    },
+    {
+      "texto": "treinta",
+      "inicio": 4.34,
+      "fin": 4.64
+    },
+    {
+      "texto": "metros,",
+      "inicio": 4.72,
+      "fin": 6.0
+    },
+    {
+      "texto": "y",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "los",
+      "inicio": 6.12,
+      "fin": 6.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 6.297,
+      "fin": 6.64
+    },
+    {
+      "texto": "miden",
+      "inicio": 6.7,
+      "fin": 7.04
+    },
+    {
+      "texto": "casi",
+      "inicio": 7.104,
+      "fin": 7.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 7.387,
+      "fin": 7.44
+    },
+    {
+      "texto": "mismo.",
+      "inicio": 7.507,
+      "fin": 7.92
+    },
+    {
+      "texto": "Además,",
+      "inicio": 8.126,
+      "fin": 9.68
+    },
+    {
+      "texto": "los",
+      "inicio": 9.72,
+      "fin": 9.84
+    },
+    {
+      "texto": "lados",
+      "inicio": 9.88,
+      "fin": 10.16
+    },
+    {
+      "texto": "apuntan",
+      "inicio": 10.24,
+      "fin": 10.72
+    },
+    {
+      "texto": "a",
+      "inicio": 10.76,
+      "fin": 10.8
+    },
+    {
+      "texto": "los",
+      "inicio": 10.84,
+      "fin": 10.96
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 11.006,
+      "fin": 11.28
+    },
+    {
+      "texto": "puntos",
+      "inicio": 11.337,
+      "fin": 11.68
+    },
+    {
+      "texto": "cardinales,",
+      "inicio": 11.728,
+      "fin": 13.12
+    },
+    {
+      "texto": "con",
+      "inicio": 13.16,
+      "fin": 13.28
+    },
+    {
+      "texto": "un",
+      "inicio": 13.333,
+      "fin": 13.44
+    },
+    {
+      "texto": "error",
+      "inicio": 13.493,
+      "fin": 13.76
+    },
+    {
+      "texto": "de",
+      "inicio": 13.787,
+      "fin": 13.84
+    },
+    {
+      "texto": "apenas",
+      "inicio": 13.897,
+      "fin": 14.24
+    },
+    {
+      "texto": "una",
+      "inicio": 14.3,
+      "fin": 14.48
+    },
+    {
+      "texto": "fracción",
+      "inicio": 14.533,
+      "fin": 15.04
+    },
+    {
+      "texto": "de",
+      "inicio": 15.067,
+      "fin": 15.12
+    },
+    {
+      "texto": "grado.",
+      "inicio": 15.187,
+      "fin": 15.68
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 16.28,
+      "fin": 17.04
+    },
+    {
+      "texto": "hicieron",
+      "inicio": 17.08,
+      "fin": 17.44
+    },
+    {
+      "texto": "un",
+      "inicio": 17.493,
+      "fin": 17.6
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 17.627,
+      "fin": 18.08
+    },
+    {
+      "texto": "tan",
+      "inicio": 18.14,
+      "fin": 18.32
+    },
+    {
+      "texto": "grande",
+      "inicio": 18.389,
+      "fin": 18.8
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.92,
+      "fin": 19.28
+    },
+    {
+      "texto": "escuadras",
+      "inicio": 19.34,
+      "fin": 19.76
+    },
+    {
+      "texto": "gigantes?",
+      "inicio": 19.84,
+      "fin": 20.72
+    },
+    {
+      "texto": "Hay",
+      "inicio": 21.04,
+      "fin": 22.0
+    },
+    {
+      "texto": "varias",
+      "inicio": 22.034,
+      "fin": 22.24
+    },
+    {
+      "texto": "hipótesis.",
+      "inicio": 22.3,
+      "fin": 23.48
+    },
+    {
+      "texto": "Se",
+      "inicio": 23.627,
+      "fin": 23.92
+    },
+    {
+      "texto": "cree",
+      "inicio": 23.968,
+      "fin": 24.16
+    },
+    {
+      "texto": "que",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "usaban",
+      "inicio": 24.373,
+      "fin": 24.72
+    },
+    {
+      "texto": "la",
+      "inicio": 24.747,
+      "fin": 24.8
+    },
+    {
+      "texto": "observación",
+      "inicio": 24.846,
+      "fin": 25.36
+    },
+    {
+      "texto": "del",
+      "inicio": 25.4,
+      "fin": 25.52
+    },
+    {
+      "texto": "cielo",
+      "inicio": 25.6,
+      "fin": 25.92
+    },
+    {
+      "texto": "para",
+      "inicio": 25.952,
+      "fin": 26.08
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 26.136,
+      "fin": 26.64
+    },
+    {
+      "texto": "el",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "norte.",
+      "inicio": 26.76,
+      "fin": 27.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.72,
+      "fin": 28.16
+    },
+    {
+      "texto": "para",
+      "inicio": 28.192,
+      "fin": 28.32
+    },
+    {
+      "texto": "trazar",
+      "inicio": 28.373,
+      "fin": 28.72
+    },
+    {
+      "texto": "ángulos",
+      "inicio": 28.76,
+      "fin": 29.04
+    },
+    {
+      "texto": "rectos,",
+      "inicio": 29.104,
+      "fin": 30.08
+    },
+    {
+      "texto": "se",
+      "inicio": 30.133,
+      "fin": 30.24
+    },
+    {
+      "texto": "suele",
+      "inicio": 30.28,
+      "fin": 30.48
+    },
+    {
+      "texto": "explicar",
+      "inicio": 30.526,
+      "fin": 30.96
+    },
+    {
+      "texto": "el",
+      "inicio": 31.04,
+      "fin": 31.2
+    },
+    {
+      "texto": "método",
+      "inicio": 31.269,
+      "fin": 31.68
+    },
+    {
+      "texto": "de",
+      "inicio": 31.707,
+      "fin": 31.76
+    },
+    {
+      "texto": "la",
+      "inicio": 31.787,
+      "fin": 31.84
+    },
+    {
+      "texto": "cuerda",
+      "inicio": 31.904,
+      "fin": 32.24
+    },
+    {
+      "texto": "con",
+      "inicio": 32.28,
+      "fin": 32.4
+    },
+    {
+      "texto": "nudos.",
+      "inicio": 32.48,
+      "fin": 33.04
+    },
+    {
+      "texto": "Si",
+      "inicio": 33.387,
+      "fin": 34.08
+    },
+    {
+      "texto": "haces",
+      "inicio": 34.12,
+      "fin": 34.4
+    },
+    {
+      "texto": "un",
+      "inicio": 34.427,
+      "fin": 34.48
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 34.54,
+      "fin": 35.04
+    },
+    {
+      "texto": "con",
+      "inicio": 35.08,
+      "fin": 35.2
+    },
+    {
+      "texto": "lados",
+      "inicio": 35.24,
+      "fin": 35.52
+    },
+    {
+      "texto": "de",
+      "inicio": 35.573,
+      "fin": 35.68
+    },
+    {
+      "texto": "tres,",
+      "inicio": 35.744,
+      "fin": 36.32
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 36.366,
+      "fin": 36.64
+    },
+    {
+      "texto": "y",
+      "inicio": 36.72,
+      "fin": 36.8
+    },
+    {
+      "texto": "cinco",
+      "inicio": 36.853,
+      "fin": 37.12
+    },
+    {
+      "texto": "unidades,",
+      "inicio": 37.191,
+      "fin": 38.48
+    },
+    {
+      "texto": "el",
+      "inicio": 38.507,
+      "fin": 38.56
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 38.64,
+      "fin": 38.96
+    },
+    {
+      "texto": "entre",
+      "inicio": 39.0,
+      "fin": 39.2
+    },
+    {
+      "texto": "los",
+      "inicio": 39.22,
+      "fin": 39.28
+    },
+    {
+      "texto": "lados",
+      "inicio": 39.36,
+      "fin": 39.6
+    },
+    {
+      "texto": "de",
+      "inicio": 39.653,
+      "fin": 39.76
+    },
+    {
+      "texto": "tres",
+      "inicio": 39.84,
+      "fin": 40.16
+    },
+    {
+      "texto": "y",
+      "inicio": 40.24,
+      "fin": 40.32
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 40.411,
+      "fin": 40.96
+    },
+    {
+      "texto": "es",
+      "inicio": 41.12,
+      "fin": 41.44
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 41.52,
+      "fin": 42.32
+    },
+    {
+      "texto": "recto.",
+      "inicio": 42.4,
+      "fin": 42.88
+    },
+    {
+      "texto": "Es",
+      "inicio": 43.2,
+      "fin": 43.84
+    },
+    {
+      "texto": "el",
+      "inicio": 43.893,
+      "fin": 44.0
+    },
+    {
+      "texto": "teorema",
+      "inicio": 44.053,
+      "fin": 44.48
+    },
+    {
+      "texto": "de",
+      "inicio": 44.507,
+      "fin": 44.56
+    },
+    {
+      "texto": "Pitágoras",
+      "inicio": 44.62,
+      "fin": 45.28
+    },
+    {
+      "texto": "en",
+      "inicio": 45.387,
+      "fin": 45.6
+    },
+    {
+      "texto": "una",
+      "inicio": 45.64,
+      "fin": 45.76
+    },
+    {
+      "texto": "cuerda.",
+      "inicio": 45.824,
+      "fin": 46.32
+    }
+  ]
+}

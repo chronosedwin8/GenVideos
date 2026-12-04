@@ -1,0 +1,415 @@
+{
+  "num": "03",
+  "titulo": "Repaso rápido",
+  "texto": "Primero, un repaso rapidito. Un algoritmo es una lista de pasos en orden. Cuando los pasos van uno detrás del otro, como en una fila, eso se llama secuencia. El computador lee el primero, después el segundo, después el tercero, y así hasta el final. Pero con solo secuencias, los programas serían larguísimos y aburridos. Y siempre harían lo mismo, pase lo que pase. Como un robot que camina hacia adelante aunque tenga una pared enfrente. Para eso existen los bucles.",
+  "texto_tts": "Primero, un repaso rapidito. Un algoritmo es una lista de pasos en orden. Cuando los pasos van uno detrás del otro, como en una fila, eso se llama secuencia. El computador lee el primero, después el segundo, después el tercero, y así hasta el final. Pero con solo secuencias, los programas serían larguísimos y aburridos. Y siempre harían lo mismo, pase lo que pase. Como un robot que camina hacia adelante aunque tenga una pared enfrente. Para eso existen los bucles.",
+  "modelo": "eleven_v3",
+  "duracion": 31.36,
+  "palabras": [
+    {
+      "texto": "Primero,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "un",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "repaso",
+      "inicio": 0.64,
+      "fin": 1.12
+    },
+    {
+      "texto": "rapidito.",
+      "inicio": 1.187,
+      "fin": 1.84
+    },
+    {
+      "texto": "Un",
+      "inicio": 2.107,
+      "fin": 2.64
+    },
+    {
+      "texto": "algoritmo",
+      "inicio": 2.693,
+      "fin": 3.2
+    },
+    {
+      "texto": "es",
+      "inicio": 3.28,
+      "fin": 3.44
+    },
+    {
+      "texto": "una",
+      "inicio": 3.52,
+      "fin": 3.76
+    },
+    {
+      "texto": "lista",
+      "inicio": 3.813,
+      "fin": 4.08
+    },
+    {
+      "texto": "de",
+      "inicio": 4.133,
+      "fin": 4.24
+    },
+    {
+      "texto": "pasos",
+      "inicio": 4.3,
+      "fin": 4.64
+    },
+    {
+      "texto": "en",
+      "inicio": 4.693,
+      "fin": 4.8
+    },
+    {
+      "texto": "orden.",
+      "inicio": 4.867,
+      "fin": 5.28
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 5.337,
+      "fin": 5.68
+    },
+    {
+      "texto": "los",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "pasos",
+      "inicio": 5.92,
+      "fin": 6.32
+    },
+    {
+      "texto": "van",
+      "inicio": 6.38,
+      "fin": 6.56
+    },
+    {
+      "texto": "uno",
+      "inicio": 6.66,
+      "fin": 6.96
+    },
+    {
+      "texto": "detrás",
+      "inicio": 7.008,
+      "fin": 7.28
+    },
+    {
+      "texto": "del",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "otro,",
+      "inicio": 7.52,
+      "fin": 8.0
+    },
+    {
+      "texto": "como",
+      "inicio": 8.032,
+      "fin": 8.16
+    },
+    {
+      "texto": "en",
+      "inicio": 8.187,
+      "fin": 8.24
+    },
+    {
+      "texto": "una",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "fila,",
+      "inicio": 8.48,
+      "fin": 9.28
+    },
+    {
+      "texto": "eso",
+      "inicio": 9.34,
+      "fin": 9.52
+    },
+    {
+      "texto": "se",
+      "inicio": 9.573,
+      "fin": 9.68
+    },
+    {
+      "texto": "llama",
+      "inicio": 9.72,
+      "fin": 9.92
+    },
+    {
+      "texto": "secuencia.",
+      "inicio": 10.02,
+      "fin": 11.2
+    },
+    {
+      "texto": "El",
+      "inicio": 11.333,
+      "fin": 11.6
+    },
+    {
+      "texto": "computador",
+      "inicio": 11.657,
+      "fin": 12.24
+    },
+    {
+      "texto": "lee",
+      "inicio": 12.32,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "primero,",
+      "inicio": 12.71,
+      "fin": 13.36
+    },
+    {
+      "texto": "después",
+      "inicio": 13.4,
+      "fin": 13.68
+    },
+    {
+      "texto": "el",
+      "inicio": 13.707,
+      "fin": 13.76
+    },
+    {
+      "texto": "segundo,",
+      "inicio": 13.84,
+      "fin": 14.48
+    },
+    {
+      "texto": "después",
+      "inicio": 14.52,
+      "fin": 14.8
+    },
+    {
+      "texto": "el",
+      "inicio": 14.827,
+      "fin": 14.88
+    },
+    {
+      "texto": "tercero,",
+      "inicio": 14.96,
+      "fin": 15.6
+    },
+    {
+      "texto": "y",
+      "inicio": 15.68,
+      "fin": 15.76
+    },
+    {
+      "texto": "así",
+      "inicio": 15.82,
+      "fin": 16.0
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.027,
+      "fin": 16.16
+    },
+    {
+      "texto": "el",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "final.",
+      "inicio": 16.293,
+      "fin": 16.72
+    },
+    {
+      "texto": "Pero",
+      "inicio": 16.944,
+      "fin": 17.84
+    },
+    {
+      "texto": "con",
+      "inicio": 17.88,
+      "fin": 18.0
+    },
+    {
+      "texto": "solo",
+      "inicio": 18.048,
+      "fin": 18.24
+    },
+    {
+      "texto": "secuencias,",
+      "inicio": 18.3,
+      "fin": 19.04
+    },
+    {
+      "texto": "los",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "programas",
+      "inicio": 19.248,
+      "fin": 19.68
+    },
+    {
+      "texto": "serían",
+      "inicio": 19.72,
+      "fin": 20.0
+    },
+    {
+      "texto": "larguísimos",
+      "inicio": 20.048,
+      "fin": 20.88
+    },
+    {
+      "texto": "y",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "texto": "aburridos.",
+      "inicio": 21.093,
+      "fin": 21.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 22.2,
+      "fin": 22.56
+    },
+    {
+      "texto": "siempre",
+      "inicio": 22.6,
+      "fin": 22.88
+    },
+    {
+      "texto": "harían",
+      "inicio": 22.9,
+      "fin": 23.12
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.147,
+      "fin": 23.2
+    },
+    {
+      "texto": "mismo,",
+      "inicio": 23.253,
+      "fin": 23.68
+    },
+    {
+      "texto": "pase",
+      "inicio": 23.72,
+      "fin": 23.92
+    },
+    {
+      "texto": "lo",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "que",
+      "inicio": 24.1,
+      "fin": 24.16
+    },
+    {
+      "texto": "pase.",
+      "inicio": 24.2,
+      "fin": 24.64
+    },
+    {
+      "texto": "Como",
+      "inicio": 24.752,
+      "fin": 25.2
+    },
+    {
+      "texto": "un",
+      "inicio": 25.253,
+      "fin": 25.36
+    },
+    {
+      "texto": "robot",
+      "inicio": 25.427,
+      "fin": 25.76
+    },
+    {
+      "texto": "que",
+      "inicio": 25.8,
+      "fin": 25.92
+    },
+    {
+      "texto": "camina",
+      "inicio": 25.96,
+      "fin": 26.24
+    },
+    {
+      "texto": "hacia",
+      "inicio": 26.267,
+      "fin": 26.4
+    },
+    {
+      "texto": "adelante",
+      "inicio": 26.464,
+      "fin": 27.04
+    },
+    {
+      "texto": "aunque",
+      "inicio": 27.097,
+      "fin": 27.44
+    },
+    {
+      "texto": "tenga",
+      "inicio": 27.48,
+      "fin": 27.68
+    },
+    {
+      "texto": "una",
+      "inicio": 27.72,
+      "fin": 27.84
+    },
+    {
+      "texto": "pared",
+      "inicio": 27.88,
+      "fin": 28.08
+    },
+    {
+      "texto": "enfrente.",
+      "inicio": 28.14,
+      "fin": 28.72
+    },
+    {
+      "texto": "Para",
+      "inicio": 28.976,
+      "fin": 30.0
+    },
+    {
+      "texto": "eso",
+      "inicio": 30.04,
+      "fin": 30.16
+    },
+    {
+      "texto": "existen",
+      "inicio": 30.213,
+      "fin": 30.56
+    },
+    {
+      "texto": "los",
+      "inicio": 30.6,
+      "fin": 30.72
+    },
+    {
+      "texto": "bucles.",
+      "inicio": 30.773,
+      "fin": 31.36
+    }
+  ]
+}

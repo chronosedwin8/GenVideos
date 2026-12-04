@@ -1,0 +1,495 @@
+{
+  "num": "12",
+  "titulo": "Reto final: la bicicleta",
+  "texto": "Tu reto. La rueda de una bicicleta mide setenta centímetros de diámetro. ¿Cuánto avanza la bicicleta en una vuelta completa de la rueda? A: dos coma dos metros. B: uno coma cuatro metros. C: tres coma ocho metros. Cinco segundos. ¡La respuesta es la A! La rueda avanza lo que mide su circunferencia: cero coma siete por pi, más o menos dos coma dos metros. Quien eligió la B multiplicó por dos, no por pi. Pregunta extra: ¿cuántas vueltas da la rueda en un kilómetro? Escríbelo en los comentarios con tu procedimiento. Pista: son más de cuatrocientas.",
+  "texto_tts": "Tu reto. La rueda de una bicicleta mide setenta centímetros de diámetro. ¿Cuánto avanza la bicicleta en una vuelta completa de la rueda? A: dos coma dos metros. B: uno coma cuatro metros. C: tres coma ocho metros. Cinco segundos. ¡La respuesta es la A! La rueda avanza lo que mide su circunferencia: cero coma siete por pi, más o menos dos coma dos metros. Quien eligió la B multiplicó por dos, no por pi. Pregunta extra: ¿cuántas vueltas da la rueda en un kilómetro? Escríbelo en los comentarios con tu procedimiento. Pista: son más de cuatrocientas.",
+  "modelo": "eleven_v3",
+  "duracion": 52.72,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.24,
+      "fin": 0.8
+    },
+    {
+      "texto": "La",
+      "inicio": 1.173,
+      "fin": 1.92
+    },
+    {
+      "texto": "rueda",
+      "inicio": 2.0,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "una",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "bicicleta",
+      "inicio": 2.62,
+      "fin": 3.28
+    },
+    {
+      "texto": "mide",
+      "inicio": 3.44,
+      "fin": 3.76
+    },
+    {
+      "texto": "setenta",
+      "inicio": 3.84,
+      "fin": 4.32
+    },
+    {
+      "texto": "centímetros",
+      "inicio": 4.4,
+      "fin": 5.12
+    },
+    {
+      "texto": "de",
+      "inicio": 5.173,
+      "fin": 5.28
+    },
+    {
+      "texto": "diámetro.",
+      "inicio": 5.333,
+      "fin": 5.92
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 6.36,
+      "fin": 7.12
+    },
+    {
+      "texto": "avanza",
+      "inicio": 7.173,
+      "fin": 7.52
+    },
+    {
+      "texto": "la",
+      "inicio": 7.547,
+      "fin": 7.6
+    },
+    {
+      "texto": "bicicleta",
+      "inicio": 7.66,
+      "fin": 8.24
+    },
+    {
+      "texto": "en",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "una",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "vuelta",
+      "inicio": 8.528,
+      "fin": 8.88
+    },
+    {
+      "texto": "completa",
+      "inicio": 8.96,
+      "fin": 9.6
+    },
+    {
+      "texto": "de",
+      "inicio": 9.627,
+      "fin": 9.68
+    },
+    {
+      "texto": "la",
+      "inicio": 9.733,
+      "fin": 9.84
+    },
+    {
+      "texto": "rueda?",
+      "inicio": 9.88,
+      "fin": 10.4
+    },
+    {
+      "texto": "A:",
+      "inicio": 11.0,
+      "fin": 11.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.84,
+      "fin": 12.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.384,
+      "fin": 12.64
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.7,
+      "fin": 12.88
+    },
+    {
+      "texto": "metros.",
+      "inicio": 12.96,
+      "fin": 13.52
+    },
+    {
+      "texto": "B:",
+      "inicio": 14.08,
+      "fin": 14.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 15.04,
+      "fin": 15.28
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.344,
+      "fin": 15.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 15.657,
+      "fin": 16.0
+    },
+    {
+      "texto": "metros.",
+      "inicio": 16.091,
+      "fin": 16.8
+    },
+    {
+      "texto": "C:",
+      "inicio": 17.28,
+      "fin": 17.84
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.968,
+      "fin": 18.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 18.56,
+      "fin": 18.88
+    },
+    {
+      "texto": "ocho",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "metros.",
+      "inicio": 19.291,
+      "fin": 20.4
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 20.54,
+      "fin": 21.12
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 21.218,
+      "fin": 22.001
+    },
+    {
+      "texto": "¡La",
+      "inicio": 22.76,
+      "fin": 23.84
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 23.872,
+      "fin": 24.16
+    },
+    {
+      "texto": "es",
+      "inicio": 24.24,
+      "fin": 24.4
+    },
+    {
+      "texto": "la",
+      "inicio": 24.56,
+      "fin": 24.88
+    },
+    {
+      "texto": "A!",
+      "inicio": 25.16,
+      "fin": 25.52
+    },
+    {
+      "texto": "La",
+      "inicio": 25.813,
+      "fin": 26.4
+    },
+    {
+      "texto": "rueda",
+      "inicio": 26.48,
+      "fin": 26.88
+    },
+    {
+      "texto": "avanza",
+      "inicio": 27.013,
+      "fin": 27.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "que",
+      "inicio": 27.72,
+      "fin": 27.84
+    },
+    {
+      "texto": "mide",
+      "inicio": 27.92,
+      "fin": 28.16
+    },
+    {
+      "texto": "su",
+      "inicio": 28.213,
+      "fin": 28.32
+    },
+    {
+      "texto": "circunferencia:",
+      "inicio": 28.384,
+      "fin": 30.16
+    },
+    {
+      "texto": "cero",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "coma",
+      "inicio": 30.464,
+      "fin": 30.72
+    },
+    {
+      "texto": "siete",
+      "inicio": 30.8,
+      "fin": 31.12
+    },
+    {
+      "texto": "por",
+      "inicio": 31.2,
+      "fin": 31.44
+    },
+    {
+      "texto": "pi,",
+      "inicio": 31.573,
+      "fin": 32.0
+    },
+    {
+      "texto": "más",
+      "inicio": 32.18,
+      "fin": 32.72
+    },
+    {
+      "texto": "o",
+      "inicio": 32.76,
+      "fin": 32.8
+    },
+    {
+      "texto": "menos",
+      "inicio": 32.853,
+      "fin": 33.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.22,
+      "fin": 33.52
+    },
+    {
+      "texto": "coma",
+      "inicio": 33.584,
+      "fin": 33.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.88,
+      "fin": 34.0
+    },
+    {
+      "texto": "metros.",
+      "inicio": 34.091,
+      "fin": 34.72
+    },
+    {
+      "texto": "Quien",
+      "inicio": 34.98,
+      "fin": 35.84
+    },
+    {
+      "texto": "eligió",
+      "inicio": 35.888,
+      "fin": 36.16
+    },
+    {
+      "texto": "la",
+      "inicio": 36.213,
+      "fin": 36.32
+    },
+    {
+      "texto": "B",
+      "inicio": 36.48,
+      "fin": 36.64
+    },
+    {
+      "texto": "multiplicó",
+      "inicio": 36.712,
+      "fin": 37.44
+    },
+    {
+      "texto": "por",
+      "inicio": 37.5,
+      "fin": 37.68
+    },
+    {
+      "texto": "dos,",
+      "inicio": 37.78,
+      "fin": 38.56
+    },
+    {
+      "texto": "no",
+      "inicio": 38.64,
+      "fin": 38.8
+    },
+    {
+      "texto": "por",
+      "inicio": 38.84,
+      "fin": 38.96
+    },
+    {
+      "texto": "pi.",
+      "inicio": 39.093,
+      "fin": 39.44
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 40.04,
+      "fin": 41.04
+    },
+    {
+      "texto": "extra:",
+      "inicio": 41.133,
+      "fin": 41.68
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 42.16,
+      "fin": 42.96
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 43.013,
+      "fin": 43.44
+    },
+    {
+      "texto": "da",
+      "inicio": 43.467,
+      "fin": 43.52
+    },
+    {
+      "texto": "la",
+      "inicio": 43.573,
+      "fin": 43.68
+    },
+    {
+      "texto": "rueda",
+      "inicio": 43.76,
+      "fin": 44.08
+    },
+    {
+      "texto": "en",
+      "inicio": 44.16,
+      "fin": 44.32
+    },
+    {
+      "texto": "un",
+      "inicio": 44.373,
+      "fin": 44.48
+    },
+    {
+      "texto": "kilómetro?",
+      "inicio": 44.54,
+      "fin": 45.28
+    },
+    {
+      "texto": "Escríbelo",
+      "inicio": 45.56,
+      "fin": 46.68
+    },
+    {
+      "texto": "en",
+      "inicio": 46.693,
+      "fin": 46.72
+    },
+    {
+      "texto": "los",
+      "inicio": 46.76,
+      "fin": 46.88
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 46.933,
+      "fin": 47.52
+    },
+    {
+      "texto": "con",
+      "inicio": 47.56,
+      "fin": 47.68
+    },
+    {
+      "texto": "tu",
+      "inicio": 47.76,
+      "fin": 47.92
+    },
+    {
+      "texto": "procedimiento.",
+      "inicio": 47.966,
+      "fin": 48.88
+    },
+    {
+      "texto": "Pista:",
+      "inicio": 49.44,
+      "fin": 50.48
+    },
+    {
+      "texto": "son",
+      "inicio": 50.64,
+      "fin": 51.12
+    },
+    {
+      "texto": "más",
+      "inicio": 51.2,
+      "fin": 51.44
+    },
+    {
+      "texto": "de",
+      "inicio": 51.493,
+      "fin": 51.6
+    },
+    {
+      "texto": "cuatrocientas.",
+      "inicio": 51.657,
+      "fin": 52.72
+    }
+  ]
+}

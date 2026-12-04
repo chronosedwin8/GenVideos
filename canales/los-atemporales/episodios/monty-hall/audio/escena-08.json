@@ -1,0 +1,565 @@
+{
+  "num": "08",
+  "titulo": "Cuando el presentador no sabe",
+  "texto": "Ahora la parte que casi nadie explica. ¿Qué pasa si el presentador no sabe dónde está el carro, y abre una puerta al azar? A veces abriría la del carro, y el juego se arruinaría. Pero supongamos que abre una al azar y, por suerte, sale una cabra. En ese caso, cambiar o quedarse da lo mismo: cincuenta y cincuenta. ¿Por qué? Porque el presentador ya no te está dando información. Lo comprobé con una simulación en computador de cien mil juegos. Con el presentador que sabe, cambiar gana el sesenta y siete por ciento de las veces. Con el presentador al azar, gana la mitad. Las reglas lo cambian todo.",
+  "texto_tts": "Ahora la parte que casi nadie explica. ¿Qué pasa si el presentador no sabe dónde está el carro, y abre una puerta al azar? A veces abriría la del carro, y el juego se arruinaría. Pero supongamos que abre una al azar y, por suerte, sale una cabra. En ese caso, cambiar o quedarse da lo mismo: cincuenta y cincuenta. ¿Por qué? Porque el presentador ya no te está dando información. Lo comprobé con una simulación en computador de cien mil juegos. Con el presentador que sabe, cambiar gana el sesenta y siete por ciento de las veces. Con el presentador al azar, gana la mitad. Las reglas lo cambian todo.",
+  "modelo": "eleven_v3",
+  "duracion": 46.4,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "la",
+      "inicio": 0.293,
+      "fin": 0.4
+    },
+    {
+      "texto": "parte",
+      "inicio": 0.453,
+      "fin": 0.72
+    },
+    {
+      "texto": "que",
+      "inicio": 0.78,
+      "fin": 0.96
+    },
+    {
+      "texto": "casi",
+      "inicio": 1.056,
+      "fin": 1.44
+    },
+    {
+      "texto": "nadie",
+      "inicio": 1.5,
+      "fin": 1.76
+    },
+    {
+      "texto": "explica.",
+      "inicio": 1.84,
+      "fin": 2.64
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 3.2,
+      "fin": 3.84
+    },
+    {
+      "texto": "pasa",
+      "inicio": 3.904,
+      "fin": 4.16
+    },
+    {
+      "texto": "si",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "el",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "presentador",
+      "inicio": 4.45,
+      "fin": 5.12
+    },
+    {
+      "texto": "no",
+      "inicio": 5.227,
+      "fin": 5.44
+    },
+    {
+      "texto": "sabe",
+      "inicio": 5.504,
+      "fin": 5.76
+    },
+    {
+      "texto": "dónde",
+      "inicio": 5.813,
+      "fin": 6.0
+    },
+    {
+      "texto": "está",
+      "inicio": 6.032,
+      "fin": 6.16
+    },
+    {
+      "texto": "el",
+      "inicio": 6.187,
+      "fin": 6.24
+    },
+    {
+      "texto": "carro,",
+      "inicio": 6.293,
+      "fin": 6.64
+    },
+    {
+      "texto": "y",
+      "inicio": 7.4,
+      "fin": 8.16
+    },
+    {
+      "texto": "abre",
+      "inicio": 8.192,
+      "fin": 8.32
+    },
+    {
+      "texto": "una",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "puerta",
+      "inicio": 8.533,
+      "fin": 8.88
+    },
+    {
+      "texto": "al",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "azar?",
+      "inicio": 9.013,
+      "fin": 9.44
+    },
+    {
+      "texto": "A",
+      "inicio": 10.0,
+      "fin": 10.56
+    },
+    {
+      "texto": "veces",
+      "inicio": 10.627,
+      "fin": 10.96
+    },
+    {
+      "texto": "abriría",
+      "inicio": 11.013,
+      "fin": 11.36
+    },
+    {
+      "texto": "la",
+      "inicio": 11.413,
+      "fin": 11.52
+    },
+    {
+      "texto": "del",
+      "inicio": 11.56,
+      "fin": 11.68
+    },
+    {
+      "texto": "carro,",
+      "inicio": 11.733,
+      "fin": 12.08
+    },
+    {
+      "texto": "y",
+      "inicio": 12.32,
+      "fin": 12.56
+    },
+    {
+      "texto": "el",
+      "inicio": 12.587,
+      "fin": 12.64
+    },
+    {
+      "texto": "juego",
+      "inicio": 12.68,
+      "fin": 12.88
+    },
+    {
+      "texto": "se",
+      "inicio": 12.907,
+      "fin": 12.96
+    },
+    {
+      "texto": "arruinaría.",
+      "inicio": 13.0,
+      "fin": 14.04
+    },
+    {
+      "texto": "Pero",
+      "inicio": 14.128,
+      "fin": 14.48
+    },
+    {
+      "texto": "supongamos",
+      "inicio": 14.52,
+      "fin": 15.04
+    },
+    {
+      "texto": "que",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "abre",
+      "inicio": 15.248,
+      "fin": 15.44
+    },
+    {
+      "texto": "una",
+      "inicio": 15.52,
+      "fin": 15.76
+    },
+    {
+      "texto": "al",
+      "inicio": 15.84,
+      "fin": 16.0
+    },
+    {
+      "texto": "azar",
+      "inicio": 16.08,
+      "fin": 16.4
+    },
+    {
+      "texto": "y,",
+      "inicio": 16.52,
+      "fin": 16.72
+    },
+    {
+      "texto": "por",
+      "inicio": 16.76,
+      "fin": 16.88
+    },
+    {
+      "texto": "suerte,",
+      "inicio": 16.933,
+      "fin": 17.6
+    },
+    {
+      "texto": "sale",
+      "inicio": 17.744,
+      "fin": 18.32
+    },
+    {
+      "texto": "una",
+      "inicio": 18.36,
+      "fin": 18.48
+    },
+    {
+      "texto": "cabra.",
+      "inicio": 18.56,
+      "fin": 18.96
+    },
+    {
+      "texto": "En",
+      "inicio": 19.36,
+      "fin": 20.16
+    },
+    {
+      "texto": "ese",
+      "inicio": 20.22,
+      "fin": 20.4
+    },
+    {
+      "texto": "caso,",
+      "inicio": 20.496,
+      "fin": 21.04
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 21.16,
+      "fin": 22.0
+    },
+    {
+      "texto": "o",
+      "inicio": 22.12,
+      "fin": 22.24
+    },
+    {
+      "texto": "quedarse",
+      "inicio": 22.288,
+      "fin": 22.8
+    },
+    {
+      "texto": "da",
+      "inicio": 22.853,
+      "fin": 22.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.987,
+      "fin": 23.04
+    },
+    {
+      "texto": "mismo:",
+      "inicio": 23.107,
+      "fin": 23.92
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 23.96,
+      "fin": 24.4
+    },
+    {
+      "texto": "y",
+      "inicio": 24.48,
+      "fin": 24.56
+    },
+    {
+      "texto": "cincuenta.",
+      "inicio": 24.6,
+      "fin": 25.2
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 25.56,
+      "fin": 26.0
+    },
+    {
+      "texto": "qué?",
+      "inicio": 26.08,
+      "fin": 26.4
+    },
+    {
+      "texto": "Porque",
+      "inicio": 26.56,
+      "fin": 27.12
+    },
+    {
+      "texto": "el",
+      "inicio": 27.147,
+      "fin": 27.2
+    },
+    {
+      "texto": "presentador",
+      "inicio": 27.26,
+      "fin": 27.92
+    },
+    {
+      "texto": "ya",
+      "inicio": 28.053,
+      "fin": 28.32
+    },
+    {
+      "texto": "no",
+      "inicio": 28.347,
+      "fin": 28.4
+    },
+    {
+      "texto": "te",
+      "inicio": 28.453,
+      "fin": 28.56
+    },
+    {
+      "texto": "está",
+      "inicio": 28.608,
+      "fin": 28.8
+    },
+    {
+      "texto": "dando",
+      "inicio": 28.84,
+      "fin": 29.04
+    },
+    {
+      "texto": "información.",
+      "inicio": 29.1,
+      "fin": 29.84
+    },
+    {
+      "texto": "Lo",
+      "inicio": 30.16,
+      "fin": 30.8
+    },
+    {
+      "texto": "comprobé",
+      "inicio": 30.86,
+      "fin": 31.28
+    },
+    {
+      "texto": "con",
+      "inicio": 31.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "una",
+      "inicio": 31.48,
+      "fin": 31.6
+    },
+    {
+      "texto": "simulación",
+      "inicio": 31.653,
+      "fin": 32.24
+    },
+    {
+      "texto": "en",
+      "inicio": 32.267,
+      "fin": 32.32
+    },
+    {
+      "texto": "computador",
+      "inicio": 32.377,
+      "fin": 32.96
+    },
+    {
+      "texto": "de",
+      "inicio": 33.013,
+      "fin": 33.12
+    },
+    {
+      "texto": "cien",
+      "inicio": 33.2,
+      "fin": 33.36
+    },
+    {
+      "texto": "mil",
+      "inicio": 33.44,
+      "fin": 33.68
+    },
+    {
+      "texto": "juegos.",
+      "inicio": 33.783,
+      "fin": 34.48
+    },
+    {
+      "texto": "Con",
+      "inicio": 34.66,
+      "fin": 35.2
+    },
+    {
+      "texto": "el",
+      "inicio": 35.253,
+      "fin": 35.36
+    },
+    {
+      "texto": "presentador",
+      "inicio": 35.41,
+      "fin": 36.0
+    },
+    {
+      "texto": "que",
+      "inicio": 36.06,
+      "fin": 36.24
+    },
+    {
+      "texto": "sabe,",
+      "inicio": 36.336,
+      "fin": 37.28
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 37.35,
+      "fin": 37.84
+    },
+    {
+      "texto": "gana",
+      "inicio": 38.0,
+      "fin": 38.24
+    },
+    {
+      "texto": "el",
+      "inicio": 38.267,
+      "fin": 38.32
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 38.38,
+      "fin": 38.8
+    },
+    {
+      "texto": "y",
+      "inicio": 38.88,
+      "fin": 38.96
+    },
+    {
+      "texto": "siete",
+      "inicio": 39.0,
+      "fin": 39.2
+    },
+    {
+      "texto": "por",
+      "inicio": 39.24,
+      "fin": 39.36
+    },
+    {
+      "texto": "ciento",
+      "inicio": 39.44,
+      "fin": 39.68
+    },
+    {
+      "texto": "de",
+      "inicio": 39.733,
+      "fin": 39.84
+    },
+    {
+      "texto": "las",
+      "inicio": 39.86,
+      "fin": 39.92
+    },
+    {
+      "texto": "veces.",
+      "inicio": 40.0,
+      "fin": 40.56
+    },
+    {
+      "texto": "Con",
+      "inicio": 40.72,
+      "fin": 41.2
+    },
+    {
+      "texto": "el",
+      "inicio": 41.227,
+      "fin": 41.28
+    },
+    {
+      "texto": "presentador",
+      "inicio": 41.34,
+      "fin": 42.0
+    },
+    {
+      "texto": "al",
+      "inicio": 42.027,
+      "fin": 42.08
+    },
+    {
+      "texto": "azar,",
+      "inicio": 42.16,
+      "fin": 42.48
+    },
+    {
+      "texto": "gana",
+      "inicio": 42.68,
+      "fin": 43.04
+    },
+    {
+      "texto": "la",
+      "inicio": 43.067,
+      "fin": 43.12
+    },
+    {
+      "texto": "mitad.",
+      "inicio": 43.18,
+      "fin": 43.68
+    },
+    {
+      "texto": "Las",
+      "inicio": 43.9,
+      "fin": 44.56
+    },
+    {
+      "texto": "reglas",
+      "inicio": 44.64,
+      "fin": 45.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 45.307,
+      "fin": 45.52
+    },
+    {
+      "texto": "cambian",
+      "inicio": 45.568,
+      "fin": 46.0
+    },
+    {
+      "texto": "todo.",
+      "inicio": 46.064,
+      "fin": 46.4
+    }
+  ]
+}

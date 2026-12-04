@@ -1,0 +1,460 @@
+{
+  "num": "04",
+  "titulo": "Misión 1: los bucles",
+  "texto": "¡Tempo, activa el portal! Misión número uno: los bucles. Un bucle es una instrucción que repite otras instrucciones. Imagina que tu profesor de educación física te dice: da diez vueltas a la cancha. No te dice: da una vuelta, da una vuelta, da una vuelta, diez veces. Te dice: repite diez veces, da una vuelta. Eso es un bucle. Y en tu vida hay bucles por todas partes. Cepillarse los dientes es mover el cepillo, una y otra vez. Y cantar el coro de una canción también es un bucle.",
+  "texto_tts": "[excited] ¡Tempo, activa el portal! Misión número uno: los bucles. Un bucle es una instrucción que repite otras instrucciones. Imagina que tu profesor de educación física te dice: da diez vueltas a la cancha. No te dice: da una vuelta, da una vuelta, da una vuelta, diez veces. Te dice: repite diez veces, da una vuelta. Eso es un bucle. Y en tu vida hay bucles por todas partes. Cepillarse los dientes es mover el cepillo, una y otra vez. Y cantar el coro de una canción también es un bucle.",
+  "modelo": "eleven_v3",
+  "duracion": 42.08,
+  "palabras": [
+    {
+      "texto": "¡Tempo,",
+      "inicio": 0.18,
+      "fin": 0.88
+    },
+    {
+      "texto": "activa",
+      "inicio": 0.947,
+      "fin": 1.32
+    },
+    {
+      "texto": "el",
+      "inicio": 1.333,
+      "fin": 1.36
+    },
+    {
+      "texto": "portal!",
+      "inicio": 1.429,
+      "fin": 1.92
+    },
+    {
+      "texto": "Misión",
+      "inicio": 2.06,
+      "fin": 2.64
+    },
+    {
+      "texto": "número",
+      "inicio": 2.686,
+      "fin": 2.96
+    },
+    {
+      "texto": "uno:",
+      "inicio": 3.02,
+      "fin": 3.68
+    },
+    {
+      "texto": "los",
+      "inicio": 3.72,
+      "fin": 3.84
+    },
+    {
+      "texto": "bucles.",
+      "inicio": 3.893,
+      "fin": 4.92
+    },
+    {
+      "texto": "Un",
+      "inicio": 5.093,
+      "fin": 5.44
+    },
+    {
+      "texto": "bucle",
+      "inicio": 5.493,
+      "fin": 5.92
+    },
+    {
+      "texto": "es",
+      "inicio": 6.053,
+      "fin": 6.32
+    },
+    {
+      "texto": "una",
+      "inicio": 6.34,
+      "fin": 6.4
+    },
+    {
+      "texto": "instrucción",
+      "inicio": 6.453,
+      "fin": 7.12
+    },
+    {
+      "texto": "que",
+      "inicio": 7.18,
+      "fin": 7.36
+    },
+    {
+      "texto": "repite",
+      "inicio": 7.42,
+      "fin": 7.84
+    },
+    {
+      "texto": "otras",
+      "inicio": 7.947,
+      "fin": 8.48
+    },
+    {
+      "texto": "instrucciones.",
+      "inicio": 8.547,
+      "fin": 9.76
+    },
+    {
+      "texto": "Imagina",
+      "inicio": 9.92,
+      "fin": 10.72
+    },
+    {
+      "texto": "que",
+      "inicio": 10.74,
+      "fin": 10.8
+    },
+    {
+      "texto": "tu",
+      "inicio": 10.853,
+      "fin": 10.96
+    },
+    {
+      "texto": "profesor",
+      "inicio": 11.006,
+      "fin": 11.44
+    },
+    {
+      "texto": "de",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "educación",
+      "inicio": 11.568,
+      "fin": 12.0
+    },
+    {
+      "texto": "física",
+      "inicio": 12.08,
+      "fin": 12.48
+    },
+    {
+      "texto": "te",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "dice:",
+      "inicio": 12.72,
+      "fin": 13.44
+    },
+    {
+      "texto": "da",
+      "inicio": 13.573,
+      "fin": 13.84
+    },
+    {
+      "texto": "diez",
+      "inicio": 13.92,
+      "fin": 14.24
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 14.293,
+      "fin": 14.72
+    },
+    {
+      "texto": "a",
+      "inicio": 14.76,
+      "fin": 14.8
+    },
+    {
+      "texto": "la",
+      "inicio": 14.827,
+      "fin": 14.88
+    },
+    {
+      "texto": "cancha.",
+      "inicio": 14.96,
+      "fin": 15.36
+    },
+    {
+      "texto": "No",
+      "inicio": 15.627,
+      "fin": 16.16
+    },
+    {
+      "texto": "te",
+      "inicio": 16.213,
+      "fin": 16.32
+    },
+    {
+      "texto": "dice:",
+      "inicio": 16.384,
+      "fin": 16.8
+    },
+    {
+      "texto": "da",
+      "inicio": 16.88,
+      "fin": 17.04
+    },
+    {
+      "texto": "una",
+      "inicio": 17.1,
+      "fin": 17.28
+    },
+    {
+      "texto": "vuelta,",
+      "inicio": 17.344,
+      "fin": 18.08
+    },
+    {
+      "texto": "da",
+      "inicio": 18.133,
+      "fin": 18.24
+    },
+    {
+      "texto": "una",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "vuelta,",
+      "inicio": 18.464,
+      "fin": 19.2
+    },
+    {
+      "texto": "da",
+      "inicio": 19.253,
+      "fin": 19.36
+    },
+    {
+      "texto": "una",
+      "inicio": 19.4,
+      "fin": 19.52
+    },
+    {
+      "texto": "vuelta,",
+      "inicio": 19.584,
+      "fin": 20.48
+    },
+    {
+      "texto": "diez",
+      "inicio": 20.6,
+      "fin": 21.2
+    },
+    {
+      "texto": "veces.",
+      "inicio": 21.24,
+      "fin": 21.6
+    },
+    {
+      "texto": "Te",
+      "inicio": 21.813,
+      "fin": 22.24
+    },
+    {
+      "texto": "dice:",
+      "inicio": 22.304,
+      "fin": 22.64
+    },
+    {
+      "texto": "repite",
+      "inicio": 22.84,
+      "fin": 23.84
+    },
+    {
+      "texto": "diez",
+      "inicio": 23.94,
+      "fin": 24.32
+    },
+    {
+      "texto": "veces,",
+      "inicio": 24.427,
+      "fin": 25.2
+    },
+    {
+      "texto": "da",
+      "inicio": 25.253,
+      "fin": 25.36
+    },
+    {
+      "texto": "una",
+      "inicio": 25.42,
+      "fin": 25.6
+    },
+    {
+      "texto": "vuelta.",
+      "inicio": 25.648,
+      "fin": 26.16
+    },
+    {
+      "texto": "Eso",
+      "inicio": 26.56,
+      "fin": 27.12
+    },
+    {
+      "texto": "es",
+      "inicio": 27.28,
+      "fin": 27.6
+    },
+    {
+      "texto": "un",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "bucle.",
+      "inicio": 27.76,
+      "fin": 28.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.64,
+      "fin": 29.04
+    },
+    {
+      "texto": "en",
+      "inicio": 29.093,
+      "fin": 29.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 29.28,
+      "fin": 29.44
+    },
+    {
+      "texto": "vida",
+      "inicio": 29.504,
+      "fin": 29.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 29.86,
+      "fin": 30.16
+    },
+    {
+      "texto": "bucles",
+      "inicio": 30.24,
+      "fin": 30.8
+    },
+    {
+      "texto": "por",
+      "inicio": 30.84,
+      "fin": 30.96
+    },
+    {
+      "texto": "todas",
+      "inicio": 31.053,
+      "fin": 31.52
+    },
+    {
+      "texto": "partes.",
+      "inicio": 31.6,
+      "fin": 32.4
+    },
+    {
+      "texto": "Cepillarse",
+      "inicio": 32.68,
+      "fin": 33.44
+    },
+    {
+      "texto": "los",
+      "inicio": 33.48,
+      "fin": 33.6
+    },
+    {
+      "texto": "dientes",
+      "inicio": 33.68,
+      "fin": 34.32
+    },
+    {
+      "texto": "es",
+      "inicio": 34.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "mover",
+      "inicio": 34.613,
+      "fin": 34.88
+    },
+    {
+      "texto": "el",
+      "inicio": 34.907,
+      "fin": 34.96
+    },
+    {
+      "texto": "cepillo,",
+      "inicio": 35.04,
+      "fin": 35.84
+    },
+    {
+      "texto": "una",
+      "inicio": 36.0,
+      "fin": 36.48
+    },
+    {
+      "texto": "y",
+      "inicio": 36.72,
+      "fin": 36.96
+    },
+    {
+      "texto": "otra",
+      "inicio": 37.024,
+      "fin": 37.28
+    },
+    {
+      "texto": "vez.",
+      "inicio": 37.38,
+      "fin": 37.84
+    },
+    {
+      "texto": "Y",
+      "inicio": 38.24,
+      "fin": 38.64
+    },
+    {
+      "texto": "cantar",
+      "inicio": 38.704,
+      "fin": 39.04
+    },
+    {
+      "texto": "el",
+      "inicio": 39.067,
+      "fin": 39.12
+    },
+    {
+      "texto": "coro",
+      "inicio": 39.18,
+      "fin": 39.44
+    },
+    {
+      "texto": "de",
+      "inicio": 39.467,
+      "fin": 39.52
+    },
+    {
+      "texto": "una",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "canción",
+      "inicio": 39.744,
+      "fin": 40.32
+    },
+    {
+      "texto": "también",
+      "inicio": 40.42,
+      "fin": 41.12
+    },
+    {
+      "texto": "es",
+      "inicio": 41.147,
+      "fin": 41.2
+    },
+    {
+      "texto": "un",
+      "inicio": 41.253,
+      "fin": 41.36
+    },
+    {
+      "texto": "bucle.",
+      "inicio": 41.44,
+      "fin": 42.08
+    }
+  ]
+}

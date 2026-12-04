@@ -1,0 +1,565 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. Te paras a treinta metros de un edificio y mides un ángulo de elevación de cuarenta grados. Tus ojos están a un metro y medio. La tangente de cuarenta grados es cero coma ocho tres nueve. ¿Cuánto mide el edificio? A: veinticinco coma dos metros. B: veintiséis coma siete metros. C: treinta y siete coma tres metros. Cinco segundos. ¡La respuesta es la B! Treinta por cero coma ocho tres nueve da veinticinco coma dos, más uno coma cinco: veintiséis coma siete. Quien eligió la A olvidó los ojos. Quien eligió la C dividió en lugar de multiplicar. Cuéntame en los comentarios qué edificio o árbol vas a medir.",
+  "texto_tts": "Tu reto. Te paras a treinta metros de un edificio y mides un ángulo de elevación de cuarenta grados. Tus ojos están a un metro y medio. La tangente de cuarenta grados es cero coma ocho tres nueve. ¿Cuánto mide el edificio? A: veinticinco coma dos metros. B: veintiséis coma siete metros. C: treinta y siete coma tres metros. Cinco segundos. ¡La respuesta es la B! Treinta por cero coma ocho tres nueve da veinticinco coma dos, más uno coma cinco: veintiséis coma siete. Quien eligió la A olvidó los ojos. Quien eligió la C dividió en lugar de multiplicar. Cuéntame en los comentarios qué edificio o árbol vas a medir.",
+  "modelo": "eleven_v3",
+  "duracion": 47.92,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.72
+    },
+    {
+      "texto": "Te",
+      "inicio": 1.013,
+      "fin": 1.6
+    },
+    {
+      "texto": "paras",
+      "inicio": 1.667,
+      "fin": 2.0
+    },
+    {
+      "texto": "a",
+      "inicio": 2.04,
+      "fin": 2.08
+    },
+    {
+      "texto": "treinta",
+      "inicio": 2.1,
+      "fin": 2.4
+    },
+    {
+      "texto": "metros",
+      "inicio": 2.446,
+      "fin": 2.72
+    },
+    {
+      "texto": "de",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "un",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "edificio",
+      "inicio": 2.933,
+      "fin": 3.52
+    },
+    {
+      "texto": "y",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "texto": "mides",
+      "inicio": 3.88,
+      "fin": 4.16
+    },
+    {
+      "texto": "un",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "ángulo",
+      "inicio": 4.36,
+      "fin": 4.64
+    },
+    {
+      "texto": "de",
+      "inicio": 4.667,
+      "fin": 4.72
+    },
+    {
+      "texto": "elevación",
+      "inicio": 4.768,
+      "fin": 5.2
+    },
+    {
+      "texto": "de",
+      "inicio": 5.253,
+      "fin": 5.36
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 5.413,
+      "fin": 5.84
+    },
+    {
+      "texto": "grados.",
+      "inicio": 5.893,
+      "fin": 6.48
+    },
+    {
+      "texto": "Tus",
+      "inicio": 6.76,
+      "fin": 7.6
+    },
+    {
+      "texto": "ojos",
+      "inicio": 7.64,
+      "fin": 8.0
+    },
+    {
+      "texto": "están",
+      "inicio": 8.067,
+      "fin": 8.4
+    },
+    {
+      "texto": "a",
+      "inicio": 8.44,
+      "fin": 8.48
+    },
+    {
+      "texto": "un",
+      "inicio": 8.533,
+      "fin": 8.64
+    },
+    {
+      "texto": "metro",
+      "inicio": 8.667,
+      "fin": 8.8
+    },
+    {
+      "texto": "y",
+      "inicio": 8.84,
+      "fin": 8.88
+    },
+    {
+      "texto": "medio.",
+      "inicio": 8.947,
+      "fin": 9.36
+    },
+    {
+      "texto": "La",
+      "inicio": 9.6,
+      "fin": 10.08
+    },
+    {
+      "texto": "tangente",
+      "inicio": 10.144,
+      "fin": 10.64
+    },
+    {
+      "texto": "de",
+      "inicio": 10.693,
+      "fin": 10.8
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 10.827,
+      "fin": 11.121
+    },
+    {
+      "texto": "grados",
+      "inicio": 11.2,
+      "fin": 11.6
+    },
+    {
+      "texto": "es",
+      "inicio": 11.68,
+      "fin": 11.84
+    },
+    {
+      "texto": "cero",
+      "inicio": 11.92,
+      "fin": 12.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.24,
+      "fin": 12.56
+    },
+    {
+      "texto": "ocho",
+      "inicio": 12.6,
+      "fin": 12.72
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.8,
+      "fin": 13.12
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 13.16,
+      "fin": 13.52
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 13.84,
+      "fin": 14.48
+    },
+    {
+      "texto": "mide",
+      "inicio": 14.56,
+      "fin": 14.72
+    },
+    {
+      "texto": "el",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "edificio?",
+      "inicio": 14.853,
+      "fin": 15.72
+    },
+    {
+      "texto": "A:",
+      "inicio": 15.86,
+      "fin": 16.08
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 16.187,
+      "fin": 16.96
+    },
+    {
+      "texto": "coma",
+      "inicio": 17.024,
+      "fin": 17.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 17.3,
+      "fin": 17.36
+    },
+    {
+      "texto": "metros.",
+      "inicio": 17.44,
+      "fin": 18.08
+    },
+    {
+      "texto": "B:",
+      "inicio": 18.48,
+      "fin": 19.08
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 19.147,
+      "fin": 19.88
+    },
+    {
+      "texto": "coma",
+      "inicio": 19.92,
+      "fin": 20.08
+    },
+    {
+      "texto": "siete",
+      "inicio": 20.12,
+      "fin": 20.32
+    },
+    {
+      "texto": "metros.",
+      "inicio": 20.389,
+      "fin": 21.28
+    },
+    {
+      "texto": "C:",
+      "inicio": 21.52,
+      "fin": 21.96
+    },
+    {
+      "texto": "treinta",
+      "inicio": 22.01,
+      "fin": 22.4
+    },
+    {
+      "texto": "y",
+      "inicio": 22.44,
+      "fin": 22.48
+    },
+    {
+      "texto": "siete",
+      "inicio": 22.6,
+      "fin": 22.88
+    },
+    {
+      "texto": "coma",
+      "inicio": 22.928,
+      "fin": 23.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 23.184,
+      "fin": 23.44
+    },
+    {
+      "texto": "metros.",
+      "inicio": 23.52,
+      "fin": 24.4
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 24.5,
+      "fin": 24.88
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 24.96,
+      "fin": 25.68
+    },
+    {
+      "texto": "¡La",
+      "inicio": 26.0,
+      "fin": 26.48
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 26.544,
+      "fin": 27.12
+    },
+    {
+      "texto": "es",
+      "inicio": 27.28,
+      "fin": 27.6
+    },
+    {
+      "texto": "la",
+      "inicio": 27.68,
+      "fin": 27.84
+    },
+    {
+      "texto": "B!",
+      "inicio": 28.0,
+      "fin": 28.32
+    },
+    {
+      "texto": "Treinta",
+      "inicio": 28.5,
+      "fin": 29.36
+    },
+    {
+      "texto": "por",
+      "inicio": 29.44,
+      "fin": 29.68
+    },
+    {
+      "texto": "cero",
+      "inicio": 29.76,
+      "fin": 29.92
+    },
+    {
+      "texto": "coma",
+      "inicio": 29.968,
+      "fin": 30.16
+    },
+    {
+      "texto": "ocho",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 30.448,
+      "fin": 30.64
+    },
+    {
+      "texto": "nueve",
+      "inicio": 30.7,
+      "fin": 30.96
+    },
+    {
+      "texto": "da",
+      "inicio": 31.147,
+      "fin": 31.52
+    },
+    {
+      "texto": "veinticinco",
+      "inicio": 31.547,
+      "fin": 32.16
+    },
+    {
+      "texto": "coma",
+      "inicio": 32.208,
+      "fin": 32.4
+    },
+    {
+      "texto": "dos,",
+      "inicio": 32.48,
+      "fin": 33.16
+    },
+    {
+      "texto": "más",
+      "inicio": 33.27,
+      "fin": 33.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 33.64,
+      "fin": 33.76
+    },
+    {
+      "texto": "coma",
+      "inicio": 33.84,
+      "fin": 34.16
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 34.213,
+      "fin": 34.8
+    },
+    {
+      "texto": "veintiséis",
+      "inicio": 34.827,
+      "fin": 35.52
+    },
+    {
+      "texto": "coma",
+      "inicio": 35.552,
+      "fin": 35.68
+    },
+    {
+      "texto": "siete.",
+      "inicio": 35.8,
+      "fin": 36.32
+    },
+    {
+      "texto": "Quien",
+      "inicio": 36.5,
+      "fin": 37.12
+    },
+    {
+      "texto": "eligió",
+      "inicio": 37.168,
+      "fin": 37.52
+    },
+    {
+      "texto": "la",
+      "inicio": 37.547,
+      "fin": 37.6
+    },
+    {
+      "texto": "A",
+      "inicio": 37.72,
+      "fin": 37.84
+    },
+    {
+      "texto": "olvidó",
+      "inicio": 37.973,
+      "fin": 38.48
+    },
+    {
+      "texto": "los",
+      "inicio": 38.52,
+      "fin": 38.64
+    },
+    {
+      "texto": "ojos.",
+      "inicio": 38.76,
+      "fin": 39.28
+    },
+    {
+      "texto": "Quien",
+      "inicio": 39.42,
+      "fin": 39.92
+    },
+    {
+      "texto": "eligió",
+      "inicio": 39.968,
+      "fin": 40.24
+    },
+    {
+      "texto": "la",
+      "inicio": 40.267,
+      "fin": 40.32
+    },
+    {
+      "texto": "C",
+      "inicio": 40.52,
+      "fin": 40.72
+    },
+    {
+      "texto": "dividió",
+      "inicio": 40.82,
+      "fin": 41.52
+    },
+    {
+      "texto": "en",
+      "inicio": 41.627,
+      "fin": 41.84
+    },
+    {
+      "texto": "lugar",
+      "inicio": 41.893,
+      "fin": 42.16
+    },
+    {
+      "texto": "de",
+      "inicio": 42.187,
+      "fin": 42.24
+    },
+    {
+      "texto": "multiplicar.",
+      "inicio": 42.296,
+      "fin": 43.04
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 43.387,
+      "fin": 44.32
+    },
+    {
+      "texto": "en",
+      "inicio": 44.347,
+      "fin": 44.4
+    },
+    {
+      "texto": "los",
+      "inicio": 44.44,
+      "fin": 44.56
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 44.62,
+      "fin": 45.28
+    },
+    {
+      "texto": "qué",
+      "inicio": 45.36,
+      "fin": 45.6
+    },
+    {
+      "texto": "edificio",
+      "inicio": 45.653,
+      "fin": 46.24
+    },
+    {
+      "texto": "o",
+      "inicio": 46.4,
+      "fin": 46.56
+    },
+    {
+      "texto": "árbol",
+      "inicio": 46.64,
+      "fin": 47.04
+    },
+    {
+      "texto": "vas",
+      "inicio": 47.12,
+      "fin": 47.36
+    },
+    {
+      "texto": "a",
+      "inicio": 47.4,
+      "fin": 47.44
+    },
+    {
+      "texto": "medir.",
+      "inicio": 47.5,
+      "fin": 47.92
+    }
+  ]
+}

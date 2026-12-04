@@ -1,0 +1,74 @@
+{
+  "titulo": "¿Por qué cambiar de puerta duplica tus posibilidades de ganar? El acertijo de Monty Hall",
+  "titulos_alternativos": [],
+  "creado_para_ninos": false,
+  "intro": "Estás en un concurso. Hay tres puertas. Detrás de una hay un carro. Detrás de las otras dos, una cabra. Eliges la puerta uno. El presentador, que sabe dónde está el carro, abre la puerta tres: una cabra. Y te pregunta: ¿quieres cambiar a la puerta dos? Casi todo el mundo dice que da igual, que es cincuenta y cincuenta. Pero no. Un video animado de ciencia para estudiantes de bachillerato (9.º a 11.º).",
+  "aprenderas": [
+    "Las reglas importan",
+    "Tu primera elección",
+    "Los tres casos posibles",
+    "«quedan dos, es mitad y mitad»",
+    "Cien puertas",
+    "Cuando el presentador no sabe"
+  ],
+  "bloque": "Tempo, el robot del canal, tiene su propia voz sintética. Los personajes históricos aparecen dibujados y no dicen frases inventadas.",
+  "capitulos": {
+    "01": "Introducción",
+    "02": "Presentación",
+    "03": "Las reglas importan",
+    "04": "Tu primera elección",
+    "05": "Los tres casos posibles",
+    "06": "El error típico: «quedan dos, es mitad y mitad»",
+    "07": "Experimento: cien puertas",
+    "08": "Cuando el presentador no sabe",
+    "09": "Caso actual: la IA también cae",
+    "10": "Curiosidad histórica: diez mil cartas",
+    "11": "Reto final: cuatro puertas",
+    "12": "Resumen"
+  },
+  "fuentes": [
+    "Marilyn vos Savant lo publicó en la revista Parade (sep 1990). Recibió unas 10.000 cartas, casi 1.000 de ellas de doctores, y la mayoría decía que estaba equivocada. Fuente: NYT, 21 jul 1991, https://www.nytimes.com/1991/07/21/us/behind-monty-hall-s-doors-puzzle-debate-and-answer.html",
+    "Steve Selvin planteó el problema en The American Statistician en 1975. Fuente: https://www.stat.berkeley.edu/~aldous/157/Papers/selvin.pdf",
+    "Caso actual — en febrero de 2025, Vellum probó modelos de IA con razonamiento (o1, DeepSeek-R1, Gemini 2.0 Flash Thinking, o3-mini) con versiones modificadas de acertijos famosos. En una versión de Monty Hall en la que el presentador no abre ninguna puerta, o1 aplicó de todos modos la lógica clásica de «cambiar». Fuente: https://vellum.ai/reasoning-models"
+  ],
+  "hashtags": [
+    "#Ciencia",
+    "#Matemáticas",
+    "#LosAtemporales"
+  ],
+  "tags": [
+    "problema de Monty Hall",
+    "Monty Hall explicado",
+    "probabilidad condicional",
+    "paradoja de las tres puertas",
+    "los atemporales",
+    "ciencia animada"
+  ],
+  "playlist": "Matemáticas curiosas",
+  "programar": "2027-02-10 16:00",
+  "cierre": "Recuerda: lo que aprendes hoy, te sirve siempre. ⏳",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "¿Cambiarías de puerta? Engañó a 1000 doctores #shorts",
+      "descripcion": "Si el presentador sabe dónde está el premio y siempre abre una cabra, cambiar gana dos de cada tres veces. Tu puerta tenía un tercio desde el principio. Los otros dos tercios se pasan a la puerta que quedó cerrada. Video completo en el canal Los Atemporales.",
+      "tags": [
+        "problema de Monty Hall",
+        "Monty Hall explicado",
+        "probabilidad condicional"
+      ],
+      "programar": "2027-02-11 18:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "Monty Hall con 100 puertas: ahora sí lo ves #shorts",
+      "descripcion": "Hay un carro detrás de una de cien puertas. Eliges la treinta y siete. El presentador, que sabe dónde está el carro, abre noventa y ocho puertas con cabras. Solo deja cerrada la tuya y la setenta y cuatro. ¿Te quedas con la tuya? Video completo en el canal Los Atemporales.",
+      "tags": [
+        "problema de Monty Hall",
+        "Monty Hall explicado",
+        "probabilidad condicional"
+      ],
+      "programar": "2027-02-12 18:00"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "num": "12",
+  "titulo": "Dividir con números mixtos",
+  "texto": "¿Y si te aparece un número mixto? Primero lo conviertes en fracción, como en la multiplicación. Por ejemplo, ¿cuántas medias pizzas hay en dos pizzas y media? Dos y medio son cinco medios. Ahora divido entre un medio: dejo cinco medios, cambio a multiplicación y volteo el medio, que se vuelve dos. Cinco por dos, diez. Dos por uno, dos. Diez medios, que es cinco. Y si cuentas las mitades en el dibujo: una, dos, tres, cuatro, cinco. ¡Cinco medias pizzas!",
+  "texto_tts": "¿Y si te aparece un número mixto? Primero lo conviertes en fracción, como en la multiplicación. Por ejemplo, ¿cuántas medias pizzas hay en dos pizzas y media? Dos y medio son cinco medios. Ahora divido entre un medio: dejo cinco medios, cambio a multiplicación y volteo el medio, que se vuelve dos. Cinco por dos, diez. Dos por uno, dos. Diez medios, que es cinco. Y si cuentas las mitades en el dibujo: una, dos, tres, cuatro, cinco. ¡Cinco medias pizzas!",
+  "modelo": "eleven_v3",
+  "duracion": 36.881,
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "si",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "te",
+      "inicio": 0.267,
+      "fin": 0.32
+    },
+    {
+      "texto": "aparece",
+      "inicio": 0.373,
+      "fin": 0.72
+    },
+    {
+      "texto": "un",
+      "inicio": 0.747,
+      "fin": 0.8
+    },
+    {
+      "texto": "número",
+      "inicio": 0.846,
+      "fin": 1.12
+    },
+    {
+      "texto": "mixto?",
+      "inicio": 1.18,
+      "fin": 1.6
+    },
+    {
+      "texto": "Primero",
+      "inicio": 1.68,
+      "fin": 2.08
+    },
+    {
+      "texto": "lo",
+      "inicio": 2.133,
+      "fin": 2.24
+    },
+    {
+      "texto": "conviertes",
+      "inicio": 2.272,
+      "fin": 2.72
+    },
+    {
+      "texto": "en",
+      "inicio": 2.747,
+      "fin": 2.8
+    },
+    {
+      "texto": "fracción,",
+      "inicio": 2.853,
+      "fin": 3.6
+    },
+    {
+      "texto": "como",
+      "inicio": 3.632,
+      "fin": 3.76
+    },
+    {
+      "texto": "en",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "la",
+      "inicio": 3.867,
+      "fin": 3.92
+    },
+    {
+      "texto": "multiplicación.",
+      "inicio": 3.968,
+      "fin": 4.88
+    },
+    {
+      "texto": "Por",
+      "inicio": 5.06,
+      "fin": 5.6
+    },
+    {
+      "texto": "ejemplo,",
+      "inicio": 5.65,
+      "fin": 6.56
+    },
+    {
+      "texto": "¿cuántas",
+      "inicio": 6.58,
+      "fin": 6.88
+    },
+    {
+      "texto": "medias",
+      "inicio": 6.94,
+      "fin": 7.28
+    },
+    {
+      "texto": "pizzas",
+      "inicio": 7.349,
+      "fin": 7.76
+    },
+    {
+      "texto": "hay",
+      "inicio": 7.82,
+      "fin": 8.0
+    },
+    {
+      "texto": "en",
+      "inicio": 8.08,
+      "fin": 8.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.3,
+      "fin": 8.48
+    },
+    {
+      "texto": "pizzas",
+      "inicio": 8.549,
+      "fin": 8.96
+    },
+    {
+      "texto": "y",
+      "inicio": 9.0,
+      "fin": 9.04
+    },
+    {
+      "texto": "media?",
+      "inicio": 9.107,
+      "fin": 9.52
+    },
+    {
+      "texto": "Dos",
+      "inicio": 9.74,
+      "fin": 10.4
+    },
+    {
+      "texto": "y",
+      "inicio": 10.48,
+      "fin": 10.56
+    },
+    {
+      "texto": "medio",
+      "inicio": 10.613,
+      "fin": 10.88
+    },
+    {
+      "texto": "son",
+      "inicio": 10.96,
+      "fin": 11.2
+    },
+    {
+      "texto": "cinco",
+      "inicio": 11.28,
+      "fin": 11.68
+    },
+    {
+      "texto": "medios.",
+      "inicio": 11.76,
+      "fin": 12.4
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 12.587,
+      "fin": 13.04
+    },
+    {
+      "texto": "divido",
+      "inicio": 13.08,
+      "fin": 13.36
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.4,
+      "fin": 13.6
+    },
+    {
+      "texto": "un",
+      "inicio": 13.627,
+      "fin": 13.68
+    },
+    {
+      "texto": "medio:",
+      "inicio": 13.747,
+      "fin": 14.64
+    },
+    {
+      "texto": "dejo",
+      "inicio": 14.693,
+      "fin": 14.96
+    },
+    {
+      "texto": "cinco",
+      "inicio": 15.027,
+      "fin": 15.36
+    },
+    {
+      "texto": "medios,",
+      "inicio": 15.44,
+      "fin": 16.4
+    },
+    {
+      "texto": "cambio",
+      "inicio": 16.446,
+      "fin": 16.719
+    },
+    {
+      "texto": "a",
+      "inicio": 16.72,
+      "fin": 16.721
+    },
+    {
+      "texto": "multiplicación",
+      "inicio": 16.777,
+      "fin": 17.921
+    },
+    {
+      "texto": "y",
+      "inicio": 18.041,
+      "fin": 18.161
+    },
+    {
+      "texto": "volteo",
+      "inicio": 18.228,
+      "fin": 18.641
+    },
+    {
+      "texto": "el",
+      "inicio": 18.668,
+      "fin": 18.721
+    },
+    {
+      "texto": "medio,",
+      "inicio": 18.788,
+      "fin": 19.281
+    },
+    {
+      "texto": "que",
+      "inicio": 19.301,
+      "fin": 19.361
+    },
+    {
+      "texto": "se",
+      "inicio": 19.414,
+      "fin": 19.521
+    },
+    {
+      "texto": "vuelve",
+      "inicio": 19.561,
+      "fin": 19.841
+    },
+    {
+      "texto": "dos.",
+      "inicio": 19.921,
+      "fin": 20.321
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 20.501,
+      "fin": 21.201
+    },
+    {
+      "texto": "por",
+      "inicio": 21.241,
+      "fin": 21.361
+    },
+    {
+      "texto": "dos,",
+      "inicio": 21.441,
+      "fin": 22.081
+    },
+    {
+      "texto": "diez.",
+      "inicio": 22.141,
+      "fin": 23.201
+    },
+    {
+      "texto": "Dos",
+      "inicio": 23.241,
+      "fin": 23.361
+    },
+    {
+      "texto": "por",
+      "inicio": 23.421,
+      "fin": 23.601
+    },
+    {
+      "texto": "uno,",
+      "inicio": 23.661,
+      "fin": 24.401
+    },
+    {
+      "texto": "dos.",
+      "inicio": 24.501,
+      "fin": 24.881
+    },
+    {
+      "texto": "Diez",
+      "inicio": 25.061,
+      "fin": 25.681
+    },
+    {
+      "texto": "medios,",
+      "inicio": 25.772,
+      "fin": 26.481
+    },
+    {
+      "texto": "que",
+      "inicio": 26.521,
+      "fin": 26.641
+    },
+    {
+      "texto": "es",
+      "inicio": 26.694,
+      "fin": 26.801
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 26.881,
+      "fin": 27.361
+    },
+    {
+      "texto": "Y",
+      "inicio": 27.721,
+      "fin": 28.081
+    },
+    {
+      "texto": "si",
+      "inicio": 28.134,
+      "fin": 28.241
+    },
+    {
+      "texto": "cuentas",
+      "inicio": 28.281,
+      "fin": 28.641
+    },
+    {
+      "texto": "las",
+      "inicio": 28.681,
+      "fin": 28.801
+    },
+    {
+      "texto": "mitades",
+      "inicio": 28.841,
+      "fin": 29.201
+    },
+    {
+      "texto": "en",
+      "inicio": 29.254,
+      "fin": 29.361
+    },
+    {
+      "texto": "el",
+      "inicio": 29.388,
+      "fin": 29.441
+    },
+    {
+      "texto": "dibujo:",
+      "inicio": 29.501,
+      "fin": 30.561
+    },
+    {
+      "texto": "una,",
+      "inicio": 30.661,
+      "fin": 31.361
+    },
+    {
+      "texto": "dos,",
+      "inicio": 31.481,
+      "fin": 32.321
+    },
+    {
+      "texto": "tres,",
+      "inicio": 32.417,
+      "fin": 33.201
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 33.27,
+      "fin": 34.081
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 34.148,
+      "fin": 35.201
+    },
+    {
+      "texto": "¡Cinco",
+      "inicio": 35.241,
+      "fin": 35.601
+    },
+    {
+      "texto": "medias",
+      "inicio": 35.661,
+      "fin": 36.001
+    },
+    {
+      "texto": "pizzas!",
+      "inicio": 36.092,
+      "fin": 36.881
+    }
+  ]
+}

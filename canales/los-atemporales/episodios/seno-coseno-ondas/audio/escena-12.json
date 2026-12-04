@@ -1,0 +1,515 @@
+{
+  "num": "12",
+  "titulo": "Reto final",
+  "texto": "Tu reto. La nota la vibra a cuatrocientos cuarenta hercios. ¿Cuánto dura cada ciclo de su onda? A: cuatrocientos cuarenta segundos. B: más o menos dos coma tres milisegundos. C: cero coma cuarenta y cuatro segundos. Cinco segundos. ¡La respuesta es la B! El período es el inverso de la frecuencia: uno entre cuatrocientos cuarenta, más o menos dos coma tres milésimas de segundo. Pregunta extra: si la frecuencia se duplica, a ochocientos ochenta hercios, ¿qué pasa con el período? Se reduce a la mitad, y la nota sube una octava. Cuéntame en los comentarios qué onda mediste con tu celular.",
+  "texto_tts": "Tu reto. La nota la vibra a cuatrocientos cuarenta hercios. ¿Cuánto dura cada ciclo de su onda? A: cuatrocientos cuarenta segundos. B: más o menos dos coma tres milisegundos. C: cero coma cuarenta y cuatro segundos. Cinco segundos. ¡La respuesta es la B! El período es el inverso de la frecuencia: uno entre cuatrocientos cuarenta, más o menos dos coma tres milésimas de segundo. Pregunta extra: si la frecuencia se duplica, a ochocientos ochenta hercios, ¿qué pasa con el período? Se reduce a la mitad, y la nota sube una octava. Cuéntame en los comentarios qué onda mediste con tu celular.",
+  "modelo": "eleven_v3",
+  "duracion": 49.36,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.24,
+      "fin": 0.72
+    },
+    {
+      "texto": "La",
+      "inicio": 0.907,
+      "fin": 1.28
+    },
+    {
+      "texto": "nota",
+      "inicio": 1.344,
+      "fin": 1.6
+    },
+    {
+      "texto": "la",
+      "inicio": 1.653,
+      "fin": 1.76
+    },
+    {
+      "texto": "vibra",
+      "inicio": 1.82,
+      "fin": 2.16
+    },
+    {
+      "texto": "a",
+      "inicio": 2.28,
+      "fin": 2.4
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 2.457,
+      "fin": 3.12
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 3.173,
+      "fin": 3.76
+    },
+    {
+      "texto": "hercios.",
+      "inicio": 3.8,
+      "fin": 4.4
+    },
+    {
+      "texto": "¿Cuánto",
+      "inicio": 4.6,
+      "fin": 5.12
+    },
+    {
+      "texto": "dura",
+      "inicio": 5.2,
+      "fin": 5.44
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.504,
+      "fin": 5.76
+    },
+    {
+      "texto": "ciclo",
+      "inicio": 5.827,
+      "fin": 6.16
+    },
+    {
+      "texto": "de",
+      "inicio": 6.187,
+      "fin": 6.24
+    },
+    {
+      "texto": "su",
+      "inicio": 6.32,
+      "fin": 6.48
+    },
+    {
+      "texto": "onda?",
+      "inicio": 6.533,
+      "fin": 6.96
+    },
+    {
+      "texto": "A:",
+      "inicio": 7.36,
+      "fin": 8.2
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 8.263,
+      "fin": 8.88
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 8.933,
+      "fin": 9.72
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 9.76,
+      "fin": 10.16
+    },
+    {
+      "texto": "B:",
+      "inicio": 10.4,
+      "fin": 10.8
+    },
+    {
+      "texto": "más",
+      "inicio": 10.94,
+      "fin": 11.36
+    },
+    {
+      "texto": "o",
+      "inicio": 11.44,
+      "fin": 11.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.587,
+      "fin": 11.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.0,
+      "fin": 12.24
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.32,
+      "fin": 12.64
+    },
+    {
+      "texto": "tres",
+      "inicio": 12.672,
+      "fin": 12.8
+    },
+    {
+      "texto": "milisegundos.",
+      "inicio": 12.88,
+      "fin": 14.0
+    },
+    {
+      "texto": "C:",
+      "inicio": 14.28,
+      "fin": 14.72
+    },
+    {
+      "texto": "cero",
+      "inicio": 14.96,
+      "fin": 15.28
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.344,
+      "fin": 15.6
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 15.653,
+      "fin": 16.08
+    },
+    {
+      "texto": "y",
+      "inicio": 16.12,
+      "fin": 16.16
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 16.194,
+      "fin": 16.4
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 16.489,
+      "fin": 18.24
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 18.5,
+      "fin": 19.36
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 19.44,
+      "fin": 20.16
+    },
+    {
+      "texto": "¡La",
+      "inicio": 20.4,
+      "fin": 20.72
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 20.776,
+      "fin": 21.28
+    },
+    {
+      "texto": "es",
+      "inicio": 21.333,
+      "fin": 21.44
+    },
+    {
+      "texto": "la",
+      "inicio": 21.493,
+      "fin": 21.6
+    },
+    {
+      "texto": "B!",
+      "inicio": 21.8,
+      "fin": 22.24
+    },
+    {
+      "texto": "El",
+      "inicio": 22.427,
+      "fin": 22.8
+    },
+    {
+      "texto": "período",
+      "inicio": 22.84,
+      "fin": 23.12
+    },
+    {
+      "texto": "es",
+      "inicio": 23.173,
+      "fin": 23.28
+    },
+    {
+      "texto": "el",
+      "inicio": 23.333,
+      "fin": 23.44
+    },
+    {
+      "texto": "inverso",
+      "inicio": 23.509,
+      "fin": 24.0
+    },
+    {
+      "texto": "de",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "la",
+      "inicio": 24.107,
+      "fin": 24.16
+    },
+    {
+      "texto": "frecuencia:",
+      "inicio": 24.224,
+      "fin": 25.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "entre",
+      "inicio": 25.653,
+      "fin": 25.92
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 25.989,
+      "fin": 26.72
+    },
+    {
+      "texto": "cuarenta,",
+      "inicio": 26.773,
+      "fin": 27.76
+    },
+    {
+      "texto": "más",
+      "inicio": 27.86,
+      "fin": 28.16
+    },
+    {
+      "texto": "o",
+      "inicio": 28.2,
+      "fin": 28.24
+    },
+    {
+      "texto": "menos",
+      "inicio": 28.32,
+      "fin": 28.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.82,
+      "fin": 29.12
+    },
+    {
+      "texto": "coma",
+      "inicio": 29.2,
+      "fin": 29.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 29.6,
+      "fin": 29.92
+    },
+    {
+      "texto": "milésimas",
+      "inicio": 30.06,
+      "fin": 31.12
+    },
+    {
+      "texto": "de",
+      "inicio": 31.227,
+      "fin": 31.44
+    },
+    {
+      "texto": "segundo.",
+      "inicio": 31.51,
+      "fin": 32.6
+    },
+    {
+      "texto": "Pregunta",
+      "inicio": 32.9,
+      "fin": 33.6
+    },
+    {
+      "texto": "extra:",
+      "inicio": 33.68,
+      "fin": 34.16
+    },
+    {
+      "texto": "si",
+      "inicio": 34.373,
+      "fin": 34.8
+    },
+    {
+      "texto": "la",
+      "inicio": 34.853,
+      "fin": 34.96
+    },
+    {
+      "texto": "frecuencia",
+      "inicio": 35.008,
+      "fin": 35.6
+    },
+    {
+      "texto": "se",
+      "inicio": 35.653,
+      "fin": 35.76
+    },
+    {
+      "texto": "duplica,",
+      "inicio": 35.851,
+      "fin": 36.56
+    },
+    {
+      "texto": "a",
+      "inicio": 36.8,
+      "fin": 37.04
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 37.1,
+      "fin": 37.84
+    },
+    {
+      "texto": "ochenta",
+      "inicio": 37.88,
+      "fin": 38.24
+    },
+    {
+      "texto": "hercios,",
+      "inicio": 38.32,
+      "fin": 39.12
+    },
+    {
+      "texto": "¿qué",
+      "inicio": 39.24,
+      "fin": 39.44
+    },
+    {
+      "texto": "pasa",
+      "inicio": 39.504,
+      "fin": 39.76
+    },
+    {
+      "texto": "con",
+      "inicio": 39.8,
+      "fin": 39.92
+    },
+    {
+      "texto": "el",
+      "inicio": 39.973,
+      "fin": 40.08
+    },
+    {
+      "texto": "período?",
+      "inicio": 40.15,
+      "fin": 40.72
+    },
+    {
+      "texto": "Se",
+      "inicio": 41.067,
+      "fin": 41.76
+    },
+    {
+      "texto": "reduce",
+      "inicio": 41.817,
+      "fin": 42.16
+    },
+    {
+      "texto": "a",
+      "inicio": 42.2,
+      "fin": 42.24
+    },
+    {
+      "texto": "la",
+      "inicio": 42.267,
+      "fin": 42.32
+    },
+    {
+      "texto": "mitad,",
+      "inicio": 42.38,
+      "fin": 42.96
+    },
+    {
+      "texto": "y",
+      "inicio": 43.2,
+      "fin": 43.44
+    },
+    {
+      "texto": "la",
+      "inicio": 43.493,
+      "fin": 43.6
+    },
+    {
+      "texto": "nota",
+      "inicio": 43.664,
+      "fin": 43.92
+    },
+    {
+      "texto": "sube",
+      "inicio": 44.02,
+      "fin": 44.4
+    },
+    {
+      "texto": "una",
+      "inicio": 44.48,
+      "fin": 44.72
+    },
+    {
+      "texto": "octava.",
+      "inicio": 44.8,
+      "fin": 45.44
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 45.76,
+      "fin": 46.64
+    },
+    {
+      "texto": "en",
+      "inicio": 46.667,
+      "fin": 46.72
+    },
+    {
+      "texto": "los",
+      "inicio": 46.76,
+      "fin": 46.88
+    },
+    {
+      "texto": "comentarios",
+      "inicio": 46.933,
+      "fin": 47.52
+    },
+    {
+      "texto": "qué",
+      "inicio": 47.56,
+      "fin": 47.68
+    },
+    {
+      "texto": "onda",
+      "inicio": 47.733,
+      "fin": 47.92
+    },
+    {
+      "texto": "mediste",
+      "inicio": 47.98,
+      "fin": 48.4
+    },
+    {
+      "texto": "con",
+      "inicio": 48.44,
+      "fin": 48.56
+    },
+    {
+      "texto": "tu",
+      "inicio": 48.613,
+      "fin": 48.72
+    },
+    {
+      "texto": "celular.",
+      "inicio": 48.79,
+      "fin": 49.36
+    }
+  ]
+}

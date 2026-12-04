@@ -1,0 +1,535 @@
+{
+  "num": "12",
+  "titulo": "Reto final: calcula tu resistencia",
+  "texto": "Tu reto. Quieres encender un LED rojo con una pila de nueve voltios. El LED necesita dos voltios y una corriente de veinte miliamperios, es decir, cero coma cero dos amperios. ¿Qué resistencia necesitas? A: trescientos cincuenta ohmios. B: cuatro coma cinco ohmios. C: cero coma treinta y cinco ohmios. Cinco segundos. ¡La respuesta es la A! La resistencia tiene que quedarse con siete voltios, nueve menos dos. Y siete dividido entre cero coma cero dos da trescientos cincuenta ohmios. Ese valor no se fabrica, así que eliges el siguiente más alto, cuatrocientos setenta, para cuidar el LED. Cuéntame en los comentarios: ¿lo calculaste bien?",
+  "texto_tts": "Tu reto. Quieres encender un LED rojo con una pila de nueve voltios. El LED necesita dos voltios y una corriente de veinte miliamperios, es decir, cero coma cero dos amperios. ¿Qué resistencia necesitas? A: trescientos cincuenta ohmios. B: cuatro coma cinco ohmios. C: cero coma treinta y cinco ohmios. Cinco segundos. ¡La respuesta es la A! La resistencia tiene que quedarse con siete voltios, nueve menos dos. Y siete dividido entre cero coma cero dos da trescientos cincuenta ohmios. Ese valor no se fabrica, así que eliges el siguiente más alto, cuatrocientos setenta, para cuidar el LED. Cuéntame en los comentarios: ¿lo calculaste bien?",
+  "modelo": "eleven_v3",
+  "duracion": 61.84,
+  "palabras": [
+    {
+      "texto": "Tu",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.16,
+      "fin": 0.64
+    },
+    {
+      "texto": "Quieres",
+      "inicio": 0.72,
+      "fin": 1.04
+    },
+    {
+      "texto": "encender",
+      "inicio": 1.1,
+      "fin": 1.52
+    },
+    {
+      "texto": "un",
+      "inicio": 1.627,
+      "fin": 1.84
+    },
+    {
+      "texto": "LED",
+      "inicio": 1.92,
+      "fin": 2.16
+    },
+    {
+      "texto": "rojo",
+      "inicio": 2.267,
+      "fin": 2.88
+    },
+    {
+      "texto": "con",
+      "inicio": 2.94,
+      "fin": 3.12
+    },
+    {
+      "texto": "una",
+      "inicio": 3.16,
+      "fin": 3.28
+    },
+    {
+      "texto": "pila",
+      "inicio": 3.36,
+      "fin": 3.68
+    },
+    {
+      "texto": "de",
+      "inicio": 3.733,
+      "fin": 3.84
+    },
+    {
+      "texto": "nueve",
+      "inicio": 3.88,
+      "fin": 4.08
+    },
+    {
+      "texto": "voltios.",
+      "inicio": 4.176,
+      "fin": 4.96
+    },
+    {
+      "texto": "El",
+      "inicio": 5.333,
+      "fin": 6.08
+    },
+    {
+      "texto": "LED",
+      "inicio": 6.18,
+      "fin": 6.48
+    },
+    {
+      "texto": "necesita",
+      "inicio": 6.56,
+      "fin": 7.2
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.28,
+      "fin": 7.52
+    },
+    {
+      "texto": "voltios",
+      "inicio": 7.6,
+      "fin": 8.16
+    },
+    {
+      "texto": "y",
+      "inicio": 8.28,
+      "fin": 8.4
+    },
+    {
+      "texto": "una",
+      "inicio": 8.44,
+      "fin": 8.56
+    },
+    {
+      "texto": "corriente",
+      "inicio": 8.62,
+      "fin": 9.2
+    },
+    {
+      "texto": "de",
+      "inicio": 9.307,
+      "fin": 9.52
+    },
+    {
+      "texto": "veinte",
+      "inicio": 9.573,
+      "fin": 9.84
+    },
+    {
+      "texto": "miliamperios,",
+      "inicio": 9.904,
+      "fin": 11.2
+    },
+    {
+      "texto": "es",
+      "inicio": 11.253,
+      "fin": 11.36
+    },
+    {
+      "texto": "decir,",
+      "inicio": 11.427,
+      "fin": 12.16
+    },
+    {
+      "texto": "cero",
+      "inicio": 12.24,
+      "fin": 12.48
+    },
+    {
+      "texto": "coma",
+      "inicio": 12.576,
+      "fin": 12.96
+    },
+    {
+      "texto": "cero",
+      "inicio": 13.16,
+      "fin": 13.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 13.58,
+      "fin": 13.76
+    },
+    {
+      "texto": "amperios.",
+      "inicio": 13.92,
+      "fin": 14.8
+    },
+    {
+      "texto": "¿Qué",
+      "inicio": 15.36,
+      "fin": 16.0
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 16.057,
+      "fin": 16.72
+    },
+    {
+      "texto": "necesitas?",
+      "inicio": 16.787,
+      "fin": 17.68
+    },
+    {
+      "texto": "A:",
+      "inicio": 18.24,
+      "fin": 18.88
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 19.024,
+      "fin": 20.0
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 20.04,
+      "fin": 20.56
+    },
+    {
+      "texto": "ohmios.",
+      "inicio": 20.693,
+      "fin": 21.44
+    },
+    {
+      "texto": "B:",
+      "inicio": 22.08,
+      "fin": 22.8
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 22.914,
+      "fin": 23.6
+    },
+    {
+      "texto": "coma",
+      "inicio": 23.664,
+      "fin": 23.92
+    },
+    {
+      "texto": "cinco",
+      "inicio": 24.013,
+      "fin": 24.48
+    },
+    {
+      "texto": "ohmios.",
+      "inicio": 24.64,
+      "fin": 26.08
+    },
+    {
+      "texto": "C:",
+      "inicio": 26.4,
+      "fin": 26.8
+    },
+    {
+      "texto": "cero",
+      "inicio": 27.12,
+      "fin": 27.6
+    },
+    {
+      "texto": "coma",
+      "inicio": 27.664,
+      "fin": 27.92
+    },
+    {
+      "texto": "treinta",
+      "inicio": 28.0,
+      "fin": 28.48
+    },
+    {
+      "texto": "y",
+      "inicio": 28.56,
+      "fin": 28.64
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.72,
+      "fin": 29.12
+    },
+    {
+      "texto": "ohmios.",
+      "inicio": 29.307,
+      "fin": 30.88
+    },
+    {
+      "texto": "Cinco",
+      "inicio": 31.06,
+      "fin": 31.68
+    },
+    {
+      "texto": "segundos.",
+      "inicio": 31.769,
+      "fin": 32.56
+    },
+    {
+      "texto": "¡La",
+      "inicio": 33.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 34.592,
+      "fin": 34.88
+    },
+    {
+      "texto": "es",
+      "inicio": 35.013,
+      "fin": 35.28
+    },
+    {
+      "texto": "la",
+      "inicio": 35.547,
+      "fin": 36.08
+    },
+    {
+      "texto": "A!",
+      "inicio": 36.28,
+      "fin": 36.64
+    },
+    {
+      "texto": "La",
+      "inicio": 36.853,
+      "fin": 37.28
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 37.349,
+      "fin": 38.08
+    },
+    {
+      "texto": "tiene",
+      "inicio": 38.133,
+      "fin": 38.4
+    },
+    {
+      "texto": "que",
+      "inicio": 38.44,
+      "fin": 38.56
+    },
+    {
+      "texto": "quedarse",
+      "inicio": 38.608,
+      "fin": 39.04
+    },
+    {
+      "texto": "con",
+      "inicio": 39.12,
+      "fin": 39.36
+    },
+    {
+      "texto": "siete",
+      "inicio": 39.52,
+      "fin": 39.92
+    },
+    {
+      "texto": "voltios,",
+      "inicio": 40.0,
+      "fin": 40.88
+    },
+    {
+      "texto": "nueve",
+      "inicio": 40.96,
+      "fin": 41.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 41.373,
+      "fin": 41.84
+    },
+    {
+      "texto": "dos.",
+      "inicio": 41.92,
+      "fin": 42.4
+    },
+    {
+      "texto": "Y",
+      "inicio": 42.64,
+      "fin": 42.88
+    },
+    {
+      "texto": "siete",
+      "inicio": 42.96,
+      "fin": 43.36
+    },
+    {
+      "texto": "dividido",
+      "inicio": 43.467,
+      "fin": 44.24
+    },
+    {
+      "texto": "entre",
+      "inicio": 44.32,
+      "fin": 44.72
+    },
+    {
+      "texto": "cero",
+      "inicio": 44.8,
+      "fin": 45.04
+    },
+    {
+      "texto": "coma",
+      "inicio": 45.104,
+      "fin": 45.36
+    },
+    {
+      "texto": "cero",
+      "inicio": 45.4,
+      "fin": 45.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 45.58,
+      "fin": 45.76
+    },
+    {
+      "texto": "da",
+      "inicio": 46.08,
+      "fin": 46.72
+    },
+    {
+      "texto": "trescientos",
+      "inicio": 46.8,
+      "fin": 47.52
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 47.56,
+      "fin": 48.16
+    },
+    {
+      "texto": "ohmios.",
+      "inicio": 48.32,
+      "fin": 49.12
+    },
+    {
+      "texto": "Ese",
+      "inicio": 49.56,
+      "fin": 50.08
+    },
+    {
+      "texto": "valor",
+      "inicio": 50.147,
+      "fin": 50.48
+    },
+    {
+      "texto": "no",
+      "inicio": 50.587,
+      "fin": 50.8
+    },
+    {
+      "texto": "se",
+      "inicio": 50.853,
+      "fin": 50.96
+    },
+    {
+      "texto": "fabrica,",
+      "inicio": 51.029,
+      "fin": 52.0
+    },
+    {
+      "texto": "así",
+      "inicio": 52.06,
+      "fin": 52.24
+    },
+    {
+      "texto": "que",
+      "inicio": 52.28,
+      "fin": 52.4
+    },
+    {
+      "texto": "eliges",
+      "inicio": 52.448,
+      "fin": 52.88
+    },
+    {
+      "texto": "el",
+      "inicio": 52.933,
+      "fin": 53.04
+    },
+    {
+      "texto": "siguiente",
+      "inicio": 53.096,
+      "fin": 53.6
+    },
+    {
+      "texto": "más",
+      "inicio": 53.7,
+      "fin": 54.0
+    },
+    {
+      "texto": "alto,",
+      "inicio": 54.08,
+      "fin": 54.88
+    },
+    {
+      "texto": "cuatrocientos",
+      "inicio": 54.949,
+      "fin": 55.68
+    },
+    {
+      "texto": "setenta,",
+      "inicio": 55.72,
+      "fin": 56.4
+    },
+    {
+      "texto": "para",
+      "inicio": 56.48,
+      "fin": 56.8
+    },
+    {
+      "texto": "cuidar",
+      "inicio": 56.864,
+      "fin": 57.36
+    },
+    {
+      "texto": "el",
+      "inicio": 57.467,
+      "fin": 57.68
+    },
+    {
+      "texto": "LED.",
+      "inicio": 57.76,
+      "fin": 58.16
+    },
+    {
+      "texto": "Cuéntame",
+      "inicio": 58.453,
+      "fin": 59.36
+    },
+    {
+      "texto": "en",
+      "inicio": 59.387,
+      "fin": 59.44
+    },
+    {
+      "texto": "los",
+      "inicio": 59.46,
+      "fin": 59.52
+    },
+    {
+      "texto": "comentarios:",
+      "inicio": 59.587,
+      "fin": 60.4
+    },
+    {
+      "texto": "¿lo",
+      "inicio": 60.56,
+      "fin": 60.8
+    },
+    {
+      "texto": "calculaste",
+      "inicio": 60.846,
+      "fin": 61.36
+    },
+    {
+      "texto": "bien?",
+      "inicio": 61.424,
+      "fin": 61.84
+    }
+  ]
+}

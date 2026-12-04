@@ -1,0 +1,501 @@
+{
+  "num": "11",
+  "titulo": "Curiosidad histórica: el sabio que admiraba a las abejas",
+  "texto": "¡Portal del tiempo, activado! Destino: Alejandría, hace unos mil setecientos años. Aquí está Papo de Alejandría, un matemático griego. Le encantaban las abejas. Escribió que los hexágonos guardan más miel con la misma cera que los triángulos o los cuadrados. Durante siglos, los matemáticos sospecharon que el hexágono era la mejor forma de todas. Pero sospechar no es demostrar. Hasta que en mil novecientos noventa y nueve, un matemático llamado Thomas Hales lo demostró. Sofi se sorprende: ¿tanto tiempo? ¡Sí! Más de mil quinientos años. En matemáticas, una idea solo es segura cuando alguien la demuestra.",
+  "texto_tts": "{tempo}¡Portal del tiempo, activado! Destino: Alejandría, hace unos mil setecientos años.{/tempo} Aquí está Papo de Alejandría, un matemático griego. Le encantaban las abejas. Escribió que los hexágonos guardan más miel con la misma cera que los triángulos o los cuadrados. Durante siglos, los matemáticos sospecharon que el hexágono era la mejor forma de todas. Pero sospechar no es demostrar. Hasta que en mil novecientos noventa y nueve, un matemático llamado Thomas Hales lo demostró. Sofi se sorprende: ¿tanto tiempo? ¡Sí! Más de mil quinientos años. En matemáticas, una idea solo es segura cuando alguien la demuestra.",
+  "modelo": "eleven_v3",
+  "duracion": 43.947,
+  "palabras": [
+    {
+      "texto": "¡Portal",
+      "inicio": 0.0,
+      "fin": 0.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "del",
+      "inicio": 0.52,
+      "fin": 0.64,
+      "voz": "tempo"
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 0.731,
+      "fin": 1.44,
+      "voz": "tempo"
+    },
+    {
+      "texto": "activado!",
+      "inicio": 1.52,
+      "fin": 2.32,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Destino:",
+      "inicio": 2.56,
+      "fin": 3.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Alejandría,",
+      "inicio": 4.04,
+      "fin": 5.52,
+      "voz": "tempo"
+    },
+    {
+      "texto": "hace",
+      "inicio": 5.584,
+      "fin": 5.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "unos",
+      "inicio": 5.904,
+      "fin": 6.16,
+      "voz": "tempo"
+    },
+    {
+      "texto": "mil",
+      "inicio": 6.24,
+      "fin": 6.48,
+      "voz": "tempo"
+    },
+    {
+      "texto": "setecientos",
+      "inicio": 6.54,
+      "fin": 7.28,
+      "voz": "tempo"
+    },
+    {
+      "texto": "años.",
+      "inicio": 7.376,
+      "fin": 7.84,
+      "voz": "tempo"
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 8.107,
+      "fin": 8.387
+    },
+    {
+      "texto": "está",
+      "inicio": 8.411,
+      "fin": 8.507
+    },
+    {
+      "texto": "Papo",
+      "inicio": 8.587,
+      "fin": 8.907
+    },
+    {
+      "texto": "de",
+      "inicio": 8.934,
+      "fin": 8.987
+    },
+    {
+      "texto": "Alejandría,",
+      "inicio": 9.027,
+      "fin": 9.707
+    },
+    {
+      "texto": "un",
+      "inicio": 9.734,
+      "fin": 9.787
+    },
+    {
+      "texto": "matemático",
+      "inicio": 9.827,
+      "fin": 10.427
+    },
+    {
+      "texto": "griego.",
+      "inicio": 10.487,
+      "fin": 10.987
+    },
+    {
+      "texto": "Le",
+      "inicio": 11.094,
+      "fin": 11.307
+    },
+    {
+      "texto": "encantaban",
+      "inicio": 11.347,
+      "fin": 11.947
+    },
+    {
+      "texto": "las",
+      "inicio": 11.987,
+      "fin": 12.107
+    },
+    {
+      "texto": "abejas.",
+      "inicio": 12.187,
+      "fin": 12.827
+    },
+    {
+      "texto": "Escribió",
+      "inicio": 13.014,
+      "fin": 13.707
+    },
+    {
+      "texto": "que",
+      "inicio": 13.747,
+      "fin": 13.867
+    },
+    {
+      "texto": "los",
+      "inicio": 13.907,
+      "fin": 14.027
+    },
+    {
+      "texto": "hexágonos",
+      "inicio": 14.087,
+      "fin": 14.747
+    },
+    {
+      "texto": "guardan",
+      "inicio": 14.8,
+      "fin": 15.147
+    },
+    {
+      "texto": "más",
+      "inicio": 15.207,
+      "fin": 15.387
+    },
+    {
+      "texto": "miel",
+      "inicio": 15.467,
+      "fin": 15.787
+    },
+    {
+      "texto": "con",
+      "inicio": 15.847,
+      "fin": 16.027
+    },
+    {
+      "texto": "la",
+      "inicio": 16.054,
+      "fin": 16.107
+    },
+    {
+      "texto": "misma",
+      "inicio": 16.16,
+      "fin": 16.427
+    },
+    {
+      "texto": "cera",
+      "inicio": 16.507,
+      "fin": 16.747
+    },
+    {
+      "texto": "que",
+      "inicio": 16.767,
+      "fin": 16.827
+    },
+    {
+      "texto": "los",
+      "inicio": 16.867,
+      "fin": 16.987
+    },
+    {
+      "texto": "triángulos",
+      "inicio": 17.047,
+      "fin": 17.627
+    },
+    {
+      "texto": "o",
+      "inicio": 17.707,
+      "fin": 17.787
+    },
+    {
+      "texto": "los",
+      "inicio": 17.827,
+      "fin": 17.947
+    },
+    {
+      "texto": "cuadrados.",
+      "inicio": 18.0,
+      "fin": 18.747
+    },
+    {
+      "texto": "Durante",
+      "inicio": 18.947,
+      "fin": 19.867
+    },
+    {
+      "texto": "siglos,",
+      "inicio": 19.947,
+      "fin": 20.507
+    },
+    {
+      "texto": "los",
+      "inicio": 20.527,
+      "fin": 20.587
+    },
+    {
+      "texto": "matemáticos",
+      "inicio": 20.647,
+      "fin": 21.227
+    },
+    {
+      "texto": "sospecharon",
+      "inicio": 21.287,
+      "fin": 21.867
+    },
+    {
+      "texto": "que",
+      "inicio": 21.887,
+      "fin": 21.947
+    },
+    {
+      "texto": "el",
+      "inicio": 21.974,
+      "fin": 22.027
+    },
+    {
+      "texto": "hexágono",
+      "inicio": 22.107,
+      "fin": 22.667
+    },
+    {
+      "texto": "era",
+      "inicio": 22.727,
+      "fin": 22.907
+    },
+    {
+      "texto": "la",
+      "inicio": 22.934,
+      "fin": 22.987
+    },
+    {
+      "texto": "mejor",
+      "inicio": 23.054,
+      "fin": 23.387
+    },
+    {
+      "texto": "forma",
+      "inicio": 23.467,
+      "fin": 23.867
+    },
+    {
+      "texto": "de",
+      "inicio": 23.894,
+      "fin": 23.947
+    },
+    {
+      "texto": "todas.",
+      "inicio": 24.04,
+      "fin": 24.907
+    },
+    {
+      "texto": "Pero",
+      "inicio": 24.971,
+      "fin": 25.227
+    },
+    {
+      "texto": "sospechar",
+      "inicio": 25.287,
+      "fin": 25.867
+    },
+    {
+      "texto": "no",
+      "inicio": 25.947,
+      "fin": 26.107
+    },
+    {
+      "texto": "es",
+      "inicio": 26.16,
+      "fin": 26.267
+    },
+    {
+      "texto": "demostrar.",
+      "inicio": 26.315,
+      "fin": 27.307
+    },
+    {
+      "texto": "Hasta",
+      "inicio": 27.507,
+      "fin": 27.867
+    },
+    {
+      "texto": "que",
+      "inicio": 27.887,
+      "fin": 27.947
+    },
+    {
+      "texto": "en",
+      "inicio": 27.974,
+      "fin": 28.027
+    },
+    {
+      "texto": "mil",
+      "inicio": 28.067,
+      "fin": 28.187
+    },
+    {
+      "texto": "novecientos",
+      "inicio": 28.24,
+      "fin": 28.827
+    },
+    {
+      "texto": "noventa",
+      "inicio": 28.854,
+      "fin": 29.227
+    },
+    {
+      "texto": "y",
+      "inicio": 29.267,
+      "fin": 29.307
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 29.367,
+      "fin": 29.867
+    },
+    {
+      "texto": "un",
+      "inicio": 29.92,
+      "fin": 30.027
+    },
+    {
+      "texto": "matemático",
+      "inicio": 30.087,
+      "fin": 30.587
+    },
+    {
+      "texto": "llamado",
+      "inicio": 30.635,
+      "fin": 31.067
+    },
+    {
+      "texto": "Thomas",
+      "inicio": 31.124,
+      "fin": 31.467
+    },
+    {
+      "texto": "Hales",
+      "inicio": 31.547,
+      "fin": 32.027
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.08,
+      "fin": 32.187
+    },
+    {
+      "texto": "demostró.",
+      "inicio": 32.235,
+      "fin": 32.827
+    },
+    {
+      "texto": "Sofi",
+      "inicio": 33.087,
+      "fin": 33.947
+    },
+    {
+      "texto": "se",
+      "inicio": 34.0,
+      "fin": 34.107
+    },
+    {
+      "texto": "sorprende:",
+      "inicio": 34.167,
+      "fin": 34.827
+    },
+    {
+      "texto": "¿tanto",
+      "inicio": 35.027,
+      "fin": 35.627
+    },
+    {
+      "texto": "tiempo?",
+      "inicio": 35.696,
+      "fin": 36.267
+    },
+    {
+      "texto": "¡Sí!",
+      "inicio": 36.507,
+      "fin": 37.067
+    },
+    {
+      "texto": "Más",
+      "inicio": 37.247,
+      "fin": 37.787
+    },
+    {
+      "texto": "de",
+      "inicio": 37.84,
+      "fin": 37.947
+    },
+    {
+      "texto": "mil",
+      "inicio": 38.007,
+      "fin": 38.187
+    },
+    {
+      "texto": "quinientos",
+      "inicio": 38.267,
+      "fin": 38.907
+    },
+    {
+      "texto": "años.",
+      "inicio": 39.003,
+      "fin": 39.547
+    },
+    {
+      "texto": "En",
+      "inicio": 39.734,
+      "fin": 40.107
+    },
+    {
+      "texto": "matemáticas,",
+      "inicio": 40.147,
+      "fin": 40.987
+    },
+    {
+      "texto": "una",
+      "inicio": 41.027,
+      "fin": 41.147
+    },
+    {
+      "texto": "idea",
+      "inicio": 41.227,
+      "fin": 41.547
+    },
+    {
+      "texto": "solo",
+      "inicio": 41.611,
+      "fin": 41.867
+    },
+    {
+      "texto": "es",
+      "inicio": 41.894,
+      "fin": 41.947
+    },
+    {
+      "texto": "segura",
+      "inicio": 42.007,
+      "fin": 42.427
+    },
+    {
+      "texto": "cuando",
+      "inicio": 42.484,
+      "fin": 42.827
+    },
+    {
+      "texto": "alguien",
+      "inicio": 42.867,
+      "fin": 43.147
+    },
+    {
+      "texto": "la",
+      "inicio": 43.2,
+      "fin": 43.307
+    },
+    {
+      "texto": "demuestra.",
+      "inicio": 43.347,
+      "fin": 43.947
+    }
+  ]
+}

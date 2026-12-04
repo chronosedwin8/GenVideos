@@ -1,0 +1,620 @@
+{
+  "num": "09",
+  "titulo": "Aplicación: cómo suma un computador",
+  "texto": "Ahora, la magia. ¿Cómo suma un computador? En binario solo hay dos dígitos, así que uno más uno no puede dar dos. Da diez, que se lee uno cero: escribo cero y me llevo uno, como cuando sumas nueve más uno en decimal. Mira la tabla. La cifra de la suma vale uno cuando una sola de las entradas vale uno: eso es una XOR. Y el número que me llevo, el acarreo, vale uno solo cuando las dos entradas valen uno: eso es una AND. Con una XOR y una AND construyes un circuito que suma dos bits. Si encadenas muchos, sumas números enormes. Con sumas se hacen restas y multiplicaciones. Y así, de compuerta en compuerta, se construye un procesador.",
+  "texto_tts": "Ahora, la magia. ¿Cómo suma un computador? En binario solo hay dos dígitos, así que uno más uno no puede dar dos. Da diez, que se lee uno cero: escribo cero y me llevo uno, como cuando sumas nueve más uno en decimal. Mira la tabla. La cifra de la suma vale uno cuando una sola de las entradas vale uno: eso es una XOR. Y el número que me llevo, el acarreo, vale uno solo cuando las dos entradas valen uno: eso es una AND. Con una XOR y una AND construyes un circuito que suma dos bits. Si encadenas muchos, sumas números enormes. Con sumas se hacen restas y multiplicaciones. Y así, de compuerta en compuerta, se construye un procesador.",
+  "modelo": "eleven_v3",
+  "duracion": 48.24,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "la",
+      "inicio": 0.427,
+      "fin": 0.48
+    },
+    {
+      "texto": "magia.",
+      "inicio": 0.56,
+      "fin": 1.04
+    },
+    {
+      "texto": "¿Cómo",
+      "inicio": 1.4,
+      "fin": 1.92
+    },
+    {
+      "texto": "suma",
+      "inicio": 1.984,
+      "fin": 2.24
+    },
+    {
+      "texto": "un",
+      "inicio": 2.267,
+      "fin": 2.32
+    },
+    {
+      "texto": "computador?",
+      "inicio": 2.377,
+      "fin": 3.04
+    },
+    {
+      "texto": "En",
+      "inicio": 3.12,
+      "fin": 3.28
+    },
+    {
+      "texto": "binario",
+      "inicio": 3.34,
+      "fin": 3.84
+    },
+    {
+      "texto": "solo",
+      "inicio": 3.92,
+      "fin": 4.24
+    },
+    {
+      "texto": "hay",
+      "inicio": 4.26,
+      "fin": 4.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "dígitos,",
+      "inicio": 4.56,
+      "fin": 5.2
+    },
+    {
+      "texto": "así",
+      "inicio": 5.26,
+      "fin": 5.44
+    },
+    {
+      "texto": "que",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "uno",
+      "inicio": 5.66,
+      "fin": 5.84
+    },
+    {
+      "texto": "más",
+      "inicio": 5.9,
+      "fin": 6.08
+    },
+    {
+      "texto": "uno",
+      "inicio": 6.14,
+      "fin": 6.32
+    },
+    {
+      "texto": "no",
+      "inicio": 6.373,
+      "fin": 6.48
+    },
+    {
+      "texto": "puede",
+      "inicio": 6.52,
+      "fin": 6.72
+    },
+    {
+      "texto": "dar",
+      "inicio": 6.76,
+      "fin": 6.88
+    },
+    {
+      "texto": "dos.",
+      "inicio": 6.98,
+      "fin": 7.44
+    },
+    {
+      "texto": "Da",
+      "inicio": 7.6,
+      "fin": 7.92
+    },
+    {
+      "texto": "diez,",
+      "inicio": 7.98,
+      "fin": 8.4
+    },
+    {
+      "texto": "que",
+      "inicio": 8.54,
+      "fin": 8.96
+    },
+    {
+      "texto": "se",
+      "inicio": 9.013,
+      "fin": 9.12
+    },
+    {
+      "texto": "lee",
+      "inicio": 9.2,
+      "fin": 9.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 9.54,
+      "fin": 9.84
+    },
+    {
+      "texto": "cero:",
+      "inicio": 9.96,
+      "fin": 10.96
+    },
+    {
+      "texto": "escribo",
+      "inicio": 11.013,
+      "fin": 11.44
+    },
+    {
+      "texto": "cero",
+      "inicio": 11.52,
+      "fin": 11.84
+    },
+    {
+      "texto": "y",
+      "inicio": 11.92,
+      "fin": 12.0
+    },
+    {
+      "texto": "me",
+      "inicio": 12.053,
+      "fin": 12.16
+    },
+    {
+      "texto": "llevo",
+      "inicio": 12.2,
+      "fin": 12.48
+    },
+    {
+      "texto": "uno,",
+      "inicio": 12.54,
+      "fin": 12.96
+    },
+    {
+      "texto": "como",
+      "inicio": 12.992,
+      "fin": 13.12
+    },
+    {
+      "texto": "cuando",
+      "inicio": 13.166,
+      "fin": 13.44
+    },
+    {
+      "texto": "sumas",
+      "inicio": 13.5,
+      "fin": 13.84
+    },
+    {
+      "texto": "nueve",
+      "inicio": 13.9,
+      "fin": 14.28
+    },
+    {
+      "texto": "más",
+      "inicio": 14.33,
+      "fin": 14.48
+    },
+    {
+      "texto": "uno",
+      "inicio": 14.5,
+      "fin": 14.56
+    },
+    {
+      "texto": "en",
+      "inicio": 14.613,
+      "fin": 14.72
+    },
+    {
+      "texto": "decimal.",
+      "inicio": 14.78,
+      "fin": 15.201
+    },
+    {
+      "texto": "Mira",
+      "inicio": 15.72,
+      "fin": 16.32
+    },
+    {
+      "texto": "la",
+      "inicio": 16.347,
+      "fin": 16.4
+    },
+    {
+      "texto": "tabla.",
+      "inicio": 16.467,
+      "fin": 16.88
+    },
+    {
+      "texto": "La",
+      "inicio": 16.96,
+      "fin": 17.12
+    },
+    {
+      "texto": "cifra",
+      "inicio": 17.2,
+      "fin": 17.52
+    },
+    {
+      "texto": "de",
+      "inicio": 17.547,
+      "fin": 17.6
+    },
+    {
+      "texto": "la",
+      "inicio": 17.627,
+      "fin": 17.68
+    },
+    {
+      "texto": "suma",
+      "inicio": 17.744,
+      "fin": 18.0
+    },
+    {
+      "texto": "vale",
+      "inicio": 18.064,
+      "fin": 18.32
+    },
+    {
+      "texto": "uno",
+      "inicio": 18.4,
+      "fin": 18.64
+    },
+    {
+      "texto": "cuando",
+      "inicio": 18.731,
+      "fin": 19.28
+    },
+    {
+      "texto": "una",
+      "inicio": 19.34,
+      "fin": 19.52
+    },
+    {
+      "texto": "sola",
+      "inicio": 19.584,
+      "fin": 19.84
+    },
+    {
+      "texto": "de",
+      "inicio": 19.867,
+      "fin": 19.92
+    },
+    {
+      "texto": "las",
+      "inicio": 19.96,
+      "fin": 20.08
+    },
+    {
+      "texto": "entradas",
+      "inicio": 20.144,
+      "fin": 20.64
+    },
+    {
+      "texto": "vale",
+      "inicio": 20.704,
+      "fin": 20.96
+    },
+    {
+      "texto": "uno:",
+      "inicio": 21.04,
+      "fin": 21.68
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.74,
+      "fin": 21.92
+    },
+    {
+      "texto": "es",
+      "inicio": 21.947,
+      "fin": 22.0
+    },
+    {
+      "texto": "una",
+      "inicio": 22.04,
+      "fin": 22.16
+    },
+    {
+      "texto": "XOR.",
+      "inicio": 22.34,
+      "fin": 22.96
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.28,
+      "fin": 23.6
+    },
+    {
+      "texto": "el",
+      "inicio": 23.627,
+      "fin": 23.68
+    },
+    {
+      "texto": "número",
+      "inicio": 23.726,
+      "fin": 24.0
+    },
+    {
+      "texto": "que",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "me",
+      "inicio": 24.187,
+      "fin": 24.24
+    },
+    {
+      "texto": "llevo,",
+      "inicio": 24.3,
+      "fin": 24.8
+    },
+    {
+      "texto": "el",
+      "inicio": 24.853,
+      "fin": 24.96
+    },
+    {
+      "texto": "acarreo,",
+      "inicio": 25.013,
+      "fin": 26.0
+    },
+    {
+      "texto": "vale",
+      "inicio": 26.048,
+      "fin": 26.24
+    },
+    {
+      "texto": "uno",
+      "inicio": 26.3,
+      "fin": 26.48
+    },
+    {
+      "texto": "solo",
+      "inicio": 26.544,
+      "fin": 26.8
+    },
+    {
+      "texto": "cuando",
+      "inicio": 26.846,
+      "fin": 27.12
+    },
+    {
+      "texto": "las",
+      "inicio": 27.18,
+      "fin": 27.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.42,
+      "fin": 27.6
+    },
+    {
+      "texto": "entradas",
+      "inicio": 27.664,
+      "fin": 28.16
+    },
+    {
+      "texto": "valen",
+      "inicio": 28.2,
+      "fin": 28.48
+    },
+    {
+      "texto": "uno:",
+      "inicio": 28.54,
+      "fin": 29.12
+    },
+    {
+      "texto": "eso",
+      "inicio": 29.18,
+      "fin": 29.36
+    },
+    {
+      "texto": "es",
+      "inicio": 29.387,
+      "fin": 29.44
+    },
+    {
+      "texto": "una",
+      "inicio": 29.48,
+      "fin": 29.6
+    },
+    {
+      "texto": "AND.",
+      "inicio": 29.76,
+      "fin": 30.32
+    },
+    {
+      "texto": "Con",
+      "inicio": 30.56,
+      "fin": 31.28
+    },
+    {
+      "texto": "una",
+      "inicio": 31.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "XOR",
+      "inicio": 31.6,
+      "fin": 32.08
+    },
+    {
+      "texto": "y",
+      "inicio": 32.2,
+      "fin": 32.32
+    },
+    {
+      "texto": "una",
+      "inicio": 32.38,
+      "fin": 32.56
+    },
+    {
+      "texto": "AND",
+      "inicio": 32.66,
+      "fin": 32.96
+    },
+    {
+      "texto": "construyes",
+      "inicio": 33.051,
+      "fin": 33.84
+    },
+    {
+      "texto": "un",
+      "inicio": 33.867,
+      "fin": 33.92
+    },
+    {
+      "texto": "circuito",
+      "inicio": 33.98,
+      "fin": 34.48
+    },
+    {
+      "texto": "que",
+      "inicio": 34.5,
+      "fin": 34.56
+    },
+    {
+      "texto": "suma",
+      "inicio": 34.64,
+      "fin": 34.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.04,
+      "fin": 35.28
+    },
+    {
+      "texto": "bits.",
+      "inicio": 35.392,
+      "fin": 36.0
+    },
+    {
+      "texto": "Si",
+      "inicio": 36.187,
+      "fin": 36.56
+    },
+    {
+      "texto": "encadenas",
+      "inicio": 36.62,
+      "fin": 37.2
+    },
+    {
+      "texto": "muchos,",
+      "inicio": 37.28,
+      "fin": 38.0
+    },
+    {
+      "texto": "sumas",
+      "inicio": 38.04,
+      "fin": 38.32
+    },
+    {
+      "texto": "números",
+      "inicio": 38.37,
+      "fin": 38.72
+    },
+    {
+      "texto": "enormes.",
+      "inicio": 38.827,
+      "fin": 39.76
+    },
+    {
+      "texto": "Con",
+      "inicio": 39.96,
+      "fin": 40.56
+    },
+    {
+      "texto": "sumas",
+      "inicio": 40.66,
+      "fin": 41.12
+    },
+    {
+      "texto": "se",
+      "inicio": 41.2,
+      "fin": 41.36
+    },
+    {
+      "texto": "hacen",
+      "inicio": 41.413,
+      "fin": 41.68
+    },
+    {
+      "texto": "restas",
+      "inicio": 41.76,
+      "fin": 42.32
+    },
+    {
+      "texto": "y",
+      "inicio": 42.4,
+      "fin": 42.48
+    },
+    {
+      "texto": "multiplicaciones.",
+      "inicio": 42.528,
+      "fin": 43.76
+    },
+    {
+      "texto": "Y",
+      "inicio": 44.04,
+      "fin": 44.32
+    },
+    {
+      "texto": "así,",
+      "inicio": 44.4,
+      "fin": 44.72
+    },
+    {
+      "texto": "de",
+      "inicio": 44.827,
+      "fin": 45.04
+    },
+    {
+      "texto": "compuerta",
+      "inicio": 45.104,
+      "fin": 45.6
+    },
+    {
+      "texto": "en",
+      "inicio": 45.627,
+      "fin": 45.68
+    },
+    {
+      "texto": "compuerta,",
+      "inicio": 45.728,
+      "fin": 46.4
+    },
+    {
+      "texto": "se",
+      "inicio": 46.533,
+      "fin": 46.8
+    },
+    {
+      "texto": "construye",
+      "inicio": 46.846,
+      "fin": 47.36
+    },
+    {
+      "texto": "un",
+      "inicio": 47.387,
+      "fin": 47.44
+    },
+    {
+      "texto": "procesador.",
+      "inicio": 47.497,
+      "fin": 48.24
+    }
+  ]
+}
