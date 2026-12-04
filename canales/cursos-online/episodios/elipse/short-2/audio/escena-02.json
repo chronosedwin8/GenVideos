@@ -1,0 +1,420 @@
+{
+  "num": "02",
+  "titulo": "El error y la corrección",
+  "texto": "Agrupamos y sacamos cuatro como factor común: cuatro, por x al cuadrado más cuatro x. Para completar el cuadrado sumamos cuatro dentro del paréntesis. Y aquí está el error: sumar solo cuatro al otro lado. Ese paréntesis está multiplicado por cuatro, así que en realidad sumaste cuatro por cuatro, dieciséis. Veinte más dieciséis es treinta y seis. Dividimos entre treinta y seis, y queda x más dos al cuadrado sobre nueve, más y al cuadrado sobre treinta y seis, igual a uno.",
+  "texto_tts": "Agrupamos y sacamos cuatro como factor común: cuatro, por x al cuadrado más cuatro x. Para completar el cuadrado sumamos cuatro dentro del paréntesis. Y aquí está el error: sumar solo cuatro al otro lado. Ese paréntesis está multiplicado por cuatro, así que en realidad sumaste cuatro por cuatro, dieciséis. Veinte más dieciséis es treinta y seis. Dividimos entre treinta y seis, y queda x más dos al cuadrado sobre nueve, más y al cuadrado sobre treinta y seis, igual a uno.",
+  "modelo": "eleven_v3",
+  "duracion": 35.12,
+  "palabras": [
+    {
+      "texto": "Agrupamos",
+      "inicio": 0.0,
+      "fin": 0.72
+    },
+    {
+      "texto": "y",
+      "inicio": 0.8,
+      "fin": 0.88
+    },
+    {
+      "texto": "sacamos",
+      "inicio": 0.94,
+      "fin": 1.44
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 1.52,
+      "fin": 2.0
+    },
+    {
+      "texto": "como",
+      "inicio": 2.064,
+      "fin": 2.32
+    },
+    {
+      "texto": "factor",
+      "inicio": 2.377,
+      "fin": 2.72
+    },
+    {
+      "texto": "común:",
+      "inicio": 2.78,
+      "fin": 3.44
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 3.497,
+      "fin": 3.92
+    },
+    {
+      "texto": "por",
+      "inicio": 4.08,
+      "fin": 4.56
+    },
+    {
+      "texto": "x",
+      "inicio": 4.84,
+      "fin": 5.12
+    },
+    {
+      "texto": "al",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 5.253,
+      "fin": 5.76
+    },
+    {
+      "texto": "más",
+      "inicio": 5.9,
+      "fin": 6.32
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 6.4,
+      "fin": 6.88
+    },
+    {
+      "texto": "x.",
+      "inicio": 7.16,
+      "fin": 7.6
+    },
+    {
+      "texto": "Para",
+      "inicio": 7.76,
+      "fin": 8.4
+    },
+    {
+      "texto": "completar",
+      "inicio": 8.44,
+      "fin": 8.8
+    },
+    {
+      "texto": "el",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 8.987,
+      "fin": 9.44
+    },
+    {
+      "texto": "sumamos",
+      "inicio": 9.5,
+      "fin": 9.92
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 9.989,
+      "fin": 10.4
+    },
+    {
+      "texto": "dentro",
+      "inicio": 10.491,
+      "fin": 11.04
+    },
+    {
+      "texto": "del",
+      "inicio": 11.06,
+      "fin": 11.12
+    },
+    {
+      "texto": "paréntesis.",
+      "inicio": 11.18,
+      "fin": 12.0
+    },
+    {
+      "texto": "Y",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "aquí",
+      "inicio": 12.624,
+      "fin": 12.88
+    },
+    {
+      "texto": "está",
+      "inicio": 12.928,
+      "fin": 13.12
+    },
+    {
+      "texto": "el",
+      "inicio": 13.147,
+      "fin": 13.2
+    },
+    {
+      "texto": "error:",
+      "inicio": 13.253,
+      "fin": 13.6
+    },
+    {
+      "texto": "sumar",
+      "inicio": 13.7,
+      "fin": 14.16
+    },
+    {
+      "texto": "solo",
+      "inicio": 14.224,
+      "fin": 14.48
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 14.56,
+      "fin": 15.04
+    },
+    {
+      "texto": "al",
+      "inicio": 15.147,
+      "fin": 15.36
+    },
+    {
+      "texto": "otro",
+      "inicio": 15.408,
+      "fin": 15.6
+    },
+    {
+      "texto": "lado.",
+      "inicio": 15.68,
+      "fin": 16.08
+    },
+    {
+      "texto": "Ese",
+      "inicio": 16.36,
+      "fin": 16.8
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 16.84,
+      "fin": 17.36
+    },
+    {
+      "texto": "está",
+      "inicio": 17.408,
+      "fin": 17.6
+    },
+    {
+      "texto": "multiplicado",
+      "inicio": 17.64,
+      "fin": 18.16
+    },
+    {
+      "texto": "por",
+      "inicio": 18.2,
+      "fin": 18.32
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 18.389,
+      "fin": 19.12
+    },
+    {
+      "texto": "así",
+      "inicio": 19.18,
+      "fin": 19.36
+    },
+    {
+      "texto": "que",
+      "inicio": 19.38,
+      "fin": 19.44
+    },
+    {
+      "texto": "en",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "realidad",
+      "inicio": 19.564,
+      "fin": 19.92
+    },
+    {
+      "texto": "sumaste",
+      "inicio": 19.98,
+      "fin": 20.4
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 20.48,
+      "fin": 20.96
+    },
+    {
+      "texto": "por",
+      "inicio": 21.04,
+      "fin": 21.28
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 21.349,
+      "fin": 22.08
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 22.12,
+      "fin": 22.88
+    },
+    {
+      "texto": "Veinte",
+      "inicio": 23.12,
+      "fin": 23.76
+    },
+    {
+      "texto": "más",
+      "inicio": 23.8,
+      "fin": 23.92
+    },
+    {
+      "texto": "dieciséis",
+      "inicio": 23.96,
+      "fin": 24.48
+    },
+    {
+      "texto": "es",
+      "inicio": 24.533,
+      "fin": 24.64
+    },
+    {
+      "texto": "treinta",
+      "inicio": 24.66,
+      "fin": 24.96
+    },
+    {
+      "texto": "y",
+      "inicio": 25.06,
+      "fin": 25.16
+    },
+    {
+      "texto": "seis.",
+      "inicio": 25.2,
+      "fin": 25.44
+    },
+    {
+      "texto": "Dividimos",
+      "inicio": 25.6,
+      "fin": 26.4
+    },
+    {
+      "texto": "entre",
+      "inicio": 26.44,
+      "fin": 26.64
+    },
+    {
+      "texto": "treinta",
+      "inicio": 26.68,
+      "fin": 27.04
+    },
+    {
+      "texto": "y",
+      "inicio": 27.08,
+      "fin": 27.12
+    },
+    {
+      "texto": "seis,",
+      "inicio": 27.168,
+      "fin": 27.6
+    },
+    {
+      "texto": "y",
+      "inicio": 27.64,
+      "fin": 27.68
+    },
+    {
+      "texto": "queda",
+      "inicio": 27.747,
+      "fin": 28.08
+    },
+    {
+      "texto": "x",
+      "inicio": 28.36,
+      "fin": 28.64
+    },
+    {
+      "texto": "más",
+      "inicio": 28.68,
+      "fin": 28.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.88,
+      "fin": 29.12
+    },
+    {
+      "texto": "al",
+      "inicio": 29.253,
+      "fin": 29.52
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 29.573,
+      "fin": 30.0
+    },
+    {
+      "texto": "sobre",
+      "inicio": 30.04,
+      "fin": 30.24
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 30.32,
+      "fin": 31.2
+    },
+    {
+      "texto": "más",
+      "inicio": 31.26,
+      "fin": 31.44
+    },
+    {
+      "texto": "y",
+      "inicio": 31.56,
+      "fin": 31.68
+    },
+    {
+      "texto": "al",
+      "inicio": 31.733,
+      "fin": 31.84
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 31.893,
+      "fin": 32.48
+    },
+    {
+      "texto": "sobre",
+      "inicio": 32.52,
+      "fin": 32.72
+    },
+    {
+      "texto": "treinta",
+      "inicio": 32.76,
+      "fin": 33.04
+    },
+    {
+      "texto": "y",
+      "inicio": 33.12,
+      "fin": 33.2
+    },
+    {
+      "texto": "seis,",
+      "inicio": 33.248,
+      "fin": 33.84
+    },
+    {
+      "texto": "igual",
+      "inicio": 33.907,
+      "fin": 34.24
+    },
+    {
+      "texto": "a",
+      "inicio": 34.4,
+      "fin": 34.56
+    },
+    {
+      "texto": "uno.",
+      "inicio": 34.64,
+      "fin": 35.12
+    }
+  ]
+}

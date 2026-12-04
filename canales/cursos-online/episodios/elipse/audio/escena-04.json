@@ -1,0 +1,660 @@
+{
+  "num": "04",
+  "titulo": "Teorema: a² = b² + c²",
+  "texto": "Ahora, una relación que vamos a usar en el ejercicio. Mira el covértice B, en el extremo del eje menor. Está a la misma distancia de los dos focos, por simetría. Y por la definición, esas dos distancias suman dos a. Entonces cada una mide exactamente a. Ahora mira el triángulo que forman el centro, el foco F dos y el covértice. Es un triángulo rectángulo. Sus catetos miden c y b, y su hipotenusa mide a. Por el teorema de Pitágoras: a al cuadrado es igual a b al cuadrado más c al cuadrado. De aquí sale un corolario. Como la hipotenusa es el lado más largo, a es mayor que c, y también es mayor que b. Por eso, en la elipse, a siempre es el semieje mayor.",
+  "texto_tts": "Ahora, una relación que vamos a usar en el ejercicio. Mira el covértice B, en el extremo del eje menor. Está a la misma distancia de los dos focos, por simetría. Y por la definición, esas dos distancias suman dos a. Entonces cada una mide exactamente a. Ahora mira el triángulo que forman el centro, el foco F dos y el covértice. Es un triángulo rectángulo. Sus catetos miden c y b, y su hipotenusa mide a. Por el teorema de Pitágoras: a al cuadrado es igual a b al cuadrado más c al cuadrado. De aquí sale un corolario. Como la hipotenusa es el lado más largo, a es mayor que c, y también es mayor que b. Por eso, en la elipse, a siempre es el semieje mayor.",
+  "modelo": "eleven_v3",
+  "duracion": 43.76,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "una",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "relación",
+      "inicio": 0.604,
+      "fin": 0.96
+    },
+    {
+      "texto": "que",
+      "inicio": 0.98,
+      "fin": 1.04
+    },
+    {
+      "texto": "vamos",
+      "inicio": 1.093,
+      "fin": 1.36
+    },
+    {
+      "texto": "a",
+      "inicio": 1.4,
+      "fin": 1.44
+    },
+    {
+      "texto": "usar",
+      "inicio": 1.488,
+      "fin": 1.68
+    },
+    {
+      "texto": "en",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "el",
+      "inicio": 1.787,
+      "fin": 1.84
+    },
+    {
+      "texto": "ejercicio.",
+      "inicio": 1.904,
+      "fin": 2.64
+    },
+    {
+      "texto": "Mira",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "el",
+      "inicio": 2.987,
+      "fin": 3.04
+    },
+    {
+      "texto": "covértice",
+      "inicio": 3.08,
+      "fin": 3.68
+    },
+    {
+      "texto": "B,",
+      "inicio": 3.84,
+      "fin": 4.16
+    },
+    {
+      "texto": "en",
+      "inicio": 4.213,
+      "fin": 4.32
+    },
+    {
+      "texto": "el",
+      "inicio": 4.347,
+      "fin": 4.4
+    },
+    {
+      "texto": "extremo",
+      "inicio": 4.446,
+      "fin": 4.8
+    },
+    {
+      "texto": "del",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "eje",
+      "inicio": 5.0,
+      "fin": 5.12
+    },
+    {
+      "texto": "menor.",
+      "inicio": 5.187,
+      "fin": 5.84
+    },
+    {
+      "texto": "Está",
+      "inicio": 5.92,
+      "fin": 6.24
+    },
+    {
+      "texto": "a",
+      "inicio": 6.26,
+      "fin": 6.28
+    },
+    {
+      "texto": "la",
+      "inicio": 6.293,
+      "fin": 6.32
+    },
+    {
+      "texto": "misma",
+      "inicio": 6.373,
+      "fin": 6.64
+    },
+    {
+      "texto": "distancia",
+      "inicio": 6.68,
+      "fin": 7.04
+    },
+    {
+      "texto": "de",
+      "inicio": 7.067,
+      "fin": 7.12
+    },
+    {
+      "texto": "los",
+      "inicio": 7.16,
+      "fin": 7.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 7.32,
+      "fin": 7.44
+    },
+    {
+      "texto": "focos,",
+      "inicio": 7.52,
+      "fin": 8.08
+    },
+    {
+      "texto": "por",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "simetría.",
+      "inicio": 8.28,
+      "fin": 8.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 9.08,
+      "fin": 9.28
+    },
+    {
+      "texto": "por",
+      "inicio": 9.32,
+      "fin": 9.44
+    },
+    {
+      "texto": "la",
+      "inicio": 9.493,
+      "fin": 9.6
+    },
+    {
+      "texto": "definición,",
+      "inicio": 9.64,
+      "fin": 10.24
+    },
+    {
+      "texto": "esas",
+      "inicio": 10.304,
+      "fin": 10.56
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.6,
+      "fin": 10.72
+    },
+    {
+      "texto": "distancias",
+      "inicio": 10.768,
+      "fin": 11.36
+    },
+    {
+      "texto": "suman",
+      "inicio": 11.42,
+      "fin": 11.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 11.78,
+      "fin": 12.08
+    },
+    {
+      "texto": "a.",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 12.68,
+      "fin": 13.36
+    },
+    {
+      "texto": "cada",
+      "inicio": 13.408,
+      "fin": 13.6
+    },
+    {
+      "texto": "una",
+      "inicio": 13.68,
+      "fin": 13.92
+    },
+    {
+      "texto": "mide",
+      "inicio": 14.0,
+      "fin": 14.32
+    },
+    {
+      "texto": "exactamente",
+      "inicio": 14.4,
+      "fin": 15.2
+    },
+    {
+      "texto": "a.",
+      "inicio": 15.36,
+      "fin": 15.68
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 15.867,
+      "fin": 16.4
+    },
+    {
+      "texto": "mira",
+      "inicio": 16.44,
+      "fin": 16.6
+    },
+    {
+      "texto": "el",
+      "inicio": 16.613,
+      "fin": 16.64
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 16.68,
+      "fin": 17.04
+    },
+    {
+      "texto": "que",
+      "inicio": 17.08,
+      "fin": 17.2
+    },
+    {
+      "texto": "forman",
+      "inicio": 17.264,
+      "fin": 17.6
+    },
+    {
+      "texto": "el",
+      "inicio": 17.653,
+      "fin": 17.76
+    },
+    {
+      "texto": "centro,",
+      "inicio": 17.829,
+      "fin": 18.56
+    },
+    {
+      "texto": "el",
+      "inicio": 18.587,
+      "fin": 18.64
+    },
+    {
+      "texto": "foco",
+      "inicio": 18.72,
+      "fin": 19.04
+    },
+    {
+      "texto": "F",
+      "inicio": 19.2,
+      "fin": 19.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.44,
+      "fin": 19.68
+    },
+    {
+      "texto": "y",
+      "inicio": 19.84,
+      "fin": 20.0
+    },
+    {
+      "texto": "el",
+      "inicio": 20.027,
+      "fin": 20.08
+    },
+    {
+      "texto": "covértice.",
+      "inicio": 20.14,
+      "fin": 20.8
+    },
+    {
+      "texto": "Es",
+      "inicio": 20.933,
+      "fin": 21.2
+    },
+    {
+      "texto": "un",
+      "inicio": 21.227,
+      "fin": 21.28
+    },
+    {
+      "texto": "triángulo",
+      "inicio": 21.34,
+      "fin": 21.76
+    },
+    {
+      "texto": "rectángulo.",
+      "inicio": 21.824,
+      "fin": 22.48
+    },
+    {
+      "texto": "Sus",
+      "inicio": 22.56,
+      "fin": 22.8
+    },
+    {
+      "texto": "catetos",
+      "inicio": 22.86,
+      "fin": 23.28
+    },
+    {
+      "texto": "miden",
+      "inicio": 23.32,
+      "fin": 23.6
+    },
+    {
+      "texto": "c",
+      "inicio": 23.8,
+      "fin": 24.0
+    },
+    {
+      "texto": "y",
+      "inicio": 24.16,
+      "fin": 24.32
+    },
+    {
+      "texto": "b,",
+      "inicio": 24.44,
+      "fin": 24.64
+    },
+    {
+      "texto": "y",
+      "inicio": 24.84,
+      "fin": 25.04
+    },
+    {
+      "texto": "su",
+      "inicio": 25.067,
+      "fin": 25.12
+    },
+    {
+      "texto": "hipotenusa",
+      "inicio": 25.16,
+      "fin": 25.84
+    },
+    {
+      "texto": "mide",
+      "inicio": 25.96,
+      "fin": 26.32
+    },
+    {
+      "texto": "a.",
+      "inicio": 26.48,
+      "fin": 26.72
+    },
+    {
+      "texto": "Por",
+      "inicio": 26.86,
+      "fin": 27.28
+    },
+    {
+      "texto": "el",
+      "inicio": 27.307,
+      "fin": 27.36
+    },
+    {
+      "texto": "teorema",
+      "inicio": 27.387,
+      "fin": 27.68
+    },
+    {
+      "texto": "de",
+      "inicio": 27.707,
+      "fin": 27.76
+    },
+    {
+      "texto": "Pitágoras:",
+      "inicio": 27.82,
+      "fin": 28.4
+    },
+    {
+      "texto": "a",
+      "inicio": 28.56,
+      "fin": 28.72
+    },
+    {
+      "texto": "al",
+      "inicio": 28.747,
+      "fin": 28.8
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 28.853,
+      "fin": 29.36
+    },
+    {
+      "texto": "es",
+      "inicio": 29.44,
+      "fin": 29.6
+    },
+    {
+      "texto": "igual",
+      "inicio": 29.653,
+      "fin": 29.92
+    },
+    {
+      "texto": "a",
+      "inicio": 29.96,
+      "fin": 30.0
+    },
+    {
+      "texto": "b",
+      "inicio": 30.08,
+      "fin": 30.16
+    },
+    {
+      "texto": "al",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 30.347,
+      "fin": 30.88
+    },
+    {
+      "texto": "más",
+      "inicio": 30.96,
+      "fin": 31.2
+    },
+    {
+      "texto": "c",
+      "inicio": 31.32,
+      "fin": 31.44
+    },
+    {
+      "texto": "al",
+      "inicio": 31.467,
+      "fin": 31.52
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 31.573,
+      "fin": 32.16
+    },
+    {
+      "texto": "De",
+      "inicio": 32.293,
+      "fin": 32.56
+    },
+    {
+      "texto": "aquí",
+      "inicio": 32.624,
+      "fin": 32.88
+    },
+    {
+      "texto": "sale",
+      "inicio": 32.944,
+      "fin": 33.2
+    },
+    {
+      "texto": "un",
+      "inicio": 33.227,
+      "fin": 33.28
+    },
+    {
+      "texto": "corolario.",
+      "inicio": 33.32,
+      "fin": 33.92
+    },
+    {
+      "texto": "Como",
+      "inicio": 34.0,
+      "fin": 34.32
+    },
+    {
+      "texto": "la",
+      "inicio": 34.347,
+      "fin": 34.4
+    },
+    {
+      "texto": "hipotenusa",
+      "inicio": 34.44,
+      "fin": 35.04
+    },
+    {
+      "texto": "es",
+      "inicio": 35.12,
+      "fin": 35.28
+    },
+    {
+      "texto": "el",
+      "inicio": 35.307,
+      "fin": 35.36
+    },
+    {
+      "texto": "lado",
+      "inicio": 35.408,
+      "fin": 35.6
+    },
+    {
+      "texto": "más",
+      "inicio": 35.66,
+      "fin": 35.84
+    },
+    {
+      "texto": "largo,",
+      "inicio": 35.907,
+      "fin": 36.48
+    },
+    {
+      "texto": "a",
+      "inicio": 36.6,
+      "fin": 36.72
+    },
+    {
+      "texto": "es",
+      "inicio": 36.827,
+      "fin": 37.04
+    },
+    {
+      "texto": "mayor",
+      "inicio": 37.093,
+      "fin": 37.36
+    },
+    {
+      "texto": "que",
+      "inicio": 37.4,
+      "fin": 37.52
+    },
+    {
+      "texto": "c,",
+      "inicio": 37.64,
+      "fin": 37.84
+    },
+    {
+      "texto": "y",
+      "inicio": 38.0,
+      "fin": 38.16
+    },
+    {
+      "texto": "también",
+      "inicio": 38.23,
+      "fin": 38.72
+    },
+    {
+      "texto": "es",
+      "inicio": 38.773,
+      "fin": 38.88
+    },
+    {
+      "texto": "mayor",
+      "inicio": 38.947,
+      "fin": 39.28
+    },
+    {
+      "texto": "que",
+      "inicio": 39.3,
+      "fin": 39.36
+    },
+    {
+      "texto": "b.",
+      "inicio": 39.52,
+      "fin": 39.76
+    },
+    {
+      "texto": "Por",
+      "inicio": 39.86,
+      "fin": 40.16
+    },
+    {
+      "texto": "eso,",
+      "inicio": 40.24,
+      "fin": 40.56
+    },
+    {
+      "texto": "en",
+      "inicio": 40.613,
+      "fin": 40.72
+    },
+    {
+      "texto": "la",
+      "inicio": 40.747,
+      "fin": 40.8
+    },
+    {
+      "texto": "elipse,",
+      "inicio": 40.853,
+      "fin": 41.36
+    },
+    {
+      "texto": "a",
+      "inicio": 41.56,
+      "fin": 41.76
+    },
+    {
+      "texto": "siempre",
+      "inicio": 41.82,
+      "fin": 42.24
+    },
+    {
+      "texto": "es",
+      "inicio": 42.267,
+      "fin": 42.32
+    },
+    {
+      "texto": "el",
+      "inicio": 42.347,
+      "fin": 42.4
+    },
+    {
+      "texto": "semieje",
+      "inicio": 42.46,
+      "fin": 43.04
+    },
+    {
+      "texto": "mayor.",
+      "inicio": 43.133,
+      "fin": 43.76
+    }
+  ]
+}

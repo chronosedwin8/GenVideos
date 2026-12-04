@@ -1,0 +1,60 @@
+{
+  "titulo": "Focos, vértices y excentricidad de una elipse | Ejercicio resuelto",
+  "descripcion": "Representa gráficamente y halla los focos, los vértices y la excentricidad de la elipse 3x² + y² − 24x + 39 = 0. En este ejercicio resuelto paso a paso completamos el cuadrado, llegamos a la forma canónica (x − 4)²/3 + y²/9 = 1 y leemos todos sus elementos: centro C(4, 0), vértices (4, ±3), focos (4, ±√6) y excentricidad e = √6/3 ≈ 0,816. Antes demostramos de dónde sale la ecuación de la elipse y por qué a² = b² + c². Al final usamos la primera ley de Kepler para calcular a qué distancia del Sol pasa la Tierra en el perihelio de enero de 2027. Para estudiantes de 10.º y 11.º, preuniversitarios y aspirantes a exámenes de admisión.\n\nEn este video aprenderás:\n✅ La definición de elipse: d(P, F₁) + d(P, F₂) = 2a\n✅ Por qué a² = b² + c² (teorema de Pitágoras desde el covértice)\n✅ La demostración de la ecuación canónica x²/a² + y²/b² = 1\n✅ Cómo saber si la elipse es horizontal o vertical\n✅ Cómo pasar de la ecuación general a la canónica completando el cuadrado\n✅ Cómo hallar vértices, covértices, focos y excentricidad, y comprobarlos\n✅ Cómo graficar la elipse con la misma escala en los dos ejes\n✅ Perihelio y afelio de la Tierra con la primera ley de Kepler\n✅ Los 3 errores más comunes con la elipse\n\nEjercicio: 3x² + y² − 24x + 39 = 0\n3(x² − 8x) + y² = −39\n3(x² − 8x + 16) + y² = −39 + 3 · 16  →  3(x − 4)² + y² = 9\n(x − 4)²/3 + y²/9 = 1\nCentro: C(4, 0) · a = 3, b = √3, c = √6 (c² = a² − b² = 6) · eje mayor vertical\nVértices: V₁(4, 3), V₂(4, −3) · Covértices: (4 ± √3, 0) · Focos: F₁(4, √6), F₂(4, −√6)\nExcentricidad: e = c/a = √6/3 ≈ 0,816\n\nReto: halla el centro, los vértices, los focos y la excentricidad de x² + 4y² − 6x + 8y + 9 = 0. La respuesta está al final del video.\n\nCapítulos\n0:00 ¿Dónde están los focos?\n0:28 Lo que necesitas saber\n0:47 Definición de elipse\n1:43 Teorema: a² = b² + c²\n2:27 Demostración de la ecuación canónica\n3:48 Centro, orientación y excentricidad\n4:51 El plan en 6 pasos\n5:18 Paso 1: agrupar y factorizar\n5:56 Paso 2: completar el cuadrado\n6:38 Paso 3: forma canónica\n6:59 Paso 4: centro, a y b\n7:35 Paso 5: calcular c\n7:56 Paso 6: vértices, covértices y focos\n8:37 La excentricidad\n8:55 Comprobación\n9:40 Puntos extra para graficar\n10:29 La gráfica\n11:19 Problema aplicado: la órbita de la Tierra\n12:10 Perihelio y afelio\n13:26 Errores comunes\n14:24 Reto\n14:51 Resumen para copiar\n15:39 Respuesta del reto\n\n▶️ Video anterior · Cómo hallar el vértice de una parábola: https://www.youtube.com/watch?v=HEs77QJ3iVU\n📚 Cursos de Edwin Ortiz: https://www.edwinortiz.net/cursos/\n\nFuentes\nNASA NSSDC, Earth Fact Sheet (semieje mayor 149,598 millones de km; excentricidad 0,0167; perihelio 147,095 y afelio 152,100 millones de km): https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nEarthSky, «Earth at perihelion – closest to sun – on January 2-3» (perihelio del 3 de enero de 2027, 02:33 UTC, 147 104 598 km): https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/\nIMCCE, efemérides del perihelio 2026 y años siguientes: https://www.imcce.fr/newsletter/medias/2026/01/docs/Perihelie_2026_plus.pdf\nOpenStax, Precálculo 2e, sec. 10.1 «La elipse»: https://openstax.org/books/prec%C3%A1lculo-2ed/pages/10-1-la-elipse\nSwokowski, E. y Cole, J. Álgebra y trigonometría con geometría analítica. Cengage Learning.\nTodos los cálculos del video se verificaron con SymPy (Python).\n\nImágenes e íconos\n«Johann Kepler. Line engraving F» de autor desconocido, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía rawpixel: https://www.rawpixel.com/image/14011608/johann-kepler-line-engraving-mackenzie\n«NASA's SDO Collects Its 100 Millionth Image» de NASA Goddard Photo and Video, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía nasa: https://www.flickr.com/photos/24662369@N07/16139323700\n«NASA Blue Marble» de NASA Goddard Space Flight Center, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/35278629@N08/4442496969\nSonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774\nSonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288\nSonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107\nSonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nSi entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este.\n#Matemáticas #GeometríaAnalítica #EjercicioResuelto",
+  "tags": [
+    "elipse ejercicio resuelto",
+    "focos de una elipse",
+    "vértices de una elipse",
+    "excentricidad de la elipse",
+    "ecuación general de la elipse",
+    "forma canónica de la elipse",
+    "completar el cuadrado elipse",
+    "cómo graficar una elipse",
+    "elipse vertical",
+    "c² = a² − b²",
+    "geometría analítica",
+    "secciones cónicas",
+    "primera ley de Kepler",
+    "perihelio y afelio"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2026-12-11 17:00",
+  "playlist": "Geometría analítica",
+  "archivo": "render/elipse.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "Los focos de una elipse en un minuto #shorts",
+      "descripcion": "En x²/25 + y²/9 = 1, el mayor denominador está bajo x: la elipse es horizontal, a = 5 y b = 3. Con c² = a² − b² = 25 − 9 = 16, c = 4: los focos son F₁(−4, 0) y F₂(4, 0), y la excentricidad es 4/5. La prueba es el triángulo 3-4-5. El ejercicio completo, con la demostración y la gráfica, está en el canal Cursos online.\n\nImágenes e íconos: «Johann Kepler. Line engraving F» de autor desconocido, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía rawpixel: https://www.rawpixel.com/image/14011608/johann-kepler-line-engraving-mackenzie · «NASA's SDO Collects Its 100 Millionth Image» de NASA Goddard Photo and Video, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía nasa: https://www.flickr.com/photos/24662369@N07/16139323700 · «NASA Blue Marble» de NASA Goddard Space Flight Center, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/35278629@N08/4442496969 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "focos de una elipse",
+        "elipse",
+        "excentricidad",
+        "geometría analítica",
+        "shorts"
+      ],
+      "programar": "2026-12-12 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "El error al completar el cuadrado en la elipse #shorts",
+      "descripcion": "En 4x² + y² + 16x − 20 = 0, al completar el cuadrado dentro de 4(x² + 4x + 4), al otro lado se suma 4 · 4 = 16, no 4. Lo correcto: 4(x + 2)² + y² = 36, es decir, (x + 2)²/9 + y²/36 = 1, con centro (−2, 0) y vértice (−2, 6). Ejercicio completo en el canal Cursos online.\n\nImágenes e íconos: «Johann Kepler. Line engraving F» de autor desconocido, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía rawpixel: https://www.rawpixel.com/image/14011608/johann-kepler-line-engraving-mackenzie · «NASA's SDO Collects Its 100 Millionth Image» de NASA Goddard Photo and Video, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía nasa: https://www.flickr.com/photos/24662369@N07/16139323700 · «NASA Blue Marble» de NASA Goddard Space Flight Center, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), vía Flickr: https://www.flickr.com/photos/35278629@N08/4442496969 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "elipse",
+        "completar el cuadrado",
+        "errores comunes",
+        "forma canónica de la elipse",
+        "shorts"
+      ],
+      "programar": "2026-12-13 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

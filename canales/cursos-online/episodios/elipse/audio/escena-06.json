@@ -1,0 +1,860 @@
+{
+  "num": "06",
+  "titulo": "Centro (h, k), orientación y excentricidad",
+  "texto": "Si el centro no está en el origen sino en el punto h, k, basta trasladar: cambiamos x por x menos h, y y por y menos k. Además, la elipse puede estar acostada o de pie. La regla para saberlo sale del corolario: a es mayor que b, así que a al cuadrado es el mayor de los dos denominadores. Si el mayor denominador está debajo de x, el eje mayor es horizontal. Si está debajo de y, el eje mayor es vertical. Para una elipse vertical, los vértices están a a unidades arriba y abajo del centro. Los covértices, a b unidades a izquierda y derecha. Y los focos, a c unidades arriba y abajo, sobre el eje mayor. Por último, la excentricidad mide qué tan alargada es la elipse. Se define como e igual a c sobre a. Como c es menor que a, la excentricidad siempre está entre cero y uno. Cerca de cero, la elipse parece una circunferencia. Cerca de uno, se ve muy alargada.",
+  "texto_tts": "Si el centro no está en el origen sino en el punto h, k, basta trasladar: cambiamos x por x menos h, y y por y menos k. Además, la elipse puede estar acostada o de pie. La regla para saberlo sale del corolario: a es mayor que b, así que a al cuadrado es el mayor de los dos denominadores. Si el mayor denominador está debajo de x, el eje mayor es horizontal. Si está debajo de y, el eje mayor es vertical. Para una elipse vertical, los vértices están a a unidades arriba y abajo del centro. Los covértices, a b unidades a izquierda y derecha. Y los focos, a c unidades arriba y abajo, sobre el eje mayor. Por último, la excentricidad mide qué tan alargada es la elipse. Se define como e igual a c sobre a. Como c es menor que a, la excentricidad siempre está entre cero y uno. Cerca de cero, la elipse parece una circunferencia. Cerca de uno, se ve muy alargada.",
+  "modelo": "eleven_v3",
+  "duracion": 62.64,
+  "palabras": [
+    {
+      "texto": "Si",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "el",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "centro",
+      "inicio": 0.309,
+      "fin": 0.72
+    },
+    {
+      "texto": "no",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "está",
+      "inicio": 0.928,
+      "fin": 1.12
+    },
+    {
+      "texto": "en",
+      "inicio": 1.147,
+      "fin": 1.2
+    },
+    {
+      "texto": "el",
+      "inicio": 1.227,
+      "fin": 1.28
+    },
+    {
+      "texto": "origen",
+      "inicio": 1.337,
+      "fin": 1.68
+    },
+    {
+      "texto": "sino",
+      "inicio": 1.744,
+      "fin": 2.0
+    },
+    {
+      "texto": "en",
+      "inicio": 2.027,
+      "fin": 2.08
+    },
+    {
+      "texto": "el",
+      "inicio": 2.107,
+      "fin": 2.16
+    },
+    {
+      "texto": "punto",
+      "inicio": 2.227,
+      "fin": 2.56
+    },
+    {
+      "texto": "h,",
+      "inicio": 2.76,
+      "fin": 3.04
+    },
+    {
+      "texto": "k,",
+      "inicio": 3.12,
+      "fin": 3.68
+    },
+    {
+      "texto": "basta",
+      "inicio": 3.72,
+      "fin": 4.0
+    },
+    {
+      "texto": "trasladar:",
+      "inicio": 4.048,
+      "fin": 4.64
+    },
+    {
+      "texto": "cambiamos",
+      "inicio": 4.72,
+      "fin": 5.36
+    },
+    {
+      "texto": "x",
+      "inicio": 5.64,
+      "fin": 5.92
+    },
+    {
+      "texto": "por",
+      "inicio": 5.96,
+      "fin": 6.08
+    },
+    {
+      "texto": "x",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 6.36,
+      "fin": 6.56
+    },
+    {
+      "texto": "h,",
+      "inicio": 6.76,
+      "fin": 7.04
+    },
+    {
+      "texto": "y",
+      "inicio": 7.32,
+      "fin": 7.6
+    },
+    {
+      "texto": "y",
+      "inicio": 7.76,
+      "fin": 7.92
+    },
+    {
+      "texto": "por",
+      "inicio": 8.0,
+      "fin": 8.24
+    },
+    {
+      "texto": "y",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 8.533,
+      "fin": 8.8
+    },
+    {
+      "texto": "k.",
+      "inicio": 8.96,
+      "fin": 9.28
+    },
+    {
+      "texto": "Además,",
+      "inicio": 9.417,
+      "fin": 10.4
+    },
+    {
+      "texto": "la",
+      "inicio": 10.427,
+      "fin": 10.48
+    },
+    {
+      "texto": "elipse",
+      "inicio": 10.533,
+      "fin": 10.88
+    },
+    {
+      "texto": "puede",
+      "inicio": 10.92,
+      "fin": 11.12
+    },
+    {
+      "texto": "estar",
+      "inicio": 11.16,
+      "fin": 11.36
+    },
+    {
+      "texto": "acostada",
+      "inicio": 11.413,
+      "fin": 11.92
+    },
+    {
+      "texto": "o",
+      "inicio": 12.04,
+      "fin": 12.16
+    },
+    {
+      "texto": "de",
+      "inicio": 12.187,
+      "fin": 12.24
+    },
+    {
+      "texto": "pie.",
+      "inicio": 12.32,
+      "fin": 12.64
+    },
+    {
+      "texto": "La",
+      "inicio": 12.827,
+      "fin": 13.2
+    },
+    {
+      "texto": "regla",
+      "inicio": 13.26,
+      "fin": 13.6
+    },
+    {
+      "texto": "para",
+      "inicio": 13.632,
+      "fin": 13.76
+    },
+    {
+      "texto": "saberlo",
+      "inicio": 13.827,
+      "fin": 14.32
+    },
+    {
+      "texto": "sale",
+      "inicio": 14.384,
+      "fin": 14.64
+    },
+    {
+      "texto": "del",
+      "inicio": 14.68,
+      "fin": 14.8
+    },
+    {
+      "texto": "corolario:",
+      "inicio": 14.84,
+      "fin": 15.76
+    },
+    {
+      "texto": "a",
+      "inicio": 15.84,
+      "fin": 15.92
+    },
+    {
+      "texto": "es",
+      "inicio": 16.0,
+      "fin": 16.16
+    },
+    {
+      "texto": "mayor",
+      "inicio": 16.213,
+      "fin": 16.48
+    },
+    {
+      "texto": "que",
+      "inicio": 16.5,
+      "fin": 16.56
+    },
+    {
+      "texto": "b,",
+      "inicio": 16.68,
+      "fin": 17.2
+    },
+    {
+      "texto": "así",
+      "inicio": 17.26,
+      "fin": 17.44
+    },
+    {
+      "texto": "que",
+      "inicio": 17.5,
+      "fin": 17.68
+    },
+    {
+      "texto": "a",
+      "inicio": 17.8,
+      "fin": 17.92
+    },
+    {
+      "texto": "al",
+      "inicio": 17.973,
+      "fin": 18.08
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 18.133,
+      "fin": 18.64
+    },
+    {
+      "texto": "es",
+      "inicio": 18.72,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "mayor",
+      "inicio": 19.04,
+      "fin": 19.44
+    },
+    {
+      "texto": "de",
+      "inicio": 19.493,
+      "fin": 19.6
+    },
+    {
+      "texto": "los",
+      "inicio": 19.64,
+      "fin": 19.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 19.8,
+      "fin": 19.92
+    },
+    {
+      "texto": "denominadores.",
+      "inicio": 19.96,
+      "fin": 20.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 20.907,
+      "fin": 21.28
+    },
+    {
+      "texto": "el",
+      "inicio": 21.307,
+      "fin": 21.36
+    },
+    {
+      "texto": "mayor",
+      "inicio": 21.413,
+      "fin": 21.68
+    },
+    {
+      "texto": "denominador",
+      "inicio": 21.73,
+      "fin": 22.4
+    },
+    {
+      "texto": "está",
+      "inicio": 22.464,
+      "fin": 22.72
+    },
+    {
+      "texto": "debajo",
+      "inicio": 22.76,
+      "fin": 23.04
+    },
+    {
+      "texto": "de",
+      "inicio": 23.093,
+      "fin": 23.2
+    },
+    {
+      "texto": "x,",
+      "inicio": 23.44,
+      "fin": 23.92
+    },
+    {
+      "texto": "el",
+      "inicio": 23.973,
+      "fin": 24.08
+    },
+    {
+      "texto": "eje",
+      "inicio": 24.12,
+      "fin": 24.24
+    },
+    {
+      "texto": "mayor",
+      "inicio": 24.307,
+      "fin": 24.64
+    },
+    {
+      "texto": "es",
+      "inicio": 24.72,
+      "fin": 24.88
+    },
+    {
+      "texto": "horizontal.",
+      "inicio": 24.945,
+      "fin": 25.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 25.813,
+      "fin": 26.08
+    },
+    {
+      "texto": "está",
+      "inicio": 26.128,
+      "fin": 26.32
+    },
+    {
+      "texto": "debajo",
+      "inicio": 26.36,
+      "fin": 26.72
+    },
+    {
+      "texto": "de",
+      "inicio": 26.747,
+      "fin": 26.8
+    },
+    {
+      "texto": "y,",
+      "inicio": 26.96,
+      "fin": 27.36
+    },
+    {
+      "texto": "el",
+      "inicio": 27.413,
+      "fin": 27.52
+    },
+    {
+      "texto": "eje",
+      "inicio": 27.56,
+      "fin": 27.76
+    },
+    {
+      "texto": "mayor",
+      "inicio": 27.827,
+      "fin": 28.16
+    },
+    {
+      "texto": "es",
+      "inicio": 28.24,
+      "fin": 28.4
+    },
+    {
+      "texto": "vertical.",
+      "inicio": 28.462,
+      "fin": 29.04
+    },
+    {
+      "texto": "Para",
+      "inicio": 29.152,
+      "fin": 29.6
+    },
+    {
+      "texto": "una",
+      "inicio": 29.66,
+      "fin": 29.84
+    },
+    {
+      "texto": "elipse",
+      "inicio": 29.867,
+      "fin": 30.16
+    },
+    {
+      "texto": "vertical,",
+      "inicio": 30.222,
+      "fin": 31.04
+    },
+    {
+      "texto": "los",
+      "inicio": 31.08,
+      "fin": 31.2
+    },
+    {
+      "texto": "vértices",
+      "inicio": 31.253,
+      "fin": 31.76
+    },
+    {
+      "texto": "están",
+      "inicio": 31.84,
+      "fin": 32.24
+    },
+    {
+      "texto": "a",
+      "inicio": 32.4,
+      "fin": 32.56
+    },
+    {
+      "texto": "a",
+      "inicio": 32.68,
+      "fin": 32.8
+    },
+    {
+      "texto": "unidades",
+      "inicio": 32.853,
+      "fin": 33.28
+    },
+    {
+      "texto": "arriba",
+      "inicio": 33.333,
+      "fin": 33.76
+    },
+    {
+      "texto": "y",
+      "inicio": 33.84,
+      "fin": 33.92
+    },
+    {
+      "texto": "abajo",
+      "inicio": 33.973,
+      "fin": 34.32
+    },
+    {
+      "texto": "del",
+      "inicio": 34.36,
+      "fin": 34.48
+    },
+    {
+      "texto": "centro.",
+      "inicio": 34.549,
+      "fin": 35.04
+    },
+    {
+      "texto": "Los",
+      "inicio": 35.18,
+      "fin": 35.6
+    },
+    {
+      "texto": "covértices,",
+      "inicio": 35.66,
+      "fin": 36.4
+    },
+    {
+      "texto": "a",
+      "inicio": 36.6,
+      "fin": 36.8
+    },
+    {
+      "texto": "b",
+      "inicio": 36.88,
+      "fin": 36.96
+    },
+    {
+      "texto": "unidades",
+      "inicio": 37.022,
+      "fin": 37.52
+    },
+    {
+      "texto": "a",
+      "inicio": 37.6,
+      "fin": 37.68
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 37.76,
+      "fin": 38.32
+    },
+    {
+      "texto": "y",
+      "inicio": 38.4,
+      "fin": 38.48
+    },
+    {
+      "texto": "derecha.",
+      "inicio": 38.528,
+      "fin": 39.04
+    },
+    {
+      "texto": "Y",
+      "inicio": 39.24,
+      "fin": 39.44
+    },
+    {
+      "texto": "los",
+      "inicio": 39.5,
+      "fin": 39.68
+    },
+    {
+      "texto": "focos,",
+      "inicio": 39.76,
+      "fin": 40.16
+    },
+    {
+      "texto": "a",
+      "inicio": 40.4,
+      "fin": 40.64
+    },
+    {
+      "texto": "c",
+      "inicio": 40.72,
+      "fin": 40.8
+    },
+    {
+      "texto": "unidades",
+      "inicio": 40.862,
+      "fin": 41.36
+    },
+    {
+      "texto": "arriba",
+      "inicio": 41.467,
+      "fin": 41.84
+    },
+    {
+      "texto": "y",
+      "inicio": 41.88,
+      "fin": 41.92
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 42.0,
+      "fin": 42.48
+    },
+    {
+      "texto": "sobre",
+      "inicio": 42.56,
+      "fin": 42.96
+    },
+    {
+      "texto": "el",
+      "inicio": 42.987,
+      "fin": 43.04
+    },
+    {
+      "texto": "eje",
+      "inicio": 43.08,
+      "fin": 43.28
+    },
+    {
+      "texto": "mayor.",
+      "inicio": 43.347,
+      "fin": 43.76
+    },
+    {
+      "texto": "Por",
+      "inicio": 43.92,
+      "fin": 44.4
+    },
+    {
+      "texto": "último,",
+      "inicio": 44.457,
+      "fin": 45.12
+    },
+    {
+      "texto": "la",
+      "inicio": 45.147,
+      "fin": 45.2
+    },
+    {
+      "texto": "excentricidad",
+      "inicio": 45.253,
+      "fin": 46.08
+    },
+    {
+      "texto": "mide",
+      "inicio": 46.2,
+      "fin": 46.56
+    },
+    {
+      "texto": "qué",
+      "inicio": 46.62,
+      "fin": 46.8
+    },
+    {
+      "texto": "tan",
+      "inicio": 46.84,
+      "fin": 46.96
+    },
+    {
+      "texto": "alargada",
+      "inicio": 47.013,
+      "fin": 47.44
+    },
+    {
+      "texto": "es",
+      "inicio": 47.467,
+      "fin": 47.52
+    },
+    {
+      "texto": "la",
+      "inicio": 47.547,
+      "fin": 47.6
+    },
+    {
+      "texto": "elipse.",
+      "inicio": 47.653,
+      "fin": 48.16
+    },
+    {
+      "texto": "Se",
+      "inicio": 48.32,
+      "fin": 48.64
+    },
+    {
+      "texto": "define",
+      "inicio": 48.709,
+      "fin": 49.12
+    },
+    {
+      "texto": "como",
+      "inicio": 49.168,
+      "fin": 49.36
+    },
+    {
+      "texto": "e",
+      "inicio": 49.56,
+      "fin": 49.76
+    },
+    {
+      "texto": "igual",
+      "inicio": 49.84,
+      "fin": 50.24
+    },
+    {
+      "texto": "a",
+      "inicio": 50.28,
+      "fin": 50.32
+    },
+    {
+      "texto": "c",
+      "inicio": 50.48,
+      "fin": 50.64
+    },
+    {
+      "texto": "sobre",
+      "inicio": 50.707,
+      "fin": 51.04
+    },
+    {
+      "texto": "a.",
+      "inicio": 51.16,
+      "fin": 51.36
+    },
+    {
+      "texto": "Como",
+      "inicio": 51.488,
+      "fin": 52.0
+    },
+    {
+      "texto": "c",
+      "inicio": 52.16,
+      "fin": 52.32
+    },
+    {
+      "texto": "es",
+      "inicio": 52.4,
+      "fin": 52.56
+    },
+    {
+      "texto": "menor",
+      "inicio": 52.613,
+      "fin": 52.88
+    },
+    {
+      "texto": "que",
+      "inicio": 52.92,
+      "fin": 53.04
+    },
+    {
+      "texto": "a,",
+      "inicio": 53.16,
+      "fin": 53.6
+    },
+    {
+      "texto": "la",
+      "inicio": 53.627,
+      "fin": 53.68
+    },
+    {
+      "texto": "excentricidad",
+      "inicio": 53.733,
+      "fin": 54.56
+    },
+    {
+      "texto": "siempre",
+      "inicio": 54.61,
+      "fin": 54.96
+    },
+    {
+      "texto": "está",
+      "inicio": 55.008,
+      "fin": 55.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 55.267,
+      "fin": 55.6
+    },
+    {
+      "texto": "cero",
+      "inicio": 55.68,
+      "fin": 55.92
+    },
+    {
+      "texto": "y",
+      "inicio": 56.04,
+      "fin": 56.16
+    },
+    {
+      "texto": "uno.",
+      "inicio": 56.22,
+      "fin": 56.48
+    },
+    {
+      "texto": "Cerca",
+      "inicio": 56.68,
+      "fin": 57.36
+    },
+    {
+      "texto": "de",
+      "inicio": 57.387,
+      "fin": 57.44
+    },
+    {
+      "texto": "cero,",
+      "inicio": 57.56,
+      "fin": 57.92
+    },
+    {
+      "texto": "la",
+      "inicio": 58.027,
+      "fin": 58.24
+    },
+    {
+      "texto": "elipse",
+      "inicio": 58.293,
+      "fin": 58.56
+    },
+    {
+      "texto": "parece",
+      "inicio": 58.617,
+      "fin": 58.96
+    },
+    {
+      "texto": "una",
+      "inicio": 58.98,
+      "fin": 59.04
+    },
+    {
+      "texto": "circunferencia.",
+      "inicio": 59.088,
+      "fin": 60.0
+    },
+    {
+      "texto": "Cerca",
+      "inicio": 60.14,
+      "fin": 60.64
+    },
+    {
+      "texto": "de",
+      "inicio": 60.667,
+      "fin": 60.72
+    },
+    {
+      "texto": "uno,",
+      "inicio": 60.8,
+      "fin": 61.2
+    },
+    {
+      "texto": "se",
+      "inicio": 61.227,
+      "fin": 61.28
+    },
+    {
+      "texto": "ve",
+      "inicio": 61.36,
+      "fin": 61.52
+    },
+    {
+      "texto": "muy",
+      "inicio": 61.62,
+      "fin": 61.92
+    },
+    {
+      "texto": "alargada.",
+      "inicio": 62.0,
+      "fin": 62.64
+    }
+  ]
+}

@@ -1,0 +1,775 @@
+{
+  "num": "03",
+  "titulo": "Definición de elipse",
+  "texto": "Empecemos por la definición. Una elipse es el conjunto de todos los puntos del plano cuya suma de distancias a dos puntos fijos es constante. Esos dos puntos fijos se llaman focos: F uno y F dos. A esa suma constante la llamamos dos a. La distancia entre los focos la llamamos dos c. Y para que exista la curva, dos a tiene que ser mayor que dos c. Así se dibuja con una cuerda y dos estacas: la cuerda mide dos a, y al tensarla con el lápiz, la suma de las dos partes nunca cambia. El punto medio entre los focos es el centro. La recta que pasa por los focos corta la elipse en dos puntos llamados vértices. El segmento entre ellos es el eje mayor, y mide dos a. El eje menor es perpendicular, pasa por el centro, y sus extremos se llaman covértices. Su longitud es dos b.",
+  "texto_tts": "Empecemos por la definición. Una elipse es el conjunto de todos los puntos del plano cuya suma de distancias a dos puntos fijos es constante. Esos dos puntos fijos se llaman focos: F uno y F dos. A esa suma constante la llamamos dos a. La distancia entre los focos la llamamos dos c. Y para que exista la curva, dos a tiene que ser mayor que dos c. Así se dibuja con una cuerda y dos estacas: la cuerda mide dos a, y al tensarla con el lápiz, la suma de las dos partes nunca cambia. El punto medio entre los focos es el centro. La recta que pasa por los focos corta la elipse en dos puntos llamados vértices. El segmento entre ellos es el eje mayor, y mide dos a. El eje menor es perpendicular, pasa por el centro, y sus extremos se llaman covértices. Su longitud es dos b.",
+  "modelo": "eleven_v3",
+  "duracion": 55.6,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "por",
+      "inicio": 0.44,
+      "fin": 0.56
+    },
+    {
+      "texto": "la",
+      "inicio": 0.587,
+      "fin": 0.64
+    },
+    {
+      "texto": "definición.",
+      "inicio": 0.693,
+      "fin": 1.52
+    },
+    {
+      "texto": "Una",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "elipse",
+      "inicio": 1.733,
+      "fin": 2.16
+    },
+    {
+      "texto": "es",
+      "inicio": 2.213,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "conjunto",
+      "inicio": 2.524,
+      "fin": 2.88
+    },
+    {
+      "texto": "de",
+      "inicio": 2.907,
+      "fin": 2.96
+    },
+    {
+      "texto": "todos",
+      "inicio": 3.013,
+      "fin": 3.28
+    },
+    {
+      "texto": "los",
+      "inicio": 3.32,
+      "fin": 3.44
+    },
+    {
+      "texto": "puntos",
+      "inicio": 3.497,
+      "fin": 3.84
+    },
+    {
+      "texto": "del",
+      "inicio": 3.86,
+      "fin": 3.92
+    },
+    {
+      "texto": "plano",
+      "inicio": 4.013,
+      "fin": 4.48
+    },
+    {
+      "texto": "cuya",
+      "inicio": 4.6,
+      "fin": 4.96
+    },
+    {
+      "texto": "suma",
+      "inicio": 5.024,
+      "fin": 5.28
+    },
+    {
+      "texto": "de",
+      "inicio": 5.307,
+      "fin": 5.36
+    },
+    {
+      "texto": "distancias",
+      "inicio": 5.408,
+      "fin": 5.92
+    },
+    {
+      "texto": "a",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.2,
+      "fin": 6.32
+    },
+    {
+      "texto": "puntos",
+      "inicio": 6.377,
+      "fin": 6.72
+    },
+    {
+      "texto": "fijos",
+      "inicio": 6.8,
+      "fin": 7.2
+    },
+    {
+      "texto": "es",
+      "inicio": 7.307,
+      "fin": 7.52
+    },
+    {
+      "texto": "constante.",
+      "inicio": 7.56,
+      "fin": 8.64
+    },
+    {
+      "texto": "Esos",
+      "inicio": 8.693,
+      "fin": 8.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 8.92,
+      "fin": 9.04
+    },
+    {
+      "texto": "puntos",
+      "inicio": 9.097,
+      "fin": 9.44
+    },
+    {
+      "texto": "fijos",
+      "inicio": 9.48,
+      "fin": 9.76
+    },
+    {
+      "texto": "se",
+      "inicio": 9.787,
+      "fin": 9.84
+    },
+    {
+      "texto": "llaman",
+      "inicio": 9.893,
+      "fin": 10.24
+    },
+    {
+      "texto": "focos:",
+      "inicio": 10.34,
+      "fin": 11.12
+    },
+    {
+      "texto": "F",
+      "inicio": 11.28,
+      "fin": 11.44
+    },
+    {
+      "texto": "uno",
+      "inicio": 11.5,
+      "fin": 11.68
+    },
+    {
+      "texto": "y",
+      "inicio": 11.8,
+      "fin": 11.92
+    },
+    {
+      "texto": "F",
+      "inicio": 12.08,
+      "fin": 12.24
+    },
+    {
+      "texto": "dos.",
+      "inicio": 12.32,
+      "fin": 12.88
+    },
+    {
+      "texto": "A",
+      "inicio": 13.0,
+      "fin": 13.12
+    },
+    {
+      "texto": "esa",
+      "inicio": 13.18,
+      "fin": 13.36
+    },
+    {
+      "texto": "suma",
+      "inicio": 13.408,
+      "fin": 13.6
+    },
+    {
+      "texto": "constante",
+      "inicio": 13.653,
+      "fin": 14.32
+    },
+    {
+      "texto": "la",
+      "inicio": 14.4,
+      "fin": 14.56
+    },
+    {
+      "texto": "llamamos",
+      "inicio": 14.592,
+      "fin": 15.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.14,
+      "fin": 15.44
+    },
+    {
+      "texto": "a.",
+      "inicio": 15.64,
+      "fin": 16.0
+    },
+    {
+      "texto": "La",
+      "inicio": 16.16,
+      "fin": 16.48
+    },
+    {
+      "texto": "distancia",
+      "inicio": 16.544,
+      "fin": 17.12
+    },
+    {
+      "texto": "entre",
+      "inicio": 17.16,
+      "fin": 17.36
+    },
+    {
+      "texto": "los",
+      "inicio": 17.4,
+      "fin": 17.52
+    },
+    {
+      "texto": "focos",
+      "inicio": 17.6,
+      "fin": 18.0
+    },
+    {
+      "texto": "la",
+      "inicio": 18.08,
+      "fin": 18.24
+    },
+    {
+      "texto": "llamamos",
+      "inicio": 18.272,
+      "fin": 18.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 18.84,
+      "fin": 19.2
+    },
+    {
+      "texto": "c.",
+      "inicio": 19.4,
+      "fin": 19.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 19.96,
+      "fin": 20.24
+    },
+    {
+      "texto": "para",
+      "inicio": 20.288,
+      "fin": 20.48
+    },
+    {
+      "texto": "que",
+      "inicio": 20.5,
+      "fin": 20.56
+    },
+    {
+      "texto": "exista",
+      "inicio": 20.627,
+      "fin": 21.04
+    },
+    {
+      "texto": "la",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "curva,",
+      "inicio": 21.24,
+      "fin": 21.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 21.96,
+      "fin": 22.08
+    },
+    {
+      "texto": "a",
+      "inicio": 22.28,
+      "fin": 22.48
+    },
+    {
+      "texto": "tiene",
+      "inicio": 22.52,
+      "fin": 22.72
+    },
+    {
+      "texto": "que",
+      "inicio": 22.76,
+      "fin": 22.88
+    },
+    {
+      "texto": "ser",
+      "inicio": 22.92,
+      "fin": 23.04
+    },
+    {
+      "texto": "mayor",
+      "inicio": 23.12,
+      "fin": 23.52
+    },
+    {
+      "texto": "que",
+      "inicio": 23.58,
+      "fin": 23.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.82,
+      "fin": 24.0
+    },
+    {
+      "texto": "c.",
+      "inicio": 24.2,
+      "fin": 24.48
+    },
+    {
+      "texto": "Así",
+      "inicio": 24.72,
+      "fin": 25.28
+    },
+    {
+      "texto": "se",
+      "inicio": 25.333,
+      "fin": 25.44
+    },
+    {
+      "texto": "dibuja",
+      "inicio": 25.48,
+      "fin": 25.84
+    },
+    {
+      "texto": "con",
+      "inicio": 25.88,
+      "fin": 26.0
+    },
+    {
+      "texto": "una",
+      "inicio": 26.06,
+      "fin": 26.24
+    },
+    {
+      "texto": "cuerda",
+      "inicio": 26.288,
+      "fin": 26.64
+    },
+    {
+      "texto": "y",
+      "inicio": 26.76,
+      "fin": 26.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 26.94,
+      "fin": 27.12
+    },
+    {
+      "texto": "estacas:",
+      "inicio": 27.18,
+      "fin": 28.0
+    },
+    {
+      "texto": "la",
+      "inicio": 28.053,
+      "fin": 28.16
+    },
+    {
+      "texto": "cuerda",
+      "inicio": 28.224,
+      "fin": 28.56
+    },
+    {
+      "texto": "mide",
+      "inicio": 28.64,
+      "fin": 28.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.98,
+      "fin": 29.28
+    },
+    {
+      "texto": "a,",
+      "inicio": 29.48,
+      "fin": 29.76
+    },
+    {
+      "texto": "y",
+      "inicio": 29.96,
+      "fin": 30.16
+    },
+    {
+      "texto": "al",
+      "inicio": 30.213,
+      "fin": 30.32
+    },
+    {
+      "texto": "tensarla",
+      "inicio": 30.368,
+      "fin": 30.8
+    },
+    {
+      "texto": "con",
+      "inicio": 30.84,
+      "fin": 30.96
+    },
+    {
+      "texto": "el",
+      "inicio": 31.013,
+      "fin": 31.12
+    },
+    {
+      "texto": "lápiz,",
+      "inicio": 31.2,
+      "fin": 31.6
+    },
+    {
+      "texto": "la",
+      "inicio": 31.653,
+      "fin": 31.76
+    },
+    {
+      "texto": "suma",
+      "inicio": 31.824,
+      "fin": 32.08
+    },
+    {
+      "texto": "de",
+      "inicio": 32.107,
+      "fin": 32.16
+    },
+    {
+      "texto": "las",
+      "inicio": 32.2,
+      "fin": 32.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 32.36,
+      "fin": 32.48
+    },
+    {
+      "texto": "partes",
+      "inicio": 32.549,
+      "fin": 32.96
+    },
+    {
+      "texto": "nunca",
+      "inicio": 33.04,
+      "fin": 33.44
+    },
+    {
+      "texto": "cambia.",
+      "inicio": 33.504,
+      "fin": 34.0
+    },
+    {
+      "texto": "El",
+      "inicio": 34.187,
+      "fin": 34.56
+    },
+    {
+      "texto": "punto",
+      "inicio": 34.627,
+      "fin": 34.96
+    },
+    {
+      "texto": "medio",
+      "inicio": 35.0,
+      "fin": 35.2
+    },
+    {
+      "texto": "entre",
+      "inicio": 35.24,
+      "fin": 35.44
+    },
+    {
+      "texto": "los",
+      "inicio": 35.48,
+      "fin": 35.6
+    },
+    {
+      "texto": "focos",
+      "inicio": 35.68,
+      "fin": 36.08
+    },
+    {
+      "texto": "es",
+      "inicio": 36.187,
+      "fin": 36.4
+    },
+    {
+      "texto": "el",
+      "inicio": 36.427,
+      "fin": 36.48
+    },
+    {
+      "texto": "centro.",
+      "inicio": 36.56,
+      "fin": 37.12
+    },
+    {
+      "texto": "La",
+      "inicio": 37.253,
+      "fin": 37.52
+    },
+    {
+      "texto": "recta",
+      "inicio": 37.584,
+      "fin": 37.92
+    },
+    {
+      "texto": "que",
+      "inicio": 37.94,
+      "fin": 38.0
+    },
+    {
+      "texto": "pasa",
+      "inicio": 38.064,
+      "fin": 38.32
+    },
+    {
+      "texto": "por",
+      "inicio": 38.38,
+      "fin": 38.56
+    },
+    {
+      "texto": "los",
+      "inicio": 38.6,
+      "fin": 38.72
+    },
+    {
+      "texto": "focos",
+      "inicio": 38.78,
+      "fin": 39.12
+    },
+    {
+      "texto": "corta",
+      "inicio": 39.2,
+      "fin": 39.56
+    },
+    {
+      "texto": "la",
+      "inicio": 39.573,
+      "fin": 39.6
+    },
+    {
+      "texto": "elipse",
+      "inicio": 39.653,
+      "fin": 40.08
+    },
+    {
+      "texto": "en",
+      "inicio": 40.16,
+      "fin": 40.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 40.38,
+      "fin": 40.56
+    },
+    {
+      "texto": "puntos",
+      "inicio": 40.629,
+      "fin": 41.04
+    },
+    {
+      "texto": "llamados",
+      "inicio": 41.104,
+      "fin": 41.6
+    },
+    {
+      "texto": "vértices.",
+      "inicio": 41.68,
+      "fin": 42.4
+    },
+    {
+      "texto": "El",
+      "inicio": 42.56,
+      "fin": 42.88
+    },
+    {
+      "texto": "segmento",
+      "inicio": 42.95,
+      "fin": 43.52
+    },
+    {
+      "texto": "entre",
+      "inicio": 43.573,
+      "fin": 43.84
+    },
+    {
+      "texto": "ellos",
+      "inicio": 43.907,
+      "fin": 44.24
+    },
+    {
+      "texto": "es",
+      "inicio": 44.32,
+      "fin": 44.48
+    },
+    {
+      "texto": "el",
+      "inicio": 44.533,
+      "fin": 44.64
+    },
+    {
+      "texto": "eje",
+      "inicio": 44.68,
+      "fin": 44.88
+    },
+    {
+      "texto": "mayor,",
+      "inicio": 44.947,
+      "fin": 45.36
+    },
+    {
+      "texto": "y",
+      "inicio": 45.52,
+      "fin": 45.68
+    },
+    {
+      "texto": "mide",
+      "inicio": 45.8,
+      "fin": 46.08
+    },
+    {
+      "texto": "dos",
+      "inicio": 46.2,
+      "fin": 46.56
+    },
+    {
+      "texto": "a.",
+      "inicio": 46.72,
+      "fin": 47.04
+    },
+    {
+      "texto": "El",
+      "inicio": 47.227,
+      "fin": 47.6
+    },
+    {
+      "texto": "eje",
+      "inicio": 47.64,
+      "fin": 47.76
+    },
+    {
+      "texto": "menor",
+      "inicio": 47.827,
+      "fin": 48.16
+    },
+    {
+      "texto": "es",
+      "inicio": 48.267,
+      "fin": 48.48
+    },
+    {
+      "texto": "perpendicular,",
+      "inicio": 48.543,
+      "fin": 49.68
+    },
+    {
+      "texto": "pasa",
+      "inicio": 49.744,
+      "fin": 50.0
+    },
+    {
+      "texto": "por",
+      "inicio": 50.04,
+      "fin": 50.16
+    },
+    {
+      "texto": "el",
+      "inicio": 50.187,
+      "fin": 50.24
+    },
+    {
+      "texto": "centro,",
+      "inicio": 50.309,
+      "fin": 50.8
+    },
+    {
+      "texto": "y",
+      "inicio": 51.0,
+      "fin": 51.2
+    },
+    {
+      "texto": "sus",
+      "inicio": 51.24,
+      "fin": 51.36
+    },
+    {
+      "texto": "extremos",
+      "inicio": 51.429,
+      "fin": 51.92
+    },
+    {
+      "texto": "se",
+      "inicio": 51.973,
+      "fin": 52.08
+    },
+    {
+      "texto": "llaman",
+      "inicio": 52.133,
+      "fin": 52.4
+    },
+    {
+      "texto": "covértices.",
+      "inicio": 52.52,
+      "fin": 53.44
+    },
+    {
+      "texto": "Su",
+      "inicio": 53.573,
+      "fin": 53.84
+    },
+    {
+      "texto": "longitud",
+      "inicio": 53.902,
+      "fin": 54.4
+    },
+    {
+      "texto": "es",
+      "inicio": 54.507,
+      "fin": 54.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 54.8,
+      "fin": 55.04
+    },
+    {
+      "texto": "b.",
+      "inicio": 55.24,
+      "fin": 55.6
+    }
+  ]
+}

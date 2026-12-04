@@ -1,0 +1,485 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Tienes esta ecuación: tres x al cuadrado, más y al cuadrado, menos veinticuatro x, más treinta y nueve, igual a cero. Te dicen que es una elipse. Pero así escrita no se ve dónde está su centro, ni hacia dónde se alarga, ni dónde están sus focos. Hoy la vamos a transformar paso a paso hasta que la elipse nos diga todo. Vamos a hallar sus focos, sus vértices y su excentricidad, y la vamos a graficar. Y al final verás por qué esta misma curva decide cuándo la Tierra pasa más cerca del Sol.",
+  "texto_tts": "Tienes esta ecuación: tres x al cuadrado, más y al cuadrado, menos veinticuatro x, más treinta y nueve, igual a cero. Te dicen que es una elipse. Pero así escrita no se ve dónde está su centro, ni hacia dónde se alarga, ni dónde están sus focos. Hoy la vamos a transformar paso a paso hasta que la elipse nos diga todo. Vamos a hallar sus focos, sus vértices y su excentricidad, y la vamos a graficar. Y al final verás por qué esta misma curva decide cuándo la Tierra pasa más cerca del Sol.",
+  "modelo": "eleven_v3",
+  "duracion": 28.56,
+  "palabras": [
+    {
+      "texto": "Tienes",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "esta",
+      "inicio": 0.304,
+      "fin": 0.56
+    },
+    {
+      "texto": "ecuación:",
+      "inicio": 0.64,
+      "fin": 1.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.328,
+      "fin": 1.52
+    },
+    {
+      "texto": "x",
+      "inicio": 1.64,
+      "fin": 1.76
+    },
+    {
+      "texto": "al",
+      "inicio": 1.813,
+      "fin": 1.92
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 1.947,
+      "fin": 2.64
+    },
+    {
+      "texto": "más",
+      "inicio": 2.68,
+      "fin": 2.8
+    },
+    {
+      "texto": "y",
+      "inicio": 2.92,
+      "fin": 3.04
+    },
+    {
+      "texto": "al",
+      "inicio": 3.067,
+      "fin": 3.12
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 3.173,
+      "fin": 3.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 3.973,
+      "fin": 4.24
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 4.293,
+      "fin": 4.96
+    },
+    {
+      "texto": "x,",
+      "inicio": 5.2,
+      "fin": 5.6
+    },
+    {
+      "texto": "más",
+      "inicio": 5.66,
+      "fin": 5.84
+    },
+    {
+      "texto": "treinta",
+      "inicio": 5.86,
+      "fin": 6.16
+    },
+    {
+      "texto": "y",
+      "inicio": 6.2,
+      "fin": 6.24
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 6.3,
+      "fin": 6.561
+    },
+    {
+      "texto": "igual",
+      "inicio": 6.64,
+      "fin": 7.04
+    },
+    {
+      "texto": "a",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "cero.",
+      "inicio": 7.24,
+      "fin": 7.6
+    },
+    {
+      "texto": "Te",
+      "inicio": 7.627,
+      "fin": 7.68
+    },
+    {
+      "texto": "dicen",
+      "inicio": 7.74,
+      "fin": 8.08
+    },
+    {
+      "texto": "que",
+      "inicio": 8.12,
+      "fin": 8.24
+    },
+    {
+      "texto": "es",
+      "inicio": 8.267,
+      "fin": 8.32
+    },
+    {
+      "texto": "una",
+      "inicio": 8.36,
+      "fin": 8.48
+    },
+    {
+      "texto": "elipse.",
+      "inicio": 8.533,
+      "fin": 9.04
+    },
+    {
+      "texto": "Pero",
+      "inicio": 9.072,
+      "fin": 9.2
+    },
+    {
+      "texto": "así",
+      "inicio": 9.24,
+      "fin": 9.36
+    },
+    {
+      "texto": "escrita",
+      "inicio": 9.417,
+      "fin": 9.84
+    },
+    {
+      "texto": "no",
+      "inicio": 9.947,
+      "fin": 10.16
+    },
+    {
+      "texto": "se",
+      "inicio": 10.213,
+      "fin": 10.32
+    },
+    {
+      "texto": "ve",
+      "inicio": 10.347,
+      "fin": 10.4
+    },
+    {
+      "texto": "dónde",
+      "inicio": 10.48,
+      "fin": 10.72
+    },
+    {
+      "texto": "está",
+      "inicio": 10.752,
+      "fin": 10.88
+    },
+    {
+      "texto": "su",
+      "inicio": 10.96,
+      "fin": 11.12
+    },
+    {
+      "texto": "centro,",
+      "inicio": 11.177,
+      "fin": 11.6
+    },
+    {
+      "texto": "ni",
+      "inicio": 11.653,
+      "fin": 11.76
+    },
+    {
+      "texto": "hacia",
+      "inicio": 11.8,
+      "fin": 12.0
+    },
+    {
+      "texto": "dónde",
+      "inicio": 12.053,
+      "fin": 12.24
+    },
+    {
+      "texto": "se",
+      "inicio": 12.267,
+      "fin": 12.32
+    },
+    {
+      "texto": "alarga,",
+      "inicio": 12.4,
+      "fin": 12.96
+    },
+    {
+      "texto": "ni",
+      "inicio": 12.987,
+      "fin": 13.04
+    },
+    {
+      "texto": "dónde",
+      "inicio": 13.12,
+      "fin": 13.44
+    },
+    {
+      "texto": "están",
+      "inicio": 13.467,
+      "fin": 13.6
+    },
+    {
+      "texto": "sus",
+      "inicio": 13.64,
+      "fin": 13.76
+    },
+    {
+      "texto": "focos.",
+      "inicio": 13.84,
+      "fin": 14.4
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 14.46,
+      "fin": 14.64
+    },
+    {
+      "texto": "la",
+      "inicio": 14.667,
+      "fin": 14.72
+    },
+    {
+      "texto": "vamos",
+      "inicio": 14.76,
+      "fin": 14.96
+    },
+    {
+      "texto": "a",
+      "inicio": 15.0,
+      "fin": 15.04
+    },
+    {
+      "texto": "transformar",
+      "inicio": 15.096,
+      "fin": 15.68
+    },
+    {
+      "texto": "paso",
+      "inicio": 15.744,
+      "fin": 16.0
+    },
+    {
+      "texto": "a",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "paso",
+      "inicio": 16.16,
+      "fin": 16.48
+    },
+    {
+      "texto": "hasta",
+      "inicio": 16.533,
+      "fin": 16.8
+    },
+    {
+      "texto": "que",
+      "inicio": 16.84,
+      "fin": 16.96
+    },
+    {
+      "texto": "la",
+      "inicio": 16.987,
+      "fin": 17.04
+    },
+    {
+      "texto": "elipse",
+      "inicio": 17.067,
+      "fin": 17.36
+    },
+    {
+      "texto": "nos",
+      "inicio": 17.42,
+      "fin": 17.6
+    },
+    {
+      "texto": "diga",
+      "inicio": 17.64,
+      "fin": 17.761
+    },
+    {
+      "texto": "todo.",
+      "inicio": 17.84,
+      "fin": 18.4
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 18.46,
+      "fin": 18.64
+    },
+    {
+      "texto": "a",
+      "inicio": 18.68,
+      "fin": 18.72
+    },
+    {
+      "texto": "hallar",
+      "inicio": 18.736,
+      "fin": 18.88
+    },
+    {
+      "texto": "sus",
+      "inicio": 18.94,
+      "fin": 19.12
+    },
+    {
+      "texto": "focos,",
+      "inicio": 19.2,
+      "fin": 19.76
+    },
+    {
+      "texto": "sus",
+      "inicio": 19.82,
+      "fin": 20.0
+    },
+    {
+      "texto": "vértices",
+      "inicio": 20.053,
+      "fin": 20.56
+    },
+    {
+      "texto": "y",
+      "inicio": 20.68,
+      "fin": 20.8
+    },
+    {
+      "texto": "su",
+      "inicio": 20.853,
+      "fin": 20.96
+    },
+    {
+      "texto": "excentricidad,",
+      "inicio": 21.013,
+      "fin": 21.92
+    },
+    {
+      "texto": "y",
+      "inicio": 21.96,
+      "fin": 22.0
+    },
+    {
+      "texto": "la",
+      "inicio": 22.053,
+      "fin": 22.16
+    },
+    {
+      "texto": "vamos",
+      "inicio": 22.213,
+      "fin": 22.48
+    },
+    {
+      "texto": "a",
+      "inicio": 22.52,
+      "fin": 22.56
+    },
+    {
+      "texto": "graficar.",
+      "inicio": 22.592,
+      "fin": 23.28
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.32,
+      "fin": 23.36
+    },
+    {
+      "texto": "al",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "final",
+      "inicio": 23.493,
+      "fin": 23.76
+    },
+    {
+      "texto": "verás",
+      "inicio": 23.82,
+      "fin": 24.16
+    },
+    {
+      "texto": "por",
+      "inicio": 24.22,
+      "fin": 24.4
+    },
+    {
+      "texto": "qué",
+      "inicio": 24.44,
+      "fin": 24.56
+    },
+    {
+      "texto": "esta",
+      "inicio": 24.592,
+      "fin": 24.72
+    },
+    {
+      "texto": "misma",
+      "inicio": 24.773,
+      "fin": 25.04
+    },
+    {
+      "texto": "curva",
+      "inicio": 25.1,
+      "fin": 25.44
+    },
+    {
+      "texto": "decide",
+      "inicio": 25.531,
+      "fin": 26.08
+    },
+    {
+      "texto": "cuándo",
+      "inicio": 26.133,
+      "fin": 26.48
+    },
+    {
+      "texto": "la",
+      "inicio": 26.507,
+      "fin": 26.56
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 26.613,
+      "fin": 26.96
+    },
+    {
+      "texto": "pasa",
+      "inicio": 27.04,
+      "fin": 27.36
+    },
+    {
+      "texto": "más",
+      "inicio": 27.4,
+      "fin": 27.52
+    },
+    {
+      "texto": "cerca",
+      "inicio": 27.573,
+      "fin": 27.84
+    },
+    {
+      "texto": "del",
+      "inicio": 27.88,
+      "fin": 28.0
+    },
+    {
+      "texto": "Sol.",
+      "inicio": 28.1,
+      "fin": 28.56
+    }
+  ]
+}

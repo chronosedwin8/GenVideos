@@ -1,0 +1,505 @@
+{
+  "num": "08",
+  "titulo": "Paso 1: agrupar y factorizar",
+  "texto": "Paso uno. Agrupamos los términos que tienen x, luego el de y, y pasamos la constante al otro lado. Restamos treinta y nueve en ambos miembros, y queda: tres x al cuadrado, menos veinticuatro x, más y al cuadrado, igual a menos treinta y nueve. Para completar el cuadrado, el coeficiente de x al cuadrado debe ser uno. Por eso sacamos tres como factor común de los términos con x: tres, por el paréntesis x al cuadrado menos ocho x. Veinticuatro entre tres es ocho. El término y al cuadrado ya está completo: no tiene término lineal en y.",
+  "texto_tts": "Paso uno. Agrupamos los términos que tienen x, luego el de y, y pasamos la constante al otro lado. Restamos treinta y nueve en ambos miembros, y queda: tres x al cuadrado, menos veinticuatro x, más y al cuadrado, igual a menos treinta y nueve. Para completar el cuadrado, el coeficiente de x al cuadrado debe ser uno. Por eso sacamos tres como factor común de los términos con x: tres, por el paréntesis x al cuadrado menos ocho x. Veinticuatro entre tres es ocho. El término y al cuadrado ya está completo: no tiene término lineal en y.",
+  "modelo": "eleven_v3",
+  "duracion": 37.36,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.32,
+      "fin": 1.04
+    },
+    {
+      "texto": "Agrupamos",
+      "inicio": 1.08,
+      "fin": 1.52
+    },
+    {
+      "texto": "los",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "términos",
+      "inicio": 1.72,
+      "fin": 2.08
+    },
+    {
+      "texto": "que",
+      "inicio": 2.1,
+      "fin": 2.16
+    },
+    {
+      "texto": "tienen",
+      "inicio": 2.206,
+      "fin": 2.48
+    },
+    {
+      "texto": "x,",
+      "inicio": 2.72,
+      "fin": 3.28
+    },
+    {
+      "texto": "luego",
+      "inicio": 3.333,
+      "fin": 3.6
+    },
+    {
+      "texto": "el",
+      "inicio": 3.627,
+      "fin": 3.68
+    },
+    {
+      "texto": "de",
+      "inicio": 3.733,
+      "fin": 3.84
+    },
+    {
+      "texto": "y,",
+      "inicio": 3.96,
+      "fin": 4.4
+    },
+    {
+      "texto": "y",
+      "inicio": 4.44,
+      "fin": 4.48
+    },
+    {
+      "texto": "pasamos",
+      "inicio": 4.54,
+      "fin": 4.96
+    },
+    {
+      "texto": "la",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "constante",
+      "inicio": 5.093,
+      "fin": 5.6
+    },
+    {
+      "texto": "al",
+      "inicio": 5.68,
+      "fin": 5.84
+    },
+    {
+      "texto": "otro",
+      "inicio": 5.888,
+      "fin": 6.08
+    },
+    {
+      "texto": "lado.",
+      "inicio": 6.144,
+      "fin": 6.48
+    },
+    {
+      "texto": "Restamos",
+      "inicio": 6.592,
+      "fin": 7.28
+    },
+    {
+      "texto": "treinta",
+      "inicio": 7.32,
+      "fin": 7.6
+    },
+    {
+      "texto": "y",
+      "inicio": 7.64,
+      "fin": 7.68
+    },
+    {
+      "texto": "nueve",
+      "inicio": 7.72,
+      "fin": 7.92
+    },
+    {
+      "texto": "en",
+      "inicio": 8.027,
+      "fin": 8.24
+    },
+    {
+      "texto": "ambos",
+      "inicio": 8.293,
+      "fin": 8.56
+    },
+    {
+      "texto": "miembros,",
+      "inicio": 8.613,
+      "fin": 9.36
+    },
+    {
+      "texto": "y",
+      "inicio": 9.4,
+      "fin": 9.44
+    },
+    {
+      "texto": "queda:",
+      "inicio": 9.52,
+      "fin": 10.0
+    },
+    {
+      "texto": "tres",
+      "inicio": 10.096,
+      "fin": 10.48
+    },
+    {
+      "texto": "x",
+      "inicio": 10.6,
+      "fin": 10.72
+    },
+    {
+      "texto": "al",
+      "inicio": 10.773,
+      "fin": 10.88
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 10.907,
+      "fin": 11.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.587,
+      "fin": 11.92
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 11.973,
+      "fin": 12.56
+    },
+    {
+      "texto": "x,",
+      "inicio": 12.8,
+      "fin": 13.12
+    },
+    {
+      "texto": "más",
+      "inicio": 13.26,
+      "fin": 13.68
+    },
+    {
+      "texto": "y",
+      "inicio": 13.8,
+      "fin": 13.92
+    },
+    {
+      "texto": "al",
+      "inicio": 14.0,
+      "fin": 14.16
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 14.213,
+      "fin": 14.88
+    },
+    {
+      "texto": "igual",
+      "inicio": 14.987,
+      "fin": 15.52
+    },
+    {
+      "texto": "a",
+      "inicio": 15.6,
+      "fin": 15.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.733,
+      "fin": 16.0
+    },
+    {
+      "texto": "treinta",
+      "inicio": 16.04,
+      "fin": 16.32
+    },
+    {
+      "texto": "y",
+      "inicio": 16.36,
+      "fin": 16.4
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 16.46,
+      "fin": 16.88
+    },
+    {
+      "texto": "Para",
+      "inicio": 16.992,
+      "fin": 17.44
+    },
+    {
+      "texto": "completar",
+      "inicio": 17.49,
+      "fin": 17.92
+    },
+    {
+      "texto": "el",
+      "inicio": 17.947,
+      "fin": 18.0
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 18.053,
+      "fin": 18.72
+    },
+    {
+      "texto": "el",
+      "inicio": 18.747,
+      "fin": 18.8
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 18.848,
+      "fin": 19.44
+    },
+    {
+      "texto": "de",
+      "inicio": 19.467,
+      "fin": 19.52
+    },
+    {
+      "texto": "x",
+      "inicio": 19.68,
+      "fin": 19.84
+    },
+    {
+      "texto": "al",
+      "inicio": 19.867,
+      "fin": 19.92
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 19.973,
+      "fin": 20.4
+    },
+    {
+      "texto": "debe",
+      "inicio": 20.464,
+      "fin": 20.72
+    },
+    {
+      "texto": "ser",
+      "inicio": 20.76,
+      "fin": 20.88
+    },
+    {
+      "texto": "uno.",
+      "inicio": 20.96,
+      "fin": 21.28
+    },
+    {
+      "texto": "Por",
+      "inicio": 21.38,
+      "fin": 21.68
+    },
+    {
+      "texto": "eso",
+      "inicio": 21.74,
+      "fin": 21.92
+    },
+    {
+      "texto": "sacamos",
+      "inicio": 21.96,
+      "fin": 22.4
+    },
+    {
+      "texto": "tres",
+      "inicio": 22.48,
+      "fin": 22.8
+    },
+    {
+      "texto": "como",
+      "inicio": 22.848,
+      "fin": 23.04
+    },
+    {
+      "texto": "factor",
+      "inicio": 23.086,
+      "fin": 23.36
+    },
+    {
+      "texto": "común",
+      "inicio": 23.44,
+      "fin": 23.84
+    },
+    {
+      "texto": "de",
+      "inicio": 23.973,
+      "fin": 24.24
+    },
+    {
+      "texto": "los",
+      "inicio": 24.28,
+      "fin": 24.4
+    },
+    {
+      "texto": "términos",
+      "inicio": 24.46,
+      "fin": 24.8
+    },
+    {
+      "texto": "con",
+      "inicio": 24.86,
+      "fin": 25.04
+    },
+    {
+      "texto": "x:",
+      "inicio": 25.24,
+      "fin": 25.76
+    },
+    {
+      "texto": "tres,",
+      "inicio": 25.84,
+      "fin": 26.24
+    },
+    {
+      "texto": "por",
+      "inicio": 26.3,
+      "fin": 26.48
+    },
+    {
+      "texto": "el",
+      "inicio": 26.507,
+      "fin": 26.56
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 26.62,
+      "fin": 27.2
+    },
+    {
+      "texto": "x",
+      "inicio": 27.4,
+      "fin": 27.6
+    },
+    {
+      "texto": "al",
+      "inicio": 27.627,
+      "fin": 27.68
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 27.733,
+      "fin": 28.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 28.547,
+      "fin": 28.88
+    },
+    {
+      "texto": "ocho",
+      "inicio": 29.0,
+      "fin": 29.2
+    },
+    {
+      "texto": "x.",
+      "inicio": 29.48,
+      "fin": 29.761
+    },
+    {
+      "texto": "Veinticuatro",
+      "inicio": 29.92,
+      "fin": 30.72
+    },
+    {
+      "texto": "entre",
+      "inicio": 30.76,
+      "fin": 30.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 31.024,
+      "fin": 31.28
+    },
+    {
+      "texto": "es",
+      "inicio": 31.413,
+      "fin": 31.68
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 31.8,
+      "fin": 32.24
+    },
+    {
+      "texto": "El",
+      "inicio": 32.373,
+      "fin": 32.64
+    },
+    {
+      "texto": "término",
+      "inicio": 32.7,
+      "fin": 33.04
+    },
+    {
+      "texto": "y",
+      "inicio": 33.12,
+      "fin": 33.2
+    },
+    {
+      "texto": "al",
+      "inicio": 33.227,
+      "fin": 33.28
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 33.333,
+      "fin": 33.92
+    },
+    {
+      "texto": "ya",
+      "inicio": 34.0,
+      "fin": 34.16
+    },
+    {
+      "texto": "está",
+      "inicio": 34.192,
+      "fin": 34.32
+    },
+    {
+      "texto": "completo:",
+      "inicio": 34.382,
+      "fin": 35.28
+    },
+    {
+      "texto": "no",
+      "inicio": 35.333,
+      "fin": 35.44
+    },
+    {
+      "texto": "tiene",
+      "inicio": 35.493,
+      "fin": 35.76
+    },
+    {
+      "texto": "término",
+      "inicio": 35.82,
+      "fin": 36.16
+    },
+    {
+      "texto": "lineal",
+      "inicio": 36.224,
+      "fin": 36.64
+    },
+    {
+      "texto": "en",
+      "inicio": 36.747,
+      "fin": 36.96
+    },
+    {
+      "texto": "y.",
+      "inicio": 37.08,
+      "fin": 37.36
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "num": "12",
+  "titulo": "Paso 5: calcular c",
+  "texto": "Paso cinco. Para los focos necesitamos c. Del teorema, a al cuadrado es igual a b al cuadrado más c al cuadrado. Despejamos: c al cuadrado es a al cuadrado menos b al cuadrado. Nueve menos tres es seis. Entonces c es raíz de seis, aproximadamente dos coma cuarenta y cinco. Fíjate que es menor que a, que es tres, como exige el corolario.",
+  "texto_tts": "Paso cinco. Para los focos necesitamos c. Del teorema, a al cuadrado es igual a b al cuadrado más c al cuadrado. Despejamos: c al cuadrado es a al cuadrado menos b al cuadrado. Nueve menos tres es seis. Entonces c es raíz de seis, aproximadamente dos coma cuarenta y cinco. Fíjate que es menor que a, que es tres, como exige el corolario.",
+  "modelo": "eleven_v3",
+  "duracion": 20.0,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 0.307,
+      "fin": 0.8
+    },
+    {
+      "texto": "Para",
+      "inicio": 0.864,
+      "fin": 1.12
+    },
+    {
+      "texto": "los",
+      "inicio": 1.16,
+      "fin": 1.28
+    },
+    {
+      "texto": "focos",
+      "inicio": 1.34,
+      "fin": 1.68
+    },
+    {
+      "texto": "necesitamos",
+      "inicio": 1.733,
+      "fin": 2.4
+    },
+    {
+      "texto": "c.",
+      "inicio": 2.52,
+      "fin": 2.8
+    },
+    {
+      "texto": "Del",
+      "inicio": 2.9,
+      "fin": 3.2
+    },
+    {
+      "texto": "teorema,",
+      "inicio": 3.253,
+      "fin": 3.76
+    },
+    {
+      "texto": "a",
+      "inicio": 3.88,
+      "fin": 4.0
+    },
+    {
+      "texto": "al",
+      "inicio": 4.027,
+      "fin": 4.08
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 4.133,
+      "fin": 4.56
+    },
+    {
+      "texto": "es",
+      "inicio": 4.587,
+      "fin": 4.64
+    },
+    {
+      "texto": "igual",
+      "inicio": 4.693,
+      "fin": 4.959
+    },
+    {
+      "texto": "a",
+      "inicio": 4.96,
+      "fin": 4.961
+    },
+    {
+      "texto": "b",
+      "inicio": 5.04,
+      "fin": 5.12
+    },
+    {
+      "texto": "al",
+      "inicio": 5.147,
+      "fin": 5.2
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 5.253,
+      "fin": 5.68
+    },
+    {
+      "texto": "más",
+      "inicio": 5.72,
+      "fin": 5.84
+    },
+    {
+      "texto": "c",
+      "inicio": 5.92,
+      "fin": 6.0
+    },
+    {
+      "texto": "al",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 6.107,
+      "fin": 6.56
+    },
+    {
+      "texto": "Despejamos:",
+      "inicio": 6.7,
+      "fin": 7.84
+    },
+    {
+      "texto": "c",
+      "inicio": 7.92,
+      "fin": 8.0
+    },
+    {
+      "texto": "al",
+      "inicio": 8.027,
+      "fin": 8.08
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 8.133,
+      "fin": 8.56
+    },
+    {
+      "texto": "es",
+      "inicio": 8.613,
+      "fin": 8.72
+    },
+    {
+      "texto": "a",
+      "inicio": 8.8,
+      "fin": 8.88
+    },
+    {
+      "texto": "al",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 9.013,
+      "fin": 9.44
+    },
+    {
+      "texto": "menos",
+      "inicio": 9.48,
+      "fin": 9.68
+    },
+    {
+      "texto": "b",
+      "inicio": 9.76,
+      "fin": 9.84
+    },
+    {
+      "texto": "al",
+      "inicio": 9.867,
+      "fin": 9.92
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 9.973,
+      "fin": 10.48
+    },
+    {
+      "texto": "Nueve",
+      "inicio": 10.64,
+      "fin": 10.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.013,
+      "fin": 11.28
+    },
+    {
+      "texto": "tres",
+      "inicio": 11.296,
+      "fin": 11.36
+    },
+    {
+      "texto": "es",
+      "inicio": 11.44,
+      "fin": 11.6
+    },
+    {
+      "texto": "seis.",
+      "inicio": 11.648,
+      "fin": 11.92
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 12.04,
+      "fin": 12.64
+    },
+    {
+      "texto": "c",
+      "inicio": 12.76,
+      "fin": 12.88
+    },
+    {
+      "texto": "es",
+      "inicio": 12.96,
+      "fin": 13.12
+    },
+    {
+      "texto": "raíz",
+      "inicio": 13.173,
+      "fin": 13.36
+    },
+    {
+      "texto": "de",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "seis,",
+      "inicio": 13.52,
+      "fin": 14.08
+    },
+    {
+      "texto": "aproximadamente",
+      "inicio": 14.15,
+      "fin": 15.04
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.1,
+      "fin": 15.28
+    },
+    {
+      "texto": "coma",
+      "inicio": 15.344,
+      "fin": 15.6
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 15.627,
+      "fin": 16.0
+    },
+    {
+      "texto": "y",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 16.12,
+      "fin": 16.8
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 16.84,
+      "fin": 17.2
+    },
+    {
+      "texto": "que",
+      "inicio": 17.24,
+      "fin": 17.36
+    },
+    {
+      "texto": "es",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "menor",
+      "inicio": 17.48,
+      "fin": 17.68
+    },
+    {
+      "texto": "que",
+      "inicio": 17.72,
+      "fin": 17.84
+    },
+    {
+      "texto": "a,",
+      "inicio": 17.96,
+      "fin": 18.16
+    },
+    {
+      "texto": "que",
+      "inicio": 18.18,
+      "fin": 18.24
+    },
+    {
+      "texto": "es",
+      "inicio": 18.293,
+      "fin": 18.4
+    },
+    {
+      "texto": "tres,",
+      "inicio": 18.464,
+      "fin": 18.8
+    },
+    {
+      "texto": "como",
+      "inicio": 18.832,
+      "fin": 18.96
+    },
+    {
+      "texto": "exige",
+      "inicio": 19.013,
+      "fin": 19.28
+    },
+    {
+      "texto": "el",
+      "inicio": 19.307,
+      "fin": 19.36
+    },
+    {
+      "texto": "corolario.",
+      "inicio": 19.4,
+      "fin": 20.0
+    }
+  ]
+}

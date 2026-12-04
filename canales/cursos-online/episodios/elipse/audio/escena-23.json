@@ -1,0 +1,845 @@
+{
+  "num": "23",
+  "titulo": "Respuesta del reto y cierre",
+  "texto": "La respuesta del reto. Agrupamos y completamos el cuadrado dos veces. En x, la mitad de menos seis es menos tres, y sumamos nueve. En y, primero sacamos cuatro como factor común; la mitad de dos es uno, y sumamos cuatro por uno a la derecha. Queda x menos tres al cuadrado, más cuatro por y más uno al cuadrado, igual a cuatro. Dividimos entre cuatro. El centro es tres, menos uno. Ahora el mayor denominador, cuatro, está debajo de x: la elipse está acostada. a es dos, b es uno, y c es raíz de cuatro menos uno, o sea, raíz de tres. Los vértices son uno, menos uno, y cinco, menos uno. Los focos, tres más o menos raíz de tres, menos uno. Y la excentricidad es raíz de tres sobre dos, cerca de cero coma ochocientos sesenta y seis. Si te dio eso, felicitaciones. Si entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este. Suscríbete para no perderte el siguiente.",
+  "texto_tts": "La respuesta del reto. Agrupamos y completamos el cuadrado dos veces. En x, la mitad de menos seis es menos tres, y sumamos nueve. En y, primero sacamos cuatro como factor común; la mitad de dos es uno, y sumamos cuatro por uno a la derecha. Queda x menos tres al cuadrado, más cuatro por y más uno al cuadrado, igual a cuatro. Dividimos entre cuatro. El centro es tres, menos uno. Ahora el mayor denominador, cuatro, está debajo de x: la elipse está acostada. a es dos, b es uno, y c es raíz de cuatro menos uno, o sea, raíz de tres. Los vértices son uno, menos uno, y cinco, menos uno. Los focos, tres más o menos raíz de tres, menos uno. Y la excentricidad es raíz de tres sobre dos, cerca de cero coma ochocientos sesenta y seis. Si te dio eso, felicitaciones. Si entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este. Suscríbete para no perderte el siguiente.",
+  "modelo": "eleven_v3",
+  "duracion": 59.52,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 0.144,
+      "fin": 0.72
+    },
+    {
+      "texto": "del",
+      "inicio": 0.78,
+      "fin": 0.96
+    },
+    {
+      "texto": "reto.",
+      "inicio": 1.04,
+      "fin": 1.44
+    },
+    {
+      "texto": "Agrupamos",
+      "inicio": 1.6,
+      "fin": 2.4
+    },
+    {
+      "texto": "y",
+      "inicio": 2.48,
+      "fin": 2.56
+    },
+    {
+      "texto": "completamos",
+      "inicio": 2.6,
+      "fin": 3.04
+    },
+    {
+      "texto": "el",
+      "inicio": 3.093,
+      "fin": 3.2
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 3.227,
+      "fin": 3.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.76,
+      "fin": 4.0
+    },
+    {
+      "texto": "veces.",
+      "inicio": 4.067,
+      "fin": 4.48
+    },
+    {
+      "texto": "En",
+      "inicio": 4.613,
+      "fin": 4.88
+    },
+    {
+      "texto": "x,",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "la",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "mitad",
+      "inicio": 5.5,
+      "fin": 5.76
+    },
+    {
+      "texto": "de",
+      "inicio": 5.787,
+      "fin": 5.84
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.88,
+      "fin": 6.08
+    },
+    {
+      "texto": "seis",
+      "inicio": 6.128,
+      "fin": 6.32
+    },
+    {
+      "texto": "es",
+      "inicio": 6.4,
+      "fin": 6.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 6.6,
+      "fin": 6.8
+    },
+    {
+      "texto": "tres,",
+      "inicio": 6.848,
+      "fin": 7.28
+    },
+    {
+      "texto": "y",
+      "inicio": 7.32,
+      "fin": 7.36
+    },
+    {
+      "texto": "sumamos",
+      "inicio": 7.4,
+      "fin": 7.84
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 7.92,
+      "fin": 8.8
+    },
+    {
+      "texto": "En",
+      "inicio": 8.853,
+      "fin": 8.96
+    },
+    {
+      "texto": "y,",
+      "inicio": 9.04,
+      "fin": 9.44
+    },
+    {
+      "texto": "primero",
+      "inicio": 9.49,
+      "fin": 9.84
+    },
+    {
+      "texto": "sacamos",
+      "inicio": 9.88,
+      "fin": 10.32
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 10.366,
+      "fin": 10.64
+    },
+    {
+      "texto": "como",
+      "inicio": 10.688,
+      "fin": 10.88
+    },
+    {
+      "texto": "factor",
+      "inicio": 10.937,
+      "fin": 11.28
+    },
+    {
+      "texto": "común;",
+      "inicio": 11.34,
+      "fin": 11.84
+    },
+    {
+      "texto": "la",
+      "inicio": 11.893,
+      "fin": 12.0
+    },
+    {
+      "texto": "mitad",
+      "inicio": 12.06,
+      "fin": 12.32
+    },
+    {
+      "texto": "de",
+      "inicio": 12.347,
+      "fin": 12.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.48,
+      "fin": 12.72
+    },
+    {
+      "texto": "es",
+      "inicio": 12.827,
+      "fin": 13.04
+    },
+    {
+      "texto": "uno,",
+      "inicio": 13.1,
+      "fin": 13.6
+    },
+    {
+      "texto": "y",
+      "inicio": 13.64,
+      "fin": 13.68
+    },
+    {
+      "texto": "sumamos",
+      "inicio": 13.74,
+      "fin": 14.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 14.297,
+      "fin": 14.64
+    },
+    {
+      "texto": "por",
+      "inicio": 14.7,
+      "fin": 14.88
+    },
+    {
+      "texto": "uno",
+      "inicio": 14.92,
+      "fin": 15.04
+    },
+    {
+      "texto": "a",
+      "inicio": 15.16,
+      "fin": 15.28
+    },
+    {
+      "texto": "la",
+      "inicio": 15.307,
+      "fin": 15.36
+    },
+    {
+      "texto": "derecha.",
+      "inicio": 15.408,
+      "fin": 15.84
+    },
+    {
+      "texto": "Queda",
+      "inicio": 16.04,
+      "fin": 16.4
+    },
+    {
+      "texto": "x",
+      "inicio": 16.68,
+      "fin": 16.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.0,
+      "fin": 17.2
+    },
+    {
+      "texto": "tres",
+      "inicio": 17.248,
+      "fin": 17.44
+    },
+    {
+      "texto": "al",
+      "inicio": 17.467,
+      "fin": 17.52
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 17.573,
+      "fin": 18.24
+    },
+    {
+      "texto": "más",
+      "inicio": 18.3,
+      "fin": 18.48
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 18.526,
+      "fin": 18.8
+    },
+    {
+      "texto": "por",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "y",
+      "inicio": 19.08,
+      "fin": 19.2
+    },
+    {
+      "texto": "más",
+      "inicio": 19.28,
+      "fin": 19.52
+    },
+    {
+      "texto": "uno",
+      "inicio": 19.6,
+      "fin": 19.84
+    },
+    {
+      "texto": "al",
+      "inicio": 19.893,
+      "fin": 20.0
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 20.027,
+      "fin": 20.64
+    },
+    {
+      "texto": "igual",
+      "inicio": 20.693,
+      "fin": 20.96
+    },
+    {
+      "texto": "a",
+      "inicio": 21.06,
+      "fin": 21.16
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 21.189,
+      "fin": 21.52
+    },
+    {
+      "texto": "Dividimos",
+      "inicio": 21.64,
+      "fin": 22.32
+    },
+    {
+      "texto": "entre",
+      "inicio": 22.36,
+      "fin": 22.56
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 22.617,
+      "fin": 23.04
+    },
+    {
+      "texto": "El",
+      "inicio": 23.12,
+      "fin": 23.28
+    },
+    {
+      "texto": "centro",
+      "inicio": 23.349,
+      "fin": 23.76
+    },
+    {
+      "texto": "es",
+      "inicio": 23.813,
+      "fin": 23.92
+    },
+    {
+      "texto": "tres,",
+      "inicio": 24.016,
+      "fin": 24.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.6,
+      "fin": 24.8
+    },
+    {
+      "texto": "uno.",
+      "inicio": 24.86,
+      "fin": 25.2
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 25.36,
+      "fin": 25.84
+    },
+    {
+      "texto": "el",
+      "inicio": 25.867,
+      "fin": 25.92
+    },
+    {
+      "texto": "mayor",
+      "inicio": 25.96,
+      "fin": 26.16
+    },
+    {
+      "texto": "denominador,",
+      "inicio": 26.21,
+      "fin": 27.04
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 27.086,
+      "fin": 27.6
+    },
+    {
+      "texto": "está",
+      "inicio": 27.648,
+      "fin": 27.84
+    },
+    {
+      "texto": "debajo",
+      "inicio": 27.9,
+      "fin": 28.24
+    },
+    {
+      "texto": "de",
+      "inicio": 28.293,
+      "fin": 28.4
+    },
+    {
+      "texto": "x:",
+      "inicio": 28.56,
+      "fin": 29.04
+    },
+    {
+      "texto": "la",
+      "inicio": 29.067,
+      "fin": 29.12
+    },
+    {
+      "texto": "elipse",
+      "inicio": 29.173,
+      "fin": 29.52
+    },
+    {
+      "texto": "está",
+      "inicio": 29.6,
+      "fin": 29.92
+    },
+    {
+      "texto": "acostada.",
+      "inicio": 29.973,
+      "fin": 30.8
+    },
+    {
+      "texto": "a",
+      "inicio": 30.96,
+      "fin": 31.12
+    },
+    {
+      "texto": "es",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "dos,",
+      "inicio": 31.34,
+      "fin": 31.76
+    },
+    {
+      "texto": "b",
+      "inicio": 31.84,
+      "fin": 31.92
+    },
+    {
+      "texto": "es",
+      "inicio": 31.973,
+      "fin": 32.08
+    },
+    {
+      "texto": "uno,",
+      "inicio": 32.14,
+      "fin": 32.48
+    },
+    {
+      "texto": "y",
+      "inicio": 32.52,
+      "fin": 32.56
+    },
+    {
+      "texto": "c",
+      "inicio": 32.72,
+      "fin": 32.88
+    },
+    {
+      "texto": "es",
+      "inicio": 32.987,
+      "fin": 33.2
+    },
+    {
+      "texto": "raíz",
+      "inicio": 33.253,
+      "fin": 33.52
+    },
+    {
+      "texto": "de",
+      "inicio": 33.547,
+      "fin": 33.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 33.646,
+      "fin": 33.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 33.987,
+      "fin": 34.32
+    },
+    {
+      "texto": "uno,",
+      "inicio": 34.36,
+      "fin": 34.72
+    },
+    {
+      "texto": "o",
+      "inicio": 34.76,
+      "fin": 34.8
+    },
+    {
+      "texto": "sea,",
+      "inicio": 34.88,
+      "fin": 35.28
+    },
+    {
+      "texto": "raíz",
+      "inicio": 35.333,
+      "fin": 35.6
+    },
+    {
+      "texto": "de",
+      "inicio": 35.653,
+      "fin": 35.76
+    },
+    {
+      "texto": "tres.",
+      "inicio": 35.808,
+      "fin": 36.24
+    },
+    {
+      "texto": "Los",
+      "inicio": 36.34,
+      "fin": 36.64
+    },
+    {
+      "texto": "vértices",
+      "inicio": 36.693,
+      "fin": 37.12
+    },
+    {
+      "texto": "son",
+      "inicio": 37.2,
+      "fin": 37.44
+    },
+    {
+      "texto": "uno,",
+      "inicio": 37.56,
+      "fin": 38.08
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.107,
+      "fin": 38.24
+    },
+    {
+      "texto": "uno,",
+      "inicio": 38.3,
+      "fin": 38.56
+    },
+    {
+      "texto": "y",
+      "inicio": 38.72,
+      "fin": 38.88
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 38.947,
+      "fin": 39.36
+    },
+    {
+      "texto": "menos",
+      "inicio": 39.413,
+      "fin": 39.68
+    },
+    {
+      "texto": "uno.",
+      "inicio": 39.72,
+      "fin": 39.92
+    },
+    {
+      "texto": "Los",
+      "inicio": 40.06,
+      "fin": 40.48
+    },
+    {
+      "texto": "focos,",
+      "inicio": 40.54,
+      "fin": 40.96
+    },
+    {
+      "texto": "tres",
+      "inicio": 41.04,
+      "fin": 41.36
+    },
+    {
+      "texto": "más",
+      "inicio": 41.44,
+      "fin": 41.68
+    },
+    {
+      "texto": "o",
+      "inicio": 41.72,
+      "fin": 41.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 41.813,
+      "fin": 42.08
+    },
+    {
+      "texto": "raíz",
+      "inicio": 42.133,
+      "fin": 42.4
+    },
+    {
+      "texto": "de",
+      "inicio": 42.427,
+      "fin": 42.48
+    },
+    {
+      "texto": "tres,",
+      "inicio": 42.544,
+      "fin": 42.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 43.0,
+      "fin": 43.2
+    },
+    {
+      "texto": "uno.",
+      "inicio": 43.26,
+      "fin": 43.6
+    },
+    {
+      "texto": "Y",
+      "inicio": 43.8,
+      "fin": 44.0
+    },
+    {
+      "texto": "la",
+      "inicio": 44.027,
+      "fin": 44.08
+    },
+    {
+      "texto": "excentricidad",
+      "inicio": 44.133,
+      "fin": 44.88
+    },
+    {
+      "texto": "es",
+      "inicio": 44.96,
+      "fin": 45.12
+    },
+    {
+      "texto": "raíz",
+      "inicio": 45.2,
+      "fin": 45.52
+    },
+    {
+      "texto": "de",
+      "inicio": 45.547,
+      "fin": 45.6
+    },
+    {
+      "texto": "tres",
+      "inicio": 45.648,
+      "fin": 45.84
+    },
+    {
+      "texto": "sobre",
+      "inicio": 45.907,
+      "fin": 46.24
+    },
+    {
+      "texto": "dos,",
+      "inicio": 46.28,
+      "fin": 46.48
+    },
+    {
+      "texto": "cerca",
+      "inicio": 46.587,
+      "fin": 47.12
+    },
+    {
+      "texto": "de",
+      "inicio": 47.173,
+      "fin": 47.28
+    },
+    {
+      "texto": "cero",
+      "inicio": 47.4,
+      "fin": 47.68
+    },
+    {
+      "texto": "coma",
+      "inicio": 47.76,
+      "fin": 48.08
+    },
+    {
+      "texto": "ochocientos",
+      "inicio": 48.16,
+      "fin": 48.96
+    },
+    {
+      "texto": "sesenta",
+      "inicio": 49.0,
+      "fin": 49.28
+    },
+    {
+      "texto": "y",
+      "inicio": 49.36,
+      "fin": 49.44
+    },
+    {
+      "texto": "seis.",
+      "inicio": 49.488,
+      "fin": 49.92
+    },
+    {
+      "texto": "Si",
+      "inicio": 50.027,
+      "fin": 50.24
+    },
+    {
+      "texto": "te",
+      "inicio": 50.293,
+      "fin": 50.4
+    },
+    {
+      "texto": "dio",
+      "inicio": 50.46,
+      "fin": 50.64
+    },
+    {
+      "texto": "eso,",
+      "inicio": 50.72,
+      "fin": 51.12
+    },
+    {
+      "texto": "felicitaciones.",
+      "inicio": 51.18,
+      "fin": 52.08
+    },
+    {
+      "texto": "Si",
+      "inicio": 52.213,
+      "fin": 52.48
+    },
+    {
+      "texto": "entendiste",
+      "inicio": 52.526,
+      "fin": 53.04
+    },
+    {
+      "texto": "el",
+      "inicio": 53.067,
+      "fin": 53.12
+    },
+    {
+      "texto": "porqué",
+      "inicio": 53.16,
+      "fin": 53.44
+    },
+    {
+      "texto": "de",
+      "inicio": 53.467,
+      "fin": 53.52
+    },
+    {
+      "texto": "cada",
+      "inicio": 53.568,
+      "fin": 53.76
+    },
+    {
+      "texto": "paso,",
+      "inicio": 53.84,
+      "fin": 54.32
+    },
+    {
+      "texto": "ya",
+      "inicio": 54.373,
+      "fin": 54.48
+    },
+    {
+      "texto": "puedes",
+      "inicio": 54.514,
+      "fin": 54.72
+    },
+    {
+      "texto": "resolver",
+      "inicio": 54.773,
+      "fin": 55.2
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 55.256,
+      "fin": 55.76
+    },
+    {
+      "texto": "ejercicio",
+      "inicio": 55.824,
+      "fin": 56.4
+    },
+    {
+      "texto": "como",
+      "inicio": 56.464,
+      "fin": 56.72
+    },
+    {
+      "texto": "este.",
+      "inicio": 56.784,
+      "fin": 57.12
+    },
+    {
+      "texto": "Suscríbete",
+      "inicio": 57.24,
+      "fin": 58.0
+    },
+    {
+      "texto": "para",
+      "inicio": 58.064,
+      "fin": 58.32
+    },
+    {
+      "texto": "no",
+      "inicio": 58.347,
+      "fin": 58.4
+    },
+    {
+      "texto": "perderte",
+      "inicio": 58.448,
+      "fin": 58.88
+    },
+    {
+      "texto": "el",
+      "inicio": 58.907,
+      "fin": 58.96
+    },
+    {
+      "texto": "siguiente.",
+      "inicio": 59.008,
+      "fin": 59.52
+    }
+  ]
+}

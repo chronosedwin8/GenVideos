@@ -1,0 +1,690 @@
+{
+  "num": "18",
+  "titulo": "Problema aplicado: la órbita de la Tierra",
+  "texto": "Ahora bien, ¿dónde aparece una elipse fuera del tablero? En el cielo. En mil seiscientos nueve, Johannes Kepler publicó su primera ley: los planetas giran alrededor del Sol en órbitas elípticas, y el Sol ocupa uno de los focos. Así que la distancia entre la Tierra y el Sol cambia durante el año. El punto más cercano se llama perihelio, y el más lejano, afelio. El próximo perihelio llega a comienzos de enero de dos mil veintisiete, en la noche del dos al tres de enero, según tu país. Según la NASA, el semieje mayor de la órbita terrestre mide unos ciento cuarenta y nueve coma seis millones de kilómetros, y su excentricidad es cero coma cero uno seis siete. Con lo que aprendimos hoy, ¿podemos calcular a qué distancia del Sol estaremos en el perihelio?",
+  "texto_tts": "Ahora bien, ¿dónde aparece una elipse fuera del tablero? En el cielo. En mil seiscientos nueve, Johannes Kepler publicó su primera ley: los planetas giran alrededor del Sol en órbitas elípticas, y el Sol ocupa uno de los focos. Así que la distancia entre la Tierra y el Sol cambia durante el año. El punto más cercano se llama perihelio, y el más lejano, afelio. El próximo perihelio llega a comienzos de enero de dos mil veintisiete, en la noche del dos al tres de enero, según tu país. Según la NASA, el semieje mayor de la órbita terrestre mide unos ciento cuarenta y nueve coma seis millones de kilómetros, y su excentricidad es cero coma cero uno seis siete. Con lo que aprendimos hoy, ¿podemos calcular a qué distancia del Sol estaremos en el perihelio?",
+  "modelo": "eleven_v3",
+  "duracion": 50.72,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "bien,",
+      "inicio": 0.208,
+      "fin": 0.48
+    },
+    {
+      "texto": "¿dónde",
+      "inicio": 0.64,
+      "fin": 1.04
+    },
+    {
+      "texto": "aparece",
+      "inicio": 1.093,
+      "fin": 1.44
+    },
+    {
+      "texto": "una",
+      "inicio": 1.48,
+      "fin": 1.6
+    },
+    {
+      "texto": "elipse",
+      "inicio": 1.653,
+      "fin": 2.08
+    },
+    {
+      "texto": "fuera",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "del",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "tablero?",
+      "inicio": 2.76,
+      "fin": 3.28
+    },
+    {
+      "texto": "En",
+      "inicio": 3.413,
+      "fin": 3.68
+    },
+    {
+      "texto": "el",
+      "inicio": 3.707,
+      "fin": 3.76
+    },
+    {
+      "texto": "cielo.",
+      "inicio": 3.84,
+      "fin": 4.32
+    },
+    {
+      "texto": "En",
+      "inicio": 4.507,
+      "fin": 4.88
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.94,
+      "fin": 5.12
+    },
+    {
+      "texto": "seiscientos",
+      "inicio": 5.173,
+      "fin": 5.76
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 5.8,
+      "fin": 6.08
+    },
+    {
+      "texto": "Johannes",
+      "inicio": 6.151,
+      "fin": 6.72
+    },
+    {
+      "texto": "Kepler",
+      "inicio": 6.789,
+      "fin": 7.2
+    },
+    {
+      "texto": "publicó",
+      "inicio": 7.269,
+      "fin": 7.76
+    },
+    {
+      "texto": "su",
+      "inicio": 7.813,
+      "fin": 7.92
+    },
+    {
+      "texto": "primera",
+      "inicio": 7.96,
+      "fin": 8.24
+    },
+    {
+      "texto": "ley:",
+      "inicio": 8.3,
+      "fin": 8.64
+    },
+    {
+      "texto": "los",
+      "inicio": 8.78,
+      "fin": 9.2
+    },
+    {
+      "texto": "planetas",
+      "inicio": 9.269,
+      "fin": 9.84
+    },
+    {
+      "texto": "giran",
+      "inicio": 9.9,
+      "fin": 10.16
+    },
+    {
+      "texto": "alrededor",
+      "inicio": 10.213,
+      "fin": 10.56
+    },
+    {
+      "texto": "del",
+      "inicio": 10.6,
+      "fin": 10.72
+    },
+    {
+      "texto": "Sol",
+      "inicio": 10.8,
+      "fin": 11.04
+    },
+    {
+      "texto": "en",
+      "inicio": 11.147,
+      "fin": 11.36
+    },
+    {
+      "texto": "órbitas",
+      "inicio": 11.44,
+      "fin": 11.76
+    },
+    {
+      "texto": "elípticas,",
+      "inicio": 11.813,
+      "fin": 12.88
+    },
+    {
+      "texto": "y",
+      "inicio": 12.92,
+      "fin": 12.96
+    },
+    {
+      "texto": "el",
+      "inicio": 13.013,
+      "fin": 13.12
+    },
+    {
+      "texto": "Sol",
+      "inicio": 13.2,
+      "fin": 13.44
+    },
+    {
+      "texto": "ocupa",
+      "inicio": 13.547,
+      "fin": 14.0
+    },
+    {
+      "texto": "uno",
+      "inicio": 14.1,
+      "fin": 14.4
+    },
+    {
+      "texto": "de",
+      "inicio": 14.453,
+      "fin": 14.56
+    },
+    {
+      "texto": "los",
+      "inicio": 14.58,
+      "fin": 14.64
+    },
+    {
+      "texto": "focos.",
+      "inicio": 14.72,
+      "fin": 15.2
+    },
+    {
+      "texto": "Así",
+      "inicio": 15.387,
+      "fin": 15.76
+    },
+    {
+      "texto": "que",
+      "inicio": 15.8,
+      "fin": 15.92
+    },
+    {
+      "texto": "la",
+      "inicio": 15.947,
+      "fin": 16.0
+    },
+    {
+      "texto": "distancia",
+      "inicio": 16.056,
+      "fin": 16.56
+    },
+    {
+      "texto": "entre",
+      "inicio": 16.587,
+      "fin": 16.72
+    },
+    {
+      "texto": "la",
+      "inicio": 16.773,
+      "fin": 16.88
+    },
+    {
+      "texto": "Tierra",
+      "inicio": 16.933,
+      "fin": 17.28
+    },
+    {
+      "texto": "y",
+      "inicio": 17.32,
+      "fin": 17.36
+    },
+    {
+      "texto": "el",
+      "inicio": 17.387,
+      "fin": 17.44
+    },
+    {
+      "texto": "Sol",
+      "inicio": 17.52,
+      "fin": 17.76
+    },
+    {
+      "texto": "cambia",
+      "inicio": 17.84,
+      "fin": 18.24
+    },
+    {
+      "texto": "durante",
+      "inicio": 18.28,
+      "fin": 18.56
+    },
+    {
+      "texto": "el",
+      "inicio": 18.587,
+      "fin": 18.64
+    },
+    {
+      "texto": "año.",
+      "inicio": 18.72,
+      "fin": 19.04
+    },
+    {
+      "texto": "El",
+      "inicio": 19.253,
+      "fin": 19.68
+    },
+    {
+      "texto": "punto",
+      "inicio": 19.733,
+      "fin": 20.0
+    },
+    {
+      "texto": "más",
+      "inicio": 20.04,
+      "fin": 20.16
+    },
+    {
+      "texto": "cercano",
+      "inicio": 20.224,
+      "fin": 20.72
+    },
+    {
+      "texto": "se",
+      "inicio": 20.747,
+      "fin": 20.8
+    },
+    {
+      "texto": "llama",
+      "inicio": 20.853,
+      "fin": 21.12
+    },
+    {
+      "texto": "perihelio,",
+      "inicio": 21.24,
+      "fin": 22.08
+    },
+    {
+      "texto": "y",
+      "inicio": 22.24,
+      "fin": 22.4
+    },
+    {
+      "texto": "el",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "más",
+      "inicio": 22.54,
+      "fin": 22.72
+    },
+    {
+      "texto": "lejano,",
+      "inicio": 22.773,
+      "fin": 23.44
+    },
+    {
+      "texto": "afelio.",
+      "inicio": 23.52,
+      "fin": 24.0
+    },
+    {
+      "texto": "El",
+      "inicio": 24.187,
+      "fin": 24.56
+    },
+    {
+      "texto": "próximo",
+      "inicio": 24.63,
+      "fin": 25.12
+    },
+    {
+      "texto": "perihelio",
+      "inicio": 25.18,
+      "fin": 25.68
+    },
+    {
+      "texto": "llega",
+      "inicio": 25.76,
+      "fin": 26.12
+    },
+    {
+      "texto": "a",
+      "inicio": 26.14,
+      "fin": 26.16
+    },
+    {
+      "texto": "comienzos",
+      "inicio": 26.2,
+      "fin": 26.64
+    },
+    {
+      "texto": "de",
+      "inicio": 26.667,
+      "fin": 26.72
+    },
+    {
+      "texto": "enero",
+      "inicio": 26.773,
+      "fin": 27.04
+    },
+    {
+      "texto": "de",
+      "inicio": 27.067,
+      "fin": 27.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 27.16,
+      "fin": 27.28
+    },
+    {
+      "texto": "mil",
+      "inicio": 27.32,
+      "fin": 27.44
+    },
+    {
+      "texto": "veintisiete,",
+      "inicio": 27.467,
+      "fin": 28.24
+    },
+    {
+      "texto": "en",
+      "inicio": 28.4,
+      "fin": 28.72
+    },
+    {
+      "texto": "la",
+      "inicio": 28.747,
+      "fin": 28.8
+    },
+    {
+      "texto": "noche",
+      "inicio": 28.867,
+      "fin": 29.2
+    },
+    {
+      "texto": "del",
+      "inicio": 29.24,
+      "fin": 29.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.42,
+      "fin": 29.6
+    },
+    {
+      "texto": "al",
+      "inicio": 29.707,
+      "fin": 29.92
+    },
+    {
+      "texto": "tres",
+      "inicio": 29.952,
+      "fin": 30.08
+    },
+    {
+      "texto": "de",
+      "inicio": 30.107,
+      "fin": 30.16
+    },
+    {
+      "texto": "enero,",
+      "inicio": 30.187,
+      "fin": 30.72
+    },
+    {
+      "texto": "según",
+      "inicio": 30.773,
+      "fin": 31.04
+    },
+    {
+      "texto": "tu",
+      "inicio": 31.093,
+      "fin": 31.2
+    },
+    {
+      "texto": "país.",
+      "inicio": 31.264,
+      "fin": 31.68
+    },
+    {
+      "texto": "Según",
+      "inicio": 31.88,
+      "fin": 32.56
+    },
+    {
+      "texto": "la",
+      "inicio": 32.613,
+      "fin": 32.72
+    },
+    {
+      "texto": "NASA,",
+      "inicio": 32.8,
+      "fin": 33.28
+    },
+    {
+      "texto": "el",
+      "inicio": 33.333,
+      "fin": 33.44
+    },
+    {
+      "texto": "semieje",
+      "inicio": 33.5,
+      "fin": 34.0
+    },
+    {
+      "texto": "mayor",
+      "inicio": 34.053,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "la",
+      "inicio": 34.507,
+      "fin": 34.56
+    },
+    {
+      "texto": "órbita",
+      "inicio": 34.64,
+      "fin": 34.96
+    },
+    {
+      "texto": "terrestre",
+      "inicio": 35.0,
+      "fin": 35.52
+    },
+    {
+      "texto": "mide",
+      "inicio": 35.8,
+      "fin": 36.32
+    },
+    {
+      "texto": "unos",
+      "inicio": 36.4,
+      "fin": 36.72
+    },
+    {
+      "texto": "ciento",
+      "inicio": 36.76,
+      "fin": 37.04
+    },
+    {
+      "texto": "cuarenta",
+      "inicio": 37.093,
+      "fin": 37.48
+    },
+    {
+      "texto": "y",
+      "inicio": 37.5,
+      "fin": 37.52
+    },
+    {
+      "texto": "nueve",
+      "inicio": 37.56,
+      "fin": 37.76
+    },
+    {
+      "texto": "coma",
+      "inicio": 37.84,
+      "fin": 38.16
+    },
+    {
+      "texto": "seis",
+      "inicio": 38.24,
+      "fin": 38.56
+    },
+    {
+      "texto": "millones",
+      "inicio": 38.622,
+      "fin": 39.12
+    },
+    {
+      "texto": "de",
+      "inicio": 39.147,
+      "fin": 39.2
+    },
+    {
+      "texto": "kilómetros,",
+      "inicio": 39.26,
+      "fin": 39.84
+    },
+    {
+      "texto": "y",
+      "inicio": 40.12,
+      "fin": 40.4
+    },
+    {
+      "texto": "su",
+      "inicio": 40.48,
+      "fin": 40.64
+    },
+    {
+      "texto": "excentricidad",
+      "inicio": 40.72,
+      "fin": 41.6
+    },
+    {
+      "texto": "es",
+      "inicio": 41.733,
+      "fin": 42.0
+    },
+    {
+      "texto": "cero",
+      "inicio": 42.08,
+      "fin": 42.32
+    },
+    {
+      "texto": "coma",
+      "inicio": 42.4,
+      "fin": 42.72
+    },
+    {
+      "texto": "cero",
+      "inicio": 42.88,
+      "fin": 43.2
+    },
+    {
+      "texto": "uno",
+      "inicio": 43.28,
+      "fin": 43.52
+    },
+    {
+      "texto": "seis",
+      "inicio": 43.632,
+      "fin": 44.08
+    },
+    {
+      "texto": "siete.",
+      "inicio": 44.12,
+      "fin": 44.56
+    },
+    {
+      "texto": "Con",
+      "inicio": 44.78,
+      "fin": 45.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 45.467,
+      "fin": 45.52
+    },
+    {
+      "texto": "que",
+      "inicio": 45.54,
+      "fin": 45.6
+    },
+    {
+      "texto": "aprendimos",
+      "inicio": 45.646,
+      "fin": 46.16
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 46.22,
+      "fin": 46.48
+    },
+    {
+      "texto": "¿podemos",
+      "inicio": 46.64,
+      "fin": 47.2
+    },
+    {
+      "texto": "calcular",
+      "inicio": 47.253,
+      "fin": 47.68
+    },
+    {
+      "texto": "a",
+      "inicio": 47.8,
+      "fin": 47.92
+    },
+    {
+      "texto": "qué",
+      "inicio": 47.98,
+      "fin": 48.16
+    },
+    {
+      "texto": "distancia",
+      "inicio": 48.216,
+      "fin": 48.72
+    },
+    {
+      "texto": "del",
+      "inicio": 48.76,
+      "fin": 48.88
+    },
+    {
+      "texto": "Sol",
+      "inicio": 48.96,
+      "fin": 49.2
+    },
+    {
+      "texto": "estaremos",
+      "inicio": 49.3,
+      "fin": 49.92
+    },
+    {
+      "texto": "en",
+      "inicio": 49.947,
+      "fin": 50.0
+    },
+    {
+      "texto": "el",
+      "inicio": 50.027,
+      "fin": 50.08
+    },
+    {
+      "texto": "perihelio?",
+      "inicio": 50.14,
+      "fin": 50.72
+    }
+  ]
+}
