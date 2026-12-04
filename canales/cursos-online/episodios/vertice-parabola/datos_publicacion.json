@@ -1,0 +1,101 @@
+{
+  "titulo": "Cómo hallar el vértice de una parábola | Ejercicio resuelto paso a paso (fórmula y gráfica)",
+  "titulos_alternativos": [
+    "Vértice de una función cuadrática: fórmula −b/2a, demostración y ejercicio resuelto",
+    "Hallar el vértice de f(x) = 2x² − 8x + 6 paso a paso (y la altura máxima de un cohete)"
+  ],
+  "creado_para_ninos": false,
+  "intro": "Halla el vértice de la parábola f(x) = 2x² − 8x + 6. En este ejercicio resuelto paso a paso usamos el teorema del vértice, h = −b/(2a) y k = f(h), lo demostramos completando el cuadrado y lo comprobamos por otros dos caminos: la forma canónica y el discriminante. Resultado: V(2, −2), un mínimo porque a = 2 > 0. Después graficamos la parábola con sus puntos notables y resolvemos un problema aplicado: la altura máxima de un cohete de juguete lanzado según y(t) = −5t² + 20t (20 m a los 2 s). Para estudiantes de 9.º a 11.º, preuniversitarios y aspirantes a exámenes de admisión.",
+  "aprenderas": [
+    "Qué es una función cuadrática y por qué a ≠ 0",
+    "El teorema del vértice: h = −b/(2a), k = f(h)",
+    "Por qué funciona la fórmula (demostración completando el cuadrado)",
+    "Los corolarios: máximo o mínimo, eje de simetría y k = −Δ/(4a)",
+    "Cómo graficar la parábola: vértice, raíces y puntos simétricos",
+    "Cómo calcular la altura máxima de un lanzamiento vertical",
+    "Los 3 errores más comunes al hallar el vértice"
+  ],
+  "bloque": "Ejercicio: f(x) = 2x² − 8x + 6\na = 2, b = −8, c = 6\nh = −(−8)/(2 · 2) = 8/4 = 2\nk = f(2) = 2(2)² − 8(2) + 6 = 8 − 16 + 6 = −2\nVértice: V(2, −2) · Eje de simetría: x = 2 · Forma canónica: f(x) = 2(x − 2)² − 2\nRaíces: x = 1 y x = 3 · Corte con el eje y: (0, 6) · Rango: [−2, +∞)\n\nReto: halla el vértice de g(x) = −x² + 6x − 5 e indica si es máximo o mínimo. La respuesta está al final del video.",
+  "capitulos": {
+    "01": "¿Dónde está el vértice?",
+    "02": "Lo que necesitas saber",
+    "03": "Definición de función cuadrática",
+    "04": "Vértice y eje de simetría",
+    "05": "Teorema del vértice",
+    "06": "Demostración: completar el cuadrado",
+    "07": "Por qué ese punto es el vértice",
+    "08": "Corolarios",
+    "09": "El plan en 5 pasos",
+    "10": "Paso 1: los coeficientes a, b y c",
+    "11": "Paso 2: calcular h",
+    "12": "Paso 3: calcular k",
+    "13": "Paso 4: comprobar por otros dos caminos",
+    "14": "Paso 5: raíces y puntos notables",
+    "15": "La gráfica, dominio y rango",
+    "16": "Problema aplicado: el cohete",
+    "17": "Altura máxima y tiempo de vuelo",
+    "18": "Errores comunes",
+    "19": "Reto",
+    "20": "Resumen para copiar",
+    "21": "Respuesta del reto"
+  },
+  "enlaces": [
+    "📚 Cursos de Edwin Ortiz: https://www.edwinortiz.net/cursos/"
+  ],
+  "fuentes": [
+    "Problema aplicado basado en Colombia Programa (MinTIC), guía «Función cuadrática», grado 11.º (2025): https://mintic.gov.co/colombiaprograma/847/articles-407312_recurso_1.pdf",
+    "OpenStax, Álgebra y trigonometría 2e, cap. 5 (Funciones polinómicas y racionales): https://openstax.org/details/books/%C3%A1lgebra-y-trigonometr%C3%ADa-2ed",
+    "Stewart, J., Redlin, L. y Watson, S. Precálculo: matemáticas para el cálculo. Cengage Learning (sección «Funciones cuadráticas; máximos y mínimos»).",
+    "Todos los cálculos del video se verificaron con SymPy (Python)."
+  ],
+  "hashtags": [
+    "#Matemáticas",
+    "#EjercicioResuelto",
+    "#CursosOnline"
+  ],
+  "tags": [
+    "cómo hallar el vértice de una parábola",
+    "vértice de una parábola",
+    "vértice de una función cuadrática",
+    "fórmula del vértice",
+    "-b/2a",
+    "completar el cuadrado",
+    "forma canónica de la parábola",
+    "eje de simetría",
+    "función cuadrática ejercicios resueltos",
+    "altura máxima función cuadrática",
+    "parábola ejercicio resuelto paso a paso",
+    "precálculo",
+    "Saber 11",
+    "examen de admisión"
+  ],
+  "playlist": "Función cuadrática y parábolas",
+  "programar": "2026-12-07 17:00",
+  "cierre": "Si entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este.",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "El vértice de una parábola en 40 segundos #shorts",
+      "descripcion": "Halla el vértice de y = x² − 6x + 5 con una sola fórmula: h = −b/(2a) = 3 y k = f(3) = −4. Vértice: V(3, −4), un mínimo porque a = 1 > 0. La demostración, la gráfica y un problema real, en el video completo del canal Cursos online.",
+      "tags": [
+        "vértice de una parábola",
+        "fórmula del vértice",
+        "función cuadrática",
+        "ejercicio resuelto"
+      ],
+      "programar": "2026-12-08 12:00"
+    },
+    {
+      "id": "short-2",
+      "titulo": "El error de signo que arruina el vértice #shorts",
+      "descripcion": "En y = 3x² + 12x + 7, si olvidas el signo menos de h = −b/(2a) obtienes x = 2 y el punto (2, 43), muy lejos del punto más bajo. Lo correcto: h = −12/(2 · 3) = −2 y k = −5, así que V(−2, −5). Video completo en el canal Cursos online.",
+      "tags": [
+        "vértice de una parábola",
+        "errores comunes",
+        "fórmula del vértice",
+        "función cuadrática"
+      ],
+      "programar": "2026-12-09 12:00"
+    }
+  ]
+}

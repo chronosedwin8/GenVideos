@@ -1,0 +1,545 @@
+{
+  "num": "12",
+  "titulo": "Paso 3: calcular k",
+  "texto": "Paso tres. Calculamos k como f de dos. Reemplazamos cada x por dos, entre paréntesis: dos, por dos al cuadrado, menos ocho por dos, más seis. Por la jerarquía de operaciones, primero la potencia: dos al cuadrado es cuatro. Luego los productos: dos por cuatro es ocho, y ocho por dos es dieciséis. Queda ocho, menos dieciséis, más seis. Ocho menos dieciséis es menos ocho. Y menos ocho más seis es menos dos. Entonces k es igual a menos dos. El vértice es el punto V de coordenadas dos y menos dos. Como la parábola abre hacia arriba, menos dos es el valor mínimo de la función.",
+  "texto_tts": "Paso tres. Calculamos k como f de dos. Reemplazamos cada x por dos, entre paréntesis: dos, por dos al cuadrado, menos ocho por dos, más seis. Por la jerarquía de operaciones, primero la potencia: dos al cuadrado es cuatro. Luego los productos: dos por cuatro es ocho, y ocho por dos es dieciséis. Queda ocho, menos dieciséis, más seis. Ocho menos dieciséis es menos ocho. Y menos ocho más seis es menos dos. Entonces k es igual a menos dos. El vértice es el punto V de coordenadas dos y menos dos. Como la parábola abre hacia arriba, menos dos es el valor mínimo de la función.",
+  "modelo": "eleven_v3",
+  "duracion": 63.12,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "tres.",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "texto": "Calculamos",
+      "inicio": 0.96,
+      "fin": 2.24
+    },
+    {
+      "texto": "k",
+      "inicio": 2.4,
+      "fin": 2.56
+    },
+    {
+      "texto": "como",
+      "inicio": 2.656,
+      "fin": 3.04
+    },
+    {
+      "texto": "f",
+      "inicio": 3.28,
+      "fin": 3.52
+    },
+    {
+      "texto": "de",
+      "inicio": 3.573,
+      "fin": 3.68
+    },
+    {
+      "texto": "dos.",
+      "inicio": 3.78,
+      "fin": 4.32
+    },
+    {
+      "texto": "Reemplazamos",
+      "inicio": 4.533,
+      "fin": 5.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 5.76,
+      "fin": 6.08
+    },
+    {
+      "texto": "x",
+      "inicio": 6.36,
+      "fin": 6.64
+    },
+    {
+      "texto": "por",
+      "inicio": 6.68,
+      "fin": 6.8
+    },
+    {
+      "texto": "dos,",
+      "inicio": 6.9,
+      "fin": 7.44
+    },
+    {
+      "texto": "entre",
+      "inicio": 7.493,
+      "fin": 7.76
+    },
+    {
+      "texto": "paréntesis:",
+      "inicio": 7.8,
+      "fin": 8.64
+    },
+    {
+      "texto": "dos,",
+      "inicio": 8.74,
+      "fin": 9.28
+    },
+    {
+      "texto": "por",
+      "inicio": 9.42,
+      "fin": 9.84
+    },
+    {
+      "texto": "dos",
+      "inicio": 9.92,
+      "fin": 10.16
+    },
+    {
+      "texto": "al",
+      "inicio": 10.213,
+      "fin": 10.32
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 10.373,
+      "fin": 11.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.307,
+      "fin": 12.24
+    },
+    {
+      "texto": "ocho",
+      "inicio": 12.48,
+      "fin": 12.88
+    },
+    {
+      "texto": "por",
+      "inicio": 13.0,
+      "fin": 13.36
+    },
+    {
+      "texto": "dos,",
+      "inicio": 13.48,
+      "fin": 13.92
+    },
+    {
+      "texto": "más",
+      "inicio": 14.14,
+      "fin": 14.8
+    },
+    {
+      "texto": "seis.",
+      "inicio": 14.928,
+      "fin": 15.68
+    },
+    {
+      "texto": "Por",
+      "inicio": 15.94,
+      "fin": 16.72
+    },
+    {
+      "texto": "la",
+      "inicio": 16.747,
+      "fin": 16.8
+    },
+    {
+      "texto": "jerarquía",
+      "inicio": 16.86,
+      "fin": 17.28
+    },
+    {
+      "texto": "de",
+      "inicio": 17.307,
+      "fin": 17.36
+    },
+    {
+      "texto": "operaciones,",
+      "inicio": 17.408,
+      "fin": 18.72
+    },
+    {
+      "texto": "primero",
+      "inicio": 18.77,
+      "fin": 19.12
+    },
+    {
+      "texto": "la",
+      "inicio": 19.147,
+      "fin": 19.2
+    },
+    {
+      "texto": "potencia:",
+      "inicio": 19.26,
+      "fin": 20.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.44,
+      "fin": 20.56
+    },
+    {
+      "texto": "al",
+      "inicio": 20.64,
+      "fin": 20.8
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 20.853,
+      "fin": 21.44
+    },
+    {
+      "texto": "es",
+      "inicio": 21.573,
+      "fin": 21.84
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 21.92,
+      "fin": 22.48
+    },
+    {
+      "texto": "Luego",
+      "inicio": 23.04,
+      "fin": 23.84
+    },
+    {
+      "texto": "los",
+      "inicio": 23.88,
+      "fin": 24.0
+    },
+    {
+      "texto": "productos:",
+      "inicio": 24.088,
+      "fin": 25.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 25.56,
+      "fin": 25.68
+    },
+    {
+      "texto": "por",
+      "inicio": 25.76,
+      "fin": 26.0
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 26.069,
+      "fin": 26.48
+    },
+    {
+      "texto": "es",
+      "inicio": 26.613,
+      "fin": 26.88
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 27.08,
+      "fin": 27.6
+    },
+    {
+      "texto": "y",
+      "inicio": 27.92,
+      "fin": 28.24
+    },
+    {
+      "texto": "ocho",
+      "inicio": 28.36,
+      "fin": 28.64
+    },
+    {
+      "texto": "por",
+      "inicio": 28.68,
+      "fin": 28.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.9,
+      "fin": 29.2
+    },
+    {
+      "texto": "es",
+      "inicio": 29.387,
+      "fin": 29.76
+    },
+    {
+      "texto": "dieciséis.",
+      "inicio": 29.8,
+      "fin": 30.64
+    },
+    {
+      "texto": "Queda",
+      "inicio": 31.12,
+      "fin": 31.84
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 32.12,
+      "fin": 32.72
+    },
+    {
+      "texto": "menos",
+      "inicio": 32.84,
+      "fin": 33.44
+    },
+    {
+      "texto": "dieciséis,",
+      "inicio": 33.48,
+      "fin": 34.56
+    },
+    {
+      "texto": "más",
+      "inicio": 34.64,
+      "fin": 34.88
+    },
+    {
+      "texto": "seis.",
+      "inicio": 34.976,
+      "fin": 35.52
+    },
+    {
+      "texto": "Ocho",
+      "inicio": 36.24,
+      "fin": 37.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 37.093,
+      "fin": 37.36
+    },
+    {
+      "texto": "dieciséis",
+      "inicio": 37.4,
+      "fin": 37.92
+    },
+    {
+      "texto": "es",
+      "inicio": 38.133,
+      "fin": 38.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.6,
+      "fin": 38.8
+    },
+    {
+      "texto": "ocho.",
+      "inicio": 38.96,
+      "fin": 39.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 39.84,
+      "fin": 40.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 40.387,
+      "fin": 40.72
+    },
+    {
+      "texto": "ocho",
+      "inicio": 40.88,
+      "fin": 41.12
+    },
+    {
+      "texto": "más",
+      "inicio": 41.3,
+      "fin": 41.84
+    },
+    {
+      "texto": "seis",
+      "inicio": 41.968,
+      "fin": 42.48
+    },
+    {
+      "texto": "es",
+      "inicio": 42.693,
+      "fin": 43.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 43.2,
+      "fin": 43.6
+    },
+    {
+      "texto": "dos.",
+      "inicio": 43.72,
+      "fin": 44.24
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 44.5,
+      "fin": 45.68
+    },
+    {
+      "texto": "k",
+      "inicio": 45.96,
+      "fin": 46.24
+    },
+    {
+      "texto": "es",
+      "inicio": 46.4,
+      "fin": 46.72
+    },
+    {
+      "texto": "igual",
+      "inicio": 46.8,
+      "fin": 47.2
+    },
+    {
+      "texto": "a",
+      "inicio": 47.4,
+      "fin": 47.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 47.653,
+      "fin": 47.92
+    },
+    {
+      "texto": "dos.",
+      "inicio": 48.04,
+      "fin": 48.48
+    },
+    {
+      "texto": "El",
+      "inicio": 48.933,
+      "fin": 49.84
+    },
+    {
+      "texto": "vértice",
+      "inicio": 49.92,
+      "fin": 50.48
+    },
+    {
+      "texto": "es",
+      "inicio": 50.587,
+      "fin": 50.8
+    },
+    {
+      "texto": "el",
+      "inicio": 50.827,
+      "fin": 50.88
+    },
+    {
+      "texto": "punto",
+      "inicio": 50.973,
+      "fin": 51.44
+    },
+    {
+      "texto": "V",
+      "inicio": 51.84,
+      "fin": 52.24
+    },
+    {
+      "texto": "de",
+      "inicio": 52.373,
+      "fin": 52.64
+    },
+    {
+      "texto": "coordenadas",
+      "inicio": 52.7,
+      "fin": 53.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 53.7,
+      "fin": 54.24
+    },
+    {
+      "texto": "y",
+      "inicio": 54.44,
+      "fin": 54.64
+    },
+    {
+      "texto": "menos",
+      "inicio": 54.707,
+      "fin": 55.04
+    },
+    {
+      "texto": "dos.",
+      "inicio": 55.14,
+      "fin": 55.52
+    },
+    {
+      "texto": "Como",
+      "inicio": 55.824,
+      "fin": 57.04
+    },
+    {
+      "texto": "la",
+      "inicio": 57.093,
+      "fin": 57.2
+    },
+    {
+      "texto": "parábola",
+      "inicio": 57.24,
+      "fin": 57.68
+    },
+    {
+      "texto": "abre",
+      "inicio": 57.808,
+      "fin": 58.32
+    },
+    {
+      "texto": "hacia",
+      "inicio": 58.387,
+      "fin": 58.72
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 58.773,
+      "fin": 59.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 59.427,
+      "fin": 60.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 60.24,
+      "fin": 60.48
+    },
+    {
+      "texto": "es",
+      "inicio": 60.667,
+      "fin": 61.04
+    },
+    {
+      "texto": "el",
+      "inicio": 61.093,
+      "fin": 61.2
+    },
+    {
+      "texto": "valor",
+      "inicio": 61.253,
+      "fin": 61.52
+    },
+    {
+      "texto": "mínimo",
+      "inicio": 61.623,
+      "fin": 62.24
+    },
+    {
+      "texto": "de",
+      "inicio": 62.293,
+      "fin": 62.4
+    },
+    {
+      "texto": "la",
+      "inicio": 62.427,
+      "fin": 62.48
+    },
+    {
+      "texto": "función.",
+      "inicio": 62.55,
+      "fin": 63.12
+    }
+  ]
+}

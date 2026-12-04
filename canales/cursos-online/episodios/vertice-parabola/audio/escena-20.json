@@ -1,0 +1,485 @@
+{
+  "num": "20",
+  "titulo": "Resumen",
+  "texto": "Resumen, para que lo copies. Tenemos f de x igual a a x al cuadrado, más b x, más c, con a distinto de cero. La abscisa del vértice es h, igual a menos b sobre dos a. La ordenada es k, igual a f de h, que también es menos delta sobre cuatro a. La forma canónica es a, por x menos h al cuadrado, más k. Si a es positivo, el vértice es un mínimo. Si es negativo, es un máximo. Y el eje de simetría es la recta x igual a h.",
+  "texto_tts": "Resumen, para que lo copies. Tenemos f de x igual a a x al cuadrado, más b x, más c, con a distinto de cero. La abscisa del vértice es h, igual a menos b sobre dos a. La ordenada es k, igual a f de h, que también es menos delta sobre cuatro a. La forma canónica es a, por x menos h al cuadrado, más k. Si a es positivo, el vértice es un mínimo. Si es negativo, es un máximo. Y el eje de simetría es la recta x igual a h.",
+  "modelo": "eleven_v3",
+  "duracion": 53.6,
+  "palabras": [
+    {
+      "texto": "Resumen,",
+      "inicio": 0.0,
+      "fin": 0.64
+    },
+    {
+      "texto": "para",
+      "inicio": 0.688,
+      "fin": 0.88
+    },
+    {
+      "texto": "que",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 1.067,
+      "fin": 1.12
+    },
+    {
+      "texto": "copies.",
+      "inicio": 1.189,
+      "fin": 1.68
+    },
+    {
+      "texto": "Tenemos",
+      "inicio": 1.76,
+      "fin": 2.32
+    },
+    {
+      "texto": "f",
+      "inicio": 2.56,
+      "fin": 2.8
+    },
+    {
+      "texto": "de",
+      "inicio": 2.827,
+      "fin": 2.88
+    },
+    {
+      "texto": "x",
+      "inicio": 3.24,
+      "fin": 3.6
+    },
+    {
+      "texto": "igual",
+      "inicio": 3.733,
+      "fin": 4.4
+    },
+    {
+      "texto": "a",
+      "inicio": 4.52,
+      "fin": 4.64
+    },
+    {
+      "texto": "a",
+      "inicio": 4.8,
+      "fin": 4.96
+    },
+    {
+      "texto": "x",
+      "inicio": 5.16,
+      "fin": 5.36
+    },
+    {
+      "texto": "al",
+      "inicio": 5.387,
+      "fin": 5.44
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 5.493,
+      "fin": 6.4
+    },
+    {
+      "texto": "más",
+      "inicio": 6.6,
+      "fin": 7.2
+    },
+    {
+      "texto": "b",
+      "inicio": 7.48,
+      "fin": 7.76
+    },
+    {
+      "texto": "x,",
+      "inicio": 8.04,
+      "fin": 8.32
+    },
+    {
+      "texto": "más",
+      "inicio": 8.54,
+      "fin": 9.2
+    },
+    {
+      "texto": "c,",
+      "inicio": 9.4,
+      "fin": 9.92
+    },
+    {
+      "texto": "con",
+      "inicio": 10.1,
+      "fin": 10.64
+    },
+    {
+      "texto": "a",
+      "inicio": 10.84,
+      "fin": 11.04
+    },
+    {
+      "texto": "distinto",
+      "inicio": 11.136,
+      "fin": 11.92
+    },
+    {
+      "texto": "de",
+      "inicio": 12.027,
+      "fin": 12.24
+    },
+    {
+      "texto": "cero.",
+      "inicio": 12.32,
+      "fin": 12.88
+    },
+    {
+      "texto": "La",
+      "inicio": 13.467,
+      "fin": 14.64
+    },
+    {
+      "texto": "abscisa",
+      "inicio": 14.773,
+      "fin": 15.36
+    },
+    {
+      "texto": "del",
+      "inicio": 15.4,
+      "fin": 15.52
+    },
+    {
+      "texto": "vértice",
+      "inicio": 15.573,
+      "fin": 16.16
+    },
+    {
+      "texto": "es",
+      "inicio": 16.32,
+      "fin": 16.64
+    },
+    {
+      "texto": "h,",
+      "inicio": 16.96,
+      "fin": 17.36
+    },
+    {
+      "texto": "igual",
+      "inicio": 17.507,
+      "fin": 18.24
+    },
+    {
+      "texto": "a",
+      "inicio": 18.52,
+      "fin": 18.8
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.853,
+      "fin": 19.12
+    },
+    {
+      "texto": "b",
+      "inicio": 19.32,
+      "fin": 19.52
+    },
+    {
+      "texto": "sobre",
+      "inicio": 19.627,
+      "fin": 20.16
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.24,
+      "fin": 20.48
+    },
+    {
+      "texto": "a.",
+      "inicio": 20.8,
+      "fin": 21.88
+    },
+    {
+      "texto": "La",
+      "inicio": 22.133,
+      "fin": 22.64
+    },
+    {
+      "texto": "ordenada",
+      "inicio": 22.693,
+      "fin": 23.28
+    },
+    {
+      "texto": "es",
+      "inicio": 23.413,
+      "fin": 23.68
+    },
+    {
+      "texto": "k,",
+      "inicio": 24.0,
+      "fin": 24.4
+    },
+    {
+      "texto": "igual",
+      "inicio": 24.587,
+      "fin": 25.52
+    },
+    {
+      "texto": "a",
+      "inicio": 25.68,
+      "fin": 25.84
+    },
+    {
+      "texto": "f",
+      "inicio": 26.04,
+      "fin": 26.24
+    },
+    {
+      "texto": "de",
+      "inicio": 26.267,
+      "fin": 26.32
+    },
+    {
+      "texto": "h,",
+      "inicio": 26.56,
+      "fin": 27.12
+    },
+    {
+      "texto": "que",
+      "inicio": 27.2,
+      "fin": 27.44
+    },
+    {
+      "texto": "también",
+      "inicio": 27.49,
+      "fin": 27.84
+    },
+    {
+      "texto": "es",
+      "inicio": 27.947,
+      "fin": 28.16
+    },
+    {
+      "texto": "menos",
+      "inicio": 28.24,
+      "fin": 28.64
+    },
+    {
+      "texto": "delta",
+      "inicio": 28.747,
+      "fin": 29.28
+    },
+    {
+      "texto": "sobre",
+      "inicio": 29.373,
+      "fin": 29.84
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 29.909,
+      "fin": 30.32
+    },
+    {
+      "texto": "a.",
+      "inicio": 30.64,
+      "fin": 31.76
+    },
+    {
+      "texto": "La",
+      "inicio": 32.027,
+      "fin": 32.56
+    },
+    {
+      "texto": "forma",
+      "inicio": 32.627,
+      "fin": 32.96
+    },
+    {
+      "texto": "canónica",
+      "inicio": 33.0,
+      "fin": 33.68
+    },
+    {
+      "texto": "es",
+      "inicio": 33.867,
+      "fin": 34.24
+    },
+    {
+      "texto": "a,",
+      "inicio": 34.56,
+      "fin": 35.28
+    },
+    {
+      "texto": "por",
+      "inicio": 35.38,
+      "fin": 35.68
+    },
+    {
+      "texto": "x",
+      "inicio": 36.04,
+      "fin": 36.4
+    },
+    {
+      "texto": "menos",
+      "inicio": 36.48,
+      "fin": 36.88
+    },
+    {
+      "texto": "h",
+      "inicio": 37.08,
+      "fin": 37.28
+    },
+    {
+      "texto": "al",
+      "inicio": 37.333,
+      "fin": 37.44
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 37.467,
+      "fin": 38.4
+    },
+    {
+      "texto": "más",
+      "inicio": 38.54,
+      "fin": 38.96
+    },
+    {
+      "texto": "k.",
+      "inicio": 39.16,
+      "fin": 39.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 40.0,
+      "fin": 41.12
+    },
+    {
+      "texto": "a",
+      "inicio": 41.2,
+      "fin": 41.28
+    },
+    {
+      "texto": "es",
+      "inicio": 41.333,
+      "fin": 41.44
+    },
+    {
+      "texto": "positivo,",
+      "inicio": 41.507,
+      "fin": 42.48
+    },
+    {
+      "texto": "el",
+      "inicio": 42.613,
+      "fin": 42.88
+    },
+    {
+      "texto": "vértice",
+      "inicio": 42.933,
+      "fin": 43.52
+    },
+    {
+      "texto": "es",
+      "inicio": 43.653,
+      "fin": 43.92
+    },
+    {
+      "texto": "un",
+      "inicio": 43.947,
+      "fin": 44.0
+    },
+    {
+      "texto": "mínimo.",
+      "inicio": 44.08,
+      "fin": 44.72
+    },
+    {
+      "texto": "Si",
+      "inicio": 45.013,
+      "fin": 45.6
+    },
+    {
+      "texto": "es",
+      "inicio": 45.653,
+      "fin": 45.76
+    },
+    {
+      "texto": "negativo,",
+      "inicio": 45.8,
+      "fin": 46.8
+    },
+    {
+      "texto": "es",
+      "inicio": 46.853,
+      "fin": 46.96
+    },
+    {
+      "texto": "un",
+      "inicio": 47.013,
+      "fin": 47.12
+    },
+    {
+      "texto": "máximo.",
+      "inicio": 47.2,
+      "fin": 47.92
+    },
+    {
+      "texto": "Y",
+      "inicio": 48.32,
+      "fin": 48.72
+    },
+    {
+      "texto": "el",
+      "inicio": 48.773,
+      "fin": 48.88
+    },
+    {
+      "texto": "eje",
+      "inicio": 48.92,
+      "fin": 49.12
+    },
+    {
+      "texto": "de",
+      "inicio": 49.147,
+      "fin": 49.2
+    },
+    {
+      "texto": "simetría",
+      "inicio": 49.26,
+      "fin": 50.0
+    },
+    {
+      "texto": "es",
+      "inicio": 50.24,
+      "fin": 50.72
+    },
+    {
+      "texto": "la",
+      "inicio": 50.773,
+      "fin": 50.88
+    },
+    {
+      "texto": "recta",
+      "inicio": 50.96,
+      "fin": 51.36
+    },
+    {
+      "texto": "x",
+      "inicio": 51.72,
+      "fin": 52.08
+    },
+    {
+      "texto": "igual",
+      "inicio": 52.173,
+      "fin": 52.64
+    },
+    {
+      "texto": "a",
+      "inicio": 52.8,
+      "fin": 52.96
+    },
+    {
+      "texto": "h.",
+      "inicio": 53.2,
+      "fin": 53.6
+    }
+  ]
+}

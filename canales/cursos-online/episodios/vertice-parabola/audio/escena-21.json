@@ -1,0 +1,740 @@
+{
+  "num": "21",
+  "titulo": "Respuesta del reto y cierre",
+  "texto": "La respuesta del reto. Aquí a es menos uno, b es seis y c es menos cinco. Como a es negativo, el vértice es un máximo. La abscisa h es menos seis sobre dos por menos uno, es decir, menos seis sobre menos dos, que da tres. Para k evaluamos g en tres, y aquí hay una trampa. Menos x al cuadrado, con x igual a tres, es el opuesto de tres al cuadrado: menos nueve, no nueve. Entonces queda menos nueve, más dieciocho, menos cinco, que da cuatro. El vértice es el punto tres, cuatro, y es un máximo. Si te dio eso, felicitaciones. En el próximo video vamos a demostrar la fórmula general de la ecuación cuadrática con la misma técnica: completar el cuadrado. Si entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este. Suscríbete para no perderte el siguiente.",
+  "texto_tts": "La respuesta del reto. Aquí a es menos uno, b es seis y c es menos cinco. Como a es negativo, el vértice es un máximo. La abscisa h es menos seis sobre dos por menos uno, es decir, menos seis sobre menos dos, que da tres. Para k evaluamos g en tres, y aquí hay una trampa. Menos x al cuadrado, con x igual a tres, es el opuesto de tres al cuadrado: menos nueve, no nueve. Entonces queda menos nueve, más dieciocho, menos cinco, que da cuatro. El vértice es el punto tres, cuatro, y es un máximo. Si te dio eso, felicitaciones. En el próximo video vamos a demostrar la fórmula general de la ecuación cuadrática con la misma técnica: completar el cuadrado. Si entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este. Suscríbete para no perderte el siguiente.",
+  "modelo": "eleven_v3",
+  "duracion": 73.12,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 0.128,
+      "fin": 0.56
+    },
+    {
+      "texto": "del",
+      "inicio": 0.6,
+      "fin": 0.72
+    },
+    {
+      "texto": "reto.",
+      "inicio": 0.8,
+      "fin": 1.28
+    },
+    {
+      "texto": "Aquí",
+      "inicio": 1.42,
+      "fin": 1.92
+    },
+    {
+      "texto": "a",
+      "inicio": 2.08,
+      "fin": 2.24
+    },
+    {
+      "texto": "es",
+      "inicio": 2.347,
+      "fin": 2.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 2.613,
+      "fin": 2.88
+    },
+    {
+      "texto": "uno,",
+      "inicio": 2.96,
+      "fin": 3.52
+    },
+    {
+      "texto": "b",
+      "inicio": 3.68,
+      "fin": 3.84
+    },
+    {
+      "texto": "es",
+      "inicio": 3.92,
+      "fin": 4.08
+    },
+    {
+      "texto": "seis",
+      "inicio": 4.192,
+      "fin": 4.64
+    },
+    {
+      "texto": "y",
+      "inicio": 4.8,
+      "fin": 4.96
+    },
+    {
+      "texto": "c",
+      "inicio": 5.16,
+      "fin": 5.36
+    },
+    {
+      "texto": "es",
+      "inicio": 5.467,
+      "fin": 5.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.733,
+      "fin": 6.0
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 6.08,
+      "fin": 6.8
+    },
+    {
+      "texto": "Como",
+      "inicio": 7.152,
+      "fin": 8.56
+    },
+    {
+      "texto": "a",
+      "inicio": 8.72,
+      "fin": 8.88
+    },
+    {
+      "texto": "es",
+      "inicio": 8.907,
+      "fin": 8.96
+    },
+    {
+      "texto": "negativo,",
+      "inicio": 9.0,
+      "fin": 10.0
+    },
+    {
+      "texto": "el",
+      "inicio": 10.053,
+      "fin": 10.16
+    },
+    {
+      "texto": "vértice",
+      "inicio": 10.213,
+      "fin": 10.8
+    },
+    {
+      "texto": "es",
+      "inicio": 10.907,
+      "fin": 11.12
+    },
+    {
+      "texto": "un",
+      "inicio": 11.173,
+      "fin": 11.28
+    },
+    {
+      "texto": "máximo.",
+      "inicio": 11.371,
+      "fin": 12.16
+    },
+    {
+      "texto": "La",
+      "inicio": 12.48,
+      "fin": 13.12
+    },
+    {
+      "texto": "abscisa",
+      "inicio": 13.2,
+      "fin": 13.68
+    },
+    {
+      "texto": "h",
+      "inicio": 14.0,
+      "fin": 14.32
+    },
+    {
+      "texto": "es",
+      "inicio": 14.427,
+      "fin": 14.64
+    },
+    {
+      "texto": "menos",
+      "inicio": 14.693,
+      "fin": 14.96
+    },
+    {
+      "texto": "seis",
+      "inicio": 15.008,
+      "fin": 15.2
+    },
+    {
+      "texto": "sobre",
+      "inicio": 15.267,
+      "fin": 15.6
+    },
+    {
+      "texto": "dos",
+      "inicio": 15.66,
+      "fin": 15.84
+    },
+    {
+      "texto": "por",
+      "inicio": 15.88,
+      "fin": 16.0
+    },
+    {
+      "texto": "menos",
+      "inicio": 16.067,
+      "fin": 16.4
+    },
+    {
+      "texto": "uno,",
+      "inicio": 16.48,
+      "fin": 17.36
+    },
+    {
+      "texto": "es",
+      "inicio": 17.413,
+      "fin": 17.52
+    },
+    {
+      "texto": "decir,",
+      "inicio": 17.587,
+      "fin": 18.16
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.2,
+      "fin": 18.4
+    },
+    {
+      "texto": "seis",
+      "inicio": 18.48,
+      "fin": 18.8
+    },
+    {
+      "texto": "sobre",
+      "inicio": 18.88,
+      "fin": 19.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.333,
+      "fin": 19.6
+    },
+    {
+      "texto": "dos,",
+      "inicio": 19.7,
+      "fin": 20.48
+    },
+    {
+      "texto": "que",
+      "inicio": 20.52,
+      "fin": 20.64
+    },
+    {
+      "texto": "da",
+      "inicio": 20.72,
+      "fin": 20.88
+    },
+    {
+      "texto": "tres.",
+      "inicio": 21.04,
+      "fin": 21.76
+    },
+    {
+      "texto": "Para",
+      "inicio": 22.064,
+      "fin": 23.28
+    },
+    {
+      "texto": "k",
+      "inicio": 23.44,
+      "fin": 23.6
+    },
+    {
+      "texto": "evaluamos",
+      "inicio": 23.693,
+      "fin": 24.4
+    },
+    {
+      "texto": "g",
+      "inicio": 24.52,
+      "fin": 24.64
+    },
+    {
+      "texto": "en",
+      "inicio": 24.693,
+      "fin": 24.8
+    },
+    {
+      "texto": "tres,",
+      "inicio": 24.896,
+      "fin": 25.52
+    },
+    {
+      "texto": "y",
+      "inicio": 25.72,
+      "fin": 25.92
+    },
+    {
+      "texto": "aquí",
+      "inicio": 25.984,
+      "fin": 26.24
+    },
+    {
+      "texto": "hay",
+      "inicio": 26.28,
+      "fin": 26.4
+    },
+    {
+      "texto": "una",
+      "inicio": 26.44,
+      "fin": 26.56
+    },
+    {
+      "texto": "trampa.",
+      "inicio": 26.613,
+      "fin": 27.28
+    },
+    {
+      "texto": "Menos",
+      "inicio": 27.5,
+      "fin": 28.32
+    },
+    {
+      "texto": "x",
+      "inicio": 28.56,
+      "fin": 28.8
+    },
+    {
+      "texto": "al",
+      "inicio": 28.827,
+      "fin": 28.88
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 28.933,
+      "fin": 29.68
+    },
+    {
+      "texto": "con",
+      "inicio": 29.76,
+      "fin": 30.0
+    },
+    {
+      "texto": "x",
+      "inicio": 30.24,
+      "fin": 30.48
+    },
+    {
+      "texto": "igual",
+      "inicio": 30.533,
+      "fin": 30.8
+    },
+    {
+      "texto": "a",
+      "inicio": 30.92,
+      "fin": 31.04
+    },
+    {
+      "texto": "tres,",
+      "inicio": 31.088,
+      "fin": 31.84
+    },
+    {
+      "texto": "es",
+      "inicio": 31.92,
+      "fin": 32.08
+    },
+    {
+      "texto": "el",
+      "inicio": 32.133,
+      "fin": 32.24
+    },
+    {
+      "texto": "opuesto",
+      "inicio": 32.293,
+      "fin": 32.8
+    },
+    {
+      "texto": "de",
+      "inicio": 32.907,
+      "fin": 33.12
+    },
+    {
+      "texto": "tres",
+      "inicio": 33.168,
+      "fin": 33.36
+    },
+    {
+      "texto": "al",
+      "inicio": 33.413,
+      "fin": 33.52
+    },
+    {
+      "texto": "cuadrado:",
+      "inicio": 33.573,
+      "fin": 34.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 35.027,
+      "fin": 35.36
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 35.48,
+      "fin": 36.48
+    },
+    {
+      "texto": "no",
+      "inicio": 36.587,
+      "fin": 36.8
+    },
+    {
+      "texto": "nueve.",
+      "inicio": 36.92,
+      "fin": 37.76
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 37.98,
+      "fin": 38.96
+    },
+    {
+      "texto": "queda",
+      "inicio": 39.027,
+      "fin": 39.36
+    },
+    {
+      "texto": "menos",
+      "inicio": 39.453,
+      "fin": 39.92
+    },
+    {
+      "texto": "nueve,",
+      "inicio": 40.0,
+      "fin": 40.64
+    },
+    {
+      "texto": "más",
+      "inicio": 40.7,
+      "fin": 40.88
+    },
+    {
+      "texto": "dieciocho,",
+      "inicio": 40.92,
+      "fin": 41.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 41.813,
+      "fin": 42.08
+    },
+    {
+      "texto": "cinco,",
+      "inicio": 42.16,
+      "fin": 42.96
+    },
+    {
+      "texto": "que",
+      "inicio": 43.04,
+      "fin": 43.28
+    },
+    {
+      "texto": "da",
+      "inicio": 43.333,
+      "fin": 43.44
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 43.554,
+      "fin": 44.32
+    },
+    {
+      "texto": "El",
+      "inicio": 44.667,
+      "fin": 45.36
+    },
+    {
+      "texto": "vértice",
+      "inicio": 45.413,
+      "fin": 46.0
+    },
+    {
+      "texto": "es",
+      "inicio": 46.107,
+      "fin": 46.32
+    },
+    {
+      "texto": "el",
+      "inicio": 46.347,
+      "fin": 46.4
+    },
+    {
+      "texto": "punto",
+      "inicio": 46.493,
+      "fin": 46.96
+    },
+    {
+      "texto": "tres,",
+      "inicio": 47.04,
+      "fin": 47.6
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 47.657,
+      "fin": 48.4
+    },
+    {
+      "texto": "y",
+      "inicio": 48.6,
+      "fin": 48.8
+    },
+    {
+      "texto": "es",
+      "inicio": 48.907,
+      "fin": 49.12
+    },
+    {
+      "texto": "un",
+      "inicio": 49.227,
+      "fin": 49.44
+    },
+    {
+      "texto": "máximo.",
+      "inicio": 49.531,
+      "fin": 50.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 50.613,
+      "fin": 51.2
+    },
+    {
+      "texto": "te",
+      "inicio": 51.253,
+      "fin": 51.36
+    },
+    {
+      "texto": "dio",
+      "inicio": 51.42,
+      "fin": 51.6
+    },
+    {
+      "texto": "eso,",
+      "inicio": 51.7,
+      "fin": 52.24
+    },
+    {
+      "texto": "felicitaciones.",
+      "inicio": 52.28,
+      "fin": 53.6
+    },
+    {
+      "texto": "En",
+      "inicio": 53.787,
+      "fin": 54.16
+    },
+    {
+      "texto": "el",
+      "inicio": 54.213,
+      "fin": 54.32
+    },
+    {
+      "texto": "próximo",
+      "inicio": 54.37,
+      "fin": 54.72
+    },
+    {
+      "texto": "video",
+      "inicio": 54.813,
+      "fin": 55.28
+    },
+    {
+      "texto": "vamos",
+      "inicio": 55.373,
+      "fin": 55.84
+    },
+    {
+      "texto": "a",
+      "inicio": 55.88,
+      "fin": 55.92
+    },
+    {
+      "texto": "demostrar",
+      "inicio": 55.968,
+      "fin": 56.48
+    },
+    {
+      "texto": "la",
+      "inicio": 56.613,
+      "fin": 56.88
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 56.96,
+      "fin": 57.36
+    },
+    {
+      "texto": "general",
+      "inicio": 57.43,
+      "fin": 57.92
+    },
+    {
+      "texto": "de",
+      "inicio": 58.0,
+      "fin": 58.16
+    },
+    {
+      "texto": "la",
+      "inicio": 58.187,
+      "fin": 58.24
+    },
+    {
+      "texto": "ecuación",
+      "inicio": 58.293,
+      "fin": 58.64
+    },
+    {
+      "texto": "cuadrática",
+      "inicio": 58.693,
+      "fin": 59.68
+    },
+    {
+      "texto": "con",
+      "inicio": 59.8,
+      "fin": 60.16
+    },
+    {
+      "texto": "la",
+      "inicio": 60.213,
+      "fin": 60.32
+    },
+    {
+      "texto": "misma",
+      "inicio": 60.373,
+      "fin": 60.64
+    },
+    {
+      "texto": "técnica:",
+      "inicio": 60.704,
+      "fin": 61.28
+    },
+    {
+      "texto": "completar",
+      "inicio": 61.38,
+      "fin": 62.24
+    },
+    {
+      "texto": "el",
+      "inicio": 62.347,
+      "fin": 62.56
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 62.613,
+      "fin": 63.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 63.787,
+      "fin": 64.48
+    },
+    {
+      "texto": "entendiste",
+      "inicio": 64.526,
+      "fin": 65.04
+    },
+    {
+      "texto": "el",
+      "inicio": 65.067,
+      "fin": 65.12
+    },
+    {
+      "texto": "porqué",
+      "inicio": 65.2,
+      "fin": 65.6
+    },
+    {
+      "texto": "de",
+      "inicio": 65.627,
+      "fin": 65.68
+    },
+    {
+      "texto": "cada",
+      "inicio": 65.744,
+      "fin": 66.0
+    },
+    {
+      "texto": "paso,",
+      "inicio": 66.08,
+      "fin": 66.72
+    },
+    {
+      "texto": "ya",
+      "inicio": 66.8,
+      "fin": 66.96
+    },
+    {
+      "texto": "puedes",
+      "inicio": 66.994,
+      "fin": 67.2
+    },
+    {
+      "texto": "resolver",
+      "inicio": 67.253,
+      "fin": 67.68
+    },
+    {
+      "texto": "cualquier",
+      "inicio": 67.752,
+      "fin": 68.4
+    },
+    {
+      "texto": "ejercicio",
+      "inicio": 68.448,
+      "fin": 68.88
+    },
+    {
+      "texto": "como",
+      "inicio": 68.928,
+      "fin": 69.12
+    },
+    {
+      "texto": "este.",
+      "inicio": 69.2,
+      "fin": 69.6
+    },
+    {
+      "texto": "Suscríbete",
+      "inicio": 69.88,
+      "fin": 71.2
+    },
+    {
+      "texto": "para",
+      "inicio": 71.264,
+      "fin": 71.52
+    },
+    {
+      "texto": "no",
+      "inicio": 71.573,
+      "fin": 71.68
+    },
+    {
+      "texto": "perderte",
+      "inicio": 71.728,
+      "fin": 72.16
+    },
+    {
+      "texto": "el",
+      "inicio": 72.187,
+      "fin": 72.24
+    },
+    {
+      "texto": "siguiente.",
+      "inicio": 72.304,
+      "fin": 73.12
+    }
+  ]
+}

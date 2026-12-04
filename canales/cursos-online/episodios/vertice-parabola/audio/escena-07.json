@@ -1,0 +1,670 @@
+{
+  "num": "07",
+  "titulo": "Por qué ese punto es el vértice",
+  "texto": "Llegamos a la forma f de x igual a a, por x menos h al cuadrado, más k. Esta se llama forma canónica. Ahora mira el término x menos h, al cuadrado. El cuadrado de un número real nunca es negativo. Es mayor o igual que cero, y vale cero solo cuando x es igual a h. Si a es positivo, al multiplicar por a la desigualdad se conserva. Entonces f de x siempre es mayor o igual que k, y es igual a k únicamente cuando x es igual a h. Por lo tanto, el punto h, k es el punto más bajo de la parábola: su vértice. Si a es negativo, al multiplicar la desigualdad se invierte, y el vértice es el punto más alto. Así queda demostrado el teorema.",
+  "texto_tts": "Llegamos a la forma f de x igual a a, por x menos h al cuadrado, más k. Esta se llama forma canónica. Ahora mira el término x menos h, al cuadrado. El cuadrado de un número real nunca es negativo. Es mayor o igual que cero, y vale cero solo cuando x es igual a h. Si a es positivo, al multiplicar por a la desigualdad se conserva. Entonces f de x siempre es mayor o igual que k, y es igual a k únicamente cuando x es igual a h. Por lo tanto, el punto h, k es el punto más bajo de la parábola: su vértice. Si a es negativo, al multiplicar la desigualdad se invierte, y el vértice es el punto más alto. Así queda demostrado el teorema.",
+  "modelo": "eleven_v3",
+  "duracion": 50.56,
+  "palabras": [
+    {
+      "texto": "Llegamos",
+      "inicio": 0.0,
+      "fin": 0.64
+    },
+    {
+      "texto": "a",
+      "inicio": 0.68,
+      "fin": 0.72
+    },
+    {
+      "texto": "la",
+      "inicio": 0.773,
+      "fin": 0.88
+    },
+    {
+      "texto": "forma",
+      "inicio": 0.947,
+      "fin": 1.28
+    },
+    {
+      "texto": "f",
+      "inicio": 1.56,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.867,
+      "fin": 1.92
+    },
+    {
+      "texto": "x",
+      "inicio": 2.2,
+      "fin": 2.48
+    },
+    {
+      "texto": "igual",
+      "inicio": 2.547,
+      "fin": 2.88
+    },
+    {
+      "texto": "a",
+      "inicio": 3.04,
+      "fin": 3.2
+    },
+    {
+      "texto": "a,",
+      "inicio": 3.36,
+      "fin": 3.6
+    },
+    {
+      "texto": "por",
+      "inicio": 3.68,
+      "fin": 3.92
+    },
+    {
+      "texto": "x",
+      "inicio": 4.08,
+      "fin": 4.24
+    },
+    {
+      "texto": "menos",
+      "inicio": 4.293,
+      "fin": 4.56
+    },
+    {
+      "texto": "h",
+      "inicio": 4.68,
+      "fin": 4.8
+    },
+    {
+      "texto": "al",
+      "inicio": 4.827,
+      "fin": 4.88
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 4.933,
+      "fin": 5.44
+    },
+    {
+      "texto": "más",
+      "inicio": 5.48,
+      "fin": 5.6
+    },
+    {
+      "texto": "k.",
+      "inicio": 5.76,
+      "fin": 6.16
+    },
+    {
+      "texto": "Esta",
+      "inicio": 6.32,
+      "fin": 6.96
+    },
+    {
+      "texto": "se",
+      "inicio": 6.987,
+      "fin": 7.04
+    },
+    {
+      "texto": "llama",
+      "inicio": 7.093,
+      "fin": 7.36
+    },
+    {
+      "texto": "forma",
+      "inicio": 7.44,
+      "fin": 7.84
+    },
+    {
+      "texto": "canónica.",
+      "inicio": 7.94,
+      "fin": 8.8
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 9.04,
+      "fin": 9.68
+    },
+    {
+      "texto": "mira",
+      "inicio": 9.72,
+      "fin": 10.0
+    },
+    {
+      "texto": "el",
+      "inicio": 10.107,
+      "fin": 10.32
+    },
+    {
+      "texto": "término",
+      "inicio": 10.38,
+      "fin": 10.8
+    },
+    {
+      "texto": "x",
+      "inicio": 11.2,
+      "fin": 11.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.667,
+      "fin": 12.0
+    },
+    {
+      "texto": "h,",
+      "inicio": 12.28,
+      "fin": 12.64
+    },
+    {
+      "texto": "al",
+      "inicio": 12.747,
+      "fin": 12.96
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 13.013,
+      "fin": 13.84
+    },
+    {
+      "texto": "El",
+      "inicio": 14.027,
+      "fin": 14.4
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 14.453,
+      "fin": 14.88
+    },
+    {
+      "texto": "de",
+      "inicio": 14.907,
+      "fin": 14.96
+    },
+    {
+      "texto": "un",
+      "inicio": 14.987,
+      "fin": 15.04
+    },
+    {
+      "texto": "número",
+      "inicio": 15.086,
+      "fin": 15.36
+    },
+    {
+      "texto": "real",
+      "inicio": 15.44,
+      "fin": 15.76
+    },
+    {
+      "texto": "nunca",
+      "inicio": 15.867,
+      "fin": 16.4
+    },
+    {
+      "texto": "es",
+      "inicio": 16.453,
+      "fin": 16.56
+    },
+    {
+      "texto": "negativo.",
+      "inicio": 16.6,
+      "fin": 17.2
+    },
+    {
+      "texto": "Es",
+      "inicio": 17.333,
+      "fin": 17.6
+    },
+    {
+      "texto": "mayor",
+      "inicio": 17.653,
+      "fin": 17.92
+    },
+    {
+      "texto": "o",
+      "inicio": 17.96,
+      "fin": 18.0
+    },
+    {
+      "texto": "igual",
+      "inicio": 18.04,
+      "fin": 18.24
+    },
+    {
+      "texto": "que",
+      "inicio": 18.28,
+      "fin": 18.4
+    },
+    {
+      "texto": "cero,",
+      "inicio": 18.48,
+      "fin": 18.88
+    },
+    {
+      "texto": "y",
+      "inicio": 19.08,
+      "fin": 19.28
+    },
+    {
+      "texto": "vale",
+      "inicio": 19.344,
+      "fin": 19.6
+    },
+    {
+      "texto": "cero",
+      "inicio": 19.64,
+      "fin": 19.92
+    },
+    {
+      "texto": "solo",
+      "inicio": 20.016,
+      "fin": 20.4
+    },
+    {
+      "texto": "cuando",
+      "inicio": 20.446,
+      "fin": 20.72
+    },
+    {
+      "texto": "x",
+      "inicio": 20.88,
+      "fin": 21.04
+    },
+    {
+      "texto": "es",
+      "inicio": 21.093,
+      "fin": 21.2
+    },
+    {
+      "texto": "igual",
+      "inicio": 21.24,
+      "fin": 21.44
+    },
+    {
+      "texto": "a",
+      "inicio": 21.48,
+      "fin": 21.52
+    },
+    {
+      "texto": "h.",
+      "inicio": 21.72,
+      "fin": 22.24
+    },
+    {
+      "texto": "Si",
+      "inicio": 22.453,
+      "fin": 22.88
+    },
+    {
+      "texto": "a",
+      "inicio": 22.92,
+      "fin": 22.96
+    },
+    {
+      "texto": "es",
+      "inicio": 23.013,
+      "fin": 23.12
+    },
+    {
+      "texto": "positivo,",
+      "inicio": 23.187,
+      "fin": 24.0
+    },
+    {
+      "texto": "al",
+      "inicio": 24.027,
+      "fin": 24.08
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 24.128,
+      "fin": 24.72
+    },
+    {
+      "texto": "por",
+      "inicio": 24.78,
+      "fin": 24.96
+    },
+    {
+      "texto": "a",
+      "inicio": 25.04,
+      "fin": 25.12
+    },
+    {
+      "texto": "la",
+      "inicio": 25.2,
+      "fin": 25.36
+    },
+    {
+      "texto": "desigualdad",
+      "inicio": 25.42,
+      "fin": 26.0
+    },
+    {
+      "texto": "se",
+      "inicio": 26.027,
+      "fin": 26.08
+    },
+    {
+      "texto": "conserva.",
+      "inicio": 26.15,
+      "fin": 26.96
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 27.1,
+      "fin": 27.92
+    },
+    {
+      "texto": "f",
+      "inicio": 28.12,
+      "fin": 28.32
+    },
+    {
+      "texto": "de",
+      "inicio": 28.373,
+      "fin": 28.48
+    },
+    {
+      "texto": "x",
+      "inicio": 28.64,
+      "fin": 28.8
+    },
+    {
+      "texto": "siempre",
+      "inicio": 28.86,
+      "fin": 29.28
+    },
+    {
+      "texto": "es",
+      "inicio": 29.36,
+      "fin": 29.52
+    },
+    {
+      "texto": "mayor",
+      "inicio": 29.573,
+      "fin": 29.84
+    },
+    {
+      "texto": "o",
+      "inicio": 29.88,
+      "fin": 29.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 29.96,
+      "fin": 30.16
+    },
+    {
+      "texto": "que",
+      "inicio": 30.2,
+      "fin": 30.32
+    },
+    {
+      "texto": "k,",
+      "inicio": 30.44,
+      "fin": 31.28
+    },
+    {
+      "texto": "y",
+      "inicio": 31.32,
+      "fin": 31.36
+    },
+    {
+      "texto": "es",
+      "inicio": 31.413,
+      "fin": 31.52
+    },
+    {
+      "texto": "igual",
+      "inicio": 31.56,
+      "fin": 31.76
+    },
+    {
+      "texto": "a",
+      "inicio": 31.8,
+      "fin": 31.84
+    },
+    {
+      "texto": "k",
+      "inicio": 32.0,
+      "fin": 32.16
+    },
+    {
+      "texto": "únicamente",
+      "inicio": 32.36,
+      "fin": 33.2
+    },
+    {
+      "texto": "cuando",
+      "inicio": 33.257,
+      "fin": 33.6
+    },
+    {
+      "texto": "x",
+      "inicio": 33.76,
+      "fin": 33.92
+    },
+    {
+      "texto": "es",
+      "inicio": 33.973,
+      "fin": 34.08
+    },
+    {
+      "texto": "igual",
+      "inicio": 34.12,
+      "fin": 34.32
+    },
+    {
+      "texto": "a",
+      "inicio": 34.36,
+      "fin": 34.4
+    },
+    {
+      "texto": "h.",
+      "inicio": 34.6,
+      "fin": 35.04
+    },
+    {
+      "texto": "Por",
+      "inicio": 35.16,
+      "fin": 35.52
+    },
+    {
+      "texto": "lo",
+      "inicio": 35.547,
+      "fin": 35.6
+    },
+    {
+      "texto": "tanto,",
+      "inicio": 35.68,
+      "fin": 36.24
+    },
+    {
+      "texto": "el",
+      "inicio": 36.293,
+      "fin": 36.4
+    },
+    {
+      "texto": "punto",
+      "inicio": 36.48,
+      "fin": 36.88
+    },
+    {
+      "texto": "h,",
+      "inicio": 37.12,
+      "fin": 37.44
+    },
+    {
+      "texto": "k",
+      "inicio": 37.56,
+      "fin": 37.68
+    },
+    {
+      "texto": "es",
+      "inicio": 37.787,
+      "fin": 38.0
+    },
+    {
+      "texto": "el",
+      "inicio": 38.027,
+      "fin": 38.08
+    },
+    {
+      "texto": "punto",
+      "inicio": 38.173,
+      "fin": 38.64
+    },
+    {
+      "texto": "más",
+      "inicio": 38.76,
+      "fin": 39.12
+    },
+    {
+      "texto": "bajo",
+      "inicio": 39.184,
+      "fin": 39.44
+    },
+    {
+      "texto": "de",
+      "inicio": 39.467,
+      "fin": 39.52
+    },
+    {
+      "texto": "la",
+      "inicio": 39.547,
+      "fin": 39.6
+    },
+    {
+      "texto": "parábola:",
+      "inicio": 39.66,
+      "fin": 40.48
+    },
+    {
+      "texto": "su",
+      "inicio": 40.533,
+      "fin": 40.64
+    },
+    {
+      "texto": "vértice.",
+      "inicio": 40.667,
+      "fin": 41.44
+    },
+    {
+      "texto": "Si",
+      "inicio": 41.733,
+      "fin": 42.32
+    },
+    {
+      "texto": "a",
+      "inicio": 42.36,
+      "fin": 42.4
+    },
+    {
+      "texto": "es",
+      "inicio": 42.453,
+      "fin": 42.56
+    },
+    {
+      "texto": "negativo,",
+      "inicio": 42.6,
+      "fin": 43.28
+    },
+    {
+      "texto": "al",
+      "inicio": 43.333,
+      "fin": 43.44
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 43.488,
+      "fin": 44.0
+    },
+    {
+      "texto": "la",
+      "inicio": 44.027,
+      "fin": 44.08
+    },
+    {
+      "texto": "desigualdad",
+      "inicio": 44.14,
+      "fin": 44.72
+    },
+    {
+      "texto": "se",
+      "inicio": 44.747,
+      "fin": 44.8
+    },
+    {
+      "texto": "invierte,",
+      "inicio": 44.84,
+      "fin": 45.84
+    },
+    {
+      "texto": "y",
+      "inicio": 45.88,
+      "fin": 45.92
+    },
+    {
+      "texto": "el",
+      "inicio": 45.947,
+      "fin": 46.0
+    },
+    {
+      "texto": "vértice",
+      "inicio": 46.053,
+      "fin": 46.48
+    },
+    {
+      "texto": "es",
+      "inicio": 46.533,
+      "fin": 46.64
+    },
+    {
+      "texto": "el",
+      "inicio": 46.693,
+      "fin": 46.8
+    },
+    {
+      "texto": "punto",
+      "inicio": 46.867,
+      "fin": 47.2
+    },
+    {
+      "texto": "más",
+      "inicio": 47.3,
+      "fin": 47.6
+    },
+    {
+      "texto": "alto.",
+      "inicio": 47.696,
+      "fin": 48.16
+    },
+    {
+      "texto": "Así",
+      "inicio": 48.293,
+      "fin": 48.64
+    },
+    {
+      "texto": "queda",
+      "inicio": 48.693,
+      "fin": 48.96
+    },
+    {
+      "texto": "demostrado",
+      "inicio": 49.008,
+      "fin": 49.6
+    },
+    {
+      "texto": "el",
+      "inicio": 49.707,
+      "fin": 49.92
+    },
+    {
+      "texto": "teorema.",
+      "inicio": 49.973,
+      "fin": 50.56
+    }
+  ]
+}

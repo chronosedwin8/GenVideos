@@ -1,0 +1,805 @@
+{
+  "num": "18",
+  "titulo": "Errores comunes",
+  "texto": "Ahora, los errores que más veo cuando reviso este ejercicio en clase. El primero, y el más común de todos: olvidar el signo menos de la fórmula cuando b es negativo. Escriben b en lugar de menos b, y obtienen h igual a menos dos. Pero f de menos dos es treinta, que no es el mínimo. Si tu vértice queda lejos de donde la parábola baja, revisa ese signo. El segundo error: multiplicar antes de elevar al cuadrado. Menos cinco por dos al cuadrado es menos cinco por cuatro, o sea, menos veinte. No es menos diez al cuadrado. Primero la potencia y después el producto. Y el tercero: responder solo con h. El vértice es un punto, y la respuesta completa lleva sus dos coordenadas. Mi consejo de aula: antes de calcular, mira el signo de a y predice si el vértice es un máximo o un mínimo. Si tu resultado contradice esa predicción, hay un error.",
+  "texto_tts": "Ahora, los errores que más veo cuando reviso este ejercicio en clase. El primero, y el más común de todos: olvidar el signo menos de la fórmula cuando b es negativo. Escriben b en lugar de menos b, y obtienen h igual a menos dos. Pero f de menos dos es treinta, que no es el mínimo. Si tu vértice queda lejos de donde la parábola baja, revisa ese signo. El segundo error: multiplicar antes de elevar al cuadrado. Menos cinco por dos al cuadrado es menos cinco por cuatro, o sea, menos veinte. No es menos diez al cuadrado. Primero la potencia y después el producto. Y el tercero: responder solo con h. El vértice es un punto, y la respuesta completa lleva sus dos coordenadas. Mi consejo de aula: antes de calcular, mira el signo de a y predice si el vértice es un máximo o un mínimo. Si tu resultado contradice esa predicción, hay un error.",
+  "modelo": "eleven_v3",
+  "duracion": 76.08,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.48
+    },
+    {
+      "texto": "los",
+      "inicio": 0.54,
+      "fin": 0.72
+    },
+    {
+      "texto": "errores",
+      "inicio": 0.78,
+      "fin": 1.2
+    },
+    {
+      "texto": "que",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "más",
+      "inicio": 1.36,
+      "fin": 1.6
+    },
+    {
+      "texto": "veo",
+      "inicio": 1.68,
+      "fin": 1.92
+    },
+    {
+      "texto": "cuando",
+      "inicio": 1.977,
+      "fin": 2.32
+    },
+    {
+      "texto": "reviso",
+      "inicio": 2.4,
+      "fin": 2.88
+    },
+    {
+      "texto": "este",
+      "inicio": 2.96,
+      "fin": 3.28
+    },
+    {
+      "texto": "ejercicio",
+      "inicio": 3.328,
+      "fin": 3.76
+    },
+    {
+      "texto": "en",
+      "inicio": 3.787,
+      "fin": 3.84
+    },
+    {
+      "texto": "clase.",
+      "inicio": 3.92,
+      "fin": 4.88
+    },
+    {
+      "texto": "El",
+      "inicio": 5.067,
+      "fin": 5.44
+    },
+    {
+      "texto": "primero,",
+      "inicio": 5.5,
+      "fin": 6.04
+    },
+    {
+      "texto": "y",
+      "inicio": 6.1,
+      "fin": 6.16
+    },
+    {
+      "texto": "el",
+      "inicio": 6.213,
+      "fin": 6.32
+    },
+    {
+      "texto": "más",
+      "inicio": 6.36,
+      "fin": 6.48
+    },
+    {
+      "texto": "común",
+      "inicio": 6.54,
+      "fin": 6.8
+    },
+    {
+      "texto": "de",
+      "inicio": 6.827,
+      "fin": 6.88
+    },
+    {
+      "texto": "todos:",
+      "inicio": 6.96,
+      "fin": 7.52
+    },
+    {
+      "texto": "olvidar",
+      "inicio": 7.813,
+      "fin": 8.8
+    },
+    {
+      "texto": "el",
+      "inicio": 8.907,
+      "fin": 9.12
+    },
+    {
+      "texto": "signo",
+      "inicio": 9.184,
+      "fin": 9.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 9.6,
+      "fin": 10.0
+    },
+    {
+      "texto": "de",
+      "inicio": 10.053,
+      "fin": 10.16
+    },
+    {
+      "texto": "la",
+      "inicio": 10.187,
+      "fin": 10.24
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 10.32,
+      "fin": 10.8
+    },
+    {
+      "texto": "cuando",
+      "inicio": 10.869,
+      "fin": 11.28
+    },
+    {
+      "texto": "b",
+      "inicio": 11.36,
+      "fin": 11.44
+    },
+    {
+      "texto": "es",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "negativo.",
+      "inicio": 11.56,
+      "fin": 12.24
+    },
+    {
+      "texto": "Escriben",
+      "inicio": 12.613,
+      "fin": 13.76
+    },
+    {
+      "texto": "b",
+      "inicio": 13.92,
+      "fin": 14.08
+    },
+    {
+      "texto": "en",
+      "inicio": 14.187,
+      "fin": 14.4
+    },
+    {
+      "texto": "lugar",
+      "inicio": 14.467,
+      "fin": 14.8
+    },
+    {
+      "texto": "de",
+      "inicio": 14.853,
+      "fin": 14.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.0,
+      "fin": 15.2
+    },
+    {
+      "texto": "b,",
+      "inicio": 15.36,
+      "fin": 15.68
+    },
+    {
+      "texto": "y",
+      "inicio": 15.88,
+      "fin": 16.08
+    },
+    {
+      "texto": "obtienen",
+      "inicio": 16.14,
+      "fin": 16.56
+    },
+    {
+      "texto": "h",
+      "inicio": 16.88,
+      "fin": 17.2
+    },
+    {
+      "texto": "igual",
+      "inicio": 17.267,
+      "fin": 17.6
+    },
+    {
+      "texto": "a",
+      "inicio": 17.64,
+      "fin": 17.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 17.72,
+      "fin": 17.92
+    },
+    {
+      "texto": "dos.",
+      "inicio": 18.0,
+      "fin": 18.4
+    },
+    {
+      "texto": "Pero",
+      "inicio": 18.592,
+      "fin": 19.36
+    },
+    {
+      "texto": "f",
+      "inicio": 19.52,
+      "fin": 19.68
+    },
+    {
+      "texto": "de",
+      "inicio": 19.707,
+      "fin": 19.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.8,
+      "fin": 20.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.1,
+      "fin": 20.4
+    },
+    {
+      "texto": "es",
+      "inicio": 20.533,
+      "fin": 20.8
+    },
+    {
+      "texto": "treinta,",
+      "inicio": 20.84,
+      "fin": 21.68
+    },
+    {
+      "texto": "que",
+      "inicio": 21.7,
+      "fin": 21.76
+    },
+    {
+      "texto": "no",
+      "inicio": 21.813,
+      "fin": 21.92
+    },
+    {
+      "texto": "es",
+      "inicio": 21.973,
+      "fin": 22.08
+    },
+    {
+      "texto": "el",
+      "inicio": 22.107,
+      "fin": 22.16
+    },
+    {
+      "texto": "mínimo.",
+      "inicio": 22.229,
+      "fin": 23.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.6,
+      "fin": 24.08
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.133,
+      "fin": 24.24
+    },
+    {
+      "texto": "vértice",
+      "inicio": 24.293,
+      "fin": 24.72
+    },
+    {
+      "texto": "queda",
+      "inicio": 24.787,
+      "fin": 25.12
+    },
+    {
+      "texto": "lejos",
+      "inicio": 25.2,
+      "fin": 25.68
+    },
+    {
+      "texto": "de",
+      "inicio": 25.76,
+      "fin": 25.92
+    },
+    {
+      "texto": "donde",
+      "inicio": 25.96,
+      "fin": 26.16
+    },
+    {
+      "texto": "la",
+      "inicio": 26.187,
+      "fin": 26.24
+    },
+    {
+      "texto": "parábola",
+      "inicio": 26.3,
+      "fin": 26.72
+    },
+    {
+      "texto": "baja,",
+      "inicio": 26.8,
+      "fin": 27.68
+    },
+    {
+      "texto": "revisa",
+      "inicio": 27.773,
+      "fin": 28.32
+    },
+    {
+      "texto": "ese",
+      "inicio": 28.42,
+      "fin": 28.72
+    },
+    {
+      "texto": "signo.",
+      "inicio": 28.8,
+      "fin": 29.28
+    },
+    {
+      "texto": "El",
+      "inicio": 29.92,
+      "fin": 31.2
+    },
+    {
+      "texto": "segundo",
+      "inicio": 31.25,
+      "fin": 31.6
+    },
+    {
+      "texto": "error:",
+      "inicio": 31.653,
+      "fin": 32.08
+    },
+    {
+      "texto": "multiplicar",
+      "inicio": 32.2,
+      "fin": 33.44
+    },
+    {
+      "texto": "antes",
+      "inicio": 33.533,
+      "fin": 34.0
+    },
+    {
+      "texto": "de",
+      "inicio": 34.053,
+      "fin": 34.16
+    },
+    {
+      "texto": "elevar",
+      "inicio": 34.2,
+      "fin": 34.4
+    },
+    {
+      "texto": "al",
+      "inicio": 34.453,
+      "fin": 34.56
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 34.613,
+      "fin": 35.2
+    },
+    {
+      "texto": "Menos",
+      "inicio": 35.52,
+      "fin": 36.76
+    },
+    {
+      "texto": "cinco",
+      "inicio": 36.807,
+      "fin": 37.04
+    },
+    {
+      "texto": "por",
+      "inicio": 37.14,
+      "fin": 37.44
+    },
+    {
+      "texto": "dos",
+      "inicio": 37.5,
+      "fin": 37.68
+    },
+    {
+      "texto": "al",
+      "inicio": 37.733,
+      "fin": 37.84
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 37.893,
+      "fin": 38.64
+    },
+    {
+      "texto": "es",
+      "inicio": 38.88,
+      "fin": 39.36
+    },
+    {
+      "texto": "menos",
+      "inicio": 39.427,
+      "fin": 39.76
+    },
+    {
+      "texto": "cinco",
+      "inicio": 39.827,
+      "fin": 40.16
+    },
+    {
+      "texto": "por",
+      "inicio": 40.22,
+      "fin": 40.4
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 40.446,
+      "fin": 41.04
+    },
+    {
+      "texto": "o",
+      "inicio": 41.08,
+      "fin": 41.12
+    },
+    {
+      "texto": "sea,",
+      "inicio": 41.2,
+      "fin": 41.52
+    },
+    {
+      "texto": "menos",
+      "inicio": 41.587,
+      "fin": 41.92
+    },
+    {
+      "texto": "veinte.",
+      "inicio": 41.973,
+      "fin": 42.56
+    },
+    {
+      "texto": "No",
+      "inicio": 42.853,
+      "fin": 43.44
+    },
+    {
+      "texto": "es",
+      "inicio": 43.52,
+      "fin": 43.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 43.747,
+      "fin": 44.08
+    },
+    {
+      "texto": "diez",
+      "inicio": 44.12,
+      "fin": 44.32
+    },
+    {
+      "texto": "al",
+      "inicio": 44.373,
+      "fin": 44.48
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 44.533,
+      "fin": 45.2
+    },
+    {
+      "texto": "Primero",
+      "inicio": 45.424,
+      "fin": 46.48
+    },
+    {
+      "texto": "la",
+      "inicio": 46.533,
+      "fin": 46.64
+    },
+    {
+      "texto": "potencia",
+      "inicio": 46.68,
+      "fin": 47.44
+    },
+    {
+      "texto": "y",
+      "inicio": 47.56,
+      "fin": 47.68
+    },
+    {
+      "texto": "después",
+      "inicio": 47.76,
+      "fin": 48.32
+    },
+    {
+      "texto": "el",
+      "inicio": 48.4,
+      "fin": 48.56
+    },
+    {
+      "texto": "producto.",
+      "inicio": 48.631,
+      "fin": 49.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 50.2,
+      "fin": 51.04
+    },
+    {
+      "texto": "el",
+      "inicio": 51.067,
+      "fin": 51.12
+    },
+    {
+      "texto": "tercero:",
+      "inicio": 51.16,
+      "fin": 51.76
+    },
+    {
+      "texto": "responder",
+      "inicio": 51.872,
+      "fin": 52.88
+    },
+    {
+      "texto": "solo",
+      "inicio": 52.976,
+      "fin": 53.36
+    },
+    {
+      "texto": "con",
+      "inicio": 53.4,
+      "fin": 53.52
+    },
+    {
+      "texto": "h.",
+      "inicio": 53.72,
+      "fin": 54.0
+    },
+    {
+      "texto": "El",
+      "inicio": 54.373,
+      "fin": 55.12
+    },
+    {
+      "texto": "vértice",
+      "inicio": 55.173,
+      "fin": 55.76
+    },
+    {
+      "texto": "es",
+      "inicio": 55.867,
+      "fin": 56.08
+    },
+    {
+      "texto": "un",
+      "inicio": 56.107,
+      "fin": 56.16
+    },
+    {
+      "texto": "punto,",
+      "inicio": 56.267,
+      "fin": 57.2
+    },
+    {
+      "texto": "y",
+      "inicio": 57.24,
+      "fin": 57.28
+    },
+    {
+      "texto": "la",
+      "inicio": 57.333,
+      "fin": 57.44
+    },
+    {
+      "texto": "respuesta",
+      "inicio": 57.488,
+      "fin": 57.92
+    },
+    {
+      "texto": "completa",
+      "inicio": 57.982,
+      "fin": 58.48
+    },
+    {
+      "texto": "lleva",
+      "inicio": 58.576,
+      "fin": 59.04
+    },
+    {
+      "texto": "sus",
+      "inicio": 59.1,
+      "fin": 59.28
+    },
+    {
+      "texto": "dos",
+      "inicio": 59.32,
+      "fin": 59.44
+    },
+    {
+      "texto": "coordenadas.",
+      "inicio": 59.49,
+      "fin": 60.32
+    },
+    {
+      "texto": "Mi",
+      "inicio": 60.933,
+      "fin": 62.16
+    },
+    {
+      "texto": "consejo",
+      "inicio": 62.213,
+      "fin": 62.64
+    },
+    {
+      "texto": "de",
+      "inicio": 62.693,
+      "fin": 62.8
+    },
+    {
+      "texto": "aula:",
+      "inicio": 62.84,
+      "fin": 63.28
+    },
+    {
+      "texto": "antes",
+      "inicio": 63.467,
+      "fin": 64.4
+    },
+    {
+      "texto": "de",
+      "inicio": 64.427,
+      "fin": 64.48
+    },
+    {
+      "texto": "calcular,",
+      "inicio": 64.551,
+      "fin": 65.44
+    },
+    {
+      "texto": "mira",
+      "inicio": 65.52,
+      "fin": 65.84
+    },
+    {
+      "texto": "el",
+      "inicio": 65.867,
+      "fin": 65.92
+    },
+    {
+      "texto": "signo",
+      "inicio": 65.968,
+      "fin": 66.24
+    },
+    {
+      "texto": "de",
+      "inicio": 66.293,
+      "fin": 66.4
+    },
+    {
+      "texto": "a",
+      "inicio": 66.6,
+      "fin": 66.8
+    },
+    {
+      "texto": "y",
+      "inicio": 67.04,
+      "fin": 67.28
+    },
+    {
+      "texto": "predice",
+      "inicio": 67.344,
+      "fin": 67.84
+    },
+    {
+      "texto": "si",
+      "inicio": 67.893,
+      "fin": 68.0
+    },
+    {
+      "texto": "el",
+      "inicio": 68.027,
+      "fin": 68.08
+    },
+    {
+      "texto": "vértice",
+      "inicio": 68.16,
+      "fin": 68.72
+    },
+    {
+      "texto": "es",
+      "inicio": 68.827,
+      "fin": 69.04
+    },
+    {
+      "texto": "un",
+      "inicio": 69.12,
+      "fin": 69.28
+    },
+    {
+      "texto": "máximo",
+      "inicio": 69.36,
+      "fin": 69.84
+    },
+    {
+      "texto": "o",
+      "inicio": 70.04,
+      "fin": 70.24
+    },
+    {
+      "texto": "un",
+      "inicio": 70.267,
+      "fin": 70.32
+    },
+    {
+      "texto": "mínimo.",
+      "inicio": 70.389,
+      "fin": 70.88
+    },
+    {
+      "texto": "Si",
+      "inicio": 71.28,
+      "fin": 72.08
+    },
+    {
+      "texto": "tu",
+      "inicio": 72.133,
+      "fin": 72.24
+    },
+    {
+      "texto": "resultado",
+      "inicio": 72.304,
+      "fin": 72.88
+    },
+    {
+      "texto": "contradice",
+      "inicio": 72.95,
+      "fin": 73.76
+    },
+    {
+      "texto": "esa",
+      "inicio": 73.84,
+      "fin": 74.08
+    },
+    {
+      "texto": "predicción,",
+      "inicio": 74.128,
+      "fin": 75.36
+    },
+    {
+      "texto": "hay",
+      "inicio": 75.4,
+      "fin": 75.52
+    },
+    {
+      "texto": "un",
+      "inicio": 75.547,
+      "fin": 75.6
+    },
+    {
+      "texto": "error.",
+      "inicio": 75.667,
+      "fin": 76.08
+    }
+  ]
+}

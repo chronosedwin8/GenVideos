@@ -1,0 +1,60 @@
+{
+  "titulo": "Cómo hallar el vértice de una parábola | Ejercicio resuelto paso a paso (fórmula y gráfica)",
+  "descripcion": "Halla el vértice de la parábola f(x) = 2x² − 8x + 6. En este ejercicio resuelto paso a paso usamos el teorema del vértice, h = −b/(2a) y k = f(h), lo demostramos completando el cuadrado y lo comprobamos por otros dos caminos: la forma canónica y el discriminante. Resultado: V(2, −2), un mínimo porque a = 2 > 0. Después graficamos la parábola con sus puntos notables y resolvemos un problema aplicado: la altura máxima de un cohete de juguete lanzado según y(t) = −5t² + 20t (20 m a los 2 s). Para estudiantes de 9.º a 11.º, preuniversitarios y aspirantes a exámenes de admisión.\n\nEn este video aprenderás:\n✅ Qué es una función cuadrática y por qué a ≠ 0\n✅ El teorema del vértice: h = −b/(2a), k = f(h)\n✅ Por qué funciona la fórmula (demostración completando el cuadrado)\n✅ Los corolarios: máximo o mínimo, eje de simetría y k = −Δ/(4a)\n✅ Cómo graficar la parábola: vértice, raíces y puntos simétricos\n✅ Cómo calcular la altura máxima de un lanzamiento vertical\n✅ Los 3 errores más comunes al hallar el vértice\n\nEjercicio: f(x) = 2x² − 8x + 6\na = 2, b = −8, c = 6\nh = −(−8)/(2 · 2) = 8/4 = 2\nk = f(2) = 2(2)² − 8(2) + 6 = 8 − 16 + 6 = −2\nVértice: V(2, −2) · Eje de simetría: x = 2 · Forma canónica: f(x) = 2(x − 2)² − 2\nRaíces: x = 1 y x = 3 · Corte con el eje y: (0, 6) · Rango: [−2, +∞)\n\nReto: halla el vértice de g(x) = −x² + 6x − 5 e indica si es máximo o mínimo. La respuesta está al final del video.\n\nCapítulos\n0:00 ¿Dónde está el vértice?\n0:22 Lo que necesitas saber\n0:43 Definición de función cuadrática\n1:32 Vértice y eje de simetría\n2:09 Teorema del vértice\n2:59 Demostración: completar el cuadrado\n4:32 Por qué ese punto es el vértice\n5:23 Corolarios\n6:15 El plan en 5 pasos\n6:31 Paso 1: los coeficientes a, b y c\n7:13 Paso 2: calcular h\n8:07 Paso 3: calcular k\n9:11 Paso 4: comprobar por otros dos caminos\n10:54 Paso 5: raíces y puntos notables\n12:25 La gráfica, dominio y rango\n13:26 Problema aplicado: el cohete\n14:24 Altura máxima y tiempo de vuelo\n16:00 Errores comunes\n17:16 Reto\n17:34 Resumen para copiar\n18:28 Respuesta del reto\n\n📚 Cursos de Edwin Ortiz: https://www.edwinortiz.net/cursos/\n\nFuentes\nProblema aplicado basado en Colombia Programa (MinTIC), guía «Función cuadrática», grado 11.º (2025): https://mintic.gov.co/colombiaprograma/847/articles-407312_recurso_1.pdf\nOpenStax, Álgebra y trigonometría 2e, cap. 5 (Funciones polinómicas y racionales): https://openstax.org/details/books/%C3%A1lgebra-y-trigonometr%C3%ADa-2ed\nStewart, J., Redlin, L. y Watson, S. Precálculo: matemáticas para el cálculo. Cengage Learning (sección «Funciones cuadráticas; máximos y mínimos»).\nTodos los cálculos del video se verificaron con SymPy (Python).\n\nImágenes e íconos\n«Figure 5 - Water Rocket Launches» de Joo Nath, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), vía Wikimedia Commons: https://commons.wikimedia.org/w/index.php?curid=64073425\nSonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774\nSonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288\nSonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107\nSonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026\n\nLa voz de este video es la voz de Edwin, clonada con inteligencia artificial (ElevenLabs).\n\nSi entendiste el porqué de cada paso, ya puedes resolver cualquier ejercicio como este.\n#Matemáticas #EjercicioResuelto #CursosOnline",
+  "tags": [
+    "cómo hallar el vértice de una parábola",
+    "vértice de una parábola",
+    "vértice de una función cuadrática",
+    "fórmula del vértice",
+    "-b/2a",
+    "completar el cuadrado",
+    "forma canónica de la parábola",
+    "eje de simetría",
+    "función cuadrática ejercicios resueltos",
+    "altura máxima función cuadrática",
+    "parábola ejercicio resuelto paso a paso",
+    "precálculo",
+    "Saber 11",
+    "examen de admisión"
+  ],
+  "categoria": 27,
+  "idioma": "es",
+  "creado_para_ninos": false,
+  "contenido_sintetico": true,
+  "privacidad": "public",
+  "programar": "2026-12-07 17:00",
+  "playlist": "Función cuadrática y parábolas",
+  "archivo": "render/vertice-parabola.mp4",
+  "miniatura": "miniatura.png",
+  "subtitulos": "audio/subtitulos.srt",
+  "shorts": [
+    {
+      "id": "short-1",
+      "titulo": "El vértice de una parábola en 40 segundos #shorts",
+      "descripcion": "Halla el vértice de y = x² − 6x + 5 con una sola fórmula: h = −b/(2a) = 3 y k = f(3) = −4. Vértice: V(3, −4), un mínimo porque a = 1 > 0. La demostración, la gráfica y un problema real, en el video completo del canal Cursos online.\n\nImágenes e íconos: «Figure 5 - Water Rocket Launches» de Joo Nath, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), vía Wikimedia Commons: https://commons.wikimedia.org/w/index.php?curid=64073425 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "vértice de una parábola",
+        "fórmula del vértice",
+        "función cuadrática",
+        "ejercicio resuelto",
+        "shorts"
+      ],
+      "programar": "2026-12-08 12:00",
+      "archivo": "render/short-1.mp4"
+    },
+    {
+      "id": "short-2",
+      "titulo": "El error de signo que arruina el vértice #shorts",
+      "descripcion": "En y = 3x² + 12x + 7, si olvidas el signo menos de h = −b/(2a) obtienes x = 2 y el punto (2, 43), muy lejos del punto más bajo. Lo correcto: h = −12/(2 · 3) = −2 y k = −5, así que V(−2, −5). Video completo en el canal Cursos online.\n\nImágenes e íconos: «Figure 5 - Water Rocket Launches» de Joo Nath, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), vía Wikimedia Commons: https://commons.wikimedia.org/w/index.php?curid=64073425 · Sonido «Cash register» de MaoDin204, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/MaoDin204/sounds/721774 · Sonido «Ding 1» de greenvwbeetle, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/greenvwbeetle/sounds/241288 · Sonido «Pop (made by DuffyBro)» de DuffyBro, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/DuffyBro/sounds/319107 · Sonido «Swosh swoosh whoosh air sound, free, high quality» de qubodup, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), vía Freesound: https://freesound.org/people/qubodup/sounds/60026",
+      "tags": [
+        "vértice de una parábola",
+        "errores comunes",
+        "fórmula del vértice",
+        "función cuadrática",
+        "shorts"
+      ],
+      "programar": "2026-12-09 12:00",
+      "archivo": "render/short-2.mp4"
+    }
+  ]
+}

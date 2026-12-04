@@ -1,0 +1,460 @@
+{
+  "num": "10",
+  "titulo": "Paso 1: los coeficientes",
+  "texto": "Paso uno. Comparamos f de x igual a dos x al cuadrado, menos ocho x, más seis, con la forma general. El coeficiente a es dos. El coeficiente b es menos ocho, con su signo. Ese signo es parte del número, y no se puede olvidar. Y c es seis. Como a es dos, que es distinto de cero, la función sí es cuadrática. Y como dos es positivo, por el corolario uno ya sabemos algo antes de calcular. La parábola abre hacia arriba, y el vértice será un mínimo.",
+  "texto_tts": "Paso uno. Comparamos f de x igual a dos x al cuadrado, menos ocho x, más seis, con la forma general. El coeficiente a es dos. El coeficiente b es menos ocho, con su signo. Ese signo es parte del número, y no se puede olvidar. Y c es seis. Como a es dos, que es distinto de cero, la función sí es cuadrática. Y como dos es positivo, por el corolario uno ya sabemos algo antes de calcular. La parábola abre hacia arriba, y el vértice será un mínimo.",
+  "modelo": "eleven_v3",
+  "duracion": 41.2,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "uno.",
+      "inicio": 0.32,
+      "fin": 0.64
+    },
+    {
+      "texto": "Comparamos",
+      "inicio": 0.82,
+      "fin": 1.92
+    },
+    {
+      "texto": "f",
+      "inicio": 2.12,
+      "fin": 2.32
+    },
+    {
+      "texto": "de",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "x",
+      "inicio": 2.72,
+      "fin": 2.96
+    },
+    {
+      "texto": "igual",
+      "inicio": 3.04,
+      "fin": 3.44
+    },
+    {
+      "texto": "a",
+      "inicio": 3.6,
+      "fin": 3.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 3.82,
+      "fin": 4.0
+    },
+    {
+      "texto": "x",
+      "inicio": 4.16,
+      "fin": 4.32
+    },
+    {
+      "texto": "al",
+      "inicio": 4.373,
+      "fin": 4.48
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 4.533,
+      "fin": 5.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 5.253,
+      "fin": 5.52
+    },
+    {
+      "texto": "ocho",
+      "inicio": 5.68,
+      "fin": 5.92
+    },
+    {
+      "texto": "x,",
+      "inicio": 6.24,
+      "fin": 6.56
+    },
+    {
+      "texto": "más",
+      "inicio": 6.62,
+      "fin": 6.8
+    },
+    {
+      "texto": "seis,",
+      "inicio": 6.88,
+      "fin": 7.6
+    },
+    {
+      "texto": "con",
+      "inicio": 7.7,
+      "fin": 8.0
+    },
+    {
+      "texto": "la",
+      "inicio": 8.08,
+      "fin": 8.24
+    },
+    {
+      "texto": "forma",
+      "inicio": 8.307,
+      "fin": 8.64
+    },
+    {
+      "texto": "general.",
+      "inicio": 8.7,
+      "fin": 9.28
+    },
+    {
+      "texto": "El",
+      "inicio": 9.547,
+      "fin": 10.08
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 10.128,
+      "fin": 10.8
+    },
+    {
+      "texto": "a",
+      "inicio": 10.92,
+      "fin": 11.04
+    },
+    {
+      "texto": "es",
+      "inicio": 11.2,
+      "fin": 11.52
+    },
+    {
+      "texto": "dos.",
+      "inicio": 11.68,
+      "fin": 12.56
+    },
+    {
+      "texto": "El",
+      "inicio": 12.667,
+      "fin": 12.88
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 12.928,
+      "fin": 13.52
+    },
+    {
+      "texto": "b",
+      "inicio": 13.68,
+      "fin": 13.84
+    },
+    {
+      "texto": "es",
+      "inicio": 13.973,
+      "fin": 14.24
+    },
+    {
+      "texto": "menos",
+      "inicio": 14.333,
+      "fin": 14.8
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 14.92,
+      "fin": 15.52
+    },
+    {
+      "texto": "con",
+      "inicio": 15.6,
+      "fin": 15.84
+    },
+    {
+      "texto": "su",
+      "inicio": 15.92,
+      "fin": 16.08
+    },
+    {
+      "texto": "signo.",
+      "inicio": 16.16,
+      "fin": 16.64
+    },
+    {
+      "texto": "Ese",
+      "inicio": 16.76,
+      "fin": 16.96
+    },
+    {
+      "texto": "signo",
+      "inicio": 17.024,
+      "fin": 17.36
+    },
+    {
+      "texto": "es",
+      "inicio": 17.44,
+      "fin": 17.6
+    },
+    {
+      "texto": "parte",
+      "inicio": 17.68,
+      "fin": 18.08
+    },
+    {
+      "texto": "del",
+      "inicio": 18.12,
+      "fin": 18.24
+    },
+    {
+      "texto": "número,",
+      "inicio": 18.297,
+      "fin": 18.72
+    },
+    {
+      "texto": "y",
+      "inicio": 18.8,
+      "fin": 18.88
+    },
+    {
+      "texto": "no",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "se",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "puede",
+      "inicio": 19.147,
+      "fin": 19.28
+    },
+    {
+      "texto": "olvidar.",
+      "inicio": 19.333,
+      "fin": 20.08
+    },
+    {
+      "texto": "Y",
+      "inicio": 20.32,
+      "fin": 20.56
+    },
+    {
+      "texto": "c",
+      "inicio": 20.76,
+      "fin": 20.96
+    },
+    {
+      "texto": "es",
+      "inicio": 21.12,
+      "fin": 21.44
+    },
+    {
+      "texto": "seis.",
+      "inicio": 21.584,
+      "fin": 22.24
+    },
+    {
+      "texto": "Como",
+      "inicio": 22.432,
+      "fin": 23.2
+    },
+    {
+      "texto": "a",
+      "inicio": 23.32,
+      "fin": 23.44
+    },
+    {
+      "texto": "es",
+      "inicio": 23.547,
+      "fin": 23.76
+    },
+    {
+      "texto": "dos,",
+      "inicio": 23.86,
+      "fin": 24.4
+    },
+    {
+      "texto": "que",
+      "inicio": 24.42,
+      "fin": 24.48
+    },
+    {
+      "texto": "es",
+      "inicio": 24.507,
+      "fin": 24.56
+    },
+    {
+      "texto": "distinto",
+      "inicio": 24.624,
+      "fin": 25.12
+    },
+    {
+      "texto": "de",
+      "inicio": 25.147,
+      "fin": 25.2
+    },
+    {
+      "texto": "cero,",
+      "inicio": 25.28,
+      "fin": 25.76
+    },
+    {
+      "texto": "la",
+      "inicio": 25.893,
+      "fin": 26.16
+    },
+    {
+      "texto": "función",
+      "inicio": 26.22,
+      "fin": 26.64
+    },
+    {
+      "texto": "sí",
+      "inicio": 26.8,
+      "fin": 27.12
+    },
+    {
+      "texto": "es",
+      "inicio": 27.173,
+      "fin": 27.28
+    },
+    {
+      "texto": "cuadrática.",
+      "inicio": 27.333,
+      "fin": 28.32
+    },
+    {
+      "texto": "Y",
+      "inicio": 28.56,
+      "fin": 28.8
+    },
+    {
+      "texto": "como",
+      "inicio": 28.864,
+      "fin": 29.12
+    },
+    {
+      "texto": "dos",
+      "inicio": 29.2,
+      "fin": 29.44
+    },
+    {
+      "texto": "es",
+      "inicio": 29.573,
+      "fin": 29.84
+    },
+    {
+      "texto": "positivo,",
+      "inicio": 29.907,
+      "fin": 31.04
+    },
+    {
+      "texto": "por",
+      "inicio": 31.06,
+      "fin": 31.12
+    },
+    {
+      "texto": "el",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "corolario",
+      "inicio": 31.34,
+      "fin": 31.92
+    },
+    {
+      "texto": "uno",
+      "inicio": 32.0,
+      "fin": 32.24
+    },
+    {
+      "texto": "ya",
+      "inicio": 32.373,
+      "fin": 32.64
+    },
+    {
+      "texto": "sabemos",
+      "inicio": 32.7,
+      "fin": 33.2
+    },
+    {
+      "texto": "algo",
+      "inicio": 33.312,
+      "fin": 33.76
+    },
+    {
+      "texto": "antes",
+      "inicio": 33.853,
+      "fin": 34.32
+    },
+    {
+      "texto": "de",
+      "inicio": 34.373,
+      "fin": 34.48
+    },
+    {
+      "texto": "calcular.",
+      "inicio": 34.542,
+      "fin": 35.28
+    },
+    {
+      "texto": "La",
+      "inicio": 35.493,
+      "fin": 35.92
+    },
+    {
+      "texto": "parábola",
+      "inicio": 35.98,
+      "fin": 36.56
+    },
+    {
+      "texto": "abre",
+      "inicio": 36.688,
+      "fin": 37.2
+    },
+    {
+      "texto": "hacia",
+      "inicio": 37.28,
+      "fin": 37.68
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 37.733,
+      "fin": 38.48
+    },
+    {
+      "texto": "y",
+      "inicio": 38.52,
+      "fin": 38.56
+    },
+    {
+      "texto": "el",
+      "inicio": 38.613,
+      "fin": 38.72
+    },
+    {
+      "texto": "vértice",
+      "inicio": 38.773,
+      "fin": 39.44
+    },
+    {
+      "texto": "será",
+      "inicio": 39.552,
+      "fin": 40.0
+    },
+    {
+      "texto": "un",
+      "inicio": 40.107,
+      "fin": 40.32
+    },
+    {
+      "texto": "mínimo.",
+      "inicio": 40.411,
+      "fin": 41.2
+    }
+  ]
+}

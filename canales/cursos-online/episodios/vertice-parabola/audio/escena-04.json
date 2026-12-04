@@ -1,0 +1,410 @@
+{
+  "num": "04",
+  "titulo": "Vértice y eje de simetría",
+  "texto": "Toda parábola tiene un punto especial: el vértice. Es el punto donde la parábola cambia de dirección. Si la parábola abre hacia arriba, el vértice es su punto más bajo. Si abre hacia abajo, es su punto más alto. Por el vértice pasa una recta vertical llamada eje de simetría. Esa recta divide la parábola en dos mitades que son el reflejo una de la otra. Al vértice lo vamos a llamar V, y a sus coordenadas, h y k.",
+  "texto_tts": "Toda parábola tiene un punto especial: el vértice. Es el punto donde la parábola cambia de dirección. Si la parábola abre hacia arriba, el vértice es su punto más bajo. Si abre hacia abajo, es su punto más alto. Por el vértice pasa una recta vertical llamada eje de simetría. Esa recta divide la parábola en dos mitades que son el reflejo una de la otra. Al vértice lo vamos a llamar V, y a sus coordenadas, h y k.",
+  "modelo": "eleven_v3",
+  "duracion": 36.96,
+  "palabras": [
+    {
+      "texto": "Toda",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "parábola",
+      "inicio": 0.28,
+      "fin": 0.8
+    },
+    {
+      "texto": "tiene",
+      "inicio": 0.853,
+      "fin": 1.12
+    },
+    {
+      "texto": "un",
+      "inicio": 1.173,
+      "fin": 1.28
+    },
+    {
+      "texto": "punto",
+      "inicio": 1.333,
+      "fin": 1.6
+    },
+    {
+      "texto": "especial:",
+      "inicio": 1.671,
+      "fin": 2.32
+    },
+    {
+      "texto": "el",
+      "inicio": 2.64,
+      "fin": 3.28
+    },
+    {
+      "texto": "vértice.",
+      "inicio": 3.36,
+      "fin": 4.16
+    },
+    {
+      "texto": "Es",
+      "inicio": 4.507,
+      "fin": 5.2
+    },
+    {
+      "texto": "el",
+      "inicio": 5.253,
+      "fin": 5.36
+    },
+    {
+      "texto": "punto",
+      "inicio": 5.427,
+      "fin": 5.76
+    },
+    {
+      "texto": "donde",
+      "inicio": 5.8,
+      "fin": 6.0
+    },
+    {
+      "texto": "la",
+      "inicio": 6.027,
+      "fin": 6.08
+    },
+    {
+      "texto": "parábola",
+      "inicio": 6.14,
+      "fin": 6.64
+    },
+    {
+      "texto": "cambia",
+      "inicio": 6.736,
+      "fin": 7.2
+    },
+    {
+      "texto": "de",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "dirección.",
+      "inicio": 7.432,
+      "fin": 8.16
+    },
+    {
+      "texto": "Si",
+      "inicio": 8.507,
+      "fin": 9.2
+    },
+    {
+      "texto": "la",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "parábola",
+      "inicio": 9.4,
+      "fin": 9.84
+    },
+    {
+      "texto": "abre",
+      "inicio": 9.936,
+      "fin": 10.32
+    },
+    {
+      "texto": "hacia",
+      "inicio": 10.36,
+      "fin": 10.56
+    },
+    {
+      "texto": "arriba,",
+      "inicio": 10.613,
+      "fin": 11.44
+    },
+    {
+      "texto": "el",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "vértice",
+      "inicio": 11.6,
+      "fin": 12.24
+    },
+    {
+      "texto": "es",
+      "inicio": 12.32,
+      "fin": 12.48
+    },
+    {
+      "texto": "su",
+      "inicio": 12.533,
+      "fin": 12.64
+    },
+    {
+      "texto": "punto",
+      "inicio": 12.693,
+      "fin": 12.96
+    },
+    {
+      "texto": "más",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "bajo.",
+      "inicio": 13.28,
+      "fin": 13.68
+    },
+    {
+      "texto": "Si",
+      "inicio": 14.027,
+      "fin": 14.72
+    },
+    {
+      "texto": "abre",
+      "inicio": 14.784,
+      "fin": 15.04
+    },
+    {
+      "texto": "hacia",
+      "inicio": 15.08,
+      "fin": 15.28
+    },
+    {
+      "texto": "abajo,",
+      "inicio": 15.333,
+      "fin": 16.16
+    },
+    {
+      "texto": "es",
+      "inicio": 16.187,
+      "fin": 16.24
+    },
+    {
+      "texto": "su",
+      "inicio": 16.293,
+      "fin": 16.4
+    },
+    {
+      "texto": "punto",
+      "inicio": 16.453,
+      "fin": 16.72
+    },
+    {
+      "texto": "más",
+      "inicio": 16.78,
+      "fin": 16.96
+    },
+    {
+      "texto": "alto.",
+      "inicio": 17.056,
+      "fin": 17.52
+    },
+    {
+      "texto": "Por",
+      "inicio": 17.8,
+      "fin": 18.64
+    },
+    {
+      "texto": "el",
+      "inicio": 18.667,
+      "fin": 18.72
+    },
+    {
+      "texto": "vértice",
+      "inicio": 18.8,
+      "fin": 19.44
+    },
+    {
+      "texto": "pasa",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "una",
+      "inicio": 19.9,
+      "fin": 20.08
+    },
+    {
+      "texto": "recta",
+      "inicio": 20.144,
+      "fin": 20.48
+    },
+    {
+      "texto": "vertical",
+      "inicio": 20.56,
+      "fin": 21.2
+    },
+    {
+      "texto": "llamada",
+      "inicio": 21.28,
+      "fin": 21.84
+    },
+    {
+      "texto": "eje",
+      "inicio": 22.04,
+      "fin": 22.4
+    },
+    {
+      "texto": "de",
+      "inicio": 22.427,
+      "fin": 22.48
+    },
+    {
+      "texto": "simetría.",
+      "inicio": 22.54,
+      "fin": 23.28
+    },
+    {
+      "texto": "Esa",
+      "inicio": 23.8,
+      "fin": 24.48
+    },
+    {
+      "texto": "recta",
+      "inicio": 24.56,
+      "fin": 25.04
+    },
+    {
+      "texto": "divide",
+      "inicio": 25.109,
+      "fin": 25.52
+    },
+    {
+      "texto": "la",
+      "inicio": 25.573,
+      "fin": 25.68
+    },
+    {
+      "texto": "parábola",
+      "inicio": 25.72,
+      "fin": 26.16
+    },
+    {
+      "texto": "en",
+      "inicio": 26.187,
+      "fin": 26.24
+    },
+    {
+      "texto": "dos",
+      "inicio": 26.3,
+      "fin": 26.48
+    },
+    {
+      "texto": "mitades",
+      "inicio": 26.56,
+      "fin": 27.28
+    },
+    {
+      "texto": "que",
+      "inicio": 27.36,
+      "fin": 27.6
+    },
+    {
+      "texto": "son",
+      "inicio": 27.66,
+      "fin": 27.84
+    },
+    {
+      "texto": "el",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 28.0,
+      "fin": 28.56
+    },
+    {
+      "texto": "una",
+      "inicio": 28.66,
+      "fin": 28.96
+    },
+    {
+      "texto": "de",
+      "inicio": 28.987,
+      "fin": 29.04
+    },
+    {
+      "texto": "la",
+      "inicio": 29.093,
+      "fin": 29.2
+    },
+    {
+      "texto": "otra.",
+      "inicio": 29.28,
+      "fin": 30.24
+    },
+    {
+      "texto": "Al",
+      "inicio": 30.453,
+      "fin": 30.88
+    },
+    {
+      "texto": "vértice",
+      "inicio": 30.933,
+      "fin": 31.6
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.707,
+      "fin": 31.92
+    },
+    {
+      "texto": "vamos",
+      "inicio": 31.96,
+      "fin": 32.16
+    },
+    {
+      "texto": "a",
+      "inicio": 32.2,
+      "fin": 32.24
+    },
+    {
+      "texto": "llamar",
+      "inicio": 32.293,
+      "fin": 32.64
+    },
+    {
+      "texto": "V,",
+      "inicio": 32.96,
+      "fin": 33.44
+    },
+    {
+      "texto": "y",
+      "inicio": 33.8,
+      "fin": 34.16
+    },
+    {
+      "texto": "a",
+      "inicio": 34.2,
+      "fin": 34.24
+    },
+    {
+      "texto": "sus",
+      "inicio": 34.28,
+      "fin": 34.4
+    },
+    {
+      "texto": "coordenadas,",
+      "inicio": 34.46,
+      "fin": 35.76
+    },
+    {
+      "texto": "h",
+      "inicio": 36.0,
+      "fin": 36.24
+    },
+    {
+      "texto": "y",
+      "inicio": 36.4,
+      "fin": 36.56
+    },
+    {
+      "texto": "k.",
+      "inicio": 36.68,
+      "fin": 36.96
+    }
+  ]
+}

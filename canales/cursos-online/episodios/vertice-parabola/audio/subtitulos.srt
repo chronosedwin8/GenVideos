@@ -1,0 +1,2031 @@
+1
+00:00:00,000 --> 00:00:01,440
+Tienes esta parábola:
+
+2
+00:00:01,560 --> 00:00:02,880
+f de x igual a dos x
+
+3
+00:00:02,933 --> 00:00:05,520
+al cuadrado, menos ocho x, más
+
+4
+00:00:05,600 --> 00:00:06,080
+seis.
+
+5
+00:00:06,560 --> 00:00:08,400
+¿Dónde está su vértice?
+
+6
+00:00:08,427 --> 00:00:09,920
+Es decir, ¿cuál es su punto más
+
+7
+00:00:10,000 --> 00:00:10,400
+bajo?
+
+8
+00:00:10,660 --> 00:00:13,120
+Hoy lo vamos a encontrar por dos
+
+9
+00:00:13,160 --> 00:00:14,480
+caminos distintos.
+
+10
+00:00:14,760 --> 00:00:17,120
+Vamos a demostrar por qué funciona la
+
+11
+00:00:17,160 --> 00:00:17,680
+fórmula.
+
+12
+00:00:18,040 --> 00:00:20,240
+Y al final la usaremos para calcular
+
+13
+00:00:20,267 --> 00:00:22,320
+la altura máxima de un cohete.
+
+14
+00:00:22,720 --> 00:00:24,640
+Bienvenido a Cursos online.
+
+15
+00:00:24,700 --> 00:00:26,960
+Aquí cada ejercicio se resuelve paso a
+
+16
+00:00:27,040 --> 00:00:28,720
+paso y sin saltos.
+
+17
+00:00:28,896 --> 00:00:31,520
+Para seguir este video necesitas tres
+
+18
+00:00:31,627 --> 00:00:32,800
+cosas:
+
+19
+00:00:32,864 --> 00:00:35,840
+evaluar una función, desarrollar el cuadrado
+
+20
+00:00:35,867 --> 00:00:38,480
+de un binomio y operar con signos.
+
+21
+00:00:38,587 --> 00:00:40,560
+Si tienes papel y lápiz a mano,
+
+22
+00:00:40,640 --> 00:00:41,360
+mejor.
+
+23
+00:00:41,460 --> 00:00:42,880
+Resuelve conmigo.
+
+24
+00:00:43,280 --> 00:00:44,800
+Empecemos por la definición.
+
+25
+00:00:45,040 --> 00:00:47,600
+Una función cuadrática es una
+
+26
+00:00:47,660 --> 00:00:50,000
+función de la forma f de x
+
+27
+00:00:50,093 --> 00:00:52,640
+igual a a por x al cuadrado,
+
+28
+00:00:52,800 --> 00:00:55,680
+más b por x, más c.
+
+29
+00:00:56,040 --> 00:00:58,800
+Aquí, a, b y c
+
+30
+00:00:58,920 --> 00:01:01,200
+son números reales, y el
+
+31
+00:01:01,248 --> 00:01:03,840
+coeficiente a es distinto de
+
+32
+00:01:03,920 --> 00:01:04,320
+cero.
+
+33
+00:01:04,720 --> 00:01:06,640
+Esa condición es clave.
+
+34
+00:01:06,933 --> 00:01:09,760
+Si a fuera cero, desaparecería el
+
+35
+00:01:09,840 --> 00:01:12,560
+término cuadrático y nos quedaría una
+
+36
+00:01:12,640 --> 00:01:14,560
+recta, no una parábola.
+
+37
+00:01:14,933 --> 00:01:17,280
+El coeficiente a se llama
+
+38
+00:01:17,344 --> 00:01:18,960
+coeficiente principal.
+
+39
+00:01:19,253 --> 00:01:22,080
+El coeficiente b es el coeficiente
+
+40
+00:01:22,144 --> 00:01:24,880
+lineal, y c es el término
+
+41
+00:01:24,951 --> 00:01:26,000
+independiente.
+
+42
+00:01:26,507 --> 00:01:28,960
+La gráfica de toda función
+
+43
+00:01:29,040 --> 00:01:31,280
+cuadrática es una curva llamada
+
+44
+00:01:31,360 --> 00:01:32,160
+parábola.
+
+45
+00:01:32,560 --> 00:01:34,880
+Toda parábola tiene un punto especial:
+
+46
+00:01:35,200 --> 00:01:36,720
+el vértice.
+
+47
+00:01:37,067 --> 00:01:39,760
+Es el punto donde la parábola cambia
+
+48
+00:01:39,813 --> 00:01:40,720
+de dirección.
+
+49
+00:01:41,067 --> 00:01:44,000
+Si la parábola abre hacia arriba,
+
+50
+00:01:44,027 --> 00:01:46,240
+el vértice es su punto más bajo.
+
+51
+00:01:46,587 --> 00:01:49,280
+Si abre hacia abajo, es su punto
+
+52
+00:01:49,340 --> 00:01:50,080
+más alto.
+
+53
+00:01:50,360 --> 00:01:53,040
+Por el vértice pasa una recta
+
+54
+00:01:53,120 --> 00:01:55,840
+vertical llamada eje de simetría.
+
+55
+00:01:56,360 --> 00:01:59,040
+Esa recta divide la parábola en dos
+
+56
+00:01:59,120 --> 00:02:01,600
+mitades que son el reflejo una de
+
+57
+00:02:01,653 --> 00:02:02,800
+la otra.
+
+58
+00:02:03,013 --> 00:02:06,000
+Al vértice lo vamos a llamar V,
+
+59
+00:02:06,360 --> 00:02:09,120
+y a sus coordenadas, h y
+
+60
+00:02:09,240 --> 00:02:09,520
+k.
+
+61
+00:02:09,920 --> 00:02:12,320
+Ahora, el resultado que vamos a usar:
+
+62
+00:02:12,507 --> 00:02:14,240
+el teorema del vértice.
+
+63
+00:02:14,667 --> 00:02:17,520
+Si f de x es igual a
+
+64
+00:02:17,720 --> 00:02:20,640
+a x al cuadrado, más b
+
+65
+00:02:21,000 --> 00:02:23,840
+x, más c, con a
+
+66
+00:02:23,920 --> 00:02:25,440
+distinto de cero,
+
+67
+00:02:25,618 --> 00:02:28,320
+entonces su vértice es el
+
+68
+00:02:28,493 --> 00:02:31,440
+punto V de
+
+69
+00:02:31,500 --> 00:02:34,160
+coordenadas h y k.
+
+70
+00:02:34,560 --> 00:02:37,040
+La abscisa h es igual a
+
+71
+00:02:37,160 --> 00:02:40,160
+menos b, sobre dos a.
+
+72
+00:02:40,640 --> 00:02:43,200
+Y la ordenada k es el valor
+
+73
+00:02:43,227 --> 00:02:45,200
+de la función en h.
+
+74
+00:02:45,493 --> 00:02:48,160
+Es decir, k es
+
+75
+00:02:48,240 --> 00:02:50,480
+igual a f de h.
+
+76
+00:02:50,940 --> 00:02:53,840
+Antes de usarlo, veamos por
+
+77
+00:02:53,880 --> 00:02:55,440
+qué es cierto.
+
+78
+00:02:55,600 --> 00:02:58,080
+Esta no es una fórmula para memorizar
+
+79
+00:02:58,180 --> 00:02:59,440
+sin entender.
+
+80
+00:02:59,840 --> 00:03:02,720
+La demostración usa una técnica que
+
+81
+00:03:02,773 --> 00:03:04,720
+se llama completar el cuadrado.
+
+82
+00:03:04,992 --> 00:03:07,200
+Primero, sacamos el
+
+83
+00:03:07,264 --> 00:03:10,240
+coeficiente a como factor común de los
+
+84
+00:03:10,260 --> 00:03:11,600
+dos primeros términos.
+
+85
+00:03:11,860 --> 00:03:14,800
+Podemos dividir entre a porque a
+
+86
+00:03:14,880 --> 00:03:16,160
+es distinto de cero.
+
+87
+00:03:16,440 --> 00:03:18,880
+Nos queda a, por el
+
+88
+00:03:18,920 --> 00:03:21,840
+paréntesis x al cuadrado más b
+
+89
+00:03:21,987 --> 00:03:24,960
+sobre a por x, y
+
+90
+00:03:25,013 --> 00:03:27,200
+fuera del paréntesis, más c.
+
+91
+00:03:27,640 --> 00:03:30,320
+Segundo, dentro del
+
+92
+00:03:30,380 --> 00:03:32,800
+paréntesis sumamos y
+
+93
+00:03:32,880 --> 00:03:35,680
+restamos el cuadrado de la mitad del
+
+94
+00:03:35,760 --> 00:03:37,360
+coeficiente de x.
+
+95
+00:03:37,733 --> 00:03:40,480
+La mitad de b sobre a es
+
+96
+00:03:40,640 --> 00:03:42,240
+b sobre dos a.
+
+97
+00:03:42,613 --> 00:03:44,880
+Su cuadrado es b al
+
+98
+00:03:44,933 --> 00:03:47,840
+cuadrado, sobre cuatro a al
+
+99
+00:03:47,893 --> 00:03:48,640
+cuadrado.
+
+100
+00:03:49,040 --> 00:03:51,760
+Sumar y restar lo mismo
+
+101
+00:03:51,893 --> 00:03:54,640
+es sumar cero, así que la expresión
+
+102
+00:03:54,747 --> 00:03:55,600
+no cambia.
+
+103
+00:03:56,280 --> 00:03:59,040
+Tercero, los tres primeros
+
+104
+00:03:59,120 --> 00:04:01,760
+términos forman un trinomio cuadrado
+
+105
+00:04:01,840 --> 00:04:03,440
+perfecto:
+
+106
+00:04:03,760 --> 00:04:06,160
+x más b sobre dos a,
+
+107
+00:04:06,320 --> 00:04:08,080
+todo al cuadrado.
+
+108
+00:04:08,560 --> 00:04:11,440
+El término que restamos sale
+
+109
+00:04:11,480 --> 00:04:14,160
+del paréntesis multiplicado por a,
+
+110
+00:04:14,560 --> 00:04:17,040
+y queda menos b al
+
+111
+00:04:17,093 --> 00:04:19,600
+cuadrado sobre cuatro a.
+
+112
+00:04:20,107 --> 00:04:22,960
+Cuarto, juntamos
+
+113
+00:04:23,000 --> 00:04:25,520
+las constantes en una sola fracción:
+
+114
+00:04:25,703 --> 00:04:27,680
+cuatro a c
+
+115
+00:04:27,853 --> 00:04:30,160
+menos b al cuadrado,
+
+116
+00:04:30,304 --> 00:04:32,560
+todo sobre cuatro a.
+
+117
+00:04:32,960 --> 00:04:35,440
+Llegamos a la forma f de x
+
+118
+00:04:35,507 --> 00:04:37,760
+igual a a, por x menos h
+
+119
+00:04:37,787 --> 00:04:39,120
+al cuadrado, más k.
+
+120
+00:04:39,280 --> 00:04:41,760
+Esta se llama forma canónica.
+
+121
+00:04:42,000 --> 00:04:44,960
+Ahora mira el término x menos
+
+122
+00:04:45,240 --> 00:04:46,800
+h, al cuadrado.
+
+123
+00:04:46,987 --> 00:04:49,360
+El cuadrado de un número real nunca
+
+124
+00:04:49,413 --> 00:04:50,160
+es negativo.
+
+125
+00:04:50,293 --> 00:04:52,240
+Es mayor o igual que cero, y
+
+126
+00:04:52,304 --> 00:04:54,400
+vale cero solo cuando x es igual
+
+127
+00:04:54,440 --> 00:04:55,200
+a h.
+
+128
+00:04:55,413 --> 00:04:57,920
+Si a es positivo, al multiplicar por
+
+129
+00:04:58,000 --> 00:04:59,920
+a la desigualdad se conserva.
+
+130
+00:05:00,060 --> 00:05:02,800
+Entonces f de x siempre es mayor
+
+131
+00:05:02,840 --> 00:05:04,720
+o igual que k, y es igual
+
+132
+00:05:04,760 --> 00:05:07,280
+a k únicamente cuando x es igual
+
+133
+00:05:07,320 --> 00:05:08,000
+a h.
+
+134
+00:05:08,120 --> 00:05:10,640
+Por lo tanto, el punto h, k
+
+135
+00:05:10,747 --> 00:05:12,560
+es el punto más bajo de la
+
+136
+00:05:12,620 --> 00:05:13,440
+parábola:
+
+137
+00:05:13,493 --> 00:05:14,400
+su vértice.
+
+138
+00:05:14,693 --> 00:05:17,040
+Si a es negativo, al multiplicar la
+
+139
+00:05:17,100 --> 00:05:19,600
+desigualdad se invierte, y el vértice es
+
+140
+00:05:19,653 --> 00:05:21,120
+el punto más alto.
+
+141
+00:05:21,253 --> 00:05:23,520
+Así queda demostrado el teorema.
+
+142
+00:05:23,920 --> 00:05:26,160
+De la demostración salen tres
+
+143
+00:05:26,220 --> 00:05:29,040
+corolarios, es decir, consecuencias directas.
+
+144
+00:05:29,320 --> 00:05:30,880
+Corolario uno.
+
+145
+00:05:31,173 --> 00:05:34,000
+Si a es mayor que cero, la
+
+146
+00:05:34,060 --> 00:05:36,800
+parábola abre hacia arriba y
+
+147
+00:05:37,000 --> 00:05:38,800
+k es el valor mínimo de la
+
+148
+00:05:38,880 --> 00:05:40,320
+función.
+
+149
+00:05:40,613 --> 00:05:43,520
+Si a es menor que cero, abre
+
+150
+00:05:43,560 --> 00:05:46,080
+hacia abajo y k es el valor
+
+151
+00:05:46,194 --> 00:05:47,680
+máximo.
+
+152
+00:05:47,880 --> 00:05:49,280
+Corolario dos.
+
+153
+00:05:49,573 --> 00:05:51,840
+El eje de simetría es la
+
+154
+00:05:51,920 --> 00:05:54,880
+recta vertical x igual a menos b
+
+155
+00:05:54,973 --> 00:05:56,400
+sobre dos a.
+
+156
+00:05:56,780 --> 00:05:58,800
+Corolario tres.
+
+157
+00:05:59,040 --> 00:06:01,840
+La ordenada k también se puede
+
+158
+00:06:01,911 --> 00:06:04,560
+calcular como menos delta sobre cuatro
+
+159
+00:06:04,800 --> 00:06:05,120
+a.
+
+160
+00:06:05,360 --> 00:06:08,320
+Delta es el discriminante, b
+
+161
+00:06:08,347 --> 00:06:11,040
+al cuadrado menos cuatro a c.
+
+162
+00:06:11,520 --> 00:06:14,480
+Lo vamos a usar para comprobar nuestro
+
+163
+00:06:14,544 --> 00:06:15,120
+resultado.
+
+164
+00:06:15,520 --> 00:06:16,960
+Volvamos a nuestro ejercicio.
+
+165
+00:06:17,013 --> 00:06:18,640
+El plan tiene cinco pasos.
+
+166
+00:06:18,740 --> 00:06:21,040
+Uno, identificar los coeficientes.
+
+167
+00:06:21,120 --> 00:06:23,040
+Dos, calcular h.
+
+168
+00:06:23,160 --> 00:06:25,680
+Tres, calcular k, evaluando la función en
+
+169
+00:06:25,840 --> 00:06:26,080
+h.
+
+170
+00:06:26,293 --> 00:06:28,800
+Cuatro, comprobar el resultado por otro
+
+171
+00:06:28,869 --> 00:06:29,360
+camino.
+
+172
+00:06:29,600 --> 00:06:31,280
+Y cinco, graficar.
+
+173
+00:06:31,680 --> 00:06:32,320
+Paso uno.
+
+174
+00:06:32,500 --> 00:06:35,440
+Comparamos f de x igual a
+
+175
+00:06:35,500 --> 00:06:38,240
+dos x al cuadrado, menos ocho x,
+
+176
+00:06:38,300 --> 00:06:40,960
+más seis, con la forma general.
+
+177
+00:06:41,227 --> 00:06:43,200
+El coeficiente a es
+
+178
+00:06:43,360 --> 00:06:44,240
+dos.
+
+179
+00:06:44,347 --> 00:06:47,200
+El coeficiente b es menos ocho,
+
+180
+00:06:47,280 --> 00:06:48,320
+con su signo.
+
+181
+00:06:48,440 --> 00:06:50,560
+Ese signo es parte del número, y
+
+182
+00:06:50,587 --> 00:06:51,760
+no se puede olvidar.
+
+183
+00:06:52,000 --> 00:06:53,920
+Y c es seis.
+
+184
+00:06:54,112 --> 00:06:56,800
+Como a es dos, que es distinto
+
+185
+00:06:56,827 --> 00:06:58,960
+de cero, la función sí es
+
+186
+00:06:59,013 --> 00:07:00,000
+cuadrática.
+
+187
+00:07:00,240 --> 00:07:02,960
+Y como dos es positivo, por el
+
+188
+00:07:03,020 --> 00:07:06,000
+corolario uno ya sabemos algo antes
+
+189
+00:07:06,053 --> 00:07:06,960
+de calcular.
+
+190
+00:07:07,173 --> 00:07:10,160
+La parábola abre hacia arriba,
+
+191
+00:07:10,200 --> 00:07:12,880
+y el vértice será un mínimo.
+
+192
+00:07:13,280 --> 00:07:14,160
+Paso dos.
+
+193
+00:07:14,533 --> 00:07:16,400
+Escribimos la fórmula:
+
+194
+00:07:16,600 --> 00:07:19,280
+h es igual a menos b, sobre
+
+195
+00:07:19,440 --> 00:07:20,560
+dos a.
+
+196
+00:07:21,120 --> 00:07:22,880
+Sustituimos.
+
+197
+00:07:23,040 --> 00:07:25,040
+Fíjate que b es menos
+
+198
+00:07:25,160 --> 00:07:27,840
+ocho, así que lo escribimos entre
+
+199
+00:07:27,880 --> 00:07:29,040
+paréntesis.
+
+200
+00:07:29,320 --> 00:07:30,080
+Queda:
+
+201
+00:07:30,240 --> 00:07:32,800
+menos, paréntesis, menos
+
+202
+00:07:32,960 --> 00:07:35,680
+ocho, sobre dos
+
+203
+00:07:35,860 --> 00:07:37,200
+por dos.
+
+204
+00:07:37,480 --> 00:07:40,160
+Por la ley de los signos, menos
+
+205
+00:07:40,220 --> 00:07:41,920
+por menos da más:
+
+206
+00:07:42,133 --> 00:07:45,040
+el opuesto de menos ocho es ocho
+
+207
+00:07:45,133 --> 00:07:46,160
+positivo.
+
+208
+00:07:46,600 --> 00:07:49,120
+Y dos por dos es cuatro.
+
+209
+00:07:49,380 --> 00:07:52,000
+Nos queda ocho sobre
+
+210
+00:07:52,069 --> 00:07:54,800
+cuatro, que es igual a dos.
+
+211
+00:07:55,040 --> 00:07:58,000
+Entonces h es igual a
+
+212
+00:07:58,140 --> 00:07:58,640
+dos.
+
+213
+00:07:59,200 --> 00:08:01,920
+Y por el corolario dos, el
+
+214
+00:08:02,000 --> 00:08:04,560
+eje de simetría es la recta
+
+215
+00:08:05,080 --> 00:08:07,200
+x igual a dos.
+
+216
+00:08:07,600 --> 00:08:08,400
+Paso tres.
+
+217
+00:08:08,560 --> 00:08:11,280
+Calculamos k como f de
+
+218
+00:08:11,380 --> 00:08:11,920
+dos.
+
+219
+00:08:12,133 --> 00:08:15,040
+Reemplazamos cada x por dos,
+
+220
+00:08:15,093 --> 00:08:16,240
+entre paréntesis:
+
+221
+00:08:16,340 --> 00:08:18,720
+dos, por dos al cuadrado,
+
+222
+00:08:18,907 --> 00:08:21,520
+menos ocho por dos,
+
+223
+00:08:21,740 --> 00:08:23,280
+más seis.
+
+224
+00:08:23,540 --> 00:08:26,320
+Por la jerarquía de operaciones,
+
+225
+00:08:26,370 --> 00:08:28,000
+primero la potencia:
+
+226
+00:08:28,040 --> 00:08:30,080
+dos al cuadrado es cuatro.
+
+227
+00:08:30,640 --> 00:08:33,120
+Luego los productos:
+
+228
+00:08:33,160 --> 00:08:35,840
+dos por cuatro es ocho, y
+
+229
+00:08:35,960 --> 00:08:38,240
+ocho por dos es dieciséis.
+
+230
+00:08:38,720 --> 00:08:41,040
+Queda ocho, menos
+
+231
+00:08:41,080 --> 00:08:43,120
+dieciséis, más seis.
+
+232
+00:08:43,840 --> 00:08:46,400
+Ocho menos dieciséis es menos
+
+233
+00:08:46,560 --> 00:08:46,960
+ocho.
+
+234
+00:08:47,440 --> 00:08:50,080
+Y menos ocho más seis
+
+235
+00:08:50,293 --> 00:08:51,840
+es menos dos.
+
+236
+00:08:52,100 --> 00:08:54,800
+Entonces k es igual
+
+237
+00:08:55,000 --> 00:08:56,080
+a menos dos.
+
+238
+00:08:56,533 --> 00:08:59,040
+El vértice es el punto
+
+239
+00:08:59,440 --> 00:09:02,240
+V de coordenadas dos y
+
+240
+00:09:02,307 --> 00:09:03,120
+menos dos.
+
+241
+00:09:03,424 --> 00:09:06,320
+Como la parábola abre hacia
+
+242
+00:09:06,373 --> 00:09:09,120
+arriba, menos dos es el valor
+
+243
+00:09:09,223 --> 00:09:10,720
+mínimo de la función.
+
+244
+00:09:11,120 --> 00:09:12,000
+Paso cuatro.
+
+245
+00:09:12,240 --> 00:09:14,880
+Un resultado no está listo hasta que
+
+246
+00:09:14,907 --> 00:09:15,760
+se comprueba.
+
+247
+00:09:16,240 --> 00:09:18,560
+Vamos a repetir la demostración, pero con
+
+248
+00:09:18,604 --> 00:09:19,600
+nuestros números.
+
+249
+00:09:19,920 --> 00:09:22,720
+Sacamos dos como factor común
+
+250
+00:09:22,800 --> 00:09:24,800
+de los dos primeros términos:
+
+251
+00:09:24,900 --> 00:09:27,840
+dos, por el paréntesis x al cuadrado
+
+252
+00:09:27,947 --> 00:09:30,480
+menos cuatro x, y fuera,
+
+253
+00:09:30,680 --> 00:09:31,840
+más seis.
+
+254
+00:09:32,293 --> 00:09:35,120
+La mitad de menos cuatro es
+
+255
+00:09:35,173 --> 00:09:37,840
+menos dos, y su cuadrado es
+
+256
+00:09:37,920 --> 00:09:38,401
+cuatro.
+
+257
+00:09:38,720 --> 00:09:41,440
+Sumamos y restamos cuatro
+
+258
+00:09:41,520 --> 00:09:43,040
+dentro del paréntesis.
+
+259
+00:09:43,300 --> 00:09:46,000
+Los tres primeros términos forman el
+
+260
+00:09:46,053 --> 00:09:48,400
+trinomio cuadrado perfecto:
+
+261
+00:09:48,720 --> 00:09:51,320
+x menos dos, al cuadrado.
+
+262
+00:09:51,520 --> 00:09:54,240
+El menos cuatro sale del paréntesis
+
+263
+00:09:54,304 --> 00:09:57,120
+multiplicado por dos, y da menos
+
+264
+00:09:57,240 --> 00:09:57,680
+ocho.
+
+265
+00:09:58,160 --> 00:10:00,960
+Y menos ocho más seis es
+
+266
+00:10:01,000 --> 00:10:01,600
+menos dos.
+
+267
+00:10:02,160 --> 00:10:03,520
+Llegamos a:
+
+268
+00:10:03,760 --> 00:10:06,480
+f de x igual a dos, por
+
+269
+00:10:06,760 --> 00:10:09,440
+x menos dos al cuadrado, menos
+
+270
+00:10:09,520 --> 00:10:09,920
+dos.
+
+271
+00:10:10,347 --> 00:10:13,120
+En esta forma el vértice se
+
+272
+00:10:13,180 --> 00:10:14,960
+lee directamente:
+
+273
+00:10:15,200 --> 00:10:17,920
+h es dos y k es menos
+
+274
+00:10:18,020 --> 00:10:18,880
+dos.
+
+275
+00:10:18,992 --> 00:10:19,920
+Coincide.
+
+276
+00:10:20,320 --> 00:10:23,120
+Hagamos una comprobación más,
+
+277
+00:10:23,180 --> 00:10:24,640
+con el corolario tres.
+
+278
+00:10:24,933 --> 00:10:27,760
+Delta es el paréntesis
+
+279
+00:10:27,840 --> 00:10:30,640
+menos ocho, elevado al cuadrado,
+
+280
+00:10:30,693 --> 00:10:32,720
+menos cuatro por dos por
+
+281
+00:10:32,832 --> 00:10:33,720
+seis.
+
+282
+00:10:33,867 --> 00:10:36,640
+Es decir, sesenta y cuatro menos
+
+283
+00:10:36,667 --> 00:10:38,240
+cuarenta y ocho, que da
+
+284
+00:10:38,360 --> 00:10:40,000
+dieciséis.
+
+285
+00:10:40,160 --> 00:10:43,040
+Entonces k es menos dieciséis
+
+286
+00:10:43,187 --> 00:10:44,960
+sobre cuatro por dos.
+
+287
+00:10:45,440 --> 00:10:48,400
+Eso es menos dieciséis sobre
+
+288
+00:10:48,520 --> 00:10:51,480
+ocho, o sea, menos dos.
+
+289
+00:10:51,820 --> 00:10:54,480
+Tres caminos y el mismo vértice.
+
+290
+00:10:54,880 --> 00:10:55,680
+Paso cinco:
+
+291
+00:10:55,787 --> 00:10:56,720
+la gráfica.
+
+292
+00:10:56,880 --> 00:10:59,680
+Además del vértice, buscamos algunos
+
+293
+00:10:59,726 --> 00:11:00,800
+puntos notables.
+
+294
+00:11:01,067 --> 00:11:02,960
+El corte con el eje y se
+
+295
+00:11:03,000 --> 00:11:05,120
+obtiene cuando x es igual a cero.
+
+296
+00:11:05,520 --> 00:11:07,360
+f de cero es seis:
+
+297
+00:11:07,480 --> 00:11:10,400
+tenemos el punto cero, seis.
+
+298
+00:11:10,693 --> 00:11:13,520
+Ahora usamos la simetría respecto al eje
+
+299
+00:11:13,840 --> 00:11:15,120
+x igual a dos.
+
+300
+00:11:15,440 --> 00:11:17,760
+El punto con x igual a cero
+
+301
+00:11:17,856 --> 00:11:20,080
+está a dos unidades a la izquierda
+
+302
+00:11:20,120 --> 00:11:20,800
+del eje.
+
+303
+00:11:21,013 --> 00:11:23,680
+Su reflejo está a dos unidades a
+
+304
+00:11:23,733 --> 00:11:26,480
+la derecha, en x igual a cuatro,
+
+305
+00:11:26,520 --> 00:11:28,240
+y tiene la misma altura:
+
+306
+00:11:28,267 --> 00:11:30,400
+el punto cuatro, seis.
+
+307
+00:11:30,827 --> 00:11:33,360
+Ahora buscamos los cortes con el eje
+
+308
+00:11:33,600 --> 00:11:35,840
+x, es decir, las raíces.
+
+309
+00:11:36,107 --> 00:11:38,960
+Igualamos la función a cero y dividimos
+
+310
+00:11:39,013 --> 00:11:40,960
+entre dos ambos miembros.
+
+311
+00:11:41,280 --> 00:11:44,240
+Queda x al cuadrado, menos cuatro
+
+312
+00:11:44,480 --> 00:11:47,040
+x, más tres, igual a cero.
+
+313
+00:11:47,340 --> 00:11:50,240
+Buscamos dos números que multiplicados den
+
+314
+00:11:50,336 --> 00:11:52,320
+tres y sumados den menos
+
+315
+00:11:52,377 --> 00:11:53,600
+cuatro:
+
+316
+00:11:53,640 --> 00:11:55,440
+menos uno y menos tres.
+
+317
+00:11:55,623 --> 00:11:57,600
+Factorizamos:
+
+318
+00:11:57,960 --> 00:12:00,560
+x menos uno, por x menos tres,
+
+319
+00:12:00,653 --> 00:12:01,840
+igual a cero.
+
+320
+00:12:02,060 --> 00:12:04,800
+Por la propiedad del producto nulo, si
+
+321
+00:12:04,853 --> 00:12:07,200
+un producto es cero, al menos uno
+
+322
+00:12:07,253 --> 00:12:09,120
+de sus factores es cero.
+
+323
+00:12:09,340 --> 00:12:12,320
+Entonces x es igual a uno,
+
+324
+00:12:12,480 --> 00:12:14,320
+o x es igual a tres.
+
+325
+00:12:14,800 --> 00:12:16,080
+Y observa:
+
+326
+00:12:16,187 --> 00:12:18,640
+el punto medio entre uno y tres
+
+327
+00:12:18,827 --> 00:12:19,600
+es dos.
+
+328
+00:12:19,973 --> 00:12:22,800
+El vértice queda justo en medio de
+
+329
+00:12:22,820 --> 00:12:25,520
+las raíces, como predice la simetría.
+
+330
+00:12:25,920 --> 00:12:28,400
+Ubicamos todo en el plano cartesiano.
+
+331
+00:12:28,608 --> 00:12:31,360
+Primero el vértice, en dos,
+
+332
+00:12:31,467 --> 00:12:32,560
+menos dos.
+
+333
+00:12:33,080 --> 00:12:35,360
+Luego el eje de simetría:
+
+334
+00:12:35,493 --> 00:12:38,160
+la recta vertical x igual a dos.
+
+335
+00:12:38,540 --> 00:12:41,440
+Después las raíces, en
+
+336
+00:12:41,520 --> 00:12:44,000
+uno y en tres, sobre el eje
+
+337
+00:12:44,240 --> 00:12:44,640
+x.
+
+338
+00:12:45,040 --> 00:12:47,840
+Y los puntos cero, seis, y
+
+339
+00:12:47,909 --> 00:12:48,960
+cuatro, seis.
+
+340
+00:12:49,360 --> 00:12:51,680
+Ahora los unimos con una curva
+
+341
+00:12:51,760 --> 00:12:54,240
+suave, no con segmentos rectos.
+
+342
+00:12:54,587 --> 00:12:57,520
+La parábola baja hasta el vértice
+
+343
+00:12:57,640 --> 00:13:00,080
+y vuelve a subir, simétrica
+
+344
+00:13:00,151 --> 00:13:01,280
+respecto al eje.
+
+345
+00:13:01,733 --> 00:13:04,480
+La gráfica también nos deja leer
+
+346
+00:13:04,587 --> 00:13:05,440
+el rango.
+
+347
+00:13:05,632 --> 00:13:07,760
+Como el mínimo es menos
+
+348
+00:13:07,860 --> 00:13:10,240
+dos, la función toma todos los
+
+349
+00:13:10,340 --> 00:13:12,560
+valores desde menos dos en
+
+350
+00:13:12,624 --> 00:13:13,360
+adelante.
+
+351
+00:13:13,707 --> 00:13:16,320
+El rango es el intervalo cerrado
+
+352
+00:13:16,453 --> 00:13:19,360
+en menos dos, que se extiende hasta
+
+353
+00:13:19,460 --> 00:13:20,640
+más infinito.
+
+354
+00:13:21,160 --> 00:13:24,000
+Y el dominio es el conjunto de
+
+355
+00:13:24,067 --> 00:13:25,760
+todos los números reales.
+
+356
+00:13:26,160 --> 00:13:28,240
+Ahora bien, ¿para qué sirve el vértice
+
+357
+00:13:28,320 --> 00:13:29,440
+fuera del tablero?
+
+358
+00:13:29,920 --> 00:13:32,480
+En dos mil veinticinco, el banco de
+
+359
+00:13:32,533 --> 00:13:34,880
+recursos de Colombia Programa, del Ministerio
+
+360
+00:13:34,960 --> 00:13:37,600
+TIC, publicó una guía para grado once.
+
+361
+00:13:38,040 --> 00:13:40,960
+Esa guía usa la función cuadrática
+
+362
+00:13:41,024 --> 00:13:44,000
+para modelar trayectorias y predecir la
+
+363
+00:13:44,057 --> 00:13:46,160
+altura máxima y el tiempo de vuelo
+
+364
+00:13:46,240 --> 00:13:48,000
+de un lanzamiento.
+
+365
+00:13:48,180 --> 00:13:50,240
+Resolvamos un problema de ese tipo.
+
+366
+00:13:50,747 --> 00:13:53,520
+Un cohete de juguete se
+
+367
+00:13:53,560 --> 00:13:55,920
+lanza verticalmente desde el suelo.
+
+368
+00:13:56,320 --> 00:13:58,640
+Su altura y, en
+
+369
+00:13:58,720 --> 00:14:01,520
+metros, a los t segundos, está
+
+370
+00:14:01,600 --> 00:14:02,400
+dada por:
+
+371
+00:14:02,760 --> 00:14:05,200
+y de t igual a menos cinco
+
+372
+00:14:05,360 --> 00:14:07,760
+t al cuadrado, más veinte t.
+
+373
+00:14:08,032 --> 00:14:10,560
+Este es un modelo simplificado.
+
+374
+00:14:10,747 --> 00:14:12,800
+No tiene en cuenta la resistencia del
+
+375
+00:14:12,864 --> 00:14:15,600
+aire, y aproxima la gravedad a diez
+
+376
+00:14:15,657 --> 00:14:17,280
+metros por segundo al cuadrado.
+
+377
+00:14:17,707 --> 00:14:19,440
+La pregunta es:
+
+378
+00:14:19,760 --> 00:14:22,080
+¿cuál es la altura máxima, y en
+
+379
+00:14:22,120 --> 00:14:23,760
+qué instante la alcanza?
+
+380
+00:14:24,160 --> 00:14:26,880
+Aplicamos el mismo teorema, con t
+
+381
+00:14:26,987 --> 00:14:28,400
+en lugar de x.
+
+382
+00:14:28,540 --> 00:14:30,320
+Los coeficientes son:
+
+383
+00:14:30,760 --> 00:14:33,760
+a igual a menos cinco, b igual
+
+384
+00:14:33,800 --> 00:14:36,800
+a veinte, y c igual a cero.
+
+385
+00:14:37,072 --> 00:14:40,000
+Como a es negativo,
+
+386
+00:14:40,040 --> 00:14:42,640
+por el corolario uno la parábola abre
+
+387
+00:14:42,667 --> 00:14:45,360
+hacia abajo y el vértice es un
+
+388
+00:14:45,440 --> 00:14:46,080
+máximo.
+
+389
+00:14:46,256 --> 00:14:48,000
+Justo lo que buscamos.
+
+390
+00:14:48,373 --> 00:14:50,480
+La abscisa h es menos
+
+391
+00:14:50,560 --> 00:14:53,360
+veinte, sobre dos por menos
+
+392
+00:14:53,440 --> 00:14:54,000
+cinco.
+
+393
+00:14:54,220 --> 00:14:56,880
+Dos por menos cinco es menos
+
+394
+00:14:56,940 --> 00:14:57,360
+diez.
+
+395
+00:14:57,800 --> 00:15:00,480
+Y menos veinte sobre menos diez es
+
+396
+00:15:00,580 --> 00:15:01,760
+dos positivo.
+
+397
+00:15:02,187 --> 00:15:05,040
+El cohete llega a lo más alto
+
+398
+00:15:05,160 --> 00:15:06,560
+a los dos segundos.
+
+399
+00:15:06,987 --> 00:15:09,920
+Ahora, k es y
+
+400
+00:15:09,973 --> 00:15:11,360
+de dos:
+
+401
+00:15:11,413 --> 00:15:13,920
+menos cinco por dos al cuadrado,
+
+402
+00:15:14,100 --> 00:15:16,000
+más veinte por dos.
+
+403
+00:15:16,240 --> 00:15:19,200
+Es decir, menos veinte más
+
+404
+00:15:19,227 --> 00:15:21,600
+cuarenta, que da veinte.
+
+405
+00:15:22,027 --> 00:15:24,640
+La altura máxima es de veinte
+
+406
+00:15:24,720 --> 00:15:27,120
+metros, y la alcanza a los dos
+
+407
+00:15:27,209 --> 00:15:28,080
+segundos.
+
+408
+00:15:28,480 --> 00:15:30,960
+Si igualamos la altura a cero
+
+409
+00:15:31,280 --> 00:15:33,840
+y sacamos factor común menos cinco
+
+410
+00:15:34,040 --> 00:15:36,640
+t, obtenemos t igual a
+
+411
+00:15:36,760 --> 00:15:39,520
+cero, que es el lanzamiento,
+
+412
+00:15:39,720 --> 00:15:42,000
+y t igual a cuatro, que es
+
+413
+00:15:42,080 --> 00:15:43,680
+el aterrizaje.
+
+414
+00:15:44,000 --> 00:15:46,800
+Otra vez, el vértice está en el
+
+415
+00:15:46,867 --> 00:15:47,920
+punto medio:
+
+416
+00:15:48,080 --> 00:15:51,040
+dos segundos subiendo y dos bajando.
+
+417
+00:15:51,493 --> 00:15:54,400
+En este problema, el dominio con
+
+418
+00:15:54,460 --> 00:15:57,280
+sentido físico es solo el intervalo
+
+419
+00:15:57,387 --> 00:15:59,600
+de cero a cuatro segundos.
+
+420
+00:16:00,000 --> 00:16:02,320
+Ahora, los errores que más veo cuando
+
+421
+00:16:02,400 --> 00:16:04,880
+reviso este ejercicio en clase.
+
+422
+00:16:05,067 --> 00:16:06,880
+El primero, y el más común de
+
+423
+00:16:06,960 --> 00:16:07,520
+todos:
+
+424
+00:16:07,813 --> 00:16:10,800
+olvidar el signo menos de la fórmula
+
+425
+00:16:10,869 --> 00:16:12,240
+cuando b es negativo.
+
+426
+00:16:12,613 --> 00:16:15,200
+Escriben b en lugar de menos
+
+427
+00:16:15,360 --> 00:16:17,920
+b, y obtienen h igual a menos
+
+428
+00:16:18,000 --> 00:16:18,400
+dos.
+
+429
+00:16:18,592 --> 00:16:20,800
+Pero f de menos dos es
+
+430
+00:16:20,840 --> 00:16:23,360
+treinta, que no es el mínimo.
+
+431
+00:16:23,600 --> 00:16:26,160
+Si tu vértice queda lejos de donde
+
+432
+00:16:26,187 --> 00:16:28,720
+la parábola baja, revisa ese
+
+433
+00:16:28,800 --> 00:16:29,280
+signo.
+
+434
+00:16:29,920 --> 00:16:32,080
+El segundo error:
+
+435
+00:16:32,200 --> 00:16:35,200
+multiplicar antes de elevar al cuadrado.
+
+436
+00:16:35,520 --> 00:16:37,840
+Menos cinco por dos al
+
+437
+00:16:37,893 --> 00:16:40,400
+cuadrado es menos cinco por
+
+438
+00:16:40,446 --> 00:16:42,560
+cuatro, o sea, menos veinte.
+
+439
+00:16:42,853 --> 00:16:45,200
+No es menos diez al cuadrado.
+
+440
+00:16:45,424 --> 00:16:48,320
+Primero la potencia y después
+
+441
+00:16:48,400 --> 00:16:49,360
+el producto.
+
+442
+00:16:50,200 --> 00:16:51,760
+Y el tercero:
+
+443
+00:16:51,872 --> 00:16:54,000
+responder solo con h.
+
+444
+00:16:54,373 --> 00:16:57,280
+El vértice es un punto, y
+
+445
+00:16:57,333 --> 00:17:00,320
+la respuesta completa lleva sus dos coordenadas.
+
+446
+00:17:00,933 --> 00:17:03,280
+Mi consejo de aula:
+
+447
+00:17:03,467 --> 00:17:06,400
+antes de calcular, mira el signo de
+
+448
+00:17:06,600 --> 00:17:09,040
+a y predice si el vértice es
+
+449
+00:17:09,120 --> 00:17:10,880
+un máximo o un mínimo.
+
+450
+00:17:11,280 --> 00:17:14,080
+Si tu resultado contradice esa
+
+451
+00:17:14,128 --> 00:17:16,080
+predicción, hay un error.
+
+452
+00:17:16,480 --> 00:17:17,440
+Ahora te toca a ti.
+
+453
+00:17:17,616 --> 00:17:20,240
+Halla el vértice de g de x
+
+454
+00:17:20,307 --> 00:17:22,640
+igual a menos x al cuadrado, más
+
+455
+00:17:22,704 --> 00:17:24,640
+seis x, menos cinco.
+
+456
+00:17:24,900 --> 00:17:27,680
+Antes de calcular, responde:
+
+457
+00:17:27,800 --> 00:17:30,240
+¿es un máximo o un mínimo?
+
+458
+00:17:30,480 --> 00:17:32,480
+Pausa el video y resuélvelo.
+
+459
+00:17:32,560 --> 00:17:34,480
+La respuesta está al final.
+
+460
+00:17:34,880 --> 00:17:36,560
+Resumen, para que lo copies.
+
+461
+00:17:36,640 --> 00:17:39,520
+Tenemos f de x igual a
+
+462
+00:17:39,680 --> 00:17:42,640
+a x al cuadrado, más b
+
+463
+00:17:42,920 --> 00:17:45,920
+x, más c, con a
+
+464
+00:17:46,016 --> 00:17:47,760
+distinto de cero.
+
+465
+00:17:48,347 --> 00:17:51,040
+La abscisa del vértice
+
+466
+00:17:51,200 --> 00:17:54,000
+es h, igual a menos
+
+467
+00:17:54,200 --> 00:17:56,760
+b sobre dos a.
+
+468
+00:17:57,013 --> 00:17:59,280
+La ordenada es k,
+
+469
+00:17:59,467 --> 00:18:02,320
+igual a f de h, que
+
+470
+00:18:02,370 --> 00:18:05,200
+también es menos delta sobre cuatro
+
+471
+00:18:05,520 --> 00:18:06,640
+a.
+
+472
+00:18:06,907 --> 00:18:09,120
+La forma canónica es
+
+473
+00:18:09,440 --> 00:18:12,320
+a, por x menos h al
+
+474
+00:18:12,347 --> 00:18:14,320
+cuadrado, más k.
+
+475
+00:18:14,880 --> 00:18:17,760
+Si a es positivo, el
+
+476
+00:18:17,813 --> 00:18:19,600
+vértice es un mínimo.
+
+477
+00:18:19,893 --> 00:18:22,800
+Si es negativo, es un máximo.
+
+478
+00:18:23,200 --> 00:18:25,760
+Y el eje de simetría es la
+
+479
+00:18:25,840 --> 00:18:28,480
+recta x igual a h.
+
+480
+00:18:28,880 --> 00:18:30,160
+La respuesta del reto.
+
+481
+00:18:30,300 --> 00:18:32,960
+Aquí a es menos uno, b es
+
+482
+00:18:33,072 --> 00:18:35,680
+seis y c es menos cinco.
+
+483
+00:18:36,032 --> 00:18:38,880
+Como a es negativo,
+
+484
+00:18:38,933 --> 00:18:41,040
+el vértice es un máximo.
+
+485
+00:18:41,360 --> 00:18:44,080
+La abscisa h es menos seis
+
+486
+00:18:44,147 --> 00:18:47,040
+sobre dos por menos uno, es decir,
+
+487
+00:18:47,080 --> 00:18:49,760
+menos seis sobre menos dos, que da
+
+488
+00:18:49,920 --> 00:18:50,640
+tres.
+
+489
+00:18:50,944 --> 00:18:53,680
+Para k evaluamos g en
+
+490
+00:18:53,776 --> 00:18:56,160
+tres, y aquí hay una trampa.
+
+491
+00:18:56,380 --> 00:18:59,360
+Menos x al cuadrado, con x
+
+492
+00:18:59,413 --> 00:19:02,000
+igual a tres, es el opuesto de
+
+493
+00:19:02,048 --> 00:19:03,840
+tres al cuadrado:
+
+494
+00:19:03,907 --> 00:19:06,640
+menos nueve, no nueve.
+
+495
+00:19:06,860 --> 00:19:09,760
+Entonces queda menos nueve, más
+
+496
+00:19:09,800 --> 00:19:12,320
+dieciocho, menos cinco, que da
+
+497
+00:19:12,434 --> 00:19:13,200
+cuatro.
+
+498
+00:19:13,547 --> 00:19:16,480
+El vértice es el punto tres,
+
+499
+00:19:16,537 --> 00:19:19,200
+cuatro, y es un máximo.
+
+500
+00:19:19,493 --> 00:19:22,480
+Si te dio eso, felicitaciones.
+
+501
+00:19:22,667 --> 00:19:25,360
+En el próximo video vamos a demostrar
+
+502
+00:19:25,493 --> 00:19:27,520
+la fórmula general de la ecuación
+
+503
+00:19:27,573 --> 00:19:30,160
+cuadrática con la misma técnica:
+
+504
+00:19:30,260 --> 00:19:32,320
+completar el cuadrado.
+
+505
+00:19:32,667 --> 00:19:35,600
+Si entendiste el porqué de cada paso,
+
+506
+00:19:35,680 --> 00:19:38,480
+ya puedes resolver cualquier ejercicio como este.
+
+507
+00:19:38,760 --> 00:19:41,120
+Suscríbete para no perderte el
+
+508
+00:19:41,184 --> 00:19:42,000
+siguiente.

@@ -1,0 +1,1025 @@
+{
+  "num": "14",
+  "titulo": "Paso 5: puntos notables para graficar",
+  "texto": "Paso cinco: la gráfica. Además del vértice, buscamos algunos puntos notables. El corte con el eje y se obtiene cuando x es igual a cero. f de cero es seis: tenemos el punto cero, seis. Ahora usamos la simetría respecto al eje x igual a dos. El punto con x igual a cero está a dos unidades a la izquierda del eje. Su reflejo está a dos unidades a la derecha, en x igual a cuatro, y tiene la misma altura: el punto cuatro, seis. Ahora buscamos los cortes con el eje x, es decir, las raíces. Igualamos la función a cero y dividimos entre dos ambos miembros. Queda x al cuadrado, menos cuatro x, más tres, igual a cero. Buscamos dos números que multiplicados den tres y sumados den menos cuatro: menos uno y menos tres. Factorizamos: x menos uno, por x menos tres, igual a cero. Por la propiedad del producto nulo, si un producto es cero, al menos uno de sus factores es cero. Entonces x es igual a uno, o x es igual a tres. Y observa: el punto medio entre uno y tres es dos. El vértice queda justo en medio de las raíces, como predice la simetría.",
+  "texto_tts": "Paso cinco: la gráfica. Además del vértice, buscamos algunos puntos notables. El corte con el eje y se obtiene cuando x es igual a cero. f de cero es seis: tenemos el punto cero, seis. Ahora usamos la simetría respecto al eje x igual a dos. El punto con x igual a cero está a dos unidades a la izquierda del eje. Su reflejo está a dos unidades a la derecha, en x igual a cuatro, y tiene la misma altura: el punto cuatro, seis. Ahora buscamos los cortes con el eje x, es decir, las raíces. Igualamos la función a cero y dividimos entre dos ambos miembros. Queda x al cuadrado, menos cuatro x, más tres, igual a cero. Buscamos dos números que multiplicados den tres y sumados den menos cuatro: menos uno y menos tres. Factorizamos: x menos uno, por x menos tres, igual a cero. Por la propiedad del producto nulo, si un producto es cero, al menos uno de sus factores es cero. Entonces x es igual a uno, o x es igual a tres. Y observa: el punto medio entre uno y tres es dos. El vértice queda justo en medio de las raíces, como predice la simetría.",
+  "modelo": "eleven_v3",
+  "duracion": 90.64,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "cinco:",
+      "inicio": 0.32,
+      "fin": 0.8
+    },
+    {
+      "texto": "la",
+      "inicio": 0.907,
+      "fin": 1.12
+    },
+    {
+      "texto": "gráfica.",
+      "inicio": 1.173,
+      "fin": 1.84
+    },
+    {
+      "texto": "Además",
+      "inicio": 2.0,
+      "fin": 2.96
+    },
+    {
+      "texto": "del",
+      "inicio": 3.0,
+      "fin": 3.12
+    },
+    {
+      "texto": "vértice,",
+      "inicio": 3.147,
+      "fin": 3.84
+    },
+    {
+      "texto": "buscamos",
+      "inicio": 3.888,
+      "fin": 4.32
+    },
+    {
+      "texto": "algunos",
+      "inicio": 4.38,
+      "fin": 4.8
+    },
+    {
+      "texto": "puntos",
+      "inicio": 4.846,
+      "fin": 5.12
+    },
+    {
+      "texto": "notables.",
+      "inicio": 5.18,
+      "fin": 5.92
+    },
+    {
+      "texto": "El",
+      "inicio": 6.187,
+      "fin": 6.72
+    },
+    {
+      "texto": "corte",
+      "inicio": 6.76,
+      "fin": 7.04
+    },
+    {
+      "texto": "con",
+      "inicio": 7.08,
+      "fin": 7.2
+    },
+    {
+      "texto": "el",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "eje",
+      "inicio": 7.44,
+      "fin": 7.68
+    },
+    {
+      "texto": "y",
+      "inicio": 7.8,
+      "fin": 7.92
+    },
+    {
+      "texto": "se",
+      "inicio": 7.973,
+      "fin": 8.08
+    },
+    {
+      "texto": "obtiene",
+      "inicio": 8.12,
+      "fin": 8.4
+    },
+    {
+      "texto": "cuando",
+      "inicio": 8.457,
+      "fin": 8.8
+    },
+    {
+      "texto": "x",
+      "inicio": 9.0,
+      "fin": 9.2
+    },
+    {
+      "texto": "es",
+      "inicio": 9.253,
+      "fin": 9.36
+    },
+    {
+      "texto": "igual",
+      "inicio": 9.413,
+      "fin": 9.68
+    },
+    {
+      "texto": "a",
+      "inicio": 9.72,
+      "fin": 9.76
+    },
+    {
+      "texto": "cero.",
+      "inicio": 9.8,
+      "fin": 10.24
+    },
+    {
+      "texto": "f",
+      "inicio": 10.64,
+      "fin": 11.04
+    },
+    {
+      "texto": "de",
+      "inicio": 11.093,
+      "fin": 11.2
+    },
+    {
+      "texto": "cero",
+      "inicio": 11.28,
+      "fin": 11.52
+    },
+    {
+      "texto": "es",
+      "inicio": 11.653,
+      "fin": 11.92
+    },
+    {
+      "texto": "seis:",
+      "inicio": 12.0,
+      "fin": 12.48
+    },
+    {
+      "texto": "tenemos",
+      "inicio": 12.6,
+      "fin": 13.44
+    },
+    {
+      "texto": "el",
+      "inicio": 13.467,
+      "fin": 13.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 13.6,
+      "fin": 14.0
+    },
+    {
+      "texto": "cero,",
+      "inicio": 14.24,
+      "fin": 14.96
+    },
+    {
+      "texto": "seis.",
+      "inicio": 15.024,
+      "fin": 15.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 15.813,
+      "fin": 16.48
+    },
+    {
+      "texto": "usamos",
+      "inicio": 16.533,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 16.933,
+      "fin": 17.04
+    },
+    {
+      "texto": "simetría",
+      "inicio": 17.1,
+      "fin": 17.68
+    },
+    {
+      "texto": "respecto",
+      "inicio": 17.733,
+      "fin": 18.16
+    },
+    {
+      "texto": "al",
+      "inicio": 18.213,
+      "fin": 18.32
+    },
+    {
+      "texto": "eje",
+      "inicio": 18.36,
+      "fin": 18.64
+    },
+    {
+      "texto": "x",
+      "inicio": 18.96,
+      "fin": 19.28
+    },
+    {
+      "texto": "igual",
+      "inicio": 19.347,
+      "fin": 19.68
+    },
+    {
+      "texto": "a",
+      "inicio": 19.72,
+      "fin": 19.76
+    },
+    {
+      "texto": "dos.",
+      "inicio": 19.86,
+      "fin": 20.24
+    },
+    {
+      "texto": "El",
+      "inicio": 20.56,
+      "fin": 21.2
+    },
+    {
+      "texto": "punto",
+      "inicio": 21.267,
+      "fin": 21.6
+    },
+    {
+      "texto": "con",
+      "inicio": 21.66,
+      "fin": 21.84
+    },
+    {
+      "texto": "x",
+      "inicio": 22.0,
+      "fin": 22.16
+    },
+    {
+      "texto": "igual",
+      "inicio": 22.2,
+      "fin": 22.4
+    },
+    {
+      "texto": "a",
+      "inicio": 22.44,
+      "fin": 22.48
+    },
+    {
+      "texto": "cero",
+      "inicio": 22.56,
+      "fin": 22.88
+    },
+    {
+      "texto": "está",
+      "inicio": 22.976,
+      "fin": 23.36
+    },
+    {
+      "texto": "a",
+      "inicio": 23.52,
+      "fin": 23.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 23.74,
+      "fin": 23.92
+    },
+    {
+      "texto": "unidades",
+      "inicio": 23.982,
+      "fin": 24.48
+    },
+    {
+      "texto": "a",
+      "inicio": 24.56,
+      "fin": 24.64
+    },
+    {
+      "texto": "la",
+      "inicio": 24.667,
+      "fin": 24.72
+    },
+    {
+      "texto": "izquierda",
+      "inicio": 24.773,
+      "fin": 25.2
+    },
+    {
+      "texto": "del",
+      "inicio": 25.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "eje.",
+      "inicio": 25.44,
+      "fin": 25.92
+    },
+    {
+      "texto": "Su",
+      "inicio": 26.133,
+      "fin": 26.56
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 26.64,
+      "fin": 27.2
+    },
+    {
+      "texto": "está",
+      "inicio": 27.296,
+      "fin": 27.68
+    },
+    {
+      "texto": "a",
+      "inicio": 27.84,
+      "fin": 28.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.06,
+      "fin": 28.24
+    },
+    {
+      "texto": "unidades",
+      "inicio": 28.293,
+      "fin": 28.72
+    },
+    {
+      "texto": "a",
+      "inicio": 28.76,
+      "fin": 28.8
+    },
+    {
+      "texto": "la",
+      "inicio": 28.853,
+      "fin": 28.96
+    },
+    {
+      "texto": "derecha,",
+      "inicio": 29.008,
+      "fin": 29.68
+    },
+    {
+      "texto": "en",
+      "inicio": 29.733,
+      "fin": 29.84
+    },
+    {
+      "texto": "x",
+      "inicio": 30.0,
+      "fin": 30.16
+    },
+    {
+      "texto": "igual",
+      "inicio": 30.213,
+      "fin": 30.479
+    },
+    {
+      "texto": "a",
+      "inicio": 30.48,
+      "fin": 30.481
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 30.537,
+      "fin": 31.6
+    },
+    {
+      "texto": "y",
+      "inicio": 31.64,
+      "fin": 31.68
+    },
+    {
+      "texto": "tiene",
+      "inicio": 31.733,
+      "fin": 32.0
+    },
+    {
+      "texto": "la",
+      "inicio": 32.053,
+      "fin": 32.16
+    },
+    {
+      "texto": "misma",
+      "inicio": 32.213,
+      "fin": 32.48
+    },
+    {
+      "texto": "altura:",
+      "inicio": 32.537,
+      "fin": 33.36
+    },
+    {
+      "texto": "el",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "punto",
+      "inicio": 33.533,
+      "fin": 34.0
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 34.114,
+      "fin": 35.04
+    },
+    {
+      "texto": "seis.",
+      "inicio": 35.12,
+      "fin": 35.52
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 35.947,
+      "fin": 36.96
+    },
+    {
+      "texto": "buscamos",
+      "inicio": 37.008,
+      "fin": 37.36
+    },
+    {
+      "texto": "los",
+      "inicio": 37.42,
+      "fin": 37.6
+    },
+    {
+      "texto": "cortes",
+      "inicio": 37.648,
+      "fin": 37.92
+    },
+    {
+      "texto": "con",
+      "inicio": 37.96,
+      "fin": 38.08
+    },
+    {
+      "texto": "el",
+      "inicio": 38.107,
+      "fin": 38.16
+    },
+    {
+      "texto": "eje",
+      "inicio": 38.24,
+      "fin": 38.48
+    },
+    {
+      "texto": "x,",
+      "inicio": 38.72,
+      "fin": 39.12
+    },
+    {
+      "texto": "es",
+      "inicio": 39.147,
+      "fin": 39.2
+    },
+    {
+      "texto": "decir,",
+      "inicio": 39.28,
+      "fin": 39.84
+    },
+    {
+      "texto": "las",
+      "inicio": 39.88,
+      "fin": 40.0
+    },
+    {
+      "texto": "raíces.",
+      "inicio": 40.053,
+      "fin": 40.96
+    },
+    {
+      "texto": "Igualamos",
+      "inicio": 41.227,
+      "fin": 42.08
+    },
+    {
+      "texto": "la",
+      "inicio": 42.133,
+      "fin": 42.24
+    },
+    {
+      "texto": "función",
+      "inicio": 42.29,
+      "fin": 42.64
+    },
+    {
+      "texto": "a",
+      "inicio": 42.68,
+      "fin": 42.72
+    },
+    {
+      "texto": "cero",
+      "inicio": 42.76,
+      "fin": 43.12
+    },
+    {
+      "texto": "y",
+      "inicio": 43.28,
+      "fin": 43.44
+    },
+    {
+      "texto": "dividimos",
+      "inicio": 43.493,
+      "fin": 44.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 44.133,
+      "fin": 44.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 44.48,
+      "fin": 44.72
+    },
+    {
+      "texto": "ambos",
+      "inicio": 44.813,
+      "fin": 45.28
+    },
+    {
+      "texto": "miembros.",
+      "inicio": 45.307,
+      "fin": 46.08
+    },
+    {
+      "texto": "Queda",
+      "inicio": 46.4,
+      "fin": 47.04
+    },
+    {
+      "texto": "x",
+      "inicio": 47.36,
+      "fin": 47.68
+    },
+    {
+      "texto": "al",
+      "inicio": 47.707,
+      "fin": 47.76
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 47.813,
+      "fin": 48.72
+    },
+    {
+      "texto": "menos",
+      "inicio": 48.76,
+      "fin": 48.96
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 49.017,
+      "fin": 49.36
+    },
+    {
+      "texto": "x,",
+      "inicio": 49.6,
+      "fin": 49.92
+    },
+    {
+      "texto": "más",
+      "inicio": 50.04,
+      "fin": 50.4
+    },
+    {
+      "texto": "tres,",
+      "inicio": 50.48,
+      "fin": 50.88
+    },
+    {
+      "texto": "igual",
+      "inicio": 51.013,
+      "fin": 51.68
+    },
+    {
+      "texto": "a",
+      "inicio": 51.72,
+      "fin": 51.76
+    },
+    {
+      "texto": "cero.",
+      "inicio": 51.8,
+      "fin": 52.16
+    },
+    {
+      "texto": "Buscamos",
+      "inicio": 52.46,
+      "fin": 53.68
+    },
+    {
+      "texto": "dos",
+      "inicio": 53.72,
+      "fin": 53.84
+    },
+    {
+      "texto": "números",
+      "inicio": 53.9,
+      "fin": 54.32
+    },
+    {
+      "texto": "que",
+      "inicio": 54.34,
+      "fin": 54.4
+    },
+    {
+      "texto": "multiplicados",
+      "inicio": 54.448,
+      "fin": 55.2
+    },
+    {
+      "texto": "den",
+      "inicio": 55.24,
+      "fin": 55.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 55.456,
+      "fin": 55.84
+    },
+    {
+      "texto": "y",
+      "inicio": 56.0,
+      "fin": 56.16
+    },
+    {
+      "texto": "sumados",
+      "inicio": 56.22,
+      "fin": 56.72
+    },
+    {
+      "texto": "den",
+      "inicio": 56.78,
+      "fin": 56.96
+    },
+    {
+      "texto": "menos",
+      "inicio": 57.04,
+      "fin": 57.44
+    },
+    {
+      "texto": "cuatro:",
+      "inicio": 57.497,
+      "fin": 58.72
+    },
+    {
+      "texto": "menos",
+      "inicio": 58.76,
+      "fin": 58.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 59.06,
+      "fin": 59.36
+    },
+    {
+      "texto": "y",
+      "inicio": 59.6,
+      "fin": 59.84
+    },
+    {
+      "texto": "menos",
+      "inicio": 59.88,
+      "fin": 60.08
+    },
+    {
+      "texto": "tres.",
+      "inicio": 60.16,
+      "fin": 60.56
+    },
+    {
+      "texto": "Factorizamos:",
+      "inicio": 60.743,
+      "fin": 62.72
+    },
+    {
+      "texto": "x",
+      "inicio": 63.08,
+      "fin": 63.44
+    },
+    {
+      "texto": "menos",
+      "inicio": 63.493,
+      "fin": 63.76
+    },
+    {
+      "texto": "uno,",
+      "inicio": 63.84,
+      "fin": 64.16
+    },
+    {
+      "texto": "por",
+      "inicio": 64.26,
+      "fin": 64.56
+    },
+    {
+      "texto": "x",
+      "inicio": 64.72,
+      "fin": 64.88
+    },
+    {
+      "texto": "menos",
+      "inicio": 64.92,
+      "fin": 65.12
+    },
+    {
+      "texto": "tres,",
+      "inicio": 65.184,
+      "fin": 65.68
+    },
+    {
+      "texto": "igual",
+      "inicio": 65.773,
+      "fin": 66.24
+    },
+    {
+      "texto": "a",
+      "inicio": 66.28,
+      "fin": 66.32
+    },
+    {
+      "texto": "cero.",
+      "inicio": 66.36,
+      "fin": 66.96
+    },
+    {
+      "texto": "Por",
+      "inicio": 67.18,
+      "fin": 67.84
+    },
+    {
+      "texto": "la",
+      "inicio": 67.893,
+      "fin": 68.0
+    },
+    {
+      "texto": "propiedad",
+      "inicio": 68.048,
+      "fin": 68.48
+    },
+    {
+      "texto": "del",
+      "inicio": 68.52,
+      "fin": 68.64
+    },
+    {
+      "texto": "producto",
+      "inicio": 68.693,
+      "fin": 69.12
+    },
+    {
+      "texto": "nulo,",
+      "inicio": 69.2,
+      "fin": 69.76
+    },
+    {
+      "texto": "si",
+      "inicio": 69.813,
+      "fin": 69.92
+    },
+    {
+      "texto": "un",
+      "inicio": 69.973,
+      "fin": 70.08
+    },
+    {
+      "texto": "producto",
+      "inicio": 70.133,
+      "fin": 70.56
+    },
+    {
+      "texto": "es",
+      "inicio": 70.613,
+      "fin": 70.72
+    },
+    {
+      "texto": "cero,",
+      "inicio": 70.76,
+      "fin": 71.44
+    },
+    {
+      "texto": "al",
+      "inicio": 71.493,
+      "fin": 71.6
+    },
+    {
+      "texto": "menos",
+      "inicio": 71.667,
+      "fin": 72.0
+    },
+    {
+      "texto": "uno",
+      "inicio": 72.08,
+      "fin": 72.32
+    },
+    {
+      "texto": "de",
+      "inicio": 72.373,
+      "fin": 72.48
+    },
+    {
+      "texto": "sus",
+      "inicio": 72.52,
+      "fin": 72.64
+    },
+    {
+      "texto": "factores",
+      "inicio": 72.704,
+      "fin": 73.28
+    },
+    {
+      "texto": "es",
+      "inicio": 73.387,
+      "fin": 73.6
+    },
+    {
+      "texto": "cero.",
+      "inicio": 73.64,
+      "fin": 74.24
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 74.46,
+      "fin": 75.52
+    },
+    {
+      "texto": "x",
+      "inicio": 75.8,
+      "fin": 76.08
+    },
+    {
+      "texto": "es",
+      "inicio": 76.16,
+      "fin": 76.32
+    },
+    {
+      "texto": "igual",
+      "inicio": 76.373,
+      "fin": 76.64
+    },
+    {
+      "texto": "a",
+      "inicio": 76.68,
+      "fin": 76.72
+    },
+    {
+      "texto": "uno,",
+      "inicio": 76.8,
+      "fin": 77.44
+    },
+    {
+      "texto": "o",
+      "inicio": 77.6,
+      "fin": 77.76
+    },
+    {
+      "texto": "x",
+      "inicio": 78.0,
+      "fin": 78.24
+    },
+    {
+      "texto": "es",
+      "inicio": 78.347,
+      "fin": 78.56
+    },
+    {
+      "texto": "igual",
+      "inicio": 78.613,
+      "fin": 78.88
+    },
+    {
+      "texto": "a",
+      "inicio": 79.0,
+      "fin": 79.12
+    },
+    {
+      "texto": "tres.",
+      "inicio": 79.168,
+      "fin": 79.44
+    },
+    {
+      "texto": "Y",
+      "inicio": 79.92,
+      "fin": 80.4
+    },
+    {
+      "texto": "observa:",
+      "inicio": 80.457,
+      "fin": 81.2
+    },
+    {
+      "texto": "el",
+      "inicio": 81.307,
+      "fin": 81.52
+    },
+    {
+      "texto": "punto",
+      "inicio": 81.587,
+      "fin": 81.92
+    },
+    {
+      "texto": "medio",
+      "inicio": 81.973,
+      "fin": 82.24
+    },
+    {
+      "texto": "entre",
+      "inicio": 82.307,
+      "fin": 82.64
+    },
+    {
+      "texto": "uno",
+      "inicio": 82.74,
+      "fin": 83.04
+    },
+    {
+      "texto": "y",
+      "inicio": 83.2,
+      "fin": 83.36
+    },
+    {
+      "texto": "tres",
+      "inicio": 83.44,
+      "fin": 83.76
+    },
+    {
+      "texto": "es",
+      "inicio": 83.947,
+      "fin": 84.32
+    },
+    {
+      "texto": "dos.",
+      "inicio": 84.4,
+      "fin": 84.72
+    },
+    {
+      "texto": "El",
+      "inicio": 85.093,
+      "fin": 85.84
+    },
+    {
+      "texto": "vértice",
+      "inicio": 85.893,
+      "fin": 86.48
+    },
+    {
+      "texto": "queda",
+      "inicio": 86.547,
+      "fin": 86.88
+    },
+    {
+      "texto": "justo",
+      "inicio": 86.947,
+      "fin": 87.28
+    },
+    {
+      "texto": "en",
+      "inicio": 87.333,
+      "fin": 87.44
+    },
+    {
+      "texto": "medio",
+      "inicio": 87.493,
+      "fin": 87.76
+    },
+    {
+      "texto": "de",
+      "inicio": 87.813,
+      "fin": 87.92
+    },
+    {
+      "texto": "las",
+      "inicio": 87.94,
+      "fin": 88.0
+    },
+    {
+      "texto": "raíces,",
+      "inicio": 88.08,
+      "fin": 88.88
+    },
+    {
+      "texto": "como",
+      "inicio": 88.928,
+      "fin": 89.12
+    },
+    {
+      "texto": "predice",
+      "inicio": 89.184,
+      "fin": 89.68
+    },
+    {
+      "texto": "la",
+      "inicio": 89.707,
+      "fin": 89.76
+    },
+    {
+      "texto": "simetría.",
+      "inicio": 89.82,
+      "fin": 90.64
+    }
+  ]
+}

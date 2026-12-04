@@ -1,0 +1,430 @@
+{
+  "num": "02",
+  "titulo": "El error y la corrección",
+  "texto": "En y igual a tres x al cuadrado, más doce x, más siete, muchos escriben h igual a doce sobre seis: dos. Se olvidaron del signo menos de la fórmula. La fórmula es menos b sobre dos a: menos doce sobre seis, que da menos dos. Ahora evaluamos en menos dos, con paréntesis. Tres por menos dos al cuadrado es doce. Doce por menos dos es menos veinticuatro. Doce, menos veinticuatro, más siete: menos cinco. El vértice es el punto menos dos, menos cinco.",
+  "texto_tts": "En y igual a tres x al cuadrado, más doce x, más siete, muchos escriben h igual a doce sobre seis: dos. Se olvidaron del signo menos de la fórmula. La fórmula es menos b sobre dos a: menos doce sobre seis, que da menos dos. Ahora evaluamos en menos dos, con paréntesis. Tres por menos dos al cuadrado es doce. Doce por menos dos es menos veinticuatro. Doce, menos veinticuatro, más siete: menos cinco. El vértice es el punto menos dos, menos cinco.",
+  "modelo": "eleven_v3",
+  "duracion": 48.08,
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0.0,
+      "fin": 0.16
+    },
+    {
+      "texto": "y",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "igual",
+      "inicio": 0.493,
+      "fin": 0.96
+    },
+    {
+      "texto": "a",
+      "inicio": 1.24,
+      "fin": 1.52
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.6,
+      "fin": 1.92
+    },
+    {
+      "texto": "x",
+      "inicio": 2.12,
+      "fin": 2.32
+    },
+    {
+      "texto": "al",
+      "inicio": 2.373,
+      "fin": 2.48
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 2.533,
+      "fin": 3.52
+    },
+    {
+      "texto": "más",
+      "inicio": 3.7,
+      "fin": 4.24
+    },
+    {
+      "texto": "doce",
+      "inicio": 4.347,
+      "fin": 4.72
+    },
+    {
+      "texto": "x,",
+      "inicio": 5.08,
+      "fin": 5.52
+    },
+    {
+      "texto": "más",
+      "inicio": 5.9,
+      "fin": 7.04
+    },
+    {
+      "texto": "siete,",
+      "inicio": 7.12,
+      "fin": 8.16
+    },
+    {
+      "texto": "muchos",
+      "inicio": 8.229,
+      "fin": 8.64
+    },
+    {
+      "texto": "escriben",
+      "inicio": 8.693,
+      "fin": 9.2
+    },
+    {
+      "texto": "h",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "igual",
+      "inicio": 9.933,
+      "fin": 10.4
+    },
+    {
+      "texto": "a",
+      "inicio": 10.52,
+      "fin": 10.64
+    },
+    {
+      "texto": "doce",
+      "inicio": 10.747,
+      "fin": 11.04
+    },
+    {
+      "texto": "sobre",
+      "inicio": 11.12,
+      "fin": 11.52
+    },
+    {
+      "texto": "seis:",
+      "inicio": 11.616,
+      "fin": 13.12
+    },
+    {
+      "texto": "dos.",
+      "inicio": 13.22,
+      "fin": 13.84
+    },
+    {
+      "texto": "Se",
+      "inicio": 14.107,
+      "fin": 14.64
+    },
+    {
+      "texto": "olvidaron",
+      "inicio": 14.693,
+      "fin": 15.2
+    },
+    {
+      "texto": "del",
+      "inicio": 15.24,
+      "fin": 15.36
+    },
+    {
+      "texto": "signo",
+      "inicio": 15.424,
+      "fin": 15.76
+    },
+    {
+      "texto": "menos",
+      "inicio": 15.84,
+      "fin": 16.24
+    },
+    {
+      "texto": "de",
+      "inicio": 16.32,
+      "fin": 16.48
+    },
+    {
+      "texto": "la",
+      "inicio": 16.507,
+      "fin": 16.56
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 16.64,
+      "fin": 17.44
+    },
+    {
+      "texto": "La",
+      "inicio": 17.573,
+      "fin": 17.84
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 17.88,
+      "fin": 18.24
+    },
+    {
+      "texto": "es",
+      "inicio": 18.32,
+      "fin": 18.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 18.613,
+      "fin": 19.28
+    },
+    {
+      "texto": "b",
+      "inicio": 19.44,
+      "fin": 19.6
+    },
+    {
+      "texto": "sobre",
+      "inicio": 19.653,
+      "fin": 19.92
+    },
+    {
+      "texto": "dos",
+      "inicio": 20.02,
+      "fin": 20.32
+    },
+    {
+      "texto": "a:",
+      "inicio": 20.48,
+      "fin": 21.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 21.253,
+      "fin": 22.32
+    },
+    {
+      "texto": "doce",
+      "inicio": 22.427,
+      "fin": 22.72
+    },
+    {
+      "texto": "sobre",
+      "inicio": 22.787,
+      "fin": 23.12
+    },
+    {
+      "texto": "seis,",
+      "inicio": 23.184,
+      "fin": 23.52
+    },
+    {
+      "texto": "que",
+      "inicio": 23.56,
+      "fin": 23.68
+    },
+    {
+      "texto": "da",
+      "inicio": 23.76,
+      "fin": 23.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 24.053,
+      "fin": 24.72
+    },
+    {
+      "texto": "dos.",
+      "inicio": 24.82,
+      "fin": 25.36
+    },
+    {
+      "texto": "Ahora",
+      "inicio": 25.627,
+      "fin": 26.24
+    },
+    {
+      "texto": "evaluamos",
+      "inicio": 26.293,
+      "fin": 26.88
+    },
+    {
+      "texto": "en",
+      "inicio": 26.987,
+      "fin": 27.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 27.253,
+      "fin": 27.52
+    },
+    {
+      "texto": "dos,",
+      "inicio": 27.62,
+      "fin": 28.0
+    },
+    {
+      "texto": "con",
+      "inicio": 28.08,
+      "fin": 28.32
+    },
+    {
+      "texto": "paréntesis.",
+      "inicio": 28.36,
+      "fin": 29.36
+    },
+    {
+      "texto": "Tres",
+      "inicio": 29.76,
+      "fin": 30.24
+    },
+    {
+      "texto": "por",
+      "inicio": 30.32,
+      "fin": 30.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 30.613,
+      "fin": 30.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 30.94,
+      "fin": 31.12
+    },
+    {
+      "texto": "al",
+      "inicio": 31.173,
+      "fin": 31.28
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 31.333,
+      "fin": 31.92
+    },
+    {
+      "texto": "es",
+      "inicio": 32.053,
+      "fin": 32.32
+    },
+    {
+      "texto": "doce.",
+      "inicio": 32.427,
+      "fin": 33.04
+    },
+    {
+      "texto": "Doce",
+      "inicio": 33.44,
+      "fin": 34.32
+    },
+    {
+      "texto": "por",
+      "inicio": 34.38,
+      "fin": 34.56
+    },
+    {
+      "texto": "menos",
+      "inicio": 34.627,
+      "fin": 34.96
+    },
+    {
+      "texto": "dos",
+      "inicio": 35.02,
+      "fin": 35.2
+    },
+    {
+      "texto": "es",
+      "inicio": 35.36,
+      "fin": 35.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 35.72,
+      "fin": 35.92
+    },
+    {
+      "texto": "veinticuatro.",
+      "inicio": 35.973,
+      "fin": 37.2
+    },
+    {
+      "texto": "Doce,",
+      "inicio": 37.44,
+      "fin": 38.08
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.12,
+      "fin": 38.32
+    },
+    {
+      "texto": "veinticuatro,",
+      "inicio": 38.373,
+      "fin": 39.28
+    },
+    {
+      "texto": "más",
+      "inicio": 39.5,
+      "fin": 40.16
+    },
+    {
+      "texto": "siete:",
+      "inicio": 40.24,
+      "fin": 41.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 41.187,
+      "fin": 41.92
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 41.987,
+      "fin": 42.48
+    },
+    {
+      "texto": "El",
+      "inicio": 42.827,
+      "fin": 43.52
+    },
+    {
+      "texto": "vértice",
+      "inicio": 43.547,
+      "fin": 44.0
+    },
+    {
+      "texto": "es",
+      "inicio": 44.08,
+      "fin": 44.24
+    },
+    {
+      "texto": "el",
+      "inicio": 44.293,
+      "fin": 44.4
+    },
+    {
+      "texto": "punto",
+      "inicio": 44.547,
+      "fin": 45.28
+    },
+    {
+      "texto": "menos",
+      "inicio": 45.387,
+      "fin": 45.92
+    },
+    {
+      "texto": "dos,",
+      "inicio": 46.06,
+      "fin": 46.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 46.993,
+      "fin": 47.36
+    },
+    {
+      "texto": "cinco.",
+      "inicio": 47.453,
+      "fin": 48.08
+    }
+  ]
+}

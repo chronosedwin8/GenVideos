@@ -1,0 +1,475 @@
+{
+  "num": "11",
+  "titulo": "Paso 2: calcular h",
+  "texto": "Paso dos. Escribimos la fórmula: h es igual a menos b, sobre dos a. Sustituimos. Fíjate que b es menos ocho, así que lo escribimos entre paréntesis. Queda: menos, paréntesis, menos ocho, sobre dos por dos. Por la ley de los signos, menos por menos da más: el opuesto de menos ocho es ocho positivo. Y dos por dos es cuatro. Nos queda ocho sobre cuatro, que es igual a dos. Entonces h es igual a dos. Y por el corolario dos, el eje de simetría es la recta x igual a dos.",
+  "texto_tts": "Paso dos. Escribimos la fórmula: h es igual a menos b, sobre dos a. Sustituimos. Fíjate que b es menos ocho, así que lo escribimos entre paréntesis. Queda: menos, paréntesis, menos ocho, sobre dos por dos. Por la ley de los signos, menos por menos da más: el opuesto de menos ocho es ocho positivo. Y dos por dos es cuatro. Nos queda ocho sobre cuatro, que es igual a dos. Entonces h es igual a dos. Y por el corolario dos, el eje de simetría es la recta x igual a dos.",
+  "modelo": "eleven_v3",
+  "duracion": 53.92,
+  "palabras": [
+    {
+      "texto": "Paso",
+      "inicio": 0.0,
+      "fin": 0.32
+    },
+    {
+      "texto": "dos.",
+      "inicio": 0.44,
+      "fin": 0.88
+    },
+    {
+      "texto": "Escribimos",
+      "inicio": 1.253,
+      "fin": 2.32
+    },
+    {
+      "texto": "la",
+      "inicio": 2.347,
+      "fin": 2.4
+    },
+    {
+      "texto": "fórmula:",
+      "inicio": 2.48,
+      "fin": 3.12
+    },
+    {
+      "texto": "h",
+      "inicio": 3.32,
+      "fin": 3.52
+    },
+    {
+      "texto": "es",
+      "inicio": 3.627,
+      "fin": 3.84
+    },
+    {
+      "texto": "igual",
+      "inicio": 3.907,
+      "fin": 4.24
+    },
+    {
+      "texto": "a",
+      "inicio": 4.36,
+      "fin": 4.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 4.547,
+      "fin": 4.88
+    },
+    {
+      "texto": "b,",
+      "inicio": 5.08,
+      "fin": 5.36
+    },
+    {
+      "texto": "sobre",
+      "inicio": 5.467,
+      "fin": 6.0
+    },
+    {
+      "texto": "dos",
+      "inicio": 6.16,
+      "fin": 6.64
+    },
+    {
+      "texto": "a.",
+      "inicio": 6.84,
+      "fin": 7.28
+    },
+    {
+      "texto": "Sustituimos.",
+      "inicio": 7.84,
+      "fin": 9.6
+    },
+    {
+      "texto": "Fíjate",
+      "inicio": 9.76,
+      "fin": 10.24
+    },
+    {
+      "texto": "que",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "b",
+      "inicio": 10.6,
+      "fin": 10.8
+    },
+    {
+      "texto": "es",
+      "inicio": 10.933,
+      "fin": 11.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 11.293,
+      "fin": 11.76
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 11.88,
+      "fin": 12.96
+    },
+    {
+      "texto": "así",
+      "inicio": 13.02,
+      "fin": 13.2
+    },
+    {
+      "texto": "que",
+      "inicio": 13.24,
+      "fin": 13.36
+    },
+    {
+      "texto": "lo",
+      "inicio": 13.387,
+      "fin": 13.44
+    },
+    {
+      "texto": "escribimos",
+      "inicio": 13.48,
+      "fin": 14.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 14.16,
+      "fin": 14.56
+    },
+    {
+      "texto": "paréntesis.",
+      "inicio": 14.6,
+      "fin": 15.76
+    },
+    {
+      "texto": "Queda:",
+      "inicio": 16.04,
+      "fin": 16.8
+    },
+    {
+      "texto": "menos,",
+      "inicio": 16.96,
+      "fin": 18.04
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 18.11,
+      "fin": 19.04
+    },
+    {
+      "texto": "menos",
+      "inicio": 19.12,
+      "fin": 19.52
+    },
+    {
+      "texto": "ocho,",
+      "inicio": 19.68,
+      "fin": 20.24
+    },
+    {
+      "texto": "sobre",
+      "inicio": 20.453,
+      "fin": 21.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 21.74,
+      "fin": 22.4
+    },
+    {
+      "texto": "por",
+      "inicio": 22.58,
+      "fin": 23.12
+    },
+    {
+      "texto": "dos.",
+      "inicio": 23.24,
+      "fin": 23.92
+    },
+    {
+      "texto": "Por",
+      "inicio": 24.2,
+      "fin": 25.04
+    },
+    {
+      "texto": "la",
+      "inicio": 25.093,
+      "fin": 25.2
+    },
+    {
+      "texto": "ley",
+      "inicio": 25.24,
+      "fin": 25.36
+    },
+    {
+      "texto": "de",
+      "inicio": 25.387,
+      "fin": 25.44
+    },
+    {
+      "texto": "los",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "signos,",
+      "inicio": 25.68,
+      "fin": 26.48
+    },
+    {
+      "texto": "menos",
+      "inicio": 26.547,
+      "fin": 26.88
+    },
+    {
+      "texto": "por",
+      "inicio": 26.94,
+      "fin": 27.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 27.187,
+      "fin": 27.52
+    },
+    {
+      "texto": "da",
+      "inicio": 27.653,
+      "fin": 27.92
+    },
+    {
+      "texto": "más:",
+      "inicio": 28.04,
+      "fin": 28.64
+    },
+    {
+      "texto": "el",
+      "inicio": 28.853,
+      "fin": 29.28
+    },
+    {
+      "texto": "opuesto",
+      "inicio": 29.333,
+      "fin": 29.76
+    },
+    {
+      "texto": "de",
+      "inicio": 29.813,
+      "fin": 29.92
+    },
+    {
+      "texto": "menos",
+      "inicio": 29.973,
+      "fin": 30.24
+    },
+    {
+      "texto": "ocho",
+      "inicio": 30.36,
+      "fin": 30.56
+    },
+    {
+      "texto": "es",
+      "inicio": 30.747,
+      "fin": 31.12
+    },
+    {
+      "texto": "ocho",
+      "inicio": 31.4,
+      "fin": 31.76
+    },
+    {
+      "texto": "positivo.",
+      "inicio": 31.853,
+      "fin": 32.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 33.32,
+      "fin": 33.76
+    },
+    {
+      "texto": "dos",
+      "inicio": 33.82,
+      "fin": 34.0
+    },
+    {
+      "texto": "por",
+      "inicio": 34.08,
+      "fin": 34.32
+    },
+    {
+      "texto": "dos",
+      "inicio": 34.4,
+      "fin": 34.64
+    },
+    {
+      "texto": "es",
+      "inicio": 34.827,
+      "fin": 35.2
+    },
+    {
+      "texto": "cuatro.",
+      "inicio": 35.269,
+      "fin": 35.84
+    },
+    {
+      "texto": "Nos",
+      "inicio": 36.1,
+      "fin": 36.88
+    },
+    {
+      "texto": "queda",
+      "inicio": 36.947,
+      "fin": 37.28
+    },
+    {
+      "texto": "ocho",
+      "inicio": 37.56,
+      "fin": 38.0
+    },
+    {
+      "texto": "sobre",
+      "inicio": 38.12,
+      "fin": 38.72
+    },
+    {
+      "texto": "cuatro,",
+      "inicio": 38.789,
+      "fin": 39.52
+    },
+    {
+      "texto": "que",
+      "inicio": 39.56,
+      "fin": 39.68
+    },
+    {
+      "texto": "es",
+      "inicio": 39.76,
+      "fin": 39.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 40.0,
+      "fin": 40.4
+    },
+    {
+      "texto": "a",
+      "inicio": 40.56,
+      "fin": 40.72
+    },
+    {
+      "texto": "dos.",
+      "inicio": 40.84,
+      "fin": 41.52
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 41.76,
+      "fin": 42.88
+    },
+    {
+      "texto": "h",
+      "inicio": 43.24,
+      "fin": 43.6
+    },
+    {
+      "texto": "es",
+      "inicio": 43.733,
+      "fin": 44.0
+    },
+    {
+      "texto": "igual",
+      "inicio": 44.053,
+      "fin": 44.32
+    },
+    {
+      "texto": "a",
+      "inicio": 44.52,
+      "fin": 44.72
+    },
+    {
+      "texto": "dos.",
+      "inicio": 44.86,
+      "fin": 45.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 45.92,
+      "fin": 46.48
+    },
+    {
+      "texto": "por",
+      "inicio": 46.54,
+      "fin": 46.72
+    },
+    {
+      "texto": "el",
+      "inicio": 46.747,
+      "fin": 46.8
+    },
+    {
+      "texto": "corolario",
+      "inicio": 46.88,
+      "fin": 47.44
+    },
+    {
+      "texto": "dos,",
+      "inicio": 47.56,
+      "fin": 48.24
+    },
+    {
+      "texto": "el",
+      "inicio": 48.373,
+      "fin": 48.64
+    },
+    {
+      "texto": "eje",
+      "inicio": 48.72,
+      "fin": 48.96
+    },
+    {
+      "texto": "de",
+      "inicio": 48.987,
+      "fin": 49.04
+    },
+    {
+      "texto": "simetría",
+      "inicio": 49.1,
+      "fin": 49.76
+    },
+    {
+      "texto": "es",
+      "inicio": 50.0,
+      "fin": 50.48
+    },
+    {
+      "texto": "la",
+      "inicio": 50.587,
+      "fin": 50.8
+    },
+    {
+      "texto": "recta",
+      "inicio": 50.88,
+      "fin": 51.28
+    },
+    {
+      "texto": "x",
+      "inicio": 51.8,
+      "fin": 52.32
+    },
+    {
+      "texto": "igual",
+      "inicio": 52.387,
+      "fin": 52.72
+    },
+    {
+      "texto": "a",
+      "inicio": 52.88,
+      "fin": 53.04
+    },
+    {
+      "texto": "dos.",
+      "inicio": 53.18,
+      "fin": 53.92
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "num": "16",
+  "titulo": "Problema aplicado: el caso actual",
+  "texto": "Ahora bien, ¿para qué sirve el vértice fuera del tablero? En dos mil veinticinco, el banco de recursos de Colombia Programa, del Ministerio TIC, publicó una guía para grado once. Esa guía usa la función cuadrática para modelar trayectorias y predecir la altura máxima y el tiempo de vuelo de un lanzamiento. Resolvamos un problema de ese tipo. Un cohete de juguete se lanza verticalmente desde el suelo. Su altura y, en metros, a los t segundos, está dada por: y de t igual a menos cinco t al cuadrado, más veinte t. Este es un modelo simplificado. No tiene en cuenta la resistencia del aire, y aproxima la gravedad a diez metros por segundo al cuadrado. La pregunta es: ¿cuál es la altura máxima, y en qué instante la alcanza?",
+  "texto_tts": "Ahora bien, ¿para qué sirve el vértice fuera del tablero? En dos mil veinticinco, el banco de recursos de Colombia Programa, del Ministerio TIC, publicó una guía para grado once. Esa guía usa la función cuadrática para modelar trayectorias y predecir la altura máxima y el tiempo de vuelo de un lanzamiento. Resolvamos un problema de ese tipo. Un cohete de juguete se lanza verticalmente desde el suelo. Su altura y, en metros, a los t segundos, está dada por: y de t igual a menos cinco t al cuadrado, más veinte t. Este es un modelo simplificado. No tiene en cuenta la resistencia del aire, y aproxima la gravedad a diez metros por segundo al cuadrado. La pregunta es: ¿cuál es la altura máxima, y en qué instante la alcanza?",
+  "modelo": "eleven_v3",
+  "duracion": 57.6,
+  "palabras": [
+    {
+      "texto": "Ahora",
+      "inicio": 0.0,
+      "fin": 0.24
+    },
+    {
+      "texto": "bien,",
+      "inicio": 0.288,
+      "fin": 0.64
+    },
+    {
+      "texto": "¿para",
+      "inicio": 0.68,
+      "fin": 0.88
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.92,
+      "fin": 1.04
+    },
+    {
+      "texto": "sirve",
+      "inicio": 1.08,
+      "fin": 1.36
+    },
+    {
+      "texto": "el",
+      "inicio": 1.387,
+      "fin": 1.44
+    },
+    {
+      "texto": "vértice",
+      "inicio": 1.493,
+      "fin": 2.08
+    },
+    {
+      "texto": "fuera",
+      "inicio": 2.16,
+      "fin": 2.56
+    },
+    {
+      "texto": "del",
+      "inicio": 2.6,
+      "fin": 2.72
+    },
+    {
+      "texto": "tablero?",
+      "inicio": 2.76,
+      "fin": 3.28
+    },
+    {
+      "texto": "En",
+      "inicio": 3.76,
+      "fin": 4.72
+    },
+    {
+      "texto": "dos",
+      "inicio": 4.74,
+      "fin": 4.8
+    },
+    {
+      "texto": "mil",
+      "inicio": 4.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "veinticinco,",
+      "inicio": 4.987,
+      "fin": 5.68
+    },
+    {
+      "texto": "el",
+      "inicio": 5.76,
+      "fin": 5.92
+    },
+    {
+      "texto": "banco",
+      "inicio": 5.973,
+      "fin": 6.24
+    },
+    {
+      "texto": "de",
+      "inicio": 6.267,
+      "fin": 6.32
+    },
+    {
+      "texto": "recursos",
+      "inicio": 6.373,
+      "fin": 6.8
+    },
+    {
+      "texto": "de",
+      "inicio": 6.827,
+      "fin": 6.88
+    },
+    {
+      "texto": "Colombia",
+      "inicio": 6.933,
+      "fin": 7.36
+    },
+    {
+      "texto": "Programa,",
+      "inicio": 7.41,
+      "fin": 8.08
+    },
+    {
+      "texto": "del",
+      "inicio": 8.1,
+      "fin": 8.16
+    },
+    {
+      "texto": "Ministerio",
+      "inicio": 8.213,
+      "fin": 8.72
+    },
+    {
+      "texto": "TIC,",
+      "inicio": 8.8,
+      "fin": 9.52
+    },
+    {
+      "texto": "publicó",
+      "inicio": 9.577,
+      "fin": 9.92
+    },
+    {
+      "texto": "una",
+      "inicio": 9.96,
+      "fin": 10.08
+    },
+    {
+      "texto": "guía",
+      "inicio": 10.133,
+      "fin": 10.4
+    },
+    {
+      "texto": "para",
+      "inicio": 10.448,
+      "fin": 10.64
+    },
+    {
+      "texto": "grado",
+      "inicio": 10.68,
+      "fin": 10.88
+    },
+    {
+      "texto": "once.",
+      "inicio": 10.976,
+      "fin": 11.44
+    },
+    {
+      "texto": "Esa",
+      "inicio": 11.88,
+      "fin": 12.48
+    },
+    {
+      "texto": "guía",
+      "inicio": 12.533,
+      "fin": 12.88
+    },
+    {
+      "texto": "usa",
+      "inicio": 13.04,
+      "fin": 13.52
+    },
+    {
+      "texto": "la",
+      "inicio": 13.547,
+      "fin": 13.6
+    },
+    {
+      "texto": "función",
+      "inicio": 13.65,
+      "fin": 14.0
+    },
+    {
+      "texto": "cuadrática",
+      "inicio": 14.08,
+      "fin": 14.8
+    },
+    {
+      "texto": "para",
+      "inicio": 14.864,
+      "fin": 15.12
+    },
+    {
+      "texto": "modelar",
+      "inicio": 15.173,
+      "fin": 15.52
+    },
+    {
+      "texto": "trayectorias",
+      "inicio": 15.6,
+      "fin": 16.8
+    },
+    {
+      "texto": "y",
+      "inicio": 16.96,
+      "fin": 17.12
+    },
+    {
+      "texto": "predecir",
+      "inicio": 17.18,
+      "fin": 17.68
+    },
+    {
+      "texto": "la",
+      "inicio": 17.733,
+      "fin": 17.84
+    },
+    {
+      "texto": "altura",
+      "inicio": 17.897,
+      "fin": 18.24
+    },
+    {
+      "texto": "máxima",
+      "inicio": 18.32,
+      "fin": 18.72
+    },
+    {
+      "texto": "y",
+      "inicio": 18.84,
+      "fin": 18.96
+    },
+    {
+      "texto": "el",
+      "inicio": 19.013,
+      "fin": 19.12
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 19.177,
+      "fin": 19.52
+    },
+    {
+      "texto": "de",
+      "inicio": 19.573,
+      "fin": 19.68
+    },
+    {
+      "texto": "vuelo",
+      "inicio": 19.728,
+      "fin": 20.0
+    },
+    {
+      "texto": "de",
+      "inicio": 20.08,
+      "fin": 20.24
+    },
+    {
+      "texto": "un",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "lanzamiento.",
+      "inicio": 20.384,
+      "fin": 21.84
+    },
+    {
+      "texto": "Resolvamos",
+      "inicio": 22.02,
+      "fin": 22.88
+    },
+    {
+      "texto": "un",
+      "inicio": 22.907,
+      "fin": 22.96
+    },
+    {
+      "texto": "problema",
+      "inicio": 23.004,
+      "fin": 23.36
+    },
+    {
+      "texto": "de",
+      "inicio": 23.387,
+      "fin": 23.44
+    },
+    {
+      "texto": "ese",
+      "inicio": 23.5,
+      "fin": 23.68
+    },
+    {
+      "texto": "tipo.",
+      "inicio": 23.744,
+      "fin": 24.08
+    },
+    {
+      "texto": "Un",
+      "inicio": 24.587,
+      "fin": 25.6
+    },
+    {
+      "texto": "cohete",
+      "inicio": 25.66,
+      "fin": 26.08
+    },
+    {
+      "texto": "de",
+      "inicio": 26.107,
+      "fin": 26.16
+    },
+    {
+      "texto": "juguete",
+      "inicio": 26.22,
+      "fin": 26.88
+    },
+    {
+      "texto": "se",
+      "inicio": 27.04,
+      "fin": 27.36
+    },
+    {
+      "texto": "lanza",
+      "inicio": 27.4,
+      "fin": 27.76
+    },
+    {
+      "texto": "verticalmente",
+      "inicio": 27.831,
+      "fin": 28.72
+    },
+    {
+      "texto": "desde",
+      "inicio": 28.8,
+      "fin": 29.2
+    },
+    {
+      "texto": "el",
+      "inicio": 29.227,
+      "fin": 29.28
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 29.333,
+      "fin": 29.76
+    },
+    {
+      "texto": "Su",
+      "inicio": 30.16,
+      "fin": 30.96
+    },
+    {
+      "texto": "altura",
+      "inicio": 31.04,
+      "fin": 31.52
+    },
+    {
+      "texto": "y,",
+      "inicio": 31.76,
+      "fin": 32.08
+    },
+    {
+      "texto": "en",
+      "inicio": 32.213,
+      "fin": 32.48
+    },
+    {
+      "texto": "metros,",
+      "inicio": 32.56,
+      "fin": 33.2
+    },
+    {
+      "texto": "a",
+      "inicio": 33.36,
+      "fin": 33.52
+    },
+    {
+      "texto": "los",
+      "inicio": 33.56,
+      "fin": 33.68
+    },
+    {
+      "texto": "t",
+      "inicio": 33.8,
+      "fin": 33.92
+    },
+    {
+      "texto": "segundos,",
+      "inicio": 33.991,
+      "fin": 34.64
+    },
+    {
+      "texto": "está",
+      "inicio": 34.784,
+      "fin": 35.36
+    },
+    {
+      "texto": "dada",
+      "inicio": 35.44,
+      "fin": 35.68
+    },
+    {
+      "texto": "por:",
+      "inicio": 35.78,
+      "fin": 36.24
+    },
+    {
+      "texto": "y",
+      "inicio": 36.6,
+      "fin": 36.96
+    },
+    {
+      "texto": "de",
+      "inicio": 37.013,
+      "fin": 37.12
+    },
+    {
+      "texto": "t",
+      "inicio": 37.32,
+      "fin": 37.52
+    },
+    {
+      "texto": "igual",
+      "inicio": 37.653,
+      "fin": 38.32
+    },
+    {
+      "texto": "a",
+      "inicio": 38.36,
+      "fin": 38.4
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.467,
+      "fin": 38.8
+    },
+    {
+      "texto": "cinco",
+      "inicio": 38.84,
+      "fin": 39.04
+    },
+    {
+      "texto": "t",
+      "inicio": 39.2,
+      "fin": 39.36
+    },
+    {
+      "texto": "al",
+      "inicio": 39.387,
+      "fin": 39.44
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 39.493,
+      "fin": 40.16
+    },
+    {
+      "texto": "más",
+      "inicio": 40.32,
+      "fin": 40.8
+    },
+    {
+      "texto": "veinte",
+      "inicio": 40.853,
+      "fin": 41.2
+    },
+    {
+      "texto": "t.",
+      "inicio": 41.36,
+      "fin": 41.6
+    },
+    {
+      "texto": "Este",
+      "inicio": 41.872,
+      "fin": 42.96
+    },
+    {
+      "texto": "es",
+      "inicio": 42.987,
+      "fin": 43.04
+    },
+    {
+      "texto": "un",
+      "inicio": 43.093,
+      "fin": 43.2
+    },
+    {
+      "texto": "modelo",
+      "inicio": 43.246,
+      "fin": 43.52
+    },
+    {
+      "texto": "simplificado.",
+      "inicio": 43.573,
+      "fin": 44.4
+    },
+    {
+      "texto": "No",
+      "inicio": 44.587,
+      "fin": 44.96
+    },
+    {
+      "texto": "tiene",
+      "inicio": 45.013,
+      "fin": 45.28
+    },
+    {
+      "texto": "en",
+      "inicio": 45.307,
+      "fin": 45.36
+    },
+    {
+      "texto": "cuenta",
+      "inicio": 45.406,
+      "fin": 45.68
+    },
+    {
+      "texto": "la",
+      "inicio": 45.733,
+      "fin": 45.84
+    },
+    {
+      "texto": "resistencia",
+      "inicio": 45.897,
+      "fin": 46.48
+    },
+    {
+      "texto": "del",
+      "inicio": 46.52,
+      "fin": 46.64
+    },
+    {
+      "texto": "aire,",
+      "inicio": 46.704,
+      "fin": 47.04
+    },
+    {
+      "texto": "y",
+      "inicio": 47.28,
+      "fin": 47.52
+    },
+    {
+      "texto": "aproxima",
+      "inicio": 47.587,
+      "fin": 48.16
+    },
+    {
+      "texto": "la",
+      "inicio": 48.187,
+      "fin": 48.24
+    },
+    {
+      "texto": "gravedad",
+      "inicio": 48.293,
+      "fin": 49.04
+    },
+    {
+      "texto": "a",
+      "inicio": 49.08,
+      "fin": 49.12
+    },
+    {
+      "texto": "diez",
+      "inicio": 49.18,
+      "fin": 49.44
+    },
+    {
+      "texto": "metros",
+      "inicio": 49.497,
+      "fin": 49.84
+    },
+    {
+      "texto": "por",
+      "inicio": 49.88,
+      "fin": 50.0
+    },
+    {
+      "texto": "segundo",
+      "inicio": 50.06,
+      "fin": 50.48
+    },
+    {
+      "texto": "al",
+      "inicio": 50.507,
+      "fin": 50.56
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 50.613,
+      "fin": 51.12
+    },
+    {
+      "texto": "La",
+      "inicio": 51.547,
+      "fin": 52.4
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 52.453,
+      "fin": 52.88
+    },
+    {
+      "texto": "es:",
+      "inicio": 52.987,
+      "fin": 53.28
+    },
+    {
+      "texto": "¿cuál",
+      "inicio": 53.6,
+      "fin": 54.08
+    },
+    {
+      "texto": "es",
+      "inicio": 54.133,
+      "fin": 54.24
+    },
+    {
+      "texto": "la",
+      "inicio": 54.267,
+      "fin": 54.32
+    },
+    {
+      "texto": "altura",
+      "inicio": 54.366,
+      "fin": 54.64
+    },
+    {
+      "texto": "máxima,",
+      "inicio": 54.72,
+      "fin": 55.68
+    },
+    {
+      "texto": "y",
+      "inicio": 55.72,
+      "fin": 55.76
+    },
+    {
+      "texto": "en",
+      "inicio": 55.813,
+      "fin": 55.92
+    },
+    {
+      "texto": "qué",
+      "inicio": 55.96,
+      "fin": 56.08
+    },
+    {
+      "texto": "instante",
+      "inicio": 56.144,
+      "fin": 56.8
+    },
+    {
+      "texto": "la",
+      "inicio": 56.827,
+      "fin": 56.88
+    },
+    {
+      "texto": "alcanza?",
+      "inicio": 56.933,
+      "fin": 57.6
+    }
+  ]
+}

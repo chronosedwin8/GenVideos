@@ -1,0 +1,830 @@
+{
+  "num": "06",
+  "titulo": "Demostración: completar el cuadrado",
+  "texto": "La demostración usa una técnica que se llama completar el cuadrado. Primero, sacamos el coeficiente a como factor común de los dos primeros términos. Podemos dividir entre a porque a es distinto de cero. Nos queda a, por el paréntesis x al cuadrado más b sobre a por x, y fuera del paréntesis, más c. Segundo, dentro del paréntesis sumamos y restamos el cuadrado de la mitad del coeficiente de x. La mitad de b sobre a es b sobre dos a. Su cuadrado es b al cuadrado, sobre cuatro a al cuadrado. Sumar y restar lo mismo es sumar cero, así que la expresión no cambia. Tercero, los tres primeros términos forman un trinomio cuadrado perfecto: x más b sobre dos a, todo al cuadrado. El término que restamos sale del paréntesis multiplicado por a, y queda menos b al cuadrado sobre cuatro a. Cuarto, juntamos las constantes en una sola fracción: cuatro a c menos b al cuadrado, todo sobre cuatro a.",
+  "texto_tts": "La demostración usa una técnica que se llama completar el cuadrado. Primero, sacamos el coeficiente a como factor común de los dos primeros términos. Podemos dividir entre a porque a es distinto de cero. Nos queda a, por el paréntesis x al cuadrado más b sobre a por x, y fuera del paréntesis, más c. Segundo, dentro del paréntesis sumamos y restamos el cuadrado de la mitad del coeficiente de x. La mitad de b sobre a es b sobre dos a. Su cuadrado es b al cuadrado, sobre cuatro a al cuadrado. Sumar y restar lo mismo es sumar cero, así que la expresión no cambia. Tercero, los tres primeros términos forman un trinomio cuadrado perfecto: x más b sobre dos a, todo al cuadrado. El término que restamos sale del paréntesis multiplicado por a, y queda menos b al cuadrado sobre cuatro a. Cuarto, juntamos las constantes en una sola fracción: cuatro a c menos b al cuadrado, todo sobre cuatro a.",
+  "modelo": "eleven_v3",
+  "duracion": 92.72,
+  "palabras": [
+    {
+      "texto": "La",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "demostración",
+      "inicio": 0.128,
+      "fin": 0.96
+    },
+    {
+      "texto": "usa",
+      "inicio": 1.16,
+      "fin": 1.76
+    },
+    {
+      "texto": "una",
+      "inicio": 1.88,
+      "fin": 2.24
+    },
+    {
+      "texto": "técnica",
+      "inicio": 2.304,
+      "fin": 2.72
+    },
+    {
+      "texto": "que",
+      "inicio": 2.76,
+      "fin": 2.88
+    },
+    {
+      "texto": "se",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "llama",
+      "inicio": 3.093,
+      "fin": 3.36
+    },
+    {
+      "texto": "completar",
+      "inicio": 3.43,
+      "fin": 4.0
+    },
+    {
+      "texto": "el",
+      "inicio": 4.053,
+      "fin": 4.16
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 4.24,
+      "fin": 4.88
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 5.152,
+      "fin": 6.72
+    },
+    {
+      "texto": "sacamos",
+      "inicio": 6.78,
+      "fin": 7.2
+    },
+    {
+      "texto": "el",
+      "inicio": 7.253,
+      "fin": 7.36
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 7.424,
+      "fin": 8.4
+    },
+    {
+      "texto": "a",
+      "inicio": 8.6,
+      "fin": 8.8
+    },
+    {
+      "texto": "como",
+      "inicio": 8.848,
+      "fin": 9.04
+    },
+    {
+      "texto": "factor",
+      "inicio": 9.109,
+      "fin": 9.52
+    },
+    {
+      "texto": "común",
+      "inicio": 9.58,
+      "fin": 9.92
+    },
+    {
+      "texto": "de",
+      "inicio": 10.027,
+      "fin": 10.24
+    },
+    {
+      "texto": "los",
+      "inicio": 10.28,
+      "fin": 10.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 10.42,
+      "fin": 10.48
+    },
+    {
+      "texto": "primeros",
+      "inicio": 10.537,
+      "fin": 10.96
+    },
+    {
+      "texto": "términos.",
+      "inicio": 11.02,
+      "fin": 11.76
+    },
+    {
+      "texto": "Podemos",
+      "inicio": 12.02,
+      "fin": 13.04
+    },
+    {
+      "texto": "dividir",
+      "inicio": 13.093,
+      "fin": 13.44
+    },
+    {
+      "texto": "entre",
+      "inicio": 13.507,
+      "fin": 13.84
+    },
+    {
+      "texto": "a",
+      "inicio": 13.92,
+      "fin": 14.0
+    },
+    {
+      "texto": "porque",
+      "inicio": 14.08,
+      "fin": 14.56
+    },
+    {
+      "texto": "a",
+      "inicio": 14.76,
+      "fin": 14.96
+    },
+    {
+      "texto": "es",
+      "inicio": 15.04,
+      "fin": 15.2
+    },
+    {
+      "texto": "distinto",
+      "inicio": 15.248,
+      "fin": 15.76
+    },
+    {
+      "texto": "de",
+      "inicio": 15.787,
+      "fin": 15.84
+    },
+    {
+      "texto": "cero.",
+      "inicio": 15.92,
+      "fin": 16.32
+    },
+    {
+      "texto": "Nos",
+      "inicio": 16.6,
+      "fin": 17.44
+    },
+    {
+      "texto": "queda",
+      "inicio": 17.507,
+      "fin": 17.84
+    },
+    {
+      "texto": "a,",
+      "inicio": 18.08,
+      "fin": 18.4
+    },
+    {
+      "texto": "por",
+      "inicio": 18.52,
+      "fin": 18.88
+    },
+    {
+      "texto": "el",
+      "inicio": 18.933,
+      "fin": 19.04
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 19.08,
+      "fin": 19.84
+    },
+    {
+      "texto": "x",
+      "inicio": 20.12,
+      "fin": 20.4
+    },
+    {
+      "texto": "al",
+      "inicio": 20.427,
+      "fin": 20.48
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 20.533,
+      "fin": 21.12
+    },
+    {
+      "texto": "más",
+      "inicio": 21.24,
+      "fin": 21.6
+    },
+    {
+      "texto": "b",
+      "inicio": 21.8,
+      "fin": 22.0
+    },
+    {
+      "texto": "sobre",
+      "inicio": 22.147,
+      "fin": 22.88
+    },
+    {
+      "texto": "a",
+      "inicio": 23.04,
+      "fin": 23.2
+    },
+    {
+      "texto": "por",
+      "inicio": 23.3,
+      "fin": 23.6
+    },
+    {
+      "texto": "x,",
+      "inicio": 23.88,
+      "fin": 24.32
+    },
+    {
+      "texto": "y",
+      "inicio": 24.72,
+      "fin": 25.12
+    },
+    {
+      "texto": "fuera",
+      "inicio": 25.173,
+      "fin": 25.44
+    },
+    {
+      "texto": "del",
+      "inicio": 25.48,
+      "fin": 25.6
+    },
+    {
+      "texto": "paréntesis,",
+      "inicio": 25.64,
+      "fin": 26.48
+    },
+    {
+      "texto": "más",
+      "inicio": 26.58,
+      "fin": 26.88
+    },
+    {
+      "texto": "c.",
+      "inicio": 27.08,
+      "fin": 27.36
+    },
+    {
+      "texto": "Segundo,",
+      "inicio": 27.8,
+      "fin": 29.52
+    },
+    {
+      "texto": "dentro",
+      "inicio": 29.634,
+      "fin": 30.32
+    },
+    {
+      "texto": "del",
+      "inicio": 30.36,
+      "fin": 30.48
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 30.54,
+      "fin": 31.44
+    },
+    {
+      "texto": "sumamos",
+      "inicio": 31.64,
+      "fin": 32.64
+    },
+    {
+      "texto": "y",
+      "inicio": 32.8,
+      "fin": 32.96
+    },
+    {
+      "texto": "restamos",
+      "inicio": 33.04,
+      "fin": 33.84
+    },
+    {
+      "texto": "el",
+      "inicio": 33.973,
+      "fin": 34.24
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 34.32,
+      "fin": 34.88
+    },
+    {
+      "texto": "de",
+      "inicio": 34.933,
+      "fin": 35.04
+    },
+    {
+      "texto": "la",
+      "inicio": 35.067,
+      "fin": 35.12
+    },
+    {
+      "texto": "mitad",
+      "inicio": 35.18,
+      "fin": 35.6
+    },
+    {
+      "texto": "del",
+      "inicio": 35.66,
+      "fin": 35.84
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 35.92,
+      "fin": 36.8
+    },
+    {
+      "texto": "de",
+      "inicio": 36.827,
+      "fin": 36.88
+    },
+    {
+      "texto": "x.",
+      "inicio": 37.16,
+      "fin": 37.52
+    },
+    {
+      "texto": "La",
+      "inicio": 37.893,
+      "fin": 38.64
+    },
+    {
+      "texto": "mitad",
+      "inicio": 38.7,
+      "fin": 39.04
+    },
+    {
+      "texto": "de",
+      "inicio": 39.067,
+      "fin": 39.12
+    },
+    {
+      "texto": "b",
+      "inicio": 39.28,
+      "fin": 39.44
+    },
+    {
+      "texto": "sobre",
+      "inicio": 39.493,
+      "fin": 39.76
+    },
+    {
+      "texto": "a",
+      "inicio": 39.92,
+      "fin": 40.08
+    },
+    {
+      "texto": "es",
+      "inicio": 40.267,
+      "fin": 40.64
+    },
+    {
+      "texto": "b",
+      "inicio": 40.8,
+      "fin": 40.96
+    },
+    {
+      "texto": "sobre",
+      "inicio": 41.053,
+      "fin": 41.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 41.6,
+      "fin": 41.84
+    },
+    {
+      "texto": "a.",
+      "inicio": 42.04,
+      "fin": 42.4
+    },
+    {
+      "texto": "Su",
+      "inicio": 42.773,
+      "fin": 43.52
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 43.573,
+      "fin": 44.32
+    },
+    {
+      "texto": "es",
+      "inicio": 44.453,
+      "fin": 44.72
+    },
+    {
+      "texto": "b",
+      "inicio": 44.8,
+      "fin": 44.88
+    },
+    {
+      "texto": "al",
+      "inicio": 44.933,
+      "fin": 45.04
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 45.093,
+      "fin": 46.24
+    },
+    {
+      "texto": "sobre",
+      "inicio": 46.293,
+      "fin": 46.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 46.64,
+      "fin": 47.12
+    },
+    {
+      "texto": "a",
+      "inicio": 47.4,
+      "fin": 47.68
+    },
+    {
+      "texto": "al",
+      "inicio": 47.787,
+      "fin": 48.0
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 48.053,
+      "fin": 48.8
+    },
+    {
+      "texto": "Sumar",
+      "inicio": 49.2,
+      "fin": 50.56
+    },
+    {
+      "texto": "y",
+      "inicio": 50.68,
+      "fin": 50.8
+    },
+    {
+      "texto": "restar",
+      "inicio": 50.864,
+      "fin": 51.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 51.253,
+      "fin": 51.36
+    },
+    {
+      "texto": "mismo",
+      "inicio": 51.453,
+      "fin": 51.92
+    },
+    {
+      "texto": "es",
+      "inicio": 52.053,
+      "fin": 52.32
+    },
+    {
+      "texto": "sumar",
+      "inicio": 52.36,
+      "fin": 52.56
+    },
+    {
+      "texto": "cero,",
+      "inicio": 52.68,
+      "fin": 53.52
+    },
+    {
+      "texto": "así",
+      "inicio": 53.58,
+      "fin": 53.76
+    },
+    {
+      "texto": "que",
+      "inicio": 53.8,
+      "fin": 53.92
+    },
+    {
+      "texto": "la",
+      "inicio": 53.947,
+      "fin": 54.0
+    },
+    {
+      "texto": "expresión",
+      "inicio": 54.057,
+      "fin": 54.8
+    },
+    {
+      "texto": "no",
+      "inicio": 54.907,
+      "fin": 55.12
+    },
+    {
+      "texto": "cambia.",
+      "inicio": 55.184,
+      "fin": 55.76
+    },
+    {
+      "texto": "Tercero,",
+      "inicio": 56.44,
+      "fin": 57.68
+    },
+    {
+      "texto": "los",
+      "inicio": 57.88,
+      "fin": 58.48
+    },
+    {
+      "texto": "tres",
+      "inicio": 58.528,
+      "fin": 58.72
+    },
+    {
+      "texto": "primeros",
+      "inicio": 58.777,
+      "fin": 59.2
+    },
+    {
+      "texto": "términos",
+      "inicio": 59.28,
+      "fin": 59.92
+    },
+    {
+      "texto": "forman",
+      "inicio": 60.016,
+      "fin": 60.56
+    },
+    {
+      "texto": "un",
+      "inicio": 60.587,
+      "fin": 60.64
+    },
+    {
+      "texto": "trinomio",
+      "inicio": 60.72,
+      "fin": 61.28
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 61.333,
+      "fin": 61.92
+    },
+    {
+      "texto": "perfecto:",
+      "inicio": 62.0,
+      "fin": 63.6
+    },
+    {
+      "texto": "x",
+      "inicio": 63.92,
+      "fin": 64.24
+    },
+    {
+      "texto": "más",
+      "inicio": 64.28,
+      "fin": 64.4
+    },
+    {
+      "texto": "b",
+      "inicio": 64.6,
+      "fin": 64.8
+    },
+    {
+      "texto": "sobre",
+      "inicio": 64.893,
+      "fin": 65.36
+    },
+    {
+      "texto": "dos",
+      "inicio": 65.46,
+      "fin": 65.76
+    },
+    {
+      "texto": "a,",
+      "inicio": 66.0,
+      "fin": 66.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 66.48,
+      "fin": 67.12
+    },
+    {
+      "texto": "al",
+      "inicio": 67.253,
+      "fin": 67.52
+    },
+    {
+      "texto": "cuadrado.",
+      "inicio": 67.573,
+      "fin": 68.24
+    },
+    {
+      "texto": "El",
+      "inicio": 68.72,
+      "fin": 69.68
+    },
+    {
+      "texto": "término",
+      "inicio": 69.76,
+      "fin": 70.16
+    },
+    {
+      "texto": "que",
+      "inicio": 70.18,
+      "fin": 70.24
+    },
+    {
+      "texto": "restamos",
+      "inicio": 70.32,
+      "fin": 71.04
+    },
+    {
+      "texto": "sale",
+      "inicio": 71.152,
+      "fin": 71.6
+    },
+    {
+      "texto": "del",
+      "inicio": 71.64,
+      "fin": 71.76
+    },
+    {
+      "texto": "paréntesis",
+      "inicio": 71.8,
+      "fin": 72.64
+    },
+    {
+      "texto": "multiplicado",
+      "inicio": 72.704,
+      "fin": 73.52
+    },
+    {
+      "texto": "por",
+      "inicio": 73.58,
+      "fin": 73.76
+    },
+    {
+      "texto": "a,",
+      "inicio": 74.0,
+      "fin": 74.32
+    },
+    {
+      "texto": "y",
+      "inicio": 74.72,
+      "fin": 75.12
+    },
+    {
+      "texto": "queda",
+      "inicio": 75.213,
+      "fin": 75.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 75.827,
+      "fin": 76.56
+    },
+    {
+      "texto": "b",
+      "inicio": 76.8,
+      "fin": 77.04
+    },
+    {
+      "texto": "al",
+      "inicio": 77.093,
+      "fin": 77.2
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 77.253,
+      "fin": 78.16
+    },
+    {
+      "texto": "sobre",
+      "inicio": 78.227,
+      "fin": 78.56
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 78.64,
+      "fin": 79.12
+    },
+    {
+      "texto": "a.",
+      "inicio": 79.4,
+      "fin": 79.76
+    },
+    {
+      "texto": "Cuarto,",
+      "inicio": 80.267,
+      "fin": 81.76
+    },
+    {
+      "texto": "juntamos",
+      "inicio": 82.2,
+      "fin": 83.12
+    },
+    {
+      "texto": "las",
+      "inicio": 83.16,
+      "fin": 83.28
+    },
+    {
+      "texto": "constantes",
+      "inicio": 83.351,
+      "fin": 84.16
+    },
+    {
+      "texto": "en",
+      "inicio": 84.267,
+      "fin": 84.48
+    },
+    {
+      "texto": "una",
+      "inicio": 84.54,
+      "fin": 84.72
+    },
+    {
+      "texto": "sola",
+      "inicio": 84.768,
+      "fin": 84.96
+    },
+    {
+      "texto": "fracción:",
+      "inicio": 85.013,
+      "fin": 85.68
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 85.863,
+      "fin": 86.96
+    },
+    {
+      "texto": "a",
+      "inicio": 87.2,
+      "fin": 87.44
+    },
+    {
+      "texto": "c",
+      "inicio": 87.64,
+      "fin": 87.84
+    },
+    {
+      "texto": "menos",
+      "inicio": 88.013,
+      "fin": 88.88
+    },
+    {
+      "texto": "b",
+      "inicio": 89.04,
+      "fin": 89.2
+    },
+    {
+      "texto": "al",
+      "inicio": 89.253,
+      "fin": 89.36
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 89.413,
+      "fin": 90.32
+    },
+    {
+      "texto": "todo",
+      "inicio": 90.464,
+      "fin": 91.04
+    },
+    {
+      "texto": "sobre",
+      "inicio": 91.12,
+      "fin": 91.52
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 91.6,
+      "fin": 92.08
+    },
+    {
+      "texto": "a.",
+      "inicio": 92.4,
+      "fin": 92.72
+    }
+  ]
+}

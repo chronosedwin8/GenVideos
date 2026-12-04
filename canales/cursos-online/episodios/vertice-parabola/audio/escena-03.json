@@ -1,0 +1,490 @@
+{
+  "num": "03",
+  "titulo": "Definición de función cuadrática",
+  "texto": "Empecemos por la definición. Una función cuadrática es una función de la forma f de x igual a a por x al cuadrado, más b por x, más c. Aquí, a, b y c son números reales, y el coeficiente a es distinto de cero. Esa condición es clave. Si a fuera cero, desaparecería el término cuadrático y nos quedaría una recta, no una parábola. El coeficiente a se llama coeficiente principal. El coeficiente b es el coeficiente lineal, y c es el término independiente. La gráfica de toda función cuadrática es una curva llamada parábola.",
+  "texto_tts": "Empecemos por la definición. Una función cuadrática es una función de la forma f de x igual a a por x al cuadrado, más b por x, más c. Aquí, a, b y c son números reales, y el coeficiente a es distinto de cero. Esa condición es clave. Si a fuera cero, desaparecería el término cuadrático y nos quedaría una recta, no una parábola. El coeficiente a se llama coeficiente principal. El coeficiente b es el coeficiente lineal, y c es el término independiente. La gráfica de toda función cuadrática es una curva llamada parábola.",
+  "modelo": "eleven_v3",
+  "duracion": 48.88,
+  "palabras": [
+    {
+      "texto": "Empecemos",
+      "inicio": 0.0,
+      "fin": 0.56
+    },
+    {
+      "texto": "por",
+      "inicio": 0.58,
+      "fin": 0.64
+    },
+    {
+      "texto": "la",
+      "inicio": 0.693,
+      "fin": 0.8
+    },
+    {
+      "texto": "definición.",
+      "inicio": 0.84,
+      "fin": 1.52
+    },
+    {
+      "texto": "Una",
+      "inicio": 1.76,
+      "fin": 2.48
+    },
+    {
+      "texto": "función",
+      "inicio": 2.54,
+      "fin": 2.96
+    },
+    {
+      "texto": "cuadrática",
+      "inicio": 3.013,
+      "fin": 3.76
+    },
+    {
+      "texto": "es",
+      "inicio": 3.893,
+      "fin": 4.16
+    },
+    {
+      "texto": "una",
+      "inicio": 4.2,
+      "fin": 4.32
+    },
+    {
+      "texto": "función",
+      "inicio": 4.38,
+      "fin": 4.8
+    },
+    {
+      "texto": "de",
+      "inicio": 4.853,
+      "fin": 4.96
+    },
+    {
+      "texto": "la",
+      "inicio": 4.987,
+      "fin": 5.04
+    },
+    {
+      "texto": "forma",
+      "inicio": 5.12,
+      "fin": 5.52
+    },
+    {
+      "texto": "f",
+      "inicio": 5.8,
+      "fin": 6.08
+    },
+    {
+      "texto": "de",
+      "inicio": 6.133,
+      "fin": 6.24
+    },
+    {
+      "texto": "x",
+      "inicio": 6.48,
+      "fin": 6.72
+    },
+    {
+      "texto": "igual",
+      "inicio": 6.813,
+      "fin": 7.28
+    },
+    {
+      "texto": "a",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "a",
+      "inicio": 7.76,
+      "fin": 7.84
+    },
+    {
+      "texto": "por",
+      "inicio": 7.9,
+      "fin": 8.08
+    },
+    {
+      "texto": "x",
+      "inicio": 8.24,
+      "fin": 8.4
+    },
+    {
+      "texto": "al",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 8.533,
+      "fin": 9.36
+    },
+    {
+      "texto": "más",
+      "inicio": 9.52,
+      "fin": 10.0
+    },
+    {
+      "texto": "b",
+      "inicio": 10.16,
+      "fin": 10.32
+    },
+    {
+      "texto": "por",
+      "inicio": 10.36,
+      "fin": 10.48
+    },
+    {
+      "texto": "x,",
+      "inicio": 10.76,
+      "fin": 11.12
+    },
+    {
+      "texto": "más",
+      "inicio": 11.28,
+      "fin": 11.76
+    },
+    {
+      "texto": "c.",
+      "inicio": 11.96,
+      "fin": 12.4
+    },
+    {
+      "texto": "Aquí,",
+      "inicio": 12.76,
+      "fin": 14.0
+    },
+    {
+      "texto": "a,",
+      "inicio": 14.24,
+      "fin": 14.56
+    },
+    {
+      "texto": "b",
+      "inicio": 14.76,
+      "fin": 14.96
+    },
+    {
+      "texto": "y",
+      "inicio": 15.08,
+      "fin": 15.2
+    },
+    {
+      "texto": "c",
+      "inicio": 15.36,
+      "fin": 15.52
+    },
+    {
+      "texto": "son",
+      "inicio": 15.64,
+      "fin": 16.0
+    },
+    {
+      "texto": "números",
+      "inicio": 16.05,
+      "fin": 16.4
+    },
+    {
+      "texto": "reales,",
+      "inicio": 16.453,
+      "fin": 17.68
+    },
+    {
+      "texto": "y",
+      "inicio": 17.72,
+      "fin": 17.76
+    },
+    {
+      "texto": "el",
+      "inicio": 17.813,
+      "fin": 17.92
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 17.968,
+      "fin": 18.8
+    },
+    {
+      "texto": "a",
+      "inicio": 19.0,
+      "fin": 19.2
+    },
+    {
+      "texto": "es",
+      "inicio": 19.387,
+      "fin": 19.76
+    },
+    {
+      "texto": "distinto",
+      "inicio": 19.824,
+      "fin": 20.48
+    },
+    {
+      "texto": "de",
+      "inicio": 20.507,
+      "fin": 20.56
+    },
+    {
+      "texto": "cero.",
+      "inicio": 20.64,
+      "fin": 21.04
+    },
+    {
+      "texto": "Esa",
+      "inicio": 21.44,
+      "fin": 22.0
+    },
+    {
+      "texto": "condición",
+      "inicio": 22.048,
+      "fin": 22.48
+    },
+    {
+      "texto": "es",
+      "inicio": 22.533,
+      "fin": 22.64
+    },
+    {
+      "texto": "clave.",
+      "inicio": 22.72,
+      "fin": 23.36
+    },
+    {
+      "texto": "Si",
+      "inicio": 23.653,
+      "fin": 24.24
+    },
+    {
+      "texto": "a",
+      "inicio": 24.32,
+      "fin": 24.4
+    },
+    {
+      "texto": "fuera",
+      "inicio": 24.467,
+      "fin": 24.8
+    },
+    {
+      "texto": "cero,",
+      "inicio": 24.84,
+      "fin": 25.48
+    },
+    {
+      "texto": "desaparecería",
+      "inicio": 25.55,
+      "fin": 26.4
+    },
+    {
+      "texto": "el",
+      "inicio": 26.427,
+      "fin": 26.48
+    },
+    {
+      "texto": "término",
+      "inicio": 26.56,
+      "fin": 26.96
+    },
+    {
+      "texto": "cuadrático",
+      "inicio": 27.013,
+      "fin": 27.76
+    },
+    {
+      "texto": "y",
+      "inicio": 27.96,
+      "fin": 28.16
+    },
+    {
+      "texto": "nos",
+      "inicio": 28.2,
+      "fin": 28.32
+    },
+    {
+      "texto": "quedaría",
+      "inicio": 28.347,
+      "fin": 28.8
+    },
+    {
+      "texto": "una",
+      "inicio": 28.92,
+      "fin": 29.28
+    },
+    {
+      "texto": "recta,",
+      "inicio": 29.36,
+      "fin": 30.16
+    },
+    {
+      "texto": "no",
+      "inicio": 30.24,
+      "fin": 30.4
+    },
+    {
+      "texto": "una",
+      "inicio": 30.44,
+      "fin": 30.56
+    },
+    {
+      "texto": "parábola.",
+      "inicio": 30.62,
+      "fin": 31.28
+    },
+    {
+      "texto": "El",
+      "inicio": 31.653,
+      "fin": 32.4
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 32.448,
+      "fin": 33.12
+    },
+    {
+      "texto": "a",
+      "inicio": 33.28,
+      "fin": 33.44
+    },
+    {
+      "texto": "se",
+      "inicio": 33.547,
+      "fin": 33.76
+    },
+    {
+      "texto": "llama",
+      "inicio": 33.8,
+      "fin": 34.0
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 34.064,
+      "fin": 34.8
+    },
+    {
+      "texto": "principal.",
+      "inicio": 34.864,
+      "fin": 35.68
+    },
+    {
+      "texto": "El",
+      "inicio": 35.973,
+      "fin": 36.56
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 36.624,
+      "fin": 37.36
+    },
+    {
+      "texto": "b",
+      "inicio": 37.52,
+      "fin": 37.68
+    },
+    {
+      "texto": "es",
+      "inicio": 37.787,
+      "fin": 38.0
+    },
+    {
+      "texto": "el",
+      "inicio": 38.053,
+      "fin": 38.16
+    },
+    {
+      "texto": "coeficiente",
+      "inicio": 38.208,
+      "fin": 38.8
+    },
+    {
+      "texto": "lineal,",
+      "inicio": 38.864,
+      "fin": 39.6
+    },
+    {
+      "texto": "y",
+      "inicio": 39.88,
+      "fin": 40.16
+    },
+    {
+      "texto": "c",
+      "inicio": 40.36,
+      "fin": 40.56
+    },
+    {
+      "texto": "es",
+      "inicio": 40.693,
+      "fin": 40.96
+    },
+    {
+      "texto": "el",
+      "inicio": 41.013,
+      "fin": 41.12
+    },
+    {
+      "texto": "término",
+      "inicio": 41.18,
+      "fin": 41.6
+    },
+    {
+      "texto": "independiente.",
+      "inicio": 41.671,
+      "fin": 42.72
+    },
+    {
+      "texto": "La",
+      "inicio": 43.227,
+      "fin": 44.24
+    },
+    {
+      "texto": "gráfica",
+      "inicio": 44.293,
+      "fin": 44.8
+    },
+    {
+      "texto": "de",
+      "inicio": 44.827,
+      "fin": 44.88
+    },
+    {
+      "texto": "toda",
+      "inicio": 44.944,
+      "fin": 45.2
+    },
+    {
+      "texto": "función",
+      "inicio": 45.26,
+      "fin": 45.68
+    },
+    {
+      "texto": "cuadrática",
+      "inicio": 45.76,
+      "fin": 46.48
+    },
+    {
+      "texto": "es",
+      "inicio": 46.613,
+      "fin": 46.88
+    },
+    {
+      "texto": "una",
+      "inicio": 46.92,
+      "fin": 47.04
+    },
+    {
+      "texto": "curva",
+      "inicio": 47.1,
+      "fin": 47.52
+    },
+    {
+      "texto": "llamada",
+      "inicio": 47.568,
+      "fin": 48.0
+    },
+    {
+      "texto": "parábola.",
+      "inicio": 48.08,
+      "fin": 48.88
+    }
+  ]
+}

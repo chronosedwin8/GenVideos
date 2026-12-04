@@ -1,0 +1,475 @@
+{
+  "num": "05",
+  "titulo": "Teorema del vértice",
+  "texto": "Ahora, el resultado que vamos a usar: el teorema del vértice. Si f de x es igual a a x al cuadrado, más b x, más c, con a distinto de cero, entonces su vértice es el punto V de coordenadas h y k. La abscisa h es igual a menos b, sobre dos a. Y la ordenada k es el valor de la función en h. Es decir, k es igual a f de h. Antes de usarlo, veamos por qué es cierto. Esta no es una fórmula para memorizar sin entender.",
+  "texto_tts": "Ahora, el resultado que vamos a usar: el teorema del vértice. Si f de x es igual a a x al cuadrado, más b x, más c, con a distinto de cero, entonces su vértice es el punto V de coordenadas h y k. La abscisa h es igual a menos b, sobre dos a. Y la ordenada k es el valor de la función en h. Es decir, k es igual a f de h. Antes de usarlo, veamos por qué es cierto. Esta no es una fórmula para memorizar sin entender.",
+  "modelo": "eleven_v3",
+  "duracion": 49.52,
+  "palabras": [
+    {
+      "texto": "Ahora,",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "el",
+      "inicio": 0.453,
+      "fin": 0.56
+    },
+    {
+      "texto": "resultado",
+      "inicio": 0.624,
+      "fin": 1.2
+    },
+    {
+      "texto": "que",
+      "inicio": 1.22,
+      "fin": 1.28
+    },
+    {
+      "texto": "vamos",
+      "inicio": 1.333,
+      "fin": 1.6
+    },
+    {
+      "texto": "a",
+      "inicio": 1.64,
+      "fin": 1.68
+    },
+    {
+      "texto": "usar:",
+      "inicio": 1.76,
+      "fin": 2.4
+    },
+    {
+      "texto": "el",
+      "inicio": 2.587,
+      "fin": 2.96
+    },
+    {
+      "texto": "teorema",
+      "inicio": 3.013,
+      "fin": 3.44
+    },
+    {
+      "texto": "del",
+      "inicio": 3.48,
+      "fin": 3.6
+    },
+    {
+      "texto": "vértice.",
+      "inicio": 3.653,
+      "fin": 4.32
+    },
+    {
+      "texto": "Si",
+      "inicio": 4.747,
+      "fin": 5.6
+    },
+    {
+      "texto": "f",
+      "inicio": 5.76,
+      "fin": 5.92
+    },
+    {
+      "texto": "de",
+      "inicio": 5.947,
+      "fin": 6.0
+    },
+    {
+      "texto": "x",
+      "inicio": 6.2,
+      "fin": 6.4
+    },
+    {
+      "texto": "es",
+      "inicio": 6.48,
+      "fin": 6.64
+    },
+    {
+      "texto": "igual",
+      "inicio": 6.707,
+      "fin": 7.04
+    },
+    {
+      "texto": "a",
+      "inicio": 7.32,
+      "fin": 7.6
+    },
+    {
+      "texto": "a",
+      "inicio": 7.8,
+      "fin": 8.0
+    },
+    {
+      "texto": "x",
+      "inicio": 8.2,
+      "fin": 8.4
+    },
+    {
+      "texto": "al",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 8.56,
+      "fin": 9.2
+    },
+    {
+      "texto": "más",
+      "inicio": 9.48,
+      "fin": 10.32
+    },
+    {
+      "texto": "b",
+      "inicio": 10.52,
+      "fin": 10.72
+    },
+    {
+      "texto": "x,",
+      "inicio": 11.08,
+      "fin": 11.68
+    },
+    {
+      "texto": "más",
+      "inicio": 11.74,
+      "fin": 11.92
+    },
+    {
+      "texto": "c,",
+      "inicio": 12.12,
+      "fin": 12.72
+    },
+    {
+      "texto": "con",
+      "inicio": 12.94,
+      "fin": 13.6
+    },
+    {
+      "texto": "a",
+      "inicio": 13.76,
+      "fin": 13.92
+    },
+    {
+      "texto": "distinto",
+      "inicio": 14.0,
+      "fin": 14.64
+    },
+    {
+      "texto": "de",
+      "inicio": 14.667,
+      "fin": 14.72
+    },
+    {
+      "texto": "cero,",
+      "inicio": 14.84,
+      "fin": 15.52
+    },
+    {
+      "texto": "entonces",
+      "inicio": 15.698,
+      "fin": 17.12
+    },
+    {
+      "texto": "su",
+      "inicio": 17.2,
+      "fin": 17.36
+    },
+    {
+      "texto": "vértice",
+      "inicio": 17.413,
+      "fin": 18.0
+    },
+    {
+      "texto": "es",
+      "inicio": 18.107,
+      "fin": 18.32
+    },
+    {
+      "texto": "el",
+      "inicio": 18.347,
+      "fin": 18.4
+    },
+    {
+      "texto": "punto",
+      "inicio": 18.573,
+      "fin": 19.44
+    },
+    {
+      "texto": "V",
+      "inicio": 19.88,
+      "fin": 20.32
+    },
+    {
+      "texto": "de",
+      "inicio": 20.72,
+      "fin": 21.52
+    },
+    {
+      "texto": "coordenadas",
+      "inicio": 21.58,
+      "fin": 22.72
+    },
+    {
+      "texto": "h",
+      "inicio": 23.04,
+      "fin": 23.36
+    },
+    {
+      "texto": "y",
+      "inicio": 23.56,
+      "fin": 23.76
+    },
+    {
+      "texto": "k.",
+      "inicio": 23.92,
+      "fin": 24.24
+    },
+    {
+      "texto": "La",
+      "inicio": 24.64,
+      "fin": 25.44
+    },
+    {
+      "texto": "abscisa",
+      "inicio": 25.52,
+      "fin": 26.0
+    },
+    {
+      "texto": "h",
+      "inicio": 26.2,
+      "fin": 26.4
+    },
+    {
+      "texto": "es",
+      "inicio": 26.48,
+      "fin": 26.64
+    },
+    {
+      "texto": "igual",
+      "inicio": 26.707,
+      "fin": 27.04
+    },
+    {
+      "texto": "a",
+      "inicio": 27.08,
+      "fin": 27.12
+    },
+    {
+      "texto": "menos",
+      "inicio": 27.24,
+      "fin": 27.84
+    },
+    {
+      "texto": "b,",
+      "inicio": 28.04,
+      "fin": 28.56
+    },
+    {
+      "texto": "sobre",
+      "inicio": 28.613,
+      "fin": 28.88
+    },
+    {
+      "texto": "dos",
+      "inicio": 28.98,
+      "fin": 29.28
+    },
+    {
+      "texto": "a.",
+      "inicio": 29.6,
+      "fin": 30.24
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.72,
+      "fin": 31.2
+    },
+    {
+      "texto": "la",
+      "inicio": 31.253,
+      "fin": 31.36
+    },
+    {
+      "texto": "ordenada",
+      "inicio": 31.427,
+      "fin": 31.92
+    },
+    {
+      "texto": "k",
+      "inicio": 32.12,
+      "fin": 32.32
+    },
+    {
+      "texto": "es",
+      "inicio": 32.453,
+      "fin": 32.72
+    },
+    {
+      "texto": "el",
+      "inicio": 32.773,
+      "fin": 32.88
+    },
+    {
+      "texto": "valor",
+      "inicio": 32.947,
+      "fin": 33.28
+    },
+    {
+      "texto": "de",
+      "inicio": 33.307,
+      "fin": 33.36
+    },
+    {
+      "texto": "la",
+      "inicio": 33.387,
+      "fin": 33.44
+    },
+    {
+      "texto": "función",
+      "inicio": 33.52,
+      "fin": 34.08
+    },
+    {
+      "texto": "en",
+      "inicio": 34.24,
+      "fin": 34.56
+    },
+    {
+      "texto": "h.",
+      "inicio": 34.88,
+      "fin": 35.28
+    },
+    {
+      "texto": "Es",
+      "inicio": 35.573,
+      "fin": 36.16
+    },
+    {
+      "texto": "decir,",
+      "inicio": 36.227,
+      "fin": 37.12
+    },
+    {
+      "texto": "k",
+      "inicio": 37.44,
+      "fin": 37.76
+    },
+    {
+      "texto": "es",
+      "inicio": 37.92,
+      "fin": 38.24
+    },
+    {
+      "texto": "igual",
+      "inicio": 38.32,
+      "fin": 38.72
+    },
+    {
+      "texto": "a",
+      "inicio": 38.92,
+      "fin": 39.12
+    },
+    {
+      "texto": "f",
+      "inicio": 39.36,
+      "fin": 39.6
+    },
+    {
+      "texto": "de",
+      "inicio": 39.733,
+      "fin": 40.0
+    },
+    {
+      "texto": "h.",
+      "inicio": 40.2,
+      "fin": 40.56
+    },
+    {
+      "texto": "Antes",
+      "inicio": 41.02,
+      "fin": 42.48
+    },
+    {
+      "texto": "de",
+      "inicio": 42.507,
+      "fin": 42.56
+    },
+    {
+      "texto": "usarlo,",
+      "inicio": 42.64,
+      "fin": 43.36
+    },
+    {
+      "texto": "veamos",
+      "inicio": 43.413,
+      "fin": 43.76
+    },
+    {
+      "texto": "por",
+      "inicio": 43.8,
+      "fin": 43.92
+    },
+    {
+      "texto": "qué",
+      "inicio": 43.96,
+      "fin": 44.08
+    },
+    {
+      "texto": "es",
+      "inicio": 44.133,
+      "fin": 44.24
+    },
+    {
+      "texto": "cierto.",
+      "inicio": 44.267,
+      "fin": 45.52
+    },
+    {
+      "texto": "Esta",
+      "inicio": 45.68,
+      "fin": 46.32
+    },
+    {
+      "texto": "no",
+      "inicio": 46.347,
+      "fin": 46.4
+    },
+    {
+      "texto": "es",
+      "inicio": 46.453,
+      "fin": 46.56
+    },
+    {
+      "texto": "una",
+      "inicio": 46.6,
+      "fin": 46.72
+    },
+    {
+      "texto": "fórmula",
+      "inicio": 46.76,
+      "fin": 47.2
+    },
+    {
+      "texto": "para",
+      "inicio": 47.248,
+      "fin": 47.44
+    },
+    {
+      "texto": "memorizar",
+      "inicio": 47.493,
+      "fin": 48.16
+    },
+    {
+      "texto": "sin",
+      "inicio": 48.26,
+      "fin": 48.56
+    },
+    {
+      "texto": "entender.",
+      "inicio": 48.64,
+      "fin": 49.52
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "num": "01",
+  "titulo": "Gancho",
+  "texto": "Tienes esta parábola: f de x igual a dos x al cuadrado, menos ocho x, más seis. ¿Dónde está su vértice? Es decir, ¿cuál es su punto más bajo? Hoy lo vamos a encontrar por dos caminos distintos. Vamos a demostrar por qué funciona la fórmula. Y al final la usaremos para calcular la altura máxima de un cohete.",
+  "texto_tts": "Tienes esta parábola: f de x igual a dos x al cuadrado, menos ocho x, más seis. ¿Dónde está su vértice? Es decir, ¿cuál es su punto más bajo? Hoy lo vamos a encontrar por dos caminos distintos. Vamos a demostrar por qué funciona la fórmula. Y al final la usaremos para calcular la altura máxima de un cohete.",
+  "modelo": "eleven_v3",
+  "duracion": 22.32,
+  "palabras": [
+    {
+      "texto": "Tienes",
+      "inicio": 0.0,
+      "fin": 0.4
+    },
+    {
+      "texto": "esta",
+      "inicio": 0.48,
+      "fin": 0.8
+    },
+    {
+      "texto": "parábola:",
+      "inicio": 0.84,
+      "fin": 1.44
+    },
+    {
+      "texto": "f",
+      "inicio": 1.56,
+      "fin": 1.68
+    },
+    {
+      "texto": "de",
+      "inicio": 1.707,
+      "fin": 1.76
+    },
+    {
+      "texto": "x",
+      "inicio": 1.92,
+      "fin": 2.08
+    },
+    {
+      "texto": "igual",
+      "inicio": 2.12,
+      "fin": 2.32
+    },
+    {
+      "texto": "a",
+      "inicio": 2.36,
+      "fin": 2.4
+    },
+    {
+      "texto": "dos",
+      "inicio": 2.44,
+      "fin": 2.56
+    },
+    {
+      "texto": "x",
+      "inicio": 2.72,
+      "fin": 2.88
+    },
+    {
+      "texto": "al",
+      "inicio": 2.933,
+      "fin": 3.04
+    },
+    {
+      "texto": "cuadrado,",
+      "inicio": 3.093,
+      "fin": 3.68
+    },
+    {
+      "texto": "menos",
+      "inicio": 3.8,
+      "fin": 4.4
+    },
+    {
+      "texto": "ocho",
+      "inicio": 4.48,
+      "fin": 4.64
+    },
+    {
+      "texto": "x,",
+      "inicio": 4.88,
+      "fin": 5.2
+    },
+    {
+      "texto": "más",
+      "inicio": 5.28,
+      "fin": 5.52
+    },
+    {
+      "texto": "seis.",
+      "inicio": 5.6,
+      "fin": 6.08
+    },
+    {
+      "texto": "¿Dónde",
+      "inicio": 6.56,
+      "fin": 7.28
+    },
+    {
+      "texto": "está",
+      "inicio": 7.328,
+      "fin": 7.52
+    },
+    {
+      "texto": "su",
+      "inicio": 7.573,
+      "fin": 7.68
+    },
+    {
+      "texto": "vértice?",
+      "inicio": 7.733,
+      "fin": 8.4
+    },
+    {
+      "texto": "Es",
+      "inicio": 8.427,
+      "fin": 8.48
+    },
+    {
+      "texto": "decir,",
+      "inicio": 8.52,
+      "fin": 8.8
+    },
+    {
+      "texto": "¿cuál",
+      "inicio": 8.82,
+      "fin": 8.96
+    },
+    {
+      "texto": "es",
+      "inicio": 8.987,
+      "fin": 9.04
+    },
+    {
+      "texto": "su",
+      "inicio": 9.067,
+      "fin": 9.12
+    },
+    {
+      "texto": "punto",
+      "inicio": 9.2,
+      "fin": 9.6
+    },
+    {
+      "texto": "más",
+      "inicio": 9.68,
+      "fin": 9.92
+    },
+    {
+      "texto": "bajo?",
+      "inicio": 10.0,
+      "fin": 10.4
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 10.66,
+      "fin": 11.44
+    },
+    {
+      "texto": "lo",
+      "inicio": 11.467,
+      "fin": 11.52
+    },
+    {
+      "texto": "vamos",
+      "inicio": 11.56,
+      "fin": 11.76
+    },
+    {
+      "texto": "a",
+      "inicio": 11.8,
+      "fin": 11.84
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 11.904,
+      "fin": 12.48
+    },
+    {
+      "texto": "por",
+      "inicio": 12.56,
+      "fin": 12.8
+    },
+    {
+      "texto": "dos",
+      "inicio": 12.88,
+      "fin": 13.12
+    },
+    {
+      "texto": "caminos",
+      "inicio": 13.16,
+      "fin": 13.52
+    },
+    {
+      "texto": "distintos.",
+      "inicio": 13.59,
+      "fin": 14.48
+    },
+    {
+      "texto": "Vamos",
+      "inicio": 14.76,
+      "fin": 15.28
+    },
+    {
+      "texto": "a",
+      "inicio": 15.32,
+      "fin": 15.36
+    },
+    {
+      "texto": "demostrar",
+      "inicio": 15.408,
+      "fin": 15.92
+    },
+    {
+      "texto": "por",
+      "inicio": 15.98,
+      "fin": 16.16
+    },
+    {
+      "texto": "qué",
+      "inicio": 16.22,
+      "fin": 16.4
+    },
+    {
+      "texto": "funciona",
+      "inicio": 16.453,
+      "fin": 16.88
+    },
+    {
+      "texto": "la",
+      "inicio": 16.96,
+      "fin": 17.12
+    },
+    {
+      "texto": "fórmula.",
+      "inicio": 17.16,
+      "fin": 17.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 18.04,
+      "fin": 18.4
+    },
+    {
+      "texto": "al",
+      "inicio": 18.453,
+      "fin": 18.56
+    },
+    {
+      "texto": "final",
+      "inicio": 18.613,
+      "fin": 18.88
+    },
+    {
+      "texto": "la",
+      "inicio": 18.907,
+      "fin": 18.96
+    },
+    {
+      "texto": "usaremos",
+      "inicio": 19.013,
+      "fin": 19.52
+    },
+    {
+      "texto": "para",
+      "inicio": 19.568,
+      "fin": 19.76
+    },
+    {
+      "texto": "calcular",
+      "inicio": 19.813,
+      "fin": 20.24
+    },
+    {
+      "texto": "la",
+      "inicio": 20.267,
+      "fin": 20.32
+    },
+    {
+      "texto": "altura",
+      "inicio": 20.377,
+      "fin": 20.72
+    },
+    {
+      "texto": "máxima",
+      "inicio": 20.8,
+      "fin": 21.28
+    },
+    {
+      "texto": "de",
+      "inicio": 21.36,
+      "fin": 21.52
+    },
+    {
+      "texto": "un",
+      "inicio": 21.573,
+      "fin": 21.68
+    },
+    {
+      "texto": "cohete.",
+      "inicio": 21.74,
+      "fin": 22.32
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "num": "08",
+  "titulo": "Corolarios",
+  "texto": "De la demostración salen tres corolarios, es decir, consecuencias directas. Corolario uno. Si a es mayor que cero, la parábola abre hacia arriba y k es el valor mínimo de la función. Si a es menor que cero, abre hacia abajo y k es el valor máximo. Corolario dos. El eje de simetría es la recta vertical x igual a menos b sobre dos a. Corolario tres. La ordenada k también se puede calcular como menos delta sobre cuatro a. Delta es el discriminante, b al cuadrado menos cuatro a c. Lo vamos a usar para comprobar nuestro resultado.",
+  "texto_tts": "De la demostración salen tres corolarios, es decir, consecuencias directas. Corolario uno. Si a es mayor que cero, la parábola abre hacia arriba y k es el valor mínimo de la función. Si a es menor que cero, abre hacia abajo y k es el valor máximo. Corolario dos. El eje de simetría es la recta vertical x igual a menos b sobre dos a. Corolario tres. La ordenada k también se puede calcular como menos delta sobre cuatro a. Delta es el discriminante, b al cuadrado menos cuatro a c. Lo vamos a usar para comprobar nuestro resultado.",
+  "modelo": "eleven_v3",
+  "duracion": 51.2,
+  "palabras": [
+    {
+      "texto": "De",
+      "inicio": 0.0,
+      "fin": 0.08
+    },
+    {
+      "texto": "la",
+      "inicio": 0.133,
+      "fin": 0.24
+    },
+    {
+      "texto": "demostración",
+      "inicio": 0.288,
+      "fin": 1.12
+    },
+    {
+      "texto": "salen",
+      "inicio": 1.2,
+      "fin": 1.68
+    },
+    {
+      "texto": "tres",
+      "inicio": 1.792,
+      "fin": 2.24
+    },
+    {
+      "texto": "corolarios,",
+      "inicio": 2.3,
+      "fin": 3.12
+    },
+    {
+      "texto": "es",
+      "inicio": 3.147,
+      "fin": 3.2
+    },
+    {
+      "texto": "decir,",
+      "inicio": 3.253,
+      "fin": 3.6
+    },
+    {
+      "texto": "consecuencias",
+      "inicio": 3.657,
+      "fin": 4.32
+    },
+    {
+      "texto": "directas.",
+      "inicio": 4.389,
+      "fin": 5.12
+    },
+    {
+      "texto": "Corolario",
+      "inicio": 5.4,
+      "fin": 6.56
+    },
+    {
+      "texto": "uno.",
+      "inicio": 6.64,
+      "fin": 6.96
+    },
+    {
+      "texto": "Si",
+      "inicio": 7.253,
+      "fin": 7.84
+    },
+    {
+      "texto": "a",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "es",
+      "inicio": 8.187,
+      "fin": 8.4
+    },
+    {
+      "texto": "mayor",
+      "inicio": 8.467,
+      "fin": 8.8
+    },
+    {
+      "texto": "que",
+      "inicio": 8.84,
+      "fin": 8.96
+    },
+    {
+      "texto": "cero,",
+      "inicio": 9.04,
+      "fin": 9.6
+    },
+    {
+      "texto": "la",
+      "inicio": 9.76,
+      "fin": 10.08
+    },
+    {
+      "texto": "parábola",
+      "inicio": 10.14,
+      "fin": 10.64
+    },
+    {
+      "texto": "abre",
+      "inicio": 10.736,
+      "fin": 11.12
+    },
+    {
+      "texto": "hacia",
+      "inicio": 11.16,
+      "fin": 11.36
+    },
+    {
+      "texto": "arriba",
+      "inicio": 11.413,
+      "fin": 11.76
+    },
+    {
+      "texto": "y",
+      "inicio": 12.32,
+      "fin": 12.88
+    },
+    {
+      "texto": "k",
+      "inicio": 13.08,
+      "fin": 13.28
+    },
+    {
+      "texto": "es",
+      "inicio": 13.387,
+      "fin": 13.6
+    },
+    {
+      "texto": "el",
+      "inicio": 13.653,
+      "fin": 13.76
+    },
+    {
+      "texto": "valor",
+      "inicio": 13.813,
+      "fin": 14.08
+    },
+    {
+      "texto": "mínimo",
+      "inicio": 14.171,
+      "fin": 14.72
+    },
+    {
+      "texto": "de",
+      "inicio": 14.747,
+      "fin": 14.8
+    },
+    {
+      "texto": "la",
+      "inicio": 14.827,
+      "fin": 14.88
+    },
+    {
+      "texto": "función.",
+      "inicio": 14.96,
+      "fin": 16.4
+    },
+    {
+      "texto": "Si",
+      "inicio": 16.693,
+      "fin": 17.28
+    },
+    {
+      "texto": "a",
+      "inicio": 17.4,
+      "fin": 17.52
+    },
+    {
+      "texto": "es",
+      "inicio": 17.627,
+      "fin": 17.84
+    },
+    {
+      "texto": "menor",
+      "inicio": 17.893,
+      "fin": 18.16
+    },
+    {
+      "texto": "que",
+      "inicio": 18.22,
+      "fin": 18.4
+    },
+    {
+      "texto": "cero,",
+      "inicio": 18.44,
+      "fin": 18.88
+    },
+    {
+      "texto": "abre",
+      "inicio": 19.024,
+      "fin": 19.6
+    },
+    {
+      "texto": "hacia",
+      "inicio": 19.64,
+      "fin": 19.84
+    },
+    {
+      "texto": "abajo",
+      "inicio": 19.893,
+      "fin": 20.4
+    },
+    {
+      "texto": "y",
+      "inicio": 20.72,
+      "fin": 21.04
+    },
+    {
+      "texto": "k",
+      "inicio": 21.24,
+      "fin": 21.44
+    },
+    {
+      "texto": "es",
+      "inicio": 21.52,
+      "fin": 21.68
+    },
+    {
+      "texto": "el",
+      "inicio": 21.733,
+      "fin": 21.84
+    },
+    {
+      "texto": "valor",
+      "inicio": 21.893,
+      "fin": 22.16
+    },
+    {
+      "texto": "máximo.",
+      "inicio": 22.274,
+      "fin": 23.76
+    },
+    {
+      "texto": "Corolario",
+      "inicio": 23.96,
+      "fin": 24.88
+    },
+    {
+      "texto": "dos.",
+      "inicio": 24.98,
+      "fin": 25.36
+    },
+    {
+      "texto": "El",
+      "inicio": 25.653,
+      "fin": 26.24
+    },
+    {
+      "texto": "eje",
+      "inicio": 26.32,
+      "fin": 26.48
+    },
+    {
+      "texto": "de",
+      "inicio": 26.533,
+      "fin": 26.64
+    },
+    {
+      "texto": "simetría",
+      "inicio": 26.7,
+      "fin": 27.52
+    },
+    {
+      "texto": "es",
+      "inicio": 27.627,
+      "fin": 27.84
+    },
+    {
+      "texto": "la",
+      "inicio": 27.867,
+      "fin": 27.92
+    },
+    {
+      "texto": "recta",
+      "inicio": 28.0,
+      "fin": 28.68
+    },
+    {
+      "texto": "vertical",
+      "inicio": 28.72,
+      "fin": 29.04
+    },
+    {
+      "texto": "x",
+      "inicio": 29.48,
+      "fin": 29.92
+    },
+    {
+      "texto": "igual",
+      "inicio": 29.973,
+      "fin": 30.24
+    },
+    {
+      "texto": "a",
+      "inicio": 30.28,
+      "fin": 30.32
+    },
+    {
+      "texto": "menos",
+      "inicio": 30.373,
+      "fin": 30.64
+    },
+    {
+      "texto": "b",
+      "inicio": 30.8,
+      "fin": 30.96
+    },
+    {
+      "texto": "sobre",
+      "inicio": 31.053,
+      "fin": 31.52
+    },
+    {
+      "texto": "dos",
+      "inicio": 31.62,
+      "fin": 31.92
+    },
+    {
+      "texto": "a.",
+      "inicio": 32.12,
+      "fin": 32.48
+    },
+    {
+      "texto": "Corolario",
+      "inicio": 32.86,
+      "fin": 34.32
+    },
+    {
+      "texto": "tres.",
+      "inicio": 34.4,
+      "fin": 34.88
+    },
+    {
+      "texto": "La",
+      "inicio": 35.12,
+      "fin": 35.6
+    },
+    {
+      "texto": "ordenada",
+      "inicio": 35.653,
+      "fin": 36.16
+    },
+    {
+      "texto": "k",
+      "inicio": 36.36,
+      "fin": 36.56
+    },
+    {
+      "texto": "también",
+      "inicio": 36.67,
+      "fin": 37.44
+    },
+    {
+      "texto": "se",
+      "inicio": 37.52,
+      "fin": 37.68
+    },
+    {
+      "texto": "puede",
+      "inicio": 37.72,
+      "fin": 37.92
+    },
+    {
+      "texto": "calcular",
+      "inicio": 37.991,
+      "fin": 38.56
+    },
+    {
+      "texto": "como",
+      "inicio": 38.624,
+      "fin": 38.88
+    },
+    {
+      "texto": "menos",
+      "inicio": 38.947,
+      "fin": 39.28
+    },
+    {
+      "texto": "delta",
+      "inicio": 39.373,
+      "fin": 39.84
+    },
+    {
+      "texto": "sobre",
+      "inicio": 39.907,
+      "fin": 40.24
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 40.297,
+      "fin": 40.64
+    },
+    {
+      "texto": "a.",
+      "inicio": 40.88,
+      "fin": 41.2
+    },
+    {
+      "texto": "Delta",
+      "inicio": 41.44,
+      "fin": 42.64
+    },
+    {
+      "texto": "es",
+      "inicio": 42.747,
+      "fin": 42.96
+    },
+    {
+      "texto": "el",
+      "inicio": 43.013,
+      "fin": 43.12
+    },
+    {
+      "texto": "discriminante,",
+      "inicio": 43.168,
+      "fin": 44.24
+    },
+    {
+      "texto": "b",
+      "inicio": 44.32,
+      "fin": 44.4
+    },
+    {
+      "texto": "al",
+      "inicio": 44.427,
+      "fin": 44.48
+    },
+    {
+      "texto": "cuadrado",
+      "inicio": 44.56,
+      "fin": 45.2
+    },
+    {
+      "texto": "menos",
+      "inicio": 45.267,
+      "fin": 45.6
+    },
+    {
+      "texto": "cuatro",
+      "inicio": 45.657,
+      "fin": 46.0
+    },
+    {
+      "texto": "a",
+      "inicio": 46.28,
+      "fin": 46.56
+    },
+    {
+      "texto": "c.",
+      "inicio": 46.76,
+      "fin": 47.12
+    },
+    {
+      "texto": "Lo",
+      "inicio": 47.6,
+      "fin": 48.56
+    },
+    {
+      "texto": "vamos",
+      "inicio": 48.613,
+      "fin": 48.88
+    },
+    {
+      "texto": "a",
+      "inicio": 48.92,
+      "fin": 48.96
+    },
+    {
+      "texto": "usar",
+      "inicio": 49.024,
+      "fin": 49.28
+    },
+    {
+      "texto": "para",
+      "inicio": 49.36,
+      "fin": 49.68
+    },
+    {
+      "texto": "comprobar",
+      "inicio": 49.74,
+      "fin": 50.24
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 50.28,
+      "fin": 50.56
+    },
+    {
+      "texto": "resultado.",
+      "inicio": 50.624,
+      "fin": 51.2
+    }
+  ]
+}
