@@ -157,9 +157,26 @@ export type PuntoG = {
   op?: number;
 };
 
-/** Plano cartesiano en tiza con la curva exacta. p = progreso del trazo (0–1). */
+/** Curva paramétrica (x(t), y(t)): elipses y otras curvas que no son funciones de x. */
+export type Parametrica = {x: (t: number) => number; y: (t: number) => number; t0: number; t1: number};
+
+/** Segmento en unidades del plano (radios focales, catetos, rectas auxiliares). */
+export type SegmentoG = {de: [number, number]; a: [number, number]; color: string; op?: number; discontinua?: boolean; grosor?: number; tex?: string; texEn?: [number, number]};
+
+/** Punto que recorre la curva paramétrica en el parámetro t, unido a dos focos, con un rótulo fijo (p. ej. «PF₁ + PF₂ = 6»). */
+export type MovilG = {t: number; focos: [[number, number], [number, number]]; tex: string; texEn: [number, number]; op: number};
+
+/** Plano cartesiano en tiza con la curva exacta. p = progreso del trazo (0–1).
+ *  Con `param`, la curva es paramétrica y `trazo` es el intervalo de t. Con `igualEscala`, la ventana se amplía
+ *  para que una unidad mida lo mismo en x y en y (una circunferencia se ve redonda). */
 export const Plano: React.FC<{
-  f: (x: number) => number;
+  f?: (x: number) => number;
+  param?: Parametrica;
+  igualEscala?: boolean;
+  segmentos?: SegmentoG[];
+  movil?: MovilG;
+  /** false: no escribe los números de la escala (diagramas de teoría); los rótulos de los puntos se mantienen. */
+  numeros?: boolean;
   x0: number;
   x1: number;
   y0: number;
@@ -178,25 +195,39 @@ export const Plano: React.FC<{
   ejeTex?: string;
   /** Rango: franja sobre el eje y desde `y` hacia arriba, con su rótulo. */
   rango?: {y: number; tex: string; op: number; lado?: 'izq' | 'der'};
-}> = ({f, x0, x1, y0, y1, ancho, alto, trazo, p = 1, puntos = [], ejeSimetria, pasoY = 1, rotX = 'x', rotY = 'y', tamNum = 24, opEje = 1, ejeTex, rango}) => {
+}> = ({f, param, igualEscala, segmentos = [], movil, numeros = true, x0: X0, x1: X1, y0: Y0, y1: Y1, ancho, alto, trazo, p = 1, puntos = [], ejeSimetria, pasoY = 1, rotX = 'x', rotY = 'y', tamNum = 24, opEje = 1, ejeTex, rango}) => {
   const uid = useId().replace(/:/g, '');
   const m = 46;
+  // Misma escala en los dos ejes: se amplía el rango que sobra, repartido a ambos lados.
+  let [x0, x1, y0, y1] = [X0, X1, Y0, Y1];
+  if (igualEscala) {
+    const ux = (ancho - 2 * m) / (x1 - x0);
+    const uy = (alto - 2 * m) / (y1 - y0);
+    if (ux > uy) {
+      const extra = (ancho - 2 * m) / uy - (x1 - x0);
+      [x0, x1] = [x0 - extra / 2, x1 + extra / 2];
+    } else {
+      const extra = (alto - 2 * m) / ux - (y1 - y0);
+      [y0, y1] = [y0 - extra / 2, y1 + extra / 2];
+    }
+  }
   const sx = (x: number) => m + ((x - x0) / (x1 - x0)) * (ancho - 2 * m);
   const sy = (y: number) => alto - m - ((y - y0) / (y1 - y0)) * (alto - 2 * m);
-  const [a, b] = trazo ?? [x0, x1];
-  const n = 240;
+  const punto = (t: number): [number, number] => (param ? [param.x(t), param.y(t)] : [t, f ? f(t) : 0]);
+  const [a, b] = trazo ?? (param ? [param.t0, param.t1] : [x0, x1]);
+  const n = param ? 360 : 240;
   const fin = a + (b - a) * p;
   const pts: string[] = [];
   for (let i = 0; i <= n; i++) {
-    const x = a + ((fin - a) * i) / n;
-    pts.push(`${sx(x).toFixed(1)},${sy(f(x)).toFixed(1)}`);
+    const [x, y] = punto(a + ((fin - a) * i) / n);
+    pts.push(`${sx(x).toFixed(1)},${sy(y).toFixed(1)}`);
   }
   const curva: [number, number][] = [];
   for (let i = 0; i <= 400; i++) {
-    const x = a + ((b - a) * i) / 400;
-    const y = f(x);
+    const [x, y] = punto(a + ((b - a) * i) / 400);
     if (y >= y0 && y <= y1) curva.push([sx(x), sy(y)]);
   }
+  const posMovil = movil && param ? punto(movil.t) : undefined;
   const marcasX: number[] = [];
   for (let x = Math.ceil(x0); x <= Math.floor(x1); x++) marcasX.push(x);
   const marcasY: number[] = [];
@@ -230,7 +261,17 @@ export const Plano: React.FC<{
         {ejeSimetria !== undefined ? (
           <line x1={sx(ejeSimetria)} x2={sx(ejeSimetria)} y1={sy(y0)} y2={sy(y1)} stroke={CO.celeste} strokeWidth={3.5} strokeDasharray="14 10" opacity={opEje} />
         ) : null}
+        {segmentos.map((g, i) => (
+          <line key={`s${i}`} x1={sx(g.de[0])} y1={sy(g.de[1])} x2={sx(g.a[0])} y2={sy(g.a[1])} stroke={g.color} strokeWidth={g.grosor ?? 4} strokeOpacity={g.op ?? 1} strokeDasharray={g.discontinua ? '12 9' : undefined} strokeLinecap="round" />
+        ))}
         <polyline points={pts.join(' ')} fill="none" stroke={tiza} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" clipPath={`url(#ventana${uid})`} />
+        {movil && posMovil ? (
+          <g opacity={movil.op}>
+            <line x1={sx(posMovil[0])} y1={sy(posMovil[1])} x2={sx(movil.focos[0][0])} y2={sy(movil.focos[0][1])} stroke={CO.naranja} strokeWidth={4.5} strokeLinecap="round" />
+            <line x1={sx(posMovil[0])} y1={sy(posMovil[1])} x2={sx(movil.focos[1][0])} y2={sy(movil.focos[1][1])} stroke={CO.celeste} strokeWidth={4.5} strokeLinecap="round" />
+            <circle cx={sx(posMovil[0])} cy={sy(posMovil[1])} r={12} fill={CO.verde} stroke={CO.tablero} strokeWidth={3} />
+          </g>
+        ) : null}
         {rango ? (
           <line x1={sx(0)} x2={sx(0)} y1={sy(rango.y)} y2={sy(y1) - 4} stroke={CO.amarillo} strokeWidth={12} strokeOpacity={0.55 * rango.op} strokeLinecap="round" />
         ) : null}
@@ -244,13 +285,13 @@ export const Plano: React.FC<{
         ))}
       </svg>
       {/* Números de la escala (KaTeX, para que el signo menos sea el real) */}
-      {marcasX.filter((x) => x !== 0 && !puntos.some((q) => q.y === 0 && q.x === x)).map((x) => (
+      {numeros && marcasX.filter((x) => x !== 0 && !puntos.some((q) => q.y === 0 && q.x === x)).map((x) => (
         <div key={`nx${x}`} style={{position: 'absolute', left: sx(x), top: sy(0) + 12, transform: 'translateX(-50%)'}}>
           <Tex tex={`${x}`} tam={tamNum} />
         </div>
       ))}
       {/* El número del extremo superior no se escribe: coincide con la flecha y el rótulo del eje. */}
-      {marcasY.filter((y) => y !== 0 && y < y1 - 1e-9 && !puntos.some((q) => q.x === 0 && q.y === y)).map((y) => {
+      {numeros && marcasY.filter((y) => y !== 0 && y < y1 - 1e-9 && !puntos.some((q) => q.x === 0 && q.y === y)).map((y) => {
         // Cada número va del lado del eje y que la curva deja libre (izquierda por defecto); si ambos chocan, se omite.
         const anchoN = tamNum * (0.62 * String(y).length + 0.4);
         const choca = (izq: number, der: number) =>
@@ -263,9 +304,11 @@ export const Plano: React.FC<{
           </div>
         );
       })}
-      <div style={{position: 'absolute', left: sx(0) - 16, top: sy(0) + 8, transform: 'translateX(-100%)'}}>
-        <Tex tex="0" tam={tamNum} />
-      </div>
+      {numeros ? (
+        <div style={{position: 'absolute', left: sx(0) - 16, top: sy(0) + 8, transform: 'translateX(-100%)'}}>
+          <Tex tex="0" tam={tamNum} />
+        </div>
+      ) : null}
       <div style={{position: 'absolute', left: sx(x1) + 18, top: sy(0) - 24}}>
         <Tex tex={rotX} tam={tamNum + 10} />
       </div>
@@ -316,6 +359,36 @@ export const Plano: React.FC<{
           </div>
         );
       })}
+      {segmentos.map((g, i) =>
+        g.tex ? (
+          <div
+            key={`st${i}`}
+            style={{
+              position: 'absolute',
+              left: sx(g.texEn ? g.texEn[0] : (g.de[0] + g.a[0]) / 2),
+              top: sy(g.texEn ? g.texEn[1] : (g.de[1] + g.a[1]) / 2),
+              transform: 'translate(-50%, -50%)',
+              whiteSpace: 'nowrap',
+              opacity: g.op ?? 1,
+              background: `${CO.tablero}E6`,
+              borderRadius: 8,
+              padding: '0 6px',
+            }}
+          >
+            <Tex tex={g.tex} tam={tamNum + 8} color={g.color} />
+          </div>
+        ) : null,
+      )}
+      {movil && posMovil ? (
+        <>
+          <div style={{position: 'absolute', left: sx(posMovil[0]), top: sy(posMovil[1]), transform: 'translate(-50%, calc(-100% - 14px))', opacity: movil.op}}>
+            <Tex tex="P" tam={tamNum + 8} color={CO.verde} />
+          </div>
+          <div style={{position: 'absolute', left: sx(movil.texEn[0]), top: sy(movil.texEn[1]), transform: 'translate(-50%, -50%)', whiteSpace: 'nowrap', opacity: movil.op, background: `${CO.tablero}E6`, borderRadius: 8, padding: '2px 10px'}}>
+            <Tex tex={movil.tex} tam={tamNum + 10} color={CO.verde} />
+          </div>
+        </>
+      ) : null}
     </div>
   );
 };

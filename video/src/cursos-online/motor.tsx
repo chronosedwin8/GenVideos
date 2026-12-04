@@ -446,6 +446,38 @@ const VistaBloque: React.FC<{
           ) : null}
           <Plano
             f={b.f}
+            param={b.param}
+            igualEscala={b.igualEscala}
+            numeros={b.numeros}
+            segmentos={(b.segmentos ?? []).map((g) => {
+              const en = g.en as unknown as number;
+              const hasta = g.hasta as unknown as number | undefined;
+              const op = Math.min(
+                progreso(s, en - ANTICIPO, 0.45),
+                hasta === undefined ? 1 : 1 - progreso(s, hasta, 0.4),
+              );
+              return { de: g.de, a: g.a, color: colorCO(g.color), op, discontinua: g.discontinua, grosor: g.grosor, tex: g.tex, texEn: g.texEn };
+            })}
+            movil={
+              b.movil && b.param
+                ? (() => {
+                    const desde = b.movil.desde as unknown as number;
+                    const hasta = b.movil.hasta as unknown as number | undefined;
+                    const avance = Math.max(0, s - desde) / b.movil.dur;
+                    const vuelta = b.param.t1 - b.param.t0;
+                    return {
+                      t: b.param.t0 + vuelta * (avance % 1),
+                      focos: b.movil.focos,
+                      tex: b.movil.tex,
+                      texEn: b.movil.texEn,
+                      op: Math.min(
+                        progreso(s, desde - ANTICIPO, 0.4),
+                        hasta === undefined ? 1 : 1 - progreso(s, hasta, 0.4),
+                      ),
+                    };
+                  })()
+                : undefined
+            }
             x0={b.ventana.x0}
             x1={b.ventana.x1}
             y0={b.ventana.y0}
@@ -1044,7 +1076,7 @@ const MiniaturaVista: React.FC<{ m: DatosMiniatura }> = ({ m }) => (
         <TextoMixto texto={m.pregunta} tam={104} color={CO.amarillo} />
       </div>
       <div style={{ marginTop: 34 }}>
-        <Tex tex={m.ecuacion} tam={62} />
+        <Tex tex={m.ecuacion} tam={m.tamEcuacion ?? 62} />
       </div>
       <div
         style={{
@@ -1065,24 +1097,25 @@ const MiniaturaVista: React.FC<{ m: DatosMiniatura }> = ({ m }) => (
     <div style={{ position: "absolute", right: 50, top: 40 }}>
       <Plano
         f={m.f}
+        param={m.param}
+        igualEscala={m.igualEscala}
         x0={m.ventana.x0}
         x1={m.ventana.x1}
         y0={m.ventana.y0}
         y1={m.ventana.y1}
         ancho={470}
         alto={600}
-        tamNum={0.001}
-        trazo={[m.ventana.x0 + 0.5, m.ventana.x1 - 0.5]}
-        puntos={[
-          {
-            x: m.vertice[0],
-            y: m.vertice[1],
-            tex: "V",
-            color: CO.amarillo,
-            lado: "der",
-          },
-        ]}
-        ejeSimetria={m.vertice[0]}
+        numeros={false}
+        tamNum={34}
+        trazo={m.param ? undefined : [m.ventana.x0 + 0.5, m.ventana.x1 - 0.5]}
+        puntos={
+          m.puntos
+            ? m.puntos.map((q) => ({ ...q, color: colorCO(q.color) }))
+            : m.vertice
+              ? [{ x: m.vertice[0], y: m.vertice[1], tex: "V", color: CO.amarillo, lado: "der" as const }]
+              : []
+        }
+        ejeSimetria={m.eje ?? m.vertice?.[0]}
         rotX="x"
         rotY="y"
       />
